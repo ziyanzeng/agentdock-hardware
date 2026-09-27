@@ -33,3 +33,5 @@ Root documents are the main entry points. Keep English and Chinese synchronized.
 Git ignores editor locks, local preferences/history, runtime links, preview caches, archived scripts and routing experiments. Final validation evidence, source PDFs/DOCX, current STEP, BOMs and native KiCad files are tracked. The former adjacent `components` path remains a local compatibility symlink; canonical data now lives in this repository.
 
 Firmware is tracked separately in `agentdock-firmware`, intentionally empty at this stage. Its future scope is the STM32 project, board configuration, motor/NFC/Hall drivers, USB firmware and programming/debug documentation.
+
+Private repositories: [hardware](https://github.com/ziyanzeng/agentdock-hardware) and [firmware](https://github.com/ziyanzeng/agentdock-firmware). Hardware tracks the R1 review baseline; firmware has no committed content.

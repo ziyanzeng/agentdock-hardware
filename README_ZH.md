@@ -33,3 +33,5 @@ agentdock-hardware/
 Git 忽略编辑器锁、本机偏好／历史、运行时链接、预览缓存、归档脚本和临时布线实验；正式检查记录、原始 PDF/DOCX、当前 STEP、BOM 与 KiCad 原生文件纳入版本追踪。原相邻 `components` 路径保留为本机兼容软链接，正式资料已集中到本仓库。
 
 固件由独立 `agentdock-firmware` 仓库追踪，目前按要求保持空白；将来存放 STM32 工程、板级配置、电机/NFC/Hall 驱动、USB 固件及烧录调试文档。
+
+私有仓库：[硬件](https://github.com/ziyanzeng/agentdock-hardware)、[固件](https://github.com/ziyanzeng/agentdock-firmware)。硬件已开始追踪 R1 审查版本，固件暂无提交内容。
