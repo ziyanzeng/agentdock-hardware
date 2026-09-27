@@ -1,0 +1,22 @@
+# Assembly and validation record
+
+2026-09-27 · R1 · **Physical assembly and powered tests have not been performed.**
+
+Use [design progress](DESIGN_PROGRESS_EN.md) for module completion and [pin assignment](PIN_ASSIGNMENT_PLAN_EN.md) for the electrical interface contract. The firmware repository is reserved and intentionally empty. A generic logical connector does not establish a purchased module's keyed pin order.
+
+| Stage | Current state | Required evidence before completion |
+|---|---|---|
+| Incoming parts | Motor bundle purchase reported; delivery not verified. MCU/NFC/Hall procurement incomplete. | Exact MPN, quantity received, package, markings, polarity and source; update both BOMs. |
+| Mechanical fit | 50 × 100 mm PCB and four proposed M3 holes; package STEP available. | Actual motor, reader and connector dimensions, enclosure clearances, fastener access and cable bend space. |
+| Power-path review | Pending regulator, switches, ESD/TVS and bulk capacitor selection. | Complete schematic, source-current qualification, default-off motor branch, startup/inrush and thermal budget. |
+| Unpowered inspection | Not run. | Independent pin-by-pin review, orientation checks, solder inspection and resistance/short checks between rails. |
+| First power | Not run; incomplete design must not be powered. | Complete power design and approved limits; use a current-limited source, record voltage/current/temperature and shutdown behavior. |
+| MCU / SWD / USB | Logical wiring and imported subset routed; firmware not started here. | Correct VTref and custom SWD adapter, boot/reset, device identity, USB enumeration and unplug/replug recovery. |
+| One motor + Hall | Not run; Hall and final harness unselected. | Measure winding order/current, ULN drop/temperature, sensor supply and polarity, homing repeatability and stall/fault behavior. |
+| One NFC channel | Not run; MISO buffer unselected. | Confirm module pin order, voltage, reset/IRQ, UID/NDEF operations, CS/MISO isolation and power-cycle recovery. |
+| Three-slot system | Not run. | Concurrent motor/NFC behavior, peak current, thermal behavior, USB disconnect recovery and mechanical interference. |
+| Fabrication release | Not released. | Close pending parts, electrical and mechanical review, ERC/DRC/parity, manufacturer stackup/impedance/current-width rules, then reviewed fabrication and assembly outputs. |
+
+For each actual test, record date, operator, hardware revision/Git commit, firmware commit, exact setup/instruments, expected result, measured result, pass/fail, evidence path and follow-up. Keep measured results separate from planned limits; no test row above is an acceptance record.
+
+Repository workflow: change the relevant design and both language documents together, rerun affected checks, update `reports/final_verification.json`, review `git diff`, and commit one coherent change. Purchase, download, schematic completion, routing completion and physical validation are separate statuses. Do not commit tool caches, editor locks, temporary routing candidates or credentials.

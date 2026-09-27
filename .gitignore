@@ -1,0 +1,28 @@
+# Local application state / 本机应用状态
+.DS_Store
+.history/
+.coordination/
+.local/
+*.kicad_prl
+*.lck
+~$*
+~*.kicad_*
+*-backups/
+*.bak
+*.tmp
+*.log
+
+# Runtime links, caches and scratch outputs / 运行时、缓存及临时输出
+node_modules
+__pycache__/
+*.pyc
+*.inspect.ndjson
+components/previews/
+reports/experiments/
+reports/previews/
+scripts/archive/
+
+# Legacy local aliases; canonical BOMs live at repository root
+# 旧路径本机兼容入口；正式 BOM 在仓库根目录
+components/ECE445_BOM_*.xlsx
+components/BOM_*.csv

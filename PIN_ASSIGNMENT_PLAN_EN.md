@@ -1,0 +1,146 @@
+# G431 connection plan — review iteration R0
+
+2026-09-27. MCU: **STM32G431RBT6, LQFP64**. Board: four layers, one A2 schematic sheet with six functional regions. This is a proposed engineering pin assignment, not a claim of physically validated hardware.
+
+## Scope and decisions
+
+- User-confirmed: G431 MCU, three ELEGOO 28BYJ-48 motors, ULN2003A driver function, three external MFRC522 readers, NTAG215 media, four layers.
+- USB4085 is the exact footprint family found in the previous CAD assignment. USB4085-GF-A is a **candidate**, pending stock and physical verification. J2 is marked DNP in this review to preserve that distinction; DNP is not a safe operating configuration.
+- Unknown LDO, high-side switches, ESD/TVS, Hall parts, final motor/NFC connectors and MISO buffer package are omitted. Their signal/connection requirements are recorded below. There is no closed operational power path yet.
+- Support capacitor/resistor values and the custom SWD header are engineering proposals. They are not silently promoted to purchased or team-approved exact MPNs.
+- Motor GPIOs move to PC0–PC11; this resolves the source document's PB4/PB6 conflict with UCPD. Stepper phases are ordinary GPIO outputs sequenced by a timer; dedicated PWM channels are not required.
+
+## Power and clock
+
+U1 VDD pins 16/32/48/64 and VBAT1 use `3V3_LOGIC`. VDDA29 and VREF+28 also use this rail in the draft; keep VREFBUF disabled. VSS15/31/47/63 and VSSA27 join a continuous common ground. Place C1–4 (100 nF) at the four VDD pins, C5 at VBAT, C6+C9 (100 nF+1 uF) at VDDA, C7+C10 (100 nF+1 uF) at VREF+, and C8 (4.7 uF) locally. Final voltage/DC-bias ratings and part numbers remain procurement items.
+
+Plan: HSI16/PLL for the core and HSI48 with CRS synchronized to USB for USB FS. HSE pins PF0/PF1 are intentionally unused in this iteration; confirm external crystal CL/ESR and load capacitors before adding it. Do not copy the STM32F103 external 1.5k D+ pull-up.
+
+The future power path must provide an always-available logic rail to start the MCU and evaluate CC. `VBUS_RAW -> protected soft-start switch -> 5V_MOTOR` is still missing. A second switched NFC rail is also pending. Motor EN defaults low, and firmware must clear all 12 phase outputs at boot. Require 3 A advertisement while running the motor branch and shut it down if qualification is lost. The 1000–2200 uF bulk belongs downstream of inrush control. Load, LDO thermal budget, USB startup current and fault behavior need review before connection to a host.
+
+## USB-C mapping
+
+J2 A6/B6 → `USB_D_P` → U1 PA12/pin46. J2 A7/B7 → `USB_D_N` → U1 PA11/pin45. The original document reversed the D−/D+ pin listing in its GPIO-budget sentence; this plan follows the ST pin table.
+
+J2 A5 → `USB_CC1` → PB6/pin59 **and** PA9/DBCC1/pin43. J2 B5 → `USB_CC2` → PB4/pin57 **and** PA10/DBCC2/pin44. CC1 and CC2 are separate nets. Use the UCPD sink/dead-battery scheme; do not parallel external 5.1k pull-downs with active internal Rd. Firmware must not repurpose PA9/PA10 as UART or drive them as GPIO. PB4 must be released from full JTAG while retaining SWD.
+
+J2 A4/A9/B4/B9 → `VBUS_RAW`; A1/A12/B1/B12 and shield → GND in this draft. SBU1/A8 and SBU2/B8 are NC. Connector shell/EMC strategy and ESD/TVS implementation remain review items. VBUS sensing circuitry is not implemented; assign a suitable unused ADC-capable pin after power topology is chosen, reallocating a reserved indicator pin if necessary. USB routing remains provisional until ESD and manufacturer impedance stackup are fixed.
+
+## Debug / boot / reset
+
+J1 is a **custom 1×5 2.54 mm header**, viewed by pad number: 1=3V3 VTref, 2=SWDIO (PA13/49), 3=SWCLK (PA14/50), 4=GND, 5=NRST (PG10/7). This is not the prior assignment's 2×5 header and is not a standard Cortex ribbon pinout. Wire the selected debugger by labeled signal; VTref is a reference, not permission to backfeed power. R1 10k pulls NRST up; C11 100nF to GND. Final reset button connects NRST to GND. R2 10k pulls PB8/BOOT0 pin61 down; verify nSWBOOT0/nBOOT0 option bytes and NRST mode.
+
+## Motor channels
+
+ULN inputs 1–7 correspond to outputs 16–10. Both COM/pin9 connect to **5V_MOTOR**, not logic 3.3 V; GND/pin8 returns to common ground. U3 inputs6/7 are grounded and outputs11/10 are unused. Do not use a bipolar H-bridge wiring pattern from the L293D assignment.
+
+Logical motor connectors J3/J4/J5: pin1=5V common, pins2–5=phase1–4. Final keyed connectors/footprints and actual winding order are unverified, so these symbols are excluded from PCB transfer. Verify resistance, common lead, coil order, gearbox ratio, current, ULN voltage drop and thermal rise with one purchased motor. Do not substitute the existing TS-24BYJ48A-25 PDF as exact ELEGOO evidence.
+
+| Motor phase | MCU port | LQFP64 pin | Driver input → output | Harness pin |
+|---|---|---|---|---|
+| M1 phase1 | PC0 | 8 | U2.1 → U2.16 | J3.2 |
+| M1 phase2 | PC1 | 9 | U2.2 → U2.15 | J3.3 |
+| M1 phase3 | PC2 | 10 | U2.3 → U2.14 | J3.4 |
+| M1 phase4 | PC3 | 11 | U2.4 → U2.13 | J3.5 |
+| M2 phase1 | PC4 | 22 | U2.5 → U2.12 | J4.2 |
+| M2 phase2 | PC5 | 23 | U2.6 → U2.11 | J4.3 |
+| M2 phase3 | PC6 | 38 | U2.7 → U2.10 | J4.4 |
+| M2 phase4 | PC7 | 39 | U3.1 → U3.16 | J4.5 |
+| M3 phase1 | PC8 | 40 | U3.2 → U3.15 | J5.2 |
+| M3 phase2 | PC9 | 41 | U3.3 → U3.14 | J5.3 |
+| M3 phase3 | PC10 | 52 | U3.4 → U3.13 | J5.4 |
+| M3 phase4 | PC11 | 53 | U3.5 → U3.12 | J5.5 |
+
+## Complete MCU pin table
+
+| Pin | Port / function | Net | Connected endpoints (excluding U1) |
+|---|---|---|---|
+| 1 | VBAT | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
+| 2 | PC13 | `NC` | Unconnected / reserved |
+| 3 | PC14 | `NC` | Unconnected / reserved |
+| 4 | PC15 | `NC` | Unconnected / reserved |
+| 5 | PF0 | `NC` | Unconnected / reserved |
+| 6 | PF1 | `NC` | Unconnected / reserved |
+| 7 | PG10 | `NRST` | J1.5, R1.2, C11.1 |
+| 8 | PC0 | `M1_IN1` | U2.1, R3.1 |
+| 9 | PC1 | `M1_IN2` | U2.2, R4.1 |
+| 10 | PC2 | `M1_IN3` | U2.3, R5.1 |
+| 11 | PC3 | `M1_IN4` | U2.4, R6.1 |
+| 12 | PA0 | `HALL1_RESERVED` | Unconnected / reserved |
+| 13 | PA1 | `HALL2_RESERVED` | Unconnected / reserved |
+| 14 | PA2 | `HALL3_RESERVED` | Unconnected / reserved |
+| 15 | VSS | `GND` | C1.2, C2.2, C3.2, C4.2, C5.2, C6.2, C7.2, C8.2, C9.2, C10.2, J1.4, C11.2, R2.2, J2.A1, J2.A12, J2.B1, J2.B12, J2.SH, U2.8, U3.6, U3.7, U3.8, R3.2, R4.2, R5.2, R6.2, R7.2, R8.2, R9.2, R10.2, R11.2, R12.2, R13.2, R14.2, J6.2, J7.2, J8.2 |
+| 16 | VDD | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
+| 17 | PA3 | `VALID_LED_RESERVED` | Unconnected / reserved |
+| 18 | PA4 | `QUAL_LED_RESERVED` | Unconnected / reserved |
+| 19 | PA5 | `SPI1_SCK` | J6.3, J7.3, J8.3 |
+| 20 | PA6 | `SPI1_MISO` | Unconnected / reserved |
+| 21 | PA7 | `SPI1_MOSI` | J6.4, J7.4, J8.4 |
+| 22 | PC4 | `M2_IN1` | U2.5, R7.1 |
+| 23 | PC5 | `M2_IN2` | U2.6, R8.1 |
+| 24 | PB0 | `NFC1_CS_N` | J6.6, R15.2 |
+| 25 | PB1 | `NFC2_CS_N` | J7.6, R16.2 |
+| 26 | PB2 | `NFC3_CS_N` | J8.6, R17.2 |
+| 27 | VSSA | `GND` | C1.2, C2.2, C3.2, C4.2, C5.2, C6.2, C7.2, C8.2, C9.2, C10.2, J1.4, C11.2, R2.2, J2.A1, J2.A12, J2.B1, J2.B12, J2.SH, U2.8, U3.6, U3.7, U3.8, R3.2, R4.2, R5.2, R6.2, R7.2, R8.2, R9.2, R10.2, R11.2, R12.2, R13.2, R14.2, J6.2, J7.2, J8.2 |
+| 28 | VREF+ | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
+| 29 | VDDA | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
+| 30 | PB10 | `NFC1_RST_N` | J6.7 |
+| 31 | VSS | `GND` | C1.2, C2.2, C3.2, C4.2, C5.2, C6.2, C7.2, C8.2, C9.2, C10.2, J1.4, C11.2, R2.2, J2.A1, J2.A12, J2.B1, J2.B12, J2.SH, U2.8, U3.6, U3.7, U3.8, R3.2, R4.2, R5.2, R6.2, R7.2, R8.2, R9.2, R10.2, R11.2, R12.2, R13.2, R14.2, J6.2, J7.2, J8.2 |
+| 32 | VDD | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
+| 33 | PB11 | `NFC2_RST_N` | J7.7 |
+| 34 | PB12 | `NFC3_RST_N` | J8.7 |
+| 35 | PB13 | `NFC1_IRQ_N` | J6.8 |
+| 36 | PB14 | `NFC2_IRQ_N` | J7.8 |
+| 37 | PB15 | `NFC3_IRQ_N` | J8.8 |
+| 38 | PC6 | `M2_IN3` | U2.7, R9.1 |
+| 39 | PC7 | `M2_IN4` | U3.1, R10.1 |
+| 40 | PC8 | `M3_IN1` | U3.2, R11.1 |
+| 41 | PC9 | `M3_IN2` | U3.3, R12.1 |
+| 42 | PA8 | `HEARTBEAT_RESERVED` | Unconnected / reserved |
+| 43 | PA9 | `USB_CC1` | J2.A5 |
+| 44 | PA10 | `USB_CC2` | J2.B5 |
+| 45 | PA11 | `USB_D_N` | J2.A7, J2.B7 |
+| 46 | PA12 | `USB_D_P` | J2.A6, J2.B6 |
+| 47 | VSS | `GND` | C1.2, C2.2, C3.2, C4.2, C5.2, C6.2, C7.2, C8.2, C9.2, C10.2, J1.4, C11.2, R2.2, J2.A1, J2.A12, J2.B1, J2.B12, J2.SH, U2.8, U3.6, U3.7, U3.8, R3.2, R4.2, R5.2, R6.2, R7.2, R8.2, R9.2, R10.2, R11.2, R12.2, R13.2, R14.2, J6.2, J7.2, J8.2 |
+| 48 | VDD | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
+| 49 | PA13 | `SWDIO` | J1.2 |
+| 50 | PA14 | `SWCLK` | J1.3 |
+| 51 | PA15 | `NC` | Unconnected / reserved |
+| 52 | PC10 | `M3_IN3` | U3.4, R13.1 |
+| 53 | PC11 | `M3_IN4` | U3.5, R14.1 |
+| 54 | PC12 | `NC` | Unconnected / reserved |
+| 55 | PD2 | `NC` | Unconnected / reserved |
+| 56 | PB3 | `NC` | Unconnected / reserved |
+| 57 | PB4 | `USB_CC2` | J2.B5 |
+| 58 | PB5 | `MOTOR_EN_RESERVED` | Unconnected / reserved |
+| 59 | PB6 | `USB_CC1` | J2.A5 |
+| 60 | PB7 | `POWER_FAULT_RESERVED` | Unconnected / reserved |
+| 61 | PB8 | `BOOT0` | R2.1 |
+| 62 | PB9 | `NFC_EN_RESERVED` | Unconnected / reserved |
+| 63 | VSS | `GND` | C1.2, C2.2, C3.2, C4.2, C5.2, C6.2, C7.2, C8.2, C9.2, C10.2, J1.4, C11.2, R2.2, J2.A1, J2.A12, J2.B1, J2.B12, J2.SH, U2.8, U3.6, U3.7, U3.8, R3.2, R4.2, R5.2, R6.2, R7.2, R8.2, R9.2, R10.2, R11.2, R12.2, R13.2, R14.2, J6.2, J7.2, J8.2 |
+| 64 | VDD | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
+
+## NFC logical interfaces (not module mating order)
+
+J6/J7/J8: 1=`3V3_NFC_RESERVED`, 2=GND, 3=SPI1_SCK, 4=SPI1_MOSI, 5=reader-specific MISO_RAW, 6=CS_N, 7=RST_N, 8=IRQ_N. Headers are excluded from PCB until exact connector/pin order is confirmed. PA5/19=SCK, PA6/20=MISO, PA7/21=MOSI use SPI1 AF5, initially 1 MHz. PB0/24, PB1/25, PB2/26 are separate active-low CS; PB10/30, PB11/33, PB12/34 are resets; PB13/35, PB14/36, PB15/37 are IRQs (EXTI13/14/15). Hall reservations PA0/12, PA1/13, PA2/14 use separate EXTI0/1/2.
+
+Pending 74x125 standard 14-pin function mapping: reader1 raw MISO→A1/2, CS1→OE1/1, Y1/3→SPI1_MISO; reader2→A2/5, CS2→OE2/4, Y2/6→SPI1_MISO; reader3→A3/9, CS3→OE3/10, Y3/8→SPI1_MISO. VCC14=3.3V, GND7=GND; unused A4/12=GND, OE4/13=VCC, Y4/11=NC. Verify these numbers against the selected vendor/package before placing U4. Do not join raw MISO nets directly. Check partial-power-down/backfeed behavior and CS pull-up rail when switching reader power. Run only one RF field at a time; tri-state buffering does not isolate RF fields.
+
+## Unresolved work that changes the board
+
+Select exact power/protection/Hall/buffer parts and final connectors; establish the operating/current/thermal budget; verify USB source qualification/startup and firmware clocks; measure external module/motor geometry; define mounting holes, board outline and four-layer stackup; add final bulk capacitors and indicators; complete every signal and power net; rerun ERC/DRC and review the 3D fit. No fabricated-board readiness is implied by the partial layout.
+
+## Sources
+
+- ST DS12589 Rev 6, LQFP64 pinout and Table 12/13: https://www.st.com/resource/en/datasheet/stm32g431rb.pdf
+- ST AN5093, power/clock/reset: https://www.st.com/resource/en/application_note/an5093-getting-started-with-stm32g4-series--hardware-development-boards-stmicroelectronics.pdf
+- ST AN5225, sink/dead-battery: https://www.st.com/content/ccc/resource/technical/document/application_note/group1/38/94/1d/41/0e/ba/49/21/DM00536349/files/DM00536349.pdf/jcr%3Acontent/translations/en.DM00536349.pdf
+- TI ULN2003A: ../components/datasheets/ULN2003A/uln2003a.pdf
+- TI SN74LVC125A (candidate): ../components/datasheets/74LVC125A/sn74lvc125a.pdf
+- NXP MFRC522 IC: ../components/datasheets/MFRC522/MFRC522.pdf
+- GCT USB4085: https://gct.co/connector/usb4085
+- Prior course workflow: ../CAD-Assignment/stm32-cad-guide-zh.md
+
+## R1 physical layout update
+
+The PCB now targets 50 × 100 mm. Logical pin/net assignments are unchanged. J2 uses the project-local `AgentDock:USB_C_Receptacle_GCT_USB4085_BoardEdge` footprint; only off-board silkscreen was removed from the KiCad USB4085 footprint. It remains a candidate/DNP. See the mechanical README for its board-edge alignment.

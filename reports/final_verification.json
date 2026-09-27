@@ -1,0 +1,56 @@
+{
+  "revision": "R1 review; not fabrication ready",
+  "board_outline_mm": [
+    50.0,
+    100.0
+  ],
+  "board_bounds_mm": [
+    50.0,
+    50.0,
+    100.0,
+    150.0
+  ],
+  "copper_layers": 4,
+  "footprints": 37,
+  "track_segments": 343,
+  "vias": 73,
+  "all_imported_declared_pin_nets_match": true,
+  "checked_pads": 177,
+  "all_pad_bounds_inside_pcb": true,
+  "usb_body_overhang_mm": 2.51,
+  "usb_edge_alignment": "J2 local y=6.1 mm rotated 180 degrees at (77.975,56.1) mm -> board y=50 mm",
+  "expected_non_pcb_logical_connectors": [
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8"
+  ],
+  "erc_errors": 2,
+  "erc_warnings": 13,
+  "drc_violations": 0,
+  "unconnected": 0,
+  "schematic_parity_issues": 0,
+  "native_drc_date": "2026-09-27T03:43:34",
+  "drc_ignored_categories": [
+    "missing_courtyard",
+    "track_not_centered_on_via",
+    "tuning_profile_track_geometries",
+    "footprint_filters_mismatch",
+    "footprint_type_mismatch"
+  ],
+  "physical_hardware_validation_performed": false,
+  "artifact_sha256": {
+    "agentslot_g431.kicad_sch": "81c307932f63e10072054236d8c7e790112d11dca26395af6656cce557bd3e85",
+    "agentslot_g431.kicad_pcb": "ddbbb891a526f5f7e744417da463b8c89189f45c30b97f4b196209a2affb0989",
+    "agentslot_g431.kicad_pro": "1ef6d9977a6407731aad053231489dac47599bc30badf7a0552dfe89c6c933ca",
+    "AgentDock.pretty/USB_C_Receptacle_GCT_USB4085_BoardEdge.kicad_mod": "74472b465edf4570be5456877519863e0482cc53e8ced8cae2b8205b6801ebff",
+    "fp-lib-table": "397a25b0370411a682dcea468b4574f48f0229cfa3c48edcdbd85160c7ae81c3",
+    "reports/erc_current.rpt": "555c7400cabab7ab8f1756945b4f58ef58bc7329f849e9ef62266ad87001f039",
+    "reports/drc_routed.json": "6467716e2e2a9c57932402458437621a3b56ced453ee01f25359faae13f40c4e",
+    "reports/agentslot_g431_schematic.pdf": "d78ee969bb2c6f0512f97fa065ab2d2283fe49416fffd183c197832674e50d59",
+    "reports/PCB_LAYOUT_R1.pdf": "e65a0948b2e2b1e22eb53a7757fce598d781f5958c3fb73ea57c48fba6de8597",
+    "mechanical/agentslot_g431_R1_placement.step": "db09bd4ac2616819f593fad36d6a1bd4e4355f8a4c35ab8be7db0735b86fdfa5"
+  }
+}
