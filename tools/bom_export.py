@@ -2,6 +2,7 @@
 from datetime import datetime
 import io
 import json
+import math
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import zipfile
@@ -21,6 +22,9 @@ def export(root):
         book=Workbook();sheet=book.active;sheet.title='BOM'
         sheet['A2']='AgentDock 硬件 BOM' if zh else 'AgentDock Hardware BOM'
         sheet['A2'].font=Font(name='Arial',size=18,bold=True,color='183246')
+        sheet.row_dimensions[2].height=30
+        sheet.row_dimensions[3].height=22
+        sheet.row_dimensions[4].height=22
         sheet.merge_cells('A3:O3');sheet['A3']='R1 审阅版；报价截至原记录日期，税费与运费未计入。' if zh else 'R1 review; prices retain their original checked dates and exclude tax/shipping.'
         sheet.merge_cells('A4:O4');sheet['A4']='分摊成本不等于采购现金支出；空白价格为未知。资料存在不代表选型或机械适配已确认。' if zh else 'Allocated cost is not purchase cash outlay; blank prices are unknown. Saved files do not establish selection or fit.'
         for j,value in enumerate(headers,1):sheet.cell(5,j,value)
@@ -33,7 +37,10 @@ def export(root):
             sheet.cell(i,14,datetime.strptime(row[13],'%Y-%m-%d')).number_format='yyyy-mm-dd'
             if row[12]:sheet.cell(i,13).hyperlink=row[12]
             for j in (7,9,10):sheet.cell(i,j).number_format='"$"0.00'
-            sheet.row_dimensions[i].height=84
+            widths_for_text={1:10,2:18,3:42,5:36,6:34,13:52,15:76}
+            lines=max(math.ceil(sum(2 if ord(c)>255 else 1 for c in str(row[j-1]))/width)
+                      for j,width in widths_for_text.items())
+            sheet.row_dimensions[i].height=max(34,lines*15+10)
         last=5+len(rows);total=last+2
         sheet.cell(total,8,'已知分摊小计' if zh else 'Known allocated subtotal')
         sheet.cell(total,10,f'=SUM(J6:J{last})');sheet.cell(total,10).number_format='"$"0.00'
@@ -69,6 +76,9 @@ def export(root):
                 for cell in row:
                     cell.font=Font(name='Arial',size=11,color='172B40')
                     cell.alignment=Alignment(vertical='top',wrap_text=True)
+                    if ws.title=='BOM' and cell.row>header:
+                        cell.alignment=Alignment(vertical='center',wrap_text=True,indent=1,
+                                                 horizontal='right' if cell.column in (7,9,10) else 'center' if cell.column in (4,8) else 'left')
                     if cell.row==header:
                         cell.fill=PatternFill('solid',fgColor='263F50');cell.font=Font(name='Arial',size=11,bold=True,color='FFFFFF')
                     elif cell.row%2==0:cell.fill=PatternFill('solid',fgColor='F3F5F6')

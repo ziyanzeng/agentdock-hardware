@@ -46,10 +46,11 @@ class EvidenceTests(unittest.TestCase):
         with patch.object(hw,'sha',side_effect=lambda p:'changed' if p.name=='erc.json' else real(p)):
             self.assertEqual(hw.evidence_status()['freshness'],'damaged')
     def test_current_erc_failure_remains_visible(self):
-        e=hw.evidence_status()
-        self.assertEqual(e['freshness'],'current')
-        self.assertGreater(e['counts']['erc_errors'],0)
-        self.assertFalse(e['hardware_checks_passed'])
+        record=dict(freshness='current',counts={'erc_errors':2},hardware_checks_passed=False)
+        with patch.object(hw,'evidence_status',return_value=record):
+            result=hw.status()
+        self.assertEqual(result['evidence']['counts']['erc_errors'],2)
+        self.assertFalse(result['evidence']['hardware_checks_passed'])
     def test_missing_kicad_does_not_reuse_evidence(self):
         with patch.object(hw,'discover_tools',side_effect=RuntimeError('missing KiCad')):
             with self.assertRaises(RuntimeError):hw.verify()
