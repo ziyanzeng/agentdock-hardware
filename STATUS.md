@@ -17,8 +17,8 @@
 
 - KiCad 10.0.6; one A2 sheet divided into six regions. 39 symbols; 37 footprints; 343 track segments; 73 vias.
 - Native **Update PCB from Schematic** imported 33 footprints with 0 errors and 0 warnings; four proposed M3 holes are board-only. Generic J3–J8 harnesses are excluded from PCB pending exact connectors.
-- ERC: **2 errors + 13 warnings**. Undriven 3V3/GND power inputs and reserved/unfinished single-label signals are retained, not hidden by false power flags or exclusions. See [ERC report](reports/erc_current.rpt).
-- Latest native DRC: **0 violations; 0 unconnected items; 0 schematic parity issues**. Types: 0. See [DRC report](reports/drc_routed.json). These counts cover only imported items; omitted power/connector/buffer blocks are not counted as missing PCB connections.
+- ERC: **2 errors + 13 warnings**. Undriven 3V3/GND power inputs and reserved/unfinished single-label signals are retained, not hidden by false power flags or exclusions. See [ERC report](validation/erc_current.rpt).
+- Latest native DRC: **0 violations; 0 unconnected items; 0 schematic parity issues**. Types: 0. See [DRC report](validation/drc_routed.json). These counts cover only imported items; omitted power/connector/buffer blocks are not counted as missing PCB connections.
 - No fabrication files have been released. A clean partial-board DRC would not validate missing circuits, USB signal integrity, current capacity or mechanics.
 
 ## Remaining imported-board connections

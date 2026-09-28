@@ -1,6 +1,6 @@
 # 机械 CAD
 
-[R1 板与封装 STEP](agentslot_g431_R1_placement.step) 由 50 × 100 mm KiCad PCB 导出。虽然 J2 标记 DNP，该模型仍包含候选 USB 插座，供检查空间。
+[R1 板与封装 STEP](../../mechanical/agentslot_g431_R1_placement.step) 由 50 × 100 mm KiCad PCB 导出。虽然 J2 标记 DNP，该模型仍包含候选 USB 插座，供检查空间。
 
 - PCB 板框：KiCad 坐标 x = 50–100 mm，y = 50–150 mm；名义厚度 1.6 mm，四层铜。实际厂家叠层待确认。
 - 暂定 M3 非电镀孔中心：(55,55)、(95,55)、(55,145)、(95,145) mm，孔径 3.2 mm。孔位仍需外壳确认。

@@ -2,12 +2,12 @@
 
 R1 为 50 × 100 mm 四层审查版 PCB。已导入部分的原生 DRC 为 0 违规、0 未连接、0 原理图一致性问题。电源闭环和预留接口未完成，ERC 仍为 2 错误、13 警告；未进行实物验证或投板发布。
 
-- [设计进度与待确认事项](DESIGN_PROGRESS_ZH.md)
-- [BOM 表格](ECE445_BOM_ZH.xlsx)及 [CSV](BOM_ZH.csv)
-- [引脚分配与整机接口](PIN_ASSIGNMENT_PLAN_ZH.md)
-- [装配与验证记录](ASSEMBLY_AND_VALIDATION_ZH.md)
-- [元件来源与下载状态](components/FILE_INDEX_ZH.md)
-- [原理图 PDF](reports/agentslot_g431_schematic.pdf)、[PCB 布局 PDF](reports/PCB_LAYOUT_R1.pdf)、[R1 STEP](mechanical/agentslot_g431_R1_placement.step)
+- [设计进度与待确认事项](STATUS.md)
+- [BOM 表格](../../bom/BOM.zh-CN.xlsx)及 [CSV](../../bom/BOM.zh-CN.csv)
+- [引脚分配与整机接口](interfaces.md)
+- [装配与验证记录](assembly-validation.md)
+- [元件来源与下载状态](component-index.md)
+- [原理图 PDF](../../validation/agentslot_g431_schematic.pdf)、[PCB 布局 PDF](../../validation/PCB_LAYOUT_R1.pdf)、[R1 STEP](../../mechanical/agentslot_g431_R1_placement.step)
 
 ## 打开与更新
 

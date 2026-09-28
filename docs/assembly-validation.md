@@ -2,7 +2,7 @@
 
 2026-09-27 · R1 · **Physical assembly and powered tests have not been performed.**
 
-Use [design progress](DESIGN_PROGRESS_EN.md) for module completion and [pin assignment](PIN_ASSIGNMENT_PLAN_EN.md) for the electrical interface contract. The firmware repository is reserved and intentionally empty. A generic logical connector does not establish a purchased module's keyed pin order.
+Use [design progress](../STATUS.md) for module completion and [pin assignment](interfaces.md) for the electrical interface contract. The firmware repository is reserved and intentionally empty. A generic logical connector does not establish a purchased module's keyed pin order.
 
 | Stage | Current state | Required evidence before completion |
 |---|---|---|

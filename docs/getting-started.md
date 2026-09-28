@@ -2,12 +2,12 @@
 
 R1 is a 50 × 100 mm, four-layer review board. Native DRC reports 0 violations, 0 unconnected items and 0 schematic parity issues for the imported subset. ERC remains 2 errors and 13 warnings because the power path and reserved interfaces are incomplete. No physical tests or fabrication release have occurred.
 
-- [Design progress and pending decisions](DESIGN_PROGRESS_EN.md)
-- [BOM workbook](ECE445_BOM_EN.xlsx) and [CSV](BOM_EN.csv)
-- [Pin assignment and system interfaces](PIN_ASSIGNMENT_PLAN_EN.md)
-- [Assembly and validation record](ASSEMBLY_AND_VALIDATION_EN.md)
-- [Component sources and download status](components/FILE_INDEX_EN.md)
-- [Schematic PDF](reports/agentslot_g431_schematic.pdf), [PCB layout PDF](reports/PCB_LAYOUT_R1.pdf) and [R1 STEP](mechanical/agentslot_g431_R1_placement.step)
+- [Design progress and pending decisions](../STATUS.md)
+- [BOM workbook](../bom/BOM.xlsx) and [CSV](../bom/BOM.csv)
+- [Pin assignment and system interfaces](interfaces.md)
+- [Assembly and validation record](assembly-validation.md)
+- [Component sources and download status](../components/INDEX.md)
+- [Schematic PDF](../validation/agentslot_g431_schematic.pdf), [PCB layout PDF](../validation/PCB_LAYOUT_R1.pdf) and [R1 STEP](../mechanical/agentslot_g431_R1_placement.step)
 
 ## Open and update
 

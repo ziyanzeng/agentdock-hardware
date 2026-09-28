@@ -32,4 +32,4 @@ A saved IC datasheet does not establish the exact purchased module assembly. USB
 | [cad/USB4085/USB_C_Receptacle_GCT_USB4085.step](cad/USB4085/USB_C_Receptacle_GCT_USB4085.step) | KiCad 10.0.6 | Local library footprint/STEP; package-level reference, not an exact-vendor CAD download. |
 
 SHA-256 and retrieval provenance: `reference_manifest.json`, `cad_manifest.json`.
-Project-specific R1 USB footprint and license information: [attribution](ATTRIBUTION_EN.md). This derivative is distinct from the six unmodified library files indexed above.
+Project-specific R1 USB footprint and license information: [attribution](NOTICE.md). This derivative is distinct from the six unmodified library files indexed above.
