@@ -1,18 +1,18 @@
 (export
 	(version "E")
 	(design
-		(source "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/agentslot_g431.kicad_sch")
-		(date "2026-09-27T03:44:45")
+		(source "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/agentslot_g431.kicad_sch")
+		(date "2026-09-28T16:59:41")
 		(tool "Eeschema 10.0.6")
 		(sheet
 			(number "1")
 			(name "/")
 			(tstamps "/")
 			(title_block
-				(title "ECE445 AgentSlot G431 - review iteration")
+				(title "ECE445 AgentDock G431 - R1 review")
 				(company "ECE445 / Project 17")
-				(rev "R0 - incomplete power path")
-				(date "2026-09-27")
+				(rev "R1 - incomplete power path")
+				(date "2026-09-28")
 				(source "agentslot_g431.kicad_sch")
 				(comment
 					(number "1")
@@ -713,14 +713,14 @@
 		)
 		(comp
 			(ref "J2")
-			(value "USB4085-GF-A [TBC]")
-			(footprint "AgentDock:USB_C_Receptacle_GCT_USB4085_BoardEdge")
+			(value "USB4085-GF-A")
+			(footprint "Connector_USB:USB_C_Receptacle_GCT_USB4085")
+			(datasheet "https://gct.co/connector/usb4085")
 			(fields
 				(field
-					(name "Footprint") "AgentDock:USB_C_Receptacle_GCT_USB4085_BoardEdge")
+					(name "Footprint") "Connector_USB:USB_C_Receptacle_GCT_USB4085")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://gct.co/connector/usb4085")
 				(field
 					(name "Description")
 				)
@@ -737,9 +737,6 @@
 			(property
 				(name "Sheetfile")
 				(value "agentslot_g431.kicad_sch")
-			)
-			(property
-				(name "dnp")
 			)
 			(property
 				(name "ki_keywords")
@@ -808,6 +805,204 @@
 						)
 						(pin
 							(num "B8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "EXT_MOTOR1 1x6 [MPN TBC]")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x06")
+				(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "agentslot_g431")
+			)
+			(property
+				(name "Sheetfile")
+				(value "agentslot_g431.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f5cf3bdc-4348-5aa6-84e1-0930922cd132")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "EXT_MOTOR2 1x6 [MPN TBC]")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x06")
+				(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "agentslot_g431")
+			)
+			(property
+				(name "Sheetfile")
+				(value "agentslot_g431.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f8a47812-c9fe-5c9b-842c-1cfedcdf7257")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "EXT_MOTOR3 1x6 [MPN TBC]")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x06")
+				(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "agentslot_g431")
+			)
+			(property
+				(name "Sheetfile")
+				(value "agentslot_g431.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a66d4719-497d-54df-83f4-bcd959cae3a7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
 						)
 					)
 				)
@@ -1732,6 +1927,330 @@
 			)
 		)
 		(comp
+			(ref "TP1")
+			(value "VBUS_RAW")
+			(footprint "TestPoint:TestPoint_Pad_4.0x4.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_4.0x4.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "agentslot_g431")
+			)
+			(property
+				(name "Sheetfile")
+				(value "agentslot_g431.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "db7ca71b-b507-551a-bd3a-b561f4ee4e8b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP2")
+			(value "GND")
+			(footprint "TestPoint:TestPoint_Pad_4.0x4.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_4.0x4.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "agentslot_g431")
+			)
+			(property
+				(name "Sheetfile")
+				(value "agentslot_g431.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "022836ed-7361-5d5f-9ff4-1790406be6ab")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP3")
+			(value "3V3_LOGIC")
+			(footprint "TestPoint:TestPoint_Pad_4.0x4.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_4.0x4.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "agentslot_g431")
+			)
+			(property
+				(name "Sheetfile")
+				(value "agentslot_g431.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c295b78e-77fc-5e5c-950b-e2776f4f940e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP4")
+			(value "GND")
+			(footprint "TestPoint:TestPoint_Pad_4.0x4.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_4.0x4.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "agentslot_g431")
+			)
+			(property
+				(name "Sheetfile")
+				(value "agentslot_g431.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "40ece240-ea4a-547c-8906-2f72e8f7dfdc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP5")
+			(value "5V_MOTOR")
+			(footprint "TestPoint:TestPoint_Pad_4.0x4.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_4.0x4.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "agentslot_g431")
+			)
+			(property
+				(name "Sheetfile")
+				(value "agentslot_g431.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7afb1de2-ee77-5cab-8ee3-d4a791299d56")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP6")
+			(value "NRST")
+			(footprint "TestPoint:TestPoint_Pad_4.0x4.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_4.0x4.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "agentslot_g431")
+			)
+			(property
+				(name "Sheetfile")
+				(value "agentslot_g431.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b96bf6c5-544a-52ab-a03b-52c32b324ecb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "U1")
 			(value "STM32G431RBT6")
 			(footprint "Package_QFP:LQFP-64_10x10mm_P0.5mm")
@@ -1971,202 +2490,40 @@
 				)
 			)
 		)
-		(comp
-			(ref "U2")
-			(value "ULN2003A / SOIC16")
-			(footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
-			(fields
-				(field
-					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Transistor_Array")
-				(part "ULN2003A")
-				(description "High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16")
-			)
-			(property
-				(name "Sheetname")
-				(value "agentslot_g431")
-			)
-			(property
-				(name "Sheetfile")
-				(value "agentslot_g431.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "darlington transistor array")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* SSOP*4.4x5.2mm*P0.65mm* TSSOP*4.4x5mm*P0.65mm* SOIC*W*5.3x10.2mm*P1.27mm*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "b3f206b9-f6d1-5608-8663-da69b605494d")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "7")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "9")
-						)
-						(pin
-							(num "16")
-						)
-						(pin
-							(num "15")
-						)
-						(pin
-							(num "14")
-						)
-						(pin
-							(num "13")
-						)
-						(pin
-							(num "12")
-						)
-						(pin
-							(num "11")
-						)
-						(pin
-							(num "10")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "U3")
-			(value "ULN2003A / SOIC16")
-			(footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
-			(fields
-				(field
-					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Transistor_Array")
-				(part "ULN2003A")
-				(description "High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16")
-			)
-			(property
-				(name "Sheetname")
-				(value "agentslot_g431")
-			)
-			(property
-				(name "Sheetfile")
-				(value "agentslot_g431.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "darlington transistor array")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "DIP*W7.62mm* SOIC*3.9x9.9mm*P1.27mm* SSOP*4.4x5.2mm*P0.65mm* TSSOP*4.4x5mm*P0.65mm* SOIC*W*5.3x10.2mm*P1.27mm*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "a6e4da59-e0eb-5698-845d-9287bd06e3d4")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "7")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "9")
-						)
-						(pin
-							(num "16")
-						)
-						(pin
-							(num "15")
-						)
-						(pin
-							(num "14")
-						)
-						(pin
-							(num "13")
-						)
-						(pin
-							(num "12")
-						)
-						(pin
-							(num "11")
-						)
-						(pin
-							(num "10")
-						)
-					)
-				)
-			)
-		)
 	)
 	(groups)
 	(variants)
 	(libparts
+		(libpart
+			(lib "Connector")
+			(part "TestPoint")
+			(description "test point")
+			(footprints
+				(fp "Pin*")
+				(fp "Test*")
+			)
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TestPoint")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
 		(libpart
 			(lib "Connector")
 			(part "USB_C_Receptacle_USB2.0_16P")
@@ -2321,6 +2678,60 @@
 				(pin
 					(num "5")
 					(name "Pin_5")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x06")
+			(description "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x06")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
 					(type "passive")
 				)
 			)
@@ -2800,114 +3211,6 @@
 				)
 			)
 		)
-		(libpart
-			(lib "Transistor_Array")
-			(part "ULN2003A")
-			(description "High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16")
-			(docs "http://www.ti.com/lit/ds/symlink/uln2003a.pdf")
-			(footprints
-				(fp "DIP*W7.62mm*")
-				(fp "SOIC*3.9x9.9mm*P1.27mm*")
-				(fp "SSOP*4.4x5.2mm*P0.65mm*")
-				(fp "TSSOP*4.4x5mm*P0.65mm*")
-				(fp "SOIC*W*5.3x10.2mm*P1.27mm*")
-			)
-			(fields
-				(field
-					(name "Reference") "U")
-				(field
-					(name "Value") "ULN2003A")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/uln2003a.pdf")
-				(field
-					(name "Description") "High Voltage, High Current Darlington Transistor Arrays, SOIC16/SOIC16W/DIP16/TSSOP16")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "I1")
-					(type "input")
-				)
-				(pin
-					(num "2")
-					(name "I2")
-					(type "input")
-				)
-				(pin
-					(num "3")
-					(name "I3")
-					(type "input")
-				)
-				(pin
-					(num "4")
-					(name "I4")
-					(type "input")
-				)
-				(pin
-					(num "5")
-					(name "I5")
-					(type "input")
-				)
-				(pin
-					(num "6")
-					(name "I6")
-					(type "input")
-				)
-				(pin
-					(num "7")
-					(name "I7")
-					(type "input")
-				)
-				(pin
-					(num "8")
-					(name "GND")
-					(type "power_in")
-				)
-				(pin
-					(num "9")
-					(name "COM")
-					(type "passive")
-				)
-				(pin
-					(num "10")
-					(name "O7")
-					(type "open_collector")
-				)
-				(pin
-					(num "11")
-					(name "O6")
-					(type "open_collector")
-				)
-				(pin
-					(num "12")
-					(name "O5")
-					(type "open_collector")
-				)
-				(pin
-					(num "13")
-					(name "O4")
-					(type "open_collector")
-				)
-				(pin
-					(num "14")
-					(name "O3")
-					(type "open_collector")
-				)
-				(pin
-					(num "15")
-					(name "O2")
-					(type "open_collector")
-				)
-				(pin
-					(num "16")
-					(name "O1")
-					(type "open_collector")
-				)
-			)
-		)
 	)
 	(libraries
 		(library
@@ -2926,16 +3229,12 @@
 			(logical "MCU_ST_STM32G4")
 			(uri "${KICAD10_SYMBOL_DIR}/MCU_ST_STM32G4.kicad_sym")
 		)
-		(library
-			(logical "Transistor_Array")
-			(uri "${KICAD10_SYMBOL_DIR}/Transistor_Array.kicad_sym")
-		)
 	)
 	(nets
 		(net
 			(code "1")
 			(name "/3V3_LOGIC")
-			(class "Default")
+			(class "Power_1mm,Default")
 			(node
 				(ref "C1")
 				(pin "1")
@@ -3013,6 +3312,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "TP3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U1")
 				(pin "1")
 				(pinfunction "VBAT_1")
@@ -3058,17 +3363,29 @@
 		(net
 			(code "3")
 			(name "/5V_MOTOR")
-			(class "Default")
+			(class "Power_1mm,Default")
 			(node
-				(ref "U2")
-				(pin "9")
-				(pinfunction "COM_9")
+				(ref "J3")
+				(pin "5")
+				(pinfunction "Pin_5_5")
 				(pintype "passive")
 			)
 			(node
-				(ref "U3")
-				(pin "9")
-				(pinfunction "COM_9")
+				(ref "J4")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP5")
+				(pin "1")
+				(pinfunction "1_1")
 				(pintype "passive")
 			)
 		)
@@ -3091,7 +3408,7 @@
 		(net
 			(code "5")
 			(name "/GND")
-			(class "Default")
+			(class "Power_1mm,Default")
 			(node
 				(ref "C1")
 				(pin "2")
@@ -3184,6 +3501,24 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "J3")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
 				(ref "R10")
 				(pin "2")
 				(pintype "passive")
@@ -3249,6 +3584,18 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U1")
 				(pin "15")
 				(pinfunction "VSS_15")
@@ -3277,30 +3624,6 @@
 				(pin "63")
 				(pinfunction "VSS_63")
 				(pintype "passive")
-			)
-			(node
-				(ref "U2")
-				(pin "8")
-				(pinfunction "GND_8")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U3")
-				(pin "6")
-				(pinfunction "I6_6")
-				(pintype "input")
-			)
-			(node
-				(ref "U3")
-				(pin "7")
-				(pinfunction "I7_7")
-				(pintype "input")
-			)
-			(node
-				(ref "U3")
-				(pin "8")
-				(pinfunction "GND_8")
-				(pintype "power_in")
 			)
 		)
 		(net
@@ -3352,6 +3675,12 @@
 			(name "/M1_IN1")
 			(class "Default")
 			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R3")
 				(pin "1")
 				(pintype "passive")
@@ -3362,17 +3691,17 @@
 				(pinfunction "PC0_8")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U2")
-				(pin "1")
-				(pinfunction "I1_1")
-				(pintype "input")
-			)
 		)
 		(net
 			(code "11")
 			(name "/M1_IN2")
 			(class "Default")
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
 			(node
 				(ref "R4")
 				(pin "1")
@@ -3384,17 +3713,17 @@
 				(pinfunction "PC1_9")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U2")
-				(pin "2")
-				(pinfunction "I2_2")
-				(pintype "input")
-			)
 		)
 		(net
 			(code "12")
 			(name "/M1_IN3")
 			(class "Default")
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
 			(node
 				(ref "R5")
 				(pin "1")
@@ -3406,17 +3735,17 @@
 				(pinfunction "PC2_10")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U2")
-				(pin "3")
-				(pinfunction "I3_3")
-				(pintype "input")
-			)
 		)
 		(net
 			(code "13")
 			(name "/M1_IN4")
 			(class "Default")
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
 			(node
 				(ref "R6")
 				(pin "1")
@@ -3428,61 +3757,17 @@
 				(pinfunction "PC3_11")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U2")
-				(pin "4")
-				(pinfunction "I4_4")
-				(pintype "input")
-			)
 		)
 		(net
 			(code "14")
-			(name "/M1_PH1")
-			(class "Default")
-			(node
-				(ref "U2")
-				(pin "16")
-				(pinfunction "O1_16")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "15")
-			(name "/M1_PH2")
-			(class "Default")
-			(node
-				(ref "U2")
-				(pin "15")
-				(pinfunction "O2_15")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "16")
-			(name "/M1_PH3")
-			(class "Default")
-			(node
-				(ref "U2")
-				(pin "14")
-				(pinfunction "O3_14")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "17")
-			(name "/M1_PH4")
-			(class "Default")
-			(node
-				(ref "U2")
-				(pin "13")
-				(pinfunction "O4_13")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "18")
 			(name "/M2_IN1")
 			(class "Default")
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
 			(node
 				(ref "R7")
 				(pin "1")
@@ -3494,17 +3779,17 @@
 				(pinfunction "PC4_22")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U2")
-				(pin "5")
-				(pinfunction "I5_5")
-				(pintype "input")
-			)
 		)
 		(net
-			(code "19")
+			(code "15")
 			(name "/M2_IN2")
 			(class "Default")
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
 			(node
 				(ref "R8")
 				(pin "1")
@@ -3516,17 +3801,17 @@
 				(pinfunction "PC5_23")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U2")
-				(pin "6")
-				(pinfunction "I6_6")
-				(pintype "input")
-			)
 		)
 		(net
-			(code "20")
+			(code "16")
 			(name "/M2_IN3")
 			(class "Default")
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
 			(node
 				(ref "R9")
 				(pin "1")
@@ -3538,17 +3823,17 @@
 				(pinfunction "PC6_38")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U2")
-				(pin "7")
-				(pinfunction "I7_7")
-				(pintype "input")
-			)
 		)
 		(net
-			(code "21")
+			(code "17")
 			(name "/M2_IN4")
 			(class "Default")
+			(node
+				(ref "J4")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
 			(node
 				(ref "R10")
 				(pin "1")
@@ -3560,61 +3845,17 @@
 				(pinfunction "PC7_39")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U3")
-				(pin "1")
-				(pinfunction "I1_1")
-				(pintype "input")
-			)
 		)
 		(net
-			(code "22")
-			(name "/M2_PH1")
-			(class "Default")
-			(node
-				(ref "U2")
-				(pin "12")
-				(pinfunction "O5_12")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "23")
-			(name "/M2_PH2")
-			(class "Default")
-			(node
-				(ref "U2")
-				(pin "11")
-				(pinfunction "O6_11")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "24")
-			(name "/M2_PH3")
-			(class "Default")
-			(node
-				(ref "U2")
-				(pin "10")
-				(pinfunction "O7_10")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "25")
-			(name "/M2_PH4")
-			(class "Default")
-			(node
-				(ref "U3")
-				(pin "16")
-				(pinfunction "O1_16")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "26")
+			(code "18")
 			(name "/M3_IN1")
 			(class "Default")
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
 			(node
 				(ref "R11")
 				(pin "1")
@@ -3626,17 +3867,17 @@
 				(pinfunction "PC8_40")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U3")
-				(pin "2")
-				(pinfunction "I2_2")
-				(pintype "input")
-			)
 		)
 		(net
-			(code "27")
+			(code "19")
 			(name "/M3_IN2")
 			(class "Default")
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
 			(node
 				(ref "R12")
 				(pin "1")
@@ -3648,17 +3889,17 @@
 				(pinfunction "PC9_41")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U3")
-				(pin "3")
-				(pinfunction "I3_3")
-				(pintype "input")
-			)
 		)
 		(net
-			(code "28")
+			(code "20")
 			(name "/M3_IN3")
 			(class "Default")
+			(node
+				(ref "J5")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
 			(node
 				(ref "R13")
 				(pin "1")
@@ -3670,17 +3911,17 @@
 				(pinfunction "PC10_52")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U3")
-				(pin "4")
-				(pinfunction "I4_4")
-				(pintype "input")
-			)
 		)
 		(net
-			(code "29")
+			(code "21")
 			(name "/M3_IN4")
 			(class "Default")
+			(node
+				(ref "J5")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
 			(node
 				(ref "R14")
 				(pin "1")
@@ -3692,59 +3933,9 @@
 				(pinfunction "PC11_53")
 				(pintype "bidirectional")
 			)
-			(node
-				(ref "U3")
-				(pin "5")
-				(pinfunction "I5_5")
-				(pintype "input")
-			)
 		)
 		(net
-			(code "30")
-			(name "/M3_PH1")
-			(class "Default")
-			(node
-				(ref "U3")
-				(pin "15")
-				(pinfunction "O2_15")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "31")
-			(name "/M3_PH2")
-			(class "Default")
-			(node
-				(ref "U3")
-				(pin "14")
-				(pinfunction "O3_14")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "32")
-			(name "/M3_PH3")
-			(class "Default")
-			(node
-				(ref "U3")
-				(pin "13")
-				(pinfunction "O4_13")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "33")
-			(name "/M3_PH4")
-			(class "Default")
-			(node
-				(ref "U3")
-				(pin "12")
-				(pinfunction "O5_12")
-				(pintype "open_collector")
-			)
-		)
-		(net
-			(code "34")
+			(code "22")
 			(name "/MOTOR_EN_RESERVED")
 			(class "Default")
 			(node
@@ -3755,7 +3946,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "23")
 			(name "/NFC1_CS_N")
 			(class "Default")
 			(node
@@ -3771,7 +3962,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "24")
 			(name "/NFC1_IRQ_N")
 			(class "Default")
 			(node
@@ -3782,7 +3973,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "26")
 			(name "/NFC1_RST_N")
 			(class "Default")
 			(node
@@ -3793,7 +3984,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "27")
 			(name "/NFC2_CS_N")
 			(class "Default")
 			(node
@@ -3809,7 +4000,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "28")
 			(name "/NFC2_IRQ_N")
 			(class "Default")
 			(node
@@ -3820,7 +4011,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "30")
 			(name "/NFC2_RST_N")
 			(class "Default")
 			(node
@@ -3831,7 +4022,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "31")
 			(name "/NFC3_CS_N")
 			(class "Default")
 			(node
@@ -3847,7 +4038,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "32")
 			(name "/NFC3_IRQ_N")
 			(class "Default")
 			(node
@@ -3858,7 +4049,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "34")
 			(name "/NFC3_RST_N")
 			(class "Default")
 			(node
@@ -3869,7 +4060,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "35")
 			(name "/NFC_EN_RESERVED")
 			(class "Default")
 			(node
@@ -3880,7 +4071,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "36")
 			(name "/NRST")
 			(class "Default")
 			(node
@@ -3900,6 +4091,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "TP6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U1")
 				(pin "7")
 				(pinfunction "PG10_7")
@@ -3907,7 +4104,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "37")
 			(name "/POWER_FAULT_RESERVED")
 			(class "Default")
 			(node
@@ -3918,7 +4115,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "38")
 			(name "/QUAL_LED_RESERVED")
 			(class "Default")
 			(node
@@ -3929,7 +4126,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "39")
 			(name "/SPI1_MISO")
 			(class "Default")
 			(node
@@ -3940,7 +4137,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "40")
 			(name "/SPI1_MOSI")
 			(class "Default")
 			(node
@@ -3951,7 +4148,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "41")
 			(name "/SPI1_SCK")
 			(class "Default")
 			(node
@@ -3962,7 +4159,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "42")
 			(name "/SWCLK")
 			(class "Default")
 			(node
@@ -3979,7 +4176,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "43")
 			(name "/SWDIO")
 			(class "Default")
 			(node
@@ -3996,7 +4193,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "44")
 			(name "/USB_CC1")
 			(class "Default")
 			(node
@@ -4019,7 +4216,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "45")
 			(name "/USB_CC2")
 			(class "Default")
 			(node
@@ -4042,7 +4239,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "46")
 			(name "/USB_D_N")
 			(class "Default")
 			(node
@@ -4065,7 +4262,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "47")
 			(name "/USB_D_P")
 			(class "Default")
 			(node
@@ -4088,7 +4285,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "48")
 			(name "/VALID_LED_RESERVED")
 			(class "Default")
 			(node
@@ -4099,9 +4296,9 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "49")
 			(name "/VBUS_RAW")
-			(class "Default")
+			(class "Power_1mm,Default")
 			(node
 				(ref "J2")
 				(pin "A4")
@@ -4126,9 +4323,15 @@
 				(pinfunction "VBUS_B9")
 				(pintype "passive")
 			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
 		)
 		(net
-			(code "62")
+			(code "50")
 			(name "unconnected-(J2-SBU1-PadA8)")
 			(class "Default")
 			(node
@@ -4139,7 +4342,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "51")
 			(name "unconnected-(J2-SBU2-PadB8)")
 			(class "Default")
 			(node
@@ -4150,7 +4353,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "52")
 			(name "unconnected-(U1-PA15-Pad51)")
 			(class "Default")
 			(node
@@ -4161,7 +4364,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "53")
 			(name "unconnected-(U1-PB3-Pad56)")
 			(class "Default")
 			(node
@@ -4172,7 +4375,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "54")
 			(name "unconnected-(U1-PC12-Pad54)")
 			(class "Default")
 			(node
@@ -4183,7 +4386,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "55")
 			(name "unconnected-(U1-PC13-Pad2)")
 			(class "Default")
 			(node
@@ -4194,7 +4397,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "56")
 			(name "unconnected-(U1-PC14-Pad3)")
 			(class "Default")
 			(node
@@ -4205,7 +4408,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "57")
 			(name "unconnected-(U1-PC15-Pad4)")
 			(class "Default")
 			(node
@@ -4216,7 +4419,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "58")
 			(name "unconnected-(U1-PD2-Pad55)")
 			(class "Default")
 			(node
@@ -4227,7 +4430,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "59")
 			(name "unconnected-(U1-PF0-Pad5)")
 			(class "Default")
 			(node
@@ -4238,7 +4441,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "60")
 			(name "unconnected-(U1-PF1-Pad6)")
 			(class "Default")
 			(node
@@ -4246,28 +4449,6 @@
 				(pin "6")
 				(pinfunction "PF1_6")
 				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "73")
-			(name "unconnected-(U3-O6-Pad11)")
-			(class "Default")
-			(node
-				(ref "U3")
-				(pin "11")
-				(pinfunction "O6_11")
-				(pintype "open_collector+no_connect")
-			)
-		)
-		(net
-			(code "74")
-			(name "unconnected-(U3-O7-Pad10)")
-			(class "Default")
-			(node
-				(ref "U3")
-				(pin "10")
-				(pinfunction "O7_10")
-				(pintype "open_collector+no_connect")
 			)
 		)
 	)

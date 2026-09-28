@@ -15,3 +15,6 @@
 | [原始参考](references.md) | 用户文档与修正说明 |
 
 英文是规范源；[对应表](../translations.json)将团队页面与中文配对，同次修改一起更新。第三方资料保留原语言与归属。
+
+- [电机实物核对与六针线束](motor-interface.md)
+- [实际线宽、USB 选型与测试点](routing-widths.md)

@@ -8,7 +8,7 @@ Use [design progress](../STATUS.md) for module completion and [pin assignment](i
 
 | Stage | Current state | Required evidence before completion |
 |---|---|---|
-| Incoming parts | Motor bundle purchase reported; delivery not verified. MCU/NFC/Hall procurement incomplete. | Exact MPN, quantity received, package, markings, polarity and source; update both BOMs. |
+| Incoming parts | Motor bundle purchased; at least one motor/driver pair verified by photos, total inventory pending. MCU/NFC/Hall procurement incomplete. | Exact MPN, quantity received, package, markings, polarity and source; update both BOMs. |
 | Mechanical fit | 50 × 100 mm PCB and four proposed M3 holes; package STEP available. | Actual motor, reader and connector dimensions, enclosure clearances, fastener access and cable bend space. |
 | Power-path review | Pending regulator, switches, ESD/TVS and bulk capacitor selection. | Complete schematic, source-current qualification, default-off motor branch, startup/inrush and thermal budget. |
 | Unpowered inspection | Not run. | Independent pin-by-pin review, orientation checks, solder inspection and resistance/short checks between rails. |
@@ -22,3 +22,5 @@ Use [design progress](../STATUS.md) for module completion and [pin assignment](i
 For each actual test, record date, operator, hardware revision/Git commit, firmware commit, exact setup/instruments, expected result, measured result, pass/fail, evidence path and follow-up. Keep measured results separate from planned limits; no test row above is an acceptance record.
 
 Repository workflow: change the relevant design and both language documents together, rerun affected checks, update `validation/verification.json`, review `git diff`, and commit one coherent change. Purchase, download, schematic completion, routing completion and physical validation are separate statuses. Do not commit tool caches, editor locks, temporary routing candidates or credentials.
+
+Use the [six test points](routing-widths.md) for unpowered continuity and later controlled bring-up. Confirm external driver supply polarity/jumper before connecting the split harness. The selected USB connector and added pads do not complete the power path.

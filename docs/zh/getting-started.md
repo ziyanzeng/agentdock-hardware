@@ -14,9 +14,9 @@ python3 -m unittest discover -s tools/tests
 
 ## 打开设计
 
-安装 **KiCad 10.0.6** 及符号、封装、3D 标准库。用项目管理器打开 `pcb/agentslot_g431.kicad_pro`，再进入原理图与 PCB。保留原 basename 以维持关联。`pcb/fp-lib-table` 和 `${KIPRJMOD}` 定位本地 AgentDock USB 封装，标准模型使用 `${KICAD10_3DMODEL_DIR}`。
+安装 **KiCad 10.0.6** 及符号、封装、3D 标准库。用项目管理器打开 `pcb/agentslot_g431.kicad_pro`，再进入原理图与 PCB。保留原 basename 以维持关联。J2 直接引用标准 `Connector_USB` 库中的 CAD-assignment USB4085 封装，无需定制 USB 库；标准模型使用 `${KICAD10_3DMODEL_DIR}`。
 
-检查点：一张 A2 原理图、50 × 100 mm 四层板、37 个封装（含四个暂定孔）。标准 3D 模型缺失表示库安装不全；整机外壳本就尚未在此完成。
+检查点：一张 A2 原理图、50 × 100 mm 四层板、44 个封装（含四个暂定孔）。标准 3D 模型缺失表示库安装不全；整机外壳本就尚未在此完成。
 
 编辑前阅读[接口约定](interfaces.md)并在 Issue 协调文件。外部修改前保存并关闭旧编辑器，从新路径重新打开；不要用仍打开的旧根目录工程覆盖迁移后的项目。
 

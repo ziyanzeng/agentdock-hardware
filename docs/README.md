@@ -15,3 +15,6 @@
 | [Original references](references/README.md) | Supplied documents and reconciliation |
 
 English is canonical. [translations.json](translations.json) pairs team pages with their Chinese versions; update both within one change. Third-party references retain their original language and ownership.
+
+- [Motor photo inspection and six-pin harness](motor-interface.md)
+- [Actual track widths, USB selection and test points](routing-widths.md)

@@ -16,7 +16,7 @@ The mainboard is an editable engineering prototype. The NFC readers and motors a
 <!-- status:start -->
 **R1 review · Not fabrication ready · Physical hardware validation not performed.**
 
-Evidence: `current`. ERC **2 errors / 13 warnings**; DRC **0**, unconnected **0**, schematic parity **0**.
+Evidence: `current`. ERC **2 errors / 13 warnings**; active DRC **0** (individual exclusions **2**), unconnected **0**, schematic parity **0**.
 
 [Verification record](validation/verification.json) · [Current status](STATUS.md)
 
@@ -43,7 +43,7 @@ flowchart LR
     Host[Host application] <-->|USB CDC: intended interface| MCU[STM32G431RBT6]
     USB[USB-C 5 V input] --> Power[Power and protection: incomplete]
     Power -.-> MCU
-    MCU -->|12 phase GPIOs| Drivers[Two ULN2003A functions]
+    MCU -->|12 phase GPIOs| Drivers[Three external ULN2003AN modules]
     Drivers --> Motors[Three external steppers]
     Hall[Hall homing: part pending] -.-> MCU
     MCU <-->|SPI and per-reader control| NFC[Three external MFRC522 readers]
@@ -54,7 +54,7 @@ The diagram shows the intended architecture. Dashed connections identify unfinis
 
 <p align="center"><a href="validation/PCB_LAYOUT_R1.pdf"><img src="validation/pcb-preview.svg" alt="Actual R1 PCB copper and silkscreen plot, 50 by 100 millimetres" width="330"></a></p>
 
-*Actual PCB plot from the tracked KiCad file. The USB candidate is DNP and overhangs the substrate; the drawing is not a fabrication release.* [Schematic PDF](validation/agentslot_g431_schematic.pdf) · [PCB PDF](validation/PCB_LAYOUT_R1.pdf) · [Board placement STEP](mechanical/agentslot_g431_R1_placement.step)
+*Actual PCB plot from the tracked KiCad file. Selected USB4085-GF-A overhangs the substrate; J3–J5 connect external motor modules; the drawing is not a fabrication release.* [Schematic PDF](validation/agentslot_g431_schematic.pdf) · [PCB PDF](validation/PCB_LAYOUT_R1.pdf) · [Board placement STEP](mechanical/agentslot_g431_R1_placement.step)
 
 ## Quick start
 

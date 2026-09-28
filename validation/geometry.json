@@ -10,20 +10,27 @@
     150.0
   ],
   "copper_layers": 4,
-  "footprints": 37,
-  "track_segments": 343,
-  "vias": 73,
-  "checked_pads": 177,
+  "footprints": 44,
+  "track_segments": 301,
+  "vias": 81,
+  "checked_pads": 169,
   "pin_mismatches": [],
   "pads_outside": [],
   "excluded_logical_connectors": [
-    "J3",
-    "J4",
-    "J5",
     "J6",
     "J7",
     "J8"
   ],
+  "routing_widths": {
+    "passed": true,
+    "track_width_counts": {
+      "0.25": 236,
+      "0.5": 36,
+      "1.0": 29
+    },
+    "documented_escapes": 16,
+    "violations": []
+  },
   "within_target": true,
   "passed": true
 }

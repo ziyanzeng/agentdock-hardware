@@ -14,9 +14,9 @@ python3 -m unittest discover -s tools/tests
 
 ## Open and edit the design
 
-Install KiCad **10.0.6** with its symbol, footprint and 3D libraries. Open `pcb/agentslot_g431.kicad_pro` through the KiCad project manager, then open its schematic and PCB. The `agentslot_g431` basename is retained to preserve project associations. The local `AgentDock` USB footprint is resolved through `pcb/fp-lib-table` and `${KIPRJMOD}`. Standard package models use `${KICAD10_3DMODEL_DIR}`.
+Install KiCad **10.0.6** with its symbol, footprint and 3D libraries. Open `pcb/agentslot_g431.kicad_pro` through the KiCad project manager, then open its schematic and PCB. The `agentslot_g431` basename is retained to preserve project associations. J2 resolves directly through the standard `Connector_USB` library using the CAD-assignment USB4085 footprint; no custom USB footprint library is needed. Standard package models use `${KICAD10_3DMODEL_DIR}`.
 
-Checkpoint: one A2 schematic, a 50 × 100 mm four-layer board, 37 footprints including four proposed holes. Missing standard 3D models indicate an incomplete library installation, not a missing custom enclosure model. The whole-device enclosure has not been designed here.
+Checkpoint: one A2 schematic, a 50 × 100 mm four-layer board, 44 footprints including four proposed holes. Missing standard 3D models indicate an incomplete library installation, not a missing custom enclosure model. The whole-device enclosure has not been designed here.
 
 Before editing, read the [interface contract](interfaces.md) and coordinate the affected file in an Issue. Save/close stale editors before an external change and reopen from the new path. Do not save an old root-path project window over the migrated project.
 

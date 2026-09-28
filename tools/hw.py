@@ -78,7 +78,8 @@ def csv_text(language):
 def design_inputs():
     paths=sorted(p for p in (ROOT/'pcb').rglob('*') if p.is_file() and
                  (p.suffix in ('.kicad_pcb','.kicad_sch','.kicad_pro','.kicad_mod') or p.name=='fp-lib-table'))
-    paths += [ROOT/'validation/pin_net_intent.json',ROOT/'tools/kicad_geometry.py',ROOT/'tools/hw.py']
+    paths += [ROOT/'validation/pin_net_intent.json', ROOT/'pcb/routing-policy.json',
+              ROOT/'tools/kicad_geometry.py', ROOT/'tools/routing_widths.py', ROOT/'tools/hw.py']
     return {str(p.relative_to(ROOT)):sha(p) for p in paths}
 
 def evidence_status():
@@ -101,11 +102,11 @@ def summary_markdown(language, prefix=''):
     e=evidence_status();c=e.get('counts',{})
     if language=='zh':
         return (f"**R1 审阅版 · 尚未达到制造条件 · 未进行实物验证。**\n\n证据状态：`{e['freshness']}`。"
-                f"ERC **{c.get('erc_errors','?')} 错误 / {c.get('erc_warnings','?')} 警告**；DRC **{c.get('drc_violations','?')}**，"
+                f"ERC **{c.get('erc_errors','?')} 错误 / {c.get('erc_warnings','?')} 警告**；DRC 活动问题 **{c.get('drc_violations','?')}**（逐项忽略 **{c.get('drc_exclusions',0)}**），"
                 f"未连线 **{c.get('unconnected','?')}**，一致性问题 **{c.get('schematic_parity','?')}**。\n\n"
                 f"[检查记录]({prefix}validation/verification.json) · [当前状态]({prefix}STATUS.md)\n")
     return (f"**R1 review · Not fabrication ready · Physical hardware validation not performed.**\n\nEvidence: `{e['freshness']}`. "
-            f"ERC **{c.get('erc_errors','?')} errors / {c.get('erc_warnings','?')} warnings**; DRC **{c.get('drc_violations','?')}**, "
+            f"ERC **{c.get('erc_errors','?')} errors / {c.get('erc_warnings','?')} warnings**; active DRC **{c.get('drc_violations','?')}** (individual exclusions **{c.get('drc_exclusions',0)}**), "
             f"unconnected **{c.get('unconnected','?')}**, schematic parity **{c.get('schematic_parity','?')}**.\n\n"
             f"[Verification record]({prefix}validation/verification.json) · [Current status]({prefix}STATUS.md)\n")
 
@@ -126,8 +127,8 @@ def generated_status(language):
         if b['issue_url']:title=f"[{title}]({b['issue_url']})"
         lines.append(f"- [ ] **{b['priority']} — {title}**: {b['description_zh' if zh else 'description']}")
     lines += ['','## 证据适用范围' if zh else '## Evidence scope','',
-              '布线检查覆盖已导入的 PCB 子集。J3–J8 逻辑连接器与缺失的电源、保护和缓冲器等模块不能由零未连线证明完成。' if zh else
-              'Routing checks cover the imported PCB subset. Logical J3–J8 connectors and omitted power, protection and buffer circuits are not proven complete by zero unconnected items.','',
+              '布线检查覆盖已导入的 PCB 子集。J3–J5 为候选 1×6 电机排针；J6–J8 仍未进板。零未连接不能证明缺失的电源、保护和缓冲模块已完成。' if zh else
+              'Routing checks cover the imported subset. J3–J5 are candidate 1×6 motor headers; J6–J8 remain excluded. Zero unconnected items does not establish completion of omitted power, protection or buffer circuits.','',
               '`check` 验证仓库一致性；`verify` 执行硬件检查。当前 ERC 问题使 `verify` 返回 1。' if zh else
               '`check` verifies repository integrity; `verify` runs hardware checks. Current ERC findings make `verify` return 1.','',
               '[装配验证](assembly-validation.md) · [验证范围和忽略项](validation.md)' if zh else
@@ -246,6 +247,15 @@ def discover_tools():
     if not cli:raise RuntimeError('KiCad CLI missing. Install KiCad 10.0.6 or set KICAD_CLI.')
     return cli,python
 
+def drc_counts(report):
+    # Keep approved exclusions visible without reporting them as unresolved findings.
+    result={}
+    for source,target in [('violations','drc_violations'),('unconnected_items','unconnected'),('schematic_parity','schematic_parity')]:
+        result[target]=sum(not v.get('excluded',False) for v in report[source])
+    result['drc_exclusions']=sum(v.get('excluded',False) for key in ('violations','unconnected_items','schematic_parity') for v in report[key])
+    return result
+
+
 def verify(record=False):
     cli,python=discover_tools();p=read_json('project.json')
     version=subprocess.run([cli,'version'],capture_output=True,text=True,check=True).stdout.strip()
@@ -269,8 +279,9 @@ def verify(record=False):
         erc=json.loads((out/'erc.json').read_text());drc=json.loads((out/'drc.json').read_text());geo=json.loads((out/'geometry.json').read_text())
         findings=[v for sheet in erc['sheets'] for v in sheet['violations']]
         counts=dict(erc_errors=sum(v['severity']=='error' for v in findings),erc_warnings=sum(v['severity']=='warning' for v in findings),
-                    drc_violations=len(drc['violations']),unconnected=len(drc['unconnected_items']),schematic_parity=len(drc['schematic_parity']))
-        passed=not any(counts.values()) and geo['passed'] and all(l['exit_code']==0 for l in logs)
+                    **drc_counts(drc))
+        passed=not any(v for key,v in counts.items() if key!='drc_exclusions') and geo['passed'] and all(
+            l['exit_code']==0 or (l['name']=='drc' and l['exit_code']==5 and counts['drc_exclusions']>0) for l in logs)
         result=dict(schema_version=1,revision=p['revision'],checked_at=datetime.now(timezone.utc).isoformat(),kicad_version=version,
                     source_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),input_sha256=before,
                     constraints={'board_target_mm':p['board_target_mm'],'copper_layers':p['copper_layers']},commands=logs,counts=counts,

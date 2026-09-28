@@ -184,5 +184,17 @@
     "sha256": "1f4f79d22728c13a5d0dbe9a2a957df51429ab8d1c122e7e9f3f98773d27ec01",
     "id": "DS016",
     "kind": "datasheet"
+  },
+  {
+    "id": "DS017",
+    "kind": "datasheet",
+    "path": "components/datasheets/USB4085/USB4085_PCN_20230426.pdf",
+    "url": "https://gct.co/files/pcns/gct%20usb4085%20b%20pcn%2020230426.pdf",
+    "publisher": "GCT",
+    "applicability": "USB4085-XX-A revision B; PCB footprint unchanged. Older stock rated 3 A collectively on VBUS, newer revision 5 A; host-current permission remains independent.",
+    "retrieved_utc": "2026-09-28T21:27:21.197531+00:00",
+    "status": "downloaded",
+    "bytes": 155333,
+    "sha256": "731aa56ff1748a70c402edda9a3682612c34a31fb6e7783a111f32210b63cd9a"
   }
 ]

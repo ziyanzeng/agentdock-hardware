@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 import pcbnew as k
+from routing_widths import audit
 
 parser = argparse.ArgumentParser()
 parser.add_argument('root', type=Path)
@@ -17,7 +18,7 @@ bounds = [min(p[0] for p in points), min(p[1] for p in points), max(p[0] for p i
 size = [round(bounds[2]-bounds[0], 6), round(bounds[3]-bounds[1], 6)]
 mismatches, outside, checked = [], [], 0
 intent = json.loads((args.root/config['paths']['pin_intent']).read_text())
-expected_absent = {'J3', 'J4', 'J5', 'J6', 'J7', 'J8'}
+expected_absent = {'J6', 'J7', 'J8'}
 for item in intent:
     ref = item['ref']
     if ref not in footprints:
@@ -38,11 +39,19 @@ for footprint in footprints.values():
             outside.append([footprint.GetReference(), pad.GetNumber()])
 tracks = list(board.GetTracks())
 vias = sum(isinstance(t, k.PCB_VIA) for t in tracks)
+def xy(point):
+    return [round(k.ToMM(point.x), 6), round(k.ToMM(point.y), 6)]
+widths = audit([dict(uuid=t.m_Uuid.AsString(), net=t.GetNetname(),
+                    width_mm=round(k.ToMM(t.GetWidth()), 6),
+                    start_mm=xy(t.GetStart()), end_mm=xy(t.GetEnd()),
+                    length_mm=k.ToMM(t.GetLength())) for t in tracks if not isinstance(t, k.PCB_VIA)],
+               json.loads((args.root/'pcb/routing-policy.json').read_text()))
 result = dict(board_outline_mm=size, board_bounds_mm=bounds, copper_layers=board.GetCopperLayerCount(),
               footprints=len(footprints), track_segments=len(tracks)-vias, vias=vias, checked_pads=checked,
               pin_mismatches=mismatches, pads_outside=outside, excluded_logical_connectors=sorted(expected_absent),
+              routing_widths=widths,
               within_target=all(a <= b for a,b in zip(size,config['board_target_mm'])))
-result['passed'] = not mismatches and not outside and result['within_target'] and result['copper_layers']==config['copper_layers']
+result['passed'] = not mismatches and not outside and result['within_target'] and result['copper_layers']==config['copper_layers'] and widths['passed']
 args.output.write_text(json.dumps(result, indent=2)+'\n')
 print(json.dumps(result))
 raise SystemExit(0 if result['passed'] else 1)

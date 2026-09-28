@@ -5,3 +5,5 @@
 The STEP represents the provisional PCB and package placement. It is not a completed enclosure or whole-device assembly. Board substrate is 50 × 100 mm; USB body overhang is approximately 2.51 mm. Four proposed M3/3.2 mm NPTH locations are not mechanically accepted.
 
 Before assembly CAD is accepted, measure the actual motors, readers, connectors and cable envelopes. Verify fastener access, shaft/display clearance, Hall magnet polarity/air gap and reader spacing. Preserve editable CAD sources here when they exist; export STEP for cross-tool review and identify the source revision. Record measured versus assumed dimensions and link evidence to the mechanical Issue.
+
+The 2026-09-28 STEP refresh includes three six-pin motor-module headers and six test pads; onboard ULN drivers are removed. USB4085-GF-A is selected. External driver boards and their split harnesses still require measured assembly envelopes.

@@ -30,3 +30,7 @@ verify 核对 KiCad 版本，执行 ERC、含原理图一致性的 DRC，再由�
 执行 `python3 -m unittest discover -s tools/tests` 与 `python3 tools/hw.py check`。CI 在 PR、main 推送和手动触发时运行，核对数据、链接、翻译对应、生成漂移和证据，不安装 KiCad 或执行电气检查；原生检查在本地完成。CI 不推送内容、不使用个人 token。
 
 acquire_references.py 是显式下载工具，按现有清单重试并保留成功文件与来源。只有需要刷新资料时运行，普通检查不会下载。历史一次性脚本保存在本地忽略区域，不是团队受支持流程。
+
+原生几何验证还按 `pcb/routing-policy.json` 检查实际线宽，以及 16 段短焊盘引出的准确几何，避免间距 DRC 通过就误接收窄电源布线。
+
+DRC 摘要区分活动问题和逐项忽略；完整原生报告保留被忽略的项目与注释。KiCad `--severity-all` 可能因已批准的忽略项仍返回 5，记录保留真实退出码，不伪报为 0。

@@ -43,8 +43,8 @@
       "name_zh": "电机控制 / Hall",
       "status": "partial",
       "status_zh": "部分完成",
-      "summary": "Two driver functions and 12 phase GPIOs routed; Hall and final high-current paths pending.",
-      "summary_zh": "两组驱动与 12 路相位 GPIO 已布；Hall 与最终大电流路径待完成。",
+      "summary": "Three external ULN2003AN modules via J3–J5 six-pin mainboard headers; 12 GPIO controls and 1 mm supply bus routed. Header MPN/rating, polarity, Hall and bench tests pending.",
+      "summary_zh": "三块外置 ULN2003AN 模块经 J3–J5 六针主板排针连接；12 路 GPIO 与 1 mm 供电干线已布。排针完整料号/额定值、极性、Hall 和台架测试待完成。",
       "blockers": [
         "motor-hall",
         "connectors"
@@ -56,8 +56,8 @@
       "name_zh": "SWD / 启动 / 复位",
       "status": "drawn",
       "status_zh": "已绘制",
-      "summary": "Custom five-pin J1 and reset/boot network drawn; adapter and button selection pending.",
-      "summary_zh": "自定义五针 J1 与复位启动网络已画；转接线与按键选型待完成。",
+      "summary": "Custom five-pin J1 and reset/boot network drawn; adapter and button selection pending. Six 4 × 4 mm square surface test pads added for rails, ground and NRST.",
+      "summary_zh": "自定义五针 J1 与复位启动网络已画；转接线与按键选型待完成。 新增六个 4 × 4 mm 方形电源、地和 NRST 裸铜测试点。",
       "blockers": [
         "connectors"
       ]
@@ -68,8 +68,8 @@
       "name_zh": "USB-C",
       "status": "partial",
       "status_zh": "部分完成",
-      "summary": "Data/CC/DBCC mapped; J2 candidate/DNP; protection, startup and impedance review pending.",
-      "summary_zh": "数据/CC/DBCC 已分配；J2 候选且 DNP；保护、启动与阻抗审阅待完成。",
+      "summary": "USB4085-GF-A selected from the assignment/school source; DNP removed. Data/CC/DBCC mapped; protection, source-current qualification and impedance review pending. Standard CAD-assignment footprint restored; two silk-only edge warnings individually excluded by user instruction.",
+      "summary_zh": "已选定旧作业/学校渠道 USB4085-GF-A，移除 DNP；数据/CC/DBCC 已分配，保护、供电能力判断与阻抗审阅待完成。 已恢复作业标准封装，按用户要求逐项忽略两条纯丝印板边警告。",
       "blockers": [
         "usb",
         "power"
@@ -122,8 +122,8 @@
       "area": "parts",
       "type": "decision",
       "priority": "P0",
-      "description": "Confirm USB suffix, loose SOIC driver, regulator, switches, Hall sensor, buffer, protection, passives and connectors. Record actual school stock and deliveries separately from proposed selections.",
-      "description_zh": "核对 USB 后缀、独立 SOIC 驱动、电源、Hall、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。",
+      "description": "Record USB pickup; confirm motor header rating and module inventory, regulator, switches, Hall sensor, buffer, protection, passives and connectors. Record actual school stock and deliveries separately from proposed selections.",
+      "description_zh": "记录 USB 领取；核对电机排针额定值与模块库存、电源、Hall、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。",
       "acceptance": [
         "Exact MPN, package, quantity and source recorded by BOM ID.",
         "Purchase, school pickup and delivery evidence recorded; unknown prices remain blank.",
@@ -160,8 +160,8 @@
       "area": "motor",
       "type": "validation",
       "priority": "P0",
-      "description": "Measure winding order/current, ULN drop/temperature, Hall supply/polarity and repeatable home detection. US5881 is not a direct 3.3 V choice.",
-      "description_zh": "测量绕组顺序与电流、ULN 压降和温度、Hall 供电极性与回零重复性；US5881 不能直接作为 3.3 V 方案。",
+      "description": "Verify the purchased external ULN2003AN module supply polarity/jumper, 3.3 V input drive, winding order/current and driver temperature; then Hall supply/polarity and repeatable home detection. US5881 is not a direct 3.3 V choice.",
+      "description_zh": "核对已购外置 ULN2003AN 模块电源极性/跳帽、3.3V 输入驱动、绕组顺序/电流及驱动温度，再验证 Hall 供电极性与回零重复性；US5881 不能直接作为 3.3V 方案。",
       "acceptance": [
         "Exact parts, setup, limits and measured evidence recorded.",
         "Homing and fault/stall behavior exercised.",
@@ -217,8 +217,8 @@
       "area": "interfaces",
       "type": "decision",
       "priority": "P1",
-      "description": "Replace logical J3–J8 harnesses with selected keyed connectors; settle Hall harness and custom J1 debug adapter. Logical order is not a module mating order.",
-      "description_zh": "将 J3–J8 逻辑线束换成选定的带键连接器；确定 Hall 线束与自定义 J1 调试转接。逻辑顺序不等于模块配对线序。",
+      "description": "Confirm exact J3–J5 six-pin header and split harness ratings/orientation; replace logical J6–J8 NFC harnesses with selected connectors. Verify module supply polarity, Hall harness and custom J1 adapter.",
+      "description_zh": "确认 J3–J5 六针排针及分接线束的完整料号、额定值与方向；为 J6–J8 NFC 接口选择实物。核对模块电源极性、Hall 线束与自定义 J1 转接。",
       "acceptance": [
         "Mating connector IDs, orientation and pin-by-pin wiring reviewed.",
         "Physical footprints included in the PCB and BOM.",

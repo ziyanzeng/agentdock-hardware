@@ -10,9 +10,10 @@
 | Separate CC1/CC2 and DBCC connections | UCPD sink/dead-battery scheme requires explicit review | Drawn; startup/current qualification unvalidated |
 | HSI48/CRS clock plan | Avoid adding an unselected crystal from the prior assignment | Planned firmware configuration; hardware/USB validation pending |
 | Custom five-pin SWD | J1 is VTref, SWDIO, SWCLK, GND, NRST | Drawn; not a standard Cortex 10-pin header |
-| USB4085 candidate/DNP | Reuse prior assignment footprint as a candidate only | Ordering suffix and actual stock pending |
+| USB4085-GF-A selected (2026-09-28) | Assignment footprint and GCT USB 2.0 pinout/PCN checked; school source confirmed by user | DNP removed; pickup count, protection and host-current qualification remain open |
 | Keep raw reader MISO nets separate | Isolation part and exact reader behavior not yet settled | Buffer unselected; reader test pending |
 | Reject direct 3.3 V US5881 assumption | Minimum supply is 3.5 V | Hall selection remains open |
 | Four layers, 50 × 100 mm target | User-defined initial board envelope | R1 laid out; final density/stackup/mechanics pending |
+| External motor modules / 1×6 headers (2026-09-28) | User photos show ULN2003AN driver boards and 5 V motors; user selected six-pin mainboard interfaces | U2/U3 removed; J3–J5 pins 1–4=IN1–IN4, 5=5V_MOTOR, 6=GND; exact header rating and module power polarity pending |
 
 Future decisions belong in a linked Issue with options, evidence, selected outcome and affected BOM/net/interface records. Summarize accepted outcomes here with a date; preserve superseded reasoning as history rather than leaving two conflicting active specifications.

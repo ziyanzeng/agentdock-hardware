@@ -16,7 +16,7 @@ AgentDock 将实体槽位、NFC 标签与主机应用连接。预期设备识别
 <!-- status:start -->
 **R1 审阅版 · 尚未达到制造条件 · 未进行实物验证。**
 
-证据状态：`current`。ERC **2 错误 / 13 警告**；DRC **0**，未连线 **0**，一致性问题 **0**。
+证据状态：`current`。ERC **2 错误 / 13 警告**；DRC 活动问题 **0**（逐项忽略 **2**），未连线 **0**，一致性问题 **0**。
 
 [检查记录](../../validation/verification.json) · [当前状态](../../STATUS.md)
 
@@ -43,7 +43,7 @@ flowchart LR
     Host[主机应用] <-->|USB CDC 预期接口| MCU[STM32G431RBT6]
     USB[USB-C 5 V 输入] --> Power[电源与保护：未完成]
     Power -.-> MCU
-    MCU -->|12 路相位 GPIO| Drivers[两组 ULN2003A 驱动]
+    MCU -->|12 路相位 GPIO| Drivers[三块外置 ULN2003AN 模组]
     Drivers --> Motors[三个外部步进电机]
     Hall[Hall 回零：料号待定] -.-> MCU
     MCU <-->|SPI 与独立控制| NFC[三个外部 MFRC522 读卡器]
@@ -54,7 +54,7 @@ flowchart LR
 
 <p align="center"><a href="../../validation/PCB_LAYOUT_R1.pdf"><img src="../../validation/pcb-preview.svg" alt="实际 R1 PCB 铜层与丝印图，50 × 100 mm" width="330"></a></p>
 
-*由当前 KiCad 文件导出的实际 PCB 图。USB 候选件为 DNP，外伸超过板边；本图不是制造发布。* [原理图 PDF](../../validation/agentslot_g431_schematic.pdf) · [PCB PDF](../../validation/PCB_LAYOUT_R1.pdf) · [板级 STEP](../../mechanical/agentslot_g431_R1_placement.step)
+*由当前 KiCad 文件导出的实际 PCB 图。已选定 USB4085-GF-A，外伸超过板边；J3–J5 接外置电机模块；本图不是制造发布。* [原理图 PDF](../../validation/agentslot_g431_schematic.pdf) · [PCB PDF](../../validation/PCB_LAYOUT_R1.pdf) · [板级 STEP](../../mechanical/agentslot_g431_R1_placement.step)
 
 ## 快速开始
 

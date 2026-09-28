@@ -29,36 +29,36 @@
   {
     "id": "C02",
     "group": "Motor",
-    "part": "ELEGOO 28BYJ-48 + ULN2003 boards, pack of 5",
+    "part": "ELEGOO 28BYJ-48 5 V + external ULN2003 driver boards, pack of 5",
     "quantity": 3,
     "selection": "Confirmed",
-    "purchase": "Purchased; delivery not verified",
+    "purchase": "Purchased; one motor/module set visually verified; total stock count pending",
     "pack_price_usd": 15,
     "units_per_pack": 5,
     "source": "https://www.amazon.com/dp/B01CP18J4A",
-    "notes": "User reports $15 for five sets. Use three, retain two spares. TS-24BYJ48A-25 drawings are not interchangeable.",
+    "notes": "User photos confirm 28BYJ-48 5V DC and a DIP ULN2003AN module with IN1–IN4. Three external module/motor pairs required. Module cost included in this $15 / five-set kit; inventory count and power-terminal polarity still need physical verification.",
     "datasheet": "ELEGOO",
     "cad": "",
-    "checked": "2026-09-27",
+    "checked": "2026-09-28",
     "reference_ids": [],
     "cad_ids": [],
     "selection_status": "confirmed",
-    "procurement_status": "purchased_delivery_unverified"
+    "procurement_status": "received_sample_verified"
   },
   {
     "id": "C03",
     "group": "Motor driver",
-    "part": "ULN2003A, separate SOIC-16 mainboard IC",
-    "quantity": 2,
-    "selection": "Family confirmed; exact MPN pending",
-    "purchase": "Not purchased as loose SMD ICs",
+    "part": "Superseded loose ULN2003A SOIC-16 alternative — not fitted",
+    "quantity": 0,
+    "selection": "Superseded by external kit modules",
+    "purchase": "Not required for current mainboard",
     "pack_price_usd": null,
     "units_per_pack": 1,
     "source": "https://www.ti.com/product/ULN2003A",
-    "notes": "Two ICs provide 14 channels, 12 used. Included kit driver boards do not establish loose SOIC-16 inventory. TI datasheet is a design reference.",
+    "notes": "Mainboard U2/U3 removed after inspecting the purchased ULN2003AN driver module. Use three kit modules from C02, one per motor. Retain this zero-quantity row and SOIC references as historical evidence only.",
     "datasheet": "ULN2003A",
     "cad": "SOIC-16",
-    "checked": "2026-09-27",
+    "checked": "2026-09-28",
     "reference_ids": [
       "DS006"
     ],
@@ -66,8 +66,8 @@
       "CAD003",
       "CAD004"
     ],
-    "selection_status": "partial",
-    "procurement_status": "not_purchased"
+    "selection_status": "superseded",
+    "procurement_status": "not_required"
   },
   {
     "id": "C04",
@@ -136,28 +136,29 @@
   {
     "id": "C07",
     "group": "USB",
-    "part": "GCT USB4085-GF-A candidate",
+    "part": "GCT USB4085-GF-A",
     "quantity": 1,
-    "selection": "Pending; candidate reused from assignment",
-    "purchase": "School stock/pickup unverified",
+    "selection": "Confirmed for USB 2.0 / 5 V input; DNP removed",
+    "purchase": "School lab/supply-store source confirmed by user; pickup/count pending",
     "pack_price_usd": null,
     "units_per_pack": 1,
     "source": "https://gct.co/connector/usb4085",
-    "notes": "R1 uses AgentDock:USB_C_Receptacle_GCT_USB4085_BoardEdge, derived from the prior assignment footprint with only off-board silk removed. Confirm the exact ordering suffix and physical connector.",
+    "notes": "Prior CAD assignment uses the GCT USB4085 footprint. GCT confirms USB 2.0 through-hole Type-C and unchanged footprint across the 2023 revision. Use the unmodified standard CAD-assignment footprint; custom USB library removed. Two board-edge silk warnings are individually excluded at the user's explicit request. Source-current qualification and protection remain incomplete; connector rating does not authorize host current draw.",
     "datasheet": "USB4085",
     "cad": "USB4085",
-    "checked": "2026-09-27",
+    "checked": "2026-09-28",
     "reference_ids": [
       "DS001",
       "DS003",
-      "DS016"
+      "DS016",
+      "DS017"
     ],
     "cad_ids": [
       "CAD005",
       "CAD006"
     ],
-    "selection_status": "pending",
-    "procurement_status": "unverified"
+    "selection_status": "confirmed",
+    "procurement_status": "school_stock"
   },
   {
     "id": "C08",
@@ -396,20 +397,20 @@
   {
     "id": "C20",
     "group": "Connector",
-    "part": "Polarized 5-pin motor connectors",
+    "part": "Mainboard motor-module headers J3/J4/J5, 1x6, 2.54 mm",
     "quantity": 3,
-    "selection": "Series, keying and wiring pending",
-    "purchase": "Kit harnesses; mainboard sockets unconfirmed",
+    "selection": "Interface and candidate footprint approved; exact MPN/current rating pending",
+    "purchase": "Mainboard headers and split-end harnesses not verified",
     "pack_price_usd": null,
     "units_per_pack": 1,
     "source": "",
-    "notes": "JST-X5H is ambiguous; XH and PH pitch differ. Measure common and winding continuity; do not assume wire colors.",
+    "notes": "User chose one six-pin header per module. Pins 1–4=IN1–IN4, 5=5V_MOTOR, 6=GND. Harness splits to module four-pin control and two-pin supply. Existing motor five-pin plug stays on the external driver; it is not the mainboard connector. Verify header rating, mating direction and power polarity.",
     "datasheet": "",
     "cad": "",
-    "checked": "2026-09-27",
+    "checked": "2026-09-28",
     "reference_ids": [],
     "cad_ids": [],
-    "selection_status": "pending",
+    "selection_status": "partial",
     "procurement_status": "unverified"
   },
   {
@@ -631,7 +632,7 @@
     "pack_price_usd": null,
     "units_per_pack": 1,
     "source": "",
-    "notes": "Keep all twelve ULN inputs low by default. Firmware must initialize motor outputs low.",
+    "notes": "Twelve mainboard GPIO pull-downs keep external module inputs low during reset; firmware initializes all motor outputs low. Module power sequencing and 3.3 V input drive need bench validation.",
     "datasheet": "",
     "cad": "",
     "checked": "2026-09-27",
@@ -658,5 +659,24 @@
     "cad_ids": [],
     "selection_status": "pending",
     "procurement_status": "school_stock_pending"
+  },
+  {
+    "id": "C34",
+    "group": "Test access",
+    "part": "TP1–TP6 bare 4 × 4 mm square surface test pads",
+    "quantity": 6,
+    "selection": "Confirmed PCB feature; no fitted component",
+    "selection_status": "confirmed",
+    "purchase": "Included in PCB fabrication; no separate purchase",
+    "procurement_status": "not_required",
+    "pack_price_usd": 0,
+    "units_per_pack": 1,
+    "source": "KiCad 10 TestPoint:TestPoint_Pad_4.0x4.0mm",
+    "notes": "Matches CAD-assignment test-pad geometry. Hole-free front copper with solder-mask opening and no paste aperture. Offset vias connect surface pads to other layers. TP1–TP6: VBUS_RAW, GND, 3V3_LOGIC, GND, 5V_MOTOR, NRST. No separately fitted component. Power circuitry remains incomplete.",
+    "datasheet": "",
+    "cad": "",
+    "checked": "2026-09-28",
+    "reference_ids": [],
+    "cad_ids": []
   }
 ]

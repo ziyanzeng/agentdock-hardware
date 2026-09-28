@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "revision": "R1",
-  "checked_at": "2026-09-28T20:31:18.233109+00:00",
+  "checked_at": "2026-09-28T21:58:37.937789+00:00",
   "kicad_version": "10.0.6",
-  "source_commit": "185d9515936303cf5742463dae2fa51f772cb802",
+  "source_commit": "513e41a1a8c1f0fecb9e28c01b71cddca5e4cada",
   "input_sha256": {
-    "pcb/AgentDock.pretty/USB_C_Receptacle_GCT_USB4085_BoardEdge.kicad_mod": "74472b465edf4570be5456877519863e0482cc53e8ced8cae2b8205b6801ebff",
-    "pcb/agentslot_g431.kicad_pcb": "ddbbb891a526f5f7e744417da463b8c89189f45c30b97f4b196209a2affb0989",
-    "pcb/agentslot_g431.kicad_pro": "1ef6d9977a6407731aad053231489dac47599bc30badf7a0552dfe89c6c933ca",
-    "pcb/agentslot_g431.kicad_sch": "81c307932f63e10072054236d8c7e790112d11dca26395af6656cce557bd3e85",
-    "pcb/fp-lib-table": "397a25b0370411a682dcea468b4574f48f0229cfa3c48edcdbd85160c7ae81c3",
-    "validation/pin_net_intent.json": "99802ba331737ad0afb50d60666f4843e2fa3b274ce6d9a8debb3d2f08366833",
-    "tools/kicad_geometry.py": "e166ee85776419bcfab4ce82529be3dde581b10414a2a7482ea3ff41f81d9729",
-    "tools/hw.py": "7211bc33351039660fb244fb8c98cd7ca3063487b0a28c2518ac5ca74c692287"
+    "pcb/agentslot_g431.kicad_pcb": "add005e322a128b7ddb7e2bb8bdebaf75920b35097f19705c37e8000f54705aa",
+    "pcb/agentslot_g431.kicad_pro": "343186c6f489706afcda2c7aafb7a0696e3aaee545c8fd9e29a96c6a2649c995",
+    "pcb/agentslot_g431.kicad_sch": "b6efd73a1d3a6870e292362cd941c8200a1325511c61fa306cd8db98f5bbac53",
+    "validation/pin_net_intent.json": "d650b4ab0779c03957eaf7f2c2c63f96990772a44bcbedb83cccfb714361206b",
+    "pcb/routing-policy.json": "0e8d148a254d7078d32ac427cb110b8aaac0fa082b0caea6dfedbf91b0816a39",
+    "tools/kicad_geometry.py": "cf82cac3ae8b7200a14decd459bf47a409b4c3f9877d79d0b4d37632e8c9c2aa",
+    "tools/routing_widths.py": "e2c92a6312873da0b85453c1d6e79efc384e655b449d6510939e3ba1283455a3",
+    "tools/hw.py": "290f1db8f4e60f4dd359f5b600bc2704f7a35f7c75ac80ea8e8a0478df5e0cd2"
   },
   "constraints": {
     "board_target_mm": [
@@ -53,7 +53,7 @@
         "${OUTPUT}/drc.json",
         "${REPO}/pcb/agentslot_g431.kicad_pcb"
       ],
-      "exit_code": 0
+      "exit_code": 5
     },
     {
       "name": "geometry",
@@ -71,7 +71,8 @@
     "erc_warnings": 13,
     "drc_violations": 0,
     "unconnected": 0,
-    "schematic_parity": 0
+    "schematic_parity": 0,
+    "drc_exclusions": 2
   },
   "geometry": {
     "board_outline_mm": [
@@ -85,20 +86,27 @@
       150.0
     ],
     "copper_layers": 4,
-    "footprints": 37,
-    "track_segments": 343,
-    "vias": 73,
-    "checked_pads": 177,
+    "footprints": 44,
+    "track_segments": 301,
+    "vias": 81,
+    "checked_pads": 169,
     "pin_mismatches": [],
     "pads_outside": [],
     "excluded_logical_connectors": [
-      "J3",
-      "J4",
-      "J5",
       "J6",
       "J7",
       "J8"
     ],
+    "routing_widths": {
+      "passed": true,
+      "track_width_counts": {
+        "0.25": 236,
+        "0.5": 36,
+        "1.0": 29
+      },
+      "documented_escapes": 16,
+      "violations": []
+    },
     "within_target": true,
     "passed": true
   },
@@ -128,8 +136,8 @@
   "fabrication_ready": false,
   "physical_validation_performed": false,
   "output_sha256": {
-    "validation/erc.json": "90c8518de463cc5139744a5bbce62d775ab5d52ebe5d10290a76ff07d08d7ccb",
-    "validation/drc.json": "e5f5dec34c2203a60a7c3289b51293cc58cd92a3df308e6c64a40633983a9ed7",
-    "validation/geometry.json": "408cea8c1219e54fedb2ce7f43dcdc1b2572990a938fa8bfcc7bff0e4e2ae8a6"
+    "validation/erc.json": "e799f39589ce1710021c13c3774c8015a4dd2fa5d31d96f0ab60e47fc2005136",
+    "validation/drc.json": "d5b2df924150ce0550ff5eceb0dd77ae98f480dc292d457de74710c35558a3df",
+    "validation/geometry.json": "8bcf26e0ff712688a34cb95b7c79a754d027a03da5e44e6672b95f271e54b880"
   }
 }
