@@ -1,156 +1,188 @@
 [
   {
-    "path": "datasheets/USB4085/USB4085_manufacturer_drawing_TME_mirror.pdf",
+    "path": "components/datasheets/USB4085/USB4085_manufacturer_drawing_TME_mirror.pdf",
     "url": "https://www.tme.com/Document/08d809c981f720992117822da2502378/USB4085.pdf",
     "publisher": "GCT via TME",
     "applicability": "Manufacturer drawing mirrored by authorized distributor; original GCT endpoint returned 403",
     "retrieved_utc": "2026-09-27T05:25:54.291519+00:00",
     "status": "download_failed",
-    "error": "curl: (22) The requested URL returned error: 403"
+    "error": "curl: (22) The requested URL returned error: 403",
+    "id": "DS001",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/74LVC125A/sn74lvc125a.pdf",
+    "path": "components/datasheets/74LVC125A/sn74lvc125a.pdf",
     "url": "https://www.ti.com/lit/ds/symlink/sn74lvc125a.pdf",
     "publisher": "TI",
     "applicability": "Alternative 74LVC125A manufacturer; exact MPN remains pending",
     "retrieved_utc": "2026-09-27T05:25:54.291736+00:00",
     "status": "downloaded",
     "bytes": 2668738,
-    "sha256": "0cca20bef7e769c9b75696b31614b0710eb7dcef7bbed2c8320312d4f99317a0"
+    "sha256": "0cca20bef7e769c9b75696b31614b0710eb7dcef7bbed2c8320312d4f99317a0",
+    "id": "DS002",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/USB4085/USB4085_drawing.pdf",
+    "path": "components/datasheets/USB4085/USB4085_drawing.pdf",
     "url": "https://gct.co/download?name=USB4085.pdf&type=PDFDrawing",
     "publisher": "GCT",
     "applicability": "USB4085 manufacturer mechanical drawing; candidate from CAD assignment",
     "retrieved_utc": "2026-09-27T05:25:54.293700+00:00",
     "status": "download_failed",
-    "error": "curl: (22) The requested URL returned error: 403"
+    "error": "curl: (22) The requested URL returned error: 403",
+    "id": "DS003",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/STM32G431RBT6/stm32g431rb.pdf",
+    "path": "components/datasheets/STM32G431RBT6/stm32g431rb.pdf",
     "url": "https://www.st.com/resource/en/datasheet/stm32g431rb.pdf",
     "publisher": "ST",
     "applicability": "MCU exact family/package datasheet",
     "retrieved_utc": "2026-09-27T05:25:54.292758+00:00",
     "status": "download_failed",
-    "error": "curl: (28) Operation timed out after 45007 milliseconds with 0 bytes received"
+    "error": "curl: (28) Operation timed out after 45007 milliseconds with 0 bytes received",
+    "id": "DS004",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/STM32G431RBT6/AN5093_hardware_development.pdf",
+    "path": "components/datasheets/STM32G431RBT6/AN5093_hardware_development.pdf",
     "url": "https://www.st.com/resource/en/application_note/an5093-getting-started-with-stm32g4-series--hardware-development-boards-stmicroelectronics.pdf",
     "publisher": "ST",
     "applicability": "MCU hardware design application note",
     "retrieved_utc": "2026-09-27T05:25:54.410584+00:00",
     "status": "download_failed",
-    "error": "curl: (28) Operation timed out after 45002 milliseconds with 0 bytes received"
+    "error": "curl: (28) Operation timed out after 45002 milliseconds with 0 bytes received",
+    "id": "DS005",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/ULN2003A/uln2003a.pdf",
+    "path": "components/datasheets/ULN2003A/uln2003a.pdf",
     "url": "https://www.ti.com/lit/ds/symlink/uln2003a.pdf",
     "publisher": "TI",
     "applicability": "Driver family datasheet; kit chip manufacturer not verified",
     "retrieved_utc": "2026-09-27T05:25:54.421736+00:00",
     "status": "downloaded",
     "bytes": 1850861,
-    "sha256": "66c52f3b2343d08a706ee764af7977331b5ab1104d80ce1d621a41288a9fad73"
+    "sha256": "66c52f3b2343d08a706ee764af7977331b5ab1104d80ce1d621a41288a9fad73",
+    "id": "DS006",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/MFRC522/MFRC522.pdf",
+    "path": "components/datasheets/MFRC522/MFRC522.pdf",
     "url": "https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf",
     "publisher": "NXP",
     "applicability": "IC datasheet only; not the hiBCTR module mechanical drawing",
     "retrieved_utc": "2026-09-27T05:25:54.422902+00:00",
     "status": "downloaded",
     "bytes": 833199,
-    "sha256": "5e2fdff12348a21b0203fed3fc49a252d589c39511324ad29396e1975fe01451"
+    "sha256": "5e2fdff12348a21b0203fed3fc49a252d589c39511324ad29396e1975fe01451",
+    "id": "DS007",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/NTAG215/NTAG213_215_216.pdf",
+    "path": "components/datasheets/NTAG215/NTAG213_215_216.pdf",
     "url": "https://www.nxp.com/docs/en/data-sheet/NTAG213_215_216.pdf",
     "publisher": "NXP",
     "applicability": "Tag IC datasheet only; not PVC coin assembly dimensions",
     "retrieved_utc": "2026-09-27T05:25:54.423464+00:00",
     "status": "downloaded",
     "bytes": 1657320,
-    "sha256": "8c2a81e144d1123ee0a9c3ddd4876144fd11e299893032315c4a34fbbc6b2ed1"
+    "sha256": "8c2a81e144d1123ee0a9c3ddd4876144fd11e299893032315c4a34fbbc6b2ed1",
+    "id": "DS008",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/74LVC125A/74LVC125A.pdf",
+    "path": "components/datasheets/74LVC125A/74LVC125A.pdf",
     "url": "https://assets.nexperia.com/documents/data-sheet/74LVC125A.pdf",
     "publisher": "Nexperia",
     "applicability": "Buffer candidate; exact purchased MPN unconfirmed",
     "retrieved_utc": "2026-09-27T05:25:54.424413+00:00",
     "status": "download_failed",
-    "error": "curl: (22) The requested URL returned error: 403"
+    "error": "curl: (22) The requested URL returned error: 403",
+    "id": "DS009",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/US5881/us5881.pdf",
+    "path": "components/datasheets/US5881/us5881.pdf",
     "url": "https://www.melexis.com/-/media/files/documents/datasheets/us5881-datasheet-melexis.pdf",
     "publisher": "Melexis",
     "applicability": "Unconfirmed sensor; incompatible with direct 3.3 V supply",
     "retrieved_utc": "2026-09-27T05:25:54.518631+00:00",
     "status": "downloaded",
     "bytes": 1119272,
-    "sha256": "0573ea6c08b1c21c76fa68e0d266d7f26a07ac6e2119c15ecfc6350815d252ee"
+    "sha256": "0573ea6c08b1c21c76fa68e0d266d7f26a07ac6e2119c15ecfc6350815d252ee",
+    "id": "DS010",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/DRV5033/drv5033.pdf",
+    "path": "components/datasheets/DRV5033/drv5033.pdf",
     "url": "https://www.ti.com/lit/ds/symlink/drv5033.pdf",
     "publisher": "TI",
     "applicability": "Alternative sensor only; not user-confirmed",
     "retrieved_utc": "2026-09-27T05:25:54.519478+00:00",
     "status": "downloaded",
     "bytes": 854553,
-    "sha256": "397f1a51908fee1642a3d52e95977d3d05d35fd75fac769554eece78b4d4aabc"
+    "sha256": "397f1a51908fee1642a3d52e95977d3d05d35fd75fac769554eece78b4d4aabc",
+    "id": "DS011",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/AP2112/AP2112.pdf",
+    "path": "components/datasheets/AP2112/AP2112.pdf",
     "url": "https://www.diodes.com/datasheet/download/AP2112.pdf",
     "publisher": "Diodes",
     "applicability": "Unconfirmed LDO candidate",
     "retrieved_utc": "2026-09-27T05:25:54.520091+00:00",
     "status": "downloaded",
     "bytes": 755270,
-    "sha256": "ef8d376f2ec356e29172eb9e053819a0ebdcc576dba7fc9ab0505c568427920f"
+    "sha256": "ef8d376f2ec356e29172eb9e053819a0ebdcc576dba7fc9ab0505c568427920f",
+    "id": "DS012",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/TLV73333/tlv733p.pdf",
+    "path": "components/datasheets/TLV73333/tlv733p.pdf",
     "url": "https://www.ti.com/lit/ds/symlink/tlv733p.pdf",
     "publisher": "TI",
     "applicability": "Prior CAD assignment LDO; not selected for current aggregate load",
     "retrieved_utc": "2026-09-27T05:25:54.520571+00:00",
     "status": "downloaded",
     "bytes": 1064412,
-    "sha256": "5af1ef361f574c01de9c5fa6d890a2f191894ab3cecd9183d2000d97df4ea77c"
+    "sha256": "5af1ef361f574c01de9c5fa6d890a2f191894ab3cecd9183d2000d97df4ea77c",
+    "id": "DS013",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/STM32G431RBT6/DS12589_stm32g431c6_family.pdf",
+    "path": "components/datasheets/STM32G431RBT6/DS12589_stm32g431c6_family.pdf",
     "url": "https://www.st.com/resource/en/datasheet/stm32g431c6.pdf",
     "publisher": "ST",
     "applicability": "Same DS12589 Rev 6 linked directly by STM32G431RBT6 store page; includes RBT6",
     "retrieved_utc": "2026-09-27T05:26:43.042748+00:00",
     "status": "download_failed",
-    "error": "curl: (28) Operation timed out after 45007 milliseconds with 0 bytes received"
+    "error": "curl: (28) Operation timed out after 45007 milliseconds with 0 bytes received",
+    "id": "DS014",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/STM32G431RBT6/DS12589_Rev6_manufacturer_mirror.pdf",
+    "path": "components/datasheets/STM32G431RBT6/DS12589_Rev6_manufacturer_mirror.pdf",
     "url": "https://www.datasheets.com/stmicroelectronics/stm32g431rbt6/datasheet.pdf",
     "publisher": "ST via datasheets.com",
     "applicability": "ST DS12589 Rev 6 (October 2021), 198 pages; includes STM32G431RBT6. Manufacturer PDF mirrored by datasheets.com.",
     "retrieved_utc": "2026-09-27T05:32:45.694183+00:00",
     "status": "downloaded",
     "bytes": 2262677,
-    "sha256": "58b7018956f0927ef02a94a13e480f962935d32a85f9b3637233e5f06abcdab3"
+    "sha256": "58b7018956f0927ef02a94a13e480f962935d32a85f9b3637233e5f06abcdab3",
+    "id": "DS015",
+    "kind": "datasheet"
   },
   {
-    "path": "datasheets/USB4085/USB4085_manufacturer_drawing_Electrokit.pdf",
+    "path": "components/datasheets/USB4085/USB4085_manufacturer_drawing_Electrokit.pdf",
     "url": "https://www.electrokit.com/upload/quick/99/9c/b0bc_USB4085.pdf",
     "publisher": "GCT via Electrokit",
     "applicability": "GCT drawing Rev A2 (2018-08-15), historical mirror. Current product drawing must be rechecked; not a current production release.",
     "retrieved_utc": "2026-09-27T05:32:45.694346+00:00",
     "status": "downloaded",
     "bytes": 159657,
-    "sha256": "1f4f79d22728c13a5d0dbe9a2a957df51429ab8d1c122e7e9f3f98773d27ec01"
+    "sha256": "1f4f79d22728c13a5d0dbe9a2a957df51429ab8d1c122e7e9f3f98773d27ec01",
+    "id": "DS016",
+    "kind": "datasheet"
   }
 ]

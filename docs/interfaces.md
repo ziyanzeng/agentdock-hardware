@@ -1,4 +1,6 @@
-# G431 connection plan — review iteration R0
+# Electrical interface contract — R1 review
+
+[中文](zh/interfaces.md) · [Home](../README.md)
 
 2026-09-27. MCU: **STM32G431RBT6, LQFP64**. Board: four layers, one A2 schematic sheet with six functional regions. This is a proposed engineering pin assignment, not a claim of physically validated hardware.
 

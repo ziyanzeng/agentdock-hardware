@@ -1,10 +1,7 @@
-# 机械 CAD
+# 机械设计
 
-[R1 板与封装 STEP](../../mechanical/agentslot_g431_R1_placement.step) 由 50 × 100 mm KiCad PCB 导出。虽然 J2 标记 DNP，该模型仍包含候选 USB 插座，供检查空间。
+[English](../../mechanical/README.md) · [R1 板级 STEP](../../mechanical/agentslot_g431_R1_placement.step)
 
-- PCB 板框：KiCad 坐标 x = 50–100 mm，y = 50–150 mm；名义厚度 1.6 mm，四层铜。实际厂家叠层待确认。
-- 暂定 M3 非电镀孔中心：(55,55)、(95,55)、(55,145)、(95,145) mm，孔径 3.2 mm。孔位仍需外壳确认。
-- USB 封装在 (77.975,56.1) mm 旋转 180°。局部 y = 6.1 mm 的 PCB Edge 标记对齐板框 y = 50 mm；库模型本体约超出该板边 2.51 mm。50 × 100 mm 指 PCB 基板尺寸，不包含插座和线缆的完整空间。
-- 尚未包含电机、NFC 模块、标签组件、外壳和线缆装配 CAD。`../components/cad/` 中是附来源记录的 KiCad 封装级参考，准确厂商尺寸和机械配合待验证。
+STEP 表示暂定 PCB 与封装位置，不是完成的外壳或整机装配。基板 50 × 100 mm，USB 本体约外伸 2.51 mm。四个 M3/3.2 mm 非电镀孔的最终位置尚未机械验收。
 
-后续外壳 CAD 存放在此，根目录 README 保持指向当前 STEP。通过 Git 保留已发布历史版本，避免堆积没有版本说明的副本。
+装配 CAD 验收前需测量真实电机、读卡器、连接器与线缆空间，核对紧固件可达性、轴和显示机构间隙、Hall 磁极/气隙及读卡器间距。后续可编辑机械源文件保存在 mechanical/，STEP 用于跨工具审阅并标注源版本。区分实测与假定尺寸，在机械 Issue 关联证据。

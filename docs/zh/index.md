@@ -1,0 +1,17 @@
+# 文档导航
+
+[English](../README.md) · [项目首页](README.md)
+
+| 阅读顺序 | 内容 |
+|---|---|
+| [架构](architecture.md) | 设备用途、仓库边界、事实来源 |
+| [状态](STATUS.md) | 模块、阻塞项与当前证据 |
+| [快速开始](getting-started.md) | 克隆、审阅、KiCad 与工具 |
+| [接口](interfaces.md) | MCU 引脚、电源时钟与逻辑连接器 |
+| [设计审阅](design-review.md) | R1 限制、缺项与历史 |
+| [决定](decisions.md) | 已接受方向及待定细节 |
+| [装配验证](assembly-validation.md) | 检查、启动、台架证据 |
+| [协作](CONTRIBUTING.md) | 认领、修改、验证、审阅 |
+| [原始参考](references.md) | 用户文档与修正说明 |
+
+英文是规范源；[对应表](../translations.json)将团队页面与中文配对，同次修改一起更新。第三方资料保留原语言与归属。

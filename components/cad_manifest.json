@@ -1,62 +1,68 @@
 [
   {
     "component": "LQFP-64",
-    "path": "cad/LQFP-64/LQFP-64_10x10mm_P0.5mm.kicad_mod",
+    "path": "components/cad/LQFP-64/LQFP-64_10x10mm_P0.5mm.kicad_mod",
     "kind": "footprint",
     "source": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Package_QFP.pretty/LQFP-64_10x10mm_P0.5mm.kicad_mod",
     "status": "copied_local_library",
     "publisher": "KiCad 10.0.6 bundled library",
     "scope": "Package-level library model; compare with manufacturer dimensions before fabrication",
-    "sha256": "f5a3abeefd7fdfa39fb685c0d80538f6fed111d00da42bf82decb0b6d2293101"
+    "sha256": "f5a3abeefd7fdfa39fb685c0d80538f6fed111d00da42bf82decb0b6d2293101",
+    "id": "CAD001"
   },
   {
     "component": "LQFP-64",
-    "path": "cad/LQFP-64/LQFP-64_10x10mm_P0.5mm.step",
+    "path": "components/cad/LQFP-64/LQFP-64_10x10mm_P0.5mm.step",
     "kind": "step",
     "source": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_QFP.3dshapes/LQFP-64_10x10mm_P0.5mm.step",
     "status": "copied_local_library",
     "publisher": "KiCad 10.0.6 bundled library",
     "scope": "Package-level library model; compare with manufacturer dimensions before fabrication",
-    "sha256": "b0c827bc5c05552175d28affe44a5bd2ab45c9c36efff6ff07a74cc449b13db4"
+    "sha256": "b0c827bc5c05552175d28affe44a5bd2ab45c9c36efff6ff07a74cc449b13db4",
+    "id": "CAD002"
   },
   {
     "component": "SOIC-16",
-    "path": "cad/SOIC-16/SOIC-16_3.9x9.9mm_P1.27mm.kicad_mod",
+    "path": "components/cad/SOIC-16/SOIC-16_3.9x9.9mm_P1.27mm.kicad_mod",
     "kind": "footprint",
     "source": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Package_SO.pretty/SOIC-16_3.9x9.9mm_P1.27mm.kicad_mod",
     "status": "copied_local_library",
     "publisher": "KiCad 10.0.6 bundled library",
     "scope": "Package-level library model; compare with manufacturer dimensions before fabrication",
-    "sha256": "f9b5075740f7816c540ae1137f025d659beaec522ed7b86b1a5274cc9a2d8a25"
+    "sha256": "f9b5075740f7816c540ae1137f025d659beaec522ed7b86b1a5274cc9a2d8a25",
+    "id": "CAD003"
   },
   {
     "component": "SOIC-16",
-    "path": "cad/SOIC-16/SOIC-16_3.9x9.9mm_P1.27mm.step",
+    "path": "components/cad/SOIC-16/SOIC-16_3.9x9.9mm_P1.27mm.step",
     "kind": "step",
     "source": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step",
     "status": "copied_local_library",
     "publisher": "KiCad 10.0.6 bundled library",
     "scope": "Package-level library model; compare with manufacturer dimensions before fabrication",
-    "sha256": "d5eeddb4c0b304dc61950919b126fc61d7586abd5f16ab71a2a79759ec6498bf"
+    "sha256": "d5eeddb4c0b304dc61950919b126fc61d7586abd5f16ab71a2a79759ec6498bf",
+    "id": "CAD004"
   },
   {
     "component": "USB4085",
-    "path": "cad/USB4085/USB_C_Receptacle_GCT_USB4085.kicad_mod",
+    "path": "components/cad/USB4085/USB_C_Receptacle_GCT_USB4085.kicad_mod",
     "kind": "footprint",
     "source": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Connector_USB.pretty/USB_C_Receptacle_GCT_USB4085.kicad_mod",
     "status": "copied_local_library",
     "publisher": "KiCad 10.0.6 bundled library",
     "scope": "Package-level library model; compare with manufacturer dimensions before fabrication",
-    "sha256": "54200c8520ad9316ab397fb86de75b1466e565777b428f4c57326a109ef0e589"
+    "sha256": "54200c8520ad9316ab397fb86de75b1466e565777b428f4c57326a109ef0e589",
+    "id": "CAD005"
   },
   {
     "component": "USB4085",
-    "path": "cad/USB4085/USB_C_Receptacle_GCT_USB4085.step",
+    "path": "components/cad/USB4085/USB_C_Receptacle_GCT_USB4085.step",
     "kind": "step",
     "source": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4085.step",
     "status": "copied_local_library",
     "publisher": "KiCad 10.0.6 bundled library",
     "scope": "Package-level library model; compare with manufacturer dimensions before fabrication",
-    "sha256": "82235f7275d07f720e3c050f781397f4bef47fdc7e15dd507d68ccba861f1a35"
+    "sha256": "82235f7275d07f720e3c050f781397f4bef47fdc7e15dd507d68ccba861f1a35",
+    "id": "CAD006"
   }
 ]

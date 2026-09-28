@@ -1,5 +1,7 @@
 # Assembly and validation record
 
+[中文](zh/assembly-validation.md) · [Home](../README.md)
+
 2026-09-27 · R1 · **Physical assembly and powered tests have not been performed.**
 
 Use [design progress](../STATUS.md) for module completion and [pin assignment](interfaces.md) for the electrical interface contract. The firmware repository is reserved and intentionally empty. A generic logical connector does not establish a purchased module's keyed pin order.
@@ -19,4 +21,4 @@ Use [design progress](../STATUS.md) for module completion and [pin assignment](i
 
 For each actual test, record date, operator, hardware revision/Git commit, firmware commit, exact setup/instruments, expected result, measured result, pass/fail, evidence path and follow-up. Keep measured results separate from planned limits; no test row above is an acceptance record.
 
-Repository workflow: change the relevant design and both language documents together, rerun affected checks, update `reports/final_verification.json`, review `git diff`, and commit one coherent change. Purchase, download, schematic completion, routing completion and physical validation are separate statuses. Do not commit tool caches, editor locks, temporary routing candidates or credentials.
+Repository workflow: change the relevant design and both language documents together, rerun affected checks, update `validation/verification.json`, review `git diff`, and commit one coherent change. Purchase, download, schematic completion, routing completion and physical validation are separate statuses. Do not commit tool caches, editor locks, temporary routing candidates or credentials.

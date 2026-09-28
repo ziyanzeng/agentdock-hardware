@@ -1,9 +1,9 @@
-# 硬件资料入口
+# 元件资料库
 
-- [中文 BOM](../../bom/BOM.zh-CN.xlsx)：33 项，分别记录选型、购买、价格与资料状态。
-- [CSV 导出](../../bom/BOM.zh-CN.csv)。
-- [文件索引](component-index.md)：手册、图纸、CAD 来源及缺项。
-- [引脚计划](interfaces.md)。
-- [设计进度](STATUS.md)。
+[English](../../components/README.md) · [文件索引](component-index.md) · [BOM](bom.md) · [归属](component-notice.md)
 
-原始 DOCX 保持不变。已知 $15 是用户确认的五套电机支出；其余许多报价未核实，因此不提供伪完整总价。原有 TS-24BYJ48A-25 PDF 对应另一款电机。`previews/superseded/` 仅存本次任务生成的旧导出，当前版本以 EN/ZH 后缀为准。目录中的 catalog/manifest 是机器可读底稿；修改时同步两种语言。
+datasheets/ 保存厂家 PDF 和注明来源的分销商镜像。cad/ 保存 KiCad 10.0.6 的封装级 footprint/STEP 参考；实际定制 USB 封装在 pcb/AgentDock.pretty。它们都不能证明所购 breakout 模块的整体尺寸。
+
+JSON 清单记录仓库相对路径、稳定资料 ID、来源、适用范围、获取结果和 SHA-256。即使后来取得镜像，之前失败的尝试仍保留。BOM 用 ID 引用这些条目。新增来源时保留成功记录，不用部分下载批次覆盖完整清单。
+
+原规格和不匹配的 TS-24BYJ48A 图纸在[历史参考](references.md)。候选 Datasheet 不等于批准元件，实际确认程度见 BOM 选型和备注。

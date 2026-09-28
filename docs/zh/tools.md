@@ -1,3 +1,32 @@
-# 设计核对工具
+# 硬件工具
 
-先刷新原生 ERC/DRC，再使用带 KiCad 10 `pcbnew` 的 Python 运行 `verify_design.py`。它更新 `../reports/final_verification.json`，本身不运行 ERC/DRC，也不代表可投板。历史一次性生成／布线脚本依赖旧中间文件，保留在本机忽略的 `archive/`，不作为当前工作入口。
+[English](../../tools/README.md) · [安装](getting-started.md) · [Agent 入口](agents.md)
+
+工具按自身位置寻找仓库，可从任意目录调用 hw.py 的路径。公共运行环境为 Python 3.11+；标准库命令不依赖 KiCad 或表格生成包。
+
+| 命令 | 输入输出 | 写入 |
+|---|---|---|
+| `python3 tools/hw.py status --json` | v1：版本、模块、阻塞项、路径、证据时效和数值 | 无 |
+| `python3 tools/hw.py check` | 链接、翻译、BOM、资料哈希、摘要和证据一致性 | 无 |
+| `python3 tools/hw.py bom` | 英文主数据 + ID 中文翻译 → 两份 CSV/XLSX | bom/ 输出 |
+| `python3 tools/hw.py bom --check` | BOM 输出及输入/资料完整性 | 无 |
+| `python3 tools/hw.py docs` | 项目与验证记录 → 双语状态页、README 状态块 | 生成区段 |
+| `python3 tools/hw.py docs --check` | 生成文档漂移 | 无 |
+| `python3 tools/hw.py verify --json` | 原生 ERC/DRC、尺寸与引脚检查，输出 JSON | 仅临时报告 |
+| `python3 tools/hw.py verify --record` | 同上，附绑定证据 | 当前验证 JSON |
+
+退出码：0 成功，1 有实际问题或漂移，2 命令/工具故障。status 是信息读取，即使硬件未完成也返回 0。当前 verify 因 ERC 返回 1；check 在如实记录这些问题时可以通过。
+
+## 证据约定
+
+JSON 带 `schema_version: 1`，`evidence.freshness` 为 current、stale、damaged 或 missing。输入哈希包含设计文件、项目封装、引脚意图与验证器代码；约束改变使记录失效。输出哈希绑定原生报告。source_commit 提供来源，文件哈希确定本次检查的实际字节，包括未提交修改。
+
+verify 核对 KiCad 版本，执行 ERC、含原理图一致性的 DRC，再由匹配的 pcbnew 检查几何。运行中输入改变或报告缺失时拒绝新记录。不填铜、不保存设计、不豁免问题、不认证实物；报告中的忽略类别仍需审阅。环境变量 KICAD_CLI/KICAD_PYTHON 可覆盖工具发现；升级 10.0.6 版本需审阅依赖和证据变化。
+
+## BOM 与 CI
+
+在虚拟环境安装 tools/requirements.txt，生成依赖仅 openpyxl 3.1.5。CSV/XLSX 使用相同规范行；价格为数字或缺失，公式计算单价与分摊成本。简单缓存便于预览，Excel 打开时重算。检查比较单元格含义，不要求 ZIP 时间戳相同。
+
+执行 `python3 -m unittest discover -s tools/tests` 与 `python3 tools/hw.py check`。CI 在 PR、main 推送和手动触发时运行，核对数据、链接、翻译对应、生成漂移和证据，不安装 KiCad 或执行电气检查；原生检查在本地完成。CI 不推送内容、不使用个人 token。
+
+acquire_references.py 是显式下载工具，按现有清单重试并保留成功文件与来源。只有需要刷新资料时运行，普通检查不会下载。历史一次性脚本保存在本地忽略区域，不是团队受支持流程。

@@ -1,9 +1,9 @@
-# Hardware components — EN
+# Component reference library
 
-- [BOM workbook](../bom/BOM.xlsx) — 33 rows with selection, procurement, prices and file status.
-- [CSV](../bom/BOM.csv) — text-compatible export.
-- [File index](INDEX.md) — datasheets, drawings and CAD provenance.
-- [Pin plan](../docs/interfaces.md).
-- [Design progress](../STATUS.md).
+[中文](../docs/zh/components.md) · [File index](INDEX.md) · [BOM](../bom/README.md) · [Attribution](NOTICE.md)
 
-The original DOCX is preserved. $15 is the user-reported purchase of five motor sets; most prices remain unverified, so no complete project total is claimed. The existing TS-24BYJ48A-25 PDF is a different motor. `previews/superseded/` contains task-generated preliminary exports only; current team/user copies have EN/ZH suffixes. Shared catalogs and manifests are machine-readable evidence. Update the shared data and both language variants together.
+`datasheets/` contains manufacturer PDFs and identified distributor mirrors. `cad/` contains package-level footprint/STEP references copied from KiCad 10.0.6; the active custom USB footprint lives in `pcb/AgentDock.pretty`. Neither category establishes the dimensions of a purchased breakout module.
+
+The JSON manifests record repository-relative file paths, stable reference IDs, source, scope, retrieval state and SHA-256. Failed download attempts remain recorded even when an alternative mirror succeeded. BOM rows refer to these IDs. Preserve successful records when adding a new source; do not overwrite a manifest with a partial download batch.
+
+The original specification and nonmatching TS-24BYJ48A drawing are in [historical references](../docs/references/README.md). A candidate datasheet is not an approved component. Use the selection and notes columns of the current BOM.

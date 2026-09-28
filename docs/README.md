@@ -1,0 +1,17 @@
+# Documentation map
+
+[中文](zh/index.md) · [Project home](../README.md)
+
+| Read in this order | What you learn |
+|---|---|
+| [Architecture](architecture.md) | Device purpose, repository boundaries and source-of-truth rules |
+| [Current status](../STATUS.md) | Implemented modules, blockers and current evidence |
+| [Getting started](getting-started.md) | Clone, review, open KiCad and run tools |
+| [Interfaces](interfaces.md) | MCU pin map, supply/clock policy and logical connectors |
+| [Design review](design-review.md) | R1 layout constraints, known omissions and design history |
+| [Decisions](decisions.md) | Accepted directions and still-pending implementation details |
+| [Assembly and validation](assembly-validation.md) | Inspection, bring-up and bench evidence requirements |
+| [Contribution workflow](../CONTRIBUTING.md) | Claim tasks, edit, verify and review |
+| [Original references](references/README.md) | Supplied documents and reconciliation |
+
+English is canonical. [translations.json](translations.json) pairs team pages with their Chinese versions; update both within one change. Third-party references retain their original language and ownership.

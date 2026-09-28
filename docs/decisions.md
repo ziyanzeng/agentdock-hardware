@@ -1,0 +1,18 @@
+# Recorded design decisions
+
+[中文](zh/decisions.md) · [Interfaces](interfaces.md) · [Source specification](references/README.md)
+
+| Decision | Reason and scope | Current state |
+|---|---|---|
+| STM32G431RBT6 / LQFP64 | Main controller selected in the component baseline | Selected; procurement and powered bring-up pending |
+| Motor phases on PC0–PC11 | Original PB4/PB6 allocation conflicts with UCPD use | Reflected in current pin intent and design |
+| PA11 D−, PA12 D+ | Correct native USB pin functions; original shorthand was ambiguous | Reflected in current wiring |
+| Separate CC1/CC2 and DBCC connections | UCPD sink/dead-battery scheme requires explicit review | Drawn; startup/current qualification unvalidated |
+| HSI48/CRS clock plan | Avoid adding an unselected crystal from the prior assignment | Planned firmware configuration; hardware/USB validation pending |
+| Custom five-pin SWD | J1 is VTref, SWDIO, SWCLK, GND, NRST | Drawn; not a standard Cortex 10-pin header |
+| USB4085 candidate/DNP | Reuse prior assignment footprint as a candidate only | Ordering suffix and actual stock pending |
+| Keep raw reader MISO nets separate | Isolation part and exact reader behavior not yet settled | Buffer unselected; reader test pending |
+| Reject direct 3.3 V US5881 assumption | Minimum supply is 3.5 V | Hall selection remains open |
+| Four layers, 50 × 100 mm target | User-defined initial board envelope | R1 laid out; final density/stackup/mechanics pending |
+
+Future decisions belong in a linked Issue with options, evidence, selected outcome and affected BOM/net/interface records. Summarize accepted outcomes here with a date; preserve superseded reasoning as history rather than leaving two conflicting active specifications.

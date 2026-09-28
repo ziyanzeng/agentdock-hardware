@@ -1,0 +1,233 @@
+{
+  "C01": {
+    "group": "MCU",
+    "part": "STM32G431RBT6",
+    "selection": "已确认",
+    "purchase": "未购买",
+    "notes": "ST 数量阶梯 1–9 标价 $6.79；页面另显示 $6.65，结账价/税运待确认。LQFP64。"
+  },
+  "C02": {
+    "group": "电机",
+    "part": "ELEGOO 28BYJ-48 + ULN2003 板，5 套装",
+    "selection": "已确认",
+    "purchase": "已购买；到货未核实",
+    "notes": "用户确认 5 套共 $15；用 3 套、余 2 套。不可用 TS-24BYJ48A-25 图纸替代。"
+  },
+  "C03": {
+    "group": "电机驱动",
+    "part": "ULN2003A，SOIC-16 主板独立 IC",
+    "selection": "系列已确认；完整料号待确认",
+    "purchase": "未购买；套装板不等于 SMD 散片",
+    "notes": "两颗共 14 通道，用 12 通道。套装芯片厂牌/封装需验货。TI 手册为设计参考。"
+  },
+  "C04": {
+    "group": "NFC",
+    "part": "hiBCTR MFRC522 breakout，3-pack / B0FR4ZG4R2",
+    "selection": "已确认模块选型",
+    "purchase": "未购买",
+    "notes": "Amazon 页面当前无法读取价格；IC 手册已下载，模块 CAD/接口方向须实物核实。"
+  },
+  "C05": {
+    "group": "NFC",
+    "part": "NTAG215 25 mm PVC coin，20-pack / B0BKZVMPCV",
+    "selection": "已确认功能/链接；厂牌待核实",
+    "purchase": "未购买或采购状态待核实",
+    "notes": "504 B 是芯片用户区；NDEF 开销另算。售价无法核实，厚度/天线范围待测。"
+  },
+  "C06": {
+    "group": "NFC",
+    "part": "74HC125 / 74LVC125 四路三态缓冲",
+    "selection": "待确认完整料号和封装",
+    "purchase": "学校库存；待领用",
+    "notes": "建议 3.3 V LVC125A，不能把 HC 和 LVC 电气指标混用。3 路 OE 接各 CS，未用输入不能悬空。"
+  },
+  "C07": {
+    "group": "USB",
+    "part": "GCT USB4085-GF-A 候选",
+    "selection": "待确认；沿用旧作业候选",
+    "purchase": "学校库存；待核对/领用",
+    "notes": "R1 使用 AgentDock:USB_C_Receptacle_GCT_USB4085_BoardEdge，由旧作业封装仅删除板外丝印得到。完整订货后缀与实物仍需确认。"
+  },
+  "C08": {
+    "group": "调试",
+    "part": "SWD 排针（本次接口计划 1×5 2.54 mm）",
+    "selection": "功能已确认；连接器料号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "板端 1=VTref 3.3V，2=SWDIO，3=SWCLK，4=GND，5=NRST；自定义接口，非标准 10-pin 排线直插。"
+  },
+  "C09": {
+    "group": "复位",
+    "part": "常开复位按钮",
+    "selection": "功能已确认；型号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "计划接 NRST-GND；不猜测按钮焊盘。"
+  },
+  "C10": {
+    "group": "时钟",
+    "part": "HSE 8 MHz / 16 MHz 晶体",
+    "selection": "待确认；本轮跳过",
+    "purchase": "学校库存；待领用",
+    "notes": "本轮使用 HSI48+USB CRS 的计划，无需照搬 F103 外部 D+ 上拉。外部晶体必须确认 CL/ESR/封装后再画。"
+  },
+  "C11": {
+    "group": "时钟",
+    "part": "HSE 负载电容",
+    "selection": "随晶体待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "不能直接照抄示例 12–18 pF。"
+  },
+  "C12": {
+    "group": "反馈",
+    "part": "数字 Hall 开关 ×3（US5881 仅为原文示例）",
+    "selection": "待确认；本轮跳过",
+    "purchase": "未购买",
+    "notes": "US5881 最低供电 3.5 V，与原文 3.3 V 不符；DRV5033 仅作为备选资料，无选型承诺。"
+  },
+  "C13": {
+    "group": "反馈",
+    "part": "3×1.5 mm 钕磁铁",
+    "selection": "规格候选；完整料号待确认",
+    "purchase": "采购状态待核实",
+    "notes": "磁极/吸合距离/机械间隙必须和 Hall 实测。"
+  },
+  "C14": {
+    "group": "电源",
+    "part": "3.3 V LDO（AP2112K / MIC5219 / LD39200）",
+    "selection": "待确认；本轮跳过",
+    "purchase": "学校库存；待核对/领用",
+    "notes": "总逻辑负载和 (5−3.3)×I 热耗散未闭合；旧 TLV73333 不能自动视为可替换。"
+  },
+  "C15": {
+    "group": "电源",
+    "part": "5 V 电机支路软启动高边负载开关",
+    "selection": "待确认；本轮跳过",
+    "purchase": "未购买",
+    "notes": "需上电默认关闭、3 A CC 资格有效才打开；失联/失去资格关闭。"
+  },
+  "C16": {
+    "group": "电源",
+    "part": "NFC/传感器支路负载开关",
+    "selection": "待确认；本轮跳过",
+    "purchase": "未购买",
+    "notes": "原文两颗开关却列 A/B/C 三支路；逻辑必须先上电才能检测 CC。"
+  },
+  "C17": {
+    "group": "USB",
+    "part": "USB D+/D− 低电容 ESD 阵列",
+    "selection": "待确认；本轮跳过",
+    "purchase": "学校库存或采购待核实",
+    "notes": "旧 WE-TVS-82400102 只是参考；须核对钳位/电容/封装。"
+  },
+  "C18": {
+    "group": "电源",
+    "part": "VBUS TVS",
+    "selection": "待确认；本轮跳过",
+    "purchase": "未购买",
+    "notes": "需与 USB、负载开关和绝对最大电压协调；不可只按 5 V 字样选择。"
+  },
+  "C19": {
+    "group": "电源",
+    "part": "电机支路 1000–2200 µF / ≥10 V 电容组",
+    "selection": "待确认容量、ESR、纹波和封装",
+    "purchase": "学校库存；待领用",
+    "notes": "应在软启动后侧，不能直接把大电容接到 USB VBUS。"
+  },
+  "C20": {
+    "group": "连接器",
+    "part": "电机 5-pin 极性插座",
+    "selection": "待确认系列/键位/线序",
+    "purchase": "套装线束；主板插座未确认",
+    "notes": "JST-X5H 不规范；XH 与 PH 间距不同。需测 common 和绕组，禁止仅按颜色连接。"
+  },
+  "C21": {
+    "group": "连接器",
+    "part": "NFC 8-pin 插座/线束",
+    "selection": "功能已确认；物理系列/顺序待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "临时板端逻辑顺序见 docs/interfaces.md；不得当作模块直插 footprint。"
+  },
+  "C22": {
+    "group": "连接器",
+    "part": "Hall 3-pin 插座/线束",
+    "selection": "待确认；本轮跳过",
+    "purchase": "学校库存；待领用",
+    "notes": "供电方案随 Hall 选型决定。"
+  },
+  "C23": {
+    "group": "显示",
+    "part": "前面板电源/有效状态 LED",
+    "selection": "功能已确认；型号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "电源存在和数据有效应明确区分，机械显示断电后会保留。"
+  },
+  "C24": {
+    "group": "显示",
+    "part": "板级诊断 LED",
+    "selection": "功能已确认；型号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "VBUS、3V3、3A_QUAL、heartbeat；限流阻值随 Vf/目标电流决定。"
+  },
+  "C25": {
+    "group": "PCB",
+    "part": "四层主板",
+    "selection": "已确认四层；目标不超过 50×100 mm；叠层待确认",
+    "purchase": "未订购",
+    "notes": "R1 已按 50×100 mm 布置，后续可按实际布线密度调整。连续地参考；厂家叠层、阻抗与最终外壳尺寸待确认。"
+  },
+  "C26": {
+    "group": "装配",
+    "part": "M3 安装孔/紧固件",
+    "selection": "布局建议；机械位置待确认",
+    "purchase": "学校库存或采购待核实",
+    "notes": "PCB 中可预留 3.2 mm 非电镀孔，最终需和外壳配合。"
+  },
+  "C27": {
+    "group": "MCU支持",
+    "part": "100 nF / X7R / ≥10 V / 0805",
+    "selection": "工程建议值；完整料号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "4×VDD、VBAT、VDDA、VREF+，各就近放置；不是新增已购件。"
+  },
+  "C28": {
+    "group": "MCU支持",
+    "part": "4.7 µF / X7R / ≥10 V / 0805",
+    "selection": "工程建议值；完整料号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "VDD 本地储能，实际有效电容受 DC bias 影响。"
+  },
+  "C29": {
+    "group": "MCU支持",
+    "part": "1 µF / X7R / ≥10 V / 0805",
+    "selection": "工程建议值；完整料号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "VDDA、VREF+ 去耦；外接 3.3 V 时保持 VREFBUF 禁用。"
+  },
+  "C30": {
+    "group": "复位",
+    "part": "100 nF / 0805 NRST 电容",
+    "selection": "工程建议值；完整料号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "NRST 内部上拉可用；外部 10k 上拉作为本轮建议。"
+  },
+  "C31": {
+    "group": "复位/启动",
+    "part": "10 kΩ / 1% / 0805",
+    "selection": "工程建议值；完整料号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "NRST 上拉、BOOT0/PB8 下拉。Option bytes 同时核对。"
+  },
+  "C32": {
+    "group": "电机支持",
+    "part": "100 kΩ / 1% / 0805 输入下拉",
+    "selection": "工程建议值；完整料号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "十二路 ULN 输入默认低；上电固件也须全部保持低。"
+  },
+  "C33": {
+    "group": "NFC支持",
+    "part": "10 kΩ / 1% / 0805 CS 上拉",
+    "selection": "工程建议值；完整料号待确认",
+    "purchase": "学校库存；待领用",
+    "notes": "上电默认取消全部 reader 选择；缓冲器 OE 与各 CS 一致。"
+  }
+}

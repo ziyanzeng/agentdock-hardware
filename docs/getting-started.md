@@ -1,37 +1,39 @@
-# AgentDock Hardware
+# Getting started
 
-R1 is a 50 × 100 mm, four-layer review board. Native DRC reports 0 violations, 0 unconnected items and 0 schematic parity issues for the imported subset. ERC remains 2 errors and 13 warnings because the power path and reserved interfaces are incomplete. No physical tests or fabrication release have occurred.
+[中文](zh/getting-started.md) · [Home](../README.md)
 
-- [Design progress and pending decisions](../STATUS.md)
-- [BOM workbook](../bom/BOM.xlsx) and [CSV](../bom/BOM.csv)
-- [Pin assignment and system interfaces](interfaces.md)
-- [Assembly and validation record](assembly-validation.md)
-- [Component sources and download status](../components/INDEX.md)
-- [Schematic PDF](../validation/agentslot_g431_schematic.pdf), [PCB layout PDF](../validation/PCB_LAYOUT_R1.pdf) and [R1 STEP](../mechanical/agentslot_g431_R1_placement.step)
+## Read without installing CAD
 
-## Open and update
+Clone with SSH as shown in the README. Python 3.11+ is sufficient for `status`, `check` and the regression tests. Start with [STATUS.md](../STATUS.md), [schematic PDF](../validation/agentslot_g431_schematic.pdf), [PCB PDF](../validation/PCB_LAYOUT_R1.pdf) and [BOM](../bom/README.md).
 
-Open `agentslot_g431.kicad_pro` in KiCad 10.0.6 with its standard libraries installed. The existing KiCad basename is retained so schematic/board links stay stable. `fp-lib-table` loads the local `AgentDock.pretty` USB footprint. Only its off-board silk differs from the bundled USB4085 footprint; pads and pin numbering are unchanged. Exact USB ordering code remains pending.
-
-```text
-agentdock-hardware/
-  agentslot_g431.kicad_pro / .kicad_sch / .kicad_pcb
-  ECE445_BOM_EN.xlsx / ECE445_BOM_ZH.xlsx
-  BOM_EN.csv / BOM_ZH.csv
-  DESIGN_PROGRESS_EN.md / DESIGN_PROGRESS_ZH.md
-  PIN_ASSIGNMENT_PLAN_EN.md / PIN_ASSIGNMENT_PLAN_ZH.md
-  ASSEMBLY_AND_VALIDATION_EN.md / ASSEMBLY_AND_VALIDATION_ZH.md
-  AgentDock.pretty/       # project USB footprint
-  components/            # original specification, PDFs, package CAD, manifests
-  mechanical/            # current board STEP and future enclosure CAD
-  reports/               # current ERC, DRC, PDF, netlist, hashes
-  scripts/               # current design verification utility
+```bash
+python3 tools/hw.py status --json
+python3 tools/hw.py check
+python3 -m unittest discover -s tools/tests
 ```
 
-Root documents are the main entry points. Keep English and Chinese synchronized. Selection, procurement, reference download, schematic, routing and physical validation are independent statuses. Update `components/bom_catalog.json` and its English translations together with both BOM/CSV variants; do not rerun old one-shot generators over later edits. When editing in KiCad, close/reload stale editors before replacing files externally.
+## Open and edit the design
 
-Git ignores editor locks, local preferences/history, runtime links, preview caches, archived scripts and routing experiments. Final validation evidence, source PDFs/DOCX, current STEP, BOMs and native KiCad files are tracked. The former adjacent `components` path remains a local compatibility symlink; canonical data now lives in this repository.
+Install KiCad **10.0.6** with its symbol, footprint and 3D libraries. Open `pcb/agentslot_g431.kicad_pro` through the KiCad project manager, then open its schematic and PCB. The `agentslot_g431` basename is retained to preserve project associations. The local `AgentDock` USB footprint is resolved through `pcb/fp-lib-table` and `${KIPRJMOD}`. Standard package models use `${KICAD10_3DMODEL_DIR}`.
 
-Firmware is tracked separately in `agentdock-firmware`, intentionally empty at this stage. Its future scope is the STM32 project, board configuration, motor/NFC/Hall drivers, USB firmware and programming/debug documentation.
+Checkpoint: one A2 schematic, a 50 × 100 mm four-layer board, 37 footprints including four proposed holes. Missing standard 3D models indicate an incomplete library installation, not a missing custom enclosure model. The whole-device enclosure has not been designed here.
 
-Private repositories: [hardware](https://github.com/ziyanzeng/agentdock-hardware) and [firmware](https://github.com/ziyanzeng/agentdock-firmware). Hardware tracks the R1 review baseline; firmware has no committed content.
+Before editing, read the [interface contract](interfaces.md) and coordinate the affected file in an Issue. Save/close stale editors before an external change and reopen from the new path. Do not save an old root-path project window over the migrated project.
+
+## Generate the BOM
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r tools/requirements.txt
+python3 tools/hw.py bom
+python3 tools/hw.py bom --check
+```
+
+Windows activation is `.venv\Scripts\activate`; use the same Python commands afterward. No Codex runtime, local dependency symlink or cloud service is required. Edit [catalog.json](../bom/catalog.json), not the workbook output.
+
+## Refresh electrical evidence
+
+Save the native design, then run `python3 tools/hw.py verify --record`. `KICAD_CLI` and `KICAD_PYTHON` can point to the CLI and a Python interpreter with matching `pcbnew`; the standard Mac install is detected. On other systems explicitly configure them if they are not on PATH. The current ERC findings produce exit 1 while still recording completed checks. Tool errors produce exit 2 and do not replace the current record.
+
+Then run `python3 tools/hw.py docs` and `python3 tools/hw.py check`. See [tool contracts](../tools/README.md) for output fields and failure behavior. Verification does not refill/save the PCB or automatically approve fabrication.

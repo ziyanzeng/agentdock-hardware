@@ -1,8 +1,9 @@
-# Local application state / 本机应用状态
+# Local OS/editor state and temporary experiments
 .DS_Store
 .history/
 .coordination/
 .local/
+.venv/
 *.kicad_prl
 *.lck
 ~$*
@@ -10,9 +11,6 @@
 *-backups/
 *.bak
 *.tmp
-*.log
-
-# Runtime links, caches and scratch outputs / 运行时、缓存及临时输出
 node_modules
 __pycache__/
 *.pyc
@@ -20,9 +18,8 @@ __pycache__/
 components/previews/
 reports/experiments/
 reports/previews/
+validation/previews/
 scripts/archive/
-
-# Legacy local aliases; canonical BOMs live at repository root
-# 旧路径本机兼容入口；正式 BOM 在仓库根目录
+# Local compatibility aliases retained for earlier workspace links
 components/ECE445_BOM_*.xlsx
 components/BOM_*.csv

@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "name": "AgentDock Hardware",
+  "revision": "R1",
+  "stage": "review",
+  "fabrication_ready": false,
+  "physical_validation_performed": false,
+  "repository": "https://github.com/ziyanzeng/agentdock-hardware",
+  "firmware_repository": "https://github.com/ziyanzeng/agentdock-firmware",
+  "host_repository": "https://github.com/ziyanzeng/agent-session-manager",
+  "kicad_version": "10.0.6",
+  "board_target_mm": [
+    50,
+    100
+  ],
+  "copper_layers": 4,
+  "paths": {
+    "pcb": "pcb/agentslot_g431.kicad_pcb",
+    "schematic": "pcb/agentslot_g431.kicad_sch",
+    "project": "pcb/agentslot_g431.kicad_pro",
+    "pin_intent": "validation/pin_net_intent.json",
+    "evidence": "validation/verification.json",
+    "bom": "bom/catalog.json",
+    "bom_translation": "bom/zh-CN.json"
+  },
+  "modules": [
+    {
+      "id": "mcu",
+      "name": "MCU / decoupling",
+      "name_zh": "MCU / 去耦",
+      "status": "drawn",
+      "status_zh": "已绘制",
+      "summary": "U1 and C1–C10 drawn; supply startup and powered tests pending.",
+      "summary_zh": "U1 与 C1–C10 已画；供电启动与上电测试待完成。",
+      "blockers": [
+        "power",
+        "release"
+      ]
+    },
+    {
+      "id": "motor",
+      "name": "Motor control / Hall",
+      "name_zh": "电机控制 / Hall",
+      "status": "partial",
+      "status_zh": "部分完成",
+      "summary": "Two driver functions and 12 phase GPIOs routed; Hall and final high-current paths pending.",
+      "summary_zh": "两组驱动与 12 路相位 GPIO 已布；Hall 与最终大电流路径待完成。",
+      "blockers": [
+        "motor-hall",
+        "connectors"
+      ]
+    },
+    {
+      "id": "debug",
+      "name": "SWD / boot / reset",
+      "name_zh": "SWD / 启动 / 复位",
+      "status": "drawn",
+      "status_zh": "已绘制",
+      "summary": "Custom five-pin J1 and reset/boot network drawn; adapter and button selection pending.",
+      "summary_zh": "自定义五针 J1 与复位启动网络已画；转接线与按键选型待完成。",
+      "blockers": [
+        "connectors"
+      ]
+    },
+    {
+      "id": "usb",
+      "name": "USB-C",
+      "name_zh": "USB-C",
+      "status": "partial",
+      "status_zh": "部分完成",
+      "summary": "Data/CC/DBCC mapped; J2 candidate/DNP; protection, startup and impedance review pending.",
+      "summary_zh": "数据/CC/DBCC 已分配；J2 候选且 DNP；保护、启动与阻抗审阅待完成。",
+      "blockers": [
+        "usb",
+        "power"
+      ]
+    },
+    {
+      "id": "nfc",
+      "name": "NFC",
+      "name_zh": "NFC",
+      "status": "partial",
+      "status_zh": "部分完成",
+      "summary": "SPI and reader control nets drawn; buffer, branch switch and final harness pending.",
+      "summary_zh": "SPI 与读卡器控制网已画；缓冲器、支路开关与最终线束待完成。",
+      "blockers": [
+        "nfc",
+        "connectors"
+      ]
+    },
+    {
+      "id": "power",
+      "name": "Power / protection",
+      "name_zh": "电源 / 保护",
+      "status": "reserved",
+      "status_zh": "预留",
+      "summary": "Rail names and enable/fault GPIOs reserved; regulator, switches, protection and bulk incomplete.",
+      "summary_zh": "电源网名及使能/故障 GPIO 已预留；稳压器、开关、保护与大电容未完成。",
+      "blockers": [
+        "power"
+      ]
+    },
+    {
+      "id": "mechanical",
+      "name": "Mechanics",
+      "name_zh": "机械",
+      "status": "provisional",
+      "status_zh": "暂定",
+      "summary": "Board placement STEP exists; external modules, enclosure and final holes unvalidated.",
+      "summary_zh": "已有板级布局 STEP；外部模块、外壳和最终孔位未验证。",
+      "blockers": [
+        "mechanical"
+      ]
+    }
+  ],
+  "blockers": [
+    {
+      "id": "parts",
+      "title": "Freeze exact parts and reconcile procurement",
+      "title_zh": "确认完整料号与采购状态",
+      "milestone": "Bench Validation",
+      "area": "parts",
+      "type": "decision",
+      "priority": "P0",
+      "description": "Confirm USB suffix, loose SOIC driver, regulator, switches, Hall sensor, buffer, protection, passives and connectors. Record actual school stock and deliveries separately from proposed selections.",
+      "description_zh": "核对 USB 后缀、独立 SOIC 驱动、电源、Hall、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。",
+      "acceptance": [
+        "Exact MPN, package, quantity and source recorded by BOM ID.",
+        "Purchase, school pickup and delivery evidence recorded; unknown prices remain blank.",
+        "Both BOM exports and component references regenerated."
+      ],
+      "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/1",
+      "owner": null,
+      "issue_number": 1
+    },
+    {
+      "id": "power",
+      "title": "Complete and review the power and protection path",
+      "title_zh": "完成并审阅电源与保护电路",
+      "milestone": "Design Completion",
+      "area": "power",
+      "type": "design",
+      "priority": "P0",
+      "description": "Resolve always-on logic startup, 3 A qualification, default-off motor switch, NFC switching, LDO thermal budget, inrush-controlled bulk and ESD/TVS.",
+      "description_zh": "闭合常供逻辑启动、3 A 资格、默认关闭电机支路、NFC 开关、LDO 热预算、受控浪涌电容及 ESD/TVS。",
+      "acceptance": [
+        "Part limits, startup sequence and current/thermal budget documented.",
+        "Exact schematic symbols and footprints added with real power sources.",
+        "ERC power errors resolved through circuit completion; no masking power flags."
+      ],
+      "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/2",
+      "owner": null,
+      "issue_number": 2
+    },
+    {
+      "id": "motor-hall",
+      "title": "Validate one motor, driver and Hall homing path",
+      "title_zh": "验证单电机、驱动与 Hall 回零",
+      "milestone": "Bench Validation",
+      "area": "motor",
+      "type": "validation",
+      "priority": "P0",
+      "description": "Measure winding order/current, ULN drop/temperature, Hall supply/polarity and repeatable home detection. US5881 is not a direct 3.3 V choice.",
+      "description_zh": "测量绕组顺序与电流、ULN 压降和温度、Hall 供电极性与回零重复性；US5881 不能直接作为 3.3 V 方案。",
+      "acceptance": [
+        "Exact parts, setup, limits and measured evidence recorded.",
+        "Homing and fault/stall behavior exercised.",
+        "Results inform connector order and current routing."
+      ],
+      "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/3",
+      "owner": null,
+      "issue_number": 3
+    },
+    {
+      "id": "nfc",
+      "title": "Validate NFC channel operation and shared MISO isolation",
+      "title_zh": "验证 NFC 单通道与共享 MISO 隔离",
+      "milestone": "Bench Validation",
+      "area": "nfc",
+      "type": "validation",
+      "priority": "P0",
+      "description": "Confirm actual module pin order, voltage, CS/reset/IRQ behavior and MISO tri-state isolation before populating the proposed buffer and reader power switch.",
+      "description_zh": "在安装缓冲器和读卡器电源开关前，确认模块实际线序、电压、CS/reset/IRQ 及 MISO 三态隔离。",
+      "acceptance": [
+        "One reader/tag read/write test and reset/power-cycle evidence saved.",
+        "Three-channel CS/MISO contention behavior measured.",
+        "Selected buffer and harness pinout documented."
+      ],
+      "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/4",
+      "owner": null,
+      "issue_number": 4
+    },
+    {
+      "id": "usb",
+      "title": "Review USB-C startup, qualification and data routing",
+      "title_zh": "审阅 USB-C 启动、资格判断与数据布线",
+      "milestone": "Design Completion",
+      "area": "usb",
+      "type": "design",
+      "priority": "P0",
+      "description": "Confirm UCPD/DBCC behavior, source qualification, VBUS sense and protection. Complete differential routing against a manufacturer stackup.",
+      "description_zh": "确认 UCPD/DBCC 行为、供电资格、VBUS 检测与保护；按厂家叠层完成差分布线。",
+      "acceptance": [
+        "PA11 D− / PA12 D+ and separate CC1/CC2 independently checked.",
+        "Connector suffix, orientation and edge clearance accepted.",
+        "USB return path and impedance reviewed; enumeration and recovery tested when firmware exists."
+      ],
+      "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/5",
+      "owner": null,
+      "issue_number": 5
+    },
+    {
+      "id": "connectors",
+      "title": "Freeze external connectors and debug adapter pinouts",
+      "title_zh": "确定外部连接器和调试转接线序",
+      "milestone": "Design Completion",
+      "area": "interfaces",
+      "type": "decision",
+      "priority": "P1",
+      "description": "Replace logical J3–J8 harnesses with selected keyed connectors; settle Hall harness and custom J1 debug adapter. Logical order is not a module mating order.",
+      "description_zh": "将 J3–J8 逻辑线束换成选定的带键连接器；确定 Hall 线束与自定义 J1 调试转接。逻辑顺序不等于模块配对线序。",
+      "acceptance": [
+        "Mating connector IDs, orientation and pin-by-pin wiring reviewed.",
+        "Physical footprints included in the PCB and BOM.",
+        "Custom SWD adapter agrees with VTref/SWDIO/SWCLK/GND/NRST."
+      ],
+      "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/6",
+      "owner": null,
+      "issue_number": 6
+    },
+    {
+      "id": "mechanical",
+      "title": "Validate enclosure fit and fabrication stackup",
+      "title_zh": "核对外壳装配与厂家叠层",
+      "milestone": "Design Completion",
+      "area": "mechanical",
+      "type": "validation",
+      "priority": "P1",
+      "description": "Measure actual external modules and motor geometry; review provisional holes, USB overhang and cable clearance. Obtain four-layer stackup and manufacturing limits.",
+      "description_zh": "测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。",
+      "acceptance": [
+        "Assembly CAD uses measured module envelopes and selected connectors.",
+        "50 × 100 mm substrate target, holes and 2.51 mm USB overhang reviewed.",
+        "Stackup, drill, clearance and copper/current requirements recorded."
+      ],
+      "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/7",
+      "owner": null,
+      "issue_number": 7
+    },
+    {
+      "id": "release",
+      "title": "Complete electrical review and fabrication acceptance",
+      "title_zh": "完成电气审阅与制造验收",
+      "milestone": "Fabrication Review",
+      "area": "pcb",
+      "type": "validation",
+      "priority": "P0",
+      "description": "Close missing circuits and exact parts, rerun current ERC/DRC/parity and inspect the assembly. A clean imported subset alone is not release approval.",
+      "description_zh": "补齐缺失电路与料号，重新执行 ERC/DRC/一致性检查并审阅装配；已导入子集布线通过不等于制造批准。",
+      "acceptance": [
+        "All preceding design/bench prerequisites have evidence and review.",
+        "Current ERC/DRC/parity and documented advisory rules reviewed.",
+        "Independent pin review, physical fit and release checklist accepted before Gerber/drill export."
+      ],
+      "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/8",
+      "owner": null,
+      "issue_number": 8
+    }
+  ]
+}
