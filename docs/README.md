@@ -19,3 +19,5 @@ English is canonical. [translations.json](translations.json) pairs team pages wi
 - [Motor photo inspection and six-pin harness](motor-interface.md)
 - [Actual track widths, USB selection and test points](routing-widths.md)
 - [Mac power budget, motor retention and school-stock review](power-feasibility.md)
+
+- [Purchased NFC readers, remote Hall probes and reset recovery](remote-sensors.md)

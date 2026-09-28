@@ -110,3 +110,7 @@ Recommended mechanical direction: include the flap retaining lip/spring and Hall
 | Design release | Complete power/protection, close ERC, review current DRC/parity, connector ratings, stackup, fit and independent pin review. | Not performed |
 
 The next actionable step is to settle the active-IC shortlist with the team and build the protected power/motor prototype. Circuit drawing can proceed from reviewed parts; fabrication must wait for the evidence above. No parts have been ordered by this review.
+
+### Ordered-sensor update, 2026-09-28
+
+The user has now ordered HiLetgo B07VLDSYRW readers and DRV5023AJELPGMQ1 sensors. Reserve 15 mA for three Hall heads/pull-ups **inside** the existing 0.60 A logic allocation. Keep Hall on logic power so motor/NFC shutdown does not disable sensing. The seller reader peak claim is not substituted for load measurement. Startup homing is accepted; see [remote sensor and recovery plan](remote-sensors.md).

@@ -19,3 +19,5 @@
 - [电机实物核对与六针线束](motor-interface.md)
 - [实际线宽、USB 选型与测试点](routing-widths.md)
 - [Mac 供电预算、电机断电保持与学校库存](power-feasibility.md)
+
+- [已购NFC、外置Hall探头与复位恢复](remote-sensors.md)

@@ -12,10 +12,12 @@
 | Custom five-pin SWD | J1 is VTref, SWDIO, SWCLK, GND, NRST | Drawn; not a standard Cortex 10-pin header |
 | USB4085-GF-A selected (2026-09-28) | Assignment footprint and GCT USB 2.0 pinout/PCN checked; school source confirmed by user | DNP removed; pickup count, protection and host-current qualification remain open |
 | Keep raw reader MISO nets separate | Isolation part and exact reader behavior not yet settled | Buffer unselected; reader test pending |
-| Reject direct 3.3 V US5881 assumption | Minimum supply is 3.5 V | Hall selection remains open |
+| Reject direct 3.3 V US5881 assumption | Minimum supply is 3.5 V | Superseded by ordered DRV5023AJELPGMQ1; remote circuit pending |
 | Four layers, 50 × 100 mm target | User-defined initial board envelope | R1 laid out; final density/stackup/mechanics pending |
 | External motor modules / 1×6 headers (2026-09-28) | User photos show ULN2003AN driver boards and 5 V motors; user selected six-pin mainboard interfaces | U2/U3 removed; J3–J5 pins 1–4=IN1–IN4, 5=5V_MOTOR, 6=GND; exact header rating and module power polarity pending |
 
 Future decisions belong in a linked Issue with options, evidence, selected outcome and affected BOM/net/interface records. Summarize accepted outcomes here with a date; preserve superseded reasoning as history rather than leaving two conflicting active specifications.
 
 2026-09-28: user requires three motors to operate simultaneously and limits initial host qualification to the 2024 14-inch M4 Pro MacBook Pro with direct C-to-C. Budget includes continuous holding; passive retention and exact active ICs remain open. [Calculations and evidence gates](power-feasibility.md).
+
+2026-09-28: user ordered HiLetgo B07VLDSYRW and DRV5023AJELPGMQ1. Each slot has an external reader and remote Hall head. One unique magnet establishes home; startup homing followed by step counting is accepted. [Remote sensor design](remote-sensors.md).

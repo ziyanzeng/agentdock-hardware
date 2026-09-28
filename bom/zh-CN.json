@@ -22,10 +22,10 @@
   },
   "C04": {
     "group": "NFC",
-    "part": "hiBCTR MFRC522 breakout，3-pack / B0FR4ZG4R2",
-    "selection": "已确认模块选型",
-    "purchase": "未购买",
-    "notes": "Amazon 页面当前无法读取价格；IC 手册已下载，模块 CAD/接口方向须实物核实。"
+    "part": "HiLetgo RC522 外接读卡模块三套装 / B07VLDSYRW",
+    "selection": "用户确认准确模块链接",
+    "purchase": "用户确认已下单；到货数量及实付价格待记录",
+    "notes": "替代旧 hiBCTR B0FR4ZG4R2。需要三块读卡板，3.3V SPI、外接线束。$9.99为2026-09-28公开三套装标价，不是订单实付。卖家40×60mm/峰值<30mA及照片线序需到货核实。附送S50卡不替代NTAG215。见docs/zh/remote-sensors.md。"
   },
   "C05": {
     "group": "NFC",
@@ -78,17 +78,17 @@
   },
   "C12": {
     "group": "反馈",
-    "part": "数字 Hall 开关 ×3（US5881 仅为原文示例）",
-    "selection": "待确认；本轮跳过",
-    "purchase": "未购买",
-    "notes": "US5881 最低供电 3.5 V，与原文 3.3 V 不符；DRV5033 仅作为备选资料，无选型承诺。"
+    "part": "TI DRV5023AJELPGMQ1，LPG / TO-92-3 外置Hall传感器",
+    "selection": "用户确认完整料号",
+    "purchase": "用户确认已下单；到货数量及实付价待记录",
+    "notes": "三块外置探头，不装主板。3.3V供电；LPG引脚1=VCC、2=GND、3=开漏OUT。每个转鼓一颗零位磁铁；已接受启动回零再按步数定位。探头电容、主板上拉和线束单列；磁间隙及回零测试待完成。"
   },
   "C13": {
     "group": "反馈",
     "part": "3×1.5 mm 钕磁铁",
     "selection": "规格候选；完整料号待确认",
     "purchase": "采购状态待核实",
-    "notes": "磁极/吸合距离/机械间隙必须和 Hall 实测。"
+    "notes": "每个转鼓一颗唯一零位磁铁，配DRV5023AJELPGMQ1，南极朝向传感器标记面。3×1.5mm仍只是尺寸候选，牌号、固定方式、间隙、来源和采购状态未确认。"
   },
   "C14": {
     "group": "电源",
@@ -142,16 +142,16 @@
   "C21": {
     "group": "连接器",
     "part": "NFC 8-pin 插座/线束",
-    "selection": "功能已确认；物理系列/顺序待确认",
+    "selection": "三组外接模块线束已确认；连接器系列待定",
     "purchase": "学校库存；待领用",
-    "notes": "临时板端逻辑顺序见 docs/interfaces.md；不得当作模块直插 footprint。"
+    "notes": "J6-J8逻辑线序保持3V3、GND、SCK、MOSI、MISO_RAW、CS、RST、IRQ。按HiLetgo丝印交叉配线，不能按编号直通；SDA为SPI片选。见docs/zh/remote-sensors.md。"
   },
   "C22": {
     "group": "连接器",
-    "part": "Hall 3-pin 插座/线束",
-    "selection": "待确认；本轮跳过",
-    "purchase": "学校库存；待领用",
-    "notes": "供电方案随 Hall 选型决定。"
+    "part": "三组三芯防反插Hall线束及主板/探头配套连接器",
+    "selection": "外接接口已规划；连接器完整料号/封装待定",
+    "purchase": "未采购／准确学校库存待核实",
+    "notes": "拟定主板J9-J11：1=3V3_LOGIC、2=GND、3=Hall OUT，接PA0/PA1/PA2。每组含两端配套连接器和线缆。探头随逻辑常供电，独立于电机/NFC开关。见docs/zh/remote-sensors.md。"
   },
   "C23": {
     "group": "显示",
@@ -243,5 +243,40 @@
     "selection": "功能需要；完整料号和拓扑待定",
     "purchase": "公开学校目录未见精确型号；未采购",
     "notes": "TPS25947 系列为讨论候选；具体变体、过压/限流阈值、启动安全工作区及2×2mm QFN装配方案仍待定。需与电机支路 C15、TVS C18 协同，尚未加入电路。见 docs/zh/power-feasibility.md。"
+  },
+  "C36": {
+    "group": "Hall探头",
+    "part": "外置Hall载板PCB，不含单列传感器和无源器件",
+    "selection": "工程方案；尚未实施",
+    "purchase": "未采购",
+    "notes": "提议三块相同12×18mm空间，连接器、安装及布局待定；原生探头PCB尚未创建。"
+  },
+  "C37": {
+    "group": "Hall配套",
+    "part": "每块外置探头100nF陶瓷去耦电容",
+    "selection": "工程方案；尚未实施",
+    "purchase": "未采购",
+    "notes": "拟置Hall第1/2脚旁；封装、介质和完整料号待定。"
+  },
+  "C38": {
+    "group": "Hall配套",
+    "part": "主板Hall输出4.7kΩ上拉到3V3_LOGIC",
+    "selection": "工程方案；尚未实施",
+    "purchase": "未采购",
+    "notes": "每路Hall输出线一颗。拟定数值；原生电路/完整料号待定。"
+  },
+  "C39": {
+    "group": "Hall配套",
+    "part": "主板Hall MCU输入220Ω串联电阻",
+    "selection": "工程方案；尚未实施",
+    "purchase": "未采购",
+    "notes": "插座/上拉后、MCU输入前。拟定数值，不能替代ESD钳位；料号/电路待定。"
+  },
+  "C40": {
+    "group": "Hall配套",
+    "part": "可选1nF Hall输入滤波，初始DNP",
+    "selection": "工程方案；尚未实施",
+    "purchase": "未采购",
+    "notes": "拟预留三处封装；线缆噪声/时序验证前装配数量为零，完整料号待定。"
   }
 }

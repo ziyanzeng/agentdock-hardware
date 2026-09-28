@@ -12,7 +12,7 @@ Hardware owns electrical limits, connector orientation, supply sequencing, board
 
 The single A2 schematic has six visual regions. R1 imports 40 schematic footprints (including six test pads) and adds four board-only mounting holes. J3–J5 are provisional six-pin mainboard headers for the purchased external motor drivers; J6–J8 NFC connectors remain excluded pending physical selection. The four-layer substrate is 50 × 100 mm; F.Cu/B.Cu carry signals, In1 is ground and In2 is a continuous 3V3 plane. USB connector body overhang is approximately 2.51 mm.
 
-MCU support, phase-control wiring, debug and portions of USB/NFC are present. Regulator, protected load switches, ESD/TVS, Hall parts, MISO buffer and final harnesses are unresolved. The STEP is a board placement model, not an enclosure or whole-device model. See [status](../STATUS.md) and the [review record](design-review.md).
+MCU support, phase-control wiring, debug and portions of USB/NFC are present. Regulator, protected load switches, ESD/TVS, remote Hall circuits, MISO buffer and final harnesses remain incomplete. HiLetgo B07VLDSYRW and DRV5023AJELPGMQ1 are selected and ordered; see the [remote-sensor plan](remote-sensors.md). The STEP is a board placement model, not an enclosure or whole-device model. See [status](../STATUS.md) and the [review record](design-review.md).
 
 ## Sources of truth
 

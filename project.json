@@ -43,8 +43,8 @@
       "name_zh": "电机控制 / Hall",
       "status": "partial",
       "status_zh": "部分完成",
-      "summary": "Three external ULN2003AN modules via J3–J5 six-pin mainboard headers; 12 GPIO controls and 1 mm supply bus routed. Header MPN/rating, polarity, Hall and bench tests pending.",
-      "summary_zh": "三块外置 ULN2003AN 模块经 J3–J5 六针主板排针连接；12 路 GPIO 与 1 mm 供电干线已布。排针完整料号/额定值、极性、Hall 和台架测试待完成。",
+      "summary": "External motor interfaces routed. DRV5023AJELPGMQ1 ordered; three remote Hall heads and J9-J11 planned, not drawn. Startup homing then step counting accepted; magnet, harness and validation pending.",
+      "summary_zh": "外置电机接口已布线；DRV5023AJELPGMQ1已下单，三块外置Hall探头及J9-J11已规划、未画入。已接受启动回零后按步数定位；磁铁、线束和验证待完成。",
       "blockers": [
         "motor-hall",
         "connectors"
@@ -81,8 +81,8 @@
       "name_zh": "NFC",
       "status": "partial",
       "status_zh": "部分完成",
-      "summary": "SPI and reader control nets drawn; buffer, branch switch and final harness pending.",
-      "summary_zh": "SPI 与读卡器控制网已画；缓冲器、支路开关与最终线束待完成。",
+      "summary": "HiLetgo B07VLDSYRW three-reader kit ordered; external module labels inspected. SPI/control nets drawn; final harness, isolation buffer and reader power pending.",
+      "summary_zh": "HiLetgo B07VLDSYRW三读卡套装已下单，已核对公开模块线序。SPI/控制网已画；最终线束、隔离缓冲器与读卡供电待完成。",
       "blockers": [
         "nfc",
         "connectors"
@@ -122,8 +122,8 @@
       "area": "parts",
       "type": "decision",
       "priority": "P0",
-      "description": "Record USB pickup; confirm motor header rating and module inventory, regulator, switches, Hall sensor, buffer, protection, passives and connectors. Record actual school stock and deliveries separately from proposed selections.",
-      "description_zh": "记录 USB 领取；核对电机排针额定值与模块库存、电源、Hall、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。",
+      "description": "Record USB pickup; confirm motor header rating and module inventory, regulator, switches, Hall carrier/magnets, buffer, protection, passives and connectors. Record actual school stock and deliveries separately from proposed selections.",
+      "description_zh": "记录 USB 领取；核对电机排针额定值与模块库存、电源、Hall载板/磁铁、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。",
       "acceptance": [
         "Exact MPN, package, quantity and source recorded by BOM ID.",
         "Purchase, school pickup and delivery evidence recorded; unknown prices remain blank.",
@@ -161,8 +161,8 @@
       "area": "motor",
       "type": "validation",
       "priority": "P0",
-      "description": "Verify the purchased external ULN2003AN module supply polarity/jumper, 3.3 V input drive, winding order/current and driver temperature; then Hall supply/polarity and repeatable home detection. US5881 is not a direct 3.3 V choice.",
-      "description_zh": "核对已购外置 ULN2003AN 模块电源极性/跳帽、3.3V 输入驱动、绕组顺序/电流及驱动温度，再验证 Hall 供电极性与回零重复性；US5881 不能直接作为 3.3V 方案。",
+      "description": "Validate the purchased external motor module and DRV5023AJELPGMQ1 on a remote probe. Check 3.3 V control, coil/current/thermal behavior, south-pole gap margin and bounded homing. Startup homing then step-count positioning is accepted; test stuck/missing signals and power loss mid-move. See docs/remote-sensors.md.",
+      "description_zh": "验证外置电机模块及装在远端探头上的DRV5023AJELPGMQ1：3.3V控制、绕组电流/温升、南极间隙余量和有限回零。已接受启动回零后按步数定位，测试信号卡死/缺失及运动中断电。见docs/zh/remote-sensors.md。",
       "acceptance": [
         "Exact parts, setup, limits and measured evidence recorded.",
         "Homing and fault/stall behavior exercised.",
@@ -180,8 +180,8 @@
       "area": "nfc",
       "type": "validation",
       "priority": "P0",
-      "description": "Confirm actual module pin order, voltage, CS/reset/IRQ behavior and MISO tri-state isolation before populating the proposed buffer and reader power switch.",
-      "description_zh": "在安装缓冲器和读卡器电源开关前，确认模块实际线序、电压、CS/reset/IRQ 及 MISO 三态隔离。",
+      "description": "Validate ordered HiLetgo B07VLDSYRW readers via three external harnesses. Confirm received pin labels, 3.3 V load, reset/IRQ, MISO isolation, RF spacing and tag compatibility. Module photos do not establish received-board behavior.",
+      "description_zh": "用三组外接线束验证已下单HiLetgo B07VLDSYRW：核对到货线序、3.3V负载、复位/IRQ、MISO隔离、射频间距和标签兼容；商品照片不能证明到货板行为。",
       "acceptance": [
         "One reader/tag read/write test and reset/power-cycle evidence saved.",
         "Three-channel CS/MISO contention behavior measured.",

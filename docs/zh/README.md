@@ -47,7 +47,7 @@ flowchart LR
     Power -.-> MCU
     MCU -->|12 路相位 GPIO| Drivers[三块外置 ULN2003AN 模组]
     Drivers --> Motors[三个外部步进电机]
-    Hall[Hall 回零：料号待定] -.-> MCU
+    Hall[三块外置 DRV5023 Hall 探头] -.-> MCU
     MCU <-->|SPI 与独立控制| NFC[三个外部 MFRC522 读卡器]
     NFC <-->|射频| Tags[NTAG215 标签]
 ```

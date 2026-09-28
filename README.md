@@ -47,7 +47,7 @@ flowchart LR
     Power -.-> MCU
     MCU -->|12 phase GPIOs| Drivers[Three external ULN2003AN modules]
     Drivers --> Motors[Three external steppers]
-    Hall[Hall homing: part pending] -.-> MCU
+    Hall[Three remote DRV5023 Hall heads] -.-> MCU
     MCU <-->|SPI and per-reader control| NFC[Three external MFRC522 readers]
     NFC <-->|RF| Tags[NTAG215 tags]
 ```

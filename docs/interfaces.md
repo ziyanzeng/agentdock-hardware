@@ -8,7 +8,7 @@
 
 - User-confirmed: G431 MCU, three ELEGOO 28BYJ-48 motors, ULN2003A driver function, three external MFRC522 readers, NTAG215 media, four layers.
 - **USB4085-GF-A is selected** for USB 2.0 data and 5 V input. The prior CAD assignment uses the USB4085 footprint; the user confirms the school supply channel. J2 DNP is removed. Pickup count and received-part inspection remain separate. [GCT product page](https://gct.co/connector/usb4085) and [2023 PCN](../components/datasheets/USB4085/USB4085_PCN_20230426.pdf) confirm applicability and unchanged PCB footprint.
-- Unknown 3.3 V regulator, high-side switches, ESD/TVS, Hall parts, exact motor-header MPNs and final NFC connectors and MISO buffer package are omitted. Their signal/connection requirements are recorded below. There is no closed operational power path yet.
+- Unknown 3.3 V regulator, high-side switches, ESD/TVS, remote Hall carrier/connectors, exact motor-header MPNs and final NFC connectors and MISO buffer package are omitted. Their signal/connection requirements are recorded below. There is no closed operational power path yet.
 - Support capacitor/resistor values and the custom SWD header are engineering proposals. They are not silently promoted to purchased or team-approved exact MPNs.
 - Motor GPIOs move to PC0–PC11; this resolves the source document's PB4/PB6 conflict with UCPD. Stepper phases are ordinary GPIO outputs sequenced by a timer; dedicated PWM channels are not required.
 
@@ -132,7 +132,7 @@ Pending 74x125 standard 14-pin function mapping: reader1 raw MISO→A1/2, CS1→
 
 ## Unresolved work that changes the board
 
-Select exact power/protection/Hall/buffer parts and final connectors; establish the operating/current/thermal budget; verify USB source qualification/startup and firmware clocks; measure external module/motor geometry; define mounting holes, board outline and four-layer stackup; add final bulk capacitors and indicators; complete every signal and power net; rerun ERC/DRC and review the 3D fit. No fabricated-board readiness is implied by the partial layout.
+Select exact power/protection/buffer parts, implement the selected remote Hall sensor circuit, and finalize connectors; establish the operating/current/thermal budget; verify USB source qualification/startup and firmware clocks; measure external module/motor geometry; define mounting holes, board outline and four-layer stackup; add final bulk capacitors and indicators; complete every signal and power net; rerun ERC/DRC and review the 3D fit. No fabricated-board readiness is implied by the partial layout.
 
 ## Sources
 
@@ -150,3 +150,7 @@ Select exact power/protection/Hall/buffer parts and final connectors; establish 
 The PCB now targets 50 × 100 mm. Logical pin/net assignments are unchanged. J2 uses the unmodified standard `Connector_USB:USB_C_Receptacle_GCT_USB4085` footprint from CAD-assignment. The custom USB library was removed; two board-edge silk warnings are individually excluded by explicit user instruction and remain documented. USB4085-GF-A is now selected and fitted (not DNP). See the mechanical README for its board-edge alignment.
 
 Test-point pin 1: TP1=`VBUS_RAW`, TP2=`GND`, TP3=`3V3_LOGIC`, TP4=`GND`, TP5=`5V_MOTOR`, TP6=`NRST`. See [routing and probe guide](routing-widths.md).
+
+## Ordered remote sensors — 2026-09-28
+
+HiLetgo B07VLDSYRW readers and DRV5023AJELPGMQ1 Hall sensors are selected and ordered per user. Three external readers use J6–J8; three remote Hall probes will use proposed J9–J11, 1=3V3_LOGIC, 2=GND, 3=OUT, feeding existing PA0/PA1/PA2 reservations. The native Hall connectors and support circuitry are not yet drawn. Startup homing followed by calibrated step counting is accepted. See the [probe circuit, labelled NFC harness and recovery state plan](remote-sensors.md).

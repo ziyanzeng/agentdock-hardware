@@ -15,19 +15,19 @@
 | 模块 | 状态 | 已有内容 / 待完成 | 待办 |
 |---|---|---|---|
 | MCU / 去耦 | 已绘制 | U1 与 C1–C10 已画；供电启动与上电测试待完成。 | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2), [release](https://github.com/ziyanzeng/agentdock-hardware/issues/8) |
-| 电机控制 / Hall | 部分完成 | 三块外置 ULN2003AN 模块经 J3–J5 六针主板排针连接；12 路 GPIO 与 1 mm 供电干线已布。排针完整料号/额定值、极性、Hall 和台架测试待完成。 | [motor-hall](https://github.com/ziyanzeng/agentdock-hardware/issues/3), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
+| 电机控制 / Hall | 部分完成 | 外置电机接口已布线；DRV5023AJELPGMQ1已下单，三块外置Hall探头及J9-J11已规划、未画入。已接受启动回零后按步数定位；磁铁、线束和验证待完成。 | [motor-hall](https://github.com/ziyanzeng/agentdock-hardware/issues/3), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
 | SWD / 启动 / 复位 | 已绘制 | 自定义五针 J1 与复位启动网络已画；转接线与按键选型待完成。 新增六个 4 × 4 mm 方形电源、地和 NRST 裸铜测试点。 | [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
 | USB-C | 部分完成 | 已选定旧作业/学校渠道 USB4085-GF-A，移除 DNP；数据/CC/DBCC 已分配，保护、供电能力判断与阻抗审阅待完成。 已恢复作业标准封装，按用户要求逐项忽略两条纯丝印板边警告。 | [usb](https://github.com/ziyanzeng/agentdock-hardware/issues/5), [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
-| NFC | 部分完成 | SPI 与读卡器控制网已画；缓冲器、支路开关与最终线束待完成。 | [nfc](https://github.com/ziyanzeng/agentdock-hardware/issues/4), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
+| NFC | 部分完成 | HiLetgo B07VLDSYRW三读卡套装已下单，已核对公开模块线序。SPI/控制网已画；最终线束、隔离缓冲器与读卡供电待完成。 | [nfc](https://github.com/ziyanzeng/agentdock-hardware/issues/4), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
 | 电源 / 保护 | 预留 | 电源网名及使能/故障 GPIO 已预留；稳压器、开关、保护与大电容未完成。 | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
 | 机械 | 暂定 | 已有板级布局 STEP；外部模块、外壳和最终孔位未验证。 | [mechanical](https://github.com/ziyanzeng/agentdock-hardware/issues/7) |
 
 ## 当前阻塞项
 
-- [ ] **P0 — [确认完整料号与采购状态](https://github.com/ziyanzeng/agentdock-hardware/issues/1)**: 记录 USB 领取；核对电机排针额定值与模块库存、电源、Hall、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。
+- [ ] **P0 — [确认完整料号与采购状态](https://github.com/ziyanzeng/agentdock-hardware/issues/1)**: 记录 USB 领取；核对电机排针额定值与模块库存、电源、Hall载板/磁铁、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。
 - [ ] **P0 — [完成并审阅电源与保护电路](https://github.com/ziyanzeng/agentdock-hardware/issues/2)**: 验证2024年14英寸M4 Pro MacBook Pro经C-to-C直连的5V/3A取电许可；补齐输入保护、逻辑启动、3.3V稳压热审阅、默认关闭电机/NFC支路、浪涌与ESD/TVS。三台电机须同时运动和保持；整机2A为暂定上限，非实测。见docs/zh/power-feasibility.md。
-- [ ] **P0 — [验证单电机、驱动与 Hall 回零](https://github.com/ziyanzeng/agentdock-hardware/issues/3)**: 核对已购外置 ULN2003AN 模块电源极性/跳帽、3.3V 输入驱动、绕组顺序/电流及驱动温度，再验证 Hall 供电极性与回零重复性；US5881 不能直接作为 3.3V 方案。
-- [ ] **P0 — [验证 NFC 单通道与共享 MISO 隔离](https://github.com/ziyanzeng/agentdock-hardware/issues/4)**: 在安装缓冲器和读卡器电源开关前，确认模块实际线序、电压、CS/reset/IRQ 及 MISO 三态隔离。
+- [ ] **P0 — [验证单电机、驱动与 Hall 回零](https://github.com/ziyanzeng/agentdock-hardware/issues/3)**: 验证外置电机模块及装在远端探头上的DRV5023AJELPGMQ1：3.3V控制、绕组电流/温升、南极间隙余量和有限回零。已接受启动回零后按步数定位，测试信号卡死/缺失及运动中断电。见docs/zh/remote-sensors.md。
+- [ ] **P0 — [验证 NFC 单通道与共享 MISO 隔离](https://github.com/ziyanzeng/agentdock-hardware/issues/4)**: 用三组外接线束验证已下单HiLetgo B07VLDSYRW：核对到货线序、3.3V负载、复位/IRQ、MISO隔离、射频间距和标签兼容；商品照片不能证明到货板行为。
 - [ ] **P0 — [审阅 USB-C 启动、资格判断与数据布线](https://github.com/ziyanzeng/agentdock-hardware/issues/5)**: 确认 UCPD/DBCC 行为、供电资格、VBUS 检测与保护；按厂家叠层完成差分布线。
 - [ ] **P1 — [确定外部连接器和调试转接线序](https://github.com/ziyanzeng/agentdock-hardware/issues/6)**: 确认 J3–J5 六针排针及分接线束的完整料号、额定值与方向；为 J6–J8 NFC 接口选择实物。核对模块电源极性、Hall 线束与自定义 J1 转接。
 - [ ] **P1 — [核对外壳装配与厂家叠层](https://github.com/ziyanzeng/agentdock-hardware/issues/7)**: 测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。 测量转鼓偏心、翻片释放力与断电起动力矩，依据保持余量决定被动卡位，不能用通电保持扭矩代替。

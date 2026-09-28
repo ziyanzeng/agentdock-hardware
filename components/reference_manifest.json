@@ -71,7 +71,7 @@
     "path": "components/datasheets/MFRC522/MFRC522.pdf",
     "url": "https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf",
     "publisher": "NXP",
-    "applicability": "IC datasheet only; not the hiBCTR module mechanical drawing",
+    "applicability": "NXP MFRC522 IC reference for selected HiLetgo B07VLDSYRW module; not its assembly drawing or proof of received chip identity.",
     "retrieved_utc": "2026-09-27T05:25:54.422902+00:00",
     "status": "downloaded",
     "bytes": 833199,
@@ -106,7 +106,7 @@
     "path": "components/datasheets/US5881/us5881.pdf",
     "url": "https://www.melexis.com/-/media/files/documents/datasheets/us5881-datasheet-melexis.pdf",
     "publisher": "Melexis",
-    "applicability": "Unconfirmed sensor; incompatible with direct 3.3 V supply",
+    "applicability": "Historical unselected Hall alternative; superseded by purchased DRV5023AJELPGMQ1 on 2026-09-28.",
     "retrieved_utc": "2026-09-27T05:25:54.518631+00:00",
     "status": "downloaded",
     "bytes": 1119272,
@@ -118,7 +118,7 @@
     "path": "components/datasheets/DRV5033/drv5033.pdf",
     "url": "https://www.ti.com/lit/ds/symlink/drv5033.pdf",
     "publisher": "TI",
-    "applicability": "Alternative sensor only; not user-confirmed",
+    "applicability": "Historical unselected Hall alternative; superseded by purchased DRV5023AJELPGMQ1 on 2026-09-28.",
     "retrieved_utc": "2026-09-27T05:25:54.519478+00:00",
     "status": "downloaded",
     "bytes": 854553,
@@ -210,5 +210,29 @@
     "status": "downloaded",
     "bytes": 358013,
     "sha256": "7c13a37c41223dbde480d38ce57a73abaa671c5ba4eb03ea4cc40789705bff46"
+  },
+  {
+    "id": "DS019",
+    "path": "components/datasheets/DRV5023-Q1/drv5023-q1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/drv5023-q1.pdf",
+    "publisher": "Texas Instruments",
+    "applicability": "DRV5023-Q1 Rev G; selected DRV5023AJELPGMQ1 uses AJ thresholds, E temperature grade and LPG pinout.",
+    "kind": "datasheet",
+    "status": "downloaded",
+    "bytes": 843287,
+    "sha256": "9871642a9ee4fbbf565957af7e3404a84c1215b3cbd573fc59498f47ffcfec8d",
+    "retrieved_utc": "2026-09-28T22:50:57.143306+00:00"
+  },
+  {
+    "id": "INS001",
+    "path": "components/inspection/nfc-2026-09-28/hiletgo-listing-header.png",
+    "url": "https://www.amazon.com/dp/B07VLDSYRW",
+    "publisher": "HiLetgo via Amazon listing",
+    "applicability": "Public product photo inspected in browser; header label evidence only, not received-lot verification or a module CAD drawing.",
+    "kind": "inspection",
+    "status": "downloaded",
+    "bytes": 87186,
+    "sha256": "740bebd39510e4ab61be2da28c9df7e063b529eb6e67957b1e22b8fb85a6429e",
+    "retrieved_utc": "2026-09-28T22:52:27.185174+00:00"
   }
 ]

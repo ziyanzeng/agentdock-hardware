@@ -8,7 +8,7 @@
 
 - 用户已确认：G431、三个 ELEGOO 28BYJ-48 电机、ULN2003A 驱动功能、三个外接 MFRC522 reader、NTAG215、四层 PCB。
 - **已选定 USB4085-GF-A**，适用 USB 2.0 数据及 5V 输入。旧 CAD assignment 使用 USB4085 封装，用户确认学校供货渠道；J2 已移除 DNP。实际领取数量及到货检查单独记录。[GCT 官网](https://gct.co/connector/usb4085)与[2023 PCN](../../components/datasheets/USB4085/USB4085_PCN_20230426.pdf)证明功能适用及封装不变。
-- 未确定的 3.3V 稳压器、高边开关、ESD/TVS、Hall、电机排针完整料号及最终 NFC 插座和 MISO 缓冲器封装先跳过；连接需求保留。当前供电路径尚未闭合。
+- 未确定的 3.3V 稳压器、高边开关、ESD/TVS、外置Hall载板/连接器、电机排针完整料号及最终 NFC 插座和 MISO 缓冲器封装先跳过；连接需求保留。当前供电路径尚未闭合。
 - 支持阻容数值和自定义 SWD 排针是工程建议，不等于已采购或团队已确认完整料号。
 - 电机控制改到 PC0–PC11，避开原文 PB4/PB6 与 UCPD 的冲突。相位线采用普通 GPIO，由定时器安排序列，不要求十二路专用 PWM。
 
@@ -132,7 +132,7 @@ J6/J7/J8：1=`3V3_NFC_RESERVED`，2=GND，3=SPI1_SCK，4=SPI1_MOSI，5=对应 re
 
 ## 会影响 PCB 的未完成项
 
-确认电源、保护、Hall、缓冲器完整料号及最终插座；闭合运行电流和热预算；验证 USB 源资格判断/启动与固件时钟；测量模块、电机机械尺寸；确定安装孔、板框与四层叠层；补大电容和指示灯；完成所有信号与电源网络；重跑 ERC/DRC 并做 3D 装配复核。部分布局不代表可以投板。
+确认电源、保护、缓冲器完整料号，落实已选Hall远端电路及最终插座；闭合运行电流和热预算；验证 USB 源资格判断/启动与固件时钟；测量模块、电机机械尺寸；确定安装孔、板框与四层叠层；补大电容和指示灯；完成所有信号与电源网络；重跑 ERC/DRC 并做 3D 装配复核。部分布局不代表可以投板。
 
 ## 资料依据
 
@@ -150,3 +150,7 @@ J6/J7/J8：1=`3V3_NFC_RESERVED`，2=GND，3=SPI1_SCK，4=SPI1_MOSI，5=对应 re
 PCB 现按 50 × 100 mm 布置，逻辑引脚／网络分配保持不变。J2 使用 CAD-assignment 同款未修改标准 `Connector_USB:USB_C_Receptacle_GCT_USB4085` 封装，定制 USB 库已删除；两条板边丝印警告按用户明确要求逐项忽略并记录。USB4085-GF-A 已选定，取消 DNP。板边对齐关系见机械目录说明。
 
 测试点均为 1 脚：TP1=`VBUS_RAW`、TP2=`GND`、TP3=`3V3_LOGIC`、TP4=`GND`、TP5=`5V_MOTOR`、TP6=`NRST`。详见[线宽与探测说明](routing-widths.md)。
+
+## 已下单外接传感器 — 2026-09-28
+
+用户确认已选定并下单HiLetgo B07VLDSYRW读卡板和DRV5023AJELPGMQ1 Hall。三块外接读卡板使用J6–J8；三块远端Hall探头拟接J9–J11，1=3V3_LOGIC、2=GND、3=OUT，沿用PA0/PA1/PA2预留。原生Hall插座和配套电路尚未画入。已接受启动回零后按标定步数定位。见[探头电路、NFC逐针线束和恢复流程](remote-sensors.md)。
