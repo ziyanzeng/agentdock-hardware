@@ -1,0 +1,263 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-28T15:31:15",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/59406d9f-945a-5683-974e-2090f81059cb",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 1 [VBAT, Power input, Line]",
+                            "pos": {
+                                "x": 0.9525,
+                                "y": 0.4318
+                            },
+                            "uuid": "93f81582-8568-51ff-bb41-9d96fba1104b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 15 [VSS, Power input, Line]",
+                            "pos": {
+                                "x": 1.0033,
+                                "y": 1.397
+                            },
+                            "uuid": "6c7668e8-c60b-58e4-a4aa-18dbc2803b56"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'HALL1_RESERVED'",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 0.508
+                            },
+                            "uuid": "5a7e0604-b135-59de-9f3c-bf100bc86287"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'HALL2_RESERVED'",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 0.5334
+                            },
+                            "uuid": "6124934b-d6a7-5b58-8c51-98d949812e82"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'HALL3_RESERVED'",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 0.5588
+                            },
+                            "uuid": "05edda1a-afe6-5f85-9857-3d7e99238e1d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'VALID_LED_RESERVED'",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 0.5842
+                            },
+                            "uuid": "398cf834-d23a-5868-9d1d-49aa63b2e617"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'QUAL_LED_RESERVED'",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 0.6096
+                            },
+                            "uuid": "b87e8cbb-b977-564e-b9d2-7f0c5bc3e00c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'SPI1_MISO'",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 0.6604
+                            },
+                            "uuid": "c667200a-db33-5f7e-813b-d376469a4641"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'HEARTBEAT_RESERVED'",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 0.7112
+                            },
+                            "uuid": "551afb66-315e-525b-84d0-8819a81299e8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'MOTOR_EN_RESERVED'",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 1.0668
+                            },
+                            "uuid": "6fd412f4-0aac-514b-87ee-014c4b601375"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'POWER_FAULT_RESERVED'",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 1.1176
+                            },
+                            "uuid": "a0142671-e3c1-5e2f-a64f-8ef2eb2ece31"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'NFC_EN_RESERVED'",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 1.1684
+                            },
+                            "uuid": "d614df58-44bf-5fed-b50e-f69a05948b84"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'NFC1_MISO_RAW'",
+                            "pos": {
+                                "x": 3.4036,
+                                "y": 2.3876
+                            },
+                            "uuid": "82560555-eeae-54bb-9045-bf2bdd9ada7d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'NFC2_MISO_RAW'",
+                            "pos": {
+                                "x": 4.3307,
+                                "y": 2.3876
+                            },
+                            "uuid": "02163752-a91a-5edc-8b1c-5ed13342a3dc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'NFC3_MISO_RAW'",
+                            "pos": {
+                                "x": 5.2578,
+                                "y": 2.3876
+                            },
+                            "uuid": "450f9f82-bc2a-551a-95ba-1b48be1860d5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        }
+    ],
+    "source": "agentslot_g431.kicad_sch"
+}

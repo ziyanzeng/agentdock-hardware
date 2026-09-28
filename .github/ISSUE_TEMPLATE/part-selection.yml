@@ -1,0 +1,35 @@
+name: Part selection
+description: Propose or confirm a component and its exact package.
+title: "[Part selection] "
+labels: ["type:decision"]
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Module / BOM ID / interface
+    validations:
+      required: true
+  - type: textarea
+    id: revision
+    attributes:
+      label: Hardware and firmware revisions
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, measurements or manufacturer references
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Proposed outcome / actual result
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria and remaining work
+    validations:
+      required: true

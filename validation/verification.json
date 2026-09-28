@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "revision": "R1",
+  "checked_at": "2026-09-28T20:31:18.233109+00:00",
+  "kicad_version": "10.0.6",
+  "source_commit": "185d9515936303cf5742463dae2fa51f772cb802",
+  "input_sha256": {
+    "pcb/AgentDock.pretty/USB_C_Receptacle_GCT_USB4085_BoardEdge.kicad_mod": "74472b465edf4570be5456877519863e0482cc53e8ced8cae2b8205b6801ebff",
+    "pcb/agentslot_g431.kicad_pcb": "ddbbb891a526f5f7e744417da463b8c89189f45c30b97f4b196209a2affb0989",
+    "pcb/agentslot_g431.kicad_pro": "1ef6d9977a6407731aad053231489dac47599bc30badf7a0552dfe89c6c933ca",
+    "pcb/agentslot_g431.kicad_sch": "81c307932f63e10072054236d8c7e790112d11dca26395af6656cce557bd3e85",
+    "pcb/fp-lib-table": "397a25b0370411a682dcea468b4574f48f0229cfa3c48edcdbd85160c7ae81c3",
+    "validation/pin_net_intent.json": "99802ba331737ad0afb50d60666f4843e2fa3b274ce6d9a8debb3d2f08366833",
+    "tools/kicad_geometry.py": "e166ee85776419bcfab4ce82529be3dde581b10414a2a7482ea3ff41f81d9729",
+    "tools/hw.py": "7211bc33351039660fb244fb8c98cd7ca3063487b0a28c2518ac5ca74c692287"
+  },
+  "constraints": {
+    "board_target_mm": [
+      50,
+      100
+    ],
+    "copper_layers": 4
+  },
+  "commands": [
+    {
+      "name": "erc",
+      "command": [
+        "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+        "sch",
+        "erc",
+        "--format",
+        "json",
+        "--severity-all",
+        "--exit-code-violations",
+        "-o",
+        "${OUTPUT}/erc.json",
+        "${REPO}/pcb/agentslot_g431.kicad_sch"
+      ],
+      "exit_code": 5
+    },
+    {
+      "name": "drc",
+      "command": [
+        "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+        "pcb",
+        "drc",
+        "--format",
+        "json",
+        "--schematic-parity",
+        "--severity-all",
+        "--exit-code-violations",
+        "-o",
+        "${OUTPUT}/drc.json",
+        "${REPO}/pcb/agentslot_g431.kicad_pcb"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "geometry",
+      "command": [
+        "/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/3.9/bin/python3.9",
+        "${REPO}/tools/kicad_geometry.py",
+        "${REPO}",
+        "${OUTPUT}/geometry.json"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "counts": {
+    "erc_errors": 2,
+    "erc_warnings": 13,
+    "drc_violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "geometry": {
+    "board_outline_mm": [
+      50.0,
+      100.0
+    ],
+    "board_bounds_mm": [
+      50.0,
+      50.0,
+      100.0,
+      150.0
+    ],
+    "copper_layers": 4,
+    "footprints": 37,
+    "track_segments": 343,
+    "vias": 73,
+    "checked_pads": 177,
+    "pin_mismatches": [],
+    "pads_outside": [],
+    "excluded_logical_connectors": [
+      "J3",
+      "J4",
+      "J5",
+      "J6",
+      "J7",
+      "J8"
+    ],
+    "within_target": true,
+    "passed": true
+  },
+  "ignored_drc_categories": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Track endpoint not centered on via",
+      "key": "track_not_centered_on_via"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "Footprint component type doesn't match footprint pads",
+      "key": "footprint_type_mismatch"
+    }
+  ],
+  "hardware_checks_passed": false,
+  "fabrication_ready": false,
+  "physical_validation_performed": false,
+  "output_sha256": {
+    "validation/erc.json": "90c8518de463cc5139744a5bbce62d775ab5d52ebe5d10290a76ff07d08d7ccb",
+    "validation/drc.json": "e5f5dec34c2203a60a7c3289b51293cc58cd92a3df308e6c64a40633983a9ed7",
+    "validation/geometry.json": "408cea8c1219e54fedb2ce7f43dcdc1b2572990a938fa8bfcc7bff0e4e2ae8a6"
+  }
+}
