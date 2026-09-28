@@ -62,10 +62,10 @@ def export(root):
         notes_rows=[
             ('Editing','Edit bom/catalog.json and the matching ID in bom/zh-CN.json, then run python3 tools/hw.py bom.','编辑','修改 bom/catalog.json 与 bom/zh-CN.json 对应 ID，然后运行 python3 tools/hw.py bom。'),
             ('Selection','Confirmed function, family and exact MPN are different. Read the selection and notes columns.','选型','功能、系列和完整料号确认程度不同；需一起阅读选型与备注。'),
-            ('Purchase','The five-set motor bundle was reported purchased for $15; delivery remains unverified. School stock is not pickup confirmation.','采购','用户报告五套电机套装已购、合计 $15；到货未验证。学校有库存不等于已领用。'),
+            ('Purchase','The five-set motor bundle was reported purchased for $15; one set is photo-verified and total stock needs counting. School catalog stock is not pickup confirmation.','采购','用户报告五套电机套装已购、合计 $15；照片核实至少一套，总库存待清点。学校目录库存不等于已领用。'),
             ('Prices','Blank is unknown, not zero. Unit price = pack price / units per pack; allocated cost = unit price × quantity. No total project budget is established.','价格','空白为未知，不是零。单价 = 包价 / 每包数量；分摊成本 = 单价 × 数量。尚无完整项目预算。'),
             ('Files','File coverage refers to saved references. IC and package files do not prove purchased module geometry. Failed downloads remain visible in the file index.','文件','资料状态只反映已存文件；IC 或封装文件不能证明所购模块几何。失败下载保留在索引中。'),
-            ('Design','Use STATUS.md and docs/interfaces.md. USB candidate/DNP and unselected power, Hall and buffer parts remain open.','设计','参阅 STATUS.md 和 docs/interfaces.md。USB 候选/DNP，以及未定的电源、Hall 和缓冲器仍待确认。')]
+            ('Design','Use STATUS.md and docs/power-feasibility.md. USB4085 is selected; power, protection, Hall and buffer parts remain open. Physical validation is pending.','设计','参阅 STATUS.md 和 docs/zh/power-feasibility.md。USB4085 已选定；电源、保护、Hall 与缓冲器待确认，整机未通过实物验证。')]
         for a,b,c,d in notes_rows:notes.append([c,d] if zh else [a,b])
         notes.column_dimensions['A'].width=18;notes.column_dimensions['B'].width=120
         for i in range(2,notes.max_row+1):notes.row_dimensions[i].height=44

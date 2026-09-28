@@ -25,6 +25,8 @@ Evidence: `current`. ERC **2 errors / 13 warnings**; active DRC **0** (individua
 > [!IMPORTANT]
 > The CI badge describes repository consistency. Electrical acceptance, physical testing and fabrication readiness are separate. Several power and interface blocks are still missing from this partial board.
 
+[Power feasibility and school-stock review](docs/power-feasibility.md): current budget, mechanical retention calculations and pre-order measurements for the 2024 M4 Pro MacBook Pro.
+
 ## Start with your role
 
 | I want to… | Start here | Then open |

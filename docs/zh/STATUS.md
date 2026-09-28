@@ -25,12 +25,12 @@
 ## 当前阻塞项
 
 - [ ] **P0 — [确认完整料号与采购状态](https://github.com/ziyanzeng/agentdock-hardware/issues/1)**: 记录 USB 领取；核对电机排针额定值与模块库存、电源、Hall、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。
-- [ ] **P0 — [完成并审阅电源与保护电路](https://github.com/ziyanzeng/agentdock-hardware/issues/2)**: 闭合常供逻辑启动、3 A 资格、默认关闭电机支路、NFC 开关、LDO 热预算、受控浪涌电容及 ESD/TVS。
+- [ ] **P0 — [完成并审阅电源与保护电路](https://github.com/ziyanzeng/agentdock-hardware/issues/2)**: 验证2024年14英寸M4 Pro MacBook Pro经C-to-C直连的5V/3A取电许可；补齐输入保护、逻辑启动、3.3V稳压热审阅、默认关闭电机/NFC支路、浪涌与ESD/TVS。三台电机须同时运动和保持；整机2A为暂定上限，非实测。见docs/zh/power-feasibility.md。
 - [ ] **P0 — [验证单电机、驱动与 Hall 回零](https://github.com/ziyanzeng/agentdock-hardware/issues/3)**: 核对已购外置 ULN2003AN 模块电源极性/跳帽、3.3V 输入驱动、绕组顺序/电流及驱动温度，再验证 Hall 供电极性与回零重复性；US5881 不能直接作为 3.3V 方案。
 - [ ] **P0 — [验证 NFC 单通道与共享 MISO 隔离](https://github.com/ziyanzeng/agentdock-hardware/issues/4)**: 在安装缓冲器和读卡器电源开关前，确认模块实际线序、电压、CS/reset/IRQ 及 MISO 三态隔离。
 - [ ] **P0 — [审阅 USB-C 启动、资格判断与数据布线](https://github.com/ziyanzeng/agentdock-hardware/issues/5)**: 确认 UCPD/DBCC 行为、供电资格、VBUS 检测与保护；按厂家叠层完成差分布线。
 - [ ] **P1 — [确定外部连接器和调试转接线序](https://github.com/ziyanzeng/agentdock-hardware/issues/6)**: 确认 J3–J5 六针排针及分接线束的完整料号、额定值与方向；为 J6–J8 NFC 接口选择实物。核对模块电源极性、Hall 线束与自定义 J1 转接。
-- [ ] **P1 — [核对外壳装配与厂家叠层](https://github.com/ziyanzeng/agentdock-hardware/issues/7)**: 测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。
+- [ ] **P1 — [核对外壳装配与厂家叠层](https://github.com/ziyanzeng/agentdock-hardware/issues/7)**: 测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。 测量转鼓偏心、翻片释放力与断电起动力矩，依据保持余量决定被动卡位，不能用通电保持扭矩代替。
 - [ ] **P0 — [完成电气审阅与制造验收](https://github.com/ziyanzeng/agentdock-hardware/issues/8)**: 补齐缺失电路与料号，重新执行 ERC/DRC/一致性检查并审阅装配；已导入子集布线通过不等于制造批准。
 
 ## 证据适用范围

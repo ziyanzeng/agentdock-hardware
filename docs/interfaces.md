@@ -8,7 +8,7 @@
 
 - User-confirmed: G431 MCU, three ELEGOO 28BYJ-48 motors, ULN2003A driver function, three external MFRC522 readers, NTAG215 media, four layers.
 - **USB4085-GF-A is selected** for USB 2.0 data and 5 V input. The prior CAD assignment uses the USB4085 footprint; the user confirms the school supply channel. J2 DNP is removed. Pickup count and received-part inspection remain separate. [GCT product page](https://gct.co/connector/usb4085) and [2023 PCN](../components/datasheets/USB4085/USB4085_PCN_20230426.pdf) confirm applicability and unchanged PCB footprint.
-- Unknown LDO, high-side switches, ESD/TVS, Hall parts, exact motor-header MPNs and final NFC connectors and MISO buffer package are omitted. Their signal/connection requirements are recorded below. There is no closed operational power path yet.
+- Unknown 3.3 V regulator, high-side switches, ESD/TVS, Hall parts, exact motor-header MPNs and final NFC connectors and MISO buffer package are omitted. Their signal/connection requirements are recorded below. There is no closed operational power path yet.
 - Support capacitor/resistor values and the custom SWD header are engineering proposals. They are not silently promoted to purchased or team-approved exact MPNs.
 - Motor GPIOs move to PC0–PC11; this resolves the source document's PB4/PB6 conflict with UCPD. Stepper phases are ordinary GPIO outputs sequenced by a timer; dedicated PWM channels are not required.
 
@@ -18,7 +18,7 @@ U1 VDD pins 16/32/48/64 and VBAT1 use `3V3_LOGIC`. VDDA29 and VREF+28 also use t
 
 Plan: HSI16/PLL for the core and HSI48 with CRS synchronized to USB for USB FS. HSE pins PF0/PF1 are intentionally unused in this iteration; confirm external crystal CL/ESR and load capacitors before adding it. Do not copy the STM32F103 external 1.5k D+ pull-up.
 
-The future power path must provide an always-available logic rail to start the MCU and evaluate CC. `VBUS_RAW -> protected soft-start switch -> 5V_MOTOR` is still missing. A second switched NFC rail is also pending. Motor EN defaults low, and firmware must clear all 12 phase outputs at boot. Require 3 A advertisement while running the motor branch and shut it down if qualification is lost. The 1000–2200 uF bulk belongs downstream of inrush control. Load, LDO thermal budget, USB startup current and fault behavior need review before connection to a host.
+The future power path must provide an always-available logic rail to start the MCU and evaluate CC. `VBUS_RAW -> protected soft-start switch -> 5V_MOTOR` is still missing. A second switched NFC rail is also pending. Motor EN defaults low, and firmware must clear all 12 phase outputs at boot. Require 3 A advertisement while running the motor branch and shut it down if qualification is lost. The prior 1000–2200 uF suggestion is provisional; final bulk belongs downstream of inrush control. The planning budget covers three simultaneous moving/holding motors with a 2 A whole-device continuous ceiling and prefers evaluating a buck regulator. Actual Mac current permission, thermal behavior and droop remain unmeasured. If a PD contract is necessary, 5 V sink negotiation must first be implemented and verified. See [power feasibility and qualification](power-feasibility.md).
 
 ## USB-C mapping
 

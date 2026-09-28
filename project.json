@@ -141,12 +141,13 @@
       "area": "power",
       "type": "design",
       "priority": "P0",
-      "description": "Resolve always-on logic startup, 3 A qualification, default-off motor switch, NFC switching, LDO thermal budget, inrush-controlled bulk and ESD/TVS.",
-      "description_zh": "闭合常供逻辑启动、3 A 资格、默认关闭电机支路、NFC 开关、LDO 热预算、受控浪涌电容及 ESD/TVS。",
+      "description": "Qualify the 2024 14-inch M4 Pro MacBook Pro with a direct C-to-C cable for 5 V / 3 A. Complete protected input, bootstrap logic, 3.3 V regulator thermal review, default-off motor and NFC branches, inrush and ESD/TVS. Three motors must run and hold simultaneously; provisional whole-device ceiling is 2 A, not a measured result. See docs/power-feasibility.md.",
+      "description_zh": "验证2024年14英寸M4 Pro MacBook Pro经C-to-C直连的5V/3A取电许可；补齐输入保护、逻辑启动、3.3V稳压热审阅、默认关闭电机/NFC支路、浪涌与ESD/TVS。三台电机须同时运动和保持；整机2A为暂定上限，非实测。见docs/zh/power-feasibility.md。",
       "acceptance": [
         "Part limits, startup sequence and current/thermal budget documented.",
         "Exact schematic symbols and footprints added with real power sources.",
-        "ERC power errors resolved through circuit completion; no masking power flags."
+        "ERC power errors resolved through circuit completion; no masking power flags.",
+        "Actual Mac/cable current permission, three-motor continuous load, inrush, droop and thermal evidence recorded before PCB order."
       ],
       "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/2",
       "owner": null,
@@ -236,8 +237,8 @@
       "area": "mechanical",
       "type": "validation",
       "priority": "P1",
-      "description": "Measure actual external modules and motor geometry; review provisional holes, USB overhang and cable clearance. Obtain four-layer stackup and manufacturing limits.",
-      "description_zh": "测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。",
+      "description": "Measure actual external modules and motor geometry; review provisional holes, USB overhang and cable clearance. Obtain four-layer stackup and manufacturing limits. Measure drum imbalance, flap release force and unpowered breakaway torque; decide passive detent from measured retention margin, not energized motor torque.",
+      "description_zh": "测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。 测量转鼓偏心、翻片释放力与断电起动力矩，依据保持余量决定被动卡位，不能用通电保持扭矩代替。",
       "acceptance": [
         "Assembly CAD uses measured module envelopes and selected connectors.",
         "50 × 100 mm substrate target, holes and 2.51 mm USB overhang reviewed.",
