@@ -1,5 +1,7 @@
 # AgentDock 硬件
 
+[电源补全前冻结基线与待定项](../../TBD.zh-CN.md)
+
 **通过 NFC 关联的机械显示，让软件项目状态在三槽桌面设备上可见。**
 
 [English](../../README.md) · [当前状态](STATUS.md) · [快速开始](getting-started.md) · [待办](https://github.com/ziyanzeng/agentdock-hardware/issues) · [Agent 入口](agents.md)

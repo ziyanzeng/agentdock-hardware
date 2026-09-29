@@ -1,5 +1,7 @@
 # AgentDock Hardware
 
+[Frozen pre-power baseline and TBD list](TBD.md)
+
 **A three-slot desktop peripheral that makes software project state visible through NFC-linked mechanical displays.**
 
 [中文](docs/zh/README.md) · [Current status](STATUS.md) · [Start here](docs/getting-started.md) · [Work items](https://github.com/ziyanzeng/agentdock-hardware/issues) · [For agents](AGENTS.md)
