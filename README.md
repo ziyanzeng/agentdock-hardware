@@ -1,6 +1,6 @@
 # AgentDock Hardware
 
-[Frozen pre-power baseline and TBD list](TBD.md)
+[Frozen pre-power baseline and TBD list](TBD.md) · [TA power options A/B](proposals/power-options/README.md)
 
 **A three-slot desktop peripheral that makes software project state visible through NFC-linked mechanical displays.**
 

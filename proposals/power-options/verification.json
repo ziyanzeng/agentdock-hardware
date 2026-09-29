@@ -1,0 +1,128 @@
+{
+  "base_commit": "64f5387a74b294624bb5d7ed6e6e8279c9d18dc1",
+  "base_tag": "r1-pre-power-tbd-20260928",
+  "recorded_at": "2026-09-29T05:33:34.895701+00:00",
+  "kicad_version": "10.0.6",
+  "root_native_unchanged": true,
+  "baseline_sha256": {
+    "pcb/agentslot_g431.kicad_pcb": "ad2c2b7ff96a00363f6ffc08516f86df57ec413fc2a01a18ef1f5fc4d428ec76",
+    "pcb/agentslot_g431.kicad_sch": "8eca7aac4f88bdc6d00ebabf677d551e01d35eb4042013c20fc424672bd88795",
+    "pcb/agentslot_g431.kicad_pro": "cd416d4253cf6de83fdc0dae6551f5cab684d4a4cdb1e7e165efbc2393bb89ac"
+  },
+  "options": {
+    "option-a-buck": {
+      "independent_start_commit": "64f5387a74b294624bb5d7ed6e6e8279c9d18dc1",
+      "footprints": 116,
+      "new_parts": 38,
+      "baseline_footprint_positions_preserved": true,
+      "baseline_pad_net_changes": {
+        "U1.51": [
+          [
+            "unconnected-(U1-PA15-Pad51)"
+          ],
+          [
+            "/VBUS_PRESENT"
+          ]
+        ]
+      },
+      "new_part_pad_map_checked": true,
+      "copper_layers": 4,
+      "board_outline_mm": [
+        50,
+        100
+      ],
+      "erc_findings": 0,
+      "drc_warning_findings": 88,
+      "drc_other_findings": 0,
+      "unconnected": 48,
+      "schematic_parity": 0,
+      "drc_types": {
+        "via_dangling": 4,
+        "track_dangling": 31,
+        "silk_edge_clearance": 3,
+        "silk_overlap": 24,
+        "silk_over_copper": 26
+      },
+      "sha256": {
+        "option-a-buck/pcb/AgentDock.kicad_sym": "1eb26399d7f2c06f97feb61e80611aac1515ef5c551edb1a1f04b2ca6867b516",
+        "option-a-buck/pcb/fp-lib-table": "a3cf3d2c73d5deaa34aa597a2a23a394256f3ed45a50375f5d97c64d52a60ff5",
+        "option-a-buck/pcb/routing-policy.json": "ea21e86cfad0dc1d823e5d50a5a65ea6ad158ac7098dd43307940e1603098640",
+        "option-a-buck/pcb/PowerProposal.kicad_sym": "fb300be9d1d492788939fe30e9d44ffe4dfed284f5322bb41fcaf7b62e6bdee8",
+        "option-a-buck/pcb/agentslot_g431.kicad_pcb": "02d2a412bfed97dd090c17526a24f075ab1d27ac31f4a00c2d42675f38d0e430",
+        "option-a-buck/pcb/agentslot_g431.kicad_sch": "5da8f53843998c01886f83130fb0df88659cfeb7ef9394f51348f8ac49b70905",
+        "option-a-buck/pcb/agentslot_g431.kicad_pro": "6a72e0a4e03ed81e4e42e76b173779485cc16b1c1c6f344d6faef582b9a83d2d",
+        "option-a-buck/pcb/sym-lib-table": "c9615a08eb9ed5b8def3aad1980c3ef27f9268328c08de2b44e9d6c118a904ea",
+        "option-a-buck/review/erc.json": "a2c0b3d23d2bba3712997858b62724533d79e9625b145f1c3747771a3c5b0c55",
+        "option-a-buck/review/drc.json": "603eab7721451edea9156b2f25ce0868bb5019c1da55f2e3697058bb347a6885",
+        "option-a-buck/review/netlist.net": "c39f2e66e892e1ad4e864a9ea841645e08b222543afd328f819e08ed82bec515",
+        "option-a-buck/review/agentslot_g431.svg": "189fb3793f123d4286ab7da04443ec6943b16b5af8111e98faeb8fede7141ff1",
+        "option-a-buck/review/pcb-gui.png": "bc353b06b7b929a54a0a38460f1a4dfd137be13958845973a3d720c32419d869",
+        "option-a-buck/new-parts.json": "1914d76ae4ec39f90e918380479e55d42e1398f5f2899f2eb41e5eeb4f32a00f",
+        "option-a-buck/new-pin-intent.json": "d9a81e8a5db111528722ff27970e672acffa28adacb2c935efa67beacdcb2540",
+        "option-a-buck/pcb/PowerProposal.pretty/Bourns_SRP4020TA.kicad_mod": "929e094cc7bdba8d3d9700db6c14e7c56a9bc46f2ed0659c036398445852110e",
+        "option-a-buck/pcb/PowerProposal.pretty/TI_RPW0010A.kicad_mod": "6fc02cd2dca7c5af238a03641a63b9c9630174de1ea3a03c268bf92aa2a3a40a",
+        "option-a-buck/review/pcb-3d-gui.png": "13b4d00ffad8f2a0fefc7a6901e3315621708e1b645a783a67ef45ca6c366dc6",
+        "option-a-buck/review/schematic-gui.png": "8f45a6e88fb31070498ba46da37abb211d687b32253f092ce9d914c64757d160"
+      },
+      "gui_review": "Native KiCad opened through computer use; unrouted count visually checked; silkscreen and missing body-model limits documented.",
+      "routing_complete": false
+    },
+    "option-b-ldo": {
+      "independent_start_commit": "64f5387a74b294624bb5d7ed6e6e8279c9d18dc1",
+      "footprints": 113,
+      "new_parts": 35,
+      "baseline_footprint_positions_preserved": true,
+      "baseline_pad_net_changes": {
+        "U1.51": [
+          [
+            "unconnected-(U1-PA15-Pad51)"
+          ],
+          [
+            "/VBUS_PRESENT"
+          ]
+        ]
+      },
+      "new_part_pad_map_checked": true,
+      "copper_layers": 4,
+      "board_outline_mm": [
+        50,
+        100
+      ],
+      "erc_findings": 0,
+      "drc_warning_findings": 90,
+      "drc_other_findings": 0,
+      "unconnected": 42,
+      "schematic_parity": 0,
+      "drc_types": {
+        "via_dangling": 4,
+        "track_dangling": 28,
+        "silk_edge_clearance": 3,
+        "silk_overlap": 24,
+        "silk_over_copper": 31
+      },
+      "sha256": {
+        "option-b-ldo/pcb/AgentDock.kicad_sym": "1eb26399d7f2c06f97feb61e80611aac1515ef5c551edb1a1f04b2ca6867b516",
+        "option-b-ldo/pcb/fp-lib-table": "a3cf3d2c73d5deaa34aa597a2a23a394256f3ed45a50375f5d97c64d52a60ff5",
+        "option-b-ldo/pcb/routing-policy.json": "ea21e86cfad0dc1d823e5d50a5a65ea6ad158ac7098dd43307940e1603098640",
+        "option-b-ldo/pcb/PowerProposal.kicad_sym": "fb300be9d1d492788939fe30e9d44ffe4dfed284f5322bb41fcaf7b62e6bdee8",
+        "option-b-ldo/pcb/agentslot_g431.kicad_pcb": "1bfa10a653a62ec8e930af035d241f99bbfd4202d54447ae2adcf912eab2283f",
+        "option-b-ldo/pcb/agentslot_g431.kicad_sch": "8a0a665052fdb1761eea00e9bff0de5e6831055647941b6c92eb57cf64308584",
+        "option-b-ldo/pcb/agentslot_g431.kicad_pro": "6a72e0a4e03ed81e4e42e76b173779485cc16b1c1c6f344d6faef582b9a83d2d",
+        "option-b-ldo/pcb/sym-lib-table": "c9615a08eb9ed5b8def3aad1980c3ef27f9268328c08de2b44e9d6c118a904ea",
+        "option-b-ldo/review/erc.json": "a2c0b3d23d2bba3712997858b62724533d79e9625b145f1c3747771a3c5b0c55",
+        "option-b-ldo/review/drc.json": "e0bdb5b3c2f8e66c4dcb69fb05a6ef34b1e0f935d29e7de6ea1e1f79e6250097",
+        "option-b-ldo/review/netlist.net": "a6d4f317368f35d0553e6b3408cd30c4d6a3789d4bdf3531ee7c1b8eb521c7a8",
+        "option-b-ldo/review/agentslot_g431.svg": "fcb8ca04ba4558fd2ed55d125e92351d19992bb7f20517c9c59c6d2700f1080f",
+        "option-b-ldo/review/pcb-gui.png": "db5575af35339e1a8c0982df594bdd3209d451274b31e51a58d470fde62a8aa5",
+        "option-b-ldo/new-parts.json": "d29218d15a5a3bdc07d642d5684e024b5ac851bd89f26b5d1535692958dc970a",
+        "option-b-ldo/new-pin-intent.json": "493c8aebc7c5f82ff070c224baffa467a7db0036271aa10a4b05583c2f0a1719",
+        "option-b-ldo/pcb/PowerProposal.pretty/TI_RPW0010A.kicad_mod": "6fc02cd2dca7c5af238a03641a63b9c9630174de1ea3a03c268bf92aa2a3a40a",
+        "option-b-ldo/review/schematic-gui.png": "806cfab7085cb2b5085cc0a593ceb47d0b70caa3fd31ed3fc627ac5fd4f56d95"
+      },
+      "gui_review": "Native KiCad opened through computer use; unrouted count visually checked; silkscreen and missing body-model limits documented.",
+      "routing_complete": false
+    }
+  },
+  "fabrication_ready": false,
+  "physical_validation_performed": false
+}

@@ -1,5 +1,7 @@
 # AgentDock 硬件
 
+[TA 电源方案 A／B、计算、采购与 PCB 草案](../../proposals/power-options/README.zh-CN.md)
+
 [电源补全前冻结基线与待定项](../../TBD.zh-CN.md)
 
 **通过 NFC 关联的机械显示，让软件项目状态在三槽桌面设备上可见。**
