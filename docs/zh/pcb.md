@@ -1,11 +1,11 @@
 # PCB 设计源文件
 
-[English](../../pcb/README.md) · [工程](../../pcb/agentslot_g431.kicad_pro) · [接口](interfaces.md)
+[English](../../pcb/README.md) · [主板工程](../../pcb/agentslot_g431.kicad_pro) · [Hall探头工程](../../pcb/hall_probe.kicad_pro) · [接口](interfaces.md)
 
-用 KiCad 10.0.6 打开工程。原理图为单张 A2，六个功能区域；R1 是 50 × 100 mm 四层部分布局。需要 KiCad 标准符号、封装、模型库。J2 使用 CAD-assignment 同款标准 `Connector_USB:USB_C_Receptacle_GCT_USB4085`，无需定制 USB 库。
+用KiCad 10.0.6及其标准符号、封装、3D库打开。主原理图是一张A2、七个功能区；主板50×100mm、四层、78个封装（74个原理图封装和四个板上孔）。J3–J5连接外置电机驱动，J6–J8连接外置NFC，J9–J11连接远端Hall；没有逻辑接口被排除在PCB之外。
 
-保留原文件 basename。R1 有 44 个封装（原理图 40 个，加四个板上孔），包括六个裸铜测试点。J3–J5 是外置电机模块六针排针；只有 J6–J8 仍因选型未定而不进板。J2 已选定 USB4085-GF-A，取消 DNP；标准封装不修改几何。USB 本体约外伸 2.51 mm。
+J2使用作业未修改的标准 `Connector_USB:USB_C_Receptacle_GCT_USB4085`；USB4085-GF-A已选定、取消DNP，本体约外伸2.51mm。不使用自制USB封装库。项目内 `AgentDock.kicad_sym` 和 `sym-lib-table` 仅提供准确Hall符号。
 
-参阅[当前证据](validation.md)、[设计约束](design-review.md)及[状态](STATUS.md)。真实铜层修改后，在 KiCad 填铜、保存、原生验证。同文件同时编辑需在 Issue 协调。本目录没有制造发布包。
+`hall_probe` 是单独12×18mm双层候选小板，整机装三块相同板；包含已购DRV5023AJELPGMQ1、100nF去耦及三针候选接口。上拉、串阻/滤波留在主板。线序、磁场方向及装配限制见[实施记录](sensor-implementation.md)。
 
-[线宽与测试点](routing-widths.md)记录实际铜线及短引出例外。已删除旧 `AgentDock.pretty` 和 `fp-lib-table`。标准 USB 外形两段丝印跨板边，按用户要求逐项忽略并保存注释；铜层检查、未连接和原理图一致性通过。components 下原版库拷贝仅作资料。
+参阅[当前检查](validation.md)、[设计进度](design-review.md)和[线宽规则](routing-widths.md)。铜层修改后填铜、保存并运行 `python3 tools/hw.py verify --record`；外部编辑前后关闭/重新载入GUI缓冲。两条用户批准的标准USB板边丝印忽略保留，其他问题不能隐藏。电源选型和实物验证尚未完成，本目录不含制造发布包。

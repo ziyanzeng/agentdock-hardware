@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-09-29T01:55:19.994408+00:00",
+  "source_sha256": "ad2c2b7ff96a00363f6ffc08516f86df57ec413fc2a01a18ef1f5fc4d428ec76",
+  "before_sha256": "06a54b32ef7cfdcb4fed89bdef3ced99daae2b3f6552236b30678920c5a48165",
+  "before": {
+    "track_segments": 1404,
+    "vias": 179,
+    "total_track_centerline_mm": 2802.757
+  },
+  "after": {
+    "track_segments": 1176,
+    "vias": 235,
+    "total_track_centerline_mm": 3234.16
+  },
+  "placement_mm": {
+    "U4": [
+      77,
+      101
+    ],
+    "C15": [
+      80.5,
+      94.5
+    ],
+    "R27": [
+      69,
+      99
+    ],
+    "R28": [
+      69,
+      102.5
+    ],
+    "R29": [
+      69,
+      106
+    ],
+    "R33": [
+      91.6,
+      95.5
+    ],
+    "D1": [
+      95,
+      79
+    ],
+    "D2": [
+      95,
+      84.5
+    ],
+    "D3": [
+      95,
+      90
+    ],
+    "D4": [
+      95,
+      95.5
+    ]
+  },
+  "led_footprint": "LED_SMD:LED_0805_2012Metric",
+  "exact_led_mpn_selected": false,
+  "power_placement_allowances": [
+    {
+      "id": "input_logic",
+      "label": "INPUT / 3V3 TBD",
+      "bounds_mm": [
+        59,
+        56,
+        69,
+        66
+      ],
+      "purpose": "Input protection and logic regulator placement allowance",
+      "size_mm": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "reader_switch",
+      "label": "NFC PWR\nTBD",
+      "bounds_mm": [
+        61,
+        98,
+        66.5,
+        110.5
+      ],
+      "purpose": "Reader power switch placement allowance",
+      "size_mm": [
+        5.5,
+        12.5
+      ]
+    },
+    {
+      "id": "motor_power",
+      "label": "MOTOR POWER TBD",
+      "bounds_mm": [
+        66,
+        126,
+        81.5,
+        134
+      ],
+      "purpose": "Motor power control and bulk placement allowance",
+      "size_mm": [
+        15.5,
+        8
+      ]
+    }
+  ],
+  "reservation_limit": "Planning graphics only, not copper keepouts. Existing routes cross these areas. Actual power parts require selection, fit review and rerouting.",
+  "reused_copper_net_changes": [
+    {
+      "uuid": "0632779c-525c-4140-8249-baf8243fa542",
+      "before": "/GND",
+      "after": "/NFC1_MISO_RAW"
+    },
+    {
+      "uuid": "e8dc8db5-7522-4a40-a94b-0146f4946f43",
+      "before": "/GND",
+      "after": "/NFC1_MISO_RAW"
+    }
+  ],
+  "reused_copper_reason": "An isolated old C15 ground stub and via now terminate at relocated R27 raw-MISO pad; net reassigned to NFC1_MISO_RAW and segment narrowed to 0.25 mm. Final native DRC and explicit pad-net checks pass.",
+  "original_usb_geometry_preserved": true,
+  "original_usb_items_checked": 47,
+  "native_visual_review": [
+    "Formal PCB reopened in KiCad after external edits",
+    "Front layout and planning rectangles inspected",
+    "Power_Signals routing inspected",
+    "0805 LED and redistributed component models inspected in native 3D"
+  ],
+  "visual_sha256": {
+    "docs/assets/mainboard-array-layout.png": "b061e00dfb22a4be91f6e4885edc9554d3116b6c0c9bdced1959b194f12f2d24",
+    "docs/assets/mainboard-power-signals.png": "8320f0edb7095301d85cafa8b6cd1b2e32e0a5b864e686f38186def29da6de7a",
+    "docs/assets/mainboard-sensors-3d.png": "b553699cb6f8346ad411c7654a0050032340e0d781604db7734ffc059e2aa577"
+  },
+  "physical_validation_performed": false,
+  "fabrication_ready": false,
+  "review_export_sha256": {
+    "validation/agentslot_g431_schematic.pdf": "71bd590a4d916c10778bd7470473585c6d4f14dcd21969924748b2f91f8208f9",
+    "validation/agentslot_g431.net": "f01270bab4a52778593cefcbc76dd1a856003a0518aca83f4862e9f332cedeac",
+    "validation/PCB_LAYOUT_R1.pdf": "584cf01bd8ac6b8bb25fd602ddfd8a0ac221838914c504cc3596d0e2d47bde7a",
+    "validation/pcb-preview.svg": "5c17fb9249cd250c20bc3f8d61412fa5f49e02f746671c869d8ded2ac7238d3e",
+    "mechanical/agentslot_g431_R1_placement.step": "54f2025de7dcf22a9644124ef78a504dd8f0929d1a1a2c1a276410ff1e55febc"
+  }
+}

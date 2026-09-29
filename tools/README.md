@@ -40,6 +40,8 @@ CI runs on pull requests, pushes to main and manual dispatch. It checks data, li
 
 `acquire_references.py` is an explicit download utility. It retries entries from the existing manifest and preserves successful files and their provenance. Run it only when refreshing reference files is intended; normal checks never download anything. Historical one-shot CAD/BOM scripts remain outside tracked sources in local ignored storage and are not part of the supported workflow.
 
-Native geometry verification also audits actual track widths against `pcb/routing-policy.json`, including the exact geometry of 16 short pad escapes. This prevents narrow power routing from being accepted merely because clearance DRC passes.
+Native geometry verification also audits actual track widths against `pcb/routing-policy.json`, including the exact geometry of 17 short pad escapes. This prevents narrow power routing from being accepted merely because clearance DRC passes.
 
 DRC summaries distinguish active findings from individual exclusions. The full native report retains excluded findings and comments. KiCad `--severity-all` can return exit 5 for approved exclusions; that actual exit code is preserved rather than presented as zero.
+
+`verify --record` also runs Hall-probe ERC, DRC/parity and an independent eight-pad/12×18mm/two-layer/width audit. Probe results are stored under `hall_probe` in `validation/verification.json`; native reports use `hall_probe_*.json`. Any probe finding prevents a hardware-check pass.

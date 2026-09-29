@@ -21,3 +21,5 @@ English is canonical. [translations.json](translations.json) pairs team pages wi
 - [Mac power budget, motor retention and school-stock review](power-feasibility.md)
 
 - [Purchased NFC readers, remote Hall probes and reset recovery](remote-sensors.md)
+
+- [NFC, Hall and simple peripheral implementation](sensor-implementation.md)

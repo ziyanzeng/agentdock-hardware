@@ -18,7 +18,7 @@ bounds = [min(p[0] for p in points), min(p[1] for p in points), max(p[0] for p i
 size = [round(bounds[2]-bounds[0], 6), round(bounds[3]-bounds[1], 6)]
 mismatches, outside, checked = [], [], 0
 intent = json.loads((args.root/config['paths']['pin_intent']).read_text())
-expected_absent = {'J6', 'J7', 'J8'}
+expected_absent = set()
 for item in intent:
     ref = item['ref']
     if ref not in footprints:

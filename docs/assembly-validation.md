@@ -24,3 +24,8 @@ For each actual test, record date, operator, hardware revision/Git commit, firmw
 Repository workflow: change the relevant design and both language documents together, rerun affected checks, update `validation/verification.json`, review `git diff`, and commit one coherent change. Purchase, download, schematic completion, routing completion and physical validation are separate statuses. Do not commit tool caches, editor locks, temporary routing candidates or credentials.
 
 Use the [six test points](routing-widths.md) for unpowered continuity and later controlled bring-up. Confirm external driver supply polarity/jumper before connecting the split harness. The selected USB connector and added pads do not complete the power path.
+
+
+## NFC / Hall assembly additions
+
+Follow the [implementation record](sensor-implementation.md) for J6–J12 harnesses, LED polarity, SW1 terminal pairs and sensor orientation. Build three copies of the probe board. Reflow the SMD parts; fit through-hole parts afterward unless the exact parts and a qualified process support through-hole reflow. Confirm the NFC cross-wired harness with continuity checks before connecting readers. Probe checks alone do not validate cable ESD, magnetic gap or the incomplete mainboard supply.

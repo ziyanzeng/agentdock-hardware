@@ -73,6 +73,8 @@ The [ECE storeroom catalog](https://my.ece.illinois.edu/storeroom/catalog.asp) c
 | 150103000 | Generic 1/4 W resistor category | 0.07 | 51,370 total category |
 | 150103025 | Generic SMT resistor/capacitor category | 0.34 | 41 category entries/units |
 
+The LED entries above are historical through-hole stock observations. D1–D4 now use a user-approved 0805 SMD package; their exact MPN, stock and price remain unknown in the current BOM.
+
 Button footprint, LED current, header/mating-wire ratings and capacitor dimensions/ESR/ripple still require selection checks. The generic categories do **not** establish availability of each required 0805 value or X7R voltage rating.
 
 No exact public-catalog matches were found for AP63203, AP2112, TPS25947, TPS2553, TPS22918, SN74LVC125A, suitable USB ESD/TVS or USB4085. This is not proof that course/lab bins lack them. The user's previously confirmed USB school channel remains recorded separately. Catalog LM317T/78xx parts do not automatically solve 5 V→3.3 V: [LM317 recommended headroom](https://www.ti.com/lit/ds/symlink/lm317.pdf) exceeds the available 1.7 V. A listed adjustable display regulator module is also not a selected mainboard IC.

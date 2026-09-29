@@ -1,18 +1,25 @@
 {
   "schema_version": 1,
   "revision": "R1",
-  "checked_at": "2026-09-28T21:58:37.937789+00:00",
+  "checked_at": "2026-09-29T01:47:21.528346+00:00",
   "kicad_version": "10.0.6",
-  "source_commit": "513e41a1a8c1f0fecb9e28c01b71cddca5e4cada",
+  "source_commit": "1e085730dce9e73f5a7c1a2ed3fb47ab02b2035d",
   "input_sha256": {
-    "pcb/agentslot_g431.kicad_pcb": "add005e322a128b7ddb7e2bb8bdebaf75920b35097f19705c37e8000f54705aa",
-    "pcb/agentslot_g431.kicad_pro": "343186c6f489706afcda2c7aafb7a0696e3aaee545c8fd9e29a96c6a2649c995",
-    "pcb/agentslot_g431.kicad_sch": "b6efd73a1d3a6870e292362cd941c8200a1325511c61fa306cd8db98f5bbac53",
-    "validation/pin_net_intent.json": "d650b4ab0779c03957eaf7f2c2c63f96990772a44bcbedb83cccfb714361206b",
-    "pcb/routing-policy.json": "0e8d148a254d7078d32ac427cb110b8aaac0fa082b0caea6dfedbf91b0816a39",
-    "tools/kicad_geometry.py": "cf82cac3ae8b7200a14decd459bf47a409b4c3f9877d79d0b4d37632e8c9c2aa",
+    "pcb/AgentDock.kicad_sym": "1eb26399d7f2c06f97feb61e80611aac1515ef5c551edb1a1f04b2ca6867b516",
+    "pcb/agentslot_g431.kicad_pcb": "ad2c2b7ff96a00363f6ffc08516f86df57ec413fc2a01a18ef1f5fc4d428ec76",
+    "pcb/agentslot_g431.kicad_pro": "cd416d4253cf6de83fdc0dae6551f5cab684d4a4cdb1e7e165efbc2393bb89ac",
+    "pcb/agentslot_g431.kicad_sch": "8eca7aac4f88bdc6d00ebabf677d551e01d35eb4042013c20fc424672bd88795",
+    "pcb/hall_probe.kicad_pcb": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600",
+    "pcb/hall_probe.kicad_pro": "fb303e496a030259bacb32b63f919a8ff9be8d93a3fe38b54aecfacabc54c4b6",
+    "pcb/hall_probe.kicad_sch": "2ae44b37e71d4368d2c1e7621aa21a1ff800867296c5b764a5b6c9d969c909f6",
+    "pcb/sym-lib-table": "b483e7c995253f6410bbffdec0397a0c8f1c492732499de763577bdfb584513a",
+    "validation/pin_net_intent.json": "cab213d1a2d991f19f4ee5d15eb1e1f8a847a73fa6e0160acbc90fe3d91a816c",
+    "validation/hall_probe_pin_intent.json": "912f0a1582d03d96fc20d3fdeb6f5e4f56e7da21fdea1ed0dbf102c8fd24ba2a",
+    "pcb/routing-policy.json": "ea21e86cfad0dc1d823e5d50a5a65ea6ad158ac7098dd43307940e1603098640",
+    "tools/kicad_geometry.py": "147d8473f2e687ef77827819337b7100cbabf8b0ea5489ec2cff80b531b97eb7",
+    "tools/hall_probe_geometry.py": "6576669e040f96190ad75a2281616554c0e199bc66efb29ccfc5423144f77cc5",
     "tools/routing_widths.py": "e2c92a6312873da0b85453c1d6e79efc384e655b449d6510939e3ba1283455a3",
-    "tools/hw.py": "290f1db8f4e60f4dd359f5b600bc2704f7a35f7c75ac80ea8e8a0478df5e0cd2"
+    "tools/hw.py": "9939b6560da50e044fbb80a84fc22dc07d5aa4323f3636a07a2af18557ed527a"
   },
   "constraints": {
     "board_target_mm": [
@@ -64,11 +71,54 @@
         "${OUTPUT}/geometry.json"
       ],
       "exit_code": 0
+    },
+    {
+      "name": "hall_probe_erc",
+      "command": [
+        "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+        "sch",
+        "erc",
+        "--format",
+        "json",
+        "--severity-all",
+        "--exit-code-violations",
+        "-o",
+        "${OUTPUT}/hall_probe_erc.json",
+        "${REPO}/pcb/hall_probe.kicad_sch"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "hall_probe_drc",
+      "command": [
+        "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+        "pcb",
+        "drc",
+        "--format",
+        "json",
+        "--schematic-parity",
+        "--severity-all",
+        "--exit-code-violations",
+        "-o",
+        "${OUTPUT}/hall_probe_drc.json",
+        "${REPO}/pcb/hall_probe.kicad_pcb"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "hall_probe_geometry",
+      "command": [
+        "/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/3.9/bin/python3.9",
+        "${REPO}/tools/hall_probe_geometry.py",
+        "${REPO}",
+        "${OUTPUT}/hall_probe_geometry.json"
+      ],
+      "exit_code": 0
     }
   ],
   "counts": {
-    "erc_errors": 2,
-    "erc_warnings": 13,
+    "erc_errors": 3,
+    "erc_warnings": 3,
     "drc_violations": 0,
     "unconnected": 0,
     "schematic_parity": 0,
@@ -86,29 +136,179 @@
       150.0
     ],
     "copper_layers": 4,
-    "footprints": 44,
-    "track_segments": 301,
-    "vias": 81,
-    "checked_pads": 169,
+    "footprints": 78,
+    "track_segments": 1176,
+    "vias": 235,
+    "checked_pads": 272,
     "pin_mismatches": [],
     "pads_outside": [],
-    "excluded_logical_connectors": [
-      "J6",
-      "J7",
-      "J8"
-    ],
+    "excluded_logical_connectors": [],
     "routing_widths": {
       "passed": true,
       "track_width_counts": {
-        "0.25": 236,
-        "0.5": 36,
-        "1.0": 29
+        "0.25": 929,
+        "0.5": 89,
+        "1.0": 158
       },
-      "documented_escapes": 16,
+      "documented_escapes": 17,
       "violations": []
     },
     "within_target": true,
     "passed": true
+  },
+  "hall_probe": {
+    "counts": {
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "drc_violations": 0,
+      "unconnected": 0,
+      "schematic_parity": 0,
+      "drc_exclusions": 0
+    },
+    "geometry": {
+      "board_outline_mm": [
+        12.0,
+        18.0
+      ],
+      "copper_layers": 2,
+      "checked_pads": 8,
+      "pin_or_width_errors": [],
+      "tracks": [
+        {
+          "net": "/3V3_PROBE",
+          "width_mm": 1.0,
+          "start_mm": [
+            102.0,
+            113.54
+          ],
+          "end_mm": [
+            103.46,
+            115.0
+          ]
+        },
+        {
+          "net": "/3V3_PROBE",
+          "width_mm": 1.0,
+          "start_mm": [
+            104.73,
+            104.0
+          ],
+          "end_mm": [
+            104.05,
+            104.68
+          ]
+        },
+        {
+          "net": "/3V3_PROBE",
+          "width_mm": 1.0,
+          "start_mm": [
+            104.05,
+            104.68
+          ],
+          "end_mm": [
+            104.05,
+            107.0
+          ]
+        },
+        {
+          "net": "/3V3_PROBE",
+          "width_mm": 1.0,
+          "start_mm": [
+            102.0,
+            109.05
+          ],
+          "end_mm": [
+            102.0,
+            113.54
+          ]
+        },
+        {
+          "net": "/3V3_PROBE",
+          "width_mm": 0.5,
+          "start_mm": [
+            104.73,
+            103.0
+          ],
+          "end_mm": [
+            104.73,
+            104.0
+          ]
+        },
+        {
+          "net": "/3V3_PROBE",
+          "width_mm": 1.0,
+          "start_mm": [
+            104.05,
+            107.0
+          ],
+          "end_mm": [
+            102.0,
+            109.05
+          ]
+        },
+        {
+          "net": "/GND",
+          "width_mm": 1.0,
+          "start_mm": [
+            108.0,
+            107.0
+          ],
+          "end_mm": [
+            108.0,
+            109.0
+          ]
+        },
+        {
+          "net": "/GND",
+          "width_mm": 1.0,
+          "start_mm": [
+            105.95,
+            107.0
+          ],
+          "end_mm": [
+            108.0,
+            107.0
+          ]
+        },
+        {
+          "net": "/HALL_OUT",
+          "width_mm": 0.25,
+          "start_mm": [
+            107.27,
+            103.0
+          ],
+          "end_mm": [
+            110.0,
+            105.23
+          ]
+        },
+        {
+          "net": "/HALL_OUT",
+          "width_mm": 0.25,
+          "start_mm": [
+            110.0,
+            113.54
+          ],
+          "end_mm": [
+            108.54,
+            115.0
+          ]
+        },
+        {
+          "net": "/HALL_OUT",
+          "width_mm": 0.25,
+          "start_mm": [
+            110.0,
+            105.23
+          ],
+          "end_mm": [
+            110.0,
+            113.54
+          ]
+        }
+      ],
+      "passed": true
+    }
   },
   "ignored_drc_categories": [
     {
@@ -136,8 +336,11 @@
   "fabrication_ready": false,
   "physical_validation_performed": false,
   "output_sha256": {
-    "validation/erc.json": "e799f39589ce1710021c13c3774c8015a4dd2fa5d31d96f0ab60e47fc2005136",
-    "validation/drc.json": "d5b2df924150ce0550ff5eceb0dd77ae98f480dc292d457de74710c35558a3df",
-    "validation/geometry.json": "8bcf26e0ff712688a34cb95b7c79a754d027a03da5e44e6672b95f271e54b880"
+    "validation/erc.json": "8845a7537c53fb36d7b07175e0ec0dc29dd17cdaf6b4580457025c2082451908",
+    "validation/drc.json": "4f428b1034cb8af981b6d5e357c6a7745ca23ae8c8ceec0acaf1295054168f3f",
+    "validation/geometry.json": "32ff12cb52835edd02097d012cb9aca17aced9f0690eb213f631fc60d5bc6bf3",
+    "validation/hall_probe_erc.json": "9c7375abda22f32f2c3c0e77dea57810bf755db331c32bc1f952bb0ba00dc59b",
+    "validation/hall_probe_drc.json": "200e6d4c6090df4868b7c54a1614c711a2afc4608538821d49d4f69f9457c97c",
+    "validation/hall_probe_geometry.json": "2894a174f90b09be9688a5c52464e0e9b1997e68c8a80e669b38fe83e871d494"
   }
 }

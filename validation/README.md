@@ -10,8 +10,8 @@ Current physical tests: **not performed**. A repository integrity pass means the
 
 ## Scope and limitations
 
-- Routed/imported subset only; J3–J5 are routed six-pin headers; only J6–J8 remain excluded from PCB.
-- Power/protection, Hall, MISO buffer and final connectors remain incomplete.
+- Mainboard includes all schematic footprints plus four mechanical holes; J3–J12 are present. No logical connectors are excluded from PCB.
+- NFC/Hall/simple peripherals are drawn; power/protection and exact mating connector selection remain incomplete.
 - DRC advisory categories disabled in the existing project: missing courtyard, track endpoint not centered on via, tuning-profile geometry, symbol footprint-filter mismatch, and footprint type/pad-type mismatch. Two USB board-edge silk findings are individually excluded at the user's explicit request on 2026-09-28; comments remain in the project. Other categories are unchanged.
 - No manufacturer stackup, USB controlled-impedance acceptance, current-capacity acceptance or final enclosure fit is established.
 - Verification is read-only for native design files; refill zones and save deliberately before verifying an actual copper edit.
@@ -20,7 +20,7 @@ Current physical tests: **not performed**. A repository integrity pass means the
 
 [Schematic PDF](agentslot_g431_schematic.pdf) · [PCB PDF](PCB_LAYOUT_R1.pdf) · [PCB SVG](pcb-preview.svg) · [Netlist](agentslot_g431.net) · [Pin intent](pin_net_intent.json) · [STEP](../mechanical/agentslot_g431_R1_placement.step)
 
-PDF/STEP/netlist/SVG were regenerated for the 2026-09-28 external-motor, width and test-point revision. [Migration baseline](migration-baseline.json) identifies the pre-migration source commit and design hashes. These exports are review artifacts, not Gerber/drill manufacturing outputs.
+PDF/STEP/netlist/SVG were regenerated for the 2026-09-28 NFC, Hall and simple-peripheral revision. [Migration baseline](migration-baseline.json) identifies the pre-migration source commit and design hashes. These exports are review artifacts, not Gerber/drill manufacturing outputs.
 
 ## Historical evidence
 
@@ -29,3 +29,10 @@ PDF/STEP/netlist/SVG were regenerated for the 2026-09-28 external-motor, width a
 For a new result, run `python3 tools/hw.py verify --record`, then `python3 tools/hw.py docs` and `python3 tools/hw.py check`. Record real bench results separately using the validation Issue form and the fields in the test procedure; do not change `physical_validation_performed` based on a CAD check.
 
 Current DRC: two `silk_edge_clearance` warnings from the unmodified standard USB4085 outline at the board edge; zero DRC errors, unconnected items or parity issues. These two warnings are individually excluded with user-approved comments; the global silk rule remains enabled. There are zero active DRC findings.
+
+
+## Remote Hall probe
+
+The same verification run checks the probe and stores its results under `hall_probe` in [verification.json](verification.json). Native [ERC](hall_probe_erc.json), [DRC/parity](hall_probe_drc.json), [pin/width/outline audit](hall_probe_geometry.json), [schematic PDF](hall_probe_schematic.pdf), [layout PDF](hall_probe_layout.pdf) and [STEP](../mechanical/hall_probe_placement.step) cover the separate 12×18mm two-layer candidate. The supply flags describe externally supplied rails. Physical magnetic, cable and mounting tests are still required.
+
+[Layout refinement](layout-refinement.json) records the final 0805/central-placement iteration, route/via/length tradeoffs, three planning allowances and hashes of the native GUI views. [Existing copper audit](existing-copper-preservation.json) records authorized old-copper changes and the 47 preserved USB items.

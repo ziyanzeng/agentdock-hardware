@@ -8,7 +8,8 @@
     "/3V3_LOGIC",
     "/GND",
     "/VBUS_RAW",
-    "/5V_MOTOR"
+    "/5V_MOTOR",
+    "/3V3_NFC_RESERVED"
   ],
   "mcu_supply_nets": [
     "/3V3_LOGIC",
@@ -260,6 +261,21 @@
       ],
       "max_length_mm": 1.2009999999999998,
       "reason": "MCU 0.5 mm pitch pad escape"
+    },
+    {
+      "uuid": "58623e13-b474-470a-8158-2da7f335e56f",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        78.475,
+        76.75
+      ],
+      "end_mm": [
+        78.4,
+        76.3
+      ],
+      "max_length_mm": 0.45720718977236646,
+      "reason": "Short MCU pin-31 ground escape extension to clear NFC1 reset fanout"
     }
   ]
 }

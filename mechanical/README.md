@@ -9,3 +9,5 @@ Before assembly CAD is accepted, measure the actual motors, readers, connectors 
 The 2026-09-28 STEP refresh includes three six-pin motor-module headers and six test pads; onboard ULN drivers are removed. USB4085-GF-A is selected. External driver boards and their split harnesses still require measured assembly envelopes.
 
 [Remote Hall and NFC mounting plan](../docs/remote-sensors.md): three stationary sensor heads near final driven drums; three independent reader boards near stationary card slots. The proposed 12 × 18 mm Hall carrier envelope and seller 40 × 60 mm reader dimensions remain unverified geometry.
+
+The sensor revision adds J6–J12, U4, reset and indicator candidates to the mainboard STEP. [Hall probe STEP](hall_probe_placement.step) is a separate 12×18mm two-layer placement candidate for three copies. Standard TO-92/LED/connector models are envelopes; actual marked-face orientation, lead shape, LED colour and harness clearance require physical checks.

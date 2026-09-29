@@ -16,7 +16,7 @@ The mainboard is an editable engineering prototype. The NFC readers and motors a
 <!-- status:start -->
 **R1 review · Not fabrication ready · Physical hardware validation not performed.**
 
-Evidence: `current`. ERC **2 errors / 13 warnings**; active DRC **0** (individual exclusions **2**), unconnected **0**, schematic parity **0**.
+Evidence: `current`. ERC **3 errors / 3 warnings**; active DRC **0** (individual exclusions **2**), unconnected **0**, schematic parity **0**.
 
 [Verification record](validation/verification.json) · [Current status](STATUS.md)
 

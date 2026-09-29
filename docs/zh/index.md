@@ -21,3 +21,5 @@
 - [Mac 供电预算、电机断电保持与学校库存](power-feasibility.md)
 
 - [已购NFC、外置Hall探头与复位恢复](remote-sensors.md)
+
+- [NFC、Hall 与简单外围实施记录](sensor-implementation.md)

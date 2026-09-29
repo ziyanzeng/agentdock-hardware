@@ -6,7 +6,7 @@
 
 **R1 审阅版 · 尚未达到制造条件 · 未进行实物验证。**
 
-证据状态：`current`。ERC **2 错误 / 13 警告**；DRC 活动问题 **0**（逐项忽略 **2**），未连线 **0**，一致性问题 **0**。
+证据状态：`current`。ERC **3 错误 / 3 警告**；DRC 活动问题 **0**（逐项忽略 **2**），未连线 **0**，一致性问题 **0**。
 
 [检查记录](../../validation/verification.json) · [当前状态](../../STATUS.md)
 
@@ -15,11 +15,11 @@
 | 模块 | 状态 | 已有内容 / 待完成 | 待办 |
 |---|---|---|---|
 | MCU / 去耦 | 已绘制 | U1 与 C1–C10 已画；供电启动与上电测试待完成。 | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2), [release](https://github.com/ziyanzeng/agentdock-hardware/issues/8) |
-| 电机控制 / Hall | 部分完成 | 外置电机接口已布线；DRV5023AJELPGMQ1已下单，三块外置Hall探头及J9-J11已规划、未画入。已接受启动回零后按步数定位；磁铁、线束和验证待完成。 | [motor-hall](https://github.com/ziyanzeng/agentdock-hardware/issues/3), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
-| SWD / 启动 / 复位 | 已绘制 | 自定义五针 J1 与复位启动网络已画；转接线与按键选型待完成。 新增六个 4 × 4 mm 方形电源、地和 NRST 裸铜测试点。 | [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
+| 电机控制 / Hall | 部分完成 | 保留外置电机接口，R3–R14改为3列×4行紧凑下拉阵列；已画J9–J11、Hall信号调理及12×18mm远端探头候选。线束、磁铁及实物回零验证待完成。 | [motor-hall](https://github.com/ziyanzeng/agentdock-hardware/issues/3), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
+| SWD / 启动 / 复位 | 已绘制 | 已画SW1复位按钮和六个方形测试点；四路诊断LED改用作业的0805贴片封装，型号/供货待定。外置有效状态LED接口J12及自定义SWD转接仍需实物检查。 | [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
 | USB-C | 部分完成 | 已选定旧作业/学校渠道 USB4085-GF-A，移除 DNP；数据/CC/DBCC 已分配，保护、供电能力判断与阻抗审阅待完成。 已恢复作业标准封装，按用户要求逐项忽略两条纯丝印板边警告。 | [usb](https://github.com/ziyanzeng/agentdock-hardware/issues/5), [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
-| NFC | 部分完成 | HiLetgo B07VLDSYRW三读卡套装已下单，已核对公开模块线序。SPI/控制网已画；最终线束、隔离缓冲器与读卡供电待完成。 | [nfc](https://github.com/ziyanzeng/agentdock-hardware/issues/4), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
-| 电源 / 保护 | 预留 | 电源网名及使能/故障 GPIO 已预留；稳压器、开关、保护与大电容未完成。 | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
+| NFC | 部分完成 | 已画J6–J8及SN74LVC125AD MISO缓冲器，缓冲器及阻容移入中央空位；读卡电源与开关待团队讨论。连接器完整料号及三读卡器实测待完成。 | [nfc](https://github.com/ziyanzeng/agentdock-hardware/issues/4), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
+| 电源 / 保护 | 预留 | 用户于 2026-09-28 决定稳压、电机/NFC 开关、保护、VBUS 检测及储能待团队讨论；当前供电路径未闭合。 | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
 | 机械 | 暂定 | 已有板级布局 STEP；外部模块、外壳和最终孔位未验证。 | [mechanical](https://github.com/ziyanzeng/agentdock-hardware/issues/7) |
 
 ## 当前阻塞项
@@ -29,13 +29,13 @@
 - [ ] **P0 — [验证单电机、驱动与 Hall 回零](https://github.com/ziyanzeng/agentdock-hardware/issues/3)**: 验证外置电机模块及装在远端探头上的DRV5023AJELPGMQ1：3.3V控制、绕组电流/温升、南极间隙余量和有限回零。已接受启动回零后按步数定位，测试信号卡死/缺失及运动中断电。见docs/zh/remote-sensors.md。
 - [ ] **P0 — [验证 NFC 单通道与共享 MISO 隔离](https://github.com/ziyanzeng/agentdock-hardware/issues/4)**: 用三组外接线束验证已下单HiLetgo B07VLDSYRW：核对到货线序、3.3V负载、复位/IRQ、MISO隔离、射频间距和标签兼容；商品照片不能证明到货板行为。
 - [ ] **P0 — [审阅 USB-C 启动、资格判断与数据布线](https://github.com/ziyanzeng/agentdock-hardware/issues/5)**: 确认 UCPD/DBCC 行为、供电资格、VBUS 检测与保护；按厂家叠层完成差分布线。
-- [ ] **P1 — [确定外部连接器和调试转接线序](https://github.com/ziyanzeng/agentdock-hardware/issues/6)**: 确认 J3–J5 六针排针及分接线束的完整料号、额定值与方向；为 J6–J8 NFC 接口选择实物。核对模块电源极性、Hall 线束与自定义 J1 转接。
+- [ ] **P1 — [确定外部连接器和调试转接线序](https://github.com/ziyanzeng/agentdock-hardware/issues/6)**: 确认电机/NFC/Hall 配对连接器完整料号、额定值和线序。J6–J11 当前为通用 2.54 mm 候选封装；验证 NFC 交叉线束及 Hall 极性。
 - [ ] **P1 — [核对外壳装配与厂家叠层](https://github.com/ziyanzeng/agentdock-hardware/issues/7)**: 测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。 测量转鼓偏心、翻片释放力与断电起动力矩，依据保持余量决定被动卡位，不能用通电保持扭矩代替。
 - [ ] **P0 — [完成电气审阅与制造验收](https://github.com/ziyanzeng/agentdock-hardware/issues/8)**: 补齐缺失电路与料号，重新执行 ERC/DRC/一致性检查并审阅装配；已导入子集布线通过不等于制造批准。
 
 ## 证据适用范围
 
-布线检查覆盖已导入的 PCB 子集。J3–J5 为候选 1×6 电机排针；J6–J8 仍未进板。零未连接不能证明缺失的电源、保护和缓冲模块已完成。
+布线检查覆盖当前已绘制电路。J3–J5 电机、J6–J8 NFC、J9–J11 Hall 候选排针及 MISO 缓冲器均已进板；另有独立 Hall 探头候选板。零未连接不能证明尚缺的电源、保护、VBUS 检测及最终线束已完成，也不代表实物验证通过。
 
 `check` 验证仓库一致性；`verify` 执行硬件检查。当前 ERC 问题使 `verify` 返回 1。
 

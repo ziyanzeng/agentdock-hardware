@@ -43,8 +43,8 @@
       "name_zh": "电机控制 / Hall",
       "status": "partial",
       "status_zh": "部分完成",
-      "summary": "External motor interfaces routed. DRV5023AJELPGMQ1 ordered; three remote Hall heads and J9-J11 planned, not drawn. Startup homing then step counting accepted; magnet, harness and validation pending.",
-      "summary_zh": "外置电机接口已布线；DRV5023AJELPGMQ1已下单，三块外置Hall探头及J9-J11已规划、未画入。已接受启动回零后按步数定位；磁铁、线束和验证待完成。",
+      "summary": "External motor interfaces retained; R3-R14 grouped in a compact 3-column by 4-row pull-down array. J9-J11 and Hall conditioning are drawn, with a separate 12 x 18 mm probe candidate. Exact harness/magnet and physical homing validation pending.",
+      "summary_zh": "保留外置电机接口，R3–R14改为3列×4行紧凑下拉阵列；已画J9–J11、Hall信号调理及12×18mm远端探头候选。线束、磁铁及实物回零验证待完成。",
       "blockers": [
         "motor-hall",
         "connectors"
@@ -56,8 +56,8 @@
       "name_zh": "SWD / 启动 / 复位",
       "status": "drawn",
       "status_zh": "已绘制",
-      "summary": "Custom five-pin J1 and reset/boot network drawn; adapter and button selection pending. Six 4 × 4 mm square surface test pads added for rails, ground and NRST.",
-      "summary_zh": "自定义五针 J1 与复位启动网络已画；转接线与按键选型待完成。 新增六个 4 × 4 mm 方形电源、地和 NRST 裸铜测试点。",
+      "summary": "SW1 reset button and six square test pads drawn. Four diagnostic LEDs now use the CAD-assignment 0805 SMD footprint; exact LED MPN/source pending. External validity-LED interface J12 added; candidate parts and custom SWD adapter need physical checks.",
+      "summary_zh": "已画SW1复位按钮和六个方形测试点；四路诊断LED改用作业的0805贴片封装，型号/供货待定。外置有效状态LED接口J12及自定义SWD转接仍需实物检查。",
       "blockers": [
         "connectors"
       ]
@@ -81,8 +81,8 @@
       "name_zh": "NFC",
       "status": "partial",
       "status_zh": "部分完成",
-      "summary": "HiLetgo B07VLDSYRW three-reader kit ordered; external module labels inspected. SPI/control nets drawn; final harness, isolation buffer and reader power pending.",
-      "summary_zh": "HiLetgo B07VLDSYRW三读卡套装已下单，已核对公开模块线序。SPI/控制网已画；最终线束、隔离缓冲器与读卡供电待完成。",
+      "summary": "J6-J8 and SN74LVC125AD MISO buffer drawn; buffer/passives redistributed into the central space. Reader rail source and switch deferred to team. Exact connectors and physical three-reader validation pending.",
+      "summary_zh": "已画J6–J8及SN74LVC125AD MISO缓冲器，缓冲器及阻容移入中央空位；读卡电源与开关待团队讨论。连接器完整料号及三读卡器实测待完成。",
       "blockers": [
         "nfc",
         "connectors"
@@ -94,8 +94,8 @@
       "name_zh": "电源 / 保护",
       "status": "reserved",
       "status_zh": "预留",
-      "summary": "Rail names and enable/fault GPIOs reserved; regulator, switches, protection and bulk incomplete.",
-      "summary_zh": "电源网名及使能/故障 GPIO 已预留；稳压器、开关、保护与大电容未完成。",
+      "summary": "Regulator, motor/NFC switches, protection, VBUS sense and bulk are deliberately deferred to team selection by user on 2026-09-28. No closed operating power path.",
+      "summary_zh": "用户于 2026-09-28 决定稳压、电机/NFC 开关、保护、VBUS 检测及储能待团队讨论；当前供电路径未闭合。",
       "blockers": [
         "power"
       ]
@@ -218,8 +218,8 @@
       "area": "interfaces",
       "type": "decision",
       "priority": "P1",
-      "description": "Confirm exact J3–J5 six-pin header and split harness ratings/orientation; replace logical J6–J8 NFC harnesses with selected connectors. Verify module supply polarity, Hall harness and custom J1 adapter.",
-      "description_zh": "确认 J3–J5 六针排针及分接线束的完整料号、额定值与方向；为 J6–J8 NFC 接口选择实物。核对模块电源极性、Hall 线束与自定义 J1 转接。",
+      "description": "Confirm exact motor/NFC/Hall mating connector MPNs, ratings and wiring. J6-J11 currently use generic 2.54 mm candidate footprints; validate cross-wired NFC harness and Hall polarity.",
+      "description_zh": "确认电机/NFC/Hall 配对连接器完整料号、额定值和线序。J6–J11 当前为通用 2.54 mm 候选封装；验证 NFC 交叉线束及 Hall 极性。",
       "acceptance": [
         "Mating connector IDs, orientation and pin-by-pin wiring reviewed.",
         "Physical footprints included in the PCB and BOM.",

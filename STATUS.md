@@ -6,7 +6,7 @@
 
 **R1 review · Not fabrication ready · Physical hardware validation not performed.**
 
-Evidence: `current`. ERC **2 errors / 13 warnings**; active DRC **0** (individual exclusions **2**), unconnected **0**, schematic parity **0**.
+Evidence: `current`. ERC **3 errors / 3 warnings**; active DRC **0** (individual exclusions **2**), unconnected **0**, schematic parity **0**.
 
 [Verification record](validation/verification.json) · [Current status](STATUS.md)
 
@@ -15,11 +15,11 @@ Evidence: `current`. ERC **2 errors / 13 warnings**; active DRC **0** (individua
 | Module | State | Implemented / remaining | Work items |
 |---|---|---|---|
 | MCU / decoupling | drawn | U1 and C1–C10 drawn; supply startup and powered tests pending. | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2), [release](https://github.com/ziyanzeng/agentdock-hardware/issues/8) |
-| Motor control / Hall | partial | External motor interfaces routed. DRV5023AJELPGMQ1 ordered; three remote Hall heads and J9-J11 planned, not drawn. Startup homing then step counting accepted; magnet, harness and validation pending. | [motor-hall](https://github.com/ziyanzeng/agentdock-hardware/issues/3), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
-| SWD / boot / reset | drawn | Custom five-pin J1 and reset/boot network drawn; adapter and button selection pending. Six 4 × 4 mm square surface test pads added for rails, ground and NRST. | [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
+| Motor control / Hall | partial | External motor interfaces retained; R3-R14 grouped in a compact 3-column by 4-row pull-down array. J9-J11 and Hall conditioning are drawn, with a separate 12 x 18 mm probe candidate. Exact harness/magnet and physical homing validation pending. | [motor-hall](https://github.com/ziyanzeng/agentdock-hardware/issues/3), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
+| SWD / boot / reset | drawn | SW1 reset button and six square test pads drawn. Four diagnostic LEDs now use the CAD-assignment 0805 SMD footprint; exact LED MPN/source pending. External validity-LED interface J12 added; candidate parts and custom SWD adapter need physical checks. | [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
 | USB-C | partial | USB4085-GF-A selected from the assignment/school source; DNP removed. Data/CC/DBCC mapped; protection, source-current qualification and impedance review pending. Standard CAD-assignment footprint restored; two silk-only edge warnings individually excluded by user instruction. | [usb](https://github.com/ziyanzeng/agentdock-hardware/issues/5), [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
-| NFC | partial | HiLetgo B07VLDSYRW three-reader kit ordered; external module labels inspected. SPI/control nets drawn; final harness, isolation buffer and reader power pending. | [nfc](https://github.com/ziyanzeng/agentdock-hardware/issues/4), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
-| Power / protection | reserved | Rail names and enable/fault GPIOs reserved; regulator, switches, protection and bulk incomplete. | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
+| NFC | partial | J6-J8 and SN74LVC125AD MISO buffer drawn; buffer/passives redistributed into the central space. Reader rail source and switch deferred to team. Exact connectors and physical three-reader validation pending. | [nfc](https://github.com/ziyanzeng/agentdock-hardware/issues/4), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
+| Power / protection | reserved | Regulator, motor/NFC switches, protection, VBUS sense and bulk are deliberately deferred to team selection by user on 2026-09-28. No closed operating power path. | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
 | Mechanics | provisional | Board placement STEP exists; external modules, enclosure and final holes unvalidated. | [mechanical](https://github.com/ziyanzeng/agentdock-hardware/issues/7) |
 
 ## Open blockers
@@ -29,13 +29,13 @@ Evidence: `current`. ERC **2 errors / 13 warnings**; active DRC **0** (individua
 - [ ] **P0 — [Validate one motor, driver and Hall homing path](https://github.com/ziyanzeng/agentdock-hardware/issues/3)**: Validate the purchased external motor module and DRV5023AJELPGMQ1 on a remote probe. Check 3.3 V control, coil/current/thermal behavior, south-pole gap margin and bounded homing. Startup homing then step-count positioning is accepted; test stuck/missing signals and power loss mid-move. See docs/remote-sensors.md.
 - [ ] **P0 — [Validate NFC channel operation and shared MISO isolation](https://github.com/ziyanzeng/agentdock-hardware/issues/4)**: Validate ordered HiLetgo B07VLDSYRW readers via three external harnesses. Confirm received pin labels, 3.3 V load, reset/IRQ, MISO isolation, RF spacing and tag compatibility. Module photos do not establish received-board behavior.
 - [ ] **P0 — [Review USB-C startup, qualification and data routing](https://github.com/ziyanzeng/agentdock-hardware/issues/5)**: Confirm UCPD/DBCC behavior, source qualification, VBUS sense and protection. Complete differential routing against a manufacturer stackup.
-- [ ] **P1 — [Freeze external connectors and debug adapter pinouts](https://github.com/ziyanzeng/agentdock-hardware/issues/6)**: Confirm exact J3–J5 six-pin header and split harness ratings/orientation; replace logical J6–J8 NFC harnesses with selected connectors. Verify module supply polarity, Hall harness and custom J1 adapter.
+- [ ] **P1 — [Freeze external connectors and debug adapter pinouts](https://github.com/ziyanzeng/agentdock-hardware/issues/6)**: Confirm exact motor/NFC/Hall mating connector MPNs, ratings and wiring. J6-J11 currently use generic 2.54 mm candidate footprints; validate cross-wired NFC harness and Hall polarity.
 - [ ] **P1 — [Validate enclosure fit and fabrication stackup](https://github.com/ziyanzeng/agentdock-hardware/issues/7)**: Measure actual external modules and motor geometry; review provisional holes, USB overhang and cable clearance. Obtain four-layer stackup and manufacturing limits. Measure drum imbalance, flap release force and unpowered breakaway torque; decide passive detent from measured retention margin, not energized motor torque.
 - [ ] **P0 — [Complete electrical review and fabrication acceptance](https://github.com/ziyanzeng/agentdock-hardware/issues/8)**: Close missing circuits and exact parts, rerun current ERC/DRC/parity and inspect the assembly. A clean imported subset alone is not release approval.
 
 ## Evidence scope
 
-Routing checks cover the imported subset. J3–J5 are candidate 1×6 motor headers; J6–J8 remain excluded. Zero unconnected items does not establish completion of omitted power, protection or buffer circuits.
+Routing checks cover the circuits currently drawn. Candidate motor headers J3–J5, NFC headers J6–J8, Hall headers J9–J11 and the MISO buffer are present, with a separate Hall probe candidate. Zero unconnected items does not establish completion of the missing power, protection, VBUS sensing or final harnesses, or physical validation.
 
 `check` verifies repository integrity; `verify` runs hardware checks. Current ERC findings make `verify` return 1.
 

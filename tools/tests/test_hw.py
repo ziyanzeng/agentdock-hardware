@@ -37,6 +37,18 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(result[0][8:10],[0,0]);self.assertEqual(result[1][8:10],[None,None])
 
 class EvidenceTests(unittest.TestCase):
+    def test_editor_backups_do_not_change_design_evidence(self):
+        names=list(hw.design_inputs())
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            for name in names:
+                p=root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text('active design')
+            with patch.object(hw,'ROOT',root):
+                before=hw.design_inputs()
+                for name in ['pcb/.history/old.kicad_pcb','pcb/design-backups/old.kicad_sch','pcb/~old.kicad_pcb']:
+                    p=root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text('editor backup')
+                self.assertEqual(before,hw.design_inputs())
+
     def test_exclusions_stay_visible_and_do_not_hide_active_findings(self):
         report={'violations':[{'severity':'warning','excluded':True},{'severity':'error'}],
                 'unconnected_items':[{'severity':'error'}],'schematic_parity':[]}

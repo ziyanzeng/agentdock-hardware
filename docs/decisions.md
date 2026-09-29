@@ -21,3 +21,8 @@ Future decisions belong in a linked Issue with options, evidence, selected outco
 2026-09-28: user requires three motors to operate simultaneously and limits initial host qualification to the 2024 14-inch M4 Pro MacBook Pro with direct C-to-C. Budget includes continuous holding; passive retention and exact active ICs remain open. [Calculations and evidence gates](power-feasibility.md).
 
 2026-09-28: user ordered HiLetgo B07VLDSYRW and DRV5023AJELPGMQ1. Each slot has an external reader and remote Hall head. One unique magnet establishes home; startup homing followed by step counting is accepted. [Remote sensor design](remote-sensors.md).
+
+
+## 2026-09-28 — Sensor implementation scope
+
+Accepted: implement NFC, Hall and simple peripherals now; leave regulator, switches, protection, bulk and VBUS sense for team discussion. Solder paste assembly is planned, with through-hole limits reviewed separately. SN74LVC125AD and TL1105AF100Q are drawn candidates, not purchased confirmations. D1–D4 now use the user-approved CAD-assignment 0805 SMD package; exact LED MPN and source remain open, superseding the HLMP-1440 THT candidate. See [implementation](sensor-implementation.md).

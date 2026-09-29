@@ -10,9 +10,9 @@ Hardware owns electrical limits, connector orientation, supply sequencing, board
 
 ## Current implementation
 
-The single A2 schematic has six visual regions. R1 imports 40 schematic footprints (including six test pads) and adds four board-only mounting holes. J3–J5 are provisional six-pin mainboard headers for the purchased external motor drivers; J6–J8 NFC connectors remain excluded pending physical selection. The four-layer substrate is 50 × 100 mm; F.Cu/B.Cu carry signals, In1 is ground and In2 is a continuous 3V3 plane. USB connector body overhang is approximately 2.51 mm.
+The single A2 mainboard schematic has seven visual regions. R1 imports 74 schematic footprints (including six test pads) and adds four board-only mounting holes, for 78 footprints. J3–J5 connect the purchased external motor drivers, J6–J8 connect external NFC readers and J9–J11 connect remote Hall probes; these generic header footprints are present while exact mating parts remain candidates. The four-layer substrate is 50 × 100 mm. In1 is ground; In2 contains logic-supply copper and routed power/signal tracks, so it is not a continuous 3V3 plane. USB connector body overhang is approximately 2.51 mm.
 
-MCU support, phase-control wiring, debug and portions of USB/NFC are present. Regulator, protected load switches, ESD/TVS, remote Hall circuits, MISO buffer and final harnesses remain incomplete. HiLetgo B07VLDSYRW and DRV5023AJELPGMQ1 are selected and ordered; see the [remote-sensor plan](remote-sensors.md). The STEP is a board placement model, not an enclosure or whole-device model. See [status](../STATUS.md) and the [review record](design-review.md).
+MCU support, motor phase interfaces, debug, basic USB connections, NFC MISO buffering, Hall input conditioning, reset and indicator circuits are drawn and routed. R3–R14 form a compact three-column by four-row motor pull-down grid. A separate 12 × 18 mm two-layer Hall probe candidate carries the sensor and local decoupling. HiLetgo B07VLDSYRW and DRV5023AJELPGMQ1 are selected and ordered; see the [implementation record](sensor-implementation.md) and [remote-sensor plan](remote-sensors.md). Regulator, protected load switches, ESD/TVS, VBUS sensing, bulk capacitors and final harness selection remain open. STEP files represent board placement, not an enclosure or whole-device model. See [status](../STATUS.md) and the [review record](design-review.md); this partial design is not fabrication ready.
 
 ## Sources of truth
 
@@ -33,4 +33,4 @@ The current [pin contract](interfaces.md) defines board-side electrical names. I
 
 ## Design decisions
 
-R1 reserves PB4/PB6 for UCPD, moves motor phases to PC0–PC11, maps PA11 to USB D− and PA12 to D+, and keeps each raw reader MISO separate until isolation is selected. US5881's minimum 3.5 V supply conflicts with a direct 3.3 V sensor assumption. These corrections supersede the corresponding original-specification examples; see [decision record](decisions.md).
+R1 reserves PB4/PB6 for UCPD, moves motor phases to PC0–PC11 and maps PA11 to USB D− and PA12 to D+. Each reader's raw MISO reaches a separate SN74LVC125AD buffer channel; its active-low output enable follows that reader's CS. The buffer is a drawn candidate awaiting procurement and bench validation. DRV5023AJELPGMQ1 replaces the earlier US5881 example, whose minimum 3.5 V supply conflicts with a direct 3.3 V sensor assumption. These corrections supersede the corresponding original-specification examples; see [decision record](decisions.md).
