@@ -1,56 +1,47 @@
-# Power options for TA review — 2026-09-29
+# Two power options — leaded packages and 60 × 100 mm relayout
 
-[中文快速检查](README.zh-CN.md) · [Frozen omissions](../../TBD.md) · [Calculations](engineering.md) · [Procurement](procurement.md)
+[中文快速检查](README.zh-CN.md) · [Layout review](relayout.md) · [Calculations](engineering.md) · [DigiKey audit](procurement.md) · [Baseline omissions](../../TBD.md)
 
-**Recommend Option A, the buck converter.** Option B is a lower-load LDO comparison, not an equivalent 0.6 A design. These are editable schematic/PCB studies; **both boards are routed at 60 × 100 mm; neither is fabrication-approved**.
+**Option A is the preferred direction; Option B is a lower-load thermal comparison. Both are review models, not fabrication-approved boards.** Work is isolated on `modeling/two-power-options-leaded-protection-relayout`.
 
-Both options independently start from commit **64f5387**, tag **r1-pre-power-tbd-20260928**, pushed before either proposal was constructed. The root `pcb/` remains byte-for-byte at that checkpoint. See [provenance and checks](verification.json). Do not overwrite that baseline with a proposal before the team selects it.
+The frozen root `pcb/` is unchanged at **64f5387**, tag [r1-pre-power-tbd-20260928](https://github.com/ziyanzeng/agentdock-hardware/tree/r1-pre-power-tbd-20260928). Both options descend independently from that baseline. This branch continues the earlier 60 mm proposal commit `5bac4c6`, replacing its right-hand extension layout with a whole-board placement and routing revision. It does not promote a proposal into the baseline.
 
-| | [A: AP63203 buck](option-a-buck/README.md) | [B: LDL1117 LDO](option-b-ldo/README.md) |
+| | [A — TPS62160 buck](option-a-buck/README.md) | [B — LDL1117 LDO](option-b-ldo/README.md) |
 |---|---|---|
-| Intended 3.3 V design budget | 0.6 A, subject to measurements | Initially ≤0.2 A; thermal qualification required |
-| Regulator loss estimate | 0.22–0.35 W at 0.6 A for assumed 90–85% efficiency | 1.02 W at 5 V / 0.6 A; 1.32 W at 5.5 V |
-| PCB | 60 × 100 mm, 4 layers; 116 footprints | Same outline/stack; 113 footprints |
-| New circuitry | All seven TBD blocks represented in schematic | Same; regulator/passives differ |
-| Main tradeoff | Switching layout, ripple/EMI, inductor | Simpler conversion circuit; restrictive heat budget |
-| Native checks | ERC 0; parity 0; 0 unconnected; 2 approved USB silk warnings | ERC 0; parity 0; 0 unconnected; 2 approved USB silk warnings |
-| Proposed status | Preferred direction, pending TA and bench review | Conditional fallback if measured load is small |
+| Nominal 3.3 V budget | 0.6 A, to be measured | Initially ≤0.2 A, thermal qualification required |
+| Regulator package | DGK VSSOP-8, visible leads, no bottom thermal pad | SOT-223, visible leads and output tab |
+| Added physical parts | 44; total 122 | 39; total 117 |
+| Estimated conversion loss at 0.6 A | 0.22–0.35 W assuming 90–85% efficiency | 1.02 W at 5 V; 1.32 W at 5.5 V |
+| Board | 60 × 100 mm, four layers | Same geometry and functional groups |
+| Common input protection | TPS259630DDAR + LM74700QDBVTQ1 + AO3404A | Same |
+| Intended outcome | TA review and bench prototype | Compare only if actual sustained load is small |
 
-## Five-minute review
+TPS259630 has eight visible SOIC leads **and a hidden bottom thermal pad that must be soldered**. A separate ideal-diode stage restores reverse blocking. TPS62160 replaces unavailable AP63203 through a circuit and footprint redesign; it is **not a pin-compatible substitution**. [Design reasoning](engineering.md).
 
-1. Review the [seven omitted functions](../../TBD.md) and the frozen [baseline tag](https://github.com/ziyanzeng/agentdock-hardware/tree/r1-pre-power-tbd-20260928).
-2. Read the [load, protection and startup calculations](engineering.md). Assumptions are identified separately from datasheet limits.
-3. Open A's [KiCad project](option-a-buck/pcb/agentslot_g431.kicad_pro), [schematic](option-a-buck/pcb/agentslot_g431.kicad_sch) and [PCB](option-a-buck/pcb/agentslot_g431.kicad_pcb). B has an independent matching set. Both use one A1 sheet: original modules at left, new power modules at right.
-4. Check the per-option BOM and the [source/price table](procurement.md). New parts are **proposed, not purchased**; the frozen production BOM is deliberately unchanged.
-5. Use the following decision list with the TA. Record the decision before promoting one option to `pcb/`.
+## Start here
 
-## Decisions for the TA
+1. Read [the placement changes and acceptance gates](relayout.md).
+2. Open the [A project](option-a-buck/pcb/agentslot_g431.kicad_pro) or [B project](option-b-ldo/pcb/agentslot_g431.kicad_pro). Each contains one schematic sheet with functional modules and its own PCB.
+3. Compare [A BOM](option-a-buck/BOM.md) / [B BOM](option-b-ldo/BOM.md). Every added reference has an exact MPN and DigiKey link. These are proposed parts, not purchase confirmations; stock evidence includes cached pages.
+4. Check [current native results and file hashes](verification.json) and each option's `review/relayout/`. Earlier `review/*60*` images/reports describe the previous placement and are historical.
+5. Record the TA's decision before any baseline promotion or production export.
 
-- [ ] Approve A's buck direction and 0.6 A planning budget; measure actual MCU + 3-reader + Hall load.
-- [ ] Confirm how STM32 UCPD firmware qualifies a **5 V / 3 A** source and handles permission loss. A fixed 2 A protection threshold does not grant USB power permission.
-- [ ] Accept or replace the 2 × 2 mm RPW eFuse package; independently inspect the local land pattern and stencil/reflow process.
-- [ ] Review current/UV/OV limits, 220 µF motor bulk, fault latch/retry policy and hot-plug/short-circuit test procedure.
-- [ ] Review buck input-current loop, FB sensing, ground return, USB routing and CC/harness protection scope before fabrication.
-- [ ] Decide whether a mechanical detent is needed after measuring holding torque/back-driving. Hall homing alone cannot hold the display in place.
-- [ ] Freeze exact LED/header/mating-harness MPNs and MLCC effective capacitance; confirm procurement.
+## TA decisions
 
-## 60 mm routing result and remaining gates
+- [ ] Approve the buck direction and measure MCU + three NFC readers + Hall load.
+- [ ] Review input UV/OV/current thresholds, default-off sequencing, fault latching and short-circuit tests.
+- [ ] Review USB-C **5 V / 3 A source qualification** and permission-loss firmware. A fixed protection limit does not grant permission to draw that current from a Mac.
+- [ ] Review buck hot loop/FB sensing, return paths, fine-pitch escapes, thermal-pad stencil and effective MLCC capacitance.
+- [ ] Freeze baseline LED/header/mating-harness part numbers, verify sellers and refresh DigiKey availability before ordering.
+- [ ] Measure mechanical back-driving/holding torque and decide whether the flip mechanism needs a detent. Hall homing cannot provide holding force.
 
-The [60 mm revision record](routing-60mm.md) explains the enlargement, local rerouting and width exceptions. Both options now have **0 unconnected items, 0 DRC errors and 0 parity findings**. The two reported warnings are the original USB silk/edge exclusions already approved by the user; no new exclusions were added. Pre-existing motor, USB, Hall and NFC nets are connected in both proposals.
+## Agent and contributor interface
 
-The extra 10 cm² accommodates the new power parts at the right. BOOT0 and VBUS detection required local In1 bridges of **5.718 mm and 5.201 mm**, respectively, to escape the enclosed MCU routing. The filled ground zone remains one connected polygon, and native DRC reports no ground opens. **Continuity does not prove acceptable high-frequency return paths:** the TA must review these two local cuts and USB/switching return paths before fabrication. In2 power islands are connected by explicit bridges.
+- Native authority for this study: `option-*/pcb/`; exact parts: `new-parts.json`; current placement: `placement.json`.
+- Current check evidence: `option-*/review/relayout/`, bound by `verification.json`.
+- Sources: [manifest](sources/manifest.json), [procurement observations](procurement-evidence.json), manufacturer PDFs. Copyright remains with publishers.
+- Read-only checks: `python3 proposals/power-options/tools/check_snapshot.py`, then `python3 tools/hw.py check`.
+- `tools/model_two_options.py`, `relayout_place.py` and routing helpers are **mutating one-shot tools**, not a safe regeneration pipeline. Do not run them over later manual edits.
+- English is canonical; maintain matching `.zh-CN.md` documents. KiCad 10.0.6 and standard libraries are required. A's local Bourns land pattern still needs independent approval; no validated manufacturer 3D body is attached to L1.
 
-General power trunks remain 1 mm, MCU supply branches 0.5 mm and signals 0.25 mm, with individually documented fine-pitch and low-current sense/discharge exceptions. The buck loop/FB layout, LDO thermal limits, exact parts, custom land patterns, actual Mac/cable source qualification and mechanical fit still need review or measurement. No Gerber or order package was generated.
-
-Current [A 3D render](option-a-buck/review/pcb-60mm-render.png) and [B 3D render](option-b-ldo/review/pcb-60mm-render.png) come from the final native files. Computer-use reopening of KiCad timed out during this revision; native GUI review remains pending. Earlier 50 mm GUI captures are historical, not evidence for this revision.
-
-## Files and agent interface
-
-- `option-*/pcb/`: independent native sources, local symbol/footprint libraries and project settings.
-- `option-*/README*.md`, `BOM*.md`: option narrative, completion state and new-part list.
-- `engineering*.md`, `procurement*.md`: shared calculations, sources and decisions.
-- `sources/manifest.json`: manufacturer links, saved PDF hashes and download failures. Publisher copyright is retained; see [component notice](../../components/NOTICE.md).
-- `option-*/review/`: native ERC/DRC reports, schematic SVG, placement/routing attempt records and GUI captures.
-- `tools/`: auditable construction scripts. **They are mutating one-shot study tools, not a safe daily regeneration command.** `build_boards.py` resets only its selected proposal to the frozen board; never run it over later manual edits.
-
-Run `python3 proposals/power-options/tools/check_snapshot.py` to check hashes/provenance/pin invariants, and `python3 tools/hw.py check` for repository integrity. Neither command is electrical acceptance. KiCad 10.0.6 and its standard libraries are required; local RPW/inductor models still need independent review. These proposals do not change the reserved firmware repository.
+No Gerber/order package is generated. The reserved firmware repository is unchanged.

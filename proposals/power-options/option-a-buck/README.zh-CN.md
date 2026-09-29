@@ -1,31 +1,19 @@
-# 方案 A — AP63203WU-7
+# A 方案：TPS62160DGKT 降压
 
-[English](README.md) · [对比](../README.zh-CN.md) · [BOM](BOM.zh-CN.md) · [60 mm 变更](../routing-60mm.zh-CN.md) · [计算](../engineering.zh-CN.md) · [采购](../procurement.zh-CN.md)
+[English](README.md) · [比较](../README.zh-CN.md) · [BOM](BOM.zh-CN.md) · [布局](../relayout.zh-CN.md) · [推算](../engineering.zh-CN.md) · [采购](../procurement.zh-CN.md)
 
-**布线已完成；制板前仍须 TA 审阅。** 独立起点为冻结 commit `64f5387`，根目录 `pcb/` 未改动；先前 50 mm 方案保留在 `f738acc`。
+**评审模型，尚未批准制板。** 独立基线 `64f5387`；本次工作分支 `modeling/two-power-options-leaded-protection-relayout`，根目录基线未改。
 
-打开 [工程](pcb/agentslot_g431.kicad_pro)、[单页原理图](pcb/agentslot_g431.kicad_sch)、[PCB](pcb/agentslot_g431.kicad_pcb)、[原理图 SVG](review/agentslot_g431.svg) 或 [当前铜层/丝印图](review/pcb-60mm-front.svg)。
+打开[工程](pcb/agentslot_g431.kicad_pro)、[单页原理图](pcb/agentslot_g431.kicad_sch)、[PCB](pcb/agentslot_g431.kicad_pcb)、[原理图预览](review/relayout/agentslot_g431.svg)、[正面铜层](review/relayout/pcb-front.svg)。
 
-首选 0.6 A 规划方案；仍须检查 buck 高频电流环路、FB 回流、有效电容及 EMI。
+- 新增 44 个物理元件，总计 122 个；新增料号均有 DigiKey 条目。
+- 60 × 100 mm 四层板；定位孔位于矩形四角，MCU/USB 居中，电机接口靠右边。
+- 保留电阻电容功能编组与基线引脚含义；唯一已记录变化为 U1 第 51 脚 VBUS 检测。
+- 当前以 [ERC](review/relayout/erc.json)、[DRC/一致性](review/relayout/drc.json)、[哈希快照](../verification.json)为准。`relayout/` 外的旧评审结果属于历史版本。
+- [线宽审计](pcb/routing-policy.json)及[实际元件位置](placement.json)对应原生文件。
 
-## 完成清单
+推荐按 0.6 A 预算继续验证；需复核高频回路、反馈和电容有效容量。L1 暂无经过验证的厂家 3D 外形，必须同时查看 2D courtyard 与数据手册。
 
-- [x] 原理图包含七项建议功能，新增 38 个实物器件。
-- [x] PA15/51 脚检测保护后 VBUS；其余基线焊盘含义保持不变。
-- [x] 60 × 100 mm、四层，原有 78 个封装位置保留。
-- [x] 所有预期网络已连接；原生未连接数 **0**。
-- [x] ERC **0**、parity **0**、DRC 错误 **0**；只剩 **2 项此前已同意忽略的 USB 丝印/板边警告**。
-- [x] 两处低速信号局部跨接后，地铜仍为一个连通多边形。
-- [ ] TA 审查 5.718 mm BOOT0、5.201 mm VBUS 检测 In1 跨接，以及电源/USB 回流和细脚出口。
-- [ ] 采购、本地封装/锡膏、实物/热/电源许可及 60 mm 机械配合验收。
-- [ ] 原生 GUI 复核；本轮 computer use 读取 KiCad 持续超时。
+![当前 KiCad 顶视图](review/relayout/pcb-render.png)
 
-证据：[ERC](review/erc.json)、[DRC](review/drc.json)、[快照哈希](../verification.json)、[线宽规则](pcb/routing-policy.json)、[摆放](placement.json)。各次布线/导入/移除记录在 `review/`；失败候选不代表电气验收，没有为新增电路增加忽略项。
-
-## 最新视觉证据
-
-以下为 **KiCad CLI 从当前 60 mm 原生板渲染的图片**，已检查器件摆放和丝印可读性，不是成功打开 GUI 的截图。旧 `pcb-gui.png` / `pcb-3d-gui.png` 是历史 50 mm 状态，不作为当前验证。U5、L1 缺少已验证的实体模型，不能以模型缺失证明间距。
-
-![当前 60 mm KiCad 渲染](review/pcb-60mm-render.png)
-
-提升为主设计或生成生产文件前，需完成 [共同验收门槛](../routing-60mm.zh-CN.md)。
+剩余验收见[布局评审](../relayout.zh-CN.md)。检查通过不代表已采购或可以直接下单制板。

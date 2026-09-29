@@ -1,97 +1,114 @@
 [
   {
     "ref": "U5",
-    "value": "TPS259470LRPWR",
-    "mpn": "TPS259470LRPWR",
-    "footprint": "PowerProposal:TI_RPW0010A",
+    "value": "TPS259630DDAR",
+    "mpn": "TPS259630DDAR",
+    "footprint": "Package_SO:TI_SO-PowerPAD-8_ThermalVias",
     "dnp": false,
     "nets": {
-      "5": "VBUS_RAW",
-      "1": "INPUT_UVLO",
-      "2": "INPUT_OVLO",
-      "9": "INPUT_ILM",
-      "6": "5V_PROTECTED",
-      "4": "POWER_FAULT_RESERVED",
-      "7": "INPUT_DVDT",
-      "8": "GND"
-    }
+      "1": "GND",
+      "2": "INPUT_DVDT",
+      "3": "INPUT_UVLO",
+      "4": "VBUS_IDEAL",
+      "5": "5V_PROTECTED",
+      "6": "POWER_FAULT_RESERVED",
+      "7": "INPUT_ILM",
+      "8": "INPUT_OVLO",
+      "9": "GND"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS259630DDAR/10445335",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R35",
     "value": "249k 1%",
-    "mpn": null,
+    "mpn": "RC0805FR-07249KL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
-      "1": "VBUS_RAW",
+      "1": "VBUS_IDEAL",
       "2": "INPUT_UVLO"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07249KL/727766",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R36",
     "value": "100k 1%",
-    "mpn": null,
+    "mpn": "RC0805FR-07100KL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "INPUT_UVLO",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R37",
     "value": "374k 1%",
-    "mpn": null,
+    "mpn": "RC0805FR-07374KL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
-      "1": "VBUS_RAW",
+      "1": "VBUS_IDEAL",
       "2": "INPUT_OVLO"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07374KL/727893",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R38",
     "value": "100k 1%",
-    "mpn": null,
+    "mpn": "RC0805FR-07100KL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "INPUT_OVLO",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R39",
-    "value": "1.65k 1%",
-    "mpn": null,
+    "value": "464R 1%",
+    "mpn": "RC0805FR-07464RL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "INPUT_ILM",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07464RL/727970",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C16",
-    "value": "10nF 25V",
-    "mpn": null,
+    "value": "220nF 25V X7R",
+    "mpn": "C0805C224K3RACTU",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "INPUT_DVDT",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C224K3RACTU/2212304",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C17",
     "value": "1uF 25V X7R",
-    "mpn": null,
+    "mpn": "C0805C105K3RACTU",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "VBUS_RAW",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C105K3RACTU/3471727",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "D5",
@@ -102,77 +119,92 @@
     "nets": {
       "1": "VBUS_RAW",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/littelfuse-inc/SMF6-0A-T13/5235578",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C18",
     "value": "1uF 16V X7R",
-    "mpn": null,
+    "mpn": "C0805C105K3RACTU",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "5V_PROTECTED",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C105K3RACTU/3471727",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R40",
     "value": "10k",
-    "mpn": null,
+    "mpn": "RC0805FR-0710KL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "3V3_LOGIC",
       "2": "POWER_FAULT_RESERVED"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/727535",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "U6",
-    "value": "AP63203WU-7",
-    "mpn": "AP63203WU-7",
-    "footprint": "Package_TO_SOT_SMD:TSOT-23-6",
+    "value": "TPS62160DGKT",
+    "mpn": "TPS62160DGKT",
+    "footprint": "Package_SO:MSOP-8_3x3mm_P0.65mm",
     "dnp": false,
     "nets": {
-      "1": "3V3_LOGIC",
+      "1": "GND",
       "2": "5V_PROTECTED",
       "3": "5V_PROTECTED",
       "4": "GND",
-      "5": "BUCK_SW",
-      "6": "BUCK_BST"
-    }
+      "5": "BUCK_FB",
+      "6": "3V3_LOGIC",
+      "7": "BUCK_SW"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS62160DGKT/3133878",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C19",
     "value": "10uF 16V X7R",
-    "mpn": "GRM31CR71C106KA12L",
+    "mpn": "GRM31CR71C106KAC7L",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
     "dnp": false,
     "nets": {
       "1": "5V_PROTECTED",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71C106KAC7L/965995",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C20",
     "value": "100nF 25V X7R",
-    "mpn": null,
+    "mpn": "C0805C104K3RACTU",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
-      "1": "BUCK_BST",
-      "2": "BUCK_SW"
-    }
+      "1": "5V_PROTECTED",
+      "2": "GND"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "L1",
-    "value": "4.7uH / 3.5A Isat",
-    "mpn": "SRP4020TA-4R7M",
+    "value": "2.2uH / 4A",
+    "mpn": "SRP4020TA-2R2M",
     "footprint": "PowerProposal:Bourns_SRP4020TA",
     "dnp": false,
     "nets": {
       "1": "BUCK_SW",
       "2": "3V3_LOGIC"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/bourns-inc/SRP4020TA-2R2M/4901068",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C21",
@@ -183,7 +215,9 @@
     "nets": {
       "1": "3V3_LOGIC",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER61C226KE20L/586553",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C22",
@@ -194,7 +228,9 @@
     "nets": {
       "1": "3V3_LOGIC",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER61C226KE20L/586553",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "U7",
@@ -209,40 +245,48 @@
       "4": "POWER_FAULT_RESERVED",
       "5": "MOTOR_ILIM",
       "6": "5V_MOTOR"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS2553DBVR-1/2047901",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R41",
     "value": "100k",
-    "mpn": null,
+    "mpn": "RC0805FR-07100KL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "MOTOR_EN_RESERVED",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R42",
     "value": "26.1k 1%",
-    "mpn": null,
+    "mpn": "RC0805FR-0726K1L",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "MOTOR_ILIM",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0726K1L/727772",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C23",
     "value": "1uF 16V X7R",
-    "mpn": null,
+    "mpn": "C0805C105K3RACTU",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "5V_PROTECTED",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C105K3RACTU/3471727",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C24",
@@ -253,18 +297,22 @@
     "nets": {
       "1": "5V_MOTOR",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/panasonic-industry/EEE-FK1A221P/766151",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C25",
     "value": "100nF 25V X7R",
-    "mpn": null,
+    "mpn": "C0805C104K3RACTU",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "5V_MOTOR",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "U8",
@@ -279,109 +327,129 @@
       "4": "NFC_CT",
       "5": "NFC_QOD",
       "6": "3V3_NFC_RESERVED"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVT/5979972",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R43",
     "value": "100k",
-    "mpn": null,
+    "mpn": "RC0805FR-07100KL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "NFC_EN_RESERVED",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R44",
     "value": "100R",
-    "mpn": null,
+    "mpn": "RC0805FR-07100RL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "NFC_QOD",
       "2": "3V3_NFC_RESERVED"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100RL/727543",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C26",
     "value": "4.7nF 25V C0G",
-    "mpn": null,
+    "mpn": "C0805C472J5GACTU",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "NFC_CT",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C472J5GACTU/2212835",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C27",
     "value": "1uF 16V X7R",
-    "mpn": null,
+    "mpn": "C0805C105K3RACTU",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "3V3_LOGIC",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C105K3RACTU/3471727",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C28",
     "value": "10uF 16V X7R",
-    "mpn": "GRM31CR71C106KA12L",
+    "mpn": "GRM31CR71C106KAC7L",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
     "dnp": false,
     "nets": {
       "1": "3V3_NFC_RESERVED",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71C106KAC7L/965995",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "U9",
-    "value": "TPD2E2U06DCKR",
-    "mpn": "TPD2E2U06DCKR",
-    "footprint": "Package_TO_SOT_SMD:SOT-323_SC-70",
+    "value": "TPD2E2U06DRLR",
+    "mpn": "TPD2E2U06DRLR",
+    "footprint": "Package_TO_SOT_SMD:SOT-553",
     "dnp": false,
     "nets": {
-      "1": "USB_D_P",
-      "2": "USB_D_N",
-      "3": "GND"
-    }
+      "3": "USB_D_P",
+      "4": "GND",
+      "5": "USB_D_N"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "U10",
-    "value": "TPD2E2U06DCKR",
-    "mpn": "TPD2E2U06DCKR",
-    "footprint": "Package_TO_SOT_SMD:SOT-323_SC-70",
+    "value": "TPD2E2U06DRLR",
+    "mpn": "TPD2E2U06DRLR",
+    "footprint": "Package_TO_SOT_SMD:SOT-553",
     "dnp": false,
     "nets": {
-      "1": "USB_CC1",
-      "2": "USB_CC2",
-      "3": "GND"
-    }
+      "3": "USB_CC1",
+      "4": "GND",
+      "5": "USB_CC2"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "U11",
-    "value": "TPD2E2U06DCKR",
-    "mpn": "TPD2E2U06DCKR",
-    "footprint": "Package_TO_SOT_SMD:SOT-323_SC-70",
+    "value": "TPD2E2U06DRLR",
+    "mpn": "TPD2E2U06DRLR",
+    "footprint": "Package_TO_SOT_SMD:SOT-553",
     "dnp": false,
     "nets": {
-      "1": "HALL1_RAW",
-      "2": "HALL2_RAW",
-      "3": "GND"
-    }
+      "3": "HALL1_RAW",
+      "4": "GND",
+      "5": "HALL2_RAW"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "U12",
-    "value": "TPD2E2U06DCKR",
-    "mpn": "TPD2E2U06DCKR",
-    "footprint": "Package_TO_SOT_SMD:SOT-323_SC-70",
+    "value": "TPD2E2U06DRLR",
+    "mpn": "TPD2E2U06DRLR",
+    "footprint": "Package_TO_SOT_SMD:SOT-553",
     "dnp": false,
     "nets": {
-      "1": "HALL3_RAW",
-      "3": "GND"
-    }
+      "3": "HALL3_RAW",
+      "4": "GND"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "U13",
@@ -394,50 +462,143 @@
       "3": "GND",
       "4": "VBUS_PRESENT",
       "5": "3V3_LOGIC"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G17DBVT/2255063",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R45",
     "value": "47k 1%",
-    "mpn": null,
+    "mpn": "RC0805FR-0747KL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "5V_PROTECTED",
       "2": "VBUS_DIV"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0747KL/727973",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "R46",
     "value": "150k 1%",
-    "mpn": null,
+    "mpn": "RC0805FR-07150KL",
     "footprint": "Resistor_SMD:R_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "VBUS_DIV",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07150KL/727614",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C29",
     "value": "100nF 25V X7R",
-    "mpn": null,
+    "mpn": "C0805C104K3RACTU",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "3V3_LOGIC",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167",
+    "procurement_status": "proposed_not_ordered"
   },
   {
     "ref": "C30",
     "value": "1nF C0G",
-    "mpn": null,
+    "mpn": "C0805C102J5GACTU",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
       "1": "VBUS_DIV",
       "2": "GND"
-    }
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C102J5GACTU/411411",
+    "procurement_status": "proposed_not_ordered"
+  },
+  {
+    "ref": "U14",
+    "value": "LM74700QDBVTQ1",
+    "mpn": "LM74700QDBVTQ1",
+    "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "dnp": false,
+    "nets": {
+      "1": "IDEAL_VCAP",
+      "2": "GND",
+      "3": "VBUS_RAW",
+      "4": "VBUS_IDEAL",
+      "5": "IDEAL_GATE",
+      "6": "VBUS_RAW"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/texas-instruments/LM74700QDBVTQ1/9953058",
+    "procurement_status": "proposed_not_ordered"
+  },
+  {
+    "ref": "Q1",
+    "value": "AO3404A",
+    "mpn": "AO3404A",
+    "footprint": "Package_TO_SOT_SMD:SOT-23",
+    "dnp": false,
+    "nets": {
+      "1": "IDEAL_GATE",
+      "2": "VBUS_RAW",
+      "3": "VBUS_IDEAL"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3404A/1855776",
+    "procurement_status": "proposed_not_ordered"
+  },
+  {
+    "ref": "C31",
+    "value": "100nF 25V X7R",
+    "mpn": "C0805C104K3RACTU",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "IDEAL_VCAP",
+      "2": "VBUS_RAW"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167",
+    "procurement_status": "proposed_not_ordered"
+  },
+  {
+    "ref": "C32",
+    "value": "100nF 25V X7R",
+    "mpn": "C0805C104K3RACTU",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "VBUS_IDEAL",
+      "2": "GND"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167",
+    "procurement_status": "proposed_not_ordered"
+  },
+  {
+    "ref": "R47",
+    "value": "49.9k 1%",
+    "mpn": "RC0805FR-0749K9L",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "3V3_LOGIC",
+      "2": "BUCK_FB"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0749K9L/730932",
+    "procurement_status": "proposed_not_ordered"
+  },
+  {
+    "ref": "R48",
+    "value": "16k 1%",
+    "mpn": "RC0805FR-0716KL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "BUCK_FB",
+      "2": "GND"
+    },
+    "supplier_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0716KL/727620",
+    "procurement_status": "proposed_not_ordered"
   }
 ]

@@ -1,1159 +1,2495 @@
 {
-  "schema_version": 1,
-  "source": "CAD-Assignment/stm32-cad-tutorial.pdf page 2, Drawing traces; user direction 2026-09-28; 60 mm proposal revision 2026-09-29",
+  "schema_version": 2,
+  "source": "User CAD-assignment widths; full 60 mm relayout on 2026-09-29",
   "signal_width_mm": 0.25,
-  "power_width_mm": 1.0,
+  "power_width_mm": 1,
   "mcu_supply_width_mm": 0.5,
+  "mcu_supply_region_mm": [
+    67,
+    67,
+    96,
+    95
+  ],
   "power_nets": [
     "/3V3_LOGIC",
-    "/GND",
-    "/VBUS_RAW",
-    "/5V_MOTOR",
     "/3V3_NFC_RESERVED",
-    "/5V_PROTECTED"
-  ],
-  "mcu_supply_nets": [
-    "/3V3_LOGIC",
-    "/GND"
-  ],
-  "mcu_supply_region_mm": [
-    61,
-    67,
-    90,
-    92
+    "/5V_MOTOR",
+    "/5V_PROTECTED",
+    "/GND",
+    "/VBUS_IDEAL",
+    "/VBUS_RAW"
   ],
   "exceptions": [
     {
-      "uuid": "03a5c9ec-acc6-4478-b05e-3180dbffc276",
-      "net": "/GND",
+      "uuid": "011a7c5e-6e0b-4dbb-9224-39cfaf3dc22c",
+      "net": "/VBUS_RAW",
       "width_mm": 0.25,
       "start_mm": [
-        68.325,
-        83.25
+        89.1375,
+        61.05
       ],
       "end_mm": [
-        69.525,
-        83.25
+        89.1375,
+        60.449999
       ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 0.600001,
+      "reason": "U14 low-current Kelvin/enable lead escape; not the main load path"
     },
     {
-      "uuid": "08235c9e-c620-4344-b1fd-dc15fa7d9583",
-      "net": "/GND",
+      "uuid": "1b70d145-358e-4a21-aa9a-6218d1462ca5",
+      "net": "/VBUS_RAW",
       "width_mm": 0.5,
       "start_mm": [
-        102.8625,
-        97.0
+        87.0625,
+        56.95
       ],
       "end_mm": [
-        101.6125,
-        97.0
+        87.6625,
+        56.95
       ],
-      "max_length_mm": 1.251,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "09bf34cc-9338-4a7d-98e1-2e31fbbcb8a9",
-      "net": "/GND",
-      "width_mm": 0.25,
+      "uuid": "ac6fbc8c-c0ac-4c67-b3e9-4fa4a56ad523",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.601,
       "start_mm": [
-        77.25,
-        85.675
+        87.0625,
+        56.7305
       ],
       "end_mm": [
-        77.25,
+        87.0625,
+        56.95
+      ],
+      "length_mm": 0.2195,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "e24fc9df-48cb-4f84-9da0-f1697cfd09f6",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.25,
+      "start_mm": [
+        86.8625,
+        62.95
+      ],
+      "end_mm": [
+        86.8625,
+        63.55
+      ],
+      "length_mm": 0.6,
+      "reason": "U14 low-current Kelvin/enable lead escape; not the main load path"
+    },
+    {
+      "uuid": "f1e98e05-6bdb-466a-b473-20f4c1f42138",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.75,
+      "start_mm": [
+        95.0274,
+        56.5753
+      ],
+      "end_mm": [
+        95.1264,
+        56.4763
+      ],
+      "length_mm": 0.140007,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "4059ea25-554b-4262-aa84-64f1117e00b0",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.5,
+      "start_mm": [
+        82.125,
+        54.75
+      ],
+      "end_mm": [
+        82.125,
+        56.1
+      ],
+      "length_mm": 1.35,
+      "reason": "USB4085 fine-pitch power-pin neck; four VBUS pins join 1 mm distribution"
+    },
+    {
+      "uuid": "800ac185-cbc0-4e42-9859-f9d0f3e28ec3",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.875,
+        54.75
+      ],
+      "end_mm": [
+        77.875,
+        56.1
+      ],
+      "length_mm": 1.35,
+      "reason": "USB4085 fine-pitch power-pin neck; four VBUS pins join 1 mm distribution"
+    },
+    {
+      "uuid": "de576fb9-053b-41ef-93a0-2b831f14477d",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.5,
+      "start_mm": [
+        82.125,
+        56.1
+      ],
+      "end_mm": [
+        82.125,
+        57.2
+      ],
+      "length_mm": 1.1,
+      "reason": "USB4085 fine-pitch power-pin neck; four VBUS pins join 1 mm distribution"
+    },
+    {
+      "uuid": "f4843505-f59c-4430-beda-1d7f6d821e9e",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.875,
+        56.1
+      ],
+      "end_mm": [
+        77.875,
+        57.2
+      ],
+      "length_mm": 1.1,
+      "reason": "USB4085 fine-pitch power-pin neck; four VBUS pins join 1 mm distribution"
+    },
+    {
+      "uuid": "118f7968-814d-4cb9-b08e-4aa44c95e3dc",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.75,
+      "start_mm": [
+        67.2488,
+        104.4012
+      ],
+      "end_mm": [
+        64.6988,
+        104.4012
+      ],
+      "length_mm": 2.55,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "19daf3a0-b3db-4798-8ad2-ffdb60fe90a5",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.75,
+      "start_mm": [
+        64.6988,
+        104.6193
+      ],
+      "end_mm": [
+        64.6988,
+        104.4012
+      ],
+      "length_mm": 0.2181,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "276a77bd-74db-4127-a71c-194df839e1be",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        68.475,
+        110.46
+      ],
+      "end_mm": [
+        69.074999,
+        110.46
+      ],
+      "length_mm": 0.599999,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "4726e74d-8d14-412f-935d-c9ec0ab649e1",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.75,
+      "start_mm": [
+        64.6988,
+        103.7288
+      ],
+      "end_mm": [
+        64.3165,
+        103.3465
+      ],
+      "length_mm": 0.540654,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "9a57c00e-d41b-404a-a5e9-46a165a3d1f1",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        65.1375,
+        126.05
+      ],
+      "end_mm": [
+        65.1375,
+        125.45
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "de1683c2-ee2f-4dcb-8a28-9224f904a261",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.75,
+      "start_mm": [
+        64.6988,
+        104.4012
+      ],
+      "end_mm": [
+        64.6988,
+        103.7288
+      ],
+      "length_mm": 0.6724,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "f7f8a65f-b46e-47ac-baff-3a2d45ded7d0",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        68.475,
+        109.19
+      ],
+      "end_mm": [
+        69.074999,
+        109.19
+      ],
+      "length_mm": 0.599999,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "da3ea0d6-efba-4213-97a7-5afebaf6ea81",
+      "net": "/5V_MOTOR",
+      "width_mm": 0.25,
+      "start_mm": [
+        99.1375,
+        115.05
+      ],
+      "end_mm": [
+        99.1375,
+        114.45
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "04c3061d-e373-432d-9c9e-3717aa725c79",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        85.35,
+        94.474999
+      ],
+      "end_mm": [
+        85.55,
+        94.474999
+      ],
+      "length_mm": 0.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "0b1b2bb4-8d4e-4c76-a620-27e0ddb2c22b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.5,
+        86.85
+      ],
+      "end_mm": [
+        76.25,
         86.875
       ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 0.750417,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
-      "uuid": "0d98dd45-0469-47cb-a6a6-ada93518b147",
-      "net": "/GND",
+      "uuid": "0c0dd0d3-eeb0-4581-a522-170f67fd5b59",
+      "net": "/3V3_LOGIC",
       "width_mm": 0.5,
       "start_mm": [
-        107.0,
-        64.55
+        92.05,
+        78.5
       ],
       "end_mm": [
-        106.05,
-        65.5
+        91.149999,
+        79.5
       ],
-      "max_length_mm": 1.344503,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "16e065c0-cbf5-43bd-b724-7b7dbaa4b1be",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        70.625,
-        82.85
-      ],
-      "end_mm": [
-        70.925,
-        83.15
-      ],
-      "max_length_mm": 0.425264,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "1cd91885-de16-4889-acae-f747e1f0fd44",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        69.525,
-        83.25
-      ],
-      "end_mm": [
-        69.925,
-        82.85
-      ],
-      "max_length_mm": 0.566685,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "245142ce-31cd-4a36-8f3e-5d79383dc9b3",
-      "net": "/GND",
-      "width_mm": 0.5,
-      "start_mm": [
-        102.8625,
-        138.95
-      ],
-      "end_mm": [
-        102.8625,
-        139.75
-      ],
-      "max_length_mm": 0.801,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "2a5a951a-643d-41c7-9edd-d8ff25858eec",
-      "net": "/GND",
-      "width_mm": 0.5,
-      "start_mm": [
-        104.1375,
-        77.95
-      ],
-      "end_mm": [
-        104.1375,
-        78.75
-      ],
-      "max_length_mm": 0.801,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "31c0f607-b666-40d6-b8c9-aa7d75b43d70",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        79.675,
-        78.75
-      ],
-      "end_mm": [
-        78.475,
-        78.75
-      ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "354173fd-b4b4-4395-86fd-107bae7f033b",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        69.925,
-        82.85
-      ],
-      "end_mm": [
-        70.625,
-        82.85
-      ],
-      "max_length_mm": 0.701,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "49be9c82-a2dc-4862-af95-432bf2663a80",
-      "net": "/GND",
-      "width_mm": 0.5,
-      "start_mm": [
-        106.05,
-        65.5
-      ],
-      "end_mm": [
-        105.95,
-        65.5
-      ],
-      "max_length_mm": 0.101,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "58623e13-b474-470a-8158-2da7f335e56f",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        78.475,
-        76.75
-      ],
-      "end_mm": [
-        78.4,
-        76.3
-      ],
-      "max_length_mm": 0.457207,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "700ec15e-84bd-441c-b448-573224669fef",
-      "net": "/GND",
-      "width_mm": 0.2,
-      "start_mm": [
-        104.9,
-        62.225
-      ],
-      "end_mm": [
-        106.7,
-        62.225
-      ],
-      "max_length_mm": 1.801,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "8b498c92-db32-4bc6-8047-55790b7b07b6",
-      "net": "/GND",
-      "width_mm": 0.5,
-      "start_mm": [
-        91.25,
-        138.8625
-      ],
-      "end_mm": [
-        90.45,
-        138.8625
-      ],
-      "max_length_mm": 0.801,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "8dc339da-7487-4cb3-91a8-83ea88108bc4",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        79.675,
-        76.75
-      ],
-      "end_mm": [
-        78.475,
-        76.75
-      ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "9508e93d-0d84-4c3d-a6e8-2c76b3e6ad3e",
-      "net": "/GND",
-      "width_mm": 0.5,
-      "start_mm": [
-        102.8625,
-        114.0
-      ],
-      "end_mm": [
-        101.6125,
-        114.0
-      ],
-      "max_length_mm": 1.251,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "b53ac536-916d-4700-921b-a234e2c279cc",
-      "net": "/GND",
-      "width_mm": 0.5,
-      "start_mm": [
-        78.1375,
-        59.75
-      ],
-      "end_mm": [
-        78.1375,
-        58.95
-      ],
-      "max_length_mm": 0.801,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "dad81c80-ba8e-409d-b0dd-f733fda92493",
-      "net": "/GND",
-      "width_mm": 0.5,
-      "start_mm": [
-        82.8875,
-        56.0
-      ],
-      "end_mm": [
-        82.8875,
-        55.2
-      ],
-      "max_length_mm": 0.801,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "e5d9dcba-3803-40d8-a458-3d62fd22d314",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        70.75,
-        74.325
-      ],
-      "end_mm": [
-        70.75,
-        73.125
-      ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "e78dec3e-eb45-4173-b638-9bfc9caa9f32",
-      "net": "/GND",
-      "width_mm": 0.5,
-      "start_mm": [
-        70.5,
-        140.6125
-      ],
-      "end_mm": [
-        69.7,
-        140.6125
-      ],
-      "max_length_mm": 0.801,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "f65c6787-4e12-402b-86b1-8e624f1f7970",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        106.7,
-        62.225
-      ],
-      "end_mm": [
-        107.5,
-        62.225
-      ],
-      "max_length_mm": 0.801,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "ed5a848a-4dfa-4b33-8758-ce08807efc61",
-      "net": "/VBUS_RAW",
-      "width_mm": 0.3,
-      "start_mm": [
-        103.75,
-        60.35
-      ],
-      "end_mm": [
-        102.7,
-        59.3
-      ],
-      "max_length_mm": 1.485924,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "f76b4477-fb81-4e3a-a042-cd9cf9705449",
-      "net": "/VBUS_RAW",
-      "width_mm": 0.3,
-      "start_mm": [
-        103.75,
-        60.95
-      ],
-      "end_mm": [
-        103.75,
-        60.35
-      ],
-      "max_length_mm": 0.601,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
-    },
-    {
-      "uuid": "59599249-4553-4ce0-8c0b-5a60b97f7252",
-      "net": "/VBUS_RAW",
-      "width_mm": 0.5,
-      "start_mm": [
-        72.875,
-        56.1
-      ],
-      "end_mm": [
-        72.875,
-        57.7
-      ],
-      "max_length_mm": 1.601,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "63671429-147c-4b36-bb44-f630ff77cc87",
-      "net": "/VBUS_RAW",
-      "width_mm": 0.5,
-      "start_mm": [
-        77.125,
-        54.75
-      ],
-      "end_mm": [
-        77.125,
-        56.1
-      ],
-      "max_length_mm": 1.351,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "bf00f5f9-bd9c-4248-89fd-706a2e44e5ba",
-      "net": "/VBUS_RAW",
-      "width_mm": 0.5,
-      "start_mm": [
-        77.125,
-        56.1
-      ],
-      "end_mm": [
-        77.125,
-        57.7
-      ],
-      "max_length_mm": 1.601,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "c113a9de-ceb7-4f54-8fe2-8d50551a628f",
-      "net": "/VBUS_RAW",
-      "width_mm": 0.5,
-      "start_mm": [
-        72.875,
-        54.75
-      ],
-      "end_mm": [
-        72.875,
-        56.1
-      ],
-      "max_length_mm": 1.351,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "16bc3ac9-41e2-4942-8493-ed88b5bf4e3f",
-      "net": "/3V3_NFC_RESERVED",
-      "width_mm": 0.25,
-      "start_mm": [
-        105.1375,
-        96.05
-      ],
-      "end_mm": [
-        105.9375,
-        96.05
-      ],
-      "max_length_mm": 0.801,
-      "reason": "R44 100 ohm quick-discharge branch, initial current about 33 mA"
-    },
-    {
-      "uuid": "4fe1b301-ac3b-4e9b-844d-6be15b32ba6e",
-      "net": "/3V3_NFC_RESERVED",
-      "width_mm": 0.25,
-      "start_mm": [
-        105.9375,
-        98.85
-      ],
-      "end_mm": [
-        106.5375,
-        98.85
-      ],
-      "max_length_mm": 0.601,
-      "reason": "R44 100 ohm quick-discharge branch, initial current about 33 mA"
-    },
-    {
-      "uuid": "80ec0eae-fb4d-40c6-bab1-d241e4d92f2c",
-      "net": "/3V3_NFC_RESERVED",
-      "width_mm": 0.25,
-      "start_mm": [
-        105.9375,
-        96.05
-      ],
-      "end_mm": [
-        106.3375,
-        96.45
-      ],
-      "max_length_mm": 0.566685,
-      "reason": "R44 100 ohm quick-discharge branch, initial current about 33 mA"
-    },
-    {
-      "uuid": "87b2fe9c-ef38-45b3-bea5-909033e78804",
-      "net": "/3V3_NFC_RESERVED",
-      "width_mm": 0.5,
-      "start_mm": [
-        105.1375,
-        96.05
-      ],
-      "end_mm": [
-        105.1375,
-        95.05
-      ],
-      "max_length_mm": 1.001,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
-    },
-    {
-      "uuid": "1e94ed1e-97f6-4be1-86f2-21b930e3ba5e",
-      "net": "/3V3_NFC_RESERVED",
-      "width_mm": 0.25,
-      "start_mm": [
-        106.3375,
-        96.45
-      ],
-      "end_mm": [
-        105.9375,
-        96.85
-      ],
-      "max_length_mm": 0.566685,
-      "reason": "R44 100 ohm quick-discharge branch, initial current about 33 mA"
-    },
-    {
-      "uuid": "2ed3ebb6-bf57-4594-9ff9-f872360d87dc",
-      "net": "/3V3_NFC_RESERVED",
-      "width_mm": 0.25,
-      "start_mm": [
-        105.9375,
-        96.85
-      ],
-      "end_mm": [
-        105.9375,
-        98.85
-      ],
-      "max_length_mm": 2.001,
-      "reason": "R44 100 ohm quick-discharge branch, initial current about 33 mA"
-    },
-    {
-      "uuid": "b4e7b515-f58d-4dbe-be42-db3637c2a8e6",
-      "net": "/5V_MOTOR",
-      "width_mm": 0.5,
-      "start_mm": [
-        105.1375,
-        113.05
-      ],
-      "end_mm": [
-        105.1375,
-        112.05
-      ],
-      "max_length_mm": 1.001,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+      "length_mm": 1.345363,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
       "uuid": "0cdba04d-01a7-41a5-a538-b4c697e7155a",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        79.675,
+        85.675,
         76.25
       ],
       "end_mm": [
-        80.875,
+        86.875,
         76.25
       ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "0dcad48f-dd20-462c-891f-cd81670e03dc",
+      "uuid": "1d3a1194-6f80-4922-9643-f7321864b561",
       "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
+      "width_mm": 0.5,
       "start_mm": [
-        100.8625,
-        83.45
+        72.35,
+        85.474998
       ],
       "end_mm": [
-        99.6625,
-        84.65
+        72.35,
+        85.374998
       ],
-      "max_length_mm": 1.698056,
-      "reason": "AP63203 FB sense branch; not load delivery"
-    },
-    {
-      "uuid": "2053e8b2-1320-46c5-a373-234a6c76c21c",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
-      "start_mm": [
-        101.8625,
-        76.05
-      ],
-      "end_mm": [
-        101.6625,
-        76.25
-      ],
-      "max_length_mm": 0.283843,
-      "reason": "AP63203 FB sense branch; not load delivery"
-    },
-    {
-      "uuid": "20555039-a0d7-472c-b0a1-2dde84c8c9c0",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
-      "start_mm": [
-        100.0625,
-        87.65
-      ],
-      "end_mm": [
-        100.0625,
-        87.85
-      ],
-      "max_length_mm": 0.201,
-      "reason": "AP63203 FB sense branch; not load delivery"
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
       "uuid": "210ee068-e271-4751-a1f1-dafefa65e389",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        68.325,
+        74.325,
         83.75
       ],
       "end_mm": [
-        69.525,
+        75.525,
         83.75
       ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "23d72064-9fcf-42fc-98bd-2a83825cde64",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.15,
+        85.074998
+      ],
+      "end_mm": [
+        72.15,
+        84.974998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "24a4a766-a708-456d-adde-b46ba1f86d09",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.85,
+        69.675
+      ],
+      "end_mm": [
+        73.95,
+        69.675
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "253fc0dc-2c3e-49e7-87eb-690b7df9e4e2",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.65,
+        86.174998
+      ],
+      "end_mm": [
+        72.65,
+        86.074998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "29179543-09fd-4c6a-8d76-f34c71546f3c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        88.05,
+        82.0
+      ],
+      "end_mm": [
+        87.149999,
+        81.0
+      ],
+      "length_mm": 1.345363,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "2d0ef432-a957-416c-b6da-b081a7993e1a",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        92.05,
+        82.0
+      ],
+      "end_mm": [
+        91.149999,
+        81.0
+      ],
+      "length_mm": 1.345363,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "33ed0e08-251d-4719-8194-49ed9bba2cdf",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        86.875,
+        77.75
+      ],
+      "end_mm": [
+        87.774999,
+        77.25
+      ],
+      "length_mm": 1.029562,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "351f49c0-83af-4d11-b565-205116b7c17f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.35,
+        85.374998
+      ],
+      "end_mm": [
+        72.25,
+        85.274998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "3b70c4b1-3985-4360-af64-9d5bd61239a2",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.65,
+        88.375
+      ],
+      "end_mm": [
+        77.65,
+        87.375
+      ],
+      "length_mm": 1.0,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "42a77c33-c835-4e3f-b0b4-1314c941d4b8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.75,
+      "start_mm": [
+        79.6125,
+        121.325
+      ],
+      "end_mm": [
+        79.5996,
+        121.325
+      ],
+      "length_mm": 0.0129,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "4772bc28-f600-43e9-a800-42d7757e9fa1",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.05,
+        86.974998
+      ],
+      "end_mm": [
+        72.95,
+        86.874998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "495303d1-1523-44dc-810f-d826056b413e",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        69.65,
+        89.875
+      ],
+      "end_mm": [
+        67.05,
+        87.275
+      ],
+      "length_mm": 3.676955,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "4a0f17c1-2d4d-40b8-9a43-6ac532b976f7",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.75,
+        84.475
+      ],
+      "end_mm": [
+        83.75,
+        83.575
+      ],
+      "length_mm": 0.9,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "4e6db7b1-e71f-482f-b610-76a72f5581fc",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.45,
+        85.574998
+      ],
+      "end_mm": [
+        72.35,
+        85.474998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "50d8ec8e-7249-4ef4-96ce-8e7c09ab4a9d",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.15,
+        89.874998
+      ],
+      "end_mm": [
+        73.15,
+        87.174998
+      ],
+      "length_mm": 2.7,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "55513879-8572-4c49-907d-968a975f202f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.9,
+        83.75
+      ],
+      "end_mm": [
+        76.425,
+        83.75
+      ],
+      "length_mm": 0.525,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "56ecb62b-1ea3-40a9-82de-3c21d6c0a254",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.75,
+        86.274998
+      ],
+      "end_mm": [
+        72.65,
+        86.174998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "573d2b7b-da1b-4138-807e-e151d7d70048",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        79.05,
+        87.974999
+      ],
+      "end_mm": [
+        77.55,
+        87.974999
+      ],
+      "length_mm": 1.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
       "uuid": "57ec502e-7dcf-4807-86da-25c8708917bd",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        79.675,
+        85.675,
         77.75
       ],
       "end_mm": [
-        80.875,
+        86.875,
         77.75
       ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "58a7f7fc-fac0-4bb9-a192-9e4916f9bf7b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        69.05,
+        69.0
+      ],
+      "end_mm": [
+        67.849999,
+        68.5
+      ],
+      "length_mm": 1.300001,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
       "uuid": "5b424182-9882-49f4-9714-05c6807ef2e1",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        79.675,
+        85.675,
         78.25
       ],
       "end_mm": [
-        80.875,
+        86.875,
         78.25
       ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "632db88d-c8ce-49a7-8443-0e64841d3987",
+      "uuid": "5e604a8c-b6ca-4de7-b2a4-c9b15be4f521",
       "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
+      "width_mm": 0.5,
       "start_mm": [
-        99.6625,
-        84.65
+        76.25,
+        86.875
       ],
       "end_mm": [
-        99.6625,
-        86.85
+        77.25,
+        87.774999
       ],
-      "max_length_mm": 2.201,
-      "reason": "AP63203 FB sense branch; not load delivery"
-    },
-    {
-      "uuid": "63a798bd-1870-42ca-84a0-9145a28410fd",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
-      "start_mm": [
-        99.8625,
-        87.45
-      ],
-      "end_mm": [
-        100.0625,
-        87.65
-      ],
-      "max_length_mm": 0.283843,
-      "reason": "AP63203 FB sense branch; not load delivery"
+      "length_mm": 1.345362,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
       "uuid": "654a2c3a-94f9-4e61-bb3a-b87fa06d98ed",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        69.525,
+        75.525,
         83.75
       ],
       "end_mm": [
-        69.9,
+        75.9,
         83.75
       ],
-      "max_length_mm": 0.376,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 0.375,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "66a20ee3-c881-4754-8eb6-0b4a851c1d8a",
+      "uuid": "667e39fe-3fcf-463c-b854-15269d4adc18",
       "net": "/3V3_LOGIC",
       "width_mm": 0.5,
       "start_mm": [
-        102.8625,
-        96.05
+        72.95,
+        86.874998
       ],
       "end_mm": [
-        102.8625,
-        95.25
+        72.95,
+        86.674998
       ],
-      "max_length_mm": 0.801,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+      "length_mm": 0.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "684bf221-de92-4f12-a2cd-a194f19133ba",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.55,
+        85.874998
+      ],
+      "end_mm": [
+        72.45,
+        85.774998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "6888fb62-4b2c-4972-9912-d608c76c4de8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.25,
+        85.274998
+      ],
+      "end_mm": [
+        72.25,
+        85.174998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
       "uuid": "696782a8-ffc3-424f-b09a-2928b111c8ab",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        77.75,
+        83.75,
         85.675
       ],
       "end_mm": [
-        77.75,
+        83.75,
         84.475
       ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
       "uuid": "69c241a5-a885-4aec-ae25-a713380fd4ee",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        70.25,
+        76.25,
         85.675
       ],
       "end_mm": [
-        70.25,
+        76.25,
         86.875
       ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "69c4324a-14d6-4e89-9646-7d357576b500",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
-      "start_mm": [
-        99.8625,
-        87.05
-      ],
-      "end_mm": [
-        99.8625,
-        87.45
-      ],
-      "max_length_mm": 0.401,
-      "reason": "AP63203 FB sense branch; not load delivery"
-    },
-    {
-      "uuid": "75af5fb7-73e0-4cc6-b65f-12d636c2f508",
+      "uuid": "78411c69-b8a6-463c-8b8a-fc684016347a",
       "net": "/3V3_LOGIC",
       "width_mm": 0.5,
       "start_mm": [
-        105.1375,
-        137.05
+        72.65,
+        86.074998
       ],
       "end_mm": [
-        105.1375,
-        136.25
+        72.55,
+        85.974998
       ],
-      "max_length_mm": 0.801,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "800f54bf-ffb9-4d0d-ac94-06a6e6bc5361",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.05,
+        87.275
+      ],
+      "end_mm": [
+        67.05,
+        84.575
+      ],
+      "length_mm": 2.7,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "819c148a-ffb8-4558-bed1-1df861516880",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        88.05,
+        75.0
+      ],
+      "end_mm": [
+        86.85,
+        75.0
+      ],
+      "length_mm": 1.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "86390d36-043e-44d7-8356-6f8ede678091",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.7,
+        82.95
+      ],
+      "end_mm": [
+        67.7,
+        83.05
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "86ff19d7-19fe-4b2d-ae48-137d127268ce",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.75,
+        83.774999
+      ],
+      "end_mm": [
+        83.25,
+        83.274999
+      ],
+      "length_mm": 0.707107,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "89ca8b63-86c0-4b77-8ef9-83ab3bac8791",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.649999,
+        88.499999
+      ],
+      "end_mm": [
+        78.149999,
+        87.999999
+      ],
+      "length_mm": 0.707107,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "8d3848c7-b820-4c35-84cb-6a58c48d4e48",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        70.95,
+        85.0
+      ],
+      "end_mm": [
+        72.15,
+        85.0
+      ],
+      "length_mm": 1.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "94c57236-e970-4cbc-809c-28e9162f851e",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.6,
+        82.85
+      ],
+      "end_mm": [
+        67.7,
+        82.95
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "9617bc40-a48e-4b97-af6f-6b4f01c2a894",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.0,
+        88.05
+      ],
+      "end_mm": [
+        75.5,
+        86.85
+      ],
+      "length_mm": 1.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "9930b25a-8e73-4a4f-92f8-4301dbf9495d",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.6,
+        76.85
+      ],
+      "end_mm": [
+        67.6,
+        82.85
+      ],
+      "length_mm": 6.0,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "9eb73693-ae72-4bdf-b4c9-b7c35ee0f8f5",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.05,
+        84.575
+      ],
+      "end_mm": [
+        67.05,
+        76.475
+      ],
+      "length_mm": 8.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "a0aa486b-9a9e-41af-ac51-6c55d232b01e",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.15,
+        88.875
+      ],
+      "end_mm": [
+        77.65,
+        88.375
+      ],
+      "length_mm": 0.707107,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "a13d2232-cf3e-4ff1-94e8-4bc9c0c3a547",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        79.125,
+        81.049999
+      ],
+      "end_mm": [
+        76.425,
+        81.049999
+      ],
+      "length_mm": 2.7,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "a3de8dfc-ddb0-4b34-9268-fb5a65013cb7",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.55,
+        85.974998
+      ],
+      "end_mm": [
+        72.55,
+        85.874998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "a687452d-f07e-4d01-804d-6620a26bba32",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.95,
+        86.674998
+      ],
+      "end_mm": [
+        72.85,
+        86.574998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "a712b33e-b3d6-4483-a0e6-d73d41414a89",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        85.55,
+        94.474999
+      ],
+      "end_mm": [
+        86.75,
+        93.274999
+      ],
+      "length_mm": 1.697056,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "a8aace31-4f89-449d-beb0-0fb86e5b5566",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.8,
+        71.65
+      ],
+      "end_mm": [
+        67.6,
+        76.85
+      ],
+      "length_mm": 7.353911,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "acf58c88-2049-47f0-9c76-584309ad8eda",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        86.875,
+        76.25
+      ],
+      "end_mm": [
+        87.774999,
+        76.25
+      ],
+      "length_mm": 0.899999,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "ad5ba7a5-85e0-49a4-a2df-638b13e69d8f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.149999,
+        87.999999
+      ],
+      "end_mm": [
+        77.549999,
+        87.999999
+      ],
+      "length_mm": 0.6,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "b2760dc5-7f4c-49c5-91bb-3f425c8c7b59",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        88.05,
+        78.5
+      ],
+      "end_mm": [
+        87.149999,
+        77.5
+      ],
+      "length_mm": 1.345363,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "b31e4a96-ad13-497a-8609-500a4315d962",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        62.8625,
+        126.05
+      ],
+      "end_mm": [
+        62.8625,
+        125.45
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
       "uuid": "b51a58a1-8b98-4db0-9de7-01ccea2aad71",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        70.25,
+        76.25,
         74.325
       ],
       "end_mm": [
-        70.25,
+        76.25,
         75.525
       ],
-      "max_length_mm": 1.201,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "b6563665-f66b-4071-a660-cd95183cdfc2",
+      "uuid": "bfbcc5d3-a61b-45ad-810d-1b2f7b103abf",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        99.6625,
-        86.85
+        81.1125,
+        121.325
       ],
       "end_mm": [
-        99.8625,
-        87.05
+        79.6125,
+        121.325
       ],
-      "max_length_mm": 0.283843,
-      "reason": "AP63203 FB sense branch; not load delivery"
+      "length_mm": 1.5,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "bbec92ac-57bb-44f4-90d3-aeb69220e54f",
+      "uuid": "c5f4659c-8fb0-4422-82b2-05a2b0f26b08",
       "net": "/3V3_LOGIC",
       "width_mm": 0.5,
       "start_mm": [
-        102.8625,
-        95.25
+        76.25,
+        75.525
       ],
       "end_mm": [
-        100.562499,
-        95.249999
+        76.25,
+        76.425
       ],
-      "max_length_mm": 2.301001,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+      "length_mm": 0.9,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
-      "uuid": "c4689eb1-de9f-40d9-be65-f12bb1efb28c",
+      "uuid": "c81fa1f5-55d4-4441-adca-38153487c01f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.25,
+        85.174998
+      ],
+      "end_mm": [
+        72.15,
+        85.074998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "c92e6c32-40f5-48f3-ad42-dfa81a3a2202",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.05,
+        76.475
+      ],
+      "end_mm": [
+        73.85,
+        69.675
+      ],
+      "length_mm": 9.616652,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "caf38435-633e-4dc3-acf6-6cc0a5acdfb8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.05,
+        87.074998
+      ],
+      "end_mm": [
+        73.05,
+        86.974998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "d56c609c-f18f-41b2-aa0c-e25ef1c3e4a8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.15,
+        87.174998
+      ],
+      "end_mm": [
+        73.05,
+        87.074998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "db5d8387-fbbd-4511-ad58-090d4c62d200",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        86.875,
+        78.25
+      ],
+      "end_mm": [
+        87.774999,
+        77.25
+      ],
+      "length_mm": 1.345362,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "ded4fe9b-03a5-4390-8e58-bba04e479842",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.0,
+        70.95
+      ],
+      "end_mm": [
+        75.5,
+        72.15
+      ],
+      "length_mm": 1.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "df9b358e-e500-4b78-9a55-bc1df774cd3a",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        100.0625,
-        87.85
+        76.1375,
+        62.05
       ],
       "end_mm": [
-        100.2625,
-        88.05
+        76.7375,
+        62.05
       ],
-      "max_length_mm": 0.283843,
-      "reason": "AP63203 FB sense branch; not load delivery"
-    },
-    {
-      "uuid": "e660a68d-f26e-4f74-aa98-72ddedd6210e",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
-      "start_mm": [
-        101.6625,
-        76.25
-      ],
-      "end_mm": [
-        100.8625,
-        76.25
-      ],
-      "max_length_mm": 0.801,
-      "reason": "AP63203 FB sense branch; not load delivery"
-    },
-    {
-      "uuid": "ed278f23-ba3f-4061-bebd-6eb2a60696f8",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
-      "start_mm": [
-        100.8625,
-        76.25
-      ],
-      "end_mm": [
-        100.8625,
-        83.45
-      ],
-      "max_length_mm": 7.201,
-      "reason": "AP63203 FB sense branch; not load delivery"
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
       "uuid": "ef266fab-18c2-4054-b443-3249f68a9198",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        68.325,
+        74.325,
         83.75
       ],
       "end_mm": [
-        66.9,
+        72.9,
         83.75
       ],
-      "max_length_mm": 1.426,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 1.425,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "020c8d77-a8a8-4092-b414-4b8ece381fd3",
-      "net": "/5V_PROTECTED",
-      "width_mm": 0.25,
+      "uuid": "ef64018c-1462-47cb-abbf-0452c2ba66b3",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
       "start_mm": [
-        101.0,
-        113.4125
+        83.75,
+        84.475
       ],
       "end_mm": [
-        101.2,
-        113.2125
+        83.75,
+        83.774999
       ],
-      "max_length_mm": 0.283843,
-      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+      "length_mm": 0.700001,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
-      "uuid": "05d57c00-67f0-4b80-a9d2-f161bbef1600",
-      "net": "/5V_PROTECTED",
-      "width_mm": 0.3,
+      "uuid": "eff7a4fe-afdc-40db-932b-92ac31f9cee8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
       "start_mm": [
-        104.25,
-        63.65
+        72.45,
+        85.774998
       ],
       "end_mm": [
-        105.3,
-        64.7
+        72.45,
+        85.574998
       ],
-      "max_length_mm": 1.485924,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 0.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
-      "uuid": "4a885ab7-2864-4254-8aea-734bb1ab2b56",
-      "net": "/5V_PROTECTED",
-      "width_mm": 0.25,
+      "uuid": "f0b56401-e137-48ce-8ed2-73896fba6b59",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
       "start_mm": [
-        101.0,
-        133.4125
+        72.85,
+        86.474998
       ],
       "end_mm": [
-        100.2,
-        132.6125
+        72.75,
+        86.374998
       ],
-      "max_length_mm": 1.132371,
-      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
-      "uuid": "5a1a50ed-c282-48e1-a5bd-d19c2b053457",
-      "net": "/5V_PROTECTED",
-      "width_mm": 0.25,
+      "uuid": "f119eb7f-7020-4c72-bc0b-f723cd0b4b7c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
       "start_mm": [
-        101.2,
-        113.2125
+        72.75,
+        86.374998
       ],
       "end_mm": [
-        102.4,
-        113.2125
+        72.75,
+        86.274998
       ],
-      "max_length_mm": 1.201,
-      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
-      "uuid": "5fa26b7d-29d6-43b5-962c-c59ca092f0e6",
+      "uuid": "f881e3c1-1ec8-416b-97dd-3c507bd5703c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.85,
+        86.574998
+      ],
+      "end_mm": [
+        72.85,
+        86.474998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "fb42122b-74e5-4166-8f2f-2ecb44e877c0",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.0,
+        88.05
+      ],
+      "end_mm": [
+        84.5,
+        86.85
+      ],
+      "length_mm": 1.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "00f9e145-bfa3-4007-b0d1-ca23ffea7b3b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        74.85,
+        89.674998
+      ],
+      "end_mm": [
+        74.75,
+        89.774998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "064a582a-3b97-41bc-af06-d9da61a79301",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.325,
+        84.649999
+      ],
+      "end_mm": [
+        72.225,
+        84.749999
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "08ec5a1d-b9a3-4207-980c-e5d4d58cfc1c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.15,
+        89.875
+      ],
+      "end_mm": [
+        69.65,
+        89.875
+      ],
+      "length_mm": 5.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "09a83627-c042-4119-9ae4-1c19e9e64ef0",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.25,
+        87.774999
+      ],
+      "end_mm": [
+        76.85,
+        87.774998
+      ],
+      "length_mm": 0.4,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "0a423184-a263-4107-9cc8-9888fc02ea57",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        81.15,
+        94.474999
+      ],
+      "end_mm": [
+        85.35,
+        94.474999
+      ],
+      "length_mm": 4.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "0c1f5ba4-cf8d-4440-ad37-3834ee18b866",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.75,
+        83.575
+      ],
+      "end_mm": [
+        78.45,
+        88.875
+      ],
+      "length_mm": 7.495332,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "1d44b11f-cfd0-4445-97ef-674d116135b3",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.95,
+        69.675
+      ],
+      "end_mm": [
+        87.05,
+        69.675
+      ],
+      "length_mm": 2.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "1e8eb041-204e-418b-a6a2-86ef60573242",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.675,
+        84.0
+      ],
+      "end_mm": [
+        77.55,
+        84.0
+      ],
+      "length_mm": 0.875,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "205724d3-2591-4cf2-8b08-8cc6528bd3ba",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.425,
+        84.349999
+      ],
+      "end_mm": [
+        72.425,
+        84.449999
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "2a5234d1-3c4a-413a-98e1-572c94b8f289",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.55,
+        84.0
+      ],
+      "end_mm": [
+        80.5,
+        81.05
+      ],
+      "length_mm": 4.17193,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "4c8fead8-fd61-4a56-baa1-581e0adcf4cf",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.0,
+        71.65
+      ],
+      "end_mm": [
+        72.8,
+        71.65
+      ],
+      "length_mm": 2.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "510fb9af-07a8-4321-a633-601e06508218",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        87.05,
+        69.675
+      ],
+      "end_mm": [
+        91.95,
+        74.575
+      ],
+      "length_mm": 6.929646,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "5833af1d-c75c-4851-99fc-ada15af7af62",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.25,
+        89.774998
+      ],
+      "end_mm": [
+        73.15,
+        89.874998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "5873305b-b606-4b41-8049-80be2262522f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.025,
+        83.649999
+      ],
+      "end_mm": [
+        72.925,
+        83.749999
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "58f89dbd-aa2e-4993-8f4b-adb5a0942dff",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.425,
+        83.75
+      ],
+      "end_mm": [
+        76.675,
+        84.0
+      ],
+      "length_mm": 0.353553,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "5a6df587-1db8-4c01-9e6b-24ec3d3dc13f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.25,
+        91.574999
+      ],
+      "end_mm": [
+        81.15,
+        94.474999
+      ],
+      "length_mm": 4.101219,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "5c2f02c7-294e-432f-bcc5-02e4a6e161e8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.225,
+        84.849999
+      ],
+      "end_mm": [
+        72.125,
+        84.949999
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "64cf40ea-0ec5-4c2d-bd98-73f7df813b00",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        71.7,
+        79.05
+      ],
+      "end_mm": [
+        71.8,
+        79.05
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "67edad4a-4059-4122-9050-a84ddc700c60",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        80.5,
+        81.05
+      ],
+      "end_mm": [
+        79.125,
+        81.049999
+      ],
+      "length_mm": 1.375,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "6c0dbed7-559d-4f09-b000-f758521db52c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.925,
+        83.749999
+      ],
+      "end_mm": [
+        72.925,
+        83.849999
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "7596c3e5-fa21-41bc-a3a1-322491ab22b3",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        74.95,
+        89.674998
+      ],
+      "end_mm": [
+        74.85,
+        89.674998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "7907170f-84ae-4e4e-895f-58df783aef65",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.45,
+        83.574999
+      ],
+      "end_mm": [
+        79.05,
+        87.974999
+      ],
+      "length_mm": 6.22254,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "838f5efd-a869-4c90-801f-85e1614dda63",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        91.95,
+        74.575
+      ],
+      "end_mm": [
+        91.95,
+        75.875
+      ],
+      "length_mm": 1.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "84c9c2fa-9181-4674-b60c-e347516c90ad",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.325,
+        84.549999
+      ],
+      "end_mm": [
+        72.325,
+        84.649999
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "86fe101e-4463-470f-a158-020e1279f65c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.45,
+        88.875
+      ],
+      "end_mm": [
+        78.15,
+        88.875
+      ],
+      "length_mm": 0.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "923d5aff-cfb6-432b-b6ce-51c781ae6aca",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        80.15,
+        87.774999
+      ],
+      "end_mm": [
+        79.05,
+        88.874999
+      ],
+      "length_mm": 1.555635,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "970d0ca9-85bb-4e07-9905-8f46d7a31f44",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.85,
+        87.774998
+      ],
+      "end_mm": [
+        74.95,
+        89.674998
+      ],
+      "length_mm": 2.687006,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "9927578a-070e-4cd6-9ef0-553b6e0eb7b9",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.925,
+        83.849999
+      ],
+      "end_mm": [
+        72.425,
+        84.349999
+      ],
+      "length_mm": 0.707107,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "a5a8b1be-9000-498f-a3e4-b2d0e8d39733",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.7,
+        83.05
+      ],
+      "end_mm": [
+        71.7,
+        79.05
+      ],
+      "length_mm": 5.656854,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "a63596e7-e3cb-48d6-b808-e7250e56b3c5",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        86.75,
+        92.774999
+      ],
+      "end_mm": [
+        85.95,
+        91.974999
+      ],
+      "length_mm": 1.131371,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "ae8d35a4-0b39-4217-82cc-e658483d28de",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.225,
+        84.749999
+      ],
+      "end_mm": [
+        72.225,
+        84.849999
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "b1ac02ab-5e2a-493d-bfd6-a07366256bd1",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.25,
+        84.674999
+      ],
+      "end_mm": [
+        80.15,
+        87.774999
+      ],
+      "length_mm": 4.384062,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "b5793a97-dfac-4e7e-a50e-802b2394fd1e",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.75,
+        83.575
+      ],
+      "end_mm": [
+        83.45,
+        83.574999
+      ],
+      "length_mm": 0.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "c5ffc873-3727-4793-8303-5983f7e6c6dd",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.25,
+        83.274999
+      ],
+      "end_mm": [
+        83.25,
+        84.674999
+      ],
+      "length_mm": 1.4,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "cb4f21c1-0361-44ae-8626-d35eb7f9cd77",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        86.75,
+        93.274999
+      ],
+      "end_mm": [
+        86.75,
+        92.774999
+      ],
+      "length_mm": 0.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "cb6f081b-faf4-48f5-ac1b-d9337dce0ee0",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.5,
+        72.15
+      ],
+      "end_mm": [
+        75.0,
+        71.65
+      ],
+      "length_mm": 0.707107,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "cbdfb775-e588-4e68-a61c-a5b9fef9483c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        85.95,
+        91.974999
+      ],
+      "end_mm": [
+        85.25,
+        91.274999
+      ],
+      "length_mm": 0.989949,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "cead3159-1722-4121-9ce7-a79ac363ba83",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        86.149999,
+        80.999999
+      ],
+      "end_mm": [
+        78.649999,
+        88.499999
+      ],
+      "length_mm": 10.606602,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "cf3286c0-dd7d-4fba-8741-bac8575b30c6",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        79.05,
+        88.874999
+      ],
+      "end_mm": [
+        79.05,
+        89.374999
+      ],
+      "length_mm": 0.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "cf67410b-5690-4ad9-b771-a3969410bbce",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        87.149999,
+        81.0
+      ],
+      "end_mm": [
+        86.149999,
+        80.999999
+      ],
+      "length_mm": 1.0,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "e65f1e7f-db00-4ab8-a903-f50cf8755b9b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        74.75,
+        89.774998
+      ],
+      "end_mm": [
+        73.25,
+        89.774998
+      ],
+      "length_mm": 1.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "f62bd86b-64e6-45db-b90a-a4f6639b03fc",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.425,
+        84.449999
+      ],
+      "end_mm": [
+        72.325,
+        84.549999
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "f96793dc-84df-42db-a0c5-2eb52962ce01",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.65,
+        87.375
+      ],
+      "end_mm": [
+        75.15,
+        89.875
+      ],
+      "length_mm": 3.535534,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "fb0d4d2b-fc60-4f47-acbc-4b4d980de5d5",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        85.25,
+        91.274999
+      ],
+      "end_mm": [
+        85.25,
+        89.774999
+      ],
+      "length_mm": 1.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "333db4f9-3db1-4444-ba6a-11bc94c11083",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.3,
+        76.45
+      ],
+      "end_mm": [
+        76.1,
+        76.45
+      ],
+      "length_mm": 0.8,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "7c6cf544-9090-43a5-adad-31b56c1d5735",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        85.25,
+        89.774999
+      ],
+      "end_mm": [
+        84.55,
+        89.074999
+      ],
+      "length_mm": 0.989949,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "8beca499-ac44-41de-820f-6be7ccddbcc1",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.925,
+        81.049999
+      ],
+      "end_mm": [
+        75.825,
+        80.949999
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "8d450cb6-5e1f-41cd-bb00-360769e104c6",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.4,
+        78.45
+      ],
+      "end_mm": [
+        73.3,
+        78.45
+      ],
+      "length_mm": 0.9,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "a256dd79-1857-431f-b2d7-109089b58d1c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        91.95,
+        75.875
+      ],
+      "end_mm": [
+        91.95,
+        80.075
+      ],
+      "length_mm": 4.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "acb2c2f0-a814-47dd-9b2d-40e2018e663b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        79.05,
+        89.374999
+      ],
+      "end_mm": [
+        78.25,
+        90.174999
+      ],
+      "length_mm": 1.131371,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "d1f1d1f8-025d-471e-9632-c477ff22a1d8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.25,
+        90.174999
+      ],
+      "end_mm": [
+        78.25,
+        91.574999
+      ],
+      "length_mm": 1.4,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "d22c0e9a-2e9b-4c6d-9543-ee50b691612b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.3,
+        78.45
+      ],
+      "end_mm": [
+        75.3,
+        76.45
+      ],
+      "length_mm": 2.828427,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "dd1e2ef4-6df4-4a4f-bf6e-892365a7ff98",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.425,
+        81.049999
+      ],
+      "end_mm": [
+        75.925,
+        81.049999
+      ],
+      "length_mm": 0.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "e2a33c95-6ed4-4e69-823d-167899611137",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        91.95,
+        80.075
+      ],
+      "end_mm": [
+        91.25,
+        80.775
+      ],
+      "length_mm": 0.989949,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "e3090d18-2e3e-48e3-a7cc-bfadf79a632e",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.55,
+        89.074999
+      ],
+      "end_mm": [
+        84.55,
+        87.074999
+      ],
+      "length_mm": 2.0,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "f359d662-8ccf-4523-953c-de4dc2bdf2c6",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        71.8,
+        79.05
+      ],
+      "end_mm": [
+        72.4,
+        78.45
+      ],
+      "length_mm": 0.848528,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "f8fa30a9-8d3b-4514-9c9c-b1af8329ace0",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.95,
+        69.675
+      ],
+      "end_mm": [
+        84.95,
+        69.675
+      ],
+      "length_mm": 11.0,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
+    },
+    {
+      "uuid": "18402358-8813-4e6f-998d-12ed2b4336e4",
       "net": "/5V_PROTECTED",
       "width_mm": 0.5,
       "start_mm": [
-        101.8625,
-        77.95
+        99.7,
+        66.905
       ],
       "end_mm": [
-        101.8625,
-        78.95
+        100.3,
+        66.905
       ],
-      "max_length_mm": 1.001,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "6708f742-498d-4292-98e4-3294d9746d63",
+      "uuid": "5dc59d1d-44b2-43ba-841a-41d63d56f5ec",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.601,
+      "start_mm": [
+        94.8356,
+        114.9992
+      ],
+      "end_mm": [
+        96.8117,
+        114.9992
+      ],
+      "length_mm": 1.9761,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "726ca236-df9c-4e1c-b482-6a7b73776205",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.4006,
+      "start_mm": [
+        76.8875,
+        120.675
+      ],
+      "end_mm": [
+        76.8875,
+        121.325
+      ],
+      "length_mm": 0.65,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "a37a6f5d-c111-45b6-a469-8806a5271b5c",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.4006,
+      "start_mm": [
+        75.4301,
+        121.0744
+      ],
+      "end_mm": [
+        76.6369,
+        121.0744
+      ],
+      "length_mm": 1.2068,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "e1a3a2f2-08e2-44c4-9cc5-ddb050031b8a",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.601,
+      "start_mm": [
+        96.8117,
+        114.9992
+      ],
+      "end_mm": [
+        96.8625,
+        115.05
+      ],
+      "length_mm": 0.071842,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "edc1a788-39a7-4249-b4c0-7ded2f2f46dd",
       "net": "/5V_PROTECTED",
       "width_mm": 0.25,
       "start_mm": [
-        100.2,
-        132.6125
+        76.8875,
+        120.675
       ],
       "end_mm": [
-        100.0,
-        132.6125
+        78.3875,
+        120.675
       ],
-      "max_length_mm": 0.201,
-      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+      "length_mm": 1.5,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "f5543a3e-9291-45b6-aac1-2cf245b8e3be",
+      "uuid": "fb8051c0-dfd4-425c-b0ce-7ed4d907801f",
       "net": "/5V_PROTECTED",
+      "width_mm": 0.4006,
+      "start_mm": [
+        76.6369,
+        121.0744
+      ],
+      "end_mm": [
+        76.8875,
+        121.325
+      ],
+      "length_mm": 0.354402,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "072155eb-7543-47ee-92da-77d0fd465acf",
+      "net": "/VBUS_IDEAL",
+      "width_mm": 0.601,
+      "start_mm": [
+        89.1883,
+        63.0008
+      ],
+      "end_mm": [
+        89.1375,
+        62.95
+      ],
+      "length_mm": 0.071842,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "0f770db0-f290-4091-a210-310d165a60a5",
+      "net": "/VBUS_IDEAL",
       "width_mm": 0.5,
       "start_mm": [
-        101.8625,
-        77.0
+        94.3,
+        66.905
       ],
       "end_mm": [
-        101.8625,
-        78.0
+        93.7,
+        66.905
       ],
-      "max_length_mm": 1.001,
-      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "f9eecfa0-2a76-4d60-8d53-baad138c2ff8",
-      "net": "/5V_PROTECTED",
-      "width_mm": 0.3,
+      "uuid": "20a9a26f-10ae-4d6b-876c-822b8ed7cdd7",
+      "net": "/VBUS_IDEAL",
+      "width_mm": 0.601,
       "start_mm": [
-        104.25,
-        63.05
+        90.4157,
+        63.0008
       ],
       "end_mm": [
-        104.25,
-        63.65
+        89.1883,
+        63.0008
       ],
-      "max_length_mm": 0.601,
-      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+      "length_mm": 1.2274,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "8457fa2a-19a7-4cd0-a239-920b77d2c678",
-      "net": "/5V_PROTECTED",
+      "uuid": "c7bf9d82-2061-459e-a7e6-565b6ebd2cfe",
+      "net": "/VBUS_IDEAL",
       "width_mm": 0.25,
       "start_mm": [
-        100.8,
-        131.8125
+        89.1375,
+        62.95
       ],
       "end_mm": [
-        100.8,
-        113.8125
+        89.1375,
+        63.55
       ],
-      "max_length_mm": 18.001,
-      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
-      "uuid": "93b0938c-5353-4e77-b9e4-4070541fc3da",
-      "net": "/5V_PROTECTED",
-      "width_mm": 0.25,
+      "uuid": "ff4c762d-411b-472a-bf38-d28c3b492374",
+      "net": "/VBUS_IDEAL",
+      "width_mm": 0.5,
       "start_mm": [
-        100.0,
-        132.6125
+        88.9375,
+        56.0
       ],
       "end_mm": [
-        100.8,
-        131.8125
+        89.5375,
+        56.0
       ],
-      "max_length_mm": 1.132371,
-      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
-    },
-    {
-      "uuid": "9aaddd74-3fcb-47b5-a5c3-fbbd5036b383",
-      "net": "/5V_PROTECTED",
-      "width_mm": 0.25,
-      "start_mm": [
-        100.8,
-        113.8125
-      ],
-      "end_mm": [
-        101.0,
-        113.6125
-      ],
-      "max_length_mm": 0.283843,
-      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
-    },
-    {
-      "uuid": "b668762a-0cf5-4501-ba62-73450b7062f4",
-      "net": "/5V_PROTECTED",
-      "width_mm": 0.25,
-      "start_mm": [
-        101.0,
-        113.6125
-      ],
-      "end_mm": [
-        101.0,
-        113.4125
-      ],
-      "max_length_mm": 0.201,
-      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
-    },
-    {
-      "uuid": "328effaf-a2f6-4f99-a1f6-1512cec77eb2",
-      "net": "/INPUT_UVLO",
-      "width_mm": 0.2,
-      "start_mm": [
-        103.1,
-        61.3
-      ],
-      "end_mm": [
-        101.3,
-        61.3
-      ],
-      "max_length_mm": 1.801,
-      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
-    },
-    {
-      "uuid": "c352f420-fc7c-40a3-b817-12c4be0c0afa",
-      "net": "/INPUT_OVLO",
-      "width_mm": 0.2,
-      "start_mm": [
-        103.1,
-        61.775
-      ],
-      "end_mm": [
-        101.3,
-        61.775
-      ],
-      "max_length_mm": 1.801,
-      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
-    },
-    {
-      "uuid": "a7d29327-e1e0-4afe-acc8-683cc59ecb12",
-      "net": "/POWER_FAULT_RESERVED",
-      "width_mm": 0.2,
-      "start_mm": [
-        103.1,
-        62.7
-      ],
-      "end_mm": [
-        101.6125,
-        62.7
-      ],
-      "max_length_mm": 1.4885,
-      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
-    },
-    {
-      "uuid": "cbf48f59-b9cc-4d6a-b1fe-8aebcc81ed38",
-      "net": "/POWER_FAULT_RESERVED",
-      "width_mm": 0.2,
-      "start_mm": [
-        101.6125,
-        62.7
-      ],
-      "end_mm": [
-        101.5125,
-        62.8
-      ],
-      "max_length_mm": 0.142421,
-      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
-    },
-    {
-      "uuid": "82bf4c14-d6f6-4b2c-98a2-bdb3e7627a3c",
-      "net": "/INPUT_DVDT",
-      "width_mm": 0.2,
-      "start_mm": [
-        104.9,
-        62.7
-      ],
-      "end_mm": [
-        106.7,
-        62.7
-      ],
-      "max_length_mm": 1.801,
-      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
-    },
-    {
-      "uuid": "5074f685-2985-402e-9138-fdbfc7c1eeab",
-      "net": "/INPUT_ILM",
-      "width_mm": 0.2,
-      "start_mm": [
-        106.7,
-        61.775
-      ],
-      "end_mm": [
-        107.0,
-        61.475
-      ],
-      "max_length_mm": 0.425264,
-      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
-    },
-    {
-      "uuid": "d320eda5-b108-44f9-ac63-d7683e6a3464",
-      "net": "/INPUT_ILM",
-      "width_mm": 0.2,
-      "start_mm": [
-        104.9,
-        61.775
-      ],
-      "end_mm": [
-        106.7,
-        61.775
-      ],
-      "max_length_mm": 1.801,
-      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     }
   ],
-  "local_ground_layer_signal_bridges": {
-    "/BOOT0": 5.718377,
-    "/VBUS_PRESENT": 5.201219
+  "measured_segment_counts_by_width_mm": {
+    "0.25": 974,
+    "1.0": 279,
+    "0.5": 139,
+    "0.601": 5,
+    "0.75": 6,
+    "0.4006": 3
   },
-  "ground_bridge_review": "One connected filled ground polygon, but HF return-path review still required. These are local low-speed signals, not a new unrestricted signal plane.",
-  "manufacturing_minimum_mm": 0.2,
-  "fabrication_approved": false
+  "ground_layer_signal_segments": [
+    {
+      "net": "/VBUS_PRESENT",
+      "length_mm": 1.0,
+      "start_mm": [
+        73.2,
+        75.4
+      ],
+      "end_mm": [
+        72.2,
+        75.4
+      ],
+      "uuid": "1ab0a70e-7cf1-4168-a465-959630f66aab"
+    },
+    {
+      "net": "/VBUS_PRESENT",
+      "length_mm": 0.7071067811865476,
+      "start_mm": [
+        72.2,
+        75.4
+      ],
+      "end_mm": [
+        71.7,
+        75.9
+      ],
+      "uuid": "28fb9be3-b65e-472e-9faf-efb58d2e47cd"
+    },
+    {
+      "net": "/VBUS_PRESENT",
+      "length_mm": 3.394112549695416,
+      "start_mm": [
+        75.6,
+        77.8
+      ],
+      "end_mm": [
+        73.2,
+        75.4
+      ],
+      "uuid": "727d27db-0d99-4110-a193-edbed142a731"
+    },
+    {
+      "net": "/VBUS_PRESENT",
+      "length_mm": 0.09999999999999432,
+      "start_mm": [
+        71.7,
+        75.9
+      ],
+      "end_mm": [
+        71.7,
+        76.0
+      ],
+      "uuid": "c5743918-ecc3-4344-8607-a6075077acfa"
+    },
+    {
+      "net": "/BOOT0",
+      "length_mm": 2.262741699796954,
+      "start_mm": [
+        75.7,
+        83.5
+      ],
+      "end_mm": [
+        74.1,
+        85.1
+      ],
+      "uuid": "217f7bec-6cf5-4e0f-be37-f50d8173faae"
+    },
+    {
+      "net": "/BOOT0",
+      "length_mm": 0.8999999999999915,
+      "start_mm": [
+        74.1,
+        85.1
+      ],
+      "end_mm": [
+        73.2,
+        85.1
+      ],
+      "uuid": "2baf0f6a-72b9-40e8-b81b-dc97bf228bc2"
+    },
+    {
+      "net": "/BOOT0",
+      "length_mm": 1.5556349186103966,
+      "start_mm": [
+        76.8,
+        82.4
+      ],
+      "end_mm": [
+        75.7,
+        83.5
+      ],
+      "uuid": "bd244b75-eb6c-4e11-bab0-01962d1f86bc"
+    },
+    {
+      "net": "/BOOT0",
+      "length_mm": 1.0,
+      "start_mm": [
+        77.8,
+        82.4
+      ],
+      "end_mm": [
+        76.8,
+        82.4
+      ],
+      "uuid": "eda147ab-1e35-4bab-80b9-279dd9b08d81"
+    }
+  ],
+  "rule": "General power trunks 1 mm; MCU supply branches 0.5 mm; data 0.25 mm. Pad necks are enumerated, not hidden by DRC exclusions.",
+  "not_current_capacity_certification": true
 }

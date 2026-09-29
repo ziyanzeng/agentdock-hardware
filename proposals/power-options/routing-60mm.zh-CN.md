@@ -1,3 +1,5 @@
+> 历史版本 `5bac4c6`，已由[整板重排版本](relayout.zh-CN.md)取代。下文数量与图片不是当前版证据。
+
 # 60 × 100 mm 布线修订
 
 [English](routing-60mm.md) · [方案对比](README.zh-CN.md) · [机器可读检查](verification.json)

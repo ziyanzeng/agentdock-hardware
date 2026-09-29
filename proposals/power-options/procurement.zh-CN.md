@@ -1,34 +1,46 @@
-# 新增候选元件与采购渠道
+# 新增器件采购核对
 
-[English](procurement.md) · [A 逐位号 BOM](option-a-buck/BOM.zh-CN.md) · [B 逐位号 BOM](option-b-ldo/BOM.zh-CN.md)
+[EN](procurement.md) · [中文](procurement.zh-CN.md) · [A BOM](option-a-buck/BOM.md) · [B BOM](option-b-ldo/BOM.md) · [Machine-readable evidence](procurement-evidence.json)
 
-数量均为**一块主板（A／B）**。所有新增项均为候选、未购买、未预留。以下单价为美元单件价，库存来自 2026-09-28／29 查看网页时的记录，有些是缓存，**不是实时有效报价**。下单前重新检查完整后缀、剪带、交期、库存；未知价格保留空值。
+两版新增器件已全部指定完整料号，并找到 DigiKey 可购买且显示有库存的页面。没有下单或预留库存。2026-09-29 核对，页面缓存年龄从当天到四个月不等；这不是实时库存或报价保证。TPS62160 搜索快照显示 2,379 件，打开页面显示 994 件，均为有货，但数量冲突需要下单前刷新。
 
-| 位号 | A／B 数量 | 候选料号／渠道 | 封装／规格 | 单价 USD | 核对状态 | 官方资料 |
-|---|---|---|---|---|---|---|
-| U5 | 1 / 1 | [TPS259470LRPWR](https://www.digikey.com/en/products/detail/texas-instruments/TPS259470LRPWR/14124014) | 2×2 mm RPW-10 | 1.72 | DigiKey 观察值 1,302 | [厂家](https://www.ti.com/lit/ds/symlink/tps25947.pdf) |
-| U6 A | 1 / 0 | [AP63203WU-7](https://www.mouser.com/en/ProductDetail/Diodes-Incorporated/AP63203WU-7?qs=u16ybLDytRZ1JqxbuLkMJw%3D%3D) | TSOT-23-6 | 0.89 | Mouser 观察值 16,885；DigiKey 当时 0 | [厂家](https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf) |
-| U6 B | 0 / 1 | [LDL1117S33R](https://www.digikey.com/en/products/detail/stmicroelectronics/LDL1117S33R/7102071) | SOT-223, tab=OUT | 0.41 | DigiKey 观察值超过 73,000 | [厂家](https://www.st.com/resource/en/datasheet/ldl1117.pdf) |
-| U7 | 1 / 1 | [TPS2553DBVR-1](https://www.digikey.com/en/products/detail/texas-instruments/TPS2553DBVR-1/2047901) | SOT-23-6 | 1.13 | DigiKey 观察值 5,243 | [厂家](https://www.ti.com/lit/ds/symlink/tps2553.pdf) |
-| U8 | 1 / 1 | [TPS22918DBVT](https://www.ti.com/product/TPS22918/part-details/TPS22918DBVT) | SOT-23-6 | 1.26 | DBVT 替代包装条目观察值 4,821；DBVR 当时 0 | [厂家](https://www.ti.com/lit/ds/symlink/tps22918.pdf) |
-| U9–U12 | 4 / 4 | [TPD2E2U06DCKR](https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DCKR/11502208) | SC70-3 | 0.60 | DigiKey 观察值 17，库存少须重查 | [厂家](https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf) |
-| U13 | 1 / 1 | [SN74LVC1G17DBVT](https://www.ti.com/product/SN74LVC1G17/part-details/SN74LVC1G17DBVT) | SOT-23-5 | — | 授权直营渠道库存／价格未确认；不把 marketplace 当直营库存 | [厂家](https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf) |
-| L1 A | 1 / 0 | [SRP4020TA-4R7M](https://www.digikey.com/en/products/detail/bourns-inc/SRP4020TA-4R7M/4901006) | 4.45×4.06 mm body | 1.07 | DigiKey 观察值 15,127 | [厂家](https://www.bourns.com/pdfs/SRP4020TA.pdf) |
-| D5 | 1 / 1 | [SMF6.0A-T13](https://www.digikey.com/en/products/detail/littelfuse-inc/SMF6-0A-T13/5235578) | SOD-123F | 0.53 | DigiKey 观察值 13,686 | [厂家](https://www.littelfuse.com/assetdocs/tvs-diodes-smf-datasheet?assetguid=7eb8a5b6-bdd0-4561-8f19-0c3cc6f9b2af) |
-| C24 | 1 / 1 | [EEE-FK1A221P](https://www.digikey.com/en/products/detail/panasonic-industry/EEE-FK1A221P/766151) | 8×6.2 mm SMD electrolytic | — | 找到供应商链接，精确 SKU 直接报价仍未确认 | [厂家](https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1181.pdf) |
-| C19, C28 | 2 / 2 | [GRM31CR71C106KA12L](https://www.murata.com/en-us/products/capacitor/ceramiccapacitor) | 1206; 10uF 16V X7R | — | 具体供应商报价与 DC-bias 曲线待核 | [厂家](https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/dynamic-model/component-list-d-mlcc-2504.ashx?cvid=20250523010405000000&la=en) |
-| C21, C22 A; C21 B | 2 / 1 | [GRM32ER61C226KE20L](https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER61C226KE20L/586553) | 1210; 22uF 16V X5R | — | 具体报价与有效电容验证待核 | [厂家](https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM32ER61C226KE20-01.pdf) |
+U13 页面标题含 Marketplace，同时列出 TI/DigiKey 的 296-26599-1-ND 剪带 SKU；下单时核对销售方和制造商，不能据此声称全部为 DigiKey 自营库存。AO3404A 和 22 µF Murata 电容标为 NRND，但页面有货；若进入长期生产应重新选择 active 生命周期型号。
 
-有价格的 IC／电感／TVS 部分小计：**A $9.00，B $7.45**。不含 U13、C24、所有陶瓷电容、电阻、运费、税、基线器件和备件，因此不是整板报价。TA 确认后再确定备件数量；每板四颗 ESD 已占观察到的 17 颗库存的一部分。
+| MPN / DigiKey | Package / specification | Observed stock | USD / 1 | Cache age |
+|---|---|---:|---:|---|
+| [TPS259630DDAR](https://www.digikey.com/en/products/detail/texas-instruments/TPS259630DDAR/10445335) | SOIC-8 gull-wing; bottom thermal pad | 3,469 | 0.95 | today |
+| [LM74700QDBVTQ1](https://www.digikey.com/en/products/detail/texas-instruments/LM74700QDBVTQ1/9953058) | SOT-23-6; external leads | 8,159 | 2.58 | today |
+| [AO3404A](https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3404A/1855776) | SOT-23; NRND; external leads | 264,744 | 0.50 | cached |
+| [TPS62160DGKT](https://www.digikey.com/en/products/detail/texas-instruments/TPS62160DGKT/3133878) | VSSOP-8 DGK; external leads; no bottom thermal pad | 994 | 2.04 | 4 months |
+| [LDL1117S33R](https://www.digikey.com/en/products/detail/stmicroelectronics/LDL1117S33R/7102071) | SOT-223; exposed leads and output tab | 72,938 | 0.41 | cached |
+| [TPS2553DBVR-1](https://www.digikey.com/en/products/detail/texas-instruments/TPS2553DBVR-1/2047901) | SOT-23-6; latch-off | 5,243 | 1.13 | cached |
+| [TPS22918DBVT](https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVT/5979972) | SOT-23-6 | 4,821 | 1.26 | cached |
+| [TPD2E2U06DRLR](https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710) | SOT-553; external 0.5 mm pitch leads | 79,508 | 0.99 | cached |
+| [SN74LVC1G17DBVT](https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G17DBVT/2255063) | SOT-23-5; select TI 296-26599-1-ND; page title says Marketplace, confirm seller at checkout | 5,184 | 0.96 | today |
+| [SRP4020TA-2R2M](https://www.digikey.com/en/products/detail/bourns-inc/SRP4020TA-2R2M/4901068) | 2.2 uH; Isat 6 A; Irms 4 A | 37,097 | 1.07 | 2 months |
+| [SMF6.0A-T13](https://www.digikey.com/en/products/detail/littelfuse-inc/SMF6-0A-T13/5235578) | SOD-123F | 13,686 | 0.53 | cached |
+| [EEE-FK1A221P](https://www.digikey.com/en/products/detail/panasonic-industry/EEE-FK1A221P/766151) | 220 uF 10 V; 8 x 6.2 mm | 54,647 | 0.73 | 4 months |
+| [GRM31CR71C106KAC7L](https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71C106KAC7L/965995) | 10 uF 16 V X7R 1206 | 87,260 | 0.99 | cached |
+| [GRM32ER61C226KE20L](https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER61C226KE20L/586553) | 22 uF 16 V X5R 1210; NRND | 221,876 | 1.88 | cached |
+| [C0805C224K3RACTU](https://www.digikey.com/en/products/detail/kemet/C0805C224K3RACTU/2212304) | 220 nF 25 V X7R 0805 +/-10% | 38,550 | 0.24 | 3 weeks |
+| [C0805C104K3RACTU](https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167) | 100 nF 25 V X7R 0805 +/-10% | 1,170,709 | 0.16 | today |
+| [C0805C105K3RACTU](https://www.digikey.com/en/products/detail/kemet/C0805C105K3RACTU/3471727) | 1 uF 25 V X7R 0805 +/-10% | 374,062 | 0.19 | 4 days |
+| [C0805C472J5GACTU](https://www.digikey.com/en/products/detail/kemet/C0805C472J5GACTU/2212835) | 4.7 nF 50 V C0G 0805 +/-5% | 12,627 | 0.80 | 2 weeks |
+| [C0805C102J5GACTU](https://www.digikey.com/en/products/detail/kemet/C0805C102J5GACTU/411411) | 1 nF 50 V C0G 0805 +/-5% | 437,441 | 0.17 | 2 weeks |
+| [RC0805FR-07249KL](https://www.digikey.com/en/products/detail/yageo/RC0805FR-07249KL/727766) | 249k 1% 0805 0.125 W | 60,786 | 0.10 | 3 months |
+| [RC0805FR-07374KL](https://www.digikey.com/en/products/detail/yageo/RC0805FR-07374KL/727893) | 374k 1% 0805 0.125 W | 22,990 | 0.10 | 1 month |
+| [RC0805FR-07464RL](https://www.digikey.com/en/products/detail/yageo/RC0805FR-07464RL/727970) | 464 ohm 1% 0805 0.125 W | 22,201 | 0.10 | 4 months |
+| [RC0805FR-07100KL](https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491) | 100k 1% 0805 0.125 W | 857,928 | 0.11 | 2 days |
+| [RC0805FR-0710KL](https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/727535) | 10k 1% 0805 0.125 W | 1,780,926 | 0.10 | today |
+| [RC0805FR-0726K1L](https://www.digikey.com/en/products/detail/yageo/RC0805FR-0726K1L/727772) | 26.1k 1% 0805 0.125 W | 27,978 | 0.10 | 3 weeks |
+| [RC0805FR-07100RL](https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100RL/727543) | 100 ohm 1% 0805 0.125 W | 1,440,187 | 0.10 | 2 days |
+| [RC0805FR-0747KL](https://www.digikey.com/en/products/detail/yageo/RC0805FR-0747KL/727973) | 47k 1% 0805 0.125 W | 151,892 | 0.10 | 5 days |
+| [RC0805FR-07150KL](https://www.digikey.com/en/products/detail/yageo/RC0805FR-07150KL/727614) | 150k 1% 0805 0.125 W | 73,844 | 0.10 | 5 days |
+| [RC0805FR-0749K9L](https://www.digikey.com/en/products/detail/yageo/RC0805FR-0749K9L/730932) | 49.9k 1% 0805 0.125 W | 1,181,281 | 0.10 | 4 months |
+| [RC0805FR-0716KL](https://www.digikey.com/en/products/detail/yageo/RC0805FR-0716KL/727620) | 16k 1% 0805 0.125 W | 57,039 | 0.10 | 2 weeks |
 
-## 电阻与小电容
+## 替换记录
 
-逐位号数值和封装见方案 BOM。电阻用 0805，阈值／限流／分压要求 ±1%，至少 0.125 W；功耗虽小，仍核额定电压与精度。普通上拉／下拉也可统一用 1%。小电容用 0805，满足标注的至少 16／25 V，除标 C0G 外用 X7R；定时／滤波件建议 ±10% 或更好。C17 在原始 VBUS 上，须 25 V 且适合该瞬态环境。不要把指定大容量 1206／1210 随意换成同标称容量的 0805。
+TPS259470 → TPS259630 + LM74700 + AO3404A：将隐藏触点输入保护改为外露引脚，同时保留反向阻断功能。AP63203（缺货）→ TPS62160DGKT：系统输出功能兼容，但非 pin-to-pin 替换；反馈电阻、电感、C20 连接和 PCB 均已重画。TPD2E2U06DCKR（缺货）→ DRLR：同芯片不同外露引脚封装，映射改为 3/5=信号、4=GND、1/2=NC。GRM31CR71C106KA12L（停产）→ KAC7L：相同 1206、10 µF、16 V、X7R。
 
-普通 R/C 先查 [ECE 学校目录](https://my.ece.illinois.edu/storeroom/catalog.asp) 与实验室物料箱。目录里没有找到这些电源／保护／开关芯片的精确型号，但不能据此认定所有实验室都没有。精确库存、普通 R/C 完整料号和领取状态待确认；没有的话，选定方案后从 DigiKey／Mouser 购买匹配规格。已确认的学校 USB4085 渠道及已购 Hall／NFC／电机仍记录在基线 BOM。
-
-## 库与资料下载
-
-工程包含按 TI RPW 图绘制的 **TI_RPW0010A** 本地封装；A 另有 Bourns 电感封装。两者仍需独立核对焊盘／钢网，且没有已验证的器件实体 3D 模型。其余新增封装用 KiCad 10 标准库，USB 继续使用 CAD assignment 的原标准封装。
-
-[来源清单](sources/manifest.json) 保存 PDF 下载状态与哈希。ST LDL1117、Littelfuse SMF、Murata 资料在线已查阅，但直接 PDF 下载失败或未完成，**未标记已下载**；另外八份 PDF 已保存。资料／库版权属于原作者，不作为操作指令或采购授权。
+电阻全部 0805、1%、0.125 W。小电容为 0805；1 µF 选 25 V，4.7 nF 和 1 nF 选 50 V，均不降低原电压要求。MLCC 实际偏压容量仍须验证。此核对仅覆盖基线之后新增的参考设计元件，不把基线尚未冻结的 LED/排针料号视为采购完成。

@@ -1,0 +1,78 @@
+{
+  "4d056458-2eef-4cc8-9d2d-b79168c28a5e": {
+    "before": {
+      "a": [
+        67.502,
+        91.6563
+      ],
+      "z": [
+        67.3925,
+        91.6563
+      ],
+      "w": 1.0,
+      "net": "/3V3_NFC_RESERVED",
+      "layer": "F.Cu",
+      "via": false,
+      "drill": 0,
+      "uuid": "4d056458-2eef-4cc8-9d2d-b79168c28a5e"
+    },
+    "after": null
+  },
+  "431c077d-caef-44ce-bb34-43d588089f54": {
+    "before": {
+      "a": [
+        88.4063,
+        80.7464
+      ],
+      "z": [
+        87.3732,
+        81.7795
+      ],
+      "w": 0.25,
+      "net": "/NFC3_CS_N",
+      "layer": "B.Cu",
+      "via": false,
+      "drill": 0,
+      "uuid": "431c077d-caef-44ce-bb34-43d588089f54"
+    },
+    "after": null
+  },
+  "fd6648b0-abf2-446a-b173-9f81d0c8b40c": {
+    "before": {
+      "a": [
+        89.974999,
+        85.469999
+      ],
+      "z": [
+        89.974999,
+        83.969999
+      ],
+      "w": 0.25,
+      "net": "/NFC3_CS_N",
+      "layer": "Power_Signals",
+      "via": false,
+      "drill": 0,
+      "uuid": "fd6648b0-abf2-446a-b173-9f81d0c8b40c"
+    },
+    "after": null
+  },
+  "536e207a-00f8-4ba7-920f-7976310439bc": {
+    "before": {
+      "a": [
+        70.644,
+        74.7435
+      ],
+      "z": [
+        74.4436,
+        70.9439
+      ],
+      "w": 0.25,
+      "net": "/NFC_EN_RESERVED",
+      "layer": "Power_Signals",
+      "via": false,
+      "drill": 0,
+      "uuid": "536e207a-00f8-4ba7-920f-7976310439bc"
+    },
+    "after": null
+  }
+}

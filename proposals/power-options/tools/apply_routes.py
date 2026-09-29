@@ -27,6 +27,8 @@ for z in d['vias']:
     t.SetDrill(k.FromMM(z['drill'])); t.SetViaType(k.VIATYPE_THROUGH)
     t.SetLayerPair(k.F_Cu, k.B_Cu); t.SetNet(nets[z['net']])
     b.Add(t); ids.append(t.m_Uuid.AsString())
+project_bytes=p.with_suffix('.kicad_pro').read_bytes()
 k.ZONE_FILLER(b).Fill(b.Zones()); k.SaveBoard(str(p), b)
+p.with_suffix('.kicad_pro').write_bytes(project_bytes)
 marker.write_text(json.dumps(dict(source_sha256=hashlib.sha256(r.read_bytes()).hexdigest(), added_copper_uuids=ids), indent=2)+'\n')
 print(o, filename, len(d['routes']), 'segments;', len(d['vias']), 'vias applied')

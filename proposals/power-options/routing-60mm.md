@@ -1,3 +1,5 @@
+> Historical revision at `5bac4c6`. Superseded by [the full relayout](relayout.md); the counts and images below are not current evidence.
+
 # 60 × 100 mm routing revision
 
 [中文](routing-60mm.zh-CN.md) · [Option comparison](README.md) · [Machine-readable checks](verification.json)
