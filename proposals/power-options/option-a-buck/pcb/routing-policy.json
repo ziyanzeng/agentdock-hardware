@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source": "CAD-Assignment/stm32-cad-tutorial.pdf page 2, Drawing traces; user direction 2026-09-28",
+  "source": "CAD-Assignment/stm32-cad-tutorial.pdf page 2, Drawing traces; user direction 2026-09-28; 60 mm proposal revision 2026-09-29",
   "signal_width_mm": 0.25,
   "power_width_mm": 1.0,
   "mcu_supply_width_mm": 0.5,
@@ -9,7 +9,8 @@
     "/GND",
     "/VBUS_RAW",
     "/5V_MOTOR",
-    "/3V3_NFC_RESERVED"
+    "/3V3_NFC_RESERVED",
+    "/5V_PROTECTED"
   ],
   "mcu_supply_nets": [
     "/3V3_LOGIC",
@@ -23,6 +24,36 @@
   ],
   "exceptions": [
     {
+      "uuid": "03a5c9ec-acc6-4478-b05e-3180dbffc276",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        68.325,
+        83.25
+      ],
+      "end_mm": [
+        69.525,
+        83.25
+      ],
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "08235c9e-c620-4344-b1fd-dc15fa7d9583",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        102.8625,
+        97.0
+      ],
+      "end_mm": [
+        101.6125,
+        97.0
+      ],
+      "max_length_mm": 1.251,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
       "uuid": "09bf34cc-9338-4a7d-98e1-2e31fbbcb8a9",
       "net": "/GND",
       "width_mm": 0.25,
@@ -34,23 +65,83 @@
         77.25,
         86.875
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
     },
     {
-      "uuid": "211e2997-ab00-4a25-8f86-ffe291fef8ac",
+      "uuid": "0d98dd45-0469-47cb-a6a6-ada93518b147",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        107.0,
+        64.55
+      ],
+      "end_mm": [
+        106.05,
+        65.5
+      ],
+      "max_length_mm": 1.344503,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "16e065c0-cbf5-43bd-b724-7b7dbaa4b1be",
       "net": "/GND",
       "width_mm": 0.25,
       "start_mm": [
-        68.325,
+        70.625,
+        82.85
+      ],
+      "end_mm": [
+        70.925,
+        83.15
+      ],
+      "max_length_mm": 0.425264,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "1cd91885-de16-4889-acae-f747e1f0fd44",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        69.525,
         83.25
       ],
       "end_mm": [
-        67.125,
-        83.25
+        69.925,
+        82.85
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 0.566685,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "245142ce-31cd-4a36-8f3e-5d79383dc9b3",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        102.8625,
+        138.95
+      ],
+      "end_mm": [
+        102.8625,
+        139.75
+      ],
+      "max_length_mm": 0.801,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "2a5a951a-643d-41c7-9edd-d8ff25858eec",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        104.1375,
+        77.95
+      ],
+      "end_mm": [
+        104.1375,
+        78.75
+      ],
+      "max_length_mm": 0.801,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
     },
     {
       "uuid": "31c0f607-b666-40d6-b8c9-aa7d75b43d70",
@@ -64,8 +155,83 @@
         78.475,
         78.75
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "354173fd-b4b4-4395-86fd-107bae7f033b",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        69.925,
+        82.85
+      ],
+      "end_mm": [
+        70.625,
+        82.85
+      ],
+      "max_length_mm": 0.701,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "49be9c82-a2dc-4862-af95-432bf2663a80",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        106.05,
+        65.5
+      ],
+      "end_mm": [
+        105.95,
+        65.5
+      ],
+      "max_length_mm": 0.101,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "58623e13-b474-470a-8158-2da7f335e56f",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        78.475,
+        76.75
+      ],
+      "end_mm": [
+        78.4,
+        76.3
+      ],
+      "max_length_mm": 0.457207,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "700ec15e-84bd-441c-b448-573224669fef",
+      "net": "/GND",
+      "width_mm": 0.2,
+      "start_mm": [
+        104.9,
+        62.225
+      ],
+      "end_mm": [
+        106.7,
+        62.225
+      ],
+      "max_length_mm": 1.801,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "8b498c92-db32-4bc6-8047-55790b7b07b6",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        91.25,
+        138.8625
+      ],
+      "end_mm": [
+        90.45,
+        138.8625
+      ],
+      "max_length_mm": 0.801,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
     },
     {
       "uuid": "8dc339da-7487-4cb3-91a8-83ea88108bc4",
@@ -79,8 +245,53 @@
         78.475,
         76.75
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "9508e93d-0d84-4c3d-a6e8-2c76b3e6ad3e",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        102.8625,
+        114.0
+      ],
+      "end_mm": [
+        101.6125,
+        114.0
+      ],
+      "max_length_mm": 1.251,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "b53ac536-916d-4700-921b-a234e2c279cc",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.1375,
+        59.75
+      ],
+      "end_mm": [
+        78.1375,
+        58.95
+      ],
+      "max_length_mm": 0.801,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "dad81c80-ba8e-409d-b0dd-f733fda92493",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        82.8875,
+        56.0
+      ],
+      "end_mm": [
+        82.8875,
+        55.2
+      ],
+      "max_length_mm": 0.801,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
     },
     {
       "uuid": "e5d9dcba-3803-40d8-a458-3d62fd22d314",
@@ -94,8 +305,68 @@
         70.75,
         73.125
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "e78dec3e-eb45-4173-b638-9bfc9caa9f32",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        70.5,
+        140.6125
+      ],
+      "end_mm": [
+        69.7,
+        140.6125
+      ],
+      "max_length_mm": 0.801,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "f65c6787-4e12-402b-86b1-8e624f1f7970",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        106.7,
+        62.225
+      ],
+      "end_mm": [
+        107.5,
+        62.225
+      ],
+      "max_length_mm": 0.801,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "ed5a848a-4dfa-4b33-8758-ce08807efc61",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.3,
+      "start_mm": [
+        103.75,
+        60.35
+      ],
+      "end_mm": [
+        102.7,
+        59.3
+      ],
+      "max_length_mm": 1.485924,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "f76b4477-fb81-4e3a-a042-cd9cf9705449",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.3,
+      "start_mm": [
+        103.75,
+        60.95
+      ],
+      "end_mm": [
+        103.75,
+        60.35
+      ],
+      "max_length_mm": 0.601,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
     },
     {
       "uuid": "59599249-4553-4ce0-8c0b-5a60b97f7252",
@@ -110,7 +381,7 @@
         57.7
       ],
       "max_length_mm": 1.601,
-      "reason": "USB4085 0.85 mm pitch through-hole escape"
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
     },
     {
       "uuid": "63671429-147c-4b36-bb44-f630ff77cc87",
@@ -125,7 +396,7 @@
         56.1
       ],
       "max_length_mm": 1.351,
-      "reason": "USB4085 0.85 mm pitch through-hole escape"
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
     },
     {
       "uuid": "bf00f5f9-bd9c-4248-89fd-706a2e44e5ba",
@@ -140,7 +411,7 @@
         57.7
       ],
       "max_length_mm": 1.601,
-      "reason": "USB4085 0.85 mm pitch through-hole escape"
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
     },
     {
       "uuid": "c113a9de-ceb7-4f54-8fe2-8d50551a628f",
@@ -155,7 +426,112 @@
         56.1
       ],
       "max_length_mm": 1.351,
-      "reason": "USB4085 0.85 mm pitch through-hole escape"
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "16bc3ac9-41e2-4942-8493-ed88b5bf4e3f",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        105.1375,
+        96.05
+      ],
+      "end_mm": [
+        105.9375,
+        96.05
+      ],
+      "max_length_mm": 0.801,
+      "reason": "R44 100 ohm quick-discharge branch, initial current about 33 mA"
+    },
+    {
+      "uuid": "4fe1b301-ac3b-4e9b-844d-6be15b32ba6e",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        105.9375,
+        98.85
+      ],
+      "end_mm": [
+        106.5375,
+        98.85
+      ],
+      "max_length_mm": 0.601,
+      "reason": "R44 100 ohm quick-discharge branch, initial current about 33 mA"
+    },
+    {
+      "uuid": "80ec0eae-fb4d-40c6-bab1-d241e4d92f2c",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        105.9375,
+        96.05
+      ],
+      "end_mm": [
+        106.3375,
+        96.45
+      ],
+      "max_length_mm": 0.566685,
+      "reason": "R44 100 ohm quick-discharge branch, initial current about 33 mA"
+    },
+    {
+      "uuid": "87b2fe9c-ef38-45b3-bea5-909033e78804",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.5,
+      "start_mm": [
+        105.1375,
+        96.05
+      ],
+      "end_mm": [
+        105.1375,
+        95.05
+      ],
+      "max_length_mm": 1.001,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "1e94ed1e-97f6-4be1-86f2-21b930e3ba5e",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        106.3375,
+        96.45
+      ],
+      "end_mm": [
+        105.9375,
+        96.85
+      ],
+      "max_length_mm": 0.566685,
+      "reason": "R44 100 ohm quick-discharge branch, initial current about 33 mA"
+    },
+    {
+      "uuid": "2ed3ebb6-bf57-4594-9ff9-f872360d87dc",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        105.9375,
+        96.85
+      ],
+      "end_mm": [
+        105.9375,
+        98.85
+      ],
+      "max_length_mm": 2.001,
+      "reason": "R44 100 ohm quick-discharge branch, initial current about 33 mA"
+    },
+    {
+      "uuid": "b4e7b515-f58d-4dbe-be42-db3637c2a8e6",
+      "net": "/5V_MOTOR",
+      "width_mm": 0.5,
+      "start_mm": [
+        105.1375,
+        113.05
+      ],
+      "end_mm": [
+        105.1375,
+        112.05
+      ],
+      "max_length_mm": 1.001,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
     },
     {
       "uuid": "0cdba04d-01a7-41a5-a538-b4c697e7155a",
@@ -169,8 +545,53 @@
         80.875,
         76.25
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "0dcad48f-dd20-462c-891f-cd81670e03dc",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        100.8625,
+        83.45
+      ],
+      "end_mm": [
+        99.6625,
+        84.65
+      ],
+      "max_length_mm": 1.698056,
+      "reason": "AP63203 FB sense branch; not load delivery"
+    },
+    {
+      "uuid": "2053e8b2-1320-46c5-a373-234a6c76c21c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        101.8625,
+        76.05
+      ],
+      "end_mm": [
+        101.6625,
+        76.25
+      ],
+      "max_length_mm": 0.283843,
+      "reason": "AP63203 FB sense branch; not load delivery"
+    },
+    {
+      "uuid": "20555039-a0d7-472c-b0a1-2dde84c8c9c0",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        100.0625,
+        87.65
+      ],
+      "end_mm": [
+        100.0625,
+        87.85
+      ],
+      "max_length_mm": 0.201,
+      "reason": "AP63203 FB sense branch; not load delivery"
     },
     {
       "uuid": "210ee068-e271-4751-a1f1-dafefa65e389",
@@ -184,8 +605,8 @@
         69.525,
         83.75
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
     },
     {
       "uuid": "57ec502e-7dcf-4807-86da-25c8708917bd",
@@ -199,8 +620,8 @@
         80.875,
         77.75
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
     },
     {
       "uuid": "5b424182-9882-49f4-9714-05c6807ef2e1",
@@ -214,8 +635,68 @@
         80.875,
         78.25
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "632db88d-c8ce-49a7-8443-0e64841d3987",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        99.6625,
+        84.65
+      ],
+      "end_mm": [
+        99.6625,
+        86.85
+      ],
+      "max_length_mm": 2.201,
+      "reason": "AP63203 FB sense branch; not load delivery"
+    },
+    {
+      "uuid": "63a798bd-1870-42ca-84a0-9145a28410fd",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        99.8625,
+        87.45
+      ],
+      "end_mm": [
+        100.0625,
+        87.65
+      ],
+      "max_length_mm": 0.283843,
+      "reason": "AP63203 FB sense branch; not load delivery"
+    },
+    {
+      "uuid": "654a2c3a-94f9-4e61-bb3a-b87fa06d98ed",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        69.525,
+        83.75
+      ],
+      "end_mm": [
+        69.9,
+        83.75
+      ],
+      "max_length_mm": 0.376,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "66a20ee3-c881-4754-8eb6-0b4a851c1d8a",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        102.8625,
+        96.05
+      ],
+      "end_mm": [
+        102.8625,
+        95.25
+      ],
+      "max_length_mm": 0.801,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
     },
     {
       "uuid": "696782a8-ffc3-424f-b09a-2928b111c8ab",
@@ -229,8 +710,8 @@
         77.75,
         84.475
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
     },
     {
       "uuid": "69c241a5-a885-4aec-ae25-a713380fd4ee",
@@ -244,8 +725,38 @@
         70.25,
         86.875
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "69c4324a-14d6-4e89-9646-7d357576b500",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        99.8625,
+        87.05
+      ],
+      "end_mm": [
+        99.8625,
+        87.45
+      ],
+      "max_length_mm": 0.401,
+      "reason": "AP63203 FB sense branch; not load delivery"
+    },
+    {
+      "uuid": "75af5fb7-73e0-4cc6-b65f-12d636c2f508",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        105.1375,
+        137.05
+      ],
+      "end_mm": [
+        105.1375,
+        136.25
+      ],
+      "max_length_mm": 0.801,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
     },
     {
       "uuid": "b51a58a1-8b98-4db0-9de7-01ccea2aad71",
@@ -259,23 +770,390 @@
         70.25,
         75.525
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "max_length_mm": 1.201,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
     },
     {
-      "uuid": "58623e13-b474-470a-8158-2da7f335e56f",
-      "net": "/GND",
+      "uuid": "b6563665-f66b-4071-a660-cd95183cdfc2",
+      "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        78.475,
-        76.75
+        99.6625,
+        86.85
       ],
       "end_mm": [
-        78.4,
-        76.3
+        99.8625,
+        87.05
       ],
-      "max_length_mm": 0.45720718977236646,
-      "reason": "Short MCU pin-31 ground escape extension to clear NFC1 reset fanout"
+      "max_length_mm": 0.283843,
+      "reason": "AP63203 FB sense branch; not load delivery"
+    },
+    {
+      "uuid": "bbec92ac-57bb-44f4-90d3-aeb69220e54f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        102.8625,
+        95.25
+      ],
+      "end_mm": [
+        100.562499,
+        95.249999
+      ],
+      "max_length_mm": 2.301001,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "c4689eb1-de9f-40d9-be65-f12bb1efb28c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        100.0625,
+        87.85
+      ],
+      "end_mm": [
+        100.2625,
+        88.05
+      ],
+      "max_length_mm": 0.283843,
+      "reason": "AP63203 FB sense branch; not load delivery"
+    },
+    {
+      "uuid": "e660a68d-f26e-4f74-aa98-72ddedd6210e",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        101.6625,
+        76.25
+      ],
+      "end_mm": [
+        100.8625,
+        76.25
+      ],
+      "max_length_mm": 0.801,
+      "reason": "AP63203 FB sense branch; not load delivery"
+    },
+    {
+      "uuid": "ed278f23-ba3f-4061-bebd-6eb2a60696f8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        100.8625,
+        76.25
+      ],
+      "end_mm": [
+        100.8625,
+        83.45
+      ],
+      "max_length_mm": 7.201,
+      "reason": "AP63203 FB sense branch; not load delivery"
+    },
+    {
+      "uuid": "ef266fab-18c2-4054-b443-3249f68a9198",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        68.325,
+        83.75
+      ],
+      "end_mm": [
+        66.9,
+        83.75
+      ],
+      "max_length_mm": 1.426,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "020c8d77-a8a8-4092-b414-4b8ece381fd3",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.25,
+      "start_mm": [
+        101.0,
+        113.4125
+      ],
+      "end_mm": [
+        101.2,
+        113.2125
+      ],
+      "max_length_mm": 0.283843,
+      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+    },
+    {
+      "uuid": "05d57c00-67f0-4b80-a9d2-f161bbef1600",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.3,
+      "start_mm": [
+        104.25,
+        63.65
+      ],
+      "end_mm": [
+        105.3,
+        64.7
+      ],
+      "max_length_mm": 1.485924,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "4a885ab7-2864-4254-8aea-734bb1ab2b56",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.25,
+      "start_mm": [
+        101.0,
+        133.4125
+      ],
+      "end_mm": [
+        100.2,
+        132.6125
+      ],
+      "max_length_mm": 1.132371,
+      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+    },
+    {
+      "uuid": "5a1a50ed-c282-48e1-a5bd-d19c2b053457",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.25,
+      "start_mm": [
+        101.2,
+        113.2125
+      ],
+      "end_mm": [
+        102.4,
+        113.2125
+      ],
+      "max_length_mm": 1.201,
+      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+    },
+    {
+      "uuid": "5fa26b7d-29d6-43b5-962c-c59ca092f0e6",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.5,
+      "start_mm": [
+        101.8625,
+        77.95
+      ],
+      "end_mm": [
+        101.8625,
+        78.95
+      ],
+      "max_length_mm": 1.001,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "6708f742-498d-4292-98e4-3294d9746d63",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.25,
+      "start_mm": [
+        100.2,
+        132.6125
+      ],
+      "end_mm": [
+        100.0,
+        132.6125
+      ],
+      "max_length_mm": 0.201,
+      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+    },
+    {
+      "uuid": "f5543a3e-9291-45b6-aac1-2cf245b8e3be",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.5,
+      "start_mm": [
+        101.8625,
+        77.0
+      ],
+      "end_mm": [
+        101.8625,
+        78.0
+      ],
+      "max_length_mm": 1.001,
+      "reason": "Local IC or capacitor pad-to-trunk/via escape; wider general load trunk retained"
+    },
+    {
+      "uuid": "f9eecfa0-2a76-4d60-8d53-baad138c2ff8",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.3,
+      "start_mm": [
+        104.25,
+        63.05
+      ],
+      "end_mm": [
+        104.25,
+        63.65
+      ],
+      "max_length_mm": 0.601,
+      "reason": "Fine-pitch package escape; widen after pad clearance; TA current-density/land-pattern review pending"
+    },
+    {
+      "uuid": "8457fa2a-19a7-4cd0-a239-920b77d2c678",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.25,
+      "start_mm": [
+        100.8,
+        131.8125
+      ],
+      "end_mm": [
+        100.8,
+        113.8125
+      ],
+      "max_length_mm": 18.001,
+      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+    },
+    {
+      "uuid": "93b0938c-5353-4e77-b9e4-4070541fc3da",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.25,
+      "start_mm": [
+        100.0,
+        132.6125
+      ],
+      "end_mm": [
+        100.8,
+        131.8125
+      ],
+      "max_length_mm": 1.132371,
+      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+    },
+    {
+      "uuid": "9aaddd74-3fcb-47b5-a5c3-fbbd5036b383",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.25,
+      "start_mm": [
+        100.8,
+        113.8125
+      ],
+      "end_mm": [
+        101.0,
+        113.6125
+      ],
+      "max_length_mm": 0.283843,
+      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+    },
+    {
+      "uuid": "b668762a-0cf5-4501-ba62-73450b7062f4",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.25,
+      "start_mm": [
+        101.0,
+        113.6125
+      ],
+      "end_mm": [
+        101.0,
+        113.4125
+      ],
+      "max_length_mm": 0.201,
+      "reason": "R45 high-impedance protected-VBUS divider sense branch; not load delivery"
+    },
+    {
+      "uuid": "328effaf-a2f6-4f99-a1f6-1512cec77eb2",
+      "net": "/INPUT_UVLO",
+      "width_mm": 0.2,
+      "start_mm": [
+        103.1,
+        61.3
+      ],
+      "end_mm": [
+        101.3,
+        61.3
+      ],
+      "max_length_mm": 1.801,
+      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
+    },
+    {
+      "uuid": "c352f420-fc7c-40a3-b817-12c4be0c0afa",
+      "net": "/INPUT_OVLO",
+      "width_mm": 0.2,
+      "start_mm": [
+        103.1,
+        61.775
+      ],
+      "end_mm": [
+        101.3,
+        61.775
+      ],
+      "max_length_mm": 1.801,
+      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
+    },
+    {
+      "uuid": "a7d29327-e1e0-4afe-acc8-683cc59ecb12",
+      "net": "/POWER_FAULT_RESERVED",
+      "width_mm": 0.2,
+      "start_mm": [
+        103.1,
+        62.7
+      ],
+      "end_mm": [
+        101.6125,
+        62.7
+      ],
+      "max_length_mm": 1.4885,
+      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
+    },
+    {
+      "uuid": "cbf48f59-b9cc-4d6a-b1fe-8aebcc81ed38",
+      "net": "/POWER_FAULT_RESERVED",
+      "width_mm": 0.2,
+      "start_mm": [
+        101.6125,
+        62.7
+      ],
+      "end_mm": [
+        101.5125,
+        62.8
+      ],
+      "max_length_mm": 0.142421,
+      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
+    },
+    {
+      "uuid": "82bf4c14-d6f6-4b2c-98a2-bdb3e7627a3c",
+      "net": "/INPUT_DVDT",
+      "width_mm": 0.2,
+      "start_mm": [
+        104.9,
+        62.7
+      ],
+      "end_mm": [
+        106.7,
+        62.7
+      ],
+      "max_length_mm": 1.801,
+      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
+    },
+    {
+      "uuid": "5074f685-2985-402e-9138-fdbfc7c1eeab",
+      "net": "/INPUT_ILM",
+      "width_mm": 0.2,
+      "start_mm": [
+        106.7,
+        61.775
+      ],
+      "end_mm": [
+        107.0,
+        61.475
+      ],
+      "max_length_mm": 0.425264,
+      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
+    },
+    {
+      "uuid": "d320eda5-b108-44f9-ac63-d7683e6a3464",
+      "net": "/INPUT_ILM",
+      "width_mm": 0.2,
+      "start_mm": [
+        104.9,
+        61.775
+      ],
+      "end_mm": [
+        106.7,
+        61.775
+      ],
+      "max_length_mm": 1.801,
+      "reason": "U5 0.45 mm pitch signal escape only; minimum manufacturable width 0.2 mm; default signal width remains 0.25 mm"
     }
-  ]
+  ],
+  "local_ground_layer_signal_bridges": {
+    "/BOOT0": 5.718377,
+    "/VBUS_PRESENT": 5.201219
+  },
+  "ground_bridge_review": "One connected filled ground polygon, but HF return-path review still required. These are local low-speed signals, not a new unrestricted signal plane.",
+  "manufacturing_minimum_mm": 0.2,
+  "fabrication_approved": false
 }

@@ -2,7 +2,7 @@
 
 [中文快速检查](README.zh-CN.md) · [Frozen omissions](../../TBD.md) · [Calculations](engineering.md) · [Procurement](procurement.md)
 
-**Recommend Option A, the buck converter.** Option B is a lower-load LDO comparison, not an equivalent 0.6 A design. These are editable schematic/PCB studies; **neither board is fully routed or fabrication-ready**.
+**Recommend Option A, the buck converter.** Option B is a lower-load LDO comparison, not an equivalent 0.6 A design. These are editable schematic/PCB studies; **both boards are routed at 60 × 100 mm; neither is fabrication-approved**.
 
 Both options independently start from commit **64f5387**, tag **r1-pre-power-tbd-20260928**, pushed before either proposal was constructed. The root `pcb/` remains byte-for-byte at that checkpoint. See [provenance and checks](verification.json). Do not overwrite that baseline with a proposal before the team selects it.
 
@@ -10,10 +10,10 @@ Both options independently start from commit **64f5387**, tag **r1-pre-power-tbd
 |---|---|---|
 | Intended 3.3 V design budget | 0.6 A, subject to measurements | Initially ≤0.2 A; thermal qualification required |
 | Regulator loss estimate | 0.22–0.35 W at 0.6 A for assumed 90–85% efficiency | 1.02 W at 5 V / 0.6 A; 1.32 W at 5.5 V |
-| PCB | 50 × 100 mm, 4 layers; 116 footprints | Same outline/stack; 113 footprints |
+| PCB | 60 × 100 mm, 4 layers; 116 footprints | Same outline/stack; 113 footprints |
 | New circuitry | All seven TBD blocks represented in schematic | Same; regulator/passives differ |
 | Main tradeoff | Switching layout, ripple/EMI, inductor | Simpler conversion circuit; restrictive heat budget |
-| Native checks | ERC 0; parity 0; 48 unconnected; 88 DRC warnings | ERC 0; parity 0; 42 unconnected; 90 DRC warnings |
+| Native checks | ERC 0; parity 0; 0 unconnected; 2 approved USB silk warnings | ERC 0; parity 0; 0 unconnected; 2 approved USB silk warnings |
 | Proposed status | Preferred direction, pending TA and bench review | Conditional fallback if measured load is small |
 
 ## Five-minute review
@@ -30,15 +30,19 @@ Both options independently start from commit **64f5387**, tag **r1-pre-power-tbd
 - [ ] Confirm how STM32 UCPD firmware qualifies a **5 V / 3 A** source and handles permission loss. A fixed 2 A protection threshold does not grant USB power permission.
 - [ ] Accept or replace the 2 × 2 mm RPW eFuse package; independently inspect the local land pattern and stencil/reflow process.
 - [ ] Review current/UV/OV limits, 220 µF motor bulk, fault latch/retry policy and hot-plug/short-circuit test procedure.
-- [ ] Review buck input-current loop, FB sensing, ground return, USB routing and CC/harness protection scope before completing routing.
+- [ ] Review buck input-current loop, FB sensing, ground return, USB routing and CC/harness protection scope before fabrication.
 - [ ] Decide whether a mechanical detent is needed after measuring holding torque/back-driving. Hall homing alone cannot hold the display in place.
 - [ ] Freeze exact LED/header/mating-harness MPNs and MLCC effective capacitance; confirm procurement.
 
-## What is unfinished in these PCB attempts
+## 60 mm routing result and remaining gates
 
-The new parts fit without courtyard overlap, but preserving every baseline component position restricts escape routing. Native DRC still reports the unconnected counts above and warnings for dangling copper/silkscreen. Some baseline USB, Hall2, M3_IN4 and NFC3_CS paths were opened while making room and must be restored **inside each proposal**. `review/removed-baseline-copper.json` records the edits. ERC/parity passing does not close these physical connections.
+The [60 mm revision record](routing-60mm.md) explains the enlargement, local rerouting and width exceptions. Both options now have **0 unconnected items, 0 DRC errors and 0 parity findings**. The two reported warnings are the original USB silk/edge exclusions already approved by the user; no new exclusions were added. Pre-existing motor, USB, Hall and NFC nets are connected in both proposals.
 
-Power trunks in the routing attempt use 1 mm; inherited MCU local supply traces use 0.5 mm; signals use 0.25 mm. Short 0.25 mm fine-pitch/ground escapes are recorded in `review/routing-progress.json`; they require current-density and manufacturability review. The buck SW connection is provisional and needs a compact copper shape/width review. USB pair geometry is not approved by this routing attempt. No Gerber or order package was generated.
+The extra 10 cm² accommodates the new power parts at the right. BOOT0 and VBUS detection required local In1 bridges of **5.718 mm and 5.201 mm**, respectively, to escape the enclosed MCU routing. The filled ground zone remains one connected polygon, and native DRC reports no ground opens. **Continuity does not prove acceptable high-frequency return paths:** the TA must review these two local cuts and USB/switching return paths before fabrication. In2 power islands are connected by explicit bridges.
+
+General power trunks remain 1 mm, MCU supply branches 0.5 mm and signals 0.25 mm, with individually documented fine-pitch and low-current sense/discharge exceptions. The buck loop/FB layout, LDO thermal limits, exact parts, custom land patterns, actual Mac/cable source qualification and mechanical fit still need review or measurement. No Gerber or order package was generated.
+
+Current [A 3D render](option-a-buck/review/pcb-60mm-render.png) and [B 3D render](option-b-ldo/review/pcb-60mm-render.png) come from the final native files. Computer-use reopening of KiCad timed out during this revision; native GUI review remains pending. Earlier 50 mm GUI captures are historical, not evidence for this revision.
 
 ## Files and agent interface
 

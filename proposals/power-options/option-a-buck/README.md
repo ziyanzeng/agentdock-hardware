@@ -1,38 +1,31 @@
 # Option A — AP63203WU-7
 
-[Comparison](../README.md) · [中文](README.zh-CN.md) · [BOM](BOM.md) · [Calculations](../engineering.md) · [Procurement](../procurement.md)
+[Comparison](../README.md) · [中文](README.zh-CN.md) · [BOM](BOM.md) · [60 mm changes](../routing-60mm.md) · [Calculations](../engineering.md) · [Procurement](../procurement.md)
 
-**TA discussion draft; NOT FOR FABRICATION.** Independently based on frozen commit `64f5387`, not on the other option. Root `pcb/` is unchanged.
+**Routing complete; TA review required before fabrication.** Independently based on frozen commit `64f5387`. The root `pcb/` remains unchanged; the earlier 50 mm proposal is in commit `f738acc`.
 
-Open [project](pcb/agentslot_g431.kicad_pro), [single-sheet schematic](pcb/agentslot_g431.kicad_sch), [PCB](pcb/agentslot_g431.kicad_pcb), or [schematic SVG](review/agentslot_g431.svg). [Schematic GUI check](review/schematic-gui.png).
+Open [project](pcb/agentslot_g431.kicad_pro), [single-sheet schematic](pcb/agentslot_g431.kicad_sch), [PCB](pcb/agentslot_g431.kicad_pcb), [schematic SVG](review/agentslot_g431.svg) or [current copper/silk plot](review/pcb-60mm-front.svg).
 
-Recommended for the 0.6 A planning load because of lower dissipation. Includes 4.7 µH inductor, bootstrap capacitor and two 22 µF output capacitors. Stability, effective capacitance and switching-loop layout remain to be validated.
+Preferred 0.6 A planning option; verify the buck hot loop, FB return, effective capacitance and EMI.
 
 ## Implementation checklist
 
-- [x] Seven missing function blocks represented in schematic; 38 added physical parts.
-- [x] PA15/pin 51 added for protected-VBUS presence; other baseline pad net meanings retained.
-- [x] 50 × 100 mm, four-layer outline and baseline footprint positions retained.
-- [x] New parts placed; local copper conflicts removed only in this proposal; routing attempted.
-- [x] Native ERC: 0 findings. Schematic/PCB parity: 0 findings.
-- [ ] Routing complete: **48 unconnected items remain**.
-- [ ] DRC clean: **88 warnings**, primarily dangling copper and silk collisions; no new copper-clearance/courtyard errors in the recorded check.
-- [ ] Restore opened baseline paths, optimize supply return/USB and resolve silk placement.
-- [ ] Exact procurement, custom land/paste review, physical/thermal/source qualification.
+- [x] Seven proposed function blocks in the schematic; 38 added physical parts.
+- [x] PA15/pin 51 used for protected-VBUS presence; all other baseline pad meanings retained.
+- [x] 60 × 100 mm, four layers; original 78 footprint positions retained.
+- [x] All intended nets routed; native unconnected count **0**.
+- [x] ERC **0**; parity **0**; DRC errors **0**; only **2 previously approved USB silk/edge warnings**.
+- [x] Ground fill remains one connected polygon after two local low-speed signal bridges.
+- [ ] TA review of the 5.718 mm BOOT0 and 5.201 mm VBUS-detect In1 crossings, power/USB returns and package escapes.
+- [ ] Procurement, custom land/paste review, physical/thermal/source qualification and 60 mm mechanical acceptance.
+- [ ] Complete native GUI review; computer-use attempts timed out this revision.
 
-Reports: [ERC](review/erc.json), [DRC](review/drc.json), [routing attempt](review/routing-progress.json), [baseline copper removed](review/removed-baseline-copper.json), [placement](placement.json). Global ignored checks and original individual exclusions were inherited, not added to hide new errors.
+Reports: [ERC](review/erc.json), [DRC](review/drc.json), [snapshot hashes](../verification.json), [width policy](pcb/routing-policy.json), [placement](placement.json). Individual routing/import/removal records are in `review/`; failed candidates are not accepted electrical evidence. No new DRC exclusions hide added circuits.
 
-## Visual review
+## Current visual evidence
 
-Opened with computer use in native KiCad. The GUI's **Unrouted 48** count matches the native report. Parts remain inside the board apart from the inherited intentional USB overhang; component text is crowded in the new power regions and must be cleaned. A missing 3D body is not evidence of clearance: local RPW/inductor models lack validated body geometry.
+The following is a **KiCad CLI render of the 60 mm native board**, inspected for placement and silk readability. It is not a screenshot of a successful GUI session. Earlier `pcb-gui.png` / `pcb-3d-gui.png` images show the historical 50 mm state and are not current validation. U5 and L1 lacks a validated body model; absence does not establish clearance.
 
-![Native KiCad PCB review](review/pcb-gui.png)
+![Current 60 mm KiCad render](review/pcb-60mm-render.png)
 
-## Completion order after selection
-
-1. Reserve proper local space for the regulator/input network, moving baseline parts if needed; do not assume an empty copper region is routing-free.
-2. Complete power paths/planes and fine-pitch escapes, then EN/FAULT/PA15 and restored USB/motor/Hall/NFC paths.
-3. Review return paths and waveform-sensitive routing; finish silk, native DRC/parity, pin mapping and assembly checks.
-4. Perform bench tests and specific Mac/cable qualification from the shared engineering plan.
-
-[3D GUI capture](review/pcb-3d-gui.png) shows standard bodies and the 8 mm motor bulk capacitor; U5 and L1 body models are absent.
+See the [shared acceptance gates](../routing-60mm.md#what-routing-completion-does-not-establish) before promoting this proposal or generating production files.

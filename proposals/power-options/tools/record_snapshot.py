@@ -23,17 +23,22 @@ for o in ['option-a-buck','option-b-ldo']:
  assert set(changes)=={'U1.51'},changes;assert changes['U1.51'][1]==['/VBUS_PRESENT']
  moved=[r for r,f in fp0.items() if fps[r].GetPosition()!=f.GetPosition() or fps[r].GetOrientationDegrees()!=f.GetOrientationDegrees()]
  assert not moved,moved
- assert edges(b)==baseline_edges and b.GetCopperLayerCount()==4
+ assert b.GetCopperLayerCount()==4
+ ee=edges(b);xx=[p for z in ee for p in (z[1],z[3])];yy=[p for z in ee for p in (z[2],z[4])]
+ outline=[(max(xx)-min(xx))/1e6,(max(yy)-min(yy))/1e6]
+ assert outline==[60,100],outline
  parts=json.loads((H/o/'new-parts.json').read_text());assert set(fps)-set(fp0)=={z['ref'] for z in parts}
  for z in parts:
   assert fps[z['ref']].GetValue()==z['value'],z['ref']
   for pn,net in z['nets'].items():assert pads[z['ref']+'.'+pn]==['/'+net],(z['ref'],pn,net)
  drc=json.loads((H/o/'review/drc.json').read_text());erc=json.loads((H/o/'review/erc.json').read_text())
  ec=[v for s in erc['sheets'] for v in s['violations']]
- files=list(p.glob('*'))+[H/o/'review'/n for n in ['erc.json','drc.json','netlist.net','agentslot_g431.svg','pcb-gui.png']]+[H/o/'new-parts.json',H/o/'new-pin-intent.json']
+ files=list(p.glob('*'))+[H/o/'review'/n for n in ['erc.json','drc.json','netlist.net','agentslot_g431.svg','pcb-60mm-render.png','pcb-60mm-front.svg','visual-review-60.json']]+[H/o/'new-parts.json',H/o/'new-pin-intent.json']
  files += list(p.glob('PowerProposal.pretty/*'))
  for name in ['pcb-3d-gui.png','schematic-gui.png']:
   if (H/o/'review'/name).exists():files.append(H/o/'review'/name)
  files=[f for f in files if f.is_file() and not f.name.startswith('~') and f.suffix not in ['.kicad_prl','.lck']]
- doc['options'][o]=dict(independent_start_commit=doc['base_commit'],footprints=len(fps),new_parts=len(parts),baseline_footprint_positions_preserved=True,baseline_pad_net_changes=changes,new_part_pad_map_checked=True,copper_layers=b.GetCopperLayerCount(),board_outline_mm=[50,100],erc_findings=len(ec),drc_warning_findings=sum(z['severity']=='warning' for z in drc['violations']),drc_other_findings=sum(z['severity']!='warning' for z in drc['violations']),unconnected=len(drc['unconnected_items']),schematic_parity=len(drc['schematic_parity']),drc_types=dict(collections.Counter(z['type'] for z in drc['violations'])),sha256={str(f.relative_to(H)):sha(f) for f in files},gui_review='Native KiCad opened through computer use; unrouted count visually checked; silkscreen and missing body-model limits documented.',routing_complete=False)
+ files += [f for f in (H/o/'review').glob('*60*.json')]
+ files += [H/o/'review/resize.json',H/o/'placement.json']
+ doc['options'][o]=dict(independent_start_commit=doc['base_commit'],previous_50mm_commit='f738acc434badcabb7b4a4ab435b441c2bdefe39',footprints=len(fps),new_parts=len(parts),baseline_footprint_positions_preserved=not moved,baseline_pad_net_changes=changes,new_part_pad_map_checked=True,copper_layers=b.GetCopperLayerCount(),board_outline_mm=outline,erc_findings=len(ec),drc_warning_findings=sum(z['severity']=='warning' for z in drc['violations']),drc_other_findings=sum(z['severity']!='warning' for z in drc['violations']),unconnected=len(drc['unconnected_items']),schematic_parity=len(drc['schematic_parity']),drc_types=dict(collections.Counter(z['type'] for z in drc['violations'])),sha256={str(f.relative_to(H)):sha(f) for f in files},gui_review=json.loads((H/o/'review/visual-review-60.json').read_text()),routing_complete=not drc['unconnected_items'])
 (H/'verification.json').write_text(json.dumps(doc,indent=2)+'\n');print(json.dumps({k:{a:b for a,b in v.items() if a!='sha256'} for k,v in doc['options'].items()},indent=2))
