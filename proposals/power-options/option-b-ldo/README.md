@@ -2,6 +2,8 @@
 
 [Comparison](../README.md) · [中文](README.zh-CN.md) · [BOM](BOM.md) · [Relayout](../relayout.md) · [Calculations](../engineering.md) · [Procurement](../procurement.md)
 
+For an A2 schematic with compact local groups, short connections and MCU pin labels, open the independent [readability improvement view](review/readability_improvement/README.md) or its [PDF](review/readability_improvement/agentslot_g431_readability_improvement.pdf). The original schematic and PCB remain the design authority.
+
 **Review model; not fabrication approved.** Independent baseline `64f5387`; current work on `modeling/two-power-options-leaded-protection-relayout`. The root board is unchanged.
 
 Open [project](pcb/agentslot_g431.kicad_pro), [single-sheet schematic](pcb/agentslot_g431.kicad_sch), [PCB](pcb/agentslot_g431.kicad_pcb), [schematic plot](review/relayout/agentslot_g431.svg) or [front copper plot](review/relayout/pcb-front.svg).
