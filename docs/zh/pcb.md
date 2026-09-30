@@ -8,4 +8,6 @@ J2使用作业未修改的标准 `Connector_USB:USB_C_Receptacle_GCT_USB4085`；
 
 `hall_probe` 是单独12×18mm双层候选小板，整机装三块相同板；包含已购DRV5023AJELPGMQ1、100nF去耦及三针候选接口。上拉、串阻/滤波留在主板。线序、磁场方向及装配限制见[实施记录](sensor-implementation.md)。
 
+需要紧凑短线分组和标准接地符号时，请打开独立的 [Hall 探头可读性副本](../../proposals/hall-probe-readability/review/README.zh-CN.md)。副本保留原有连接，不替代 PCB 的设计源原理图。
+
 参阅[当前检查](validation.md)、[设计进度](design-review.md)和[线宽规则](routing-widths.md)。铜层修改后填铜、保存并运行 `python3 tools/hw.py verify --record`；外部编辑前后关闭/重新载入GUI缓冲。两条用户批准的标准USB板边丝印忽略保留，其他问题不能隐藏。电源选型和实物验证尚未完成，本目录不含制造发布包。

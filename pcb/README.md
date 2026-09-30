@@ -8,4 +8,6 @@ J2 uses the unmodified `Connector_USB:USB_C_Receptacle_GCT_USB4085` from CAD-ass
 
 `hall_probe` is a separate 12×18mm two-layer candidate, copied three times in the assembly. It contains the purchased DRV5023AJELPGMQ1, 100nF bypass and a three-pin candidate header. Mainboard pull-ups and series/filter components stay on the mainboard. Pin order, magnetic orientation and assembly limits are in the [implementation record](../docs/sensor-implementation.md).
 
+For compact short-wire groups and standard ground symbols, open the independent [Hall probe readability view](../proposals/hall-probe-readability/review/README.md). It preserves the original connections and does not replace the PCB's source schematic.
+
 Use [current checks](../validation/README.md), [design progress](../docs/design-review.md) and [width policy](../docs/routing-widths.md). Refill zones after copper changes, save and run `python3 tools/hw.py verify --record`. Close/reload GUI buffers around external edits. Two user-approved standard USB silk-edge exclusions remain individually documented; other findings must remain visible. Power selection and physical validation are incomplete. No fabrication release package is present.

@@ -1,5 +1,7 @@
 # LDO schematic — readability improvement
 
+> Historical report/export snapshot. The 2026-09-29 [USB correction and new schematic annotations](../usb-layout-improvement/README.md) supersede its USB routing status and contain the current ERC/DRC/hash evidence. [Current readability PDF](../usb-layout-improvement/agentslot_g431_readability_improvement.pdf). Electrical connections in the two schematics are unchanged by that annotation update.
+
 [中文](README.zh-CN.md) · [Option B](../../README.md) · [Editable schematic](../../pcb/agentslot_g431_readability_improvement.kicad_sch) · [Review project](../../pcb/agentslot_g431_readability_improvement.kicad_pro) · [PDF](agentslot_g431_readability_improvement.pdf) · [SVG](agentslot_g431_readability_improvement.svg) · [Verification](verification.json)
 
 **Presentation-only review copy, revision B-view-2, 2026-09-29.** The original [schematic](../../pcb/agentslot_g431.kicad_sch) remains the design authority for the existing PCB. This view changes drawing geometry, annotation placement and ground notation. No PCB, component selection, pin assignment or fitted/DNP decision was changed. Standard ground symbols give the review copy the native global name `GND` in place of the original local `/GND`; its connected pins are unchanged.

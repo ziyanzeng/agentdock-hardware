@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "source": "User CAD-assignment widths; full 60 mm relayout on 2026-09-29",
+  "source": "User CAD-assignment widths; 60 mm relayout plus 2026-09-29 USB layout improvement",
   "signal_width_mm": 0.25,
   "power_width_mm": 1,
   "mcu_supply_width_mm": 0.5,
@@ -64,21 +64,6 @@
       ],
       "length_mm": 1.2,
       "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
-    },
-    {
-      "uuid": "115ac13d-54af-40e0-9c81-f28e9523e54e",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.5,
-      "start_mm": [
-        78.05,
-        65.0
-      ],
-      "end_mm": [
-        76.05,
-        67.0
-      ],
-      "length_mm": 2.828427,
-      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
       "uuid": "1d3a1194-6f80-4922-9643-f7321864b561",
@@ -184,21 +169,6 @@
       ],
       "length_mm": 1.345363,
       "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
-    },
-    {
-      "uuid": "2a7ce93a-6ed6-423d-84fe-fa22be89a3eb",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
-      "start_mm": [
-        76.1375,
-        62.05
-      ],
-      "end_mm": [
-        76.7375,
-        62.05
-      ],
-      "length_mm": 0.6,
-      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
     },
     {
       "uuid": "2d0ef432-a957-416c-b6da-b081a7993e1a",
@@ -963,21 +933,6 @@
         69.675
       ],
       "length_mm": 9.616652,
-      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
-    },
-    {
-      "uuid": "ef3d836f-742a-4c2d-959d-98e48e05d8c4",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.5,
-      "start_mm": [
-        76.05,
-        67.0
-      ],
-      "end_mm": [
-        75.75,
-        67.0
-      ],
-      "length_mm": 0.3,
       "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm"
     },
     {
@@ -2044,12 +1999,207 @@
       ],
       "length_mm": 1.2274,
       "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required"
+    },
+    {
+      "uuid": "d9554b1f-a95c-4783-82e9-99f94c6f28c7",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.25,
+        75.725
+      ],
+      "end_mm": [
+        77.25,
+        76.1
+      ],
+      "length_mm": 0.375,
+      "reason": "U1 pin 47 fine-pitch ground escape to nearby ground-plane via"
+    },
+    {
+      "uuid": "61f11a48-738e-40c5-9ff4-03f02e2aa2eb",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        76.75,
+        75.225
+      ],
+      "end_mm": [
+        77.25,
+        75.725
+      ],
+      "length_mm": 0.707107,
+      "reason": "U1 pin 47 fine-pitch ground escape to nearby ground-plane via"
+    },
+    {
+      "uuid": "57d28aa9-2406-4e83-a859-6116722de942",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        76.75,
+        74.325
+      ],
+      "end_mm": [
+        76.75,
+        75.225
+      ],
+      "length_mm": 0.9,
+      "reason": "U1 pin 47 fine-pitch ground escape to nearby ground-plane via"
+    },
+    {
+      "uuid": "de04f2aa-7466-4705-a3e9-aebff11b4574",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.65,
+        66.9
+      ],
+      "end_mm": [
+        75.75,
+        67.0
+      ],
+      "length_mm": 0.141421,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current"
+    },
+    {
+      "uuid": "b92767b0-04e0-49c2-8bae-f4adcd251617",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.65,
+        66.0
+      ],
+      "end_mm": [
+        75.65,
+        66.9
+      ],
+      "length_mm": 0.9,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current"
+    },
+    {
+      "uuid": "3954d38e-15d8-42bb-bcef-79d67b97a723",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.6,
+        67.0
+      ],
+      "end_mm": [
+        75.35,
+        67.25
+      ],
+      "length_mm": 0.353553,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current"
+    },
+    {
+      "uuid": "f102ffa7-6e48-4be5-a6d7-25e45be0c103",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.75,
+        67.0
+      ],
+      "end_mm": [
+        75.6,
+        67.0
+      ],
+      "length_mm": 0.15,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current"
+    },
+    {
+      "uuid": "0b67c35b-52fc-4c88-aca7-3e74947c6e7b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.65,
+        65.55
+      ],
+      "end_mm": [
+        75.65,
+        66.0
+      ],
+      "length_mm": 0.45,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current"
+    },
+    {
+      "uuid": "1e95c1f2-3301-4536-9626-9a69c01b61c1",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.0,
+        64.9
+      ],
+      "end_mm": [
+        75.65,
+        65.55
+      ],
+      "length_mm": 0.919239,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current"
+    },
+    {
+      "uuid": "bc6e59f3-ab94-4912-b4f7-30355ced835d",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.0,
+        62.05
+      ],
+      "end_mm": [
+        75.0,
+        64.9
+      ],
+      "length_mm": 2.85,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current"
+    },
+    {
+      "uuid": "d7f55752-e319-49eb-825c-e217b3e19c06",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.1375,
+        62.05
+      ],
+      "end_mm": [
+        75.0,
+        62.05
+      ],
+      "length_mm": 1.1375,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current"
+    },
+    {
+      "uuid": "9319f626-28e7-476a-9674-1ddc8aa053cb",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        79.35,
+        60.2
+      ],
+      "end_mm": [
+        79.0,
+        60.55
+      ],
+      "length_mm": 0.494975,
+      "reason": "U9 ESD ground lead to adjacent ground-plane via; keep short"
+    },
+    {
+      "uuid": "a0c9b2a6-43a0-4254-a45c-8850e13d7b35",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        79.6125,
+        60.2
+      ],
+      "end_mm": [
+        79.35,
+        60.2
+      ],
+      "length_mm": 0.2625,
+      "reason": "U9 ESD ground lead to adjacent ground-plane via; keep short"
     }
   ],
   "measured_segment_counts_by_width_mm": {
-    "0.25": 972,
+    "0.5": 133,
+    "0.25": 957,
     "1.0": 266,
-    "0.5": 127,
     "0.75": 3,
     "0.601": 2
   },

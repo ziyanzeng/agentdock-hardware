@@ -70,16 +70,7 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [
-        [
-          "silk_edge_clearance|70405000|50000000|9dd706d6-4688-4234-87b8-62f0567eff56|837c2a39-43c9-4b85-aae5-24c6e55d7a14",
-          "User-approved 2026-09-28: retain unmodified CAD-assignment USB4085 footprint; body-outline silk overhang only, no copper violation."
-        ],
-        [
-          "silk_edge_clearance|79595000|50000000|9dd706d6-4688-4234-87b8-62f0567eff56|21cbc962-ad31-4d90-a264-c2dfb4370628",
-          "User-approved 2026-09-28: retain unmodified CAD-assignment USB4085 footprint; body-outline silk overhang only, no copper violation."
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },

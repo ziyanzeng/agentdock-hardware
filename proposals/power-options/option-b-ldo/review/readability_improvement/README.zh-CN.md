@@ -1,5 +1,7 @@
 # LDO 原理图可读性改进
 
+> 历史报告／导出快照。2026-09-29 的 [USB 修正与原理图新注释](../usb-layout-improvement/README.zh-CN.md)更新了 USB 布线状态，并提供当前 ERC／DRC／哈希证据。[当前可读性 PDF](../usb-layout-improvement/agentslot_g431_readability_improvement.pdf)。该注释更新没有改变两份原理图的电气连接。
+
 [English](README.md) · [方案 B](../../README.zh-CN.md) · [可编辑原理图](../../pcb/agentslot_g431_readability_improvement.kicad_sch) · [审阅项目](../../pcb/agentslot_g431_readability_improvement.kicad_pro) · [PDF](agentslot_g431_readability_improvement.pdf) · [SVG](agentslot_g431_readability_improvement.svg) · [验证记录](verification.json)
 
 **仅用于审阅的排版副本，版本 B-view-2，2026-09-29。** 原始[原理图](../../pcb/agentslot_g431.kicad_sch)仍是现有 PCB 的设计源。本次调整绘图布局、标注位置及接地画法，没有修改 PCB、器件选型、引脚分配或装配／DNP 决定。标准接地符号使副本中的地网由原来的局部 `/GND` 命名为全局 `GND`，连接的器件引脚保持不变。

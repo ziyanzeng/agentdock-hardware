@@ -1,0 +1,1910 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-29",
+  "scope": "Option B LDO only; planar pad-center path lengths, not whole branched-net sums",
+  "before": {
+    "D+": {
+      "A_contact": {
+        "length_mm": 19.815804343581405,
+        "main_path_vias": 1,
+        "segments": [
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "Power_Signals",
+            "length_mm": 0,
+            "uuid": "pad:J2.A6"
+          },
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              63.332
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 7.231999999999999,
+            "uuid": "d347a510-b039-46c1-9cff-2743be70bf9b"
+          },
+          {
+            "start_mm": [
+              80.425,
+              63.332
+            ],
+            "end_mm": [
+              80.425,
+              64.432
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 1.1000000000000014,
+            "uuid": "57fc2181-2aed-4276-b462-4690cbe75cb1"
+          },
+          {
+            "start_mm": [
+              80.425,
+              64.432
+            ],
+            "end_mm": [
+              77.5678,
+              67.2892
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 4.040690990412395,
+            "uuid": "002e1088-8ddb-41a1-adb2-c8948ebe07d7"
+          },
+          {
+            "start_mm": [
+              77.5678,
+              67.2892
+            ],
+            "end_mm": [
+              77.5678,
+              67.2892
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "ca1cc1b9-7896-4606-a54b-b6d0d621f272"
+          },
+          {
+            "start_mm": [
+              77.5678,
+              67.2892
+            ],
+            "end_mm": [
+              77.1858,
+              67.6712
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.5402295808265294,
+            "uuid": "cba359d0-e6b5-4eb8-ada3-d36e1bdf26ef"
+          },
+          {
+            "start_mm": [
+              77.1858,
+              67.6712
+            ],
+            "end_mm": [
+              77.1858,
+              68.449
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.7777999999999992,
+            "uuid": "f2a95d90-97be-4579-a664-95834fb617db"
+          },
+          {
+            "start_mm": [
+              77.1858,
+              68.449
+            ],
+            "end_mm": [
+              77.5185,
+              68.7817
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.4705088522015325,
+            "uuid": "4d5d2795-4c15-4df6-a645-057792b5926f"
+          },
+          {
+            "start_mm": [
+              77.5185,
+              68.7817
+            ],
+            "end_mm": [
+              77.5185,
+              73.1862
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 4.404499999999999,
+            "uuid": "bdb76a6c-8ada-4493-a49a-fb4e11878b1c"
+          },
+          {
+            "start_mm": [
+              77.5185,
+              73.1862
+            ],
+            "end_mm": [
+              77.2501,
+              73.4546
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.37957492014093835,
+            "uuid": "901c79c7-457c-4efc-8fca-d8dae9dc602f"
+          },
+          {
+            "start_mm": [
+              77.2501,
+              73.4546
+            ],
+            "end_mm": [
+              77.2501,
+              74.325
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.8704000000000036,
+            "uuid": "8df2bcd3-5e69-419c-af57-6e4cf1fe01e8"
+          },
+          {
+            "start_mm": [
+              77.2501,
+              74.325
+            ],
+            "end_mm": [
+              77.25,
+              74.325
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.00010000000000331966,
+            "uuid": "d8e5db9b-035b-4d8e-b0ac-b25ce8cdd850"
+          }
+        ]
+      },
+      "B_contact": {
+        "length_mm": 21.517885871598533,
+        "main_path_vias": 1,
+        "segments": [
+          {
+            "start_mm": [
+              79.575,
+              54.75
+            ],
+            "end_mm": [
+              79.575,
+              54.75
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.B6"
+          },
+          {
+            "start_mm": [
+              79.575,
+              54.75
+            ],
+            "end_mm": [
+              79.575,
+              54.9273
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.17730000000000246,
+            "uuid": "78689168-c78b-4741-98f8-b428de2a2b5b"
+          },
+          {
+            "start_mm": [
+              79.575,
+              54.9273
+            ],
+            "end_mm": [
+              80.425,
+              55.7773
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 1.2020815280171226,
+            "uuid": "5e56d212-42aa-4f64-bc0c-8dcedeebfa33"
+          },
+          {
+            "start_mm": [
+              80.425,
+              55.7773
+            ],
+            "end_mm": [
+              80.425,
+              56.1
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.32270000000000465,
+            "uuid": "b26c6d3f-e08b-441b-9be6-f4836762f5da"
+          },
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              56.1
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.A6"
+          },
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "Power_Signals",
+            "length_mm": 0,
+            "uuid": "pad:J2.A6"
+          },
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              63.332
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 7.231999999999999,
+            "uuid": "d347a510-b039-46c1-9cff-2743be70bf9b"
+          },
+          {
+            "start_mm": [
+              80.425,
+              63.332
+            ],
+            "end_mm": [
+              80.425,
+              64.432
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 1.1000000000000014,
+            "uuid": "57fc2181-2aed-4276-b462-4690cbe75cb1"
+          },
+          {
+            "start_mm": [
+              80.425,
+              64.432
+            ],
+            "end_mm": [
+              77.5678,
+              67.2892
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 4.040690990412395,
+            "uuid": "002e1088-8ddb-41a1-adb2-c8948ebe07d7"
+          },
+          {
+            "start_mm": [
+              77.5678,
+              67.2892
+            ],
+            "end_mm": [
+              77.5678,
+              67.2892
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "ca1cc1b9-7896-4606-a54b-b6d0d621f272"
+          },
+          {
+            "start_mm": [
+              77.5678,
+              67.2892
+            ],
+            "end_mm": [
+              77.1858,
+              67.6712
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.5402295808265294,
+            "uuid": "cba359d0-e6b5-4eb8-ada3-d36e1bdf26ef"
+          },
+          {
+            "start_mm": [
+              77.1858,
+              67.6712
+            ],
+            "end_mm": [
+              77.1858,
+              68.449
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.7777999999999992,
+            "uuid": "f2a95d90-97be-4579-a664-95834fb617db"
+          },
+          {
+            "start_mm": [
+              77.1858,
+              68.449
+            ],
+            "end_mm": [
+              77.5185,
+              68.7817
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.4705088522015325,
+            "uuid": "4d5d2795-4c15-4df6-a645-057792b5926f"
+          },
+          {
+            "start_mm": [
+              77.5185,
+              68.7817
+            ],
+            "end_mm": [
+              77.5185,
+              73.1862
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 4.404499999999999,
+            "uuid": "bdb76a6c-8ada-4493-a49a-fb4e11878b1c"
+          },
+          {
+            "start_mm": [
+              77.5185,
+              73.1862
+            ],
+            "end_mm": [
+              77.2501,
+              73.4546
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.37957492014093835,
+            "uuid": "901c79c7-457c-4efc-8fca-d8dae9dc602f"
+          },
+          {
+            "start_mm": [
+              77.2501,
+              73.4546
+            ],
+            "end_mm": [
+              77.2501,
+              74.325
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.8704000000000036,
+            "uuid": "8df2bcd3-5e69-419c-af57-6e4cf1fe01e8"
+          },
+          {
+            "start_mm": [
+              77.2501,
+              74.325
+            ],
+            "end_mm": [
+              77.25,
+              74.325
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.00010000000000331966,
+            "uuid": "d8e5db9b-035b-4d8e-b0ac-b25ce8cdd850"
+          }
+        ]
+      },
+      "A_B_bridge": {
+        "length_mm": 1.7020815280171298,
+        "main_path_vias": 0,
+        "segments": [
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.A6"
+          },
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              55.7773
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.32270000000000465,
+            "uuid": "b26c6d3f-e08b-441b-9be6-f4836762f5da"
+          },
+          {
+            "start_mm": [
+              80.425,
+              55.7773
+            ],
+            "end_mm": [
+              79.575,
+              54.9273
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 1.2020815280171226,
+            "uuid": "5e56d212-42aa-4f64-bc0c-8dcedeebfa33"
+          },
+          {
+            "start_mm": [
+              79.575,
+              54.9273
+            ],
+            "end_mm": [
+              79.575,
+              54.75
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.17730000000000246,
+            "uuid": "78689168-c78b-4741-98f8-b428de2a2b5b"
+          },
+          {
+            "start_mm": [
+              79.575,
+              54.75
+            ],
+            "end_mm": [
+              79.575,
+              54.75
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.B6"
+          }
+        ]
+      }
+    },
+    "D-": {
+      "A_contact": {
+        "length_mm": 28.461059128929126,
+        "main_path_vias": 2,
+        "segments": [
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.A7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              56.6942
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.5942000000000007,
+            "uuid": "4ecaa489-8ba6-4542-a051-ad2dd7812bf7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.6942
+            ],
+            "end_mm": [
+              79.575,
+              59.9239
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 3.229700000000001,
+            "uuid": "4ecaa489-8ba6-4542-a051-ad2dd7812bf7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              59.9239
+            ],
+            "end_mm": [
+              73.5392,
+              65.9597
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 8.53591021977153,
+            "uuid": "c526fed8-4be3-4d6a-8e17-e024501ee8a8"
+          },
+          {
+            "start_mm": [
+              73.5392,
+              65.9597
+            ],
+            "end_mm": [
+              73.5392,
+              69.0483
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 3.0885999999999996,
+            "uuid": "627e677e-7b40-4f17-8900-2a89ad1e26a5"
+          },
+          {
+            "start_mm": [
+              73.5392,
+              69.0483
+            ],
+            "end_mm": [
+              72.1653,
+              70.4222
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 1.942988013344394,
+            "uuid": "21732efa-7a55-439a-8dfe-e54ea5748d01"
+          },
+          {
+            "start_mm": [
+              72.1653,
+              70.4222
+            ],
+            "end_mm": [
+              72.1653,
+              71.9736
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 1.551400000000001,
+            "uuid": "8f139ee6-bf8c-4a2b-88fc-6db583cfa26b"
+          },
+          {
+            "start_mm": [
+              72.1653,
+              71.9736
+            ],
+            "end_mm": [
+              72.6726,
+              72.4809
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.7174305401918721,
+            "uuid": "20619139-6d1a-40e2-a16d-42163dfe8f04"
+          },
+          {
+            "start_mm": [
+              72.6726,
+              72.4809
+            ],
+            "end_mm": [
+              74.6955,
+              72.4809
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 2.022899999999993,
+            "uuid": "e63f37f3-e999-43ac-ada5-52b5d820c2d7"
+          },
+          {
+            "start_mm": [
+              74.6955,
+              72.4809
+            ],
+            "end_mm": [
+              74.6955,
+              72.4809
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "4e4917e4-005f-4d02-a3fc-a55e8ff147c8"
+          },
+          {
+            "start_mm": [
+              74.6955,
+              72.4809
+            ],
+            "end_mm": [
+              74.6955,
+              72.4809
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "Power_Signals",
+            "length_mm": 0,
+            "uuid": "4e4917e4-005f-4d02-a3fc-a55e8ff147c8"
+          },
+          {
+            "start_mm": [
+              74.6955,
+              72.4809
+            ],
+            "end_mm": [
+              77.2955,
+              75.0809
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 3.676955262170049,
+            "uuid": "0cc8e121-75ec-4e0a-abbb-9d87543478b1"
+          },
+          {
+            "start_mm": [
+              77.2955,
+              75.0809
+            ],
+            "end_mm": [
+              77.2955,
+              76.0809
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 1.0,
+            "uuid": "bfd88f59-e83a-4287-ad49-ed9260f69a10"
+          },
+          {
+            "start_mm": [
+              77.2955,
+              76.0809
+            ],
+            "end_mm": [
+              77.2955,
+              76.0809
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "f4ef024a-e98f-4f0a-96e1-8c1d25e65a14"
+          },
+          {
+            "start_mm": [
+              77.2955,
+              76.0809
+            ],
+            "end_mm": [
+              77.4955,
+              76.0809
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.20000000000000284,
+            "uuid": "e4ebcf31-db11-4527-bf8a-d9f70f1ea63f"
+          },
+          {
+            "start_mm": [
+              77.4955,
+              76.0809
+            ],
+            "end_mm": [
+              77.5632,
+              76.0809
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.06769999999998788,
+            "uuid": "08c3796f-0b9c-4166-be77-5b5a7c4a987d"
+          },
+          {
+            "start_mm": [
+              77.5632,
+              76.0809
+            ],
+            "end_mm": [
+              77.75,
+              75.8941
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.26417509345130147,
+            "uuid": "ff5237e5-d315-4a56-9d50-3ef0cbcfd8d3"
+          },
+          {
+            "start_mm": [
+              77.75,
+              75.8941
+            ],
+            "end_mm": [
+              77.75,
+              74.325
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 1.5690999999999917,
+            "uuid": "1de39095-a248-4dc6-9bdc-98dab663c9d5"
+          }
+        ]
+      },
+      "B_contact": {
+        "length_mm": 30.163140656946258,
+        "main_path_vias": 2,
+        "segments": [
+          {
+            "start_mm": [
+              80.425,
+              54.75
+            ],
+            "end_mm": [
+              80.425,
+              54.75
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "Power_Signals",
+            "length_mm": 0,
+            "uuid": "pad:J2.B7"
+          },
+          {
+            "start_mm": [
+              80.425,
+              54.75
+            ],
+            "end_mm": [
+              80.425,
+              54.9273
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 0.17730000000000246,
+            "uuid": "b190c8c7-26ba-4598-8423-210586b0e092"
+          },
+          {
+            "start_mm": [
+              80.425,
+              54.9273
+            ],
+            "end_mm": [
+              79.575,
+              55.7773
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 1.2020815280171226,
+            "uuid": "0761bdd1-9f84-4e06-9b36-cb0817380a6b"
+          },
+          {
+            "start_mm": [
+              79.575,
+              55.7773
+            ],
+            "end_mm": [
+              79.575,
+              56.1
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 0.32270000000000465,
+            "uuid": "4ca67a8b-3084-43c5-b260-79139ea2c588"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              56.1
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.A7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.A7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              56.6942
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.5942000000000007,
+            "uuid": "4ecaa489-8ba6-4542-a051-ad2dd7812bf7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.6942
+            ],
+            "end_mm": [
+              79.575,
+              59.9239
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 3.229700000000001,
+            "uuid": "4ecaa489-8ba6-4542-a051-ad2dd7812bf7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              59.9239
+            ],
+            "end_mm": [
+              73.5392,
+              65.9597
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 8.53591021977153,
+            "uuid": "c526fed8-4be3-4d6a-8e17-e024501ee8a8"
+          },
+          {
+            "start_mm": [
+              73.5392,
+              65.9597
+            ],
+            "end_mm": [
+              73.5392,
+              69.0483
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 3.0885999999999996,
+            "uuid": "627e677e-7b40-4f17-8900-2a89ad1e26a5"
+          },
+          {
+            "start_mm": [
+              73.5392,
+              69.0483
+            ],
+            "end_mm": [
+              72.1653,
+              70.4222
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 1.942988013344394,
+            "uuid": "21732efa-7a55-439a-8dfe-e54ea5748d01"
+          },
+          {
+            "start_mm": [
+              72.1653,
+              70.4222
+            ],
+            "end_mm": [
+              72.1653,
+              71.9736
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 1.551400000000001,
+            "uuid": "8f139ee6-bf8c-4a2b-88fc-6db583cfa26b"
+          },
+          {
+            "start_mm": [
+              72.1653,
+              71.9736
+            ],
+            "end_mm": [
+              72.6726,
+              72.4809
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.7174305401918721,
+            "uuid": "20619139-6d1a-40e2-a16d-42163dfe8f04"
+          },
+          {
+            "start_mm": [
+              72.6726,
+              72.4809
+            ],
+            "end_mm": [
+              74.6955,
+              72.4809
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 2.022899999999993,
+            "uuid": "e63f37f3-e999-43ac-ada5-52b5d820c2d7"
+          },
+          {
+            "start_mm": [
+              74.6955,
+              72.4809
+            ],
+            "end_mm": [
+              74.6955,
+              72.4809
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "4e4917e4-005f-4d02-a3fc-a55e8ff147c8"
+          },
+          {
+            "start_mm": [
+              74.6955,
+              72.4809
+            ],
+            "end_mm": [
+              74.6955,
+              72.4809
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "Power_Signals",
+            "length_mm": 0,
+            "uuid": "4e4917e4-005f-4d02-a3fc-a55e8ff147c8"
+          },
+          {
+            "start_mm": [
+              74.6955,
+              72.4809
+            ],
+            "end_mm": [
+              77.2955,
+              75.0809
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 3.676955262170049,
+            "uuid": "0cc8e121-75ec-4e0a-abbb-9d87543478b1"
+          },
+          {
+            "start_mm": [
+              77.2955,
+              75.0809
+            ],
+            "end_mm": [
+              77.2955,
+              76.0809
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 1.0,
+            "uuid": "bfd88f59-e83a-4287-ad49-ed9260f69a10"
+          },
+          {
+            "start_mm": [
+              77.2955,
+              76.0809
+            ],
+            "end_mm": [
+              77.2955,
+              76.0809
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "f4ef024a-e98f-4f0a-96e1-8c1d25e65a14"
+          },
+          {
+            "start_mm": [
+              77.2955,
+              76.0809
+            ],
+            "end_mm": [
+              77.4955,
+              76.0809
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.20000000000000284,
+            "uuid": "e4ebcf31-db11-4527-bf8a-d9f70f1ea63f"
+          },
+          {
+            "start_mm": [
+              77.4955,
+              76.0809
+            ],
+            "end_mm": [
+              77.5632,
+              76.0809
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.06769999999998788,
+            "uuid": "08c3796f-0b9c-4166-be77-5b5a7c4a987d"
+          },
+          {
+            "start_mm": [
+              77.5632,
+              76.0809
+            ],
+            "end_mm": [
+              77.75,
+              75.8941
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0.26417509345130147,
+            "uuid": "ff5237e5-d315-4a56-9d50-3ef0cbcfd8d3"
+          },
+          {
+            "start_mm": [
+              77.75,
+              75.8941
+            ],
+            "end_mm": [
+              77.75,
+              74.325
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 1.5690999999999917,
+            "uuid": "1de39095-a248-4dc6-9bdc-98dab663c9d5"
+          }
+        ]
+      },
+      "A_B_bridge": {
+        "length_mm": 1.7020815280171298,
+        "main_path_vias": 0,
+        "segments": [
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "Power_Signals",
+            "length_mm": 0,
+            "uuid": "pad:J2.A7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              55.7773
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 0.32270000000000465,
+            "uuid": "4ca67a8b-3084-43c5-b260-79139ea2c588"
+          },
+          {
+            "start_mm": [
+              79.575,
+              55.7773
+            ],
+            "end_mm": [
+              80.425,
+              54.9273
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 1.2020815280171226,
+            "uuid": "0761bdd1-9f84-4e06-9b36-cb0817380a6b"
+          },
+          {
+            "start_mm": [
+              80.425,
+              54.9273
+            ],
+            "end_mm": [
+              80.425,
+              54.75
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 0.17730000000000246,
+            "uuid": "b190c8c7-26ba-4598-8423-210586b0e092"
+          },
+          {
+            "start_mm": [
+              80.425,
+              54.75
+            ],
+            "end_mm": [
+              80.425,
+              54.75
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.B7"
+          }
+        ]
+      }
+    },
+    "A_contact_skew_mm": 8.64525478534772
+  },
+  "after": {
+    "D+": {
+      "A_contact": {
+        "length_mm": 19.540128060534578,
+        "main_path_vias": 1,
+        "segments": [
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.A6"
+          },
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              57.1
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 1.0,
+            "uuid": "c7ff15af-cccb-4ad4-be47-0a9ffffa823e"
+          },
+          {
+            "start_mm": [
+              80.425,
+              57.1
+            ],
+            "end_mm": [
+              77.325,
+              60.2
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 4.384062043356591,
+            "uuid": "1f441da3-3c38-467b-8001-e660c5c1288e"
+          },
+          {
+            "start_mm": [
+              77.325,
+              60.2
+            ],
+            "end_mm": [
+              77.25,
+              60.275
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.10606601717798103,
+            "uuid": "1f441da3-3c38-467b-8001-e660c5c1288e"
+          },
+          {
+            "start_mm": [
+              77.25,
+              60.275
+            ],
+            "end_mm": [
+              77.25,
+              60.275
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "340ddf42-c75f-4463-9d32-354969f35af8"
+          },
+          {
+            "start_mm": [
+              77.25,
+              60.275
+            ],
+            "end_mm": [
+              77.25,
+              74.325
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 14.050000000000004,
+            "uuid": "7ad2acc4-05ad-412e-8eb1-2718783d0d0d"
+          }
+        ]
+      },
+      "B_contact": {
+        "length_mm": 21.242209588551706,
+        "main_path_vias": 1,
+        "segments": [
+          {
+            "start_mm": [
+              79.575,
+              54.75
+            ],
+            "end_mm": [
+              79.575,
+              54.75
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.B6"
+          },
+          {
+            "start_mm": [
+              79.575,
+              54.75
+            ],
+            "end_mm": [
+              79.575,
+              54.9273
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.17730000000000246,
+            "uuid": "8722b675-9772-4f93-b131-496d50ba1449"
+          },
+          {
+            "start_mm": [
+              79.575,
+              54.9273
+            ],
+            "end_mm": [
+              80.425,
+              55.7773
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 1.2020815280171226,
+            "uuid": "460c3065-0826-4815-ab6d-a583d56bb866"
+          },
+          {
+            "start_mm": [
+              80.425,
+              55.7773
+            ],
+            "end_mm": [
+              80.425,
+              56.1
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.32270000000000465,
+            "uuid": "a5de88ce-1a9d-4af5-b8f5-1e90657131ed"
+          },
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              57.1
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 1.0,
+            "uuid": "c7ff15af-cccb-4ad4-be47-0a9ffffa823e"
+          },
+          {
+            "start_mm": [
+              80.425,
+              57.1
+            ],
+            "end_mm": [
+              77.325,
+              60.2
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 4.384062043356591,
+            "uuid": "1f441da3-3c38-467b-8001-e660c5c1288e"
+          },
+          {
+            "start_mm": [
+              77.325,
+              60.2
+            ],
+            "end_mm": [
+              77.25,
+              60.275
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.10606601717798103,
+            "uuid": "1f441da3-3c38-467b-8001-e660c5c1288e"
+          },
+          {
+            "start_mm": [
+              77.25,
+              60.275
+            ],
+            "end_mm": [
+              77.25,
+              60.275
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "340ddf42-c75f-4463-9d32-354969f35af8"
+          },
+          {
+            "start_mm": [
+              77.25,
+              60.275
+            ],
+            "end_mm": [
+              77.25,
+              74.325
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 14.050000000000004,
+            "uuid": "7ad2acc4-05ad-412e-8eb1-2718783d0d0d"
+          }
+        ]
+      },
+      "A_B_bridge": {
+        "length_mm": 1.7020815280171298,
+        "main_path_vias": 0,
+        "segments": [
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.A6"
+          },
+          {
+            "start_mm": [
+              80.425,
+              56.1
+            ],
+            "end_mm": [
+              80.425,
+              55.7773
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.32270000000000465,
+            "uuid": "a5de88ce-1a9d-4af5-b8f5-1e90657131ed"
+          },
+          {
+            "start_mm": [
+              80.425,
+              55.7773
+            ],
+            "end_mm": [
+              79.575,
+              54.9273
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 1.2020815280171226,
+            "uuid": "460c3065-0826-4815-ab6d-a583d56bb866"
+          },
+          {
+            "start_mm": [
+              79.575,
+              54.9273
+            ],
+            "end_mm": [
+              79.575,
+              54.75
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.17730000000000246,
+            "uuid": "8722b675-9772-4f93-b131-496d50ba1449"
+          },
+          {
+            "start_mm": [
+              79.575,
+              54.75
+            ],
+            "end_mm": [
+              79.575,
+              54.75
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.B6"
+          }
+        ]
+      }
+    },
+    "D-": {
+      "A_contact": {
+        "length_mm": 19.581549416771878,
+        "main_path_vias": 1,
+        "segments": [
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.A7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              57.0
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.8999999999999986,
+            "uuid": "acd89f14-357e-42a4-a4cc-29f394456f12"
+          },
+          {
+            "start_mm": [
+              79.575,
+              57.0
+            ],
+            "end_mm": [
+              79.575,
+              57.0
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "03278fc2-7808-4692-bf9b-331cb812e734"
+          },
+          {
+            "start_mm": [
+              79.575,
+              57.0
+            ],
+            "end_mm": [
+              80.3,
+              57.725
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 1.025304832720491,
+            "uuid": "275c9ebc-93ca-42c1-9677-168147a3269c"
+          },
+          {
+            "start_mm": [
+              80.3,
+              57.725
+            ],
+            "end_mm": [
+              80.3,
+              59.2
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 1.4750000000000014,
+            "uuid": "1b972018-b854-4094-a890-6d3f5d627f65"
+          },
+          {
+            "start_mm": [
+              80.3,
+              59.2
+            ],
+            "end_mm": [
+              80.3,
+              60.8
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 1.5999999999999943,
+            "uuid": "1b972018-b854-4094-a890-6d3f5d627f65"
+          },
+          {
+            "start_mm": [
+              80.3,
+              60.8
+            ],
+            "end_mm": [
+              77.75,
+              63.35
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 3.6062445840513933,
+            "uuid": "ef12be84-bd98-4b80-ac99-8ed71dd6f5fe"
+          },
+          {
+            "start_mm": [
+              77.75,
+              63.35
+            ],
+            "end_mm": [
+              77.75,
+              74.325
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 10.975000000000001,
+            "uuid": "8619ae0c-617d-4dbf-91a6-1951c0294d90"
+          }
+        ]
+      },
+      "B_contact": {
+        "length_mm": 21.28363094478901,
+        "main_path_vias": 1,
+        "segments": [
+          {
+            "start_mm": [
+              80.425,
+              54.75
+            ],
+            "end_mm": [
+              80.425,
+              54.75
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "Power_Signals",
+            "length_mm": 0,
+            "uuid": "pad:J2.B7"
+          },
+          {
+            "start_mm": [
+              80.425,
+              54.75
+            ],
+            "end_mm": [
+              80.425,
+              54.9273
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 0.17730000000000246,
+            "uuid": "d0b51aa0-3779-4adb-b7f3-ae87840735bf"
+          },
+          {
+            "start_mm": [
+              80.425,
+              54.9273
+            ],
+            "end_mm": [
+              79.575,
+              55.7773
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 1.2020815280171226,
+            "uuid": "5729c822-be54-49e0-9bee-263f6c79690f"
+          },
+          {
+            "start_mm": [
+              79.575,
+              55.7773
+            ],
+            "end_mm": [
+              79.575,
+              56.1
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 0.32270000000000465,
+            "uuid": "aa3e205e-7c0b-406a-a670-595eedbee7b8"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              56.1
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.A7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.A7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              57.0
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "B.Cu",
+            "length_mm": 0.8999999999999986,
+            "uuid": "acd89f14-357e-42a4-a4cc-29f394456f12"
+          },
+          {
+            "start_mm": [
+              79.575,
+              57.0
+            ],
+            "end_mm": [
+              79.575,
+              57.0
+            ],
+            "start_layer": "B.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "03278fc2-7808-4692-bf9b-331cb812e734"
+          },
+          {
+            "start_mm": [
+              79.575,
+              57.0
+            ],
+            "end_mm": [
+              80.3,
+              57.725
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 1.025304832720491,
+            "uuid": "275c9ebc-93ca-42c1-9677-168147a3269c"
+          },
+          {
+            "start_mm": [
+              80.3,
+              57.725
+            ],
+            "end_mm": [
+              80.3,
+              59.2
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 1.4750000000000014,
+            "uuid": "1b972018-b854-4094-a890-6d3f5d627f65"
+          },
+          {
+            "start_mm": [
+              80.3,
+              59.2
+            ],
+            "end_mm": [
+              80.3,
+              60.8
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 1.5999999999999943,
+            "uuid": "1b972018-b854-4094-a890-6d3f5d627f65"
+          },
+          {
+            "start_mm": [
+              80.3,
+              60.8
+            ],
+            "end_mm": [
+              77.75,
+              63.35
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 3.6062445840513933,
+            "uuid": "ef12be84-bd98-4b80-ac99-8ed71dd6f5fe"
+          },
+          {
+            "start_mm": [
+              77.75,
+              63.35
+            ],
+            "end_mm": [
+              77.75,
+              74.325
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "F.Cu",
+            "length_mm": 10.975000000000001,
+            "uuid": "8619ae0c-617d-4dbf-91a6-1951c0294d90"
+          }
+        ]
+      },
+      "A_B_bridge": {
+        "length_mm": 1.7020815280171298,
+        "main_path_vias": 0,
+        "segments": [
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              56.1
+            ],
+            "start_layer": "F.Cu",
+            "end_layer": "Power_Signals",
+            "length_mm": 0,
+            "uuid": "pad:J2.A7"
+          },
+          {
+            "start_mm": [
+              79.575,
+              56.1
+            ],
+            "end_mm": [
+              79.575,
+              55.7773
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 0.32270000000000465,
+            "uuid": "aa3e205e-7c0b-406a-a670-595eedbee7b8"
+          },
+          {
+            "start_mm": [
+              79.575,
+              55.7773
+            ],
+            "end_mm": [
+              80.425,
+              54.9273
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 1.2020815280171226,
+            "uuid": "5729c822-be54-49e0-9bee-263f6c79690f"
+          },
+          {
+            "start_mm": [
+              80.425,
+              54.9273
+            ],
+            "end_mm": [
+              80.425,
+              54.75
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "Power_Signals",
+            "length_mm": 0.17730000000000246,
+            "uuid": "d0b51aa0-3779-4adb-b7f3-ae87840735bf"
+          },
+          {
+            "start_mm": [
+              80.425,
+              54.75
+            ],
+            "end_mm": [
+              80.425,
+              54.75
+            ],
+            "start_layer": "Power_Signals",
+            "end_layer": "F.Cu",
+            "length_mm": 0,
+            "uuid": "pad:J2.B7"
+          }
+        ]
+      }
+    },
+    "A_contact_skew_mm": 0.0414213562373007
+  },
+  "before_pcb_sha256": "5a9e8dadce6e562f357fe64ad5af34ae7bff2a4f0a42be61e708a8e471d5cbba",
+  "after_pcb_sha256": "fb9a50824896ca09debc51a4f9aab02be87acb033550e3b9239d39d14c24707b",
+  "checks": {
+    "pad_net_map_unchanged": true,
+    "all_other_footprints_unchanged": true,
+    "unlisted_tracks_unchanged": true,
+    "usb_width_mm": 0.25
+  },
+  "moved_footprints": {
+    "U9": {
+      "before": {
+        "ref": "U9",
+        "xy": [
+          82.25,
+          61.0
+        ],
+        "angle": 0.0,
+        "lib": "Package_TO_SOT_SMD:SOT-553"
+      },
+      "after": {
+        "ref": "U9",
+        "xy": [
+          78.9,
+          59.7
+        ],
+        "angle": 0.0,
+        "lib": "Package_TO_SOT_SMD:SOT-553"
+      }
+    },
+    "C29": {
+      "before": {
+        "ref": "C29",
+        "xy": [
+          79.0,
+          65.0
+        ],
+        "angle": 0.0,
+        "lib": "Capacitor_SMD:C_0805_2012Metric"
+      },
+      "after": {
+        "ref": "C29",
+        "xy": [
+          74.7,
+          66.0
+        ],
+        "angle": 180.0,
+        "lib": "Capacitor_SMD:C_0805_2012Metric"
+      }
+    }
+  },
+  "limits": [
+    "Via barrels, connector internals and IC package lengths excluded.",
+    "Equal planar lengths do not establish differential impedance or USB compliance.",
+    "The pair shares a straight F.Cu corridor for 10.975 mm; connector/ESD fanout is locally uncoupled."
+  ]
+}
