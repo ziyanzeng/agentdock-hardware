@@ -100,13 +100,13 @@ def status():
                 physical_validation_performed=p['physical_validation_performed'],modules=p['modules'],blockers=p['blockers'],paths=p['paths'],evidence=evidence_status())
 
 def summary_markdown(language, prefix=''):
-    e=evidence_status();c=e.get('counts',{})
+    e=evidence_status();c=e.get('counts',{});revision=read_json('project.json')['revision']
     if language=='zh':
-        return (f"**R1 审阅版 · 尚未达到制造条件 · 未进行实物验证。**\n\n证据状态：`{e['freshness']}`。"
+        return (f"**{revision} 设计基线 · 尚未达到制造条件 · 未进行实物验证。**\n\n证据状态：`{e['freshness']}`。"
                 f"ERC **{c.get('erc_errors','?')} 错误 / {c.get('erc_warnings','?')} 警告**；DRC 活动问题 **{c.get('drc_violations','?')}**（逐项忽略 **{c.get('drc_exclusions',0)}**），"
                 f"未连线 **{c.get('unconnected','?')}**，一致性问题 **{c.get('schematic_parity','?')}**。\n\n"
                 f"[检查记录]({prefix}validation/verification.json) · [当前状态]({prefix}STATUS.md)\n")
-    return (f"**R1 review · Not fabrication ready · Physical hardware validation not performed.**\n\nEvidence: `{e['freshness']}`. "
+    return (f"**{revision} design baseline · Not fabrication ready · Physical hardware validation not performed.**\n\nEvidence: `{e['freshness']}`. "
             f"ERC **{c.get('erc_errors','?')} errors / {c.get('erc_warnings','?')} warnings**; active DRC **{c.get('drc_violations','?')}** (individual exclusions **{c.get('drc_exclusions',0)}**), "
             f"unconnected **{c.get('unconnected','?')}**, schematic parity **{c.get('schematic_parity','?')}**.\n\n"
             f"[Verification record]({prefix}validation/verification.json) · [Current status]({prefix}STATUS.md)\n")
@@ -128,10 +128,10 @@ def generated_status(language):
         if b['issue_url']:title=f"[{title}]({b['issue_url']})"
         lines.append(f"- [ ] **{b['priority']} — {title}**: {b['description_zh' if zh else 'description']}")
     lines += ['','## 证据适用范围' if zh else '## Evidence scope','',
-              '布线检查覆盖当前已绘制电路。J3–J5 电机、J6–J8 NFC、J9–J11 Hall 候选排针及 MISO 缓冲器均已进板；另有独立 Hall 探头候选板。零未连接不能证明尚缺的电源、保护、VBUS 检测及最终线束已完成，也不代表实物验证通过。' if zh else
-              'Routing checks cover the circuits currently drawn. Candidate motor headers J3–J5, NFC headers J6–J8, Hall headers J9–J11 and the MISO buffer are present, with a separate Hall probe candidate. Zero unconnected items does not establish completion of the missing power, protection, VBUS sensing or final harnesses, or physical validation.','',
-              '`check` 验证仓库一致性；`verify` 执行硬件检查。当前 ERC 问题使 `verify` 返回 1。' if zh else
-              '`check` verifies repository integrity; `verify` runs hardware checks. Current ERC findings make `verify` return 1.','',
+              '已选 LDO 主板包含电源保护、VBUS 检测、电机/NFC/Hall 接口及独立 Hall 探头。零未连接不代表实测、最终线束或制造验收通过；两条可见 USB 丝印板边警告为本设计基线接受项。' if zh else
+              'The selected LDO mainboard includes power/protection, VBUS sensing, motor/NFC/Hall interfaces and the separate Hall probe. Zero unconnected items does not establish physical validation, final harness acceptance or fabrication readiness. The two visible USB silkscreen edge warnings are accepted for this design baseline.','',
+              '`check` 验证仓库一致性；`verify` 执行硬件检查。保留的两条丝印警告使严格的 `verify` 返回 1；需阅读报告，不能只看退出码。' if zh else
+              '`check` verifies repository integrity; `verify` runs hardware checks. The two retained silkscreen warnings make strict `verify` return 1; inspect the report, not just the exit code.','',
               '[装配验证](assembly-validation.md) · [验证范围和忽略项](validation.md)' if zh else
               '[Assembly and validation](docs/assembly-validation.md) · [Verification scope and ignored checks](validation/README.md)','']
     return '\n'.join(lines)
@@ -233,7 +233,7 @@ def check():
         if e['freshness']!='current':errors.append('Verification evidence is '+e['freshness'])
         p=read_json('project.json')
         if p['fabrication_ready'] or p['physical_validation_performed']:
-            errors.append('R1 requires a new reviewed acceptance record before fabrication or physical acceptance can be claimed')
+            errors.append('The design requires a new reviewed acceptance record before fabrication or physical acceptance can be claimed')
         errors+=check_links(repo_files())
     except (KeyError,ValueError,OSError,zipfile.BadZipFile) as exc:errors.append(str(exc))
     return dict(schema_version=1,repository_integrity_passed=not errors,errors=errors,hardware_readiness='review_only',fabrication_ready=False)

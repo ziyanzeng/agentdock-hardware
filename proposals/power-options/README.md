@@ -1,5 +1,7 @@
 # Two power options — leaded packages and 60 × 100 mm relayout
 
+> Option B LDO was selected for v0.1.0 and copied into canonical `pcb/`. This directory preserves the comparison/review history; future mainboard edits use the root project. See [selected release](../../releases/v0.1.0/README.md).
+
 [中文快速检查](README.zh-CN.md) · [Layout review](relayout.md) · [Calculations](engineering.md) · [DigiKey audit](procurement.md) · [Baseline omissions](../../TBD.md)
 
 **Option A is the preferred direction; Option B is a lower-load thermal comparison. Both are review models, not fabrication-approved boards.** Work is isolated on `modeling/two-power-options-leaded-protection-relayout`.

@@ -1,5 +1,7 @@
 # B 方案：LDL1117S33R 线性稳压
 
+> Option B LDO 已选为 v0.1.0，并复制到权威根目录 `pcb/`。这里保留比较/审阅历史，后续主板修改使用根工程。见[已选版本](../../../releases/v0.1.0/README.zh-CN.md)。
+
 [English](README.md) · [比较](../README.zh-CN.md) · [BOM](BOM.zh-CN.md) · [布局](../relayout.zh-CN.md) · [推算](../engineering.zh-CN.md) · [采购](../procurement.zh-CN.md)
 
 需要审阅 A2 紧凑分组、局部短线和 MCU 引脚标签时，请打开独立的[可读性改进副本](review/readability_improvement/README.zh-CN.md)或其 [PDF](review/usb-layout-improvement/agentslot_g431_readability_improvement.pdf)。原始原理图和 PCB 仍是设计源。

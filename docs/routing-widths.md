@@ -1,5 +1,7 @@
 # Routing widths and probe access
 
+> Historical R1/pre-power decision record. The selected current board is [v0.1.0 LDO](../releases/v0.1.0/README.md), 60 × 100 mm, with power/protection/VBUS circuitry included. Earlier missing-circuit lists, dimensions and exports below describe their dated stage; physical validation/procurement obligations still apply.
+
 [中文](zh/routing-widths.md) · [PCB sources](../pcb/README.md) · [Motor harness](motor-interface.md) · [Current checks](../validation/README.md)
 
 2026-09-28 · R1 review · No powered validation or current-capacity acceptance yet.

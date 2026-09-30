@@ -1,5 +1,7 @@
 # R1 to be decided — frozen pre-power baseline
 
+> Historical R1/pre-power decision record. The selected current board is [v0.1.0 LDO](releases/v0.1.0/README.md), 60 × 100 mm, with power/protection/VBUS circuitry included. Earlier missing-circuit lists, dimensions and exports below describe their dated stage; physical validation/procurement obligations still apply.
+
 [中文](TBD.zh-CN.md) · [Status](STATUS.md) · [Design review](docs/design-review.md)
 
 This checkpoint preserves the 2026-09-28 mainboard **without the seven power/protection functions below**. It is an editable discussion baseline, not an operating or fabrication-ready board. All later power proposals must start independently from this checkpoint rather than from another proposal.

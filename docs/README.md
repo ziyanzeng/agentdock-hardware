@@ -1,5 +1,7 @@
 # Documentation map
 
+> Current starting point: [v0.1.0 LDO release](../releases/v0.1.0/README.md), [assembly list](../bom/assembly-v0.1.0.md), [interfaces](interfaces.md). Design-review/decision pages marked historical preserve R1 work; STATUS and root PCB describe the current design.
+
 [中文](zh/index.md) · [Project home](../README.md)
 
 | Read in this order | What you learn |

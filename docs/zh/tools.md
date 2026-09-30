@@ -1,5 +1,7 @@
 # 硬件工具
 
+> v0.1.0 校正：ERC 已清零；`verify` 因两条保留的 USB 丝印边缘警告退出 1。根目录线宽策略包含 179 条按实际几何约束的局部分支/引出，其中 34 条既有接地短线在提升版本时补充审计；见 [审计](../../releases/v0.1.0/ground-escape-audit.json)。该记录补全提升时的检查元数据，PCB 铜层未变。
+
 [English](../../tools/README.md) · [安装](getting-started.md) · [Agent 入口](agents.md)
 
 工具按自身位置寻找仓库，可从任意目录调用 hw.py 的路径。公共运行环境为 Python 3.11+；标准库命令不依赖 KiCad 或表格生成包。
@@ -15,7 +17,7 @@
 | `python3 tools/hw.py verify --json` | 原生 ERC/DRC、尺寸与引脚检查，输出 JSON | 仅临时报告 |
 | `python3 tools/hw.py verify --record` | 同上，附绑定证据 | 当前验证 JSON |
 
-退出码：0 成功，1 有实际问题或漂移，2 命令/工具故障。status 是信息读取，即使硬件未完成也返回 0。当前 verify 因 ERC 返回 1；check 在如实记录这些问题时可以通过。
+退出码：0 成功，1 有实际问题或漂移，2 命令/工具故障。status 是信息读取，即使硬件未完成也返回 0。当前 verify 因两条已接受 USB 丝印警告返回 1；ERC 已清零。check 在如实记录这些问题时可以通过。
 
 ## 证据约定
 
@@ -31,7 +33,7 @@ verify 核对 KiCad 版本，执行 ERC、含原理图一致性的 DRC，再由�
 
 acquire_references.py 是显式下载工具，按现有清单重试并保留成功文件与来源。只有需要刷新资料时运行，普通检查不会下载。历史一次性脚本保存在本地忽略区域，不是团队受支持流程。
 
-原生几何验证还按 `pcb/routing-policy.json` 检查实际线宽，以及 17 段短焊盘引出的准确几何，避免间距 DRC 通过就误接收窄电源布线。
+原生几何验证还按 `pcb/routing-policy.json` 检查实际线宽，以及 179 段明确记录的局部分支/引出的准确几何，避免间距 DRC 通过就误接收窄电源布线。
 
 DRC 摘要区分活动问题和逐项忽略；完整原生报告保留被忽略的项目与注释。KiCad `--severity-all` 可能因已批准的忽略项仍返回 5，记录保留真实退出码，不伪报为 0。
 

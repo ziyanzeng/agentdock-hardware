@@ -1,5 +1,7 @@
 # Recorded design decisions
 
+> Historical R1/pre-power decision record. The selected current board is [v0.1.0 LDO](../releases/v0.1.0/README.md), 60 × 100 mm, with power/protection/VBUS circuitry included. Earlier missing-circuit lists, dimensions and exports below describe their dated stage; physical validation/procurement obligations still apply.
+
 [中文](zh/decisions.md) · [Interfaces](interfaces.md) · [Source specification](references/README.md)
 
 | Decision | Reason and scope | Current state |

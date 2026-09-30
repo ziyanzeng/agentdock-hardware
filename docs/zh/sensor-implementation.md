@@ -1,5 +1,7 @@
 # NFC、Hall 与简单外围实施记录
 
+> R1 / 补画电源前的历史记录。当前已选 [v0.1.0 LDO](../../releases/v0.1.0/README.zh-CN.md) 为 60×100 mm，已包含电源、保护和 VBUS 检测。下文旧缺失清单、尺寸及导出只描述当时阶段；实测与采购核对义务仍适用。
+
 [English](../sensor-implementation.md) · [引脚计划](interfaces.md) · [主板](../../pcb/agentslot_g431.kicad_pro) · [Hall 探头](../../pcb/hall_probe.kicad_pro) · [当前检查](STATUS.md)
 
 2026-09-28。用户限定本次先画 NFC、Hall 和简单外围，电源选型待团队讨论。计划使用锡膏装配，但这不代表所有通孔器件都已经确认可回流。

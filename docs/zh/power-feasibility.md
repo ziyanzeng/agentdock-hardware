@@ -1,5 +1,7 @@
 # USB 供电、电机断电保持与学校库存核查
 
+> R1 / 补画电源前的历史记录。当前已选 [v0.1.0 LDO](../../releases/v0.1.0/README.zh-CN.md) 为 60×100 mm，已包含电源、保护和 VBUS 检测。下文旧缺失清单、尺寸及导出只描述当时阶段；实测与采购核对义务仍适用。
+
 [English](../power-feasibility.md) · [接口](interfaces.md) · [BOM](bom.md) · [电源任务](https://github.com/ziyanzeng/agentdock-hardware/issues/2)
 
 核查日期：2026-09-28。**计算负载可以落在已取得取电许可的 5 V / 3 A 电源范围内；实际 Mac、线缆和电机机构尚未通过上电验证。** 本文是设计预算与选料核查，不能作为送板批准，R1 电源电路也仍未完成。

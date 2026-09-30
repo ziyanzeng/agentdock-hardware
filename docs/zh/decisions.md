@@ -1,5 +1,7 @@
 # 已记录的设计决定
 
+> R1 / 补画电源前的历史记录。当前已选 [v0.1.0 LDO](../../releases/v0.1.0/README.zh-CN.md) 为 60×100 mm，已包含电源、保护和 VBUS 检测。下文旧缺失清单、尺寸及导出只描述当时阶段；实测与采购核对义务仍适用。
+
 [English](../decisions.md) · [接口](interfaces.md) · [原规格](references.md)
 
 | 决定 | 原因与范围 | 状态 |

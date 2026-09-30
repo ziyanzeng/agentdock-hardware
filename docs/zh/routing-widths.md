@@ -1,5 +1,7 @@
 # 走线宽度与测试点
 
+> R1 / 补画电源前的历史记录。当前已选 [v0.1.0 LDO](../../releases/v0.1.0/README.zh-CN.md) 为 60×100 mm，已包含电源、保护和 VBUS 检测。下文旧缺失清单、尺寸及导出只描述当时阶段；实测与采购核对义务仍适用。
+
 [English](../routing-widths.md) · [PCB 源文件](pcb.md) · [电机线束](motor-interface.md) · [当前检查](validation.md)
 
 2026-09-28 · R1 审查版 · 尚未完成接电测试或载流能力验收。

@@ -1,0 +1,808 @@
+{
+  "purpose": "Metadata audit of existing local ground stubs; no copper edits, no physical current or ESD certification.",
+  "common_ground_plane_filled": true,
+  "segments": [
+    {
+      "uuid": "09bf34cc-9338-4a7d-98e1-2e31fbbcb8a9",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        83.25,
+        85.675
+      ],
+      "end_mm": [
+        83.25,
+        86.875
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U1.15"
+      ],
+      "nearest_via_mm": 1.3453617357428407
+    },
+    {
+      "uuid": "0ad7c9c4-37c4-4e32-b510-a29d08dff61e",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        75.925,
+        82.85
+      ],
+      "end_mm": [
+        76.625,
+        82.85
+      ],
+      "length_mm": 0.7,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        1.64924225024706,
+        "U1.63"
+      ],
+      "nearest_via_mm": 0.42426406871193456
+    },
+    {
+      "uuid": "0af77b1a-2477-404a-aa18-e1ffc3275394",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        86.7125,
+        59.5
+      ],
+      "end_mm": [
+        86.7125,
+        60.1
+      ],
+      "length_mm": 0.6,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U10.4"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "0ec43e59-14c3-435a-992b-7842e5da16ae",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.25,
+        86.875
+      ],
+      "end_mm": [
+        82.25,
+        87.774999
+      ],
+      "length_mm": 1.3453617357428447,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        1.2000000000000028,
+        "U1.15"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "11bca6fb-fbc6-483d-8f01-d705ee2708aa",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        76.625,
+        82.85
+      ],
+      "end_mm": [
+        76.925,
+        83.15
+      ],
+      "length_mm": 0.42426406871192857,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        2.3345235059857483,
+        "U1.63"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "1780e6c6-fa0f-4604-988f-8dbc78341941",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        89.95,
+        75.0
+      ],
+      "end_mm": [
+        91.15,
+        75.0
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "C2.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "190c6170-dde4-4d18-a4c5-4628770e6a39",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        69.05,
+        85.0
+      ],
+      "end_mm": [
+        67.849999,
+        85.0
+      ],
+      "length_mm": 1.200001,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "C4.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "1e86d29a-358d-41e9-94a2-703c6b89d5d7",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        76.85,
+        119.7
+      ],
+      "end_mm": [
+        76.85,
+        118.5
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U6.1"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "1ebf87a6-8281-4e86-926d-dd11cf576804",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        73.8625,
+        63.95
+      ],
+      "end_mm": [
+        73.8625,
+        64.75
+      ],
+      "length_mm": 0.8,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U13.3"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "2754ec18-1e6c-4323-9194-59aeedca9c25",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        70.95,
+        69.0
+      ],
+      "end_mm": [
+        72.15,
+        69.0
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "C8.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "2f13b12d-8640-4d9f-86d4-7c6cc519c412",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        75.525,
+        83.25
+      ],
+      "end_mm": [
+        75.925,
+        82.85
+      ],
+      "length_mm": 0.5656854249492381,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        1.2000000000000028,
+        "U1.63"
+      ],
+      "nearest_via_mm": 1.0440306508910582
+    },
+    {
+      "uuid": "31c0f607-b666-40d6-b8c9-aa7d75b43d70",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        85.675,
+        78.75
+      ],
+      "end_mm": [
+        84.475,
+        78.75
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U1.27"
+      ],
+      "nearest_via_mm": 0.8999999999999915
+    },
+    {
+      "uuid": "38632745-4a2b-471e-b075-20751f6a4f34",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        73.7125,
+        142.5
+      ],
+      "end_mm": [
+        73.7125,
+        143.1
+      ],
+      "length_mm": 0.6,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U11.4"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "3911b610-2240-4dca-bd53-c775cb777b01",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        70.912499,
+        81.0
+      ],
+      "end_mm": [
+        71.912499,
+        81.0
+      ],
+      "length_mm": 1.0,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        9.999999974752427e-07,
+        "R2.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "53def475-80ec-4405-be41-e17016cd5061",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.0,
+        89.95
+      ],
+      "end_mm": [
+        84.0,
+        91.15
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "C1.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "54ff4e28-51f8-4fad-9cde-639a0df4c79e",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        97.0,
+        65.0
+      ],
+      "end_mm": [
+        97.0,
+        62.0
+      ],
+      "length_mm": 3.0,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U5.9"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "58623e13-b474-470a-8158-2da7f335e56f",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        84.475,
+        76.75
+      ],
+      "end_mm": [
+        84.4,
+        76.3
+      ],
+      "length_mm": 0.45620718977236646,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        1.2000000000000028,
+        "U1.31"
+      ],
+      "nearest_via_mm": 0.15000000000000568
+    },
+    {
+      "uuid": "6015f80d-673e-431b-9a8e-632e7194c93f",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        97.0,
+        65.0
+      ],
+      "end_mm": [
+        97.0,
+        68.0
+      ],
+      "length_mm": 3.0,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U5.9"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "6179be6d-aae0-4935-8c32-b153e2167f17",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        86.8625,
+        62.0
+      ],
+      "end_mm": [
+        85.6625,
+        62.0
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U14.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "6e85cc7b-89fe-4738-b965-9befbb062009",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.0,
+        89.95
+      ],
+      "end_mm": [
+        76.0,
+        91.15
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "C5.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "74018dbc-539e-498f-9a79-1ed65f882f36",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        89.95,
+        82.0
+      ],
+      "end_mm": [
+        90.85,
+        83.0
+      ],
+      "length_mm": 1.3453624047073711,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "C7.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "8dc339da-7487-4cb3-91a8-83ea88108bc4",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        85.675,
+        76.75
+      ],
+      "end_mm": [
+        84.475,
+        76.75
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U1.31"
+      ],
+      "nearest_via_mm": 0.5031152949374527
+    },
+    {
+      "uuid": "8f2f608a-d74f-49fe-a3bd-dfbb541dcc92",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        96.8625,
+        116.0
+      ],
+      "end_mm": [
+        95.6625,
+        116.0
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U7.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "a569b838-bae0-4c69-8d2f-7e11f4df6ad5",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        94.3,
+        63.095
+      ],
+      "end_mm": [
+        94.3,
+        62.295
+      ],
+      "length_mm": 0.8,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U5.1"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "afdf6399-af97-4221-9260-4489ad95dc7b",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.4,
+        76.3
+      ],
+      "end_mm": [
+        84.25,
+        76.3
+      ],
+      "length_mm": 0.15,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        1.3520817282989888,
+        "U1.31"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "b96c7a6c-8e2d-414d-b736-be794bee40c7",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        89.95,
+        78.5
+      ],
+      "end_mm": [
+        90.85,
+        77.5
+      ],
+      "length_mm": 1.3453624047073711,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "C6.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "bd057282-5d83-4d60-99ab-1374c027efb6",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        62.8625,
+        127.0
+      ],
+      "end_mm": [
+        61.662499,
+        127.0
+      ],
+      "length_mm": 1.200001,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U8.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "c6a6da2c-7572-4384-be39-682ca8d9083e",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        63.525,
+        116.81
+      ],
+      "end_mm": [
+        63.525,
+        117.61
+      ],
+      "length_mm": 0.8,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U4.7"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "cbec3365-27d5-4562-a26c-f40dcc50f06e",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.475,
+        78.75
+      ],
+      "end_mm": [
+        83.575,
+        78.75
+      ],
+      "length_mm": 0.9,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        1.2000000000000028,
+        "U1.27"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "e0220608-16ea-4012-a325-c3a7958e7cc1",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        94.7125,
+        141.5
+      ],
+      "end_mm": [
+        94.7125,
+        142.1
+      ],
+      "length_mm": 0.6,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U12.4"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "e45a9d33-fd2e-4d68-89df-50dc314e8f9e",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.0,
+        69.05
+      ],
+      "end_mm": [
+        76.0,
+        67.85
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "C3.2"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "f1ffb825-aefb-4ba0-a76a-d609190863d2",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        68.475,
+        111.73
+      ],
+      "end_mm": [
+        69.975,
+        111.73
+      ],
+      "length_mm": 1.5,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U4.12"
+      ],
+      "nearest_via_mm": 0.0
+    },
+    {
+      "uuid": "f778d848-3e83-4f54-a099-90bf73d78f5c",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        74.325,
+        83.25
+      ],
+      "end_mm": [
+        75.525,
+        83.25
+      ],
+      "length_mm": 1.2,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U1.63"
+      ],
+      "nearest_via_mm": 1.4035668847618112
+    },
+    {
+      "uuid": "d5646165-6113-4f49-914b-4e7c4a6b8543",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        96.4,
+        64.4
+      ],
+      "end_mm": [
+        97.0,
+        65.0
+      ],
+      "length_mm": 0.8485281374238571,
+      "reason": "width outside routing policy",
+      "allowed_mm": [
+        1
+      ],
+      "nearest_pad": [
+        0.0,
+        "U5.9"
+      ],
+      "nearest_via_mm": 2.4738633753706005
+    }
+  ],
+  "nonphysical_power_flags_removed_from_pad_intent": [
+    {
+      "ref": "#FLG1",
+      "pin": "1",
+      "pin_name": "",
+      "net": "VBUS_RAW"
+    },
+    {
+      "ref": "#FLG2",
+      "pin": "1",
+      "pin_name": "",
+      "net": "GND"
+    },
+    {
+      "ref": "#FLG4",
+      "pin": "1",
+      "pin_name": "",
+      "net": "VBUS_IDEAL"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Option B — LDL1117S33R LDO
 
+> Option B LDO was selected for v0.1.0 and copied into canonical `pcb/`. This directory preserves the comparison/review history; future mainboard edits use the root project. See [selected release](../../../releases/v0.1.0/README.md).
+
 [Comparison](../README.md) · [中文](README.zh-CN.md) · [BOM](BOM.md) · [Relayout](../relayout.md) · [Calculations](../engineering.md) · [Procurement](../procurement.md)
 
 For an A2 schematic with compact local groups, short connections and MCU pin labels, open the independent [readability improvement view](review/readability_improvement/README.md) or its [PDF](review/usb-layout-improvement/agentslot_g431_readability_improvement.pdf). The original schematic and PCB remain the design authority.

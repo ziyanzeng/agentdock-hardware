@@ -1,8 +1,10 @@
 # Agent 接手指南
 
+> 当前权威版本为根目录 `pcb/` 的 v0.1.0、60×100 mm LDO 设计；`proposals/` 为历史方案。实物验证及制造批准仍待完成。见 [版本记录](../../releases/v0.1.0/README.zh-CN.md)。
+
 [English / active rules](../../AGENTS.md) · [首页](README.md)
 
-AgentDock Hardware 是 private 的 STM32G431RBT6 三槽外设设计。R1 为部分完成的审阅板，尚未达到制造条件。
+AgentDock Hardware 是 private 的 STM32G431RBT6 三槽外设设计。v0.1.0 采用已选 LDO 设计；制造与实物验收仍待完成。
 
 阅读顺序：README → `python3 tools/hw.py status --json` 和 STATUS → 引脚接口与对应 Issue → 协作指南及工具说明。实际 agent 指令入口为根目录 AGENTS.md；本页提供中文核对。
 

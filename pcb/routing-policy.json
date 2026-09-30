@@ -1,281 +1,3005 @@
 {
-  "schema_version": 1,
-  "source": "CAD-Assignment/stm32-cad-tutorial.pdf page 2, Drawing traces; user direction 2026-09-28",
+  "schema_version": 2,
+  "source": "User CAD-assignment widths; 60 mm relayout plus 2026-09-29 USB layout improvement",
   "signal_width_mm": 0.25,
-  "power_width_mm": 1.0,
+  "power_width_mm": 1,
   "mcu_supply_width_mm": 0.5,
+  "mcu_supply_region_mm": [
+    67,
+    67,
+    96,
+    95
+  ],
   "power_nets": [
     "/3V3_LOGIC",
-    "/GND",
-    "/VBUS_RAW",
+    "/3V3_NFC_RESERVED",
     "/5V_MOTOR",
-    "/3V3_NFC_RESERVED"
-  ],
-  "mcu_supply_nets": [
-    "/3V3_LOGIC",
-    "/GND"
-  ],
-  "mcu_supply_region_mm": [
-    61,
-    67,
-    90,
-    92
+    "/5V_PROTECTED",
+    "/GND",
+    "/VBUS_IDEAL",
+    "/VBUS_RAW"
   ],
   "exceptions": [
+    {
+      "uuid": "00f9e145-bfa3-4007-b0d1-ca23ffea7b3b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        74.85,
+        89.674998
+      ],
+      "end_mm": [
+        74.75,
+        89.774998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "015169c9-a927-4938-ad6b-2faced017d0e",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        91.95,
+        80.075
+      ],
+      "end_mm": [
+        91.25,
+        80.775
+      ],
+      "length_mm": 0.989949,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.9899509999999999
+    },
+    {
+      "uuid": "064a582a-3b97-41bc-af06-d9da61a79301",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.325,
+        84.649999
+      ],
+      "end_mm": [
+        72.225,
+        84.749999
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "09a83627-c042-4119-9ae4-1c19e9e64ef0",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.25,
+        87.774999
+      ],
+      "end_mm": [
+        76.85,
+        87.774998
+      ],
+      "length_mm": 0.4,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.400002
+    },
     {
       "uuid": "09bf34cc-9338-4a7d-98e1-2e31fbbcb8a9",
       "net": "/GND",
       "width_mm": 0.25,
       "start_mm": [
-        77.25,
+        83.25,
         85.675
       ],
       "end_mm": [
-        77.25,
+        83.25,
         86.875
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near U1.15 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
     },
     {
-      "uuid": "211e2997-ab00-4a25-8f86-ffe291fef8ac",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        68.325,
-        83.25
-      ],
-      "end_mm": [
-        67.125,
-        83.25
-      ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
-    },
-    {
-      "uuid": "31c0f607-b666-40d6-b8c9-aa7d75b43d70",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        79.675,
-        78.75
-      ],
-      "end_mm": [
-        78.475,
-        78.75
-      ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
-    },
-    {
-      "uuid": "8dc339da-7487-4cb3-91a8-83ea88108bc4",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        79.675,
-        76.75
-      ],
-      "end_mm": [
-        78.475,
-        76.75
-      ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
-    },
-    {
-      "uuid": "e5d9dcba-3803-40d8-a458-3d62fd22d314",
-      "net": "/GND",
-      "width_mm": 0.25,
-      "start_mm": [
-        70.75,
-        74.325
-      ],
-      "end_mm": [
-        70.75,
-        73.125
-      ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
-    },
-    {
-      "uuid": "59599249-4553-4ce0-8c0b-5a60b97f7252",
+      "uuid": "0a1ce1a9-0f2e-4162-9dd9-86bf198678c0",
       "net": "/VBUS_RAW",
       "width_mm": 0.5,
       "start_mm": [
-        72.875,
-        56.1
+        87.0625,
+        56.95
       ],
       "end_mm": [
-        72.875,
-        57.7
+        87.6625,
+        56.95
       ],
-      "max_length_mm": 1.601,
-      "reason": "USB4085 0.85 mm pitch through-hole escape"
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000019999999999
     },
     {
-      "uuid": "63671429-147c-4b36-bb44-f630ff77cc87",
-      "net": "/VBUS_RAW",
-      "width_mm": 0.5,
+      "uuid": "0ad7c9c4-37c4-4e32-b510-a29d08dff61e",
+      "net": "/GND",
+      "width_mm": 0.25,
       "start_mm": [
-        77.125,
-        54.75
+        75.925,
+        82.85
       ],
       "end_mm": [
-        77.125,
-        56.1
+        76.625,
+        82.85
       ],
-      "max_length_mm": 1.351,
-      "reason": "USB4085 0.85 mm pitch through-hole escape"
+      "length_mm": 0.7,
+      "max_length_mm": 0.7000019999999999,
+      "reason": "Existing local ground connection from/near U1.63 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
     },
     {
-      "uuid": "bf00f5f9-bd9c-4248-89fd-706a2e44e5ba",
-      "net": "/VBUS_RAW",
-      "width_mm": 0.5,
+      "uuid": "0af77b1a-2477-404a-aa18-e1ffc3275394",
+      "net": "/GND",
+      "width_mm": 0.25,
       "start_mm": [
-        77.125,
-        56.1
+        86.7125,
+        59.5
       ],
       "end_mm": [
-        77.125,
-        57.7
+        86.7125,
+        60.1
       ],
-      "max_length_mm": 1.601,
-      "reason": "USB4085 0.85 mm pitch through-hole escape"
+      "length_mm": 0.6,
+      "max_length_mm": 0.6000019999999999,
+      "reason": "Existing local ground connection from/near U10.4 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
     },
     {
-      "uuid": "c113a9de-ceb7-4f54-8fe2-8d50551a628f",
-      "net": "/VBUS_RAW",
+      "uuid": "0b1b2bb4-8d4e-4c76-a620-27e0ddb2c22b",
+      "net": "/3V3_LOGIC",
       "width_mm": 0.5,
       "start_mm": [
-        72.875,
-        54.75
+        75.5,
+        86.85
       ],
       "end_mm": [
-        72.875,
-        56.1
+        76.25,
+        86.875
       ],
-      "max_length_mm": 1.351,
-      "reason": "USB4085 0.85 mm pitch through-hole escape"
+      "length_mm": 0.750417,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.750419
+    },
+    {
+      "uuid": "0b67c35b-52fc-4c88-aca7-3e74947c6e7b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.65,
+        65.55
+      ],
+      "end_mm": [
+        75.65,
+        66.0
+      ],
+      "length_mm": 0.45,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current",
+      "max_length_mm": 0.450002
+    },
+    {
+      "uuid": "0c0dd0d3-eeb0-4581-a522-170f67fd5b59",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        92.05,
+        78.5
+      ],
+      "end_mm": [
+        91.149999,
+        79.5
+      ],
+      "length_mm": 1.345363,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.3453650000000001
+    },
+    {
+      "uuid": "0c26daa7-6ead-451a-b0a0-4ccbba09cb25",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.75,
+      "start_mm": [
+        64.6988,
+        103.7288
+      ],
+      "end_mm": [
+        64.6875,
+        103.7175
+      ],
+      "length_mm": 0.015981,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.015982999999999997
     },
     {
       "uuid": "0cdba04d-01a7-41a5-a538-b4c697e7155a",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        79.675,
+        85.675,
         76.25
       ],
       "end_mm": [
-        80.875,
+        86.875,
         76.25
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 1.200002
+    },
+    {
+      "uuid": "0ec43e59-14c3-435a-992b-7842e5da16ae",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.25,
+        86.875
+      ],
+      "end_mm": [
+        82.25,
+        87.774999
+      ],
+      "length_mm": 1.3453617357428447,
+      "max_length_mm": 1.3453637357428447,
+      "reason": "Existing local ground connection from/near U1.15 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "11bca6fb-fbc6-483d-8f01-d705ee2708aa",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        76.625,
+        82.85
+      ],
+      "end_mm": [
+        76.925,
+        83.15
+      ],
+      "length_mm": 0.42426406871192857,
+      "max_length_mm": 0.42426606871192857,
+      "reason": "Existing local ground connection from/near U1.63 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "13df58f5-b8cc-4a27-bc32-8332eff021f9",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.425,
+        83.75
+      ],
+      "end_mm": [
+        76.675,
+        84.0
+      ],
+      "length_mm": 0.353553,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.353555
+    },
+    {
+      "uuid": "164f6380-573e-4178-b756-7dc3833d36cc",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.3,
+        78.45
+      ],
+      "end_mm": [
+        75.3,
+        76.45
+      ],
+      "length_mm": 2.828427,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 2.828429
+    },
+    {
+      "uuid": "16902c79-2185-4254-a77a-55974220c14e",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.95,
+        69.675
+      ],
+      "end_mm": [
+        87.05,
+        69.675
+      ],
+      "length_mm": 2.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 2.100002
+    },
+    {
+      "uuid": "1780e6c6-fa0f-4604-988f-8dbc78341941",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        89.95,
+        75.0
+      ],
+      "end_mm": [
+        91.15,
+        75.0
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near C2.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "190c6170-dde4-4d18-a4c5-4628770e6a39",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        69.05,
+        85.0
+      ],
+      "end_mm": [
+        67.849999,
+        85.0
+      ],
+      "length_mm": 1.200001,
+      "max_length_mm": 1.2000030000000002,
+      "reason": "Existing local ground connection from/near C4.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "1cbf2484-2a7a-41f8-8371-71b235e00bd3",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        87.05,
+        69.675
+      ],
+      "end_mm": [
+        91.95,
+        74.575
+      ],
+      "length_mm": 6.929646,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 6.929648
+    },
+    {
+      "uuid": "1d3a1194-6f80-4922-9643-f7321864b561",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.35,
+        85.474998
+      ],
+      "end_mm": [
+        72.35,
+        85.374998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "1e86d29a-358d-41e9-94a2-703c6b89d5d7",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        76.85,
+        119.7
+      ],
+      "end_mm": [
+        76.85,
+        118.5
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near U6.1 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "1e95c1f2-3301-4536-9626-9a69c01b61c1",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.0,
+        64.9
+      ],
+      "end_mm": [
+        75.65,
+        65.55
+      ],
+      "length_mm": 0.919239,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current",
+      "max_length_mm": 0.919241
+    },
+    {
+      "uuid": "1ebf87a6-8281-4e86-926d-dd11cf576804",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        73.8625,
+        63.95
+      ],
+      "end_mm": [
+        73.8625,
+        64.75
+      ],
+      "length_mm": 0.8,
+      "max_length_mm": 0.800002,
+      "reason": "Existing local ground connection from/near U13.3 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "1ee85599-c419-4484-86f9-9d9394966744",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.75,
+        67.0
+      ],
+      "end_mm": [
+        74.05,
+        68.7
+      ],
+      "length_mm": 2.404163,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 2.404165
+    },
+    {
+      "uuid": "205724d3-2591-4cf2-8b08-8cc6528bd3ba",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.425,
+        84.349999
+      ],
+      "end_mm": [
+        72.425,
+        84.449999
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
     },
     {
       "uuid": "210ee068-e271-4751-a1f1-dafefa65e389",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        68.325,
+        74.325,
         83.75
       ],
       "end_mm": [
-        69.525,
+        75.525,
         83.75
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 1.200002
+    },
+    {
+      "uuid": "23d72064-9fcf-42fc-98bd-2a83825cde64",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.15,
+        85.074998
+      ],
+      "end_mm": [
+        72.15,
+        84.974998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "253fc0dc-2c3e-49e7-87eb-690b7df9e4e2",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.65,
+        86.174998
+      ],
+      "end_mm": [
+        72.65,
+        86.074998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "2754ec18-1e6c-4323-9194-59aeedca9c25",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        70.95,
+        69.0
+      ],
+      "end_mm": [
+        72.15,
+        69.0
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near C8.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "27ce9d2a-e827-4e55-bc01-54d74bcce5e0",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        71.7,
+        79.05
+      ],
+      "end_mm": [
+        71.8,
+        79.05
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "28a01a81-cd56-4613-9122-247ee8a8098e",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        69.65,
+        89.875
+      ],
+      "end_mm": [
+        67.05,
+        87.275
+      ],
+      "length_mm": 3.676955,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 3.676957
+    },
+    {
+      "uuid": "29179543-09fd-4c6a-8d76-f34c71546f3c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        88.05,
+        82.0
+      ],
+      "end_mm": [
+        87.149999,
+        81.0
+      ],
+      "length_mm": 1.345363,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.3453650000000001
+    },
+    {
+      "uuid": "2d0ef432-a957-416c-b6da-b081a7993e1a",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        92.05,
+        82.0
+      ],
+      "end_mm": [
+        91.149999,
+        81.0
+      ],
+      "length_mm": 1.345363,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.3453650000000001
+    },
+    {
+      "uuid": "2f13b12d-8640-4d9f-86d4-7c6cc519c412",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        75.525,
+        83.25
+      ],
+      "end_mm": [
+        75.925,
+        82.85
+      ],
+      "length_mm": 0.5656854249492381,
+      "max_length_mm": 0.5656874249492381,
+      "reason": "Existing local ground connection from/near U1.63 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "305c51eb-73f0-4847-90f7-1378f81b8ed0",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.05,
+        87.275
+      ],
+      "end_mm": [
+        67.05,
+        84.575
+      ],
+      "length_mm": 2.7,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 2.700002
+    },
+    {
+      "uuid": "31c0f607-b666-40d6-b8c9-aa7d75b43d70",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        85.675,
+        78.75
+      ],
+      "end_mm": [
+        84.475,
+        78.75
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near U1.27 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "33ed0e08-251d-4719-8194-49ed9bba2cdf",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        86.875,
+        77.75
+      ],
+      "end_mm": [
+        87.774999,
+        77.25
+      ],
+      "length_mm": 1.029562,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.0295640000000001
+    },
+    {
+      "uuid": "349a6576-3b89-4330-b879-d68c4e55f137",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.5,
+      "start_mm": [
+        82.125,
+        56.1
+      ],
+      "end_mm": [
+        82.125,
+        57.2
+      ],
+      "length_mm": 1.1,
+      "reason": "USB4085 fine-pitch power-pin neck; four VBUS pins join 1 mm distribution",
+      "max_length_mm": 1.1000020000000001
+    },
+    {
+      "uuid": "351f49c0-83af-4d11-b565-205116b7c17f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.35,
+        85.374998
+      ],
+      "end_mm": [
+        72.25,
+        85.274998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "38632745-4a2b-471e-b075-20751f6a4f34",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        73.7125,
+        142.5
+      ],
+      "end_mm": [
+        73.7125,
+        143.1
+      ],
+      "length_mm": 0.6,
+      "max_length_mm": 0.6000019999999999,
+      "reason": "Existing local ground connection from/near U11.4 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "38771dae-ee89-4221-bee4-8f778430b2e6",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.0,
+        71.65
+      ],
+      "end_mm": [
+        72.8,
+        71.65
+      ],
+      "length_mm": 2.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 2.200002
+    },
+    {
+      "uuid": "3911b610-2240-4dca-bd53-c775cb777b01",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        70.912499,
+        81.0
+      ],
+      "end_mm": [
+        71.912499,
+        81.0
+      ],
+      "length_mm": 1.0,
+      "max_length_mm": 1.000002,
+      "reason": "Existing local ground connection from/near R2.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "3954d38e-15d8-42bb-bcef-79d67b97a723",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.6,
+        67.0
+      ],
+      "end_mm": [
+        75.35,
+        67.25
+      ],
+      "length_mm": 0.353553,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current",
+      "max_length_mm": 0.353555
+    },
+    {
+      "uuid": "3e128156-8fe1-4070-8e11-da062b266d84",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.5,
+      "start_mm": [
+        82.125,
+        54.75
+      ],
+      "end_mm": [
+        82.125,
+        53.65
+      ],
+      "length_mm": 1.1,
+      "reason": "USB4085 fine-pitch power-pin neck; four VBUS pins join 1 mm distribution",
+      "max_length_mm": 1.1000020000000001
+    },
+    {
+      "uuid": "45487fca-7cdf-4599-b9d7-5600e33dd013",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.75,
+      "start_mm": [
+        95.0274,
+        56.5753
+      ],
+      "end_mm": [
+        95.1264,
+        56.4763
+      ],
+      "length_mm": 0.140007,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.140009
+    },
+    {
+      "uuid": "45b2ccb4-a83f-49d0-9656-f874c9315bfb",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.15,
+        89.875
+      ],
+      "end_mm": [
+        69.65,
+        89.875
+      ],
+      "length_mm": 5.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 5.500002
+    },
+    {
+      "uuid": "4681256f-e4b8-49cf-afa1-9dd87635e619",
+      "net": "/VBUS_IDEAL",
+      "width_mm": 0.601,
+      "start_mm": [
+        89.1883,
+        63.0008
+      ],
+      "end_mm": [
+        89.1375,
+        62.95
+      ],
+      "length_mm": 0.071842,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.071844
+    },
+    {
+      "uuid": "4772bc28-f600-43e9-a800-42d7757e9fa1",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.05,
+        86.974998
+      ],
+      "end_mm": [
+        72.95,
+        86.874998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "49a2b201-a2b7-4918-99ac-6ab91f279a2a",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        91.95,
+        75.875
+      ],
+      "end_mm": [
+        91.95,
+        80.075
+      ],
+      "length_mm": 4.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 4.2000020000000005
+    },
+    {
+      "uuid": "4a0f17c1-2d4d-40b8-9a43-6ac532b976f7",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.75,
+        84.475
+      ],
+      "end_mm": [
+        83.75,
+        83.575
+      ],
+      "length_mm": 0.9,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.900002
+    },
+    {
+      "uuid": "4ac0d9f5-9ea3-4748-bf04-e0133609d8d0",
+      "net": "/VBUS_IDEAL",
+      "width_mm": 0.5,
+      "start_mm": [
+        94.3,
+        66.905
+      ],
+      "end_mm": [
+        93.7,
+        66.905
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000019999999999
+    },
+    {
+      "uuid": "4e6db7b1-e71f-482f-b610-76a72f5581fc",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.45,
+        85.574998
+      ],
+      "end_mm": [
+        72.35,
+        85.474998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "50d8ec8e-7249-4ef4-96ce-8e7c09ab4a9d",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.15,
+        89.874998
+      ],
+      "end_mm": [
+        73.15,
+        87.174998
+      ],
+      "length_mm": 2.7,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 2.700002
+    },
+    {
+      "uuid": "53def475-80ec-4405-be41-e17016cd5061",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.0,
+        89.95
+      ],
+      "end_mm": [
+        84.0,
+        91.15
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near C1.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "54ff4e28-51f8-4fad-9cde-639a0df4c79e",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        97.0,
+        65.0
+      ],
+      "end_mm": [
+        97.0,
+        62.0
+      ],
+      "length_mm": 3.0,
+      "max_length_mm": 3.000002,
+      "reason": "Existing local ground connection from/near U5.9 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "56ecb62b-1ea3-40a9-82de-3c21d6c0a254",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.75,
+        86.274998
+      ],
+      "end_mm": [
+        72.65,
+        86.174998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "573d2b7b-da1b-4138-807e-e151d7d70048",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        79.05,
+        87.974999
+      ],
+      "end_mm": [
+        77.55,
+        87.974999
+      ],
+      "length_mm": 1.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.500002
+    },
+    {
+      "uuid": "574765c3-d77f-4b03-af34-cfd6538c8794",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.25,
+      "start_mm": [
+        96.8625,
+        115.05
+      ],
+      "end_mm": [
+        96.8625,
+        114.45
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000019999999999
+    },
+    {
+      "uuid": "57d28aa9-2406-4e83-a859-6116722de942",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        76.75,
+        74.325
+      ],
+      "end_mm": [
+        76.75,
+        75.225
+      ],
+      "length_mm": 0.9,
+      "reason": "U1 pin 47 fine-pitch ground escape to nearby ground-plane via",
+      "max_length_mm": 0.900002
     },
     {
       "uuid": "57ec502e-7dcf-4807-86da-25c8708917bd",
       "net": "/3V3_LOGIC",
       "width_mm": 0.25,
       "start_mm": [
-        79.675,
+        85.675,
         77.75
       ],
       "end_mm": [
-        80.875,
+        86.875,
         77.75
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 1.200002
     },
     {
-      "uuid": "5b424182-9882-49f4-9714-05c6807ef2e1",
+      "uuid": "5833af1d-c75c-4851-99fc-ada15af7af62",
       "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
+      "width_mm": 0.5,
       "start_mm": [
-        79.675,
-        78.25
+        73.25,
+        89.774998
       ],
       "end_mm": [
-        80.875,
-        78.25
+        73.15,
+        89.874998
       ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
-    },
-    {
-      "uuid": "696782a8-ffc3-424f-b09a-2928b111c8ab",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
-      "start_mm": [
-        77.75,
-        85.675
-      ],
-      "end_mm": [
-        77.75,
-        84.475
-      ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
-    },
-    {
-      "uuid": "69c241a5-a885-4aec-ae25-a713380fd4ee",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
-      "start_mm": [
-        70.25,
-        85.675
-      ],
-      "end_mm": [
-        70.25,
-        86.875
-      ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
-    },
-    {
-      "uuid": "b51a58a1-8b98-4db0-9de7-01ccea2aad71",
-      "net": "/3V3_LOGIC",
-      "width_mm": 0.25,
-      "start_mm": [
-        70.25,
-        74.325
-      ],
-      "end_mm": [
-        70.25,
-        75.525
-      ],
-      "max_length_mm": 1.2009999999999998,
-      "reason": "MCU 0.5 mm pitch pad escape"
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
     },
     {
       "uuid": "58623e13-b474-470a-8158-2da7f335e56f",
       "net": "/GND",
       "width_mm": 0.25,
       "start_mm": [
-        78.475,
+        84.475,
         76.75
       ],
       "end_mm": [
-        78.4,
+        84.4,
         76.3
       ],
-      "max_length_mm": 0.45720718977236646,
-      "reason": "Short MCU pin-31 ground escape extension to clear NFC1 reset fanout"
+      "length_mm": 0.45620718977236646,
+      "max_length_mm": 0.45620918977236646,
+      "reason": "Existing local ground connection from/near U1.31 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "5873305b-b606-4b41-8049-80be2262522f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.025,
+        83.649999
+      ],
+      "end_mm": [
+        72.925,
+        83.749999
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "58a7f7fc-fac0-4bb9-a192-9e4916f9bf7b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        69.05,
+        69.0
+      ],
+      "end_mm": [
+        67.849999,
+        68.5
+      ],
+      "length_mm": 1.300001,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.300003
+    },
+    {
+      "uuid": "5b424182-9882-49f4-9714-05c6807ef2e1",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        85.675,
+        78.25
+      ],
+      "end_mm": [
+        86.875,
+        78.25
+      ],
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 1.200002
+    },
+    {
+      "uuid": "5bcfa730-2e01-4eef-bfee-f4e9674f3a76",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.15,
+        88.875
+      ],
+      "end_mm": [
+        77.65,
+        88.375
+      ],
+      "length_mm": 0.707107,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.707109
+    },
+    {
+      "uuid": "5c2e3616-2ae0-4abe-a2a2-4bc4dcd81290",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.5,
+        72.15
+      ],
+      "end_mm": [
+        75.0,
+        71.65
+      ],
+      "length_mm": 0.707107,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.707109
+    },
+    {
+      "uuid": "5c2f02c7-294e-432f-bcc5-02e4a6e161e8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.225,
+        84.849999
+      ],
+      "end_mm": [
+        72.125,
+        84.949999
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "5e604a8c-b6ca-4de7-b2a4-c9b15be4f521",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.25,
+        86.875
+      ],
+      "end_mm": [
+        77.25,
+        87.774999
+      ],
+      "length_mm": 1.345362,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.345364
+    },
+    {
+      "uuid": "6015f80d-673e-431b-9a8e-632e7194c93f",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        97.0,
+        65.0
+      ],
+      "end_mm": [
+        97.0,
+        68.0
+      ],
+      "length_mm": 3.0,
+      "max_length_mm": 3.000002,
+      "reason": "Existing local ground connection from/near U5.9 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "6179be6d-aae0-4935-8c32-b153e2167f17",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        86.8625,
+        62.0
+      ],
+      "end_mm": [
+        85.6625,
+        62.0
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near U14.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "61f11a48-738e-40c5-9ff4-03f02e2aa2eb",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        76.75,
+        75.225
+      ],
+      "end_mm": [
+        77.25,
+        75.725
+      ],
+      "length_mm": 0.707107,
+      "reason": "U1 pin 47 fine-pitch ground escape to nearby ground-plane via",
+      "max_length_mm": 0.707109
+    },
+    {
+      "uuid": "66568737-5db6-4538-82a0-459ba6eabbb8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.8,
+        71.65
+      ],
+      "end_mm": [
+        67.6,
+        76.85
+      ],
+      "length_mm": 7.353911,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 7.353913
+    },
+    {
+      "uuid": "667e39fe-3fcf-463c-b854-15269d4adc18",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.95,
+        86.874998
+      ],
+      "end_mm": [
+        72.95,
+        86.674998
+      ],
+      "length_mm": 0.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.200002
+    },
+    {
+      "uuid": "684bf221-de92-4f12-a2cd-a194f19133ba",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.55,
+        85.874998
+      ],
+      "end_mm": [
+        72.45,
+        85.774998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "6888fb62-4b2c-4972-9912-d608c76c4de8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.25,
+        85.274998
+      ],
+      "end_mm": [
+        72.25,
+        85.174998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "696782a8-ffc3-424f-b09a-2928b111c8ab",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        83.75,
+        85.675
+      ],
+      "end_mm": [
+        83.75,
+        84.475
+      ],
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 1.200002
+    },
+    {
+      "uuid": "69c241a5-a885-4aec-ae25-a713380fd4ee",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        76.25,
+        85.675
+      ],
+      "end_mm": [
+        76.25,
+        86.875
+      ],
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 1.200002
+    },
+    {
+      "uuid": "69c748b5-39fa-4f98-8aaa-80e7f6bb380b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.7,
+        82.95
+      ],
+      "end_mm": [
+        67.7,
+        83.05
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "6c0dbed7-559d-4f09-b000-f758521db52c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.925,
+        83.749999
+      ],
+      "end_mm": [
+        72.925,
+        83.849999
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "6dc7771e-2f10-4bbc-9e52-c96fb1cb7d0d",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.75,
+      "start_mm": [
+        64.6988,
+        104.1819
+      ],
+      "end_mm": [
+        64.6988,
+        103.7288
+      ],
+      "length_mm": 0.4531,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.453102
+    },
+    {
+      "uuid": "6e85cc7b-89fe-4738-b965-9befbb062009",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.0,
+        89.95
+      ],
+      "end_mm": [
+        76.0,
+        91.15
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near C5.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "714e0c0f-9d27-4eee-ab5b-50a351720a60",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        80.5,
+        81.05
+      ],
+      "end_mm": [
+        79.125,
+        81.049999
+      ],
+      "length_mm": 1.375,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.375002
+    },
+    {
+      "uuid": "723a8f1e-504c-4af3-978d-d390a4961e41",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        62.8625,
+        126.05
+      ],
+      "end_mm": [
+        62.8625,
+        125.45
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000019999999999
+    },
+    {
+      "uuid": "74018dbc-539e-498f-9a79-1ed65f882f36",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        89.95,
+        82.0
+      ],
+      "end_mm": [
+        90.85,
+        83.0
+      ],
+      "length_mm": 1.3453624047073711,
+      "max_length_mm": 1.3453644047073712,
+      "reason": "Existing local ground connection from/near C7.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "74c261af-7709-4ec3-beb9-aee4675867dd",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        71.8,
+        79.05
+      ],
+      "end_mm": [
+        72.4,
+        78.45
+      ],
+      "length_mm": 0.848528,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.8485299999999999
+    },
+    {
+      "uuid": "7596c3e5-fa21-41bc-a3a1-322491ab22b3",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        74.95,
+        89.674998
+      ],
+      "end_mm": [
+        74.85,
+        89.674998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "78411c69-b8a6-463c-8b8a-fc684016347a",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.65,
+        86.074998
+      ],
+      "end_mm": [
+        72.55,
+        85.974998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "7907170f-84ae-4e4e-895f-58df783aef65",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.45,
+        83.574999
+      ],
+      "end_mm": [
+        79.05,
+        87.974999
+      ],
+      "length_mm": 6.22254,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 6.222542000000001
+    },
+    {
+      "uuid": "799fbe87-41f8-4ef8-b768-2e53e462da98",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.5,
+      "start_mm": [
+        82.125,
+        54.75
+      ],
+      "end_mm": [
+        82.125,
+        56.1
+      ],
+      "length_mm": 1.35,
+      "reason": "USB4085 fine-pitch power-pin neck; four VBUS pins join 1 mm distribution",
+      "max_length_mm": 1.3500020000000001
+    },
+    {
+      "uuid": "7af76a2a-7eeb-4d41-8f3c-565e505797ca",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        68.475,
+        109.19
+      ],
+      "end_mm": [
+        69.074999,
+        109.19
+      ],
+      "length_mm": 0.599999,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000009999999999
+    },
+    {
+      "uuid": "7bdd4d51-830f-4ffa-a5db-07ecaf6db9f1",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.05,
+        84.575
+      ],
+      "end_mm": [
+        67.05,
+        76.475
+      ],
+      "length_mm": 8.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 8.100002
+    },
+    {
+      "uuid": "7c51ef54-3766-43f6-ae88-c7f43ff927dc",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.875,
+        54.75
+      ],
+      "end_mm": [
+        77.875,
+        53.65
+      ],
+      "length_mm": 1.1,
+      "reason": "USB4085 fine-pitch power-pin neck; four VBUS pins join 1 mm distribution",
+      "max_length_mm": 1.1000020000000001
+    },
+    {
+      "uuid": "7f6c2d07-526b-46fc-b539-2ae7ac388ec9",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.7,
+        83.05
+      ],
+      "end_mm": [
+        71.7,
+        79.05
+      ],
+      "length_mm": 5.656854,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 5.656856
+    },
+    {
+      "uuid": "809e1891-2707-45c1-a0b2-441b65b93a07",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.65,
+        88.375
+      ],
+      "end_mm": [
+        77.65,
+        87.375
+      ],
+      "length_mm": 1.0,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.000002
+    },
+    {
+      "uuid": "819c148a-ffb8-4558-bed1-1df861516880",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        88.05,
+        75.0
+      ],
+      "end_mm": [
+        86.85,
+        75.0
+      ],
+      "length_mm": 1.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.200002
+    },
+    {
+      "uuid": "81b5b83d-545a-4831-b50a-9487c370bb2d",
+      "net": "/VBUS_IDEAL",
+      "width_mm": 0.5,
+      "start_mm": [
+        88.9375,
+        56.0
+      ],
+      "end_mm": [
+        89.5375,
+        56.0
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000019999999999
+    },
+    {
+      "uuid": "823c7a21-26cf-4ad0-92ae-a22e9705ba88",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        75.525,
+        83.75
+      ],
+      "end_mm": [
+        75.9,
+        83.75
+      ],
+      "length_mm": 0.375,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.375002
+    },
+    {
+      "uuid": "8374544e-eb35-4268-8de2-448f581cc383",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        74.325,
+        83.75
+      ],
+      "end_mm": [
+        72.9,
+        83.75
+      ],
+      "length_mm": 1.425,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 1.425002
+    },
+    {
+      "uuid": "83f40264-0f65-4f62-9063-492288e14d41",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.6,
+        76.85
+      ],
+      "end_mm": [
+        67.6,
+        82.85
+      ],
+      "length_mm": 6.0,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 6.000002
+    },
+    {
+      "uuid": "84c9c2fa-9181-4674-b60c-e347516c90ad",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.325,
+        84.549999
+      ],
+      "end_mm": [
+        72.325,
+        84.649999
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "84dab89b-658e-474f-a4dc-0c18a8ad2e83",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.75,
+        83.575
+      ],
+      "end_mm": [
+        78.45,
+        88.875
+      ],
+      "length_mm": 7.495332,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 7.495334000000001
+    },
+    {
+      "uuid": "86be577b-83fa-4f20-bacb-f6d3079e0c72",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.875,
+        54.75
+      ],
+      "end_mm": [
+        77.875,
+        56.1
+      ],
+      "length_mm": 1.35,
+      "reason": "USB4085 fine-pitch power-pin neck; four VBUS pins join 1 mm distribution",
+      "max_length_mm": 1.3500020000000001
+    },
+    {
+      "uuid": "87e44d84-9fad-42f0-aa82-f207d0a986ac",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.6,
+        82.85
+      ],
+      "end_mm": [
+        67.7,
+        82.95
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "89ca8b63-86c0-4b77-8ef9-83ab3bac8791",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.649999,
+        88.499999
+      ],
+      "end_mm": [
+        78.149999,
+        87.999999
+      ],
+      "length_mm": 0.707107,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.707109
+    },
+    {
+      "uuid": "8beca499-ac44-41de-820f-6be7ccddbcc1",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.925,
+        81.049999
+      ],
+      "end_mm": [
+        75.825,
+        80.949999
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "8d3848c7-b820-4c35-84cb-6a58c48d4e48",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        70.95,
+        85.0
+      ],
+      "end_mm": [
+        72.15,
+        85.0
+      ],
+      "length_mm": 1.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.200002
+    },
+    {
+      "uuid": "8dc339da-7487-4cb3-91a8-83ea88108bc4",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        85.675,
+        76.75
+      ],
+      "end_mm": [
+        84.475,
+        76.75
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near U1.31 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "8f2f608a-d74f-49fe-a3bd-dfbb541dcc92",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        96.8625,
+        116.0
+      ],
+      "end_mm": [
+        95.6625,
+        116.0
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near U7.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "8ff7ceb8-6d56-4570-b0fa-6832baf10d16",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        74.05,
+        68.7
+      ],
+      "end_mm": [
+        74.05,
+        69.5
+      ],
+      "length_mm": 0.8,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.800002
+    },
+    {
+      "uuid": "9039b002-8c54-490d-8896-e41c79034cd0",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        68.475,
+        110.46
+      ],
+      "end_mm": [
+        69.074999,
+        110.46
+      ],
+      "length_mm": 0.599999,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000009999999999
+    },
+    {
+      "uuid": "924f987b-f527-47e1-a9ca-42a8127e6c59",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.65,
+        87.375
+      ],
+      "end_mm": [
+        75.15,
+        89.875
+      ],
+      "length_mm": 3.535534,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 3.535536
+    },
+    {
+      "uuid": "92f5c902-d430-4ad0-b7e6-7cfb1e38f184",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.675,
+        84.0
+      ],
+      "end_mm": [
+        77.55,
+        84.0
+      ],
+      "length_mm": 0.875,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.875002
+    },
+    {
+      "uuid": "9319f626-28e7-476a-9674-1ddc8aa053cb",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        79.35,
+        60.2
+      ],
+      "end_mm": [
+        79.0,
+        60.55
+      ],
+      "length_mm": 0.494975,
+      "reason": "U9 ESD ground lead to adjacent ground-plane via; keep short",
+      "max_length_mm": 0.494977
+    },
+    {
+      "uuid": "94bd0d41-08dd-4666-8b51-7be8b74d33f5",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.25,
+      "start_mm": [
+        86.8625,
+        62.95
+      ],
+      "end_mm": [
+        86.8625,
+        63.55
+      ],
+      "length_mm": 0.6,
+      "reason": "U14 low-current Kelvin/enable lead escape; not the main load path",
+      "max_length_mm": 0.6000019999999999
+    },
+    {
+      "uuid": "9617bc40-a48e-4b97-af6f-6b4f01c2a894",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.0,
+        88.05
+      ],
+      "end_mm": [
+        75.5,
+        86.85
+      ],
+      "length_mm": 1.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.300002
+    },
+    {
+      "uuid": "970d0ca9-85bb-4e07-9905-8f46d7a31f44",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.85,
+        87.774998
+      ],
+      "end_mm": [
+        74.95,
+        89.674998
+      ],
+      "length_mm": 2.687006,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 2.6870079999999996
+    },
+    {
+      "uuid": "9927578a-070e-4cd6-9ef0-553b6e0eb7b9",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.925,
+        83.849999
+      ],
+      "end_mm": [
+        72.425,
+        84.349999
+      ],
+      "length_mm": 0.707107,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.707109
+    },
+    {
+      "uuid": "9bae2034-5af9-4b48-a249-e0eed4de4dd7",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.9,
+        83.75
+      ],
+      "end_mm": [
+        76.425,
+        83.75
+      ],
+      "length_mm": 0.525,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.525002
+    },
+    {
+      "uuid": "9dd02f01-a262-407d-b532-bc91a26a2e7c",
+      "net": "/VBUS_IDEAL",
+      "width_mm": 0.25,
+      "start_mm": [
+        89.1375,
+        62.95
+      ],
+      "end_mm": [
+        89.1375,
+        63.55
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000019999999999
+    },
+    {
+      "uuid": "a0c9b2a6-43a0-4254-a45c-8850e13d7b35",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        79.6125,
+        60.2
+      ],
+      "end_mm": [
+        79.35,
+        60.2
+      ],
+      "length_mm": 0.2625,
+      "reason": "U9 ESD ground lead to adjacent ground-plane via; keep short",
+      "max_length_mm": 0.262502
+    },
+    {
+      "uuid": "a13d2232-cf3e-4ff1-94e8-4bc9c0c3a547",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        79.125,
+        81.049999
+      ],
+      "end_mm": [
+        76.425,
+        81.049999
+      ],
+      "length_mm": 2.7,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 2.700002
+    },
+    {
+      "uuid": "a3de8dfc-ddb0-4b34-9268-fb5a65013cb7",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.55,
+        85.974998
+      ],
+      "end_mm": [
+        72.55,
+        85.874998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "a569b838-bae0-4c69-8d2f-7e11f4df6ad5",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        94.3,
+        63.095
+      ],
+      "end_mm": [
+        94.3,
+        62.295
+      ],
+      "length_mm": 0.8,
+      "max_length_mm": 0.800002,
+      "reason": "Existing local ground connection from/near U5.1 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "a687452d-f07e-4d01-804d-6620a26bba32",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.95,
+        86.674998
+      ],
+      "end_mm": [
+        72.85,
+        86.574998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "acf58c88-2049-47f0-9c76-584309ad8eda",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        86.875,
+        76.25
+      ],
+      "end_mm": [
+        87.774999,
+        76.25
+      ],
+      "length_mm": 0.899999,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.9000009999999999
+    },
+    {
+      "uuid": "ad5ba7a5-85e0-49a4-a2df-638b13e69d8f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.149999,
+        87.999999
+      ],
+      "end_mm": [
+        77.549999,
+        87.999999
+      ],
+      "length_mm": 0.6,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.6000019999999999
+    },
+    {
+      "uuid": "ae8d35a4-0b39-4217-82cc-e658483d28de",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.225,
+        84.749999
+      ],
+      "end_mm": [
+        72.225,
+        84.849999
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "afdf6399-af97-4221-9260-4489ad95dc7b",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.4,
+        76.3
+      ],
+      "end_mm": [
+        84.25,
+        76.3
+      ],
+      "length_mm": 0.15,
+      "max_length_mm": 0.150002,
+      "reason": "Existing local ground connection from/near U1.31 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "b2760dc5-7f4c-49c5-91bb-3f425c8c7b59",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        88.05,
+        78.5
+      ],
+      "end_mm": [
+        87.149999,
+        77.5
+      ],
+      "length_mm": 1.345363,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.3453650000000001
+    },
+    {
+      "uuid": "b51a58a1-8b98-4db0-9de7-01ccea2aad71",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.25,
+      "start_mm": [
+        76.25,
+        74.325
+      ],
+      "end_mm": [
+        76.25,
+        75.525
+      ],
+      "length_mm": 1.2,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 1.200002
+    },
+    {
+      "uuid": "b5793a97-dfac-4e7e-a50e-802b2394fd1e",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        83.75,
+        83.575
+      ],
+      "end_mm": [
+        83.45,
+        83.574999
+      ],
+      "length_mm": 0.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.300002
+    },
+    {
+      "uuid": "b92767b0-04e0-49c2-8bae-f4adcd251617",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.65,
+        66.0
+      ],
+      "end_mm": [
+        75.65,
+        66.9
+      ],
+      "length_mm": 0.9,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current",
+      "max_length_mm": 0.900002
+    },
+    {
+      "uuid": "b96c7a6c-8e2d-414d-b736-be794bee40c7",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        89.95,
+        78.5
+      ],
+      "end_mm": [
+        90.85,
+        77.5
+      ],
+      "length_mm": 1.3453624047073711,
+      "max_length_mm": 1.3453644047073712,
+      "reason": "Existing local ground connection from/near C6.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "bc6e59f3-ab94-4912-b4f7-30355ced835d",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.0,
+        62.05
+      ],
+      "end_mm": [
+        75.0,
+        64.9
+      ],
+      "length_mm": 2.85,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current",
+      "max_length_mm": 2.850002
+    },
+    {
+      "uuid": "bd057282-5d83-4d60-99ab-1374c027efb6",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        62.8625,
+        127.0
+      ],
+      "end_mm": [
+        61.662499,
+        127.0
+      ],
+      "length_mm": 1.200001,
+      "max_length_mm": 1.2000030000000002,
+      "reason": "Existing local ground connection from/near U8.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "bd6df674-ebe8-4bac-9148-7eda6e2804d9",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        91.95,
+        74.575
+      ],
+      "end_mm": [
+        91.95,
+        75.875
+      ],
+      "length_mm": 1.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.300002
+    },
+    {
+      "uuid": "c3ef0637-3d04-4ba8-9e9f-87988b10d910",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.4,
+        78.45
+      ],
+      "end_mm": [
+        73.3,
+        78.45
+      ],
+      "length_mm": 0.9,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.900002
+    },
+    {
+      "uuid": "c5f4659c-8fb0-4422-82b2-05a2b0f26b08",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.25,
+        75.525
+      ],
+      "end_mm": [
+        76.25,
+        76.425
+      ],
+      "length_mm": 0.9,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.900002
+    },
+    {
+      "uuid": "c6a6da2c-7572-4384-be39-682ca8d9083e",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        63.525,
+        116.81
+      ],
+      "end_mm": [
+        63.525,
+        117.61
+      ],
+      "length_mm": 0.8,
+      "max_length_mm": 0.800002,
+      "reason": "Existing local ground connection from/near U4.7 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "c81fa1f5-55d4-4441-adca-38153487c01f",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.25,
+        85.174998
+      ],
+      "end_mm": [
+        72.15,
+        85.074998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "caf38435-633e-4dc3-acf6-6cc0a5acdfb8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.05,
+        87.074998
+      ],
+      "end_mm": [
+        73.05,
+        86.974998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "cbec3365-27d5-4562-a26c-f40dcc50f06e",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.475,
+        78.75
+      ],
+      "end_mm": [
+        83.575,
+        78.75
+      ],
+      "length_mm": 0.9,
+      "max_length_mm": 0.900002,
+      "reason": "Existing local ground connection from/near U1.27 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "cead3159-1722-4121-9ce7-a79ac363ba83",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        86.149999,
+        80.999999
+      ],
+      "end_mm": [
+        78.649999,
+        88.499999
+      ],
+      "length_mm": 10.606602,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 10.606604
+    },
+    {
+      "uuid": "cf67410b-5690-4ad9-b771-a3969410bbce",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        87.149999,
+        81.0
+      ],
+      "end_mm": [
+        86.149999,
+        80.999999
+      ],
+      "length_mm": 1.0,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.000002
+    },
+    {
+      "uuid": "cf79cc10-f3e3-46db-9e46-e2ce0903dbde",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.3,
+        76.45
+      ],
+      "end_mm": [
+        76.1,
+        76.45
+      ],
+      "length_mm": 0.8,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.800002
+    },
+    {
+      "uuid": "d2196193-208f-4b70-b923-910487985d08",
+      "net": "/VBUS_IDEAL",
+      "width_mm": 0.601,
+      "start_mm": [
+        90.4157,
+        63.0008
+      ],
+      "end_mm": [
+        89.1883,
+        63.0008
+      ],
+      "length_mm": 1.2274,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 1.227402
+    },
+    {
+      "uuid": "d3497ebc-541f-4db8-9aab-fd28eef82b03",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.55,
+        84.0
+      ],
+      "end_mm": [
+        80.5,
+        81.05
+      ],
+      "length_mm": 4.17193,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 4.171932
+    },
+    {
+      "uuid": "d5646165-6113-4f49-914b-4e7c4a6b8543",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        96.4,
+        64.4
+      ],
+      "end_mm": [
+        97.0,
+        65.0
+      ],
+      "length_mm": 0.8485281374238571,
+      "max_length_mm": 0.8485301374238571,
+      "reason": "Existing local ground connection from/near U5.9 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "d56c609c-f18f-41b2-aa0c-e25ef1c3e4a8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.15,
+        87.174998
+      ],
+      "end_mm": [
+        73.05,
+        87.074998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "d7f55752-e319-49eb-825c-e217b3e19c06",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.1375,
+        62.05
+      ],
+      "end_mm": [
+        75.0,
+        62.05
+      ],
+      "length_mm": 1.1375,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current",
+      "max_length_mm": 1.137502
+    },
+    {
+      "uuid": "d9554b1f-a95c-4783-82e9-99f94c6f28c7",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.25,
+        75.725
+      ],
+      "end_mm": [
+        77.25,
+        76.1
+      ],
+      "length_mm": 0.375,
+      "reason": "U1 pin 47 fine-pitch ground escape to nearby ground-plane via",
+      "max_length_mm": 0.375002
+    },
+    {
+      "uuid": "d9fc5fe8-c33b-44f0-aecf-247477e04826",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        78.45,
+        88.875
+      ],
+      "end_mm": [
+        78.15,
+        88.875
+      ],
+      "length_mm": 0.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.300002
+    },
+    {
+      "uuid": "dab400c5-4c9b-47ba-a6e2-cc946e037b05",
+      "net": "/3V3_NFC_RESERVED",
+      "width_mm": 0.25,
+      "start_mm": [
+        65.1375,
+        126.05
+      ],
+      "end_mm": [
+        65.1375,
+        125.45
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000019999999999
+    },
+    {
+      "uuid": "db5d8387-fbbd-4511-ad58-090d4c62d200",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        86.875,
+        78.25
+      ],
+      "end_mm": [
+        87.774999,
+        77.25
+      ],
+      "length_mm": 1.345362,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.345364
+    },
+    {
+      "uuid": "dd1e2ef4-6df4-4a4f-bf6e-892365a7ff98",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.425,
+        81.049999
+      ],
+      "end_mm": [
+        75.925,
+        81.049999
+      ],
+      "length_mm": 0.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.500002
+    },
+    {
+      "uuid": "de04f2aa-7466-4705-a3e9-aebff11b4574",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.65,
+        66.9
+      ],
+      "end_mm": [
+        75.75,
+        67.0
+      ],
+      "length_mm": 0.141421,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "ded4fe9b-03a5-4390-8e58-bba04e479842",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.0,
+        70.95
+      ],
+      "end_mm": [
+        75.5,
+        72.15
+      ],
+      "length_mm": 1.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.300002
+    },
+    {
+      "uuid": "e0220608-16ea-4012-a325-c3a7958e7cc1",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        94.7125,
+        141.5
+      ],
+      "end_mm": [
+        94.7125,
+        142.1
+      ],
+      "length_mm": 0.6,
+      "max_length_mm": 0.6000019999999999,
+      "reason": "Existing local ground connection from/near U12.4 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "e45a9d33-fd2e-4d68-89df-50dc314e8f9e",
+      "net": "/GND",
+      "width_mm": 0.5,
+      "start_mm": [
+        76.0,
+        69.05
+      ],
+      "end_mm": [
+        76.0,
+        67.85
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near C3.2 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "e65f1e7f-db00-4ab8-a903-f50cf8755b9b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        74.75,
+        89.774998
+      ],
+      "end_mm": [
+        73.25,
+        89.774998
+      ],
+      "length_mm": 1.5,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.500002
+    },
+    {
+      "uuid": "e91565c4-de3f-446d-9bb6-4bba3b80a3c1",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.5,
+      "start_mm": [
+        77.875,
+        56.1
+      ],
+      "end_mm": [
+        77.875,
+        57.2
+      ],
+      "length_mm": 1.1,
+      "reason": "USB4085 fine-pitch power-pin neck; four VBUS pins join 1 mm distribution",
+      "max_length_mm": 1.1000020000000001
+    },
+    {
+      "uuid": "e9ba3031-2b31-408c-8204-a35516f19c16",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.85,
+        69.675
+      ],
+      "end_mm": [
+        73.95,
+        69.675
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "eb830ed3-e1aa-471f-8950-cac0c819215d",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        67.05,
+        76.475
+      ],
+      "end_mm": [
+        73.85,
+        69.675
+      ],
+      "length_mm": 9.616652,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 9.616654
+    },
+    {
+      "uuid": "eff7a4fe-afdc-40db-932b-92ac31f9cee8",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.45,
+        85.774998
+      ],
+      "end_mm": [
+        72.45,
+        85.574998
+      ],
+      "length_mm": 0.2,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.200002
+    },
+    {
+      "uuid": "f0b56401-e137-48ce-8ed2-73896fba6b59",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.85,
+        86.474998
+      ],
+      "end_mm": [
+        72.75,
+        86.374998
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "f102ffa7-6e48-4be5-a6d7-25e45be0c103",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        75.75,
+        67.0
+      ],
+      "end_mm": [
+        75.6,
+        67.0
+      ],
+      "length_mm": 0.15,
+      "reason": "Local U13/C29/C3 logic supply branch; 0.5 mm, no general 5 V load current",
+      "max_length_mm": 0.150002
+    },
+    {
+      "uuid": "f119eb7f-7020-4c72-bc0b-f723cd0b4b7c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.75,
+        86.374998
+      ],
+      "end_mm": [
+        72.75,
+        86.274998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "f1ffb825-aefb-4ba0-a76a-d609190863d2",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        68.475,
+        111.73
+      ],
+      "end_mm": [
+        69.975,
+        111.73
+      ],
+      "length_mm": 1.5,
+      "max_length_mm": 1.500002,
+      "reason": "Existing local ground connection from/near U4.12 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "f2046b25-b2ac-4256-b06c-8f2e6d24a75b",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        73.95,
+        69.675
+      ],
+      "end_mm": [
+        84.95,
+        69.675
+      ],
+      "length_mm": 11.0,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 11.000002
+    },
+    {
+      "uuid": "f2a09fd3-27a7-4950-841f-5dacd5728acc",
+      "net": "/5V_MOTOR",
+      "width_mm": 0.25,
+      "start_mm": [
+        99.1375,
+        115.05
+      ],
+      "end_mm": [
+        99.1375,
+        114.45
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000019999999999
+    },
+    {
+      "uuid": "f41de588-c8e4-41dc-a588-fd39d09bed72",
+      "net": "/VBUS_RAW",
+      "width_mm": 0.25,
+      "start_mm": [
+        89.1375,
+        61.05
+      ],
+      "end_mm": [
+        89.1375,
+        60.449999
+      ],
+      "length_mm": 0.600001,
+      "reason": "U14 low-current Kelvin/enable lead escape; not the main load path",
+      "max_length_mm": 0.600003
+    },
+    {
+      "uuid": "f4415c50-8393-4a39-b721-372b08560b8a",
+      "net": "/5V_PROTECTED",
+      "width_mm": 0.5,
+      "start_mm": [
+        99.7,
+        66.905
+      ],
+      "end_mm": [
+        100.3,
+        66.905
+      ],
+      "length_mm": 0.6,
+      "reason": "Local package/pad neck or short routing constriction; individual current-density review remains required",
+      "max_length_mm": 0.6000019999999999
+    },
+    {
+      "uuid": "f62bd86b-64e6-45db-b90a-a4f6639b03fc",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.425,
+        84.449999
+      ],
+      "end_mm": [
+        72.325,
+        84.549999
+      ],
+      "length_mm": 0.141421,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.141423
+    },
+    {
+      "uuid": "f778d848-3e83-4f54-a099-90bf73d78f5c",
+      "net": "/GND",
+      "width_mm": 0.25,
+      "start_mm": [
+        74.325,
+        83.25
+      ],
+      "end_mm": [
+        75.525,
+        83.25
+      ],
+      "length_mm": 1.2,
+      "max_length_mm": 1.200002,
+      "reason": "Existing local ground connection from/near U1.63 to a ground via/return network; common filled GND plane. Individually bounded at release promotion, not a general narrow-power allowance."
+    },
+    {
+      "uuid": "f881e3c1-1ec8-416b-97dd-3c507bd5703c",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        72.85,
+        86.574998
+      ],
+      "end_mm": [
+        72.85,
+        86.474998
+      ],
+      "length_mm": 0.1,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 0.10000200000000001
+    },
+    {
+      "uuid": "fb42122b-74e5-4166-8f2f-2ecb44e877c0",
+      "net": "/3V3_LOGIC",
+      "width_mm": 0.5,
+      "start_mm": [
+        84.0,
+        88.05
+      ],
+      "end_mm": [
+        84.5,
+        86.85
+      ],
+      "length_mm": 1.3,
+      "reason": "MCU-region supply branch at 0.5 mm; general regulator/NFC/Hall distribution uses 1 mm",
+      "max_length_mm": 1.300002
     }
-  ]
+  ],
+  "measured_segment_counts_by_width_mm": {
+    "0.5": 133,
+    "0.25": 957,
+    "1.0": 266,
+    "0.75": 3,
+    "0.601": 2
+  },
+  "ground_layer_signal_segments": [
+    {
+      "net": "/VBUS_PRESENT",
+      "length_mm": 1.0,
+      "start_mm": [
+        73.2,
+        75.4
+      ],
+      "end_mm": [
+        72.2,
+        75.4
+      ],
+      "uuid": "1165ad32-c5b1-46da-af6e-8daf80ff28f5"
+    },
+    {
+      "net": "/VBUS_PRESENT",
+      "length_mm": 0.09999999999999432,
+      "start_mm": [
+        71.7,
+        75.9
+      ],
+      "end_mm": [
+        71.7,
+        76.0
+      ],
+      "uuid": "5a4e5df8-0ae8-45e3-916a-c1cd323fa3c8"
+    },
+    {
+      "net": "/VBUS_PRESENT",
+      "length_mm": 3.394112549695416,
+      "start_mm": [
+        75.6,
+        77.8
+      ],
+      "end_mm": [
+        73.2,
+        75.4
+      ],
+      "uuid": "5f5ec8a9-ba69-4fdc-9701-7a30e9944204"
+    },
+    {
+      "net": "/VBUS_PRESENT",
+      "length_mm": 0.7071067811865476,
+      "start_mm": [
+        72.2,
+        75.4
+      ],
+      "end_mm": [
+        71.7,
+        75.9
+      ],
+      "uuid": "cbb9f7c6-9c8a-40fc-83ce-a312d474f5ae"
+    },
+    {
+      "net": "/BOOT0",
+      "length_mm": 2.262741699796954,
+      "start_mm": [
+        75.7,
+        83.5
+      ],
+      "end_mm": [
+        74.1,
+        85.1
+      ],
+      "uuid": "629f0a95-56bd-4458-ab72-68f52b170527"
+    },
+    {
+      "net": "/BOOT0",
+      "length_mm": 0.8999999999999915,
+      "start_mm": [
+        74.1,
+        85.1
+      ],
+      "end_mm": [
+        73.2,
+        85.1
+      ],
+      "uuid": "98b49d6e-1bc2-4c21-a1de-2c61d96c396b"
+    },
+    {
+      "net": "/BOOT0",
+      "length_mm": 1.5556349186103966,
+      "start_mm": [
+        76.8,
+        82.4
+      ],
+      "end_mm": [
+        75.7,
+        83.5
+      ],
+      "uuid": "b5a1a30d-6b21-45ee-9f81-764b86888051"
+    },
+    {
+      "net": "/BOOT0",
+      "length_mm": 1.0,
+      "start_mm": [
+        77.8,
+        82.4
+      ],
+      "end_mm": [
+        76.8,
+        82.4
+      ],
+      "uuid": "fe3a174e-a673-44ef-be65-96a7fe7134ee"
+    }
+  ],
+  "rule": "General power trunks 1 mm; MCU supply branches 0.5 mm; data 0.25 mm. Pad necks are enumerated, not hidden by DRC exclusions.",
+  "not_current_capacity_certification": true,
+  "mcu_supply_nets": [],
+  "verifier_compatibility": "Original 145 supply/package exceptions plus 34 audited existing local ground segments; all geometry-bound. No implicit regional relaxation. Maximum length includes 2 nm serialization tolerance. Copper is unchanged."
 }

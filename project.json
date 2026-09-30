@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "name": "AgentDock Hardware",
-  "revision": "R1",
-  "stage": "review",
+  "revision": "v0.1.0",
+  "stage": "design-baseline",
   "fabrication_ready": false,
   "physical_validation_performed": false,
   "repository": "https://github.com/ziyanzeng/agentdock-hardware",
@@ -10,7 +10,7 @@
   "host_repository": "https://github.com/ziyanzeng/agent-session-manager",
   "kicad_version": "10.0.6",
   "board_target_mm": [
-    50,
+    60,
     100
   ],
   "copper_layers": 4,
@@ -21,7 +21,10 @@
     "pin_intent": "validation/pin_net_intent.json",
     "evidence": "validation/verification.json",
     "bom": "bom/catalog.json",
-    "bom_translation": "bom/zh-CN.json"
+    "bom_translation": "bom/zh-CN.json",
+    "readability_schematic": "pcb/agentslot_g431_readability_improvement.kicad_sch",
+    "release": "releases/v0.1.0/README.md",
+    "assembly_bom": "bom/assembly-v0.1.0.md"
   },
   "modules": [
     {
@@ -30,8 +33,8 @@
       "name_zh": "MCU / 去耦",
       "status": "drawn",
       "status_zh": "已绘制",
-      "summary": "U1 and C1–C10 drawn; supply startup and powered tests pending.",
-      "summary_zh": "U1 与 C1–C10 已画；供电启动与上电测试待完成。",
+      "summary": "G431 support and decoupling are drawn and routed; powered startup remains untested.",
+      "summary_zh": "G431 支持及去耦已绘制、布线；上电启动未实测。",
       "blockers": [
         "power",
         "release"
@@ -41,10 +44,10 @@
       "id": "motor",
       "name": "Motor control / Hall",
       "name_zh": "电机控制 / Hall",
-      "status": "partial",
-      "status_zh": "部分完成",
-      "summary": "External motor interfaces retained; R3-R14 grouped in a compact 3-column by 4-row pull-down array. J9-J11 and Hall conditioning are drawn, with a separate 12 x 18 mm probe candidate. Exact harness/magnet and physical homing validation pending.",
-      "summary_zh": "保留外置电机接口，R3–R14改为3列×4行紧凑下拉阵列；已画J9–J11、Hall信号调理及12×18mm远端探头候选。线束、磁铁及实物回零验证待完成。",
+      "status": "drawn",
+      "status_zh": "已绘制",
+      "summary": "Three external motor headers, Hall conditioning and separate 12 x 18 mm probes are included; harness, magnet and homing tests remain open.",
+      "summary_zh": "包含三路外置电机接口、Hall 调理及独立 12×18 mm 探头；线束、磁铁与回零实测待完成。",
       "blockers": [
         "motor-hall",
         "connectors"
@@ -66,10 +69,10 @@
       "id": "usb",
       "name": "USB-C",
       "name_zh": "USB-C",
-      "status": "partial",
-      "status_zh": "部分完成",
-      "summary": "USB4085-GF-A selected from the assignment/school source; DNP removed. Data/CC/DBCC mapped; protection, source-current qualification and impedance review pending. Standard CAD-assignment footprint restored; two silk-only edge warnings individually excluded by user instruction.",
-      "summary_zh": "已选定旧作业/学校渠道 USB4085-GF-A，移除 DNP；数据/CC/DBCC 已分配，保护、供电能力判断与阻抗审阅待完成。 已恢复作业标准封装，按用户要求逐项忽略两条纯丝印板边警告。",
+      "status": "drawn",
+      "status_zh": "已绘制",
+      "summary": "USB4085, data/CC ESD, internal UCPD Rd and VBUS sensing included. USB planar skew is 0.041 mm without serpentine. Stackup, attach and source-current validation pending.",
+      "summary_zh": "包含 USB4085、数据/CC ESD、内部 UCPD Rd 与 VBUS 检测；无蛇形线，USB 平面长度差 0.041 mm。叠层、连接及供电资格待验证。",
       "blockers": [
         "usb",
         "power"
@@ -79,10 +82,10 @@
       "id": "nfc",
       "name": "NFC",
       "name_zh": "NFC",
-      "status": "partial",
-      "status_zh": "部分完成",
-      "summary": "J6-J8 and SN74LVC125AD MISO buffer drawn; buffer/passives redistributed into the central space. Reader rail source and switch deferred to team. Exact connectors and physical three-reader validation pending.",
-      "summary_zh": "已画J6–J8及SN74LVC125AD MISO缓冲器，缓冲器及阻容移入中央空位；读卡电源与开关待团队讨论。连接器完整料号及三读卡器实测待完成。",
+      "status": "drawn",
+      "status_zh": "已绘制",
+      "summary": "Three external readers, CS-gated MISO buffer and TPS22918 power switch included. RST uses push-pull GPIO with 100k bias; module reset and three-reader tests must precede fabrication.",
+      "summary_zh": "包含三外置读卡器接口、CS 控制 MISO 缓冲及 TPS22918 电源开关。RST 由推挽 GPIO 控制、100k 弱偏置；制板前完成模组复位和三读卡器验证。",
       "blockers": [
         "nfc",
         "connectors"
@@ -92,10 +95,10 @@
       "id": "power",
       "name": "Power / protection",
       "name_zh": "电源 / 保护",
-      "status": "reserved",
-      "status_zh": "预留",
-      "summary": "Regulator, motor/NFC switches, protection, VBUS sense and bulk are deliberately deferred to team selection by user on 2026-09-28. No closed operating power path.",
-      "summary_zh": "用户于 2026-09-28 决定稳压、电机/NFC 开关、保护、VBUS 检测及储能待团队讨论；当前供电路径未闭合。",
+      "status": "drawn",
+      "status_zh": "已绘制",
+      "summary": "LDO selected for v0.1.0: LDL1117S33R, TPS259630 input eFuse, LM74700/Q1 reverse blocking, TPS2553 motor switch, TPS22918 reader switch, protection and VBUS sense. Current/thermal/inrush tests pending.",
+      "summary_zh": "v0.1.0 采用 LDO：LDL1117S33R、TPS259630 输入 eFuse、LM74700/Q1 防回灌、TPS2553 电机开关、TPS22918 NFC 开关、保护及 VBUS 检测。电流、温升与浪涌待测。",
       "blockers": [
         "power"
       ]
@@ -106,8 +109,8 @@
       "name_zh": "机械",
       "status": "provisional",
       "status_zh": "暂定",
-      "summary": "Board placement STEP exists; external modules, enclosure and final holes unvalidated.",
-      "summary_zh": "已有板级布局 STEP；外部模块、外壳和最终孔位未验证。",
+      "summary": "60 x 100 mm four-layer board with corner mounting holes. Enclosure, harness clearance and actual module geometry remain unvalidated; older R1 STEP files are historical.",
+      "summary_zh": "60×100 mm 四层板、四角定位孔；外壳、线束余量及实际模组尺寸待验证；旧 R1 STEP 为历史版本。",
       "blockers": [
         "mechanical"
       ]
@@ -135,18 +138,18 @@
     },
     {
       "id": "power",
-      "title": "Complete and review the power and protection path",
-      "title_zh": "完成并审阅电源与保护电路",
+      "title": "Validate selected LDO power and protection path",
+      "title_zh": "验证已选 LDO 电源与保护电路",
       "milestone": "Design Completion",
       "area": "power",
       "type": "design",
       "priority": "P0",
-      "description": "Qualify the 2024 14-inch M4 Pro MacBook Pro with a direct C-to-C cable for 5 V / 3 A. Complete protected input, bootstrap logic, 3.3 V regulator thermal review, default-off motor and NFC branches, inrush and ESD/TVS. Three motors must run and hold simultaneously; provisional whole-device ceiling is 2 A, not a measured result. See docs/power-feasibility.md.",
-      "description_zh": "验证2024年14英寸M4 Pro MacBook Pro经C-to-C直连的5V/3A取电许可；补齐输入保护、逻辑启动、3.3V稳压热审阅、默认关闭电机/NFC支路、浪涌与ESD/TVS。三台电机须同时运动和保持；整机2A为暂定上限，非实测。见docs/zh/power-feasibility.md。",
+      "description": "The power circuit is drawn. Before fabrication, measure Mac/cable current permission, three-motor load, inrush, droop and LDO temperature. The initial LDO review limit is 0.2 A sustained; do not assume buck thermal capacity.",
+      "description_zh": "电源电路已画。制板前测量 Mac/线缆供电许可、三电机负载、浪涌、压降和 LDO 温升；LDO 初始审阅限制为持续 0.2 A，不能沿用 Buck 热能力。",
       "acceptance": [
         "Part limits, startup sequence and current/thermal budget documented.",
-        "Exact schematic symbols and footprints added with real power sources.",
-        "ERC power errors resolved through circuit completion; no masking power flags.",
+        "Selected symbols/footprints and closed power nets retained; current native checks reviewed.",
+        "Voltage, sequencing and thermal limits verified on a representative pre-fabrication prototype.",
         "Actual Mac/cable current permission, three-motor continuous load, inrush, droop and thermal evidence recorded before PCB order."
       ],
       "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/2",
@@ -180,8 +183,8 @@
       "area": "nfc",
       "type": "validation",
       "priority": "P0",
-      "description": "Validate ordered HiLetgo B07VLDSYRW readers via three external harnesses. Confirm received pin labels, 3.3 V load, reset/IRQ, MISO isolation, RF spacing and tag compatibility. Module photos do not establish received-board behavior.",
-      "description_zh": "用三组外接线束验证已下单HiLetgo B07VLDSYRW：核对到货线序、3.3V负载、复位/IRQ、MISO隔离、射频间距和标签兼容；商品照片不能证明到货板行为。",
+      "description": "Validate ordered HiLetgo B07VLDSYRW readers via three external harnesses. Confirm received pin labels, 3.3 V load, reset/IRQ, MISO isolation, RF spacing and tag compatibility. Module photos do not establish received-board behavior. Keep 100k reset bias with active push-pull control; confirm module bias, startup and power-off behavior on the purchased modules before PCB ordering.",
+      "description_zh": "用三组外接线束验证已下单HiLetgo B07VLDSYRW：核对到货线序、3.3V负载、复位/IRQ、MISO隔离、射频间距和标签兼容；商品照片不能证明到货板行为。 保留100k复位偏置和主动推挽控制；PCB下单前用已购模组确认偏置、启动及掉电行为。",
       "acceptance": [
         "One reader/tag read/write test and reset/power-cycle evidence saved.",
         "Three-channel CS/MISO contention behavior measured.",
@@ -199,8 +202,8 @@
       "area": "usb",
       "type": "design",
       "priority": "P0",
-      "description": "Confirm UCPD/DBCC behavior, source qualification, VBUS sense and protection. Complete differential routing against a manufacturer stackup.",
-      "description_zh": "确认 UCPD/DBCC 行为、供电资格、VBUS 检测与保护；按厂家叠层完成差分布线。",
+      "description": "Routing improved to 0.041 mm planar skew; data/CC protection and VBUS sensing drawn. Verify internal Rd handover, source qualification, actual stackup/impedance and C-to-C attach/data behavior.",
+      "description_zh": "布线已改善至 0.041 mm 平面长度差，保护和 VBUS 检测已画；验证内部 Rd 衔接、供电资格、实际叠层/阻抗及 C-to-C 接入/通信。",
       "acceptance": [
         "PA11 D− / PA12 D+ and separate CC1/CC2 independently checked.",
         "Connector suffix, orientation and edge clearance accepted.",
@@ -241,7 +244,7 @@
       "description_zh": "测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。 测量转鼓偏心、翻片释放力与断电起动力矩，依据保持余量决定被动卡位，不能用通电保持扭矩代替。",
       "acceptance": [
         "Assembly CAD uses measured module envelopes and selected connectors.",
-        "50 × 100 mm substrate target, holes and 2.51 mm USB overhang reviewed.",
+        "60 × 100 mm substrate, corner holes and USB overhang reviewed against enclosure and cable access.",
         "Stackup, drill, clearance and copper/current requirements recorded."
       ],
       "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/7",
@@ -256,8 +259,8 @@
       "area": "pcb",
       "type": "validation",
       "priority": "P0",
-      "description": "Close missing circuits and exact parts, rerun current ERC/DRC/parity and inspect the assembly. A clean imported subset alone is not release approval.",
-      "description_zh": "补齐缺失电路与料号，重新执行 ERC/DRC/一致性检查并审阅装配；已导入子集布线通过不等于制造批准。",
+      "description": "v0.1.0 is the selected LDO design baseline. Complete remaining exact-part, bench, stackup and independent review evidence before fabrication; a version tag is not manufacturing approval.",
+      "description_zh": "v0.1.0 是已选 LDO 设计基线；制板前完成剩余料号、台架、叠层及独立审阅证据，版本标签不代表制造批准。",
       "acceptance": [
         "All preceding design/bench prerequisites have evidence and review.",
         "Current ERC/DRC/parity and documented advisory rules reviewed.",

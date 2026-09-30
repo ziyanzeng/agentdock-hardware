@@ -15,7 +15,7 @@ Run from any working directory using the path to `hw.py`; it locates the reposit
 | `python3 tools/hw.py verify --json` | Run native ERC/DRC and geometry/pin-intent checks; report JSON | Temporary reports only |
 | `python3 tools/hw.py verify --record` | Same checks plus bound evidence | Current validation JSON files |
 
-Exit codes: **0** completed successfully, **1** actual findings or drift, **2** command/tool failure. `status` is informational and returns 0 even when it reports incomplete hardware. For the current board, native `verify` returns 1 because ERC is not clear. Repository `check` can pass when those findings are accurately recorded.
+Exit codes: **0** completed successfully, **1** actual findings or drift, **2** command/tool failure. `status` is informational and returns 0 even when it reports incomplete hardware. For v0.1.0, native `verify` returns 1 because two accepted USB silk-edge warnings remain active; ERC is clear. Repository `check` can pass when those findings are accurately recorded.
 
 ## Evidence contract
 
@@ -40,7 +40,7 @@ CI runs on pull requests, pushes to main and manual dispatch. It checks data, li
 
 `acquire_references.py` is an explicit download utility. It retries entries from the existing manifest and preserves successful files and their provenance. Run it only when refreshing reference files is intended; normal checks never download anything. Historical one-shot CAD/BOM scripts remain outside tracked sources in local ignored storage and are not part of the supported workflow.
 
-Native geometry verification also audits actual track widths against `pcb/routing-policy.json`, including the exact geometry of 17 short pad escapes. This prevents narrow power routing from being accepted merely because clearance DRC passes.
+Native geometry verification also audits actual track widths against `pcb/routing-policy.json`, including 179 individually bounded local supply/ground/package segments. Of these, 34 existing ground stubs were explicitly audited when promoting the LDO design; see `releases/v0.1.0/ground-escape-audit.json`. This prevents narrow power routing from being accepted merely because clearance DRC passes.
 
 DRC summaries distinguish active findings from individual exclusions. The full native report retains excluded findings and comments. KiCad `--severity-all` can return exit 5 for approved exclusions; that actual exit code is preserved rather than presented as zero.
 

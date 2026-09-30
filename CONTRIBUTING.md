@@ -22,7 +22,7 @@ Coordinate in the Issue before editing the same `.kicad_sch` or `.kicad_pcb` fil
 ## Update the right sources
 
 - Design: update native files, reviewed pin intent and both interface documents when electrical meaning changes.
-- Parts: edit `bom/catalog.json` and the matching ID in `bom/zh-CN.json`; preserve unknown prices as null. Run `python3 tools/hw.py bom` after installing the documented dependency.
+- Parts: keep the current reference-level assembly list aligned with native fields; reconcile the historical procurement snapshot before orders. Edit `bom/catalog.json` and the matching ID in `bom/zh-CN.json`; preserve unknown prices as null. Run `python3 tools/hw.py bom` after installing the documented dependency.
 - References: preserve source, applicability, retrieval result and SHA-256. A candidate file does not confirm a part.
 - Status: update `project.json` with the module state, blockers and Issue links. Run `python3 tools/hw.py docs`.
 - Tests: record the hardware/firmware revision, operator, setup, limits, measured result and evidence. Planned tests stay pending.
@@ -37,7 +37,7 @@ Coordinate in the Issue before editing the same `.kicad_sch` or `.kicad_pcb` fil
 - [ ] Explain firmware, procurement and mechanical effects; update both languages.
 - [ ] Review the staged files for editor backups, temporary outputs and credentials.
 
-Repository CI validates consistency, not electrical release. Current ERC failures are documented design work; they remain visible and make native `verify` fail. Do not suppress them merely to turn a check green.
+Repository CI validates consistency, not electrical release. Current ERC is clear. Two accepted USB silk-edge warnings remain visible and make strict native `verify` exit 1. Do not suppress findings merely to turn a check green.
 
 ## Review and merge
 
@@ -45,4 +45,4 @@ Use a branch and pull request for team changes. Request an appropriate teammate'
 
 ## Release boundary
 
-R1 is a review iteration. Fabrication requires the complete circuit, exact parts, accepted stackup/current/impedance limits, independent pin and mechanical review and recorded validation. Do not create manufacturing outputs or label a release as accepted while those prerequisites remain open. The [assembly and validation procedure](docs/assembly-validation.md) defines evidence to collect.
+v0.1.0 is the maintainer-selected LDO design baseline. Version tags record reproducible design states; they do not certify fabrication or bench tests. Fabrication requires the complete circuit, exact parts, accepted stackup/current/impedance limits, independent pin and mechanical review and recorded validation. Do not create manufacturing outputs or label a design fabrication-approved while those prerequisites remain open. The [assembly and validation procedure](docs/assembly-validation.md) defines evidence to collect.

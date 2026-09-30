@@ -1,5 +1,7 @@
 # 文档导航
 
+> 当前入口：[v0.1.0 LDO](../../releases/v0.1.0/README.zh-CN.md)、[装配清单](../../bom/assembly-v0.1.0.zh-CN.md)、[接口](interfaces.md)。标为历史的审阅/决策页保留 R1 过程，当前状态以 STATUS 和根目录 PCB 为准。
+
 [English](../README.md) · [项目首页](README.md)
 
 | 阅读顺序 | 内容 |

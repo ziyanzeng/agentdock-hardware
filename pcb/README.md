@@ -1,13 +1,18 @@
-# PCB design sources
+# PCB design sources — v0.1.0
 
-[中文](../docs/zh/pcb.md) · [Mainboard project](agentslot_g431.kicad_pro) · [Hall probe project](hall_probe.kicad_pro) · [Interface contract](../docs/interfaces.md)
+[中文](../docs/zh/pcb.md) · [Main project](agentslot_g431.kicad_pro) · [Release](../releases/v0.1.0/README.md) · [Interfaces](../docs/interfaces.md)
 
-Open with KiCad 10.0.6 and its standard symbol, footprint and 3D libraries. The main schematic is one A2 sheet with seven functional regions. The mainboard is a 50×100mm four-layer review design with 78 footprints: 74 schematic footprints and four board-only holes. J3–J5 connect external motor drivers; J6–J8 connect external NFC readers; J9–J11 connect remote Hall heads. No logical connector is excluded from PCB placement.
+The canonical mainboard is the selected **LDO design, 60 × 100 mm, four layers, 117 footprints**: 113 schematic footprints (including six test pads) and four board-only mounting holes. Future mainboard changes belong here. The previous partial R1 is recoverable from tag `r1-pre-power-tbd-20260928`; A/B studies under `proposals/` retain their historical context.
 
-J2 uses the unmodified `Connector_USB:USB_C_Receptacle_GCT_USB4085` from CAD-assignment. USB4085-GF-A is selected, not DNP; its body extends about 2.51mm beyond the substrate. No custom USB footprint library is used. The project-local `AgentDock.kicad_sym` and `sym-lib-table` only supply the exact Hall symbol.
+| Open in KiCad 10.0.6 | Purpose |
+|---|---|
+| [Main project](agentslot_g431.kicad_pro) | PCB-linked source schematic and board |
+| [Compact schematic project](agentslot_g431_readability_improvement.kicad_pro) | Separate review copy with short local groups, labels and ground symbols |
+| [Hall probe project](hall_probe.kicad_pro) | 12 × 18 mm, two layers; three physical copies |
+| [Compact Hall view](../proposals/hall-probe-readability/review/README.md) | Separate readable probe schematic and PDF |
 
-`hall_probe` is a separate 12×18mm two-layer candidate, copied three times in the assembly. It contains the purchased DRV5023AJELPGMQ1, 100nF bypass and a three-pin candidate header. Mainboard pull-ups and series/filter components stay on the mainboard. Pin order, magnetic orientation and assembly limits are in the [implementation record](../docs/sensor-implementation.md).
+Install standard KiCad symbol, footprint and 3D libraries. J2 uses the unchanged CAD-assignment `Connector_USB:USB_C_Receptacle_GCT_USB4085` footprint, selected USB4085-GF-A, not DNP. No custom USB footprint is needed. Project-local AgentDock and PowerProposal libraries provide Hall/power parts; their historical library names are retained for stable resolution.
 
-For compact short-wire groups and standard ground symbols, open the independent [Hall probe readability view](../proposals/hall-probe-readability/review/README.md). It preserves the original connections and does not replace the PCB's source schematic.
+J3–J5 lead to external motor driver boards, J6–J8 to external readers, and J9–J11 to Hall probes. A probe contains DRV5023AJELPGMQ1, 100 nF bypass and its three-pin header; pull-ups, series resistors, optional C12–C14 filters and protection remain on the mainboard. Exact harness procurement and mechanical orientation still need validation.
 
-Use [current checks](../validation/README.md), [design progress](../docs/design-review.md) and [width policy](../docs/routing-widths.md). Refill zones after copper changes, save and run `python3 tools/hw.py verify --record`. Close/reload GUI buffers around external edits. Two user-approved standard USB silk-edge exclusions remain individually documented; other findings must remain visible. Power selection and physical validation are incomplete. No fabrication release package is present.
+Save/close stale GUI buffers before external edits. Refill zones after copper changes, save, run `python3 tools/hw.py verify --record`, then `docs` and `check`. The two accepted USB silk-edge warnings remain active and visible. No manufacturing package or physical acceptance is implied by v0.1.0.

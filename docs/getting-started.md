@@ -2,9 +2,7 @@
 
 [中文](zh/getting-started.md) · [Home](../README.md)
 
-## Read without installing CAD
-
-Clone with SSH as shown in the README. Python 3.11+ is sufficient for `status`, `check` and the regression tests. Start with [STATUS.md](../STATUS.md), [schematic PDF](../validation/agentslot_g431_schematic.pdf), [PCB PDF](../validation/PCB_LAYOUT_R1.pdf) and [BOM](../bom/README.md).
+Start with [v0.1.0](../releases/v0.1.0/README.md), the [readable schematic PDF](../releases/v0.1.0/mainboard-readable.pdf), [PCB preview](../releases/v0.1.0/pcb-front.svg), [assembly list](../bom/assembly-v0.1.0.md) and [current status](../STATUS.md). Python 3.11+ is sufficient for read-only repository checks:
 
 ```bash
 python3 tools/hw.py status --json
@@ -12,15 +10,11 @@ python3 tools/hw.py check
 python3 -m unittest discover -s tools/tests
 ```
 
-## Open and edit the design
+Install KiCad **10.0.6**, including standard libraries. Open `pcb/agentslot_g431.kicad_pro`; use `pcb/agentslot_g431_readability_improvement.kicad_pro` for the compact review view. Expected PCB: **60 × 100 mm, four layers, 117 footprints**. The retained basename preserves project associations. The compact view is a separate schematic, not a second PCB source; keep electrical equivalence when changing either view.
 
-Install KiCad **10.0.6** with its symbol, footprint and 3D libraries. Open `pcb/agentslot_g431.kicad_pro` through the KiCad project manager, then open its schematic and PCB. The `agentslot_g431` basename is retained to preserve project associations. J2 resolves directly through the standard `Connector_USB` library using the CAD-assignment USB4085 footprint; no custom USB footprint library is needed. Standard package models use `${KICAD10_3DMODEL_DIR}`.
+J2 uses the standard USB4085 footprint from CAD-assignment. Standard package models resolve through `${KICAD10_3DMODEL_DIR}`. Missing models indicate library setup or an unmodeled part, not a completed enclosure. Read the [interfaces](interfaces.md), coordinate shared native files and save/close stale editors before external changes.
 
-Checkpoint: one A2 schematic, a 50 × 100 mm four-layer board, 44 footprints including four proposed holes. Missing standard 3D models indicate an incomplete library installation, not a missing custom enclosure model. The whole-device enclosure has not been designed here.
-
-Before editing, read the [interface contract](interfaces.md) and coordinate the affected file in an Issue. Save/close stale editors before an external change and reopen from the new path. Do not save an old root-path project window over the migrated project.
-
-## Generate the BOM
+The [BOM guide](../bom/README.md) distinguishes the current reference-level assembly list from the historical procurement workbook. To regenerate that catalog's exports after intentionally reconciling both language sources:
 
 ```bash
 python3 -m venv .venv
@@ -30,10 +24,6 @@ python3 tools/hw.py bom
 python3 tools/hw.py bom --check
 ```
 
-Windows activation is `.venv\Scripts\activate`; use the same Python commands afterward. No Codex runtime, local dependency symlink or cloud service is required. Edit [catalog.json](../bom/catalog.json), not the workbook output.
+Windows activation: `.venv\Scripts\activate`. Edit catalog data rather than generated workbooks; do not mistake the preserved pre-power catalog for the complete v0.1.0 order list.
 
-## Refresh electrical evidence
-
-Save the native design, then run `python3 tools/hw.py verify --record`. `KICAD_CLI` and `KICAD_PYTHON` can point to the CLI and a Python interpreter with matching `pcbnew`; the standard Mac install is detected. On other systems explicitly configure them if they are not on PATH. The current ERC findings produce exit 1 while still recording completed checks. Tool errors produce exit 2 and do not replace the current record.
-
-Then run `python3 tools/hw.py docs` and `python3 tools/hw.py check`. See [tool contracts](../tools/README.md) for output fields and failure behavior. Verification does not refill/save the PCB or automatically approve fabrication.
+After a native design change, save and run `python3 tools/hw.py verify --record`, then `python3 tools/hw.py docs` and `python3 tools/hw.py check`. `KICAD_CLI` and `KICAD_PYTHON` override the detected CLI and matching pcbnew interpreter. Current strict verification exits 1 for two accepted USB silk-edge warnings; ERC, unconnected and parity counts are zero. Exit 2 means tool failure. Verification does not refill/save the PCB or approve fabrication.

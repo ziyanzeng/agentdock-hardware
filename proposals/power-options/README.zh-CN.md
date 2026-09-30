@@ -1,5 +1,7 @@
 # 两种电源方案：外露引脚与 60 × 100 mm 重排
 
+> Option B LDO 已选为 v0.1.0，并复制到权威根目录 `pcb/`。这里保留比较/审阅历史，后续主板修改使用根工程。见[已选版本](../../releases/v0.1.0/README.zh-CN.md)。
+
 [English](README.md) · [布局与验收](relayout.zh-CN.md) · [推算](engineering.zh-CN.md) · [DigiKey 采购核对](procurement.zh-CN.md) · [基线缺项](../../TBD.zh-CN.md)
 
 **推荐 A 方案作为后续方向；B 是低负载、受散热限制的对照。两者均为评审模型，尚未批准制板。** 本次独立分支为 `modeling/two-power-options-leaded-protection-relayout`。

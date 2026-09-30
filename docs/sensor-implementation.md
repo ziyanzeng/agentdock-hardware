@@ -1,5 +1,7 @@
 # NFC, Hall and simple peripheral implementation
 
+> Historical R1/pre-power decision record. The selected current board is [v0.1.0 LDO](../releases/v0.1.0/README.md), 60 × 100 mm, with power/protection/VBUS circuitry included. Earlier missing-circuit lists, dimensions and exports below describe their dated stage; physical validation/procurement obligations still apply.
+
 [中文](zh/sensor-implementation.md) · [Interfaces](interfaces.md) · [Native mainboard](../pcb/agentslot_g431.kicad_pro) · [Hall probe](../pcb/hall_probe.kicad_pro) · [Current checks](../STATUS.md)
 
 2026-09-28. User scope: implement NFC, Hall and simple peripherals; leave power selection for team discussion. Solder paste is planned for assembly. This does not establish a reflow process for every through-hole part.

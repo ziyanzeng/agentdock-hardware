@@ -1,6 +1,6 @@
 # Agent entrypoint
 
-AgentDock Hardware is a private STM32G431RBT6 three-slot peripheral design. R1 is a partial review board, not fabrication-ready hardware.
+AgentDock Hardware is a private STM32G431RBT6 three-slot peripheral design. v0.1.0 selects the 60 × 100 mm LDO design in `pcb/`; physical validation and fabrication approval remain pending. The release record is `releases/v0.1.0/README.md`.
 
 ## Read first
 

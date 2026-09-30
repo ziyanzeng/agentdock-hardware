@@ -1,5 +1,7 @@
 # Design progress — R1 review
 
+> Historical R1/pre-power decision record. The selected current board is [v0.1.0 LDO](../releases/v0.1.0/README.md), 60 × 100 mm, with power/protection/VBUS circuitry included. Earlier missing-circuit lists, dimensions and exports below describe their dated stage; physical validation/procurement obligations still apply.
+
 [中文](zh/design-review.md) · [Home](../README.md) · [Detailed sensor implementation](sensor-implementation.md)
 
 2026-09-28. **Editable review iteration; not ready for fabrication or powered operation.** NFC, Hall and simple peripherals are implemented in this iteration. Regulator, power switches, protection, bulk and VBUS detection remain deferred to the team by user decision.
