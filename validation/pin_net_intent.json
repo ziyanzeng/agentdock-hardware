@@ -3,1704 +3,2286 @@
     "ref": "U1",
     "pin": "1",
     "pin_name": "VBAT",
-    "net": "3V3_LOGIC",
-    "x": 95.25,
-    "y": 43.18
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "U1",
     "pin": "2",
     "pin_name": "PC13",
-    "net": "NC",
-    "x": 82.55,
-    "y": 106.67999999999999
+    "net": "NC"
   },
   {
     "ref": "U1",
     "pin": "3",
     "pin_name": "PC14",
-    "net": "NC",
-    "x": 82.55,
-    "y": 109.22
+    "net": "NC"
   },
   {
     "ref": "U1",
     "pin": "4",
     "pin_name": "PC15",
-    "net": "NC",
-    "x": 82.55,
-    "y": 111.75999999999999
+    "net": "NC"
   },
   {
     "ref": "U1",
     "pin": "5",
     "pin_name": "PF0",
-    "net": "NC",
-    "x": 82.55,
-    "y": 60.959999999999994
+    "net": "NC"
   },
   {
     "ref": "U1",
     "pin": "6",
     "pin_name": "PF1",
-    "net": "NC",
-    "x": 82.55,
-    "y": 63.5
+    "net": "NC"
   },
   {
     "ref": "U1",
     "pin": "7",
     "pin_name": "PG10",
-    "net": "NRST",
-    "x": 82.55,
-    "y": 55.879999999999995
+    "net": "NRST"
   },
   {
     "ref": "U1",
     "pin": "8",
     "pin_name": "PC0",
-    "net": "M1_IN1",
-    "x": 82.55,
-    "y": 73.66
+    "net": "M1_IN1"
   },
   {
     "ref": "U1",
     "pin": "9",
     "pin_name": "PC1",
-    "net": "M1_IN2",
-    "x": 82.55,
-    "y": 76.2
+    "net": "M1_IN2"
   },
   {
     "ref": "U1",
     "pin": "10",
     "pin_name": "PC2",
-    "net": "M1_IN3",
-    "x": 82.55,
-    "y": 78.74
+    "net": "M1_IN3"
   },
   {
     "ref": "U1",
     "pin": "11",
     "pin_name": "PC3",
-    "net": "M1_IN4",
-    "x": 82.55,
-    "y": 81.28
+    "net": "M1_IN4"
   },
   {
     "ref": "U1",
     "pin": "12",
     "pin_name": "PA0",
-    "net": "HALL1_RESERVED",
-    "x": 118.11,
-    "y": 50.8
+    "net": "HALL1_RESERVED"
   },
   {
     "ref": "U1",
     "pin": "13",
     "pin_name": "PA1",
-    "net": "HALL2_RESERVED",
-    "x": 118.11,
-    "y": 53.339999999999996
+    "net": "HALL2_RESERVED"
   },
   {
     "ref": "U1",
     "pin": "14",
     "pin_name": "PA2",
-    "net": "HALL3_RESERVED",
-    "x": 118.11,
-    "y": 55.879999999999995
+    "net": "HALL3_RESERVED"
   },
   {
     "ref": "U1",
     "pin": "15",
     "pin_name": "VSS",
-    "net": "GND",
-    "x": 100.33,
-    "y": 139.7
+    "net": "GND"
   },
   {
     "ref": "U1",
     "pin": "16",
     "pin_name": "VDD",
-    "net": "3V3_LOGIC",
-    "x": 97.78999999999999,
-    "y": 43.18
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "U1",
     "pin": "17",
     "pin_name": "PA3",
-    "net": "VALID_LED_RESERVED",
-    "x": 118.11,
-    "y": 58.419999999999995
+    "net": "VALID_LED_RESERVED"
   },
   {
     "ref": "U1",
     "pin": "18",
     "pin_name": "PA4",
-    "net": "QUAL_LED_RESERVED",
-    "x": 118.11,
-    "y": 60.959999999999994
+    "net": "QUAL_LED_RESERVED"
   },
   {
     "ref": "U1",
     "pin": "19",
     "pin_name": "PA5",
-    "net": "SPI1_SCK",
-    "x": 118.11,
-    "y": 63.5
+    "net": "SPI1_SCK"
   },
   {
     "ref": "U1",
     "pin": "20",
     "pin_name": "PA6",
-    "net": "SPI1_MISO",
-    "x": 118.11,
-    "y": 66.03999999999999
+    "net": "SPI1_MISO"
   },
   {
     "ref": "U1",
     "pin": "21",
     "pin_name": "PA7",
-    "net": "SPI1_MOSI",
-    "x": 118.11,
-    "y": 68.58
+    "net": "SPI1_MOSI"
   },
   {
     "ref": "U1",
     "pin": "22",
     "pin_name": "PC4",
-    "net": "M2_IN1",
-    "x": 82.55,
-    "y": 83.82
+    "net": "M2_IN1"
   },
   {
     "ref": "U1",
     "pin": "23",
     "pin_name": "PC5",
-    "net": "M2_IN2",
-    "x": 82.55,
-    "y": 86.36
+    "net": "M2_IN2"
   },
   {
     "ref": "U1",
     "pin": "24",
     "pin_name": "PB0",
-    "net": "NFC1_CS_N",
-    "x": 118.11,
-    "y": 93.98
+    "net": "NFC1_CS_N"
   },
   {
     "ref": "U1",
     "pin": "25",
     "pin_name": "PB1",
-    "net": "NFC2_CS_N",
-    "x": 118.11,
-    "y": 96.52
+    "net": "NFC2_CS_N"
   },
   {
     "ref": "U1",
     "pin": "26",
     "pin_name": "PB2",
-    "net": "NFC3_CS_N",
-    "x": 118.11,
-    "y": 99.06
+    "net": "NFC3_CS_N"
   },
   {
     "ref": "U1",
     "pin": "27",
     "pin_name": "VSSA",
-    "net": "GND",
-    "x": 102.87,
-    "y": 139.7
+    "net": "GND"
   },
   {
     "ref": "U1",
     "pin": "28",
     "pin_name": "VREF+",
-    "net": "3V3_LOGIC",
-    "x": 82.55,
-    "y": 50.8
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "U1",
     "pin": "29",
     "pin_name": "VDDA",
-    "net": "3V3_LOGIC",
-    "x": 107.95,
-    "y": 43.18
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "U1",
     "pin": "30",
     "pin_name": "PB10",
-    "net": "NFC1_RST_N",
-    "x": 118.11,
-    "y": 119.38
+    "net": "NFC1_RST_N"
   },
   {
     "ref": "U1",
     "pin": "31",
     "pin_name": "VSS",
-    "net": "GND",
-    "x": 100.33,
-    "y": 139.7
+    "net": "GND"
   },
   {
     "ref": "U1",
     "pin": "32",
     "pin_name": "VDD",
-    "net": "3V3_LOGIC",
-    "x": 100.33,
-    "y": 43.18
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "U1",
     "pin": "33",
     "pin_name": "PB11",
-    "net": "NFC2_RST_N",
-    "x": 118.11,
-    "y": 121.92
+    "net": "NFC2_RST_N"
   },
   {
     "ref": "U1",
     "pin": "34",
     "pin_name": "PB12",
-    "net": "NFC3_RST_N",
-    "x": 118.11,
-    "y": 124.46000000000001
+    "net": "NFC3_RST_N"
   },
   {
     "ref": "U1",
     "pin": "35",
     "pin_name": "PB13",
-    "net": "NFC1_IRQ_N",
-    "x": 118.11,
-    "y": 127.0
+    "net": "NFC1_IRQ_N"
   },
   {
     "ref": "U1",
     "pin": "36",
     "pin_name": "PB14",
-    "net": "NFC2_IRQ_N",
-    "x": 118.11,
-    "y": 129.54
+    "net": "NFC2_IRQ_N"
   },
   {
     "ref": "U1",
     "pin": "37",
     "pin_name": "PB15",
-    "net": "NFC3_IRQ_N",
-    "x": 118.11,
-    "y": 132.07999999999998
+    "net": "NFC3_IRQ_N"
   },
   {
     "ref": "U1",
     "pin": "38",
     "pin_name": "PC6",
-    "net": "M2_IN3",
-    "x": 82.55,
-    "y": 88.89999999999999
+    "net": "M2_IN3"
   },
   {
     "ref": "U1",
     "pin": "39",
     "pin_name": "PC7",
-    "net": "M2_IN4",
-    "x": 82.55,
-    "y": 91.44
+    "net": "M2_IN4"
   },
   {
     "ref": "U1",
     "pin": "40",
     "pin_name": "PC8",
-    "net": "M3_IN1",
-    "x": 82.55,
-    "y": 93.98
+    "net": "M3_IN1"
   },
   {
     "ref": "U1",
     "pin": "41",
     "pin_name": "PC9",
-    "net": "M3_IN2",
-    "x": 82.55,
-    "y": 96.52
+    "net": "M3_IN2"
   },
   {
     "ref": "U1",
     "pin": "42",
     "pin_name": "PA8",
-    "net": "HEARTBEAT_RESERVED",
-    "x": 118.11,
-    "y": 71.12
+    "net": "HEARTBEAT_RESERVED"
   },
   {
     "ref": "U1",
     "pin": "43",
     "pin_name": "PA9",
-    "net": "USB_CC1",
-    "x": 118.11,
-    "y": 73.66
+    "net": "USB_CC1"
   },
   {
     "ref": "U1",
     "pin": "44",
     "pin_name": "PA10",
-    "net": "USB_CC2",
-    "x": 118.11,
-    "y": 76.2
+    "net": "USB_CC2"
   },
   {
     "ref": "U1",
     "pin": "45",
     "pin_name": "PA11",
-    "net": "USB_D_N",
-    "x": 118.11,
-    "y": 78.74
+    "net": "USB_D_N"
   },
   {
     "ref": "U1",
     "pin": "46",
     "pin_name": "PA12",
-    "net": "USB_D_P",
-    "x": 118.11,
-    "y": 81.28
+    "net": "USB_D_P"
   },
   {
     "ref": "U1",
     "pin": "47",
     "pin_name": "VSS",
-    "net": "GND",
-    "x": 100.33,
-    "y": 139.7
+    "net": "GND"
   },
   {
     "ref": "U1",
     "pin": "48",
     "pin_name": "VDD",
-    "net": "3V3_LOGIC",
-    "x": 102.87,
-    "y": 43.18
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "U1",
     "pin": "49",
     "pin_name": "PA13",
-    "net": "SWDIO",
-    "x": 118.11,
-    "y": 83.82
+    "net": "SWDIO"
   },
   {
     "ref": "U1",
     "pin": "50",
     "pin_name": "PA14",
-    "net": "SWCLK",
-    "x": 118.11,
-    "y": 86.36
+    "net": "SWCLK"
   },
   {
     "ref": "U1",
     "pin": "51",
     "pin_name": "PA15",
-    "net": "NC",
-    "x": 118.11,
-    "y": 88.89999999999999
+    "net": "VBUS_PRESENT"
   },
   {
     "ref": "U1",
     "pin": "52",
     "pin_name": "PC10",
-    "net": "M3_IN3",
-    "x": 82.55,
-    "y": 99.06
+    "net": "M3_IN3"
   },
   {
     "ref": "U1",
     "pin": "53",
     "pin_name": "PC11",
-    "net": "M3_IN4",
-    "x": 82.55,
-    "y": 101.6
+    "net": "M3_IN4"
   },
   {
     "ref": "U1",
     "pin": "54",
     "pin_name": "PC12",
-    "net": "NC",
-    "x": 82.55,
-    "y": 104.14
+    "net": "NC"
   },
   {
     "ref": "U1",
     "pin": "55",
     "pin_name": "PD2",
-    "net": "NC",
-    "x": 82.55,
-    "y": 68.58
+    "net": "NC"
   },
   {
     "ref": "U1",
     "pin": "56",
     "pin_name": "PB3",
-    "net": "NC",
-    "x": 118.11,
-    "y": 101.6
+    "net": "NC"
   },
   {
     "ref": "U1",
     "pin": "57",
     "pin_name": "PB4",
-    "net": "USB_CC2",
-    "x": 118.11,
-    "y": 104.14
+    "net": "USB_CC2"
   },
   {
     "ref": "U1",
     "pin": "58",
     "pin_name": "PB5",
-    "net": "MOTOR_EN_RESERVED",
-    "x": 118.11,
-    "y": 106.67999999999999
+    "net": "MOTOR_EN_RESERVED"
   },
   {
     "ref": "U1",
     "pin": "59",
     "pin_name": "PB6",
-    "net": "USB_CC1",
-    "x": 118.11,
-    "y": 109.22
+    "net": "USB_CC1"
   },
   {
     "ref": "U1",
     "pin": "60",
     "pin_name": "PB7",
-    "net": "POWER_FAULT_RESERVED",
-    "x": 118.11,
-    "y": 111.75999999999999
+    "net": "POWER_FAULT_RESERVED"
   },
   {
     "ref": "U1",
     "pin": "61",
     "pin_name": "PB8",
-    "net": "BOOT0",
-    "x": 118.11,
-    "y": 114.3
+    "net": "BOOT0"
   },
   {
     "ref": "U1",
     "pin": "62",
     "pin_name": "PB9",
-    "net": "NFC_EN_RESERVED",
-    "x": 118.11,
-    "y": 116.84
+    "net": "NFC_EN_RESERVED"
   },
   {
     "ref": "U1",
     "pin": "63",
     "pin_name": "VSS",
-    "net": "GND",
-    "x": 100.33,
-    "y": 139.7
+    "net": "GND"
   },
   {
     "ref": "U1",
     "pin": "64",
     "pin_name": "VDD",
-    "net": "3V3_LOGIC",
-    "x": 105.41,
-    "y": 43.18
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C1",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 220.98,
-    "y": 38.1
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C1",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 220.98,
-    "y": 45.720000000000006
+    "net": "GND"
   },
   {
     "ref": "C2",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 243.84,
-    "y": 38.1
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C2",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 243.84,
-    "y": 45.720000000000006
+    "net": "GND"
   },
   {
     "ref": "C3",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 266.7,
-    "y": 38.1
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C3",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 266.7,
-    "y": 45.720000000000006
+    "net": "GND"
   },
   {
     "ref": "C4",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 289.56,
-    "y": 38.1
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C4",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 289.56,
-    "y": 45.720000000000006
+    "net": "GND"
   },
   {
     "ref": "C5",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 312.42,
-    "y": 38.1
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C5",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 312.42,
-    "y": 45.720000000000006
+    "net": "GND"
   },
   {
     "ref": "C6",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 336.55,
-    "y": 38.1
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C6",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 336.55,
-    "y": 45.720000000000006
+    "net": "GND"
   },
   {
     "ref": "C7",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 359.41,
-    "y": 38.1
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C7",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 359.41,
-    "y": 45.720000000000006
+    "net": "GND"
   },
   {
     "ref": "C8",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 226.06,
-    "y": 71.12
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C8",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 226.06,
-    "y": 78.74000000000001
+    "net": "GND"
   },
   {
     "ref": "C9",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 275.59000000000003,
-    "y": 71.12
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C9",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 275.59000000000003,
-    "y": 78.74000000000001
+    "net": "GND"
   },
   {
     "ref": "C10",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 326.39,
-    "y": 71.12
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "C10",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 326.39,
-    "y": 78.74000000000001
+    "net": "GND"
   },
   {
     "ref": "J1",
     "pin": "1",
     "pin_name": "Pin_1",
-    "net": "3V3_LOGIC",
-    "x": 238.76,
-    "y": 139.7
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "J1",
     "pin": "2",
     "pin_name": "Pin_2",
-    "net": "SWDIO",
-    "x": 238.76,
-    "y": 142.24
+    "net": "SWDIO"
   },
   {
     "ref": "J1",
     "pin": "3",
     "pin_name": "Pin_3",
-    "net": "SWCLK",
-    "x": 238.76,
-    "y": 144.78
+    "net": "SWCLK"
   },
   {
     "ref": "J1",
     "pin": "4",
     "pin_name": "Pin_4",
-    "net": "GND",
-    "x": 238.76,
-    "y": 147.32
+    "net": "GND"
   },
   {
     "ref": "J1",
     "pin": "5",
     "pin_name": "Pin_5",
-    "net": "NRST",
-    "x": 238.76,
-    "y": 149.86
+    "net": "NRST"
   },
   {
     "ref": "R1",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 281.94,
-    "y": 134.62
+    "net": "3V3_LOGIC"
   },
   {
     "ref": "R1",
     "pin": "2",
     "pin_name": "",
-    "net": "NRST",
-    "x": 281.94,
-    "y": 142.24
+    "net": "NRST"
   },
   {
     "ref": "C11",
     "pin": "1",
     "pin_name": "",
-    "net": "NRST",
-    "x": 320.04,
-    "y": 134.62
+    "net": "NRST"
   },
   {
     "ref": "C11",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 320.04,
-    "y": 142.24
+    "net": "GND"
   },
   {
     "ref": "R2",
     "pin": "1",
     "pin_name": "",
-    "net": "BOOT0",
-    "x": 367.03000000000003,
-    "y": 134.62
+    "net": "BOOT0"
   },
   {
     "ref": "R2",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 367.03000000000003,
-    "y": 142.24
+    "net": "GND"
   },
   {
     "ref": "J2",
     "pin": "A1",
     "pin_name": "GND",
-    "net": "GND",
-    "x": 453.39,
-    "y": 83.82
+    "net": "GND"
   },
   {
     "ref": "J2",
     "pin": "A4",
     "pin_name": "VBUS",
-    "net": "VBUS_RAW",
-    "x": 468.63,
-    "y": 45.72
+    "net": "VBUS_RAW"
   },
   {
     "ref": "J2",
     "pin": "A5",
     "pin_name": "CC1",
-    "net": "USB_CC1",
-    "x": 468.63,
-    "y": 50.8
+    "net": "USB_CC1"
   },
   {
     "ref": "J2",
     "pin": "A6",
     "pin_name": "D+",
-    "net": "USB_D_P",
-    "x": 468.63,
-    "y": 63.5
+    "net": "USB_D_P"
   },
   {
     "ref": "J2",
     "pin": "A7",
     "pin_name": "D-",
-    "net": "USB_D_N",
-    "x": 468.63,
-    "y": 58.42
+    "net": "USB_D_N"
   },
   {
     "ref": "J2",
     "pin": "A8",
     "pin_name": "SBU1",
-    "net": "NC",
-    "x": 468.63,
-    "y": 73.66
+    "net": "NC"
   },
   {
     "ref": "J2",
     "pin": "A9",
     "pin_name": "VBUS",
-    "net": "VBUS_RAW",
-    "x": 468.63,
-    "y": 45.72
+    "net": "VBUS_RAW"
   },
   {
     "ref": "J2",
     "pin": "A12",
     "pin_name": "GND",
-    "net": "GND",
-    "x": 453.39,
-    "y": 83.82
+    "net": "GND"
   },
   {
     "ref": "J2",
     "pin": "B1",
     "pin_name": "GND",
-    "net": "GND",
-    "x": 453.39,
-    "y": 83.82
+    "net": "GND"
   },
   {
     "ref": "J2",
     "pin": "B4",
     "pin_name": "VBUS",
-    "net": "VBUS_RAW",
-    "x": 468.63,
-    "y": 45.72
+    "net": "VBUS_RAW"
   },
   {
     "ref": "J2",
     "pin": "B5",
     "pin_name": "CC2",
-    "net": "USB_CC2",
-    "x": 468.63,
-    "y": 53.34
+    "net": "USB_CC2"
   },
   {
     "ref": "J2",
     "pin": "B6",
     "pin_name": "D+",
-    "net": "USB_D_P",
-    "x": 468.63,
-    "y": 66.04
+    "net": "USB_D_P"
   },
   {
     "ref": "J2",
     "pin": "B7",
     "pin_name": "D-",
-    "net": "USB_D_N",
-    "x": 468.63,
-    "y": 60.96
+    "net": "USB_D_N"
   },
   {
     "ref": "J2",
     "pin": "B8",
     "pin_name": "SBU2",
-    "net": "NC",
-    "x": 468.63,
-    "y": 76.2
+    "net": "NC"
   },
   {
     "ref": "J2",
     "pin": "B9",
     "pin_name": "VBUS",
-    "net": "VBUS_RAW",
-    "x": 468.63,
-    "y": 45.72
+    "net": "VBUS_RAW"
   },
   {
     "ref": "J2",
     "pin": "B12",
     "pin_name": "GND",
-    "net": "GND",
-    "x": 453.39,
-    "y": 83.82
+    "net": "GND"
   },
   {
     "ref": "J2",
     "pin": "SH",
     "pin_name": "SHIELD",
-    "net": "GND",
-    "x": 445.77,
-    "y": 83.82
-  },
-  {
-    "ref": "U2",
-    "pin": "1",
-    "pin_name": "I1",
-    "net": "M1_IN1",
-    "x": 49.53,
-    "y": 233.67999999999998
-  },
-  {
-    "ref": "U2",
-    "pin": "2",
-    "pin_name": "I2",
-    "net": "M1_IN2",
-    "x": 49.53,
-    "y": 236.22
-  },
-  {
-    "ref": "U2",
-    "pin": "3",
-    "pin_name": "I3",
-    "net": "M1_IN3",
-    "x": 49.53,
-    "y": 238.76
-  },
-  {
-    "ref": "U2",
-    "pin": "4",
-    "pin_name": "I4",
-    "net": "M1_IN4",
-    "x": 49.53,
-    "y": 241.29999999999998
-  },
-  {
-    "ref": "U2",
-    "pin": "5",
-    "pin_name": "I5",
-    "net": "M2_IN1",
-    "x": 49.53,
-    "y": 243.84
-  },
-  {
-    "ref": "U2",
-    "pin": "6",
-    "pin_name": "I6",
-    "net": "M2_IN2",
-    "x": 49.53,
-    "y": 246.38
-  },
-  {
-    "ref": "U2",
-    "pin": "7",
-    "pin_name": "I7",
-    "net": "M2_IN3",
-    "x": 49.53,
-    "y": 248.92
-  },
-  {
-    "ref": "U2",
-    "pin": "8",
-    "pin_name": "GND",
-    "net": "GND",
-    "x": 59.69,
-    "y": 254.0
-  },
-  {
-    "ref": "U2",
-    "pin": "9",
-    "pin_name": "COM",
-    "net": "5V_MOTOR",
-    "x": 69.85,
-    "y": 228.6
-  },
-  {
-    "ref": "U2",
-    "pin": "10",
-    "pin_name": "O7",
-    "net": "M2_PH3",
-    "x": 69.85,
-    "y": 248.92
-  },
-  {
-    "ref": "U2",
-    "pin": "11",
-    "pin_name": "O6",
-    "net": "M2_PH2",
-    "x": 69.85,
-    "y": 246.38
-  },
-  {
-    "ref": "U2",
-    "pin": "12",
-    "pin_name": "O5",
-    "net": "M2_PH1",
-    "x": 69.85,
-    "y": 243.84
-  },
-  {
-    "ref": "U2",
-    "pin": "13",
-    "pin_name": "O4",
-    "net": "M1_PH4",
-    "x": 69.85,
-    "y": 241.29999999999998
-  },
-  {
-    "ref": "U2",
-    "pin": "14",
-    "pin_name": "O3",
-    "net": "M1_PH3",
-    "x": 69.85,
-    "y": 238.76
-  },
-  {
-    "ref": "U2",
-    "pin": "15",
-    "pin_name": "O2",
-    "net": "M1_PH2",
-    "x": 69.85,
-    "y": 236.22
-  },
-  {
-    "ref": "U2",
-    "pin": "16",
-    "pin_name": "O1",
-    "net": "M1_PH1",
-    "x": 69.85,
-    "y": 233.67999999999998
-  },
-  {
-    "ref": "U3",
-    "pin": "1",
-    "pin_name": "I1",
-    "net": "M2_IN4",
-    "x": 160.02,
-    "y": 233.67999999999998
-  },
-  {
-    "ref": "U3",
-    "pin": "2",
-    "pin_name": "I2",
-    "net": "M3_IN1",
-    "x": 160.02,
-    "y": 236.22
-  },
-  {
-    "ref": "U3",
-    "pin": "3",
-    "pin_name": "I3",
-    "net": "M3_IN2",
-    "x": 160.02,
-    "y": 238.76
-  },
-  {
-    "ref": "U3",
-    "pin": "4",
-    "pin_name": "I4",
-    "net": "M3_IN3",
-    "x": 160.02,
-    "y": 241.29999999999998
-  },
-  {
-    "ref": "U3",
-    "pin": "5",
-    "pin_name": "I5",
-    "net": "M3_IN4",
-    "x": 160.02,
-    "y": 243.84
-  },
-  {
-    "ref": "U3",
-    "pin": "6",
-    "pin_name": "I6",
-    "net": "GND",
-    "x": 160.02,
-    "y": 246.38
-  },
-  {
-    "ref": "U3",
-    "pin": "7",
-    "pin_name": "I7",
-    "net": "GND",
-    "x": 160.02,
-    "y": 248.92
-  },
-  {
-    "ref": "U3",
-    "pin": "8",
-    "pin_name": "GND",
-    "net": "GND",
-    "x": 170.18,
-    "y": 254.0
-  },
-  {
-    "ref": "U3",
-    "pin": "9",
-    "pin_name": "COM",
-    "net": "5V_MOTOR",
-    "x": 180.34,
-    "y": 228.6
-  },
-  {
-    "ref": "U3",
-    "pin": "10",
-    "pin_name": "O7",
-    "net": "NC",
-    "x": 180.34,
-    "y": 248.92
-  },
-  {
-    "ref": "U3",
-    "pin": "11",
-    "pin_name": "O6",
-    "net": "NC",
-    "x": 180.34,
-    "y": 246.38
-  },
-  {
-    "ref": "U3",
-    "pin": "12",
-    "pin_name": "O5",
-    "net": "M3_PH4",
-    "x": 180.34,
-    "y": 243.84
-  },
-  {
-    "ref": "U3",
-    "pin": "13",
-    "pin_name": "O4",
-    "net": "M3_PH3",
-    "x": 180.34,
-    "y": 241.29999999999998
-  },
-  {
-    "ref": "U3",
-    "pin": "14",
-    "pin_name": "O3",
-    "net": "M3_PH2",
-    "x": 180.34,
-    "y": 238.76
-  },
-  {
-    "ref": "U3",
-    "pin": "15",
-    "pin_name": "O2",
-    "net": "M3_PH1",
-    "x": 180.34,
-    "y": 236.22
-  },
-  {
-    "ref": "U3",
-    "pin": "16",
-    "pin_name": "O1",
-    "net": "M2_PH4",
-    "x": 180.34,
-    "y": 233.67999999999998
-  },
-  {
-    "ref": "J3",
-    "pin": "1",
-    "pin_name": "Pin_1",
-    "net": "5V_MOTOR",
-    "x": 34.29,
-    "y": 288.29
-  },
-  {
-    "ref": "J3",
-    "pin": "2",
-    "pin_name": "Pin_2",
-    "net": "M1_PH1",
-    "x": 34.29,
-    "y": 290.83
-  },
-  {
-    "ref": "J3",
-    "pin": "3",
-    "pin_name": "Pin_3",
-    "net": "M1_PH2",
-    "x": 34.29,
-    "y": 293.37
-  },
-  {
-    "ref": "J3",
-    "pin": "4",
-    "pin_name": "Pin_4",
-    "net": "M1_PH3",
-    "x": 34.29,
-    "y": 295.91
-  },
-  {
-    "ref": "J3",
-    "pin": "5",
-    "pin_name": "Pin_5",
-    "net": "M1_PH4",
-    "x": 34.29,
-    "y": 298.45
-  },
-  {
-    "ref": "J4",
-    "pin": "1",
-    "pin_name": "Pin_1",
-    "net": "5V_MOTOR",
-    "x": 116.84,
-    "y": 288.29
-  },
-  {
-    "ref": "J4",
-    "pin": "2",
-    "pin_name": "Pin_2",
-    "net": "M2_PH1",
-    "x": 116.84,
-    "y": 290.83
-  },
-  {
-    "ref": "J4",
-    "pin": "3",
-    "pin_name": "Pin_3",
-    "net": "M2_PH2",
-    "x": 116.84,
-    "y": 293.37
-  },
-  {
-    "ref": "J4",
-    "pin": "4",
-    "pin_name": "Pin_4",
-    "net": "M2_PH3",
-    "x": 116.84,
-    "y": 295.91
-  },
-  {
-    "ref": "J4",
-    "pin": "5",
-    "pin_name": "Pin_5",
-    "net": "M2_PH4",
-    "x": 116.84,
-    "y": 298.45
-  },
-  {
-    "ref": "J5",
-    "pin": "1",
-    "pin_name": "Pin_1",
-    "net": "5V_MOTOR",
-    "x": 199.39,
-    "y": 288.29
-  },
-  {
-    "ref": "J5",
-    "pin": "2",
-    "pin_name": "Pin_2",
-    "net": "M3_PH1",
-    "x": 199.39,
-    "y": 290.83
-  },
-  {
-    "ref": "J5",
-    "pin": "3",
-    "pin_name": "Pin_3",
-    "net": "M3_PH2",
-    "x": 199.39,
-    "y": 293.37
-  },
-  {
-    "ref": "J5",
-    "pin": "4",
-    "pin_name": "Pin_4",
-    "net": "M3_PH3",
-    "x": 199.39,
-    "y": 295.91
-  },
-  {
-    "ref": "J5",
-    "pin": "5",
-    "pin_name": "Pin_5",
-    "net": "M3_PH4",
-    "x": 199.39,
-    "y": 298.45
+    "net": "GND"
   },
   {
     "ref": "R3",
     "pin": "1",
     "pin_name": "",
-    "net": "M1_IN1",
-    "x": 24.13,
-    "y": 327.66
+    "net": "M1_IN1"
   },
   {
     "ref": "R3",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 24.13,
-    "y": 335.28000000000003
+    "net": "GND"
   },
   {
     "ref": "R4",
     "pin": "1",
     "pin_name": "",
-    "net": "M1_IN2",
-    "x": 68.58,
-    "y": 327.66
+    "net": "M1_IN2"
   },
   {
     "ref": "R4",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 68.58,
-    "y": 335.28000000000003
+    "net": "GND"
   },
   {
     "ref": "R5",
     "pin": "1",
     "pin_name": "",
-    "net": "M1_IN3",
-    "x": 111.76,
-    "y": 327.66
+    "net": "M1_IN3"
   },
   {
     "ref": "R5",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 111.76,
-    "y": 335.28000000000003
+    "net": "GND"
   },
   {
     "ref": "R6",
     "pin": "1",
     "pin_name": "",
-    "net": "M1_IN4",
-    "x": 156.21,
-    "y": 327.66
+    "net": "M1_IN4"
   },
   {
     "ref": "R6",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 156.21,
-    "y": 335.28000000000003
+    "net": "GND"
   },
   {
     "ref": "R7",
     "pin": "1",
     "pin_name": "",
-    "net": "M2_IN1",
-    "x": 199.39000000000001,
-    "y": 327.66
+    "net": "M2_IN1"
   },
   {
     "ref": "R7",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 199.39000000000001,
-    "y": 335.28000000000003
+    "net": "GND"
   },
   {
     "ref": "R8",
     "pin": "1",
     "pin_name": "",
-    "net": "M2_IN2",
-    "x": 243.84,
-    "y": 327.66
+    "net": "M2_IN2"
   },
   {
     "ref": "R8",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 243.84,
-    "y": 335.28000000000003
+    "net": "GND"
   },
   {
     "ref": "R9",
     "pin": "1",
     "pin_name": "",
-    "net": "M2_IN3",
-    "x": 24.13,
-    "y": 353.06
+    "net": "M2_IN3"
   },
   {
     "ref": "R9",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 24.13,
-    "y": 360.68
+    "net": "GND"
   },
   {
     "ref": "R10",
     "pin": "1",
     "pin_name": "",
-    "net": "M2_IN4",
-    "x": 68.58,
-    "y": 353.06
+    "net": "M2_IN4"
   },
   {
     "ref": "R10",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 68.58,
-    "y": 360.68
+    "net": "GND"
   },
   {
     "ref": "R11",
     "pin": "1",
     "pin_name": "",
-    "net": "M3_IN1",
-    "x": 111.76,
-    "y": 353.06
+    "net": "M3_IN1"
   },
   {
     "ref": "R11",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 111.76,
-    "y": 360.68
+    "net": "GND"
   },
   {
     "ref": "R12",
     "pin": "1",
     "pin_name": "",
-    "net": "M3_IN2",
-    "x": 156.21,
-    "y": 353.06
+    "net": "M3_IN2"
   },
   {
     "ref": "R12",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 156.21,
-    "y": 360.68
+    "net": "GND"
   },
   {
     "ref": "R13",
     "pin": "1",
     "pin_name": "",
-    "net": "M3_IN3",
-    "x": 199.39000000000001,
-    "y": 353.06
+    "net": "M3_IN3"
   },
   {
     "ref": "R13",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 199.39000000000001,
-    "y": 360.68
+    "net": "GND"
   },
   {
     "ref": "R14",
     "pin": "1",
     "pin_name": "",
-    "net": "M3_IN4",
-    "x": 243.84,
-    "y": 353.06
+    "net": "M3_IN4"
   },
   {
     "ref": "R14",
     "pin": "2",
     "pin_name": "",
-    "net": "GND",
-    "x": 243.84,
-    "y": 360.68
+    "net": "GND"
+  },
+  {
+    "ref": "J3",
+    "pin": "1",
+    "pin_name": "Pin_1",
+    "net": "M1_IN1"
+  },
+  {
+    "ref": "J3",
+    "pin": "2",
+    "pin_name": "Pin_2",
+    "net": "M1_IN2"
+  },
+  {
+    "ref": "J3",
+    "pin": "3",
+    "pin_name": "Pin_3",
+    "net": "M1_IN3"
+  },
+  {
+    "ref": "J3",
+    "pin": "4",
+    "pin_name": "Pin_4",
+    "net": "M1_IN4"
+  },
+  {
+    "ref": "J3",
+    "pin": "5",
+    "pin_name": "Pin_5",
+    "net": "5V_MOTOR"
+  },
+  {
+    "ref": "J3",
+    "pin": "6",
+    "pin_name": "Pin_6",
+    "net": "GND"
+  },
+  {
+    "ref": "J4",
+    "pin": "1",
+    "pin_name": "Pin_1",
+    "net": "M2_IN1"
+  },
+  {
+    "ref": "J4",
+    "pin": "2",
+    "pin_name": "Pin_2",
+    "net": "M2_IN2"
+  },
+  {
+    "ref": "J4",
+    "pin": "3",
+    "pin_name": "Pin_3",
+    "net": "M2_IN3"
+  },
+  {
+    "ref": "J4",
+    "pin": "4",
+    "pin_name": "Pin_4",
+    "net": "M2_IN4"
+  },
+  {
+    "ref": "J4",
+    "pin": "5",
+    "pin_name": "Pin_5",
+    "net": "5V_MOTOR"
+  },
+  {
+    "ref": "J4",
+    "pin": "6",
+    "pin_name": "Pin_6",
+    "net": "GND"
+  },
+  {
+    "ref": "J5",
+    "pin": "1",
+    "pin_name": "Pin_1",
+    "net": "M3_IN1"
+  },
+  {
+    "ref": "J5",
+    "pin": "2",
+    "pin_name": "Pin_2",
+    "net": "M3_IN2"
+  },
+  {
+    "ref": "J5",
+    "pin": "3",
+    "pin_name": "Pin_3",
+    "net": "M3_IN3"
+  },
+  {
+    "ref": "J5",
+    "pin": "4",
+    "pin_name": "Pin_4",
+    "net": "M3_IN4"
+  },
+  {
+    "ref": "J5",
+    "pin": "5",
+    "pin_name": "Pin_5",
+    "net": "5V_MOTOR"
+  },
+  {
+    "ref": "J5",
+    "pin": "6",
+    "pin_name": "Pin_6",
+    "net": "GND"
+  },
+  {
+    "ref": "TP1",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "VBUS_RAW"
+  },
+  {
+    "ref": "TP2",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "GND"
+  },
+  {
+    "ref": "TP3",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "TP4",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "GND"
+  },
+  {
+    "ref": "TP5",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "5V_MOTOR"
+  },
+  {
+    "ref": "TP6",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "NRST"
+  },
+  {
+    "ref": "J9",
+    "pin": "1",
+    "pin_name": "Pin_1",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "J9",
+    "pin": "2",
+    "pin_name": "Pin_2",
+    "net": "GND"
+  },
+  {
+    "ref": "J9",
+    "pin": "3",
+    "pin_name": "Pin_3",
+    "net": "HALL1_RAW"
+  },
+  {
+    "ref": "R18",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "R18",
+    "pin": "2",
+    "pin_name": "",
+    "net": "HALL1_RAW"
+  },
+  {
+    "ref": "R21",
+    "pin": "1",
+    "pin_name": "",
+    "net": "HALL1_RAW"
+  },
+  {
+    "ref": "R21",
+    "pin": "2",
+    "pin_name": "",
+    "net": "HALL1_RESERVED"
+  },
+  {
+    "ref": "C12",
+    "pin": "1",
+    "pin_name": "",
+    "net": "HALL1_RESERVED"
+  },
+  {
+    "ref": "C12",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "J10",
+    "pin": "1",
+    "pin_name": "Pin_1",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "J10",
+    "pin": "2",
+    "pin_name": "Pin_2",
+    "net": "GND"
+  },
+  {
+    "ref": "J10",
+    "pin": "3",
+    "pin_name": "Pin_3",
+    "net": "HALL2_RAW"
+  },
+  {
+    "ref": "R19",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "R19",
+    "pin": "2",
+    "pin_name": "",
+    "net": "HALL2_RAW"
+  },
+  {
+    "ref": "R22",
+    "pin": "1",
+    "pin_name": "",
+    "net": "HALL2_RAW"
+  },
+  {
+    "ref": "R22",
+    "pin": "2",
+    "pin_name": "",
+    "net": "HALL2_RESERVED"
+  },
+  {
+    "ref": "C13",
+    "pin": "1",
+    "pin_name": "",
+    "net": "HALL2_RESERVED"
+  },
+  {
+    "ref": "C13",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "J11",
+    "pin": "1",
+    "pin_name": "Pin_1",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "J11",
+    "pin": "2",
+    "pin_name": "Pin_2",
+    "net": "GND"
+  },
+  {
+    "ref": "J11",
+    "pin": "3",
+    "pin_name": "Pin_3",
+    "net": "HALL3_RAW"
+  },
+  {
+    "ref": "R20",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "R20",
+    "pin": "2",
+    "pin_name": "",
+    "net": "HALL3_RAW"
+  },
+  {
+    "ref": "R23",
+    "pin": "1",
+    "pin_name": "",
+    "net": "HALL3_RAW"
+  },
+  {
+    "ref": "R23",
+    "pin": "2",
+    "pin_name": "",
+    "net": "HALL3_RESERVED"
+  },
+  {
+    "ref": "C14",
+    "pin": "1",
+    "pin_name": "",
+    "net": "HALL3_RESERVED"
+  },
+  {
+    "ref": "C14",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
   },
   {
     "ref": "J6",
     "pin": "1",
     "pin_name": "Pin_1",
-    "net": "3V3_NFC_RESERVED",
-    "x": 345.44,
-    "y": 228.6
+    "net": "3V3_NFC_RESERVED"
   },
   {
     "ref": "J6",
     "pin": "2",
     "pin_name": "Pin_2",
-    "net": "GND",
-    "x": 345.44,
-    "y": 231.14
+    "net": "GND"
   },
   {
     "ref": "J6",
     "pin": "3",
     "pin_name": "Pin_3",
-    "net": "SPI1_SCK",
-    "x": 345.44,
-    "y": 233.68
+    "net": "SPI1_SCK"
   },
   {
     "ref": "J6",
     "pin": "4",
     "pin_name": "Pin_4",
-    "net": "SPI1_MOSI",
-    "x": 345.44,
-    "y": 236.22
+    "net": "SPI1_MOSI"
   },
   {
     "ref": "J6",
     "pin": "5",
     "pin_name": "Pin_5",
-    "net": "NFC1_MISO_RAW",
-    "x": 345.44,
-    "y": 238.76
+    "net": "NFC1_MISO_RAW"
   },
   {
     "ref": "J6",
     "pin": "6",
     "pin_name": "Pin_6",
-    "net": "NFC1_CS_N",
-    "x": 345.44,
-    "y": 241.3
+    "net": "NFC1_CS_N"
   },
   {
     "ref": "J6",
     "pin": "7",
     "pin_name": "Pin_7",
-    "net": "NFC1_RST_N",
-    "x": 345.44,
-    "y": 243.84
+    "net": "NFC1_RST_N"
   },
   {
     "ref": "J6",
     "pin": "8",
     "pin_name": "Pin_8",
-    "net": "NFC1_IRQ_N",
-    "x": 345.44,
-    "y": 246.38
+    "net": "NFC1_IRQ_N"
   },
   {
     "ref": "R15",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 326.39,
-    "y": 273.05
+    "net": "3V3_NFC_RESERVED"
   },
   {
     "ref": "R15",
     "pin": "2",
     "pin_name": "",
-    "net": "NFC1_CS_N",
-    "x": 326.39,
-    "y": 280.67
+    "net": "NFC1_CS_N"
+  },
+  {
+    "ref": "R24",
+    "pin": "1",
+    "pin_name": "",
+    "net": "NFC1_RST_N"
+  },
+  {
+    "ref": "R24",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "R27",
+    "pin": "1",
+    "pin_name": "",
+    "net": "NFC1_MISO_RAW"
+  },
+  {
+    "ref": "R27",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U4",
+    "pin": "1",
+    "pin_name": "",
+    "net": "NFC1_CS_N"
+  },
+  {
+    "ref": "U4",
+    "pin": "2",
+    "pin_name": "",
+    "net": "NFC1_MISO_RAW"
+  },
+  {
+    "ref": "U4",
+    "pin": "3",
+    "pin_name": "",
+    "net": "SPI1_MISO"
   },
   {
     "ref": "J7",
     "pin": "1",
     "pin_name": "Pin_1",
-    "net": "3V3_NFC_RESERVED",
-    "x": 438.15000000000003,
-    "y": 228.6
+    "net": "3V3_NFC_RESERVED"
   },
   {
     "ref": "J7",
     "pin": "2",
     "pin_name": "Pin_2",
-    "net": "GND",
-    "x": 438.15000000000003,
-    "y": 231.14
+    "net": "GND"
   },
   {
     "ref": "J7",
     "pin": "3",
     "pin_name": "Pin_3",
-    "net": "SPI1_SCK",
-    "x": 438.15000000000003,
-    "y": 233.68
+    "net": "SPI1_SCK"
   },
   {
     "ref": "J7",
     "pin": "4",
     "pin_name": "Pin_4",
-    "net": "SPI1_MOSI",
-    "x": 438.15000000000003,
-    "y": 236.22
+    "net": "SPI1_MOSI"
   },
   {
     "ref": "J7",
     "pin": "5",
     "pin_name": "Pin_5",
-    "net": "NFC2_MISO_RAW",
-    "x": 438.15000000000003,
-    "y": 238.76
+    "net": "NFC2_MISO_RAW"
   },
   {
     "ref": "J7",
     "pin": "6",
     "pin_name": "Pin_6",
-    "net": "NFC2_CS_N",
-    "x": 438.15000000000003,
-    "y": 241.3
+    "net": "NFC2_CS_N"
   },
   {
     "ref": "J7",
     "pin": "7",
     "pin_name": "Pin_7",
-    "net": "NFC2_RST_N",
-    "x": 438.15000000000003,
-    "y": 243.84
+    "net": "NFC2_RST_N"
   },
   {
     "ref": "J7",
     "pin": "8",
     "pin_name": "Pin_8",
-    "net": "NFC2_IRQ_N",
-    "x": 438.15000000000003,
-    "y": 246.38
+    "net": "NFC2_IRQ_N"
   },
   {
     "ref": "R16",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 419.1,
-    "y": 273.05
+    "net": "3V3_NFC_RESERVED"
   },
   {
     "ref": "R16",
     "pin": "2",
     "pin_name": "",
-    "net": "NFC2_CS_N",
-    "x": 419.1,
-    "y": 280.67
+    "net": "NFC2_CS_N"
+  },
+  {
+    "ref": "R25",
+    "pin": "1",
+    "pin_name": "",
+    "net": "NFC2_RST_N"
+  },
+  {
+    "ref": "R25",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "R28",
+    "pin": "1",
+    "pin_name": "",
+    "net": "NFC2_MISO_RAW"
+  },
+  {
+    "ref": "R28",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U4",
+    "pin": "4",
+    "pin_name": "",
+    "net": "NFC2_CS_N"
+  },
+  {
+    "ref": "U4",
+    "pin": "5",
+    "pin_name": "",
+    "net": "NFC2_MISO_RAW"
+  },
+  {
+    "ref": "U4",
+    "pin": "6",
+    "pin_name": "",
+    "net": "SPI1_MISO"
   },
   {
     "ref": "J8",
     "pin": "1",
     "pin_name": "Pin_1",
-    "net": "3V3_NFC_RESERVED",
-    "x": 530.86,
-    "y": 228.6
+    "net": "3V3_NFC_RESERVED"
   },
   {
     "ref": "J8",
     "pin": "2",
     "pin_name": "Pin_2",
-    "net": "GND",
-    "x": 530.86,
-    "y": 231.14
+    "net": "GND"
   },
   {
     "ref": "J8",
     "pin": "3",
     "pin_name": "Pin_3",
-    "net": "SPI1_SCK",
-    "x": 530.86,
-    "y": 233.68
+    "net": "SPI1_SCK"
   },
   {
     "ref": "J8",
     "pin": "4",
     "pin_name": "Pin_4",
-    "net": "SPI1_MOSI",
-    "x": 530.86,
-    "y": 236.22
+    "net": "SPI1_MOSI"
   },
   {
     "ref": "J8",
     "pin": "5",
     "pin_name": "Pin_5",
-    "net": "NFC3_MISO_RAW",
-    "x": 530.86,
-    "y": 238.76
+    "net": "NFC3_MISO_RAW"
   },
   {
     "ref": "J8",
     "pin": "6",
     "pin_name": "Pin_6",
-    "net": "NFC3_CS_N",
-    "x": 530.86,
-    "y": 241.3
+    "net": "NFC3_CS_N"
   },
   {
     "ref": "J8",
     "pin": "7",
     "pin_name": "Pin_7",
-    "net": "NFC3_RST_N",
-    "x": 530.86,
-    "y": 243.84
+    "net": "NFC3_RST_N"
   },
   {
     "ref": "J8",
     "pin": "8",
     "pin_name": "Pin_8",
-    "net": "NFC3_IRQ_N",
-    "x": 530.86,
-    "y": 246.38
+    "net": "NFC3_IRQ_N"
   },
   {
     "ref": "R17",
     "pin": "1",
     "pin_name": "",
-    "net": "3V3_LOGIC",
-    "x": 511.81,
-    "y": 273.05
+    "net": "3V3_NFC_RESERVED"
   },
   {
     "ref": "R17",
     "pin": "2",
     "pin_name": "",
-    "net": "NFC3_CS_N",
-    "x": 511.81,
-    "y": 280.67
+    "net": "NFC3_CS_N"
+  },
+  {
+    "ref": "R26",
+    "pin": "1",
+    "pin_name": "",
+    "net": "NFC3_RST_N"
+  },
+  {
+    "ref": "R26",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "R29",
+    "pin": "1",
+    "pin_name": "",
+    "net": "NFC3_MISO_RAW"
+  },
+  {
+    "ref": "R29",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U4",
+    "pin": "8",
+    "pin_name": "",
+    "net": "SPI1_MISO"
+  },
+  {
+    "ref": "U4",
+    "pin": "9",
+    "pin_name": "",
+    "net": "NFC3_MISO_RAW"
+  },
+  {
+    "ref": "U4",
+    "pin": "10",
+    "pin_name": "",
+    "net": "NFC3_CS_N"
+  },
+  {
+    "ref": "U4",
+    "pin": "11",
+    "pin_name": "",
+    "net": "NC"
+  },
+  {
+    "ref": "U4",
+    "pin": "12",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U4",
+    "pin": "13",
+    "pin_name": "",
+    "net": "3V3_NFC_RESERVED"
+  },
+  {
+    "ref": "U4",
+    "pin": "7",
+    "pin_name": "GND",
+    "net": "GND"
+  },
+  {
+    "ref": "U4",
+    "pin": "14",
+    "pin_name": "VCC",
+    "net": "3V3_NFC_RESERVED"
+  },
+  {
+    "ref": "C15",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_NFC_RESERVED"
+  },
+  {
+    "ref": "C15",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "SW1",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "NRST"
+  },
+  {
+    "ref": "SW1",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+  },
+  {
+    "ref": "R34",
+    "pin": "1",
+    "pin_name": "",
+    "net": "VALID_LED_RESERVED"
+  },
+  {
+    "ref": "R34",
+    "pin": "2",
+    "pin_name": "",
+    "net": "VALID_LED_A"
+  },
+  {
+    "ref": "J12",
+    "pin": "1",
+    "pin_name": "Pin_1",
+    "net": "VALID_LED_A"
+  },
+  {
+    "ref": "J12",
+    "pin": "2",
+    "pin_name": "Pin_2",
+    "net": "GND"
+  },
+  {
+    "ref": "R30",
+    "pin": "1",
+    "pin_name": "",
+    "net": "VBUS_RAW"
+  },
+  {
+    "ref": "R30",
+    "pin": "2",
+    "pin_name": "",
+    "net": "LED1_A"
+  },
+  {
+    "ref": "D1",
+    "pin": "1",
+    "pin_name": "K",
+    "net": "GND"
+  },
+  {
+    "ref": "D1",
+    "pin": "2",
+    "pin_name": "A",
+    "net": "LED1_A"
+  },
+  {
+    "ref": "R31",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "R31",
+    "pin": "2",
+    "pin_name": "",
+    "net": "LED2_A"
+  },
+  {
+    "ref": "D2",
+    "pin": "1",
+    "pin_name": "K",
+    "net": "GND"
+  },
+  {
+    "ref": "D2",
+    "pin": "2",
+    "pin_name": "A",
+    "net": "LED2_A"
+  },
+  {
+    "ref": "R32",
+    "pin": "1",
+    "pin_name": "",
+    "net": "QUAL_LED_RESERVED"
+  },
+  {
+    "ref": "R32",
+    "pin": "2",
+    "pin_name": "",
+    "net": "LED3_A"
+  },
+  {
+    "ref": "D3",
+    "pin": "1",
+    "pin_name": "K",
+    "net": "GND"
+  },
+  {
+    "ref": "D3",
+    "pin": "2",
+    "pin_name": "A",
+    "net": "LED3_A"
+  },
+  {
+    "ref": "R33",
+    "pin": "1",
+    "pin_name": "",
+    "net": "HEARTBEAT_RESERVED"
+  },
+  {
+    "ref": "R33",
+    "pin": "2",
+    "pin_name": "",
+    "net": "LED4_A"
+  },
+  {
+    "ref": "D4",
+    "pin": "1",
+    "pin_name": "K",
+    "net": "GND"
+  },
+  {
+    "ref": "D4",
+    "pin": "2",
+    "pin_name": "A",
+    "net": "LED4_A"
+  },
+  {
+    "ref": "R36",
+    "pin": "1",
+    "pin_name": "",
+    "net": "INPUT_UVLO"
+  },
+  {
+    "ref": "R36",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "R38",
+    "pin": "1",
+    "pin_name": "",
+    "net": "INPUT_OVLO"
+  },
+  {
+    "ref": "R38",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "C17",
+    "pin": "1",
+    "pin_name": "",
+    "net": "VBUS_RAW"
+  },
+  {
+    "ref": "C17",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "D5",
+    "pin": "1",
+    "pin_name": "A1",
+    "net": "VBUS_RAW"
+  },
+  {
+    "ref": "D5",
+    "pin": "2",
+    "pin_name": "A2",
+    "net": "GND"
+  },
+  {
+    "ref": "C18",
+    "pin": "1",
+    "pin_name": "",
+    "net": "5V_PROTECTED"
+  },
+  {
+    "ref": "C18",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "R40",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "R40",
+    "pin": "2",
+    "pin_name": "",
+    "net": "POWER_FAULT_RESERVED"
+  },
+  {
+    "ref": "U6",
+    "pin": "3",
+    "pin_name": "VIN",
+    "net": "5V_PROTECTED"
+  },
+  {
+    "ref": "U6",
+    "pin": "1",
+    "pin_name": "GND",
+    "net": "GND"
+  },
+  {
+    "ref": "U6",
+    "pin": "2",
+    "pin_name": "VOUT_TAB",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "C19",
+    "pin": "1",
+    "pin_name": "",
+    "net": "5V_PROTECTED"
+  },
+  {
+    "ref": "C19",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "C21",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "C21",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U7",
+    "pin": "1",
+    "pin_name": "IN",
+    "net": "5V_PROTECTED"
+  },
+  {
+    "ref": "U7",
+    "pin": "3",
+    "pin_name": "EN",
+    "net": "MOTOR_EN_RESERVED"
+  },
+  {
+    "ref": "U7",
+    "pin": "5",
+    "pin_name": "ILIM",
+    "net": "MOTOR_ILIM"
+  },
+  {
+    "ref": "U7",
+    "pin": "6",
+    "pin_name": "OUT",
+    "net": "5V_MOTOR"
+  },
+  {
+    "ref": "U7",
+    "pin": "4",
+    "pin_name": "FAULT_N",
+    "net": "POWER_FAULT_RESERVED"
+  },
+  {
+    "ref": "U7",
+    "pin": "2",
+    "pin_name": "GND",
+    "net": "GND"
+  },
+  {
+    "ref": "R41",
+    "pin": "1",
+    "pin_name": "",
+    "net": "MOTOR_EN_RESERVED"
+  },
+  {
+    "ref": "R41",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "R42",
+    "pin": "1",
+    "pin_name": "",
+    "net": "MOTOR_ILIM"
+  },
+  {
+    "ref": "R42",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "C23",
+    "pin": "1",
+    "pin_name": "",
+    "net": "5V_PROTECTED"
+  },
+  {
+    "ref": "C23",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "C24",
+    "pin": "1",
+    "pin_name": "",
+    "net": "5V_MOTOR"
+  },
+  {
+    "ref": "C24",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "C25",
+    "pin": "1",
+    "pin_name": "",
+    "net": "5V_MOTOR"
+  },
+  {
+    "ref": "C25",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U8",
+    "pin": "1",
+    "pin_name": "VIN",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "U8",
+    "pin": "3",
+    "pin_name": "ON",
+    "net": "NFC_EN_RESERVED"
+  },
+  {
+    "ref": "U8",
+    "pin": "4",
+    "pin_name": "CT",
+    "net": "NFC_CT"
+  },
+  {
+    "ref": "U8",
+    "pin": "6",
+    "pin_name": "VOUT",
+    "net": "3V3_NFC_RESERVED"
+  },
+  {
+    "ref": "U8",
+    "pin": "5",
+    "pin_name": "QOD",
+    "net": "NFC_QOD"
+  },
+  {
+    "ref": "U8",
+    "pin": "2",
+    "pin_name": "GND",
+    "net": "GND"
+  },
+  {
+    "ref": "R43",
+    "pin": "1",
+    "pin_name": "",
+    "net": "NFC_EN_RESERVED"
+  },
+  {
+    "ref": "R43",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "R44",
+    "pin": "1",
+    "pin_name": "",
+    "net": "NFC_QOD"
+  },
+  {
+    "ref": "R44",
+    "pin": "2",
+    "pin_name": "",
+    "net": "3V3_NFC_RESERVED"
+  },
+  {
+    "ref": "C26",
+    "pin": "1",
+    "pin_name": "",
+    "net": "NFC_CT"
+  },
+  {
+    "ref": "C26",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "C27",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "C27",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "C28",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_NFC_RESERVED"
+  },
+  {
+    "ref": "C28",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U13",
+    "pin": "1",
+    "pin_name": "NC",
+    "net": "NC"
+  },
+  {
+    "ref": "U13",
+    "pin": "2",
+    "pin_name": "",
+    "net": "VBUS_DIV"
+  },
+  {
+    "ref": "U13",
+    "pin": "3",
+    "pin_name": "GND",
+    "net": "GND"
+  },
+  {
+    "ref": "U13",
+    "pin": "4",
+    "pin_name": "",
+    "net": "VBUS_PRESENT"
+  },
+  {
+    "ref": "U13",
+    "pin": "5",
+    "pin_name": "VCC",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "R45",
+    "pin": "1",
+    "pin_name": "",
+    "net": "5V_PROTECTED"
+  },
+  {
+    "ref": "R45",
+    "pin": "2",
+    "pin_name": "",
+    "net": "VBUS_DIV"
+  },
+  {
+    "ref": "R46",
+    "pin": "1",
+    "pin_name": "",
+    "net": "VBUS_DIV"
+  },
+  {
+    "ref": "R46",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "C29",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_LOGIC"
+  },
+  {
+    "ref": "C29",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "C30",
+    "pin": "1",
+    "pin_name": "",
+    "net": "VBUS_DIV"
+  },
+  {
+    "ref": "C30",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U5",
+    "pin": "1",
+    "pin_name": "GND",
+    "net": "GND"
+  },
+  {
+    "ref": "U5",
+    "pin": "2",
+    "pin_name": "dV/dT",
+    "net": "INPUT_DVDT"
+  },
+  {
+    "ref": "U5",
+    "pin": "3",
+    "pin_name": "EN/UVLO",
+    "net": "INPUT_UVLO"
+  },
+  {
+    "ref": "U5",
+    "pin": "4",
+    "pin_name": "VIN",
+    "net": "VBUS_IDEAL"
+  },
+  {
+    "ref": "U5",
+    "pin": "5",
+    "pin_name": "OUT",
+    "net": "5V_PROTECTED"
+  },
+  {
+    "ref": "U5",
+    "pin": "6",
+    "pin_name": "~{FLT}",
+    "net": "POWER_FAULT_RESERVED"
+  },
+  {
+    "ref": "U5",
+    "pin": "7",
+    "pin_name": "ILM",
+    "net": "INPUT_ILM"
+  },
+  {
+    "ref": "U5",
+    "pin": "8",
+    "pin_name": "OVLO/OVCSEL",
+    "net": "INPUT_OVLO"
+  },
+  {
+    "ref": "U5",
+    "pin": "9",
+    "pin_name": "GND",
+    "net": "GND"
+  },
+  {
+    "ref": "R35",
+    "pin": "1",
+    "pin_name": "",
+    "net": "VBUS_IDEAL"
+  },
+  {
+    "ref": "R35",
+    "pin": "2",
+    "pin_name": "",
+    "net": "INPUT_UVLO"
+  },
+  {
+    "ref": "R37",
+    "pin": "1",
+    "pin_name": "",
+    "net": "VBUS_IDEAL"
+  },
+  {
+    "ref": "R37",
+    "pin": "2",
+    "pin_name": "",
+    "net": "INPUT_OVLO"
+  },
+  {
+    "ref": "R39",
+    "pin": "1",
+    "pin_name": "",
+    "net": "INPUT_ILM"
+  },
+  {
+    "ref": "R39",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "C16",
+    "pin": "1",
+    "pin_name": "",
+    "net": "INPUT_DVDT"
+  },
+  {
+    "ref": "C16",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U14",
+    "pin": "1",
+    "pin_name": "VCAP",
+    "net": "IDEAL_VCAP"
+  },
+  {
+    "ref": "U14",
+    "pin": "2",
+    "pin_name": "GND",
+    "net": "GND"
+  },
+  {
+    "ref": "U14",
+    "pin": "3",
+    "pin_name": "EN",
+    "net": "VBUS_RAW"
+  },
+  {
+    "ref": "U14",
+    "pin": "4",
+    "pin_name": "CATHODE",
+    "net": "VBUS_IDEAL"
+  },
+  {
+    "ref": "U14",
+    "pin": "5",
+    "pin_name": "GATE",
+    "net": "IDEAL_GATE"
+  },
+  {
+    "ref": "U14",
+    "pin": "6",
+    "pin_name": "ANODE",
+    "net": "VBUS_RAW"
+  },
+  {
+    "ref": "Q1",
+    "pin": "1",
+    "pin_name": "G",
+    "net": "IDEAL_GATE"
+  },
+  {
+    "ref": "Q1",
+    "pin": "2",
+    "pin_name": "S",
+    "net": "VBUS_RAW"
+  },
+  {
+    "ref": "Q1",
+    "pin": "3",
+    "pin_name": "D",
+    "net": "VBUS_IDEAL"
+  },
+  {
+    "ref": "C31",
+    "pin": "1",
+    "pin_name": "",
+    "net": "IDEAL_VCAP"
+  },
+  {
+    "ref": "C31",
+    "pin": "2",
+    "pin_name": "",
+    "net": "VBUS_RAW"
+  },
+  {
+    "ref": "C32",
+    "pin": "1",
+    "pin_name": "",
+    "net": "VBUS_IDEAL"
+  },
+  {
+    "ref": "C32",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U9",
+    "pin": "1",
+    "pin_name": "NC",
+    "net": "NC"
+  },
+  {
+    "ref": "U9",
+    "pin": "2",
+    "pin_name": "NC",
+    "net": "NC"
+  },
+  {
+    "ref": "U9",
+    "pin": "3",
+    "pin_name": "",
+    "net": "USB_D_P"
+  },
+  {
+    "ref": "U9",
+    "pin": "4",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U9",
+    "pin": "5",
+    "pin_name": "",
+    "net": "USB_D_N"
+  },
+  {
+    "ref": "U10",
+    "pin": "1",
+    "pin_name": "NC",
+    "net": "NC"
+  },
+  {
+    "ref": "U10",
+    "pin": "2",
+    "pin_name": "NC",
+    "net": "NC"
+  },
+  {
+    "ref": "U10",
+    "pin": "3",
+    "pin_name": "",
+    "net": "USB_CC1"
+  },
+  {
+    "ref": "U10",
+    "pin": "4",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U10",
+    "pin": "5",
+    "pin_name": "",
+    "net": "USB_CC2"
+  },
+  {
+    "ref": "U11",
+    "pin": "1",
+    "pin_name": "NC",
+    "net": "NC"
+  },
+  {
+    "ref": "U11",
+    "pin": "2",
+    "pin_name": "NC",
+    "net": "NC"
+  },
+  {
+    "ref": "U11",
+    "pin": "3",
+    "pin_name": "",
+    "net": "HALL1_RAW"
+  },
+  {
+    "ref": "U11",
+    "pin": "4",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U11",
+    "pin": "5",
+    "pin_name": "",
+    "net": "HALL2_RAW"
+  },
+  {
+    "ref": "U12",
+    "pin": "1",
+    "pin_name": "NC",
+    "net": "NC"
+  },
+  {
+    "ref": "U12",
+    "pin": "2",
+    "pin_name": "NC",
+    "net": "NC"
+  },
+  {
+    "ref": "U12",
+    "pin": "3",
+    "pin_name": "",
+    "net": "HALL3_RAW"
+  },
+  {
+    "ref": "U12",
+    "pin": "4",
+    "pin_name": "",
+    "net": "GND"
+  },
+  {
+    "ref": "U12",
+    "pin": "5",
+    "pin_name": "",
+    "net": "NC"
   }
 ]

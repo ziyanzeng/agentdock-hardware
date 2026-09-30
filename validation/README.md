@@ -1,29 +1,13 @@
-# Validation evidence
+# Verification evidence
 
-[中文](../docs/zh/validation.md) · [Status](../STATUS.md) · [Test procedure](../docs/assembly-validation.md)
+[中文](../docs/zh/validation.md) · [Current record](verification.json) · [v0.1.0](../releases/v0.1.0/README.md)
 
-## Current machine record
+The current root LDO project was checked with KiCad 10.0.6. Mainboard: **0 ERC errors/warnings, 0 DRC errors, 0 unconnected, 0 parity issues**, plus **two active, user-accepted USB `silk_edge_clearance` warnings**. These are not hidden by exclusions. The strict `hardware_checks_passed` aggregate remains false and `verify` exits 1. Geometry, all reviewed physical pin assignments and routing-width checks pass. The three schematic-only power flags are not physical footprints.
 
-[verification.json](verification.json) binds the current KiCad ERC, DRC and geometry checks to exact input hashes, tool version, command exit codes and output hashes. [erc.json](erc.json), [drc.json](drc.json) and [geometry.json](geometry.json) are its native/current outputs. `python3 tools/hw.py status --json` checks freshness without rerunning CAD.
+The Hall probe has zero ERC/DRC/unconnected/parity findings; its independent eight-pad, 12 × 18 mm, two-layer geometry/width audit passes. Physical magnetic and harness checks are still pending.
 
-Current physical tests: **not performed**. A repository integrity pass means the declared facts and files agree, not that the circuit is complete. The native verification command returns failure while actual ERC findings remain.
+[verification.json](verification.json) binds exact design/tool inputs and outputs by SHA-256. `source_commit` gives parent provenance; hashes identify the actual checked bytes. `python3 tools/hw.py status --json` verifies freshness. After native changes run `verify --record`, then `docs` and `check`. Repository checks validate consistency, not electrical or physical acceptance.
 
-## Scope and limitations
+Current visual exports: [readable main schematic](../releases/v0.1.0/mainboard-readable.pdf), [front PCB](../releases/v0.1.0/pcb-front.svg), [compact Hall view](../proposals/hall-probe-readability/review/README.md). Older R1 PDFs, layout-refinement records and placement exports in this directory preserve historical evidence; they must not be substituted for the root LDO design. The [release manifest](../releases/v0.1.0/manifest.json) records promotion, readable-view equivalence and the policy adaptation.
 
-- Routed/imported subset only; J3–J8 are logical connectors excluded from PCB.
-- Power/protection, Hall, MISO buffer and final connectors remain incomplete.
-- DRC advisory categories disabled in the existing project: missing courtyard, track endpoint not centered on via, tuning-profile geometry, symbol footprint-filter mismatch, and footprint type/pad-type mismatch. No per-item exclusions were added for this migration.
-- No manufacturer stackup, USB controlled-impedance acceptance, current-capacity acceptance or final enclosure fit is established.
-- Verification is read-only for native design files; refill zones and save deliberately before verifying an actual copper edit.
-
-## Review outputs
-
-[Schematic PDF](agentslot_g431_schematic.pdf) · [PCB PDF](PCB_LAYOUT_R1.pdf) · [PCB SVG](pcb-preview.svg) · [Netlist](agentslot_g431.net) · [Pin intent](pin_net_intent.json) · [STEP](../mechanical/agentslot_g431_R1_placement.step)
-
-The PDF/STEP/netlist exports were retained from the R1 design whose native bytes were preserved by the directory migration. The SVG is a new plot of that same PCB. [Migration baseline](migration-baseline.json) identifies the pre-migration source commit and design hashes. These exports are review artifacts, not Gerber/drill manufacturing outputs.
-
-## Historical evidence
-
-`final_verification.json`, `drc_routed.json`, `erc_current.rpt` and `schematic_review.png` retain earlier R1 evidence. Paths inside the old record refer to the pre-migration layout. They are provenance, not the current verification interface; use `verification.json` for current freshness.
-
-For a new result, run `python3 tools/hw.py verify --record`, then `python3 tools/hw.py docs` and `python3 tools/hw.py check`. Record real bench results separately using the validation Issue form and the fields in the test procedure; do not change `physical_validation_performed` based on a CAD check.
+Ignored advisory DRC categories are listed in the native record; an absence of findings does not test disabled categories. No Gerber/drill manufacturing package, bench result or fabrication approval is included.

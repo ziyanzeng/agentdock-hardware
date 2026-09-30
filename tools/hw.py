@@ -77,8 +77,10 @@ def csv_text(language):
 
 def design_inputs():
     paths=sorted(p for p in (ROOT/'pcb').rglob('*') if p.is_file() and
-                 (p.suffix in ('.kicad_pcb','.kicad_sch','.kicad_pro','.kicad_mod') or p.name=='fp-lib-table'))
-    paths += [ROOT/'validation/pin_net_intent.json',ROOT/'tools/kicad_geometry.py',ROOT/'tools/hw.py']
+                 not any(part.startswith(('.', '~')) or part.endswith('-backups') for part in p.relative_to(ROOT/'pcb').parts) and
+                 (p.suffix in ('.kicad_pcb','.kicad_sch','.kicad_pro','.kicad_mod','.kicad_sym') or p.name in ('fp-lib-table','sym-lib-table')))
+    paths += [ROOT/'validation/pin_net_intent.json', ROOT/'validation/hall_probe_pin_intent.json', ROOT/'pcb/routing-policy.json',
+              ROOT/'tools/kicad_geometry.py', ROOT/'tools/hall_probe_geometry.py', ROOT/'tools/routing_widths.py', ROOT/'tools/hw.py']
     return {str(p.relative_to(ROOT)):sha(p) for p in paths}
 
 def evidence_status():
@@ -98,14 +100,14 @@ def status():
                 physical_validation_performed=p['physical_validation_performed'],modules=p['modules'],blockers=p['blockers'],paths=p['paths'],evidence=evidence_status())
 
 def summary_markdown(language, prefix=''):
-    e=evidence_status();c=e.get('counts',{})
+    e=evidence_status();c=e.get('counts',{});revision=read_json('project.json')['revision']
     if language=='zh':
-        return (f"**R1 审阅版 · 尚未达到制造条件 · 未进行实物验证。**\n\n证据状态：`{e['freshness']}`。"
-                f"ERC **{c.get('erc_errors','?')} 错误 / {c.get('erc_warnings','?')} 警告**；DRC **{c.get('drc_violations','?')}**，"
+        return (f"**{revision} 设计基线 · 尚未达到制造条件 · 未进行实物验证。**\n\n证据状态：`{e['freshness']}`。"
+                f"ERC **{c.get('erc_errors','?')} 错误 / {c.get('erc_warnings','?')} 警告**；DRC 活动问题 **{c.get('drc_violations','?')}**（逐项忽略 **{c.get('drc_exclusions',0)}**），"
                 f"未连线 **{c.get('unconnected','?')}**，一致性问题 **{c.get('schematic_parity','?')}**。\n\n"
                 f"[检查记录]({prefix}validation/verification.json) · [当前状态]({prefix}STATUS.md)\n")
-    return (f"**R1 review · Not fabrication ready · Physical hardware validation not performed.**\n\nEvidence: `{e['freshness']}`. "
-            f"ERC **{c.get('erc_errors','?')} errors / {c.get('erc_warnings','?')} warnings**; DRC **{c.get('drc_violations','?')}**, "
+    return (f"**{revision} design baseline · Not fabrication ready · Physical hardware validation not performed.**\n\nEvidence: `{e['freshness']}`. "
+            f"ERC **{c.get('erc_errors','?')} errors / {c.get('erc_warnings','?')} warnings**; active DRC **{c.get('drc_violations','?')}** (individual exclusions **{c.get('drc_exclusions',0)}**), "
             f"unconnected **{c.get('unconnected','?')}**, schematic parity **{c.get('schematic_parity','?')}**.\n\n"
             f"[Verification record]({prefix}validation/verification.json) · [Current status]({prefix}STATUS.md)\n")
 
@@ -126,10 +128,10 @@ def generated_status(language):
         if b['issue_url']:title=f"[{title}]({b['issue_url']})"
         lines.append(f"- [ ] **{b['priority']} — {title}**: {b['description_zh' if zh else 'description']}")
     lines += ['','## 证据适用范围' if zh else '## Evidence scope','',
-              '布线检查覆盖已导入的 PCB 子集。J3–J8 逻辑连接器与缺失的电源、保护和缓冲器等模块不能由零未连线证明完成。' if zh else
-              'Routing checks cover the imported PCB subset. Logical J3–J8 connectors and omitted power, protection and buffer circuits are not proven complete by zero unconnected items.','',
-              '`check` 验证仓库一致性；`verify` 执行硬件检查。当前 ERC 问题使 `verify` 返回 1。' if zh else
-              '`check` verifies repository integrity; `verify` runs hardware checks. Current ERC findings make `verify` return 1.','',
+              '已选 LDO 主板包含电源保护、VBUS 检测、电机/NFC/Hall 接口及独立 Hall 探头。零未连接不代表实测、最终线束或制造验收通过；两条可见 USB 丝印板边警告为本设计基线接受项。' if zh else
+              'The selected LDO mainboard includes power/protection, VBUS sensing, motor/NFC/Hall interfaces and the separate Hall probe. Zero unconnected items does not establish physical validation, final harness acceptance or fabrication readiness. The two visible USB silkscreen edge warnings are accepted for this design baseline.','',
+              '`check` 验证仓库一致性；`verify` 执行硬件检查。保留的两条丝印警告使严格的 `verify` 返回 1；需阅读报告，不能只看退出码。' if zh else
+              '`check` verifies repository integrity; `verify` runs hardware checks. The two retained silkscreen warnings make strict `verify` return 1; inspect the report, not just the exit code.','',
               '[装配验证](assembly-validation.md) · [验证范围和忽略项](validation.md)' if zh else
               '[Assembly and validation](docs/assembly-validation.md) · [Verification scope and ignored checks](validation/README.md)','']
     return '\n'.join(lines)
@@ -231,7 +233,7 @@ def check():
         if e['freshness']!='current':errors.append('Verification evidence is '+e['freshness'])
         p=read_json('project.json')
         if p['fabrication_ready'] or p['physical_validation_performed']:
-            errors.append('R1 requires a new reviewed acceptance record before fabrication or physical acceptance can be claimed')
+            errors.append('The design requires a new reviewed acceptance record before fabrication or physical acceptance can be claimed')
         errors+=check_links(repo_files())
     except (KeyError,ValueError,OSError,zipfile.BadZipFile) as exc:errors.append(str(exc))
     return dict(schema_version=1,repository_integrity_passed=not errors,errors=errors,hardware_readiness='review_only',fabrication_ready=False)
@@ -246,6 +248,15 @@ def discover_tools():
     if not cli:raise RuntimeError('KiCad CLI missing. Install KiCad 10.0.6 or set KICAD_CLI.')
     return cli,python
 
+def drc_counts(report):
+    # Keep approved exclusions visible without reporting them as unresolved findings.
+    result={}
+    for source,target in [('violations','drc_violations'),('unconnected_items','unconnected'),('schematic_parity','schematic_parity')]:
+        result[target]=sum(not v.get('excluded',False) for v in report[source])
+    result['drc_exclusions']=sum(v.get('excluded',False) for key in ('violations','unconnected_items','schematic_parity') for v in report[key])
+    return result
+
+
 def verify(record=False):
     cli,python=discover_tools();p=read_json('project.json')
     version=subprocess.run([cli,'version'],capture_output=True,text=True,check=True).stdout.strip()
@@ -256,11 +267,14 @@ def verify(record=False):
         commands=[
             [cli,'sch','erc','--format','json','--severity-all','--exit-code-violations','-o',str(out/'erc.json'),str(ROOT/p['paths']['schematic'])],
             [cli,'pcb','drc','--format','json','--schematic-parity','--severity-all','--exit-code-violations','-o',str(out/'drc.json'),str(ROOT/p['paths']['pcb'])],
-            [python,str(ROOT/'tools/kicad_geometry.py'),str(ROOT),str(out/'geometry.json')]]
+            [python,str(ROOT/'tools/kicad_geometry.py'),str(ROOT),str(out/'geometry.json')],
+            [cli,'sch','erc','--format','json','--severity-all','--exit-code-violations','-o',str(out/'hall_probe_erc.json'),str(ROOT/'pcb/hall_probe.kicad_sch')],
+            [cli,'pcb','drc','--format','json','--schematic-parity','--severity-all','--exit-code-violations','-o',str(out/'hall_probe_drc.json'),str(ROOT/'pcb/hall_probe.kicad_pcb')],
+            [python,str(ROOT/'tools/hall_probe_geometry.py'),str(ROOT),str(out/'hall_probe_geometry.json')]]
         logs=[]
-        for command,name in zip(commands,['erc','drc','geometry']):
+        for command,name in zip(commands,['erc','drc','geometry','hall_probe_erc','hall_probe_drc','hall_probe_geometry']):
             run=subprocess.run(command,cwd=ROOT,capture_output=True,text=True)
-            expected_codes=(0,1) if name=='geometry' else (0,5)
+            expected_codes=(0,1) if name.endswith('geometry') else (0,5)
             if run.returncode not in expected_codes:
                 raise RuntimeError(f'{name} tool failed (exit {run.returncode}): {(run.stderr+run.stdout)[-1500:]}')
             if not (out/f'{name}.json').exists():raise RuntimeError(f'{name} produced no report (exit {run.returncode}): {(run.stderr+run.stdout)[-1500:]}')
@@ -269,16 +283,21 @@ def verify(record=False):
         erc=json.loads((out/'erc.json').read_text());drc=json.loads((out/'drc.json').read_text());geo=json.loads((out/'geometry.json').read_text())
         findings=[v for sheet in erc['sheets'] for v in sheet['violations']]
         counts=dict(erc_errors=sum(v['severity']=='error' for v in findings),erc_warnings=sum(v['severity']=='warning' for v in findings),
-                    drc_violations=len(drc['violations']),unconnected=len(drc['unconnected_items']),schematic_parity=len(drc['schematic_parity']))
-        passed=not any(counts.values()) and geo['passed'] and all(l['exit_code']==0 for l in logs)
+                    **drc_counts(drc))
+        passed=not any(v for key,v in counts.items() if key!='drc_exclusions') and geo['passed'] and all(
+            l['exit_code']==0 or (l['name']=='drc' and l['exit_code']==5 and counts['drc_exclusions']>0) for l in logs)
+        probe_erc=json.loads((out/'hall_probe_erc.json').read_text());probe_drc=json.loads((out/'hall_probe_drc.json').read_text());probe_geo=json.loads((out/'hall_probe_geometry.json').read_text())
+        probe_findings=[v for sheet in probe_erc['sheets'] for v in sheet['violations']]
+        probe_counts=dict(erc_errors=sum(v['severity']=='error' for v in probe_findings),erc_warnings=sum(v['severity']=='warning' for v in probe_findings),**drc_counts(probe_drc))
+        passed=passed and not any(probe_counts.values()) and probe_geo['passed']
         result=dict(schema_version=1,revision=p['revision'],checked_at=datetime.now(timezone.utc).isoformat(),kicad_version=version,
                     source_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),input_sha256=before,
                     constraints={'board_target_mm':p['board_target_mm'],'copper_layers':p['copper_layers']},commands=logs,counts=counts,
-                    geometry=geo,ignored_drc_categories=drc.get('ignored_checks',[]),hardware_checks_passed=passed,
+                    geometry=geo,hall_probe={'counts':probe_counts,'geometry':probe_geo},ignored_drc_categories=drc.get('ignored_checks',[]),hardware_checks_passed=passed,
                     fabrication_ready=False,physical_validation_performed=False)
         if record:
             outputs={}
-            for name in ['erc.json','drc.json','geometry.json']:
+            for name in ['erc.json','drc.json','geometry.json','hall_probe_erc.json','hall_probe_drc.json','hall_probe_geometry.json']:
                 target=ROOT/'validation'/name;shutil.copyfile(out/name,target);outputs[str(target.relative_to(ROOT))]=sha(target)
             result['output_sha256']=outputs;write_json(ROOT/p['paths']['evidence'],result)
         return result

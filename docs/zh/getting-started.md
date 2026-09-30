@@ -1,10 +1,8 @@
-# 快速开始
+# 快速上手
 
 [English](../getting-started.md) · [首页](README.md)
 
-## 不安装 CAD 也能审阅
-
-按首页用 SSH 克隆。Python 3.11+ 即可运行状态、一致性和回归检查。先看[状态](STATUS.md)、[原理图 PDF](../../validation/agentslot_g431_schematic.pdf)、[PCB PDF](../../validation/PCB_LAYOUT_R1.pdf)及[BOM](bom.md)。
+先看 [v0.1.0](../../releases/v0.1.0/README.zh-CN.md)、[易读原理图 PDF](../../releases/v0.1.0/mainboard-readable.pdf)、[PCB 预览](../../releases/v0.1.0/pcb-front.svg)、[装配清单](../../bom/assembly-v0.1.0.zh-CN.md)及[当前状态](STATUS.md)。只读仓库检查只需 Python 3.11+：
 
 ```bash
 python3 tools/hw.py status --json
@@ -12,15 +10,11 @@ python3 tools/hw.py check
 python3 -m unittest discover -s tools/tests
 ```
 
-## 打开设计
+安装 **KiCad 10.0.6** 及标准库。打开 `pcb/agentslot_g431.kicad_pro`；紧凑审阅用 `pcb/agentslot_g431_readability_improvement.kicad_pro`。应看到 **60×100 mm、四层、117 个封装**。保留旧文件名前缀用于工程关联。易读版是独立原理图，不是第二个 PCB 源；后续修改需维持两图电气等价。
 
-安装 **KiCad 10.0.6** 及符号、封装、3D 标准库。用项目管理器打开 `pcb/agentslot_g431.kicad_pro`，再进入原理图与 PCB。保留原 basename 以维持关联。`pcb/fp-lib-table` 和 `${KIPRJMOD}` 定位本地 AgentDock USB 封装，标准模型使用 `${KICAD10_3DMODEL_DIR}`。
+J2 使用作业中的标准 USB4085 封装，标准 3D 库使用 `${KICAD10_3DMODEL_DIR}`。模型缺失表示库设置或器件未建模，不代表外壳完成。编辑前读[接口](interfaces.md)，协调共享文件，并保存关闭旧编辑器。
 
-检查点：一张 A2 原理图、50 × 100 mm 四层板、37 个封装（含四个暂定孔）。标准 3D 模型缺失表示库安装不全；整机外壳本就尚未在此完成。
-
-编辑前阅读[接口约定](interfaces.md)并在 Issue 协调文件。外部修改前保存并关闭旧编辑器，从新路径重新打开；不要用仍打开的旧根目录工程覆盖迁移后的项目。
-
-## 生成 BOM
+[BOM 说明](bom.md)区分当前按位号列出的装配清单与历史采购表。先有意核对中英文源数据，再重新导出采购表：
 
 ```bash
 python3 -m venv .venv
@@ -30,10 +24,6 @@ python3 tools/hw.py bom
 python3 tools/hw.py bom --check
 ```
 
-Windows 使用 `.venv\Scripts\activate` 激活，随后相同 Python 命令即可。不依赖 Codex、本机软链接或云服务。修改主数据 catalog.json，而非 Excel 输出。
+Windows 激活命令为 `.venv\Scripts\activate`。应改目录源数据而不是生成的工作簿；旧采购表并非完整 v0.1.0 订购清单。
 
-## 刷新电气证据
-
-保存设计后运行 `python3 tools/hw.py verify --record`。`KICAD_CLI` 和 `KICAD_PYTHON` 可指定 CLI 与有匹配 pcbnew 的解释器；自动识别标准 Mac 安装，其余系统未在 PATH 时显式设置。当前 ERC 问题使命令返回 1，但完整检查结果仍会记录。工具故障返回 2，保留旧记录。
-
-随后运行 `python3 tools/hw.py docs` 与 `python3 tools/hw.py check`。[工具约定](tools.md)说明输出与失败行为。验证不重新填铜或保存 PCB，也不自动批准制造。
+改原生设计后保存，运行 `python3 tools/hw.py verify --record`，再运行 `docs`、`check`。`KICAD_CLI`/`KICAD_PYTHON` 可指定 CLI 和匹配的 pcbnew Python。当前严格检查因两条已接受 USB 丝印警告退出 1，ERC、未连线及一致性问题为零；退出 2 表示工具失败。检查不自动铺铜/保存，也不批准制造。

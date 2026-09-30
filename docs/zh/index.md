@@ -1,5 +1,7 @@
 # 文档导航
 
+> 当前入口：[v0.1.0 LDO](../../releases/v0.1.0/README.zh-CN.md)、[装配清单](../../bom/assembly-v0.1.0.zh-CN.md)、[接口](interfaces.md)。标为历史的审阅/决策页保留 R1 过程，当前状态以 STATUS 和根目录 PCB 为准。
+
 [English](../README.md) · [项目首页](README.md)
 
 | 阅读顺序 | 内容 |
@@ -15,3 +17,11 @@
 | [原始参考](references.md) | 用户文档与修正说明 |
 
 英文是规范源；[对应表](../translations.json)将团队页面与中文配对，同次修改一起更新。第三方资料保留原语言与归属。
+
+- [电机实物核对与六针线束](motor-interface.md)
+- [实际线宽、USB 选型与测试点](routing-widths.md)
+- [Mac 供电预算、电机断电保持与学校库存](power-feasibility.md)
+
+- [已购NFC、外置Hall探头与复位恢复](remote-sensors.md)
+
+- [NFC、Hall 与简单外围实施记录](sensor-implementation.md)

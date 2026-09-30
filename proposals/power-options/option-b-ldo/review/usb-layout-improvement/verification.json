@@ -1,0 +1,63 @@
+{
+  "reviewed_at_utc": "2026-09-29T22:46:37.167184+00:00",
+  "scope": "Option B LDO USB layout and NFC/CC text annotations only",
+  "kicad_version": "10.0.6",
+  "fabrication_approved": false,
+  "input_sha256": {
+    "proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_pcb": "fb9a50824896ca09debc51a4f9aab02be87acb033550e3b9239d39d14c24707b",
+    "proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_sch": "74e26ab120595c7436a27ffc174a696ef6b63e29db8c91f9fc4ae5668bf45228",
+    "proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_pro": "27f5de92275e6612892bf2e8fdc9be139d2676d16c1ddec1ecc575ab17de0843",
+    "proposals/power-options/option-b-ldo/pcb/agentslot_g431_readability_improvement.kicad_sch": "916722eef88d6eb1a2377fb9da3b7172d6b53614bd844e52f9fe1637917dae63",
+    "proposals/power-options/option-b-ldo/pcb/agentslot_g431_readability_improvement.kicad_pro": "d19f638d21e196a5707df1136c8efc52b5b3fba63d9d747ecc0b313c5ec0ebf5",
+    "proposals/power-options/option-b-ldo/pcb/routing-policy.json": "08a37c630a04ded9c6a2110003c43a55a519a86941111a8519fa34231c94db0c",
+    "proposals/power-options/option-b-ldo/placement.json": "5e19e9f0a1f55ee997289d71b6ba7190a4aa25c4eb1f346f17414ab59601b776",
+    "proposals/power-options/option-b-ldo/pcb/AgentDock.kicad_sym": "1eb26399d7f2c06f97feb61e80611aac1515ef5c551edb1a1f04b2ca6867b516",
+    "proposals/power-options/option-b-ldo/pcb/PowerProposal.kicad_sym": "fb300be9d1d492788939fe30e9d44ffe4dfed284f5322bb41fcaf7b62e6bdee8",
+    "proposals/power-options/option-b-ldo/pcb/fp-lib-table": "a3cf3d2c73d5deaa34aa597a2a23a394256f3ed45a50375f5d97c64d52a60ff5",
+    "proposals/power-options/option-b-ldo/pcb/sym-lib-table": "c9615a08eb9ed5b8def3aad1980c3ef27f9268328c08de2b44e9d6c118a904ea",
+    "proposals/power-options/option-b-ldo/pcb/PowerProposal.pretty/TI_RPW0010A.kicad_mod": "6fc02cd2dca7c5af238a03641a63b9c9630174de1ea3a03c268bf92aa2a3a40a"
+  },
+  "report_sha256": {
+    "proposals/power-options/option-b-ldo/review/usb-layout-improvement/measurements.json": "009f19a48878ea316623d2eb05faf5f2b79b22d109966b460b800c9fdb2d31ec",
+    "proposals/power-options/option-b-ldo/review/usb-layout-improvement/drc.json": "c35e250106bfd14e01544bc8284dedb7577f8a6be1f81aa85a4bce50050e6766",
+    "proposals/power-options/option-b-ldo/review/usb-layout-improvement/agentslot_g431_readability_improvement.svg": "4d2f8c54020e86bf368f80dc40eb492996c3a485a7f68c15655a4ea6a282804b",
+    "proposals/power-options/option-b-ldo/review/usb-layout-improvement/erc-source.json": "71d4ac8475c1313f2be06c4ce06631fe845ff47f236dcc5bdf6a4efaf447c090",
+    "proposals/power-options/option-b-ldo/review/usb-layout-improvement/erc-readable.json": "9ee87cdb4729d37838766673b2f026e4b30b23c5ea49fc82750990820f424295",
+    "proposals/power-options/option-b-ldo/review/usb-layout-improvement/usb-routing-layers.png": "da0052410f7a5b0b8ceb211d9a2b9bfc56710a557dda6d87f33df96501f93421",
+    "proposals/power-options/option-b-ldo/review/usb-layout-improvement/change-manifest.json": "28e2d9fdb637bb2d9eadb5bc38488f78cc0f3fd79495f9900c32631f2e4243f9",
+    "proposals/power-options/option-b-ldo/review/usb-layout-improvement/agentslot_g431_readability_improvement.pdf": "47a95ecf14978627ed0319b677e938cb75444213efca9e9afeceba0453293874"
+  },
+  "checks": {
+    "drc_errors": 0,
+    "drc_warnings": 2,
+    "unconnected": 0,
+    "schematic_parity_findings": 0,
+    "erc_source_violations": 0,
+    "erc_readability_violations": 0,
+    "schematic_non_text_objects_unchanged": true,
+    "pad_net_map_unchanged": true,
+    "unlisted_tracks_unchanged": true,
+    "main_planar_usb_skew_mm": 0.0414213562373007,
+    "serpentine_added": false
+  },
+  "native_commands": [
+    "kicad-cli pcb drc --format json --schematic-parity --output proposals/power-options/option-b-ldo/review/usb-layout-improvement/drc.json proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_pcb",
+    "kicad-cli sch erc --format json --output proposals/power-options/option-b-ldo/review/usb-layout-improvement/erc-source.json proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_sch",
+    "kicad-cli sch erc --format json --output proposals/power-options/option-b-ldo/review/usb-layout-improvement/erc-readable.json proposals/power-options/option-b-ldo/pcb/agentslot_g431_readability_improvement.kicad_sch"
+  ],
+  "visual_review": [
+    "Reopened exact live LDO PCB in native KiCad; reviewed full board, USB routing, moved U9/C29 and GND under the straight corridor.",
+    "Reopened current readability schematic through Finder; new NFC note lies inside its module frame without crossing the bottom border."
+  ],
+  "preservation": [
+    "Source and readability schematics retain all non-text objects relative to the pre-annotation saved copies.",
+    "Existing user silkscreen edits retained; baseline and buck sources not modified.",
+    "Existing project rules retained; report ignored-check lists remain visible. No new DRC exclusions."
+  ],
+  "limits": [
+    "Planar lengths exclude via barrels and connector/package internals.",
+    "Actual stackup and differential impedance are not certified.",
+    "NFC module bias, harness, startup and three-reader operation require pre-fabrication evidence on purchased modules.",
+    "This turn implements no firmware and records no physical test passes."
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "ref": "J1",
+    "pin": "1",
+    "pin_name": "Pin_1",
+    "net": "3V3_PROBE",
+    "x": 48.26,
+    "y": 76.2
+  },
+  {
+    "ref": "J1",
+    "pin": "2",
+    "pin_name": "Pin_2",
+    "net": "GND",
+    "x": 48.26,
+    "y": 78.74
+  },
+  {
+    "ref": "J1",
+    "pin": "3",
+    "pin_name": "Pin_3",
+    "net": "HALL_OUT",
+    "x": 48.26,
+    "y": 81.28
+  },
+  {
+    "ref": "U1",
+    "pin": "1",
+    "pin_name": "VCC",
+    "net": "3V3_PROBE",
+    "x": 111.76,
+    "y": 68.58
+  },
+  {
+    "ref": "U1",
+    "pin": "2",
+    "pin_name": "GND",
+    "net": "GND",
+    "x": 111.76,
+    "y": 88.9
+  },
+  {
+    "ref": "U1",
+    "pin": "3",
+    "pin_name": "OUT",
+    "net": "HALL_OUT",
+    "x": 121.92,
+    "y": 78.74
+  },
+  {
+    "ref": "C1",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_PROBE",
+    "x": 170.18,
+    "y": 74.93
+  },
+  {
+    "ref": "C1",
+    "pin": "2",
+    "pin_name": "",
+    "net": "GND",
+    "x": 170.18,
+    "y": 82.55
+  },
+  {
+    "ref": "#FLG01",
+    "pin": "1",
+    "pin_name": "",
+    "net": "3V3_PROBE",
+    "x": 110.49,
+    "y": 116.84
+  },
+  {
+    "ref": "#FLG02",
+    "pin": "1",
+    "pin_name": "",
+    "net": "GND",
+    "x": 149.86,
+    "y": 116.84
+  }
+]

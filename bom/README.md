@@ -1,13 +1,13 @@
 # Bill of materials
 
-[中文](../docs/zh/bom.md) · [English XLSX](BOM.xlsx) · [English CSV](BOM.csv) · [中文 XLSX](BOM.zh-CN.xlsx) · [中文 CSV](BOM.zh-CN.csv)
+[中文](../docs/zh/bom.md) · [Current v0.1.0 assembly list](assembly-v0.1.0.md) · [Power-part supplier detail](../proposals/power-options/option-b-ldo/BOM.md)
 
-Edit [catalog.json](catalog.json), the English authority, and the corresponding ID in [zh-CN.json](zh-CN.json). C01–C33 are catalog IDs, not schematic reference designators. Regenerate with `python3 tools/hw.py bom`; see [setup](../docs/getting-started.md).
+**Use the v0.1.0 assembly list to identify what is on the selected LDO board.** It lists all 113 schematic footprints, DNP/board features, exact recorded MPNs and unresolved selections, derived from the promoted native source. The linked power overlay supplies 39 added reference-level selections and previously checked DigiKey links. Historical price/stock checks are not new quotes or proof of purchase.
 
-Selection, procurement and saved files are separate fields. `confirmed` applies to the scope stated in the selection text; a selected module does not establish connector orientation or exact geometry. `partial` means the function/family is known but a specific choice remains open. `pending` includes engineering value proposals.
+The existing [English XLSX](BOM.xlsx), [English CSV](BOM.csv), [Chinese XLSX](BOM.zh-CN.xlsx), [Chinese CSV](BOM.zh-CN.csv), [catalog.json](catalog.json) and [zh-CN.json](zh-CN.json) are the **pre-power procurement/reference snapshot**, with IDs C01–C42. These IDs are not schematic references. Some rows still describe pending power choices and the former 50 × 100 mm board. Preserve this evidence, but reconcile it against the assembly list before placing orders; it is not a complete current order list.
 
-Unknown prices are null and display blank. The original checked dates are preserved; this migration did not re-quote prices. Unit price is pack price divided by pack quantity. Allocated cost is quantity used times unit price; it is not cash required to buy whole packs. The known subtotal is not the full project budget.
+The motor bundle was purchased for $15; photographs establish at least one received pair, while total stock needs counting. Three pairs are required. Three HiLetgo reader modules and DRV5023 Hall sensors were ordered per the user. USB4085-GF-A has a user-confirmed school source; pickup and count remain separate. New power-part selections are not recorded as ordered.
 
-The motor five-set bundle was reported purchased for $15; delivery is unverified. Three sets are intended for the device and two are spare. Loose SOIC driver ICs are separate procurement. School-stock status requires pickup confirmation.
+Keep selection, procurement and downloaded-file status separate. Unknown prices remain null. Catalog unit price is pack price / pack quantity; allocated cost is usage × unit price, not the cash cost of whole packs. The known subtotal is incomplete. Reference manifests preserve source, applicability and hashes; downloads do not establish actual module geometry.
 
-Reference IDs link to [PDF](../components/reference_manifest.json) and [CAD](../components/cad_manifest.json) manifests. File availability does not establish module geometry. Both workbooks include file provenance and usage notes. Do not edit generated spreadsheets as the authoritative catalog.
+When procurement is reconciled, edit both catalog language sources by stable ID and run `python3 tools/hw.py bom`. Update the reference-level assembly list if the native design changes. See [setup](../docs/getting-started.md); never silently overwrite historical purchase claims with design assumptions.

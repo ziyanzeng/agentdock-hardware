@@ -4,4 +4,6 @@
 
 封装和 STEP 来自本机 KiCad 10.0.6 标准库，来源署名为 KiCad Library Contributors。参见[官方库许可](https://www.kicad.org/libraries/license/)及保留的 [KiCad 许可原文](../../components/licenses/KiCad-LICENSE.md)。
 
-项目本地 `../pcb/AgentDock.pretty/USB_C_Receptacle_GCT_USB4085_BoardEdge.kicad_mod` 来自 `Connector_USB:USB_C_Receptacle_GCT_USB4085`。R1 删除三条板外正面丝印线并更名，焊盘几何、编号、孔径和模型引用不变，继续遵循 KiCad 库许可。该调整不代表已确认购买后缀或厂商尺寸。
+J2 直接使用 CAD-assignment 同款标准 `Connector_USB:USB_C_Receptacle_GCT_USB4085` 封装。2026-09-28 按用户要求删除旧 AgentDock 定制库及注册。USB4085-GF-A 已选定，实物检查待完成。标准外形丝印跨越板边，产生两条已记录 DRC 警告；用户于 2026-09-28 明确同意忽略这两条纯丝印警告；已逐项排除并保存注释，全局丝印规则仍启用。
+
+项目本地 `pcb/AgentDock.kicad_sym` 的 DRV5023AJELPGMQ1 符号基于 KiCad DRV5033 图形，按 TI 手册核对 LPG 引脚名、类型和料号。原库归 KiCad Library Contributors，适用已保留的 KiCad 库许可。本库不含 USB 封装。

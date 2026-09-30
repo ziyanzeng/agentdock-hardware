@@ -1,29 +1,34 @@
 {
   "board_outline_mm": [
-    50.0,
+    60.0,
     100.0
   ],
   "board_bounds_mm": [
     50.0,
     50.0,
-    100.0,
+    110.0,
     150.0
   ],
   "copper_layers": 4,
-  "footprints": 37,
-  "track_segments": 343,
-  "vias": 73,
-  "checked_pads": 177,
+  "footprints": 117,
+  "track_segments": 1361,
+  "vias": 276,
+  "checked_pads": 397,
   "pin_mismatches": [],
   "pads_outside": [],
-  "excluded_logical_connectors": [
-    "J3",
-    "J4",
-    "J5",
-    "J6",
-    "J7",
-    "J8"
-  ],
+  "excluded_logical_connectors": [],
+  "routing_widths": {
+    "passed": true,
+    "track_width_counts": {
+      "0.25": 957,
+      "0.5": 133,
+      "0.601": 2,
+      "0.75": 3,
+      "1.0": 266
+    },
+    "documented_escapes": 179,
+    "violations": []
+  },
   "within_target": true,
   "passed": true
 }

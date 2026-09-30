@@ -1,148 +1,124 @@
-# G431 引脚连接计划 — 审查版 R1
+# 电气接口约定 — v0.1.0 LDO
 
-[English](../interfaces.md) · [首页](README.md)
+[English](../interfaces.md) · [版本](../../releases/v0.1.0/README.zh-CN.md) · [易读原理图](../../pcb/agentslot_g431_readability_improvement.kicad_sch)
 
-2026-09-27。MCU：**STM32G431RBT6，LQFP64**。保留四层 PCB；原理图在一张 A2 图纸分六个功能区域。本文件是工程分配建议，不表示实物已验证。
+STM32G431RBT6、LQFP64，60×100 mm 四层板。本文根据提升后的源工程及独立实体引脚预期核对。`_RESERVED` 后缀保留为标识，不表示电路未画；通用连接器/LED 的完整料号、线束方向与实测仍待确认。
 
-## 范围与决定
+## 电源、启动和调试
 
-- 用户已确认：G431、三个 ELEGOO 28BYJ-48 电机、ULN2003A 驱动功能、三个外接 MFRC522 reader、NTAG215、四层 PCB。
-- 旧 CAD assignment 的 USB 封装系列确为 USB4085。USB4085-GF-A 仍是**待确认候选**；J2 在审查图中标 DNP，表示尚未放行选型，DNP 不是可运行方案。
-- 未确定的 LDO、高边开关、ESD/TVS、Hall、最终电机/NFC 插座和 MISO 缓冲器封装先跳过；连接需求保留。当前供电路径尚未闭合。
-- 支持阻容数值和自定义 SWD 排针是工程建议，不等于已采购或团队已确认完整料号。
-- 电机控制改到 PC0–PC11，避开原文 PB4/PB6 与 UCPD 的冲突。相位线采用普通 GPIO，由定时器安排序列，不要求十二路专用 PWM。
+USB `VBUS_RAW` → LM74700/Q1 防回灌（`VBUS_IDEAL`）→ TPS259630 eFuse（`5V_PROTECTED`）。LDL1117S33R 产生 `3V3_LOGIC`；TPS2553 产生 `5V_MOTOR`；TPS22918 控制 `3V3_NFC_RESERVED`。已包含 TVS/ESD、储能/软启动及 VBUS 检测。PA15/51 现为 `VBUS_PRESENT`，不是 NC。PB5 控制电机使能，PB9 控制 NFC，PB7 接 `POWER_FAULT_RESERVED`。供电资格确认前保持负载关闭，见[电源推算](../../proposals/power-options/engineering.zh-CN.md)及[状态](STATUS.md)。LDO 暂按持续不超过 0.2 A 审阅，需温升验证；Mac 实际供电许可尚未测量。
 
-## 电源与时钟
+VDD16/32/48/64、VBAT1、VDDA29、VREF+28 用 `3V3_LOGIC`；VSS15/31/47/63、VSSA27 接公共地。此接法保持 VREFBUF 禁用。C1–C10 为局部去耦。时钟计划 HSI16/PLL 与 USB HSI48/CRS，PF0/PF1 未使用；固件时钟和启动行为没有因版本发布而通过实测。
 
-U1 VDD16/32/48/64、VBAT1 接 `3V3_LOGIC`。本版 VDDA29、VREF+28 也接此电源，固件保持 VREFBUF 关闭。VSS15/31/47/63、VSSA27 接连续公共地。C1–4（100nF）分别紧贴四组 VDD，C5 紧贴 VBAT，C6+C9（100nF+1uF）靠近 VDDA，C7+C10（100nF+1uF）靠近 VREF+，C8（4.7uF）作本地储能。最终耐压、DC bias 和完整料号仍需确认。
+J1 为自定义 1×5 SWD：VTref、SWDIO、SWCLK、GND、NRST，不是标准 Cortex 排线定义。VTref 不表示允许调试器反向供电。R1/C11/SW1 构成复位支持，R2 下拉 BOOT0；option bytes 须符合启动/复位意图。
 
-计划使用 HSI16/PLL 驱动内核、HSI48+USB CRS 驱动 USB FS。PF0/PF1 暂不连接；要加入 HSE 必须先核对晶体 CL/ESR 与负载电容。不要照搬 F103 的外部 D+ 1.5k 上拉。
+## USB-C
 
-后续电源必须先让逻辑启动，再由 MCU 判断 CC。`VBUS_RAW -> 受保护软启动开关 -> 5V_MOTOR` 尚未实现；NFC 受控电源也待补。电机 EN 默认低，固件启动先清零十二路相位输出；仅在持续满足 3A 广告时开启电机支路，失去资格立即关闭。1000–2200uF 大电容放在限浪涌之后。总负载、LDO 热耗散、USB 启动电流与故障行为须在连接主机前闭合。
+A6/B6 → `USB_D_P` → PA12/46；A7/B7 → `USB_D_N` → PA11/45。数据 ESD 为 U9。新版主路径平面长度差 **0.041421 mm**，各一个过孔，没有蛇形补长；叠层/阻抗及枚举仍待验证。[布线证据](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md)
 
-## USB-C 连接
-
-J2 A6/B6 → `USB_D_P` → U1 PA12/46；J2 A7/B7 → `USB_D_N` → U1 PA11/45。原文 GPIO 预算处按 D+/D−、PA11/PA12 的列举顺序有歧义，本计划以 ST 引脚表为准。
-
-J2 A5 → `USB_CC1` → PB6/59 **以及** PA9/DBCC1/43；J2 B5 → `USB_CC2` → PB4/57 **以及** PA10/DBCC2/44。CC1 与 CC2 不短接。采用 UCPD sink/dead-battery 方案，不把外部 5.1k 与内部 Rd 并联。固件不能把 PA9/PA10 改为 UART 或输出 GPIO；释放 PB4 的完整 JTAG 功能，同时保留 SWD。
-
-J2 A4/A9/B4/B9 接 `VBUS_RAW`；A1/A12/B1/B12 和屏蔽壳本版接 GND。A8/SBU1、B8/SBU2 不接。屏蔽壳 EMC 策略和保护器件仍需审查。VBUS 检测电路尚未实现；电源方案确定后分配合适的空闲 ADC 引脚，必要时重分配预留的 LED 引脚。USB 布线在 ESD 与厂家阻抗叠层确定前都属于暂定。
-
-## 调试、启动与复位
-
-J1 为**自定义 1×5、2.54mm 排针**，按焊盘编号：1=3V3 VTref，2=SWDIO（PA13/49），3=SWCLK（PA14/50），4=GND，5=NRST（PG10/7）。这既不是旧作业的 2×5 接法，也不是标准 Cortex 排线接口。按调试器信号名逐一接线；VTref 是参考电压，不表示允许反向供电。R1 10k 上拉 NRST，C11 100nF 接地；待定按钮按下将 NRST 接地。R2 10k 下拉 PB8/BOOT0（61），同时核对 nSWBOOT0/nBOOT0 option bytes 与 NRST 模式。
+A5/CC1 接 PB6/UCPD_CC1（59）及 PA9/DBCC1（43）；B5/CC2 接 PB4/UCPD_CC2（57）及 PA10/DBCC2（44）。两网独立，U10 保护，使用 MCU 内部 sink/dead-battery Rd，不能理解为悬空。不要在已启用内部 Rd 时并联外部 5.1 kΩ。固件衔接时保留 Rd，不把 PA9/PA10 当输出 GPIO；释放 PB4 的完整 JTAG 功能并保留 SWD。A4/A9/B4/B9 接 VBUS_RAW，地脚及外壳接 GND，SBU1/2 不接。
 
 ## 电机通道
 
-ULN 输入1–7 对应输出16–10。两颗 COM/9 接 **5V_MOTOR**，不能接逻辑 3.3V；GND/8 接公共地。U3 未用输入6/7 接地，未用输出11/10 悬空。不能照搬 L293D 双极 H 桥接法。
+J3–J5 各带四路相位 GPIO、受控 5 V 和地，接**外置 ULN2003 板**。R3–R14 为 100 kΩ 下拉；接口是 IN1–IN4，不是 STEP/DIR。使能供电前清零相位，核对到货模组电源极性、3.3 V 控制响应及相序。模组印 5–12 V 不表示 5 V 电机可接 12 V。
 
-J3/J4/J5 是逻辑线束：1=5V 公共端，2–5=相位1–4。最终极性插座、封装和实物绕组线序未核实，暂不传入 PCB。需要用已购电机测公共端、各绕组、实际顺序、减速比、电流、ULN 压降和温升。已有 TS-24BYJ48A-25 PDF 不算 ELEGOO 电机的准确资料。
+## NFC 读卡器
 
-| Motor phase / 电机相位 | MCU port | LQFP64 pin | Driver input → output | Harness pin |
-|---|---|---|---|---|
-| M1 phase1 | PC0 | 8 | U2.1 → U2.16 | J3.2 |
-| M1 phase2 | PC1 | 9 | U2.2 → U2.15 | J3.3 |
-| M1 phase3 | PC2 | 10 | U2.3 → U2.14 | J3.4 |
-| M1 phase4 | PC3 | 11 | U2.4 → U2.13 | J3.5 |
-| M2 phase1 | PC4 | 22 | U2.5 → U2.12 | J4.2 |
-| M2 phase2 | PC5 | 23 | U2.6 → U2.11 | J4.3 |
-| M2 phase3 | PC6 | 38 | U2.7 → U2.10 | J4.4 |
-| M2 phase4 | PC7 | 39 | U3.1 → U3.16 | J4.5 |
-| M3 phase1 | PC8 | 40 | U3.2 → U3.15 | J5.2 |
-| M3 phase2 | PC9 | 41 | U3.3 → U3.14 | J5.3 |
-| M3 phase3 | PC10 | 52 | U3.4 → U3.13 | J5.4 |
-| M3 phase4 | PC11 | 53 | U3.5 → U3.12 | J5.5 |
+J6–J8 接 HiLetgo 读卡器，主板顺序不同于模组印刷顺序，必须按标签交叉接线，不能默认直通。SPI1 用 PA5/PA6/PA7，初始 1 MHz。U4 SN74LVC125AD 用各路低有效 CS 控制原始 MISO 的输出使能，不直接并联模组原始 MISO。U4 由受控 NFC 电源供电；核对掉电行为，同一时间只开一个射频场。
 
-## MCU 全部 64 脚对照
+J6/J7/J8 的 7 号脚分别由 PB10/PB11/PB12 控制。R24–R26 保留 **100 kΩ 弱下拉**，不是直接接地。固件推挽 LOW 复位、HIGH 工作；模组内部上拉可能改变被动默认电平。制板前确认已购板的偏置、主动复位及掉电重启。[复位决策和原厂依据](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md)
 
-| 封装脚号 | 引脚功能 | 网络 | 其他连接端点 |
+## 远端 Hall 探头
+
+J9–J11 提供 3.3 V、GND、OUT 给三个远端 Hall 探头。每探头有 DRV5023AJELPGMQ1、100 nF 去耦和接口。主板 R18–R20 用 4.7 kΩ 上拉开漏信号，R21–R23 用 220 Ω 串联到 PA0/PA1/PA2。C12–C14 为可选 1 nF 滤波，默认 **DNP 不装**；ESD 在主板。单颗磁铁标零位，采用启动回零后按校准步数定位，不能静止识别任意翻页。[探头及恢复方案](remote-sensors.md)
+
+## 主板接口表
+
+| 主板接口 | 按焊盘编号排列的网络 |
+|---|---|
+| J1 | 1=`3V3_LOGIC`; 2=`SWDIO`; 3=`SWCLK`; 4=`GND`; 5=`NRST` |
+| J3 | 1=`M1_IN1`; 2=`M1_IN2`; 3=`M1_IN3`; 4=`M1_IN4`; 5=`5V_MOTOR`; 6=`GND` |
+| J4 | 1=`M2_IN1`; 2=`M2_IN2`; 3=`M2_IN3`; 4=`M2_IN4`; 5=`5V_MOTOR`; 6=`GND` |
+| J5 | 1=`M3_IN1`; 2=`M3_IN2`; 3=`M3_IN3`; 4=`M3_IN4`; 5=`5V_MOTOR`; 6=`GND` |
+| J6 | 1=`3V3_NFC_RESERVED`; 2=`GND`; 3=`SPI1_SCK`; 4=`SPI1_MOSI`; 5=`NFC1_MISO_RAW`; 6=`NFC1_CS_N`; 7=`NFC1_RST_N`; 8=`NFC1_IRQ_N` |
+| J7 | 1=`3V3_NFC_RESERVED`; 2=`GND`; 3=`SPI1_SCK`; 4=`SPI1_MOSI`; 5=`NFC2_MISO_RAW`; 6=`NFC2_CS_N`; 7=`NFC2_RST_N`; 8=`NFC2_IRQ_N` |
+| J8 | 1=`3V3_NFC_RESERVED`; 2=`GND`; 3=`SPI1_SCK`; 4=`SPI1_MOSI`; 5=`NFC3_MISO_RAW`; 6=`NFC3_CS_N`; 7=`NFC3_RST_N`; 8=`NFC3_IRQ_N` |
+| J9 | 1=`3V3_LOGIC`; 2=`GND`; 3=`HALL1_RAW` |
+| J10 | 1=`3V3_LOGIC`; 2=`GND`; 3=`HALL2_RAW` |
+| J11 | 1=`3V3_LOGIC`; 2=`GND`; 3=`HALL3_RAW` |
+| J12 | 1=`VALID_LED_A`; 2=`GND` |
+
+TP1=VBUS_RAW，TP2=GND，TP3=3V3_LOGIC，TP4=GND，TP5=5V_MOTOR，TP6=NRST。六个均为 4×4 mm 方形裸铜。
+
+## MCU 完整引脚表
+
+| 引脚 | 功能 | 网络 | 其他端点 |
 |---|---|---|---|
-| 1 | VBAT | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
-| 2 | PC13 | `NC` | 不连接 / 预留 |
-| 3 | PC14 | `NC` | 不连接 / 预留 |
-| 4 | PC15 | `NC` | 不连接 / 预留 |
-| 5 | PF0 | `NC` | 不连接 / 预留 |
-| 6 | PF1 | `NC` | 不连接 / 预留 |
-| 7 | PG10 | `NRST` | J1.5, R1.2, C11.1 |
-| 8 | PC0 | `M1_IN1` | U2.1, R3.1 |
-| 9 | PC1 | `M1_IN2` | U2.2, R4.1 |
-| 10 | PC2 | `M1_IN3` | U2.3, R5.1 |
-| 11 | PC3 | `M1_IN4` | U2.4, R6.1 |
-| 12 | PA0 | `HALL1_RESERVED` | 不连接 / 预留 |
-| 13 | PA1 | `HALL2_RESERVED` | 不连接 / 预留 |
-| 14 | PA2 | `HALL3_RESERVED` | 不连接 / 预留 |
-| 15 | VSS | `GND` | C1.2, C2.2, C3.2, C4.2, C5.2, C6.2, C7.2, C8.2, C9.2, C10.2, J1.4, C11.2, R2.2, J2.A1, J2.A12, J2.B1, J2.B12, J2.SH, U2.8, U3.6, U3.7, U3.8, R3.2, R4.2, R5.2, R6.2, R7.2, R8.2, R9.2, R10.2, R11.2, R12.2, R13.2, R14.2, J6.2, J7.2, J8.2 |
-| 16 | VDD | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
-| 17 | PA3 | `VALID_LED_RESERVED` | 不连接 / 预留 |
-| 18 | PA4 | `QUAL_LED_RESERVED` | 不连接 / 预留 |
+| 1 | VBAT | `3V3_LOGIC` | 公共电源/地；见原理图 |
+| 2 | PC13 | `NC` | 未连接 |
+| 3 | PC14 | `NC` | 未连接 |
+| 4 | PC15 | `NC` | 未连接 |
+| 5 | PF0 | `NC` | 未连接 |
+| 6 | PF1 | `NC` | 未连接 |
+| 7 | PG10 | `NRST` | C11.1, J1.5, R1.2, SW1.1, TP6.1 |
+| 8 | PC0 | `M1_IN1` | J3.1, R3.1 |
+| 9 | PC1 | `M1_IN2` | J3.2, R4.1 |
+| 10 | PC2 | `M1_IN3` | J3.3, R5.1 |
+| 11 | PC3 | `M1_IN4` | J3.4, R6.1 |
+| 12 | PA0 | `HALL1_RESERVED` | C12.1, R21.2 |
+| 13 | PA1 | `HALL2_RESERVED` | C13.1, R22.2 |
+| 14 | PA2 | `HALL3_RESERVED` | C14.1, R23.2 |
+| 15 | VSS | `GND` | 公共电源/地；见原理图 |
+| 16 | VDD | `3V3_LOGIC` | 公共电源/地；见原理图 |
+| 17 | PA3 | `VALID_LED_RESERVED` | R34.1 |
+| 18 | PA4 | `QUAL_LED_RESERVED` | R32.1 |
 | 19 | PA5 | `SPI1_SCK` | J6.3, J7.3, J8.3 |
-| 20 | PA6 | `SPI1_MISO` | 不连接 / 预留 |
+| 20 | PA6 | `SPI1_MISO` | U4.3, U4.6, U4.8 |
 | 21 | PA7 | `SPI1_MOSI` | J6.4, J7.4, J8.4 |
-| 22 | PC4 | `M2_IN1` | U2.5, R7.1 |
-| 23 | PC5 | `M2_IN2` | U2.6, R8.1 |
-| 24 | PB0 | `NFC1_CS_N` | J6.6, R15.2 |
-| 25 | PB1 | `NFC2_CS_N` | J7.6, R16.2 |
-| 26 | PB2 | `NFC3_CS_N` | J8.6, R17.2 |
-| 27 | VSSA | `GND` | C1.2, C2.2, C3.2, C4.2, C5.2, C6.2, C7.2, C8.2, C9.2, C10.2, J1.4, C11.2, R2.2, J2.A1, J2.A12, J2.B1, J2.B12, J2.SH, U2.8, U3.6, U3.7, U3.8, R3.2, R4.2, R5.2, R6.2, R7.2, R8.2, R9.2, R10.2, R11.2, R12.2, R13.2, R14.2, J6.2, J7.2, J8.2 |
-| 28 | VREF+ | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
-| 29 | VDDA | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
-| 30 | PB10 | `NFC1_RST_N` | J6.7 |
-| 31 | VSS | `GND` | C1.2, C2.2, C3.2, C4.2, C5.2, C6.2, C7.2, C8.2, C9.2, C10.2, J1.4, C11.2, R2.2, J2.A1, J2.A12, J2.B1, J2.B12, J2.SH, U2.8, U3.6, U3.7, U3.8, R3.2, R4.2, R5.2, R6.2, R7.2, R8.2, R9.2, R10.2, R11.2, R12.2, R13.2, R14.2, J6.2, J7.2, J8.2 |
-| 32 | VDD | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
-| 33 | PB11 | `NFC2_RST_N` | J7.7 |
-| 34 | PB12 | `NFC3_RST_N` | J8.7 |
+| 22 | PC4 | `M2_IN1` | J4.1, R7.1 |
+| 23 | PC5 | `M2_IN2` | J4.2, R8.1 |
+| 24 | PB0 | `NFC1_CS_N` | J6.6, R15.2, U4.1 |
+| 25 | PB1 | `NFC2_CS_N` | J7.6, R16.2, U4.4 |
+| 26 | PB2 | `NFC3_CS_N` | J8.6, R17.2, U4.10 |
+| 27 | VSSA | `GND` | 公共电源/地；见原理图 |
+| 28 | VREF+ | `3V3_LOGIC` | 公共电源/地；见原理图 |
+| 29 | VDDA | `3V3_LOGIC` | 公共电源/地；见原理图 |
+| 30 | PB10 | `NFC1_RST_N` | J6.7, R24.1 |
+| 31 | VSS | `GND` | 公共电源/地；见原理图 |
+| 32 | VDD | `3V3_LOGIC` | 公共电源/地；见原理图 |
+| 33 | PB11 | `NFC2_RST_N` | J7.7, R25.1 |
+| 34 | PB12 | `NFC3_RST_N` | J8.7, R26.1 |
 | 35 | PB13 | `NFC1_IRQ_N` | J6.8 |
 | 36 | PB14 | `NFC2_IRQ_N` | J7.8 |
 | 37 | PB15 | `NFC3_IRQ_N` | J8.8 |
-| 38 | PC6 | `M2_IN3` | U2.7, R9.1 |
-| 39 | PC7 | `M2_IN4` | U3.1, R10.1 |
-| 40 | PC8 | `M3_IN1` | U3.2, R11.1 |
-| 41 | PC9 | `M3_IN2` | U3.3, R12.1 |
-| 42 | PA8 | `HEARTBEAT_RESERVED` | 不连接 / 预留 |
-| 43 | PA9 | `USB_CC1` | J2.A5 |
-| 44 | PA10 | `USB_CC2` | J2.B5 |
-| 45 | PA11 | `USB_D_N` | J2.A7, J2.B7 |
-| 46 | PA12 | `USB_D_P` | J2.A6, J2.B6 |
-| 47 | VSS | `GND` | C1.2, C2.2, C3.2, C4.2, C5.2, C6.2, C7.2, C8.2, C9.2, C10.2, J1.4, C11.2, R2.2, J2.A1, J2.A12, J2.B1, J2.B12, J2.SH, U2.8, U3.6, U3.7, U3.8, R3.2, R4.2, R5.2, R6.2, R7.2, R8.2, R9.2, R10.2, R11.2, R12.2, R13.2, R14.2, J6.2, J7.2, J8.2 |
-| 48 | VDD | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
+| 38 | PC6 | `M2_IN3` | J4.3, R9.1 |
+| 39 | PC7 | `M2_IN4` | J4.4, R10.1 |
+| 40 | PC8 | `M3_IN1` | J5.1, R11.1 |
+| 41 | PC9 | `M3_IN2` | J5.2, R12.1 |
+| 42 | PA8 | `HEARTBEAT_RESERVED` | R33.1 |
+| 43 | PA9 | `USB_CC1` | J2.A5, U10.3 |
+| 44 | PA10 | `USB_CC2` | J2.B5, U10.5 |
+| 45 | PA11 | `USB_D_N` | J2.A7, J2.B7, U9.5 |
+| 46 | PA12 | `USB_D_P` | J2.A6, J2.B6, U9.3 |
+| 47 | VSS | `GND` | 公共电源/地；见原理图 |
+| 48 | VDD | `3V3_LOGIC` | 公共电源/地；见原理图 |
 | 49 | PA13 | `SWDIO` | J1.2 |
 | 50 | PA14 | `SWCLK` | J1.3 |
-| 51 | PA15 | `NC` | 不连接 / 预留 |
-| 52 | PC10 | `M3_IN3` | U3.4, R13.1 |
-| 53 | PC11 | `M3_IN4` | U3.5, R14.1 |
-| 54 | PC12 | `NC` | 不连接 / 预留 |
-| 55 | PD2 | `NC` | 不连接 / 预留 |
-| 56 | PB3 | `NC` | 不连接 / 预留 |
-| 57 | PB4 | `USB_CC2` | J2.B5 |
-| 58 | PB5 | `MOTOR_EN_RESERVED` | 不连接 / 预留 |
-| 59 | PB6 | `USB_CC1` | J2.A5 |
-| 60 | PB7 | `POWER_FAULT_RESERVED` | 不连接 / 预留 |
+| 51 | PA15 | `VBUS_PRESENT` | U13.4 |
+| 52 | PC10 | `M3_IN3` | J5.3, R13.1 |
+| 53 | PC11 | `M3_IN4` | J5.4, R14.1 |
+| 54 | PC12 | `NC` | 未连接 |
+| 55 | PD2 | `NC` | 未连接 |
+| 56 | PB3 | `NC` | 未连接 |
+| 57 | PB4 | `USB_CC2` | J2.B5, U10.5 |
+| 58 | PB5 | `MOTOR_EN_RESERVED` | R41.1, U7.3 |
+| 59 | PB6 | `USB_CC1` | J2.A5, U10.3 |
+| 60 | PB7 | `POWER_FAULT_RESERVED` | R40.2, U5.6, U7.4 |
 | 61 | PB8 | `BOOT0` | R2.1 |
-| 62 | PB9 | `NFC_EN_RESERVED` | 不连接 / 预留 |
-| 63 | VSS | `GND` | C1.2, C2.2, C3.2, C4.2, C5.2, C6.2, C7.2, C8.2, C9.2, C10.2, J1.4, C11.2, R2.2, J2.A1, J2.A12, J2.B1, J2.B12, J2.SH, U2.8, U3.6, U3.7, U3.8, R3.2, R4.2, R5.2, R6.2, R7.2, R8.2, R9.2, R10.2, R11.2, R12.2, R13.2, R14.2, J6.2, J7.2, J8.2 |
-| 64 | VDD | `3V3_LOGIC` | C1.1, C2.1, C3.1, C4.1, C5.1, C6.1, C7.1, C8.1, C9.1, C10.1, J1.1, R1.1, R15.1, R16.1, R17.1 |
+| 62 | PB9 | `NFC_EN_RESERVED` | R43.1, U8.3 |
+| 63 | VSS | `GND` | 公共电源/地；见原理图 |
+| 64 | VDD | `3V3_LOGIC` | 公共电源/地；见原理图 |
 
-## NFC 逻辑接口（不是模块实物插针顺序）
+## 剩余验证
 
-J6/J7/J8：1=`3V3_NFC_RESERVED`，2=GND，3=SPI1_SCK，4=SPI1_MOSI，5=对应 reader 的 MISO_RAW，6=CS_N，7=RST_N，8=IRQ_N。连接器与线序确认前不传入 PCB。PA5/19=SCK、PA6/20=MISO、PA7/21=MOSI 用 SPI1 AF5，初始 1MHz。PB0/24、PB1/25、PB2/26 为独立低有效 CS；PB10/30、PB11/33、PB12/34 为复位；PB13/35、PB14/36、PB15/37 为 IRQ（EXTI13/14/15）。Hall 预留 PA0/12、PA1/13、PA2/14，对应 EXTI0/1/2，不和 NFC IRQ 冲突。
-
-待选 74x125 的标准 14-pin 功能计划：reader1 raw MISO→A1/2，CS1→OE1/1，Y1/3→SPI1_MISO；reader2→A2/5，CS2→OE2/4，Y2/6→SPI1_MISO；reader3→A3/9，CS3→OE3/10，Y3/8→SPI1_MISO。VCC14=3.3V、GND7=GND；未用 A4/12 接地、OE4/13 接 VCC、Y4/11 不接。真正放 U4 前必须再按所选厂商和封装核对。禁止直接短接各 reader 的 raw MISO。NFC 支路断电时需要复核 I/O 反灌和 CS 上拉电源。一次只开一个 RF 场，三态缓冲不提供射频隔离。
-
-## 会影响 PCB 的未完成项
-
-确认电源、保护、Hall、缓冲器完整料号及最终插座；闭合运行电流和热预算；验证 USB 源资格判断/启动与固件时钟；测量模块、电机机械尺寸；确定安装孔、板框与四层叠层；补大电容和指示灯；完成所有信号与电源网络；重跑 ERC/DRC 并做 3D 装配复核。部分布局不代表可以投板。
-
-## 资料依据
-
-- ST DS12589 Rev 6, LQFP64 pinout and Table 12/13: https://www.st.com/resource/en/datasheet/stm32g431rb.pdf
-- ST AN5093, power/clock/reset: https://www.st.com/resource/en/application_note/an5093-getting-started-with-stm32g4-series--hardware-development-boards-stmicroelectronics.pdf
-- ST AN5225, sink/dead-battery: https://www.st.com/content/ccc/resource/technical/document/application_note/group1/38/94/1d/41/0e/ba/49/21/DM00536349/files/DM00536349.pdf/jcr%3Acontent/translations/en.DM00536349.pdf
-- TI ULN2003A: ../components/datasheets/ULN2003A/uln2003a.pdf
-- TI SN74LVC125A (candidate): ../components/datasheets/74LVC125A/sn74lvc125a.pdf
-- NXP MFRC522 IC: ../components/datasheets/MFRC522/MFRC522.pdf
-- GCT USB4085: https://gct.co/connector/usb4085
-- Prior course workflow: ../CAD-Assignment/stm32-cad-guide-zh.md
-
-## R1 实体布局更新
-
-PCB 现按 50 × 100 mm 布置，逻辑引脚／网络分配保持不变。J2 使用项目本地 `AgentDock:USB_C_Receptacle_GCT_USB4085_BoardEdge` 封装，仅从 KiCad USB4085 封装删除板外丝印；仍是候选／DNP。板边对齐关系见机械目录说明。
+制板前核对配对件及电流额定值、供电资格、LDO/驱动温升、浪涌/压降、NFC 实物行为、Hall 磁场余量、外壳及阻抗叠层。原生检查和版本确认不能替代这些测量。本文已审阅引脚表替代原规格中的旧冲突；原厂资料详见版本及电源推算文档链接。

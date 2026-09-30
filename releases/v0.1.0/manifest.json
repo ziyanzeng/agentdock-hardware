@@ -1,0 +1,75 @@
+{
+  "version": "0.1.0",
+  "selected_design": "LDO",
+  "approval": "User confirmed this design as v0.1.0 on 2026-09-29; PR and merge authorized.",
+  "source_commit": "e58c9d9165a7d95c75cb9c38b43090f043e40565",
+  "canonical_project": "pcb/agentslot_g431.kicad_pro",
+  "historical_pre_power_tag": "r1-pre-power-tbd-20260928",
+  "promoted_files": {
+    "pcb/agentslot_g431.kicad_pcb": {
+      "source": "proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_pcb",
+      "sha256": "fb9a50824896ca09debc51a4f9aab02be87acb033550e3b9239d39d14c24707b"
+    },
+    "pcb/agentslot_g431.kicad_sch": {
+      "source": "proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_sch",
+      "sha256": "74e26ab120595c7436a27ffc174a696ef6b63e29db8c91f9fc4ae5668bf45228"
+    },
+    "pcb/agentslot_g431.kicad_pro": {
+      "source": "proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_pro",
+      "sha256": "27f5de92275e6612892bf2e8fdc9be139d2676d16c1ddec1ecc575ab17de0843"
+    },
+    "pcb/agentslot_g431_readability_improvement.kicad_sch": {
+      "source": "proposals/power-options/option-b-ldo/pcb/agentslot_g431_readability_improvement.kicad_sch",
+      "sha256": "916722eef88d6eb1a2377fb9da3b7172d6b53614bd844e52f9fe1637917dae63"
+    },
+    "pcb/agentslot_g431_readability_improvement.kicad_pro": {
+      "source": "proposals/power-options/option-b-ldo/pcb/agentslot_g431_readability_improvement.kicad_pro",
+      "sha256": "d19f638d21e196a5707df1136c8efc52b5b3fba63d9d747ecc0b313c5ec0ebf5"
+    },
+    "pcb/AgentDock.kicad_sym": {
+      "source": "proposals/power-options/option-b-ldo/pcb/AgentDock.kicad_sym",
+      "sha256": "1eb26399d7f2c06f97feb61e80611aac1515ef5c551edb1a1f04b2ca6867b516"
+    },
+    "pcb/PowerProposal.kicad_sym": {
+      "source": "proposals/power-options/option-b-ldo/pcb/PowerProposal.kicad_sym",
+      "sha256": "fb300be9d1d492788939fe30e9d44ffe4dfed284f5322bb41fcaf7b62e6bdee8"
+    },
+    "pcb/sym-lib-table": {
+      "source": "proposals/power-options/option-b-ldo/pcb/sym-lib-table",
+      "sha256": "c9615a08eb9ed5b8def3aad1980c3ef27f9268328c08de2b44e9d6c118a904ea"
+    },
+    "pcb/fp-lib-table": {
+      "source": "proposals/power-options/option-b-ldo/pcb/fp-lib-table",
+      "sha256": "a3cf3d2c73d5deaa34aa597a2a23a394256f3ed45a50375f5d97c64d52a60ff5"
+    },
+    "pcb/routing-policy.json": {
+      "source": "proposals/power-options/option-b-ldo/pcb/routing-policy.json",
+      "sha256": "e174c0cb52082aa4da2598d345161d68541ba8b90acf22bfb341ae7b4210da7a",
+      "source_sha256": "08a37c630a04ded9c6a2110003c43a55a519a86941111a8519fa34231c94db0c",
+      "adaptation": "Original 145 supply/package exceptions plus 34 audited existing local ground segments; all geometry-bound. No implicit regional relaxation. Maximum length includes 2 nm serialization tolerance. Copper is unchanged."
+    }
+  },
+  "fabrication_ready": false,
+  "physical_validation_performed": false,
+  "readability_equivalence": {
+    "method": "KiCad XML netlists; normalize leading slash and exclude schematic-only # symbols",
+    "nets_compared": 91,
+    "passed": true
+  },
+  "export_sha256": {
+    "releases/v0.1.0/mainboard-readable.pdf": "a7ce0cbde287806368b4f8ef4acfcd7263c6ba72e1de8501a7c985497056c943",
+    "releases/v0.1.0/pcb-front.svg": "27331b257db30e3dc740a1f52faa08ee595bbfe0ace56b1243259936e14b5de8",
+    "bom/assembly-v0.1.0.md": "d32c1cc6ccc66c9d0a9aa29fa7a371474e773a5111d8f5368c4386171b662c1d",
+    "bom/assembly-v0.1.0.zh-CN.md": "29e75f98e6618fe5d2bad6f38932de007c3fbda0d1dd3fb76e346cc228fc43a4"
+  },
+  "verification_record": "validation/verification.json",
+  "release_boundary": {
+    "native_design": "changed-and-verified",
+    "documentation_and_rules": "changed-and-verified",
+    "physical_hardware": "pending",
+    "firmware_and_host": "out-of-scope",
+    "agent_memory": "read-only",
+    "worktree_cleanup": "not-requested; recovery material retained"
+  },
+  "svg_postprocessing": "Trailing whitespace removed; geometry unchanged."
+}

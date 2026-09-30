@@ -1,0 +1,17 @@
+{
+  "from_commit": "f738acc434badcabb7b4a4ab435b441c2bdefe39",
+  "frozen_base_commit": "64f5387a74b294624bb5d7ed6e6e8279c9d18dc1",
+  "outline_mm": [
+    60,
+    100
+  ],
+  "bounds_mm": [
+    50,
+    50,
+    110,
+    150
+  ],
+  "baseline_copper_restored_before_local_reroute": true,
+  "baseline_footprints_moved": [],
+  "placement_rationale": "Power components moved into the added right strip; connector ESD remains near external interfaces."
+}

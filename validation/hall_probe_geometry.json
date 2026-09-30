@@ -1,0 +1,144 @@
+{
+  "board_outline_mm": [
+    12.0,
+    18.0
+  ],
+  "copper_layers": 2,
+  "checked_pads": 8,
+  "pin_or_width_errors": [],
+  "tracks": [
+    {
+      "net": "/3V3_PROBE",
+      "width_mm": 1.0,
+      "start_mm": [
+        102.0,
+        113.54
+      ],
+      "end_mm": [
+        103.46,
+        115.0
+      ]
+    },
+    {
+      "net": "/3V3_PROBE",
+      "width_mm": 1.0,
+      "start_mm": [
+        104.73,
+        104.0
+      ],
+      "end_mm": [
+        104.05,
+        104.68
+      ]
+    },
+    {
+      "net": "/3V3_PROBE",
+      "width_mm": 1.0,
+      "start_mm": [
+        104.05,
+        104.68
+      ],
+      "end_mm": [
+        104.05,
+        107.0
+      ]
+    },
+    {
+      "net": "/3V3_PROBE",
+      "width_mm": 1.0,
+      "start_mm": [
+        102.0,
+        109.05
+      ],
+      "end_mm": [
+        102.0,
+        113.54
+      ]
+    },
+    {
+      "net": "/3V3_PROBE",
+      "width_mm": 0.5,
+      "start_mm": [
+        104.73,
+        103.0
+      ],
+      "end_mm": [
+        104.73,
+        104.0
+      ]
+    },
+    {
+      "net": "/3V3_PROBE",
+      "width_mm": 1.0,
+      "start_mm": [
+        104.05,
+        107.0
+      ],
+      "end_mm": [
+        102.0,
+        109.05
+      ]
+    },
+    {
+      "net": "/GND",
+      "width_mm": 1.0,
+      "start_mm": [
+        108.0,
+        107.0
+      ],
+      "end_mm": [
+        108.0,
+        109.0
+      ]
+    },
+    {
+      "net": "/GND",
+      "width_mm": 1.0,
+      "start_mm": [
+        105.95,
+        107.0
+      ],
+      "end_mm": [
+        108.0,
+        107.0
+      ]
+    },
+    {
+      "net": "/HALL_OUT",
+      "width_mm": 0.25,
+      "start_mm": [
+        107.27,
+        103.0
+      ],
+      "end_mm": [
+        110.0,
+        105.23
+      ]
+    },
+    {
+      "net": "/HALL_OUT",
+      "width_mm": 0.25,
+      "start_mm": [
+        110.0,
+        113.54
+      ],
+      "end_mm": [
+        108.54,
+        115.0
+      ]
+    },
+    {
+      "net": "/HALL_OUT",
+      "width_mm": 0.25,
+      "start_mm": [
+        110.0,
+        105.23
+      ],
+      "end_mm": [
+        110.0,
+        113.54
+      ]
+    }
+  ],
+  "passed": true
+}

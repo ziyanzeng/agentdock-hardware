@@ -1,64 +1,54 @@
 # Design progress — R1 review
 
-[中文](zh/design-review.md) · [Home](../README.md)
+> Historical R1/pre-power decision record. The selected current board is [v0.1.0 LDO](../releases/v0.1.0/README.md), 60 × 100 mm, with power/protection/VBUS circuitry included. Earlier missing-circuit lists, dimensions and exports below describe their dated stage; physical validation/procurement obligations still apply.
 
-2026-09-27
+[中文](zh/design-review.md) · [Home](../README.md) · [Detailed sensor implementation](sensor-implementation.md)
 
-**Editable review iteration; not ready for fabrication or powered operation.** The power path and several interfaces are intentionally incomplete because exact parts are unconfirmed.
+2026-09-28. **Editable review iteration; not ready for fabrication or powered operation.** NFC, Hall and simple peripherals are implemented in this iteration. Regulator, power switches, protection, bulk and VBUS detection remain deferred to the team by user decision.
 
-| Module | Drawn / recorded | Remaining |
+| Module | Drawn and placed | Remaining |
 |---|---|---|
-| MCU / decoupling | U1 + C1–C10; all 64 MCU pins documented; supply/ground nets and clock policy drawn. | External power source and real startup validation remain pending. |
-| Motor control | Two ULN2003A functions, 12 phase-control GPIOs, 12 input pull-downs and logical motor harnesses drawn. | Exact SOIC MPN, keyed motor connectors, winding order, current/thermal tests and final high-current routes remain pending. |
-| SWD / reset / boot | Custom J1 1×5; SWDIO/SWCLK/NRST/VTref/GND; reset RC and BOOT0 pull-down drawn. | Physical debugger adapter and reset-button MPN remain pending. |
-| USB-C | USB4085 footprint from prior assignment, USB data pins and separate CC1/CC2 + DBCC nets drawn; J2 marked candidate/DNP. | Exact connector confirmation, ESD/TVS, VBUS sense, source-current qualification and controlled-impedance routing remain pending. |
-| NFC | SPI1, three independent CS/reset/IRQ interfaces, CS pull-ups and reader-specific raw MISO nets drawn. | Buffer exact MPN/package, reader power switch and physical connector order pending; raw MISO nets remain separate. |
-| Power / Hall / mechanics | Supply names, reserved enable/fault/Hall GPIOs and missing-block notes recorded. | No LDO, load switch, Hall sensor, final bulk capacitor, final enclosure or assembly model has been selected. |
+| MCU / debug | STM32G431RBT6, C1–C11, SWD, BOOT0, reset RC, SW1 candidate | Startup and debugger-adapter tests |
+| Motors | Three six-pin J3–J5 interfaces to external ULN2003 modules, phase pull-downs, 1 mm bus | Header rating, module polarity, 3.3 V drive and simultaneous move/hold tests |
+| USB | Selected USB4085-GF-A with standard assignment footprint, data/CC/DBCC, six square test pads | Current qualification, protection, VBUS sense and impedance review |
+| NFC | J6–J8, U4 SN74LVC125AD candidate MISO buffer, C15, CS pull-ups on reader rail, reset/raw-MISO pull-downs | Supply source/switch, connector MPNs, cross-wired harness and three-reader RF/bus tests |
+| Hall | J9–J11, 4.7k pull-ups, 220Ω series resistors, DNP 1nF filters; separate 12×18mm probe design | Keyed connector choice, magnetic gap, mount, cable immunity and homing tests |
+| Indicators | Four 0805 SMD diagnostic LED candidates with 1k resistors; external validity LED via R34/J12 | Exact LED MPN/source, brightness, panel LED and firmware |
+| Power / mechanics | Named rails and reserved control signals; board/package STEP candidates | Complete supply/protection, manufacturer stackup, enclosure and measured fit |
 
-## Verification
+## Current verification
 
-- KiCad 10.0.6; one A2 sheet divided into six regions. 39 symbols; 37 footprints; 343 track segments; 73 vias.
-- Native **Update PCB from Schematic** imported 33 footprints with 0 errors and 0 warnings; four proposed M3 holes are board-only. Generic J3–J8 harnesses are excluded from PCB pending exact connectors.
-- ERC: **2 errors + 13 warnings**. Undriven 3V3/GND power inputs and reserved/unfinished single-label signals are retained, not hidden by false power flags or exclusions. See [ERC report](../validation/erc_current.rpt).
-- Latest native DRC: **0 violations; 0 unconnected items; 0 schematic parity issues**. Types: 0. See [DRC report](../validation/drc_routed.json). These counts cover only imported items; omitted power/connector/buffer blocks are not counted as missing PCB connections.
-- No fabrication files have been released. A clean partial-board DRC would not validate missing circuits, USB signal integrity, current capacity or mechanics.
+- KiCad 10.0.6, one A2 main schematic with seven functional regions. Main PCB: 78 footprints, 1176 segments, 235 vias; 50×100mm and four copper layers. No logical connectors are excluded from the PCB.
+- Main ERC: **3 errors + 3 warnings**. Missing rail sources and the remaining unused control labels stay visible. No fake mainboard supply flags or new exclusions hide these findings.
+- Main DRC: **0 active findings, 0 unconnected, 0 schematic parity issues**. The two previously user-approved USB silk-edge exclusions remain recorded.
+- Hall probe: **0 ERC errors, 0 ERC warnings, 0 DRC findings, 0 unconnected, 0 parity issues**. Eight physical pads, the two-layer outline and signal/supply widths are checked separately.
+- [Verification record](../validation/verification.json) binds both boards to hashes and native reports. Width/pin/outline checks pass only for the circuit that exists. No physical tests or fabrication release have occurred.
 
-## Remaining imported-board connections
+## Layout and review scope
 
-These are unfinished routing tasks, separate from pending part selection.
+F.Cu/B.Cu carry signals. In1 remains the ground reference plane. In2 contains the logic copper zone plus explicit reader-power and signal routes; it is not an uninterrupted solid 3.3V plane. Review the final stackup and current/return paths before release. USB uses the assignment footprint's 0.15mm local pad clearance; other clearances retain the project rules.
 
-None reported by KiCad for the imported subset.
+To complete the new MCU connections, the user explicitly authorized local rework. MCU-side portions of M2_IN1–M2_IN4, M3_IN1, NFC2_IRQ_N and NFC3_RST_N were rerouted, with one local ground-via connection moved. Pin functions, connectors, USB copper, board dimensions and the width policy were retained. [Copper change evidence](../validation/existing-copper-preservation.json) records the bounded changes. All connections are evaluated by current native DRC/parity, not by router completion messages.
+
+Native computer use inspected the one-sheet schematic, mainboard layout and 3D view, plus the remote probe layout and 3D view. [Mainboard view](assets/mainboard-sensors-3d.png) and [probe view](assets/hall-probe-3d.png) show candidate library geometry, not measured mechanical fit. Standard LED models may display a different colour from the selected candidate. DNP filter models can remain visible in review views.
+
+## Next steps
+
+1. Team selection of regulator, motor/NFC switches, protection, bulk and VBUS detection. Verify the actual Mac/cable's available current and simultaneous three-motor load before PCB order.
+2. Freeze connector MPNs and mating harnesses; record school pickup/delivery separately from candidates. NFC headers require cross-wiring by module labels.
+3. Bench-test one reader and Hall/motor path, then all three channels. Calibrate one unique home magnet and startup homing followed by step-count positioning.
+4. Close enclosure/stackup/USB impedance and current/thermal review; complete the missing power schematic and PCB; rerun checks and independent pin review before any fabrication output.
+
+User planning dates: review on 2026-09-29, 16:00–18:00; first PCB order cutoff 2026-09-30, 16:45. An incomplete design remains a review revision even if a calendar deadline arrives.
+
+## History and method
+
+Earlier R1 iterations reduced the substrate from 100×100mm to 50×100mm, replaced onboard drivers with external-module headers, implemented 1/0.5/0.25mm widths, and restored the unmodified assignment USB footprint with six 4×4mm square probe pads. Historical checks are identified in [validation](../validation/README.md).
+
+Native KiCad files and pcbnew support placement and copper edits; KiCad GUI transferred the schematic to PCB. Offline router output was checked and corrected using native ERC/DRC, not accepted as electrical proof. Existing disabled advisory categories are documented in the validation guide. Local scratch scripts stay ignored; archived one-shot generators must not overwrite manual edits.
 
 
-## Layout limits
-
-Four copper layers; provisional 50 × 100 mm outline with four M3 holes. F.Cu and B.Cu carry signals; In1 is GND; In2 carries a continuous 3V3 plane. Refill zones after edits. The outline and hole positions are engineering placeholders pending enclosure dimensions. The GND return plane must remain continuous under USB. No impedance-controlled stackup has been specified, USB D+/D− are not yet a released matched pair, and motor power/return widths require the measured current budget. The old assignment USB footprint needs a 0.15 mm local pad clearance; all other clearances retain the project rule. Confirm fabrication support rather than assuming the school’s nominal 6 mil rule accepts 0.15 mm.
-
-## Work method and reproducibility
-
-The project was opened and inspected with native Mac computer use; schematic-to-PCB transfer used KiCad’s GUI. Native KiCad file generation and pcbnew were used for bulk placement/routing, followed by local offline Freerouting 2.4.1, explicit power-plane connections, and actual KiCad ERC/DRC. Freerouting ran from a temporary runtime with analytics and API services disabled. `tools/hw.py verify --record` checks current evidence. Historical one-shot generators are retained locally in ignored `.local/legacy-tools/`; they must not overwrite later manual edits. Save/reload in KiCad after external file edits to avoid overwriting newer files with a stale editor buffer.
+The later user-requested R3–R14 placement is now a 3-column × 4-row array, with M1/M2/M3 headings. Its height drops from about 38mm to 11mm; individual 100k 0805 parts and pin assignments are unchanged. Related motor traces and ground stubs were rerouted and old tails removed. The closest left-edge track/via copper is 0.526mm inside Edge.Cuts. Obsolete reservation annotations were removed. See the [native layout screenshot](assets/mainboard-array-layout.png) and [placement details](sensor-implementation.md#motor-pull-down-placement).
 
 
-## Next steps, in order
-
-1. Freeze USB connector suffix, SOIC driver MPN, 3.3 V regulator, motor/NFC switches, Hall sensor, MISO buffer and all keyed connectors. Verify school stock and actual delivery; update both BOM versions.
-2. Bench-test one motor/driver/home-sensor path and one NFC reader; measure winding order/current, ULN voltage drop, reader power and MISO behavior. Run this in parallel with PCB work because the quoted board lead time extends beyond the breadboard demo.
-3. Complete power startup/inrush/3 A qualification, protection and connector pinout; add the missing schematic blocks and their exact footprints. Resolve ERC without masking real faults.
-4. Reconcile enclosure, module dimensions and manufacturer four-layer stackup; reroute USB and high-current loops, place decoupling directly at supply pins, finish all copper and review return paths.
-5. Run ERC, schematic/PCB parity and DRC; inspect 3D fit and independent pin-by-pin review. Only then prepare Gerber/drill/assembly/BOM release package.
-
-Planning dates reported by the user: review Tuesday **2026-09-29 16:00–18:00**; first PCB order cutoff Wednesday **2026-09-30 16:45**. If parts or review are not closed, retain this as R1 and escalate the schedule rather than submit an incomplete board.
-
-## Coverage and 3D evidence
-
-The R1 native CLI DRC reported 0 violations, 0 unconnected items and 0 schematic parity issues; the GUI layout and 3D view were inspected. Five KiCad default advisory categories remain disabled: missing courtyard, track endpoint not centered on via, tuning-profile geometry, symbol footprint-filter mismatch, and footprint type/pad-type mismatch. No per-item DRC exclusions were added. These defaults and manufacturing rules still need review before release.
-
-The R1 native 3D Viewer was inspected, including the DNP USB candidate. [R1 STEP assembly](../mechanical/agentslot_g431_R1_placement.step) is a provisional board/package placement model, not the finished enclosure, external motor or reader assembly.
-
-Key corrections: reserve PB4/PB6 for UCPD instead of motor phases; PA11 is D− and PA12 is D+; US5881 requires at least 3.5 V and is not a direct 3.3 V choice. Confirmed interface functions do not establish exact package/connector MPNs.
-
-Offline routing reference: [official Freerouting CLI documentation](https://github.com/freerouting/freerouting/blob/master/docs/command_line_arguments.md). Temporary tool/runtime files were kept outside the project under `/tmp/`; no system Java installation was made.
-
-## R1 change record
-
-2026-09-27: changed the PCB outline from 100 × 100 mm to 50 × 100 mm and rearranged/rerouted the imported subset. J2 was rotated to face outward and aligned using the library PCB-edge guide; the body overhang is approximately 2.51 mm. A local USB footprint removes off-board silk without changing pads or electrical numbering. Native DRC/parity is 0/0/0; ERC remains 2 errors and 13 warnings. GUI layout and 3D package placement were inspected. The partial layout leaves space for missing blocks but does not prove they will fit without another iteration.
+The subsequent 0805 LED and central U4/peripheral revision uses three explicit power placement allowances and straighter mixed-layer routing. See [current layout scope and tradeoffs](sensor-implementation.md#central-layout-and-power-placement-allowance) and [Power_Signals view](assets/mainboard-power-signals.png).
