@@ -28,7 +28,7 @@ Evidence: `current`. ERC **0 errors / 0 warnings**; active DRC **2** (individual
 | Review compact circuit groups | [Readable schematic](pcb/agentslot_g431_readability_improvement.kicad_sch), [PDF](releases/v0.1.0/mainboard-readable.pdf) |
 | Review placement and wiring | [Front copper/Silk SVG](releases/v0.1.0/pcb-front.svg), [USB routing review](proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.md) |
 | Wire firmware and harnesses | [Current interface contract](docs/interfaces.md), [NFC reset decision](proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.md) |
-| Prepare parts | [v0.1.0 mainboard assembly list](bom/assembly-v0.1.0.md), [procurement guide](bom/README.md), [component files](components/INDEX.md) |
+| Prepare parts | [One-set DigiKey order](bom/DIGIKEY_ORDER.md), [current BOM / school pickup](bom/README.md), [v0.1.0 assembly snapshot](bom/assembly-v0.1.0.md), [component files](components/INDEX.md) |
 | Review remote Hall heads | [Probe project](pcb/hall_probe.kicad_pro), [compact probe PDF](proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf) |
 | Take a team task | [Contribution guide](CONTRIBUTING.md), [Issues](https://github.com/ziyanzeng/agentdock-hardware/issues), [milestones](https://github.com/ziyanzeng/agentdock-hardware/milestones) |
 

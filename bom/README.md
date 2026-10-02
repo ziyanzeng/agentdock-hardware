@@ -1,13 +1,25 @@
 # Bill of materials
 
-[中文](../docs/zh/bom.md) · [Current v0.1.0 assembly list](assembly-v0.1.0.md) · [Power-part supplier detail](../proposals/power-options/option-b-ldo/BOM.md)
+[中文](../docs/zh/bom.md) · **[DigiKey order list](DIGIKEY_ORDER.md)** · [One-set order CSV](DIGIKEY_ORDER.csv)
 
-**Use the v0.1.0 assembly list to identify what is on the selected LDO board.** It lists all 113 schematic footprints, DNP/board features, exact recorded MPNs and unresolved selections, derived from the promoted native source. The linked power overlay supplies 39 added reference-level selections and previously checked DigiKey links. Historical price/stock checks are not new quotes or proof of purchase.
+Current procurement covers **one v0.1.0 LDO mainboard and three Hall probes, with no added spares**. Updated 2026-09-30 from native schematics and the user's purchase records. Start with the order list for DigiKey purchases, school pickup/fallbacks, already purchased inventory and unfinished harness/mechanical sourcing.
 
-The existing [English XLSX](BOM.xlsx), [English CSV](BOM.csv), [Chinese XLSX](BOM.zh-CN.xlsx), [Chinese CSV](BOM.zh-CN.csv), [catalog.json](catalog.json) and [zh-CN.json](zh-CN.json) are the **pre-power procurement/reference snapshot**, with IDs C01–C42. These IDs are not schematic references. Some rows still describe pending power choices and the former 50 × 100 mm board. Preserve this evidence, but reconcile it against the assembly list before placing orders; it is not a complete current order list.
+| Resource | Use |
+|---|---|
+| [English workbook](BOM.xlsx) / [CSV](BOM.csv) | Full component, procurement, cost and saved-file register |
+| [Chinese workbook](BOM.zh-CN.xlsx) / [CSV](BOM.zh-CN.csv) | Same IDs and quantities for quick review |
+| [DigiKey order](DIGIKEY_ORDER.md) / [Chinese](DIGIKEY_ORDER.zh-CN.md) | Exact links and quantities for MyECE; no order submitted |
+| [School fallback CSV](DIGIKEY_SCHOOL_FALLBACK.csv) | Add only quantities the school cannot supply to specification |
+| [Catalog](catalog.json) + [Chinese fields](zh-CN.json) | Editable sources; Cxx IDs are catalog IDs, not schematic references |
+| [Procurement snapshot](procurement-v0.1.0.json) | Consolidated MPN quantities, supplier observations, purchased counts and native hashes |
+| [Release assembly snapshot](assembly-v0.1.0.md) | Immutable reference-level history; current procurement completes generic MPNs |
 
-The motor bundle was purchased for $15; photographs establish at least one received pair, while total stock needs counting. Three pairs are required. Three HiLetgo reader modules and DRV5023 Hall sensors were ordered per the user. USB4085-GF-A has a user-confirmed school source; pickup and count remain separate. New power-part selections are not recorded as ordered.
+All 113 mainboard footprint positions and 9 positions across three probes are accounted for exactly once. Six mainboard test pads are copper features and C12–C14 are DNP: 104 populated mainboard components + 9 probe components. Mainboard is 60×100 mm; probes are 12×18 mm. Native CAD is unchanged.
 
-Keep selection, procurement and downloaded-file status separate. Unknown prices remain null. Catalog unit price is pack price / pack quantity; allocated cost is usage × unit price, not the cash cost of whole packs. The known subtotal is incomplete. Reference manifests preserve source, applicability and hashes; downloads do not establish actual module geometry.
+Purchased: five motor/driver pairs, three RC522 modules, two G431RBT6, five Hall sensors, ten Radial Magnets 9098 and one NUCLEO-G431KB. Screenshot receipt columns are zero; purchase is distinct from receipt. The KB development board is separate equipment. USB4085 has a user-confirmed school channel, pickup pending.
 
-When procurement is reconciled, edit both catalog language sources by stable ID and run `python3 tools/hw.py bom`. Update the reference-level assembly list if the native design changes. See [setup](../docs/getting-started.md); never silently overwrite historical purchase claims with design assumptions.
+The school's generic SMD R/C category does not establish exact values/packages/ratings. School THT LEDs do not fit board 0805 footprints. New LED/header MPNs are procurement assignments to existing generic footprints. Harness lengths/terminals and mechanical hardware remain open.
+
+Workbook quantity is **build usage**. The allocated subtotal mixes paid-order allocation and supplier estimates; it is not the new DigiKey order total or a complete budget. Blank price means unknown. Selection, procurement, saved files and physical validation are independent.
+
+Edit both language sources by stable ID, then run `python3 tools/hw.py bom`. Also reconcile the order snapshot and Markdown/CSV order lists after procurement changes. Keep release-bound assembly snapshots unchanged unless producing a new release. Validate with `python3 tools/hw.py check`.

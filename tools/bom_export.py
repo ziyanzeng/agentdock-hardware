@@ -19,14 +19,15 @@ def export(root):
         raise RuntimeError('BOM export requires: python3 -m pip install -r tools/requirements.txt') from exc
     for language,suffix in [('en',''),('zh','.zh-CN')]:
         headers,rows=hw.bom_table(language);zh=language=='zh'
+        guidance=json.loads((root/'bom/workbook-notes.json').read_text(encoding='utf-8'))
         book=Workbook();sheet=book.active;sheet.title='BOM'
         sheet['A2']='AgentDock 硬件 BOM' if zh else 'AgentDock Hardware BOM'
         sheet['A2'].font=Font(name='Arial',size=18,bold=True,color='183246')
         sheet.row_dimensions[2].height=30
         sheet.row_dimensions[3].height=22
         sheet.row_dimensions[4].height=22
-        sheet.merge_cells('A3:O3');sheet['A3']='R1 审阅版；报价截至原记录日期，税费与运费未计入。' if zh else 'R1 review; prices retain their original checked dates and exclude tax/shipping.'
-        sheet.merge_cells('A4:O4');sheet['A4']='分摊成本不等于采购现金支出；空白价格为未知。资料存在不代表选型或机械适配已确认。' if zh else 'Allocated cost is not purchase cash outlay; blank prices are unknown. Saved files do not establish selection or fit.'
+        sheet.merge_cells('A3:O3');sheet['A3']=guidance['subtitles'][int(zh)]
+        sheet.merge_cells('A4:O4');sheet['A4']=guidance['notices'][int(zh)]
         for j,value in enumerate(headers,1):sheet.cell(5,j,value)
         caches={}
         for i,row in enumerate(rows,6):
@@ -59,16 +60,9 @@ def export(root):
         for i in range(2,files.max_row+1):files.row_dimensions[i].height=54
         notes=book.create_sheet('使用说明' if zh else 'Read me')
         notes.append(['主题' if zh else 'Topic','说明' if zh else 'Guidance'])
-        notes_rows=[
-            ('Editing','Edit bom/catalog.json and the matching ID in bom/zh-CN.json, then run python3 tools/hw.py bom.','编辑','修改 bom/catalog.json 与 bom/zh-CN.json 对应 ID，然后运行 python3 tools/hw.py bom。'),
-            ('Selection','Confirmed function, family and exact MPN are different. Read the selection and notes columns.','选型','功能、系列和完整料号确认程度不同；需一起阅读选型与备注。'),
-            ('Purchase','The five-set motor bundle was reported purchased for $15; one set is photo-verified and total stock needs counting. School catalog stock is not pickup confirmation.','采购','用户报告五套电机套装已购、合计 $15；照片核实至少一套，总库存待清点。学校目录库存不等于已领用。'),
-            ('Prices','Blank is unknown, not zero. Unit price = pack price / units per pack; allocated cost = unit price × quantity. No total project budget is established.','价格','空白为未知，不是零。单价 = 包价 / 每包数量；分摊成本 = 单价 × 数量。尚无完整项目预算。'),
-            ('Files','File coverage refers to saved references. IC and package files do not prove purchased module geometry. Failed downloads remain visible in the file index.','文件','资料状态只反映已存文件；IC 或封装文件不能证明所购模块几何。失败下载保留在索引中。'),
-            ('Design','Use STATUS.md and docs/sensor-implementation.md. USB4085 is selected; HiLetgo NFC and DRV5023 Hall are ordered. NFC buffer, Hall probe and simple peripherals are drawn candidates; exact parts and physical checks remain open. D1-D4 use 0805 SMD LEDs, MPN/source TBD. Power/protection remains deferred.','设计','参阅 STATUS.md 和 docs/zh/sensor-implementation.md。USB4085已选定，HiLetgo NFC与DRV5023 Hall已下单；缓冲器、Hall探头及简单外围已画，完整料号与实测待完成。D1–D4为0805贴片LED，型号/供货待定；电源和保护仍待讨论。')]
-        for a,b,c,d in notes_rows:notes.append([c,d] if zh else [a,b])
+        for row in guidance[language]:notes.append(row)
         notes.column_dimensions['A'].width=18;notes.column_dimensions['B'].width=120
-        for i in range(2,notes.max_row+1):notes.row_dimensions[i].height=44
+        for i in range(2,notes.max_row+1):notes.row_dimensions[i].height=76
         for ws in book:
             ws.sheet_view.showGridLines=False
             header=5 if ws.title=='BOM' else 1

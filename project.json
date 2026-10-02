@@ -125,8 +125,8 @@
       "area": "parts",
       "type": "decision",
       "priority": "P0",
-      "description": "Record USB pickup; confirm motor header rating and module inventory, regulator, switches, Hall carrier/magnets, buffer, protection, passives and connectors. Record actual school stock and deliveries separately from proposed selections.",
-      "description_zh": "记录 USB 领取；核对电机排针额定值与模块库存、电源、Hall载板/磁铁、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。",
+      "description": "One-set v0.1.0 BOM and DigiKey links reconciled on 2026-09-30; purchased MCU, motors/drivers, RC522, Hall, magnets and G431KB board recorded. School exact passives, USB pickup, receipt counts, finished-hole tolerance, harness terminals/lengths and mechanical hardware remain open. See bom/DIGIKEY_ORDER.md.",
+      "description_zh": "2026-09-30 已核对 v0.1.0 单套 BOM 及 DigiKey 链接，记录已购 MCU、电机/驱动板、RC522、Hall、磁铁和 G431KB 开发板。学校准确无源器件、USB 领取、实收数量、成品孔公差、线端端子/长度及机械紧固件仍待核实。见 bom/DIGIKEY_ORDER.zh-CN.md。",
       "acceptance": [
         "Exact MPN, package, quantity and source recorded by BOM ID.",
         "Purchase, school pickup and delivery evidence recorded; unknown prices remain blank.",

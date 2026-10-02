@@ -1,0 +1,903 @@
+{
+  "schema_version": 1,
+  "checked": "2026-09-30",
+  "release": "v0.1.0",
+  "release_commit": "33f9a84da829732c5e2d785affbf45659f0e3aff",
+  "mainboards": 1,
+  "hall_probes": 3,
+  "spares": 0,
+  "school_catalog": "https://my.ece.illinois.edu/storeroom/catalog.asp",
+  "pricing_basis": "Public indexed product pages retrieved 2026-09-30; some crawl dates older. USD estimates, not a live cart quote; tax/shipping/tariffs excluded.",
+  "native_input_sha256": {
+    "pcb/agentslot_g431.kicad_sch": "74e26ab120595c7436a27ffc174a696ef6b63e29db8c91f9fc4ae5668bf45228",
+    "pcb/hall_probe.kicad_sch": "2ae44b37e71d4368d2c1e7621aa21a1ff800867296c5b764a5b6c9d969c909f6",
+    "pcb/agentslot_g431.kicad_pcb": "fb9a50824896ca09debc51a4f9aab02be87acb033550e3b9239d39d14c24707b",
+    "pcb/hall_probe.kicad_pcb": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600"
+  },
+  "native_reference_count": 122,
+  "lines": [
+    {
+      "mpn": "SN74LVC125AD",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC125AD/377409",
+      "unit_price_usd": 1.11,
+      "stock_observed": 1049,
+      "packaging": "Tube",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C06"
+      ],
+      "assembly_refs": [
+        "main:U4"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 1.11,
+      "extended_estimate_usd": 1.11
+    },
+    {
+      "mpn": "USB4085-GF-A",
+      "url": "https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/9859662",
+      "unit_price_usd": 0.91,
+      "stock_observed": 65268,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C07"
+      ],
+      "assembly_refs": [
+        "main:J2"
+      ],
+      "route": "school",
+      "unit_price_at_quantity_usd": 0.91,
+      "extended_estimate_usd": 0.91
+    },
+    {
+      "mpn": "61300511121",
+      "url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300511121/4846831",
+      "unit_price_usd": 0.25,
+      "stock_observed": 49120,
+      "packaging": "Bag",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C08"
+      ],
+      "assembly_refs": [
+        "main:J1"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.25,
+      "extended_estimate_usd": 0.25
+    },
+    {
+      "mpn": "LDL1117S33R",
+      "url": "https://www.digikey.com/en/products/detail/stmicroelectronics/LDL1117S33R/7102071",
+      "unit_price_usd": 0.41,
+      "stock_observed": 72938,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C14"
+      ],
+      "assembly_refs": [
+        "main:U6"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.41,
+      "extended_estimate_usd": 0.41
+    },
+    {
+      "mpn": "TPS2553DBVR-1",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS2553DBVR-1/2047901",
+      "unit_price_usd": 1.13,
+      "stock_observed": 4978,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C15"
+      ],
+      "assembly_refs": [
+        "main:U7"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 1.13,
+      "extended_estimate_usd": 1.13
+    },
+    {
+      "mpn": "TPS22918DBVT",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVT/5979972",
+      "unit_price_usd": 1.26,
+      "stock_observed": 4821,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C16"
+      ],
+      "assembly_refs": [
+        "main:U8"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 1.26,
+      "extended_estimate_usd": 1.26
+    },
+    {
+      "mpn": "TPD2E2U06DRLR",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710",
+      "unit_price_usd": 0.99,
+      "stock_observed": 79008,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 4,
+      "catalog_ids": [
+        "C17"
+      ],
+      "assembly_refs": [
+        "main:U9",
+        "main:U10",
+        "main:U11",
+        "main:U12"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.99,
+      "extended_estimate_usd": 3.96
+    },
+    {
+      "mpn": "SMF6.0A-T13",
+      "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/SMF6-0A-T13/5235578",
+      "unit_price_usd": 0.53,
+      "stock_observed": 13686,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C18"
+      ],
+      "assembly_refs": [
+        "main:D5"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.53,
+      "extended_estimate_usd": 0.53
+    },
+    {
+      "mpn": "EEE-FK1A221P",
+      "url": "https://www.digikey.com/en/products/detail/panasonic-industry/EEE-FK1A221P/766151",
+      "unit_price_usd": 0.93,
+      "stock_observed": 14718,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "English search snapshot $0.73/54647; newer Spanish USD page $0.93/14718. Use $0.93 estimate; checkout authoritative.",
+      "quantity": 1,
+      "catalog_ids": [
+        "C19"
+      ],
+      "assembly_refs": [
+        "main:C24"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.93,
+      "extended_estimate_usd": 0.93
+    },
+    {
+      "mpn": "61300611121",
+      "url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300611121/4846833",
+      "unit_price_usd": 0.33,
+      "stock_observed": 99200,
+      "packaging": "Bag",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 3,
+      "catalog_ids": [
+        "C20"
+      ],
+      "assembly_refs": [
+        "main:J3",
+        "main:J4",
+        "main:J5"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.33,
+      "extended_estimate_usd": 0.99
+    },
+    {
+      "mpn": "61300811121",
+      "url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300811121/4846839",
+      "unit_price_usd": 0.38,
+      "stock_observed": 33022,
+      "packaging": "Bag",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 3,
+      "catalog_ids": [
+        "C21"
+      ],
+      "assembly_refs": [
+        "main:J6",
+        "main:J7",
+        "main:J8"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.38,
+      "extended_estimate_usd": 1.14
+    },
+    {
+      "mpn": "61300311121",
+      "url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300311121/4846825",
+      "unit_price_usd": 0.13,
+      "stock_observed": 171552,
+      "packaging": "Bag",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 6,
+      "catalog_ids": [
+        "C22"
+      ],
+      "assembly_refs": [
+        "main:J9",
+        "main:J10",
+        "main:J11",
+        "probe1:J1",
+        "probe2:J1",
+        "probe3:J1"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.13,
+      "extended_estimate_usd": 0.78
+    },
+    {
+      "mpn": "LTST-C170KGKT",
+      "url": "https://www.digikey.com/en/products/detail/liteon/LTST-C170KGKT/386776",
+      "unit_price_usd": 0.19,
+      "stock_observed": 479987,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 4,
+      "catalog_ids": [
+        "C24"
+      ],
+      "assembly_refs": [
+        "main:D1",
+        "main:D2",
+        "main:D3",
+        "main:D4"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.19,
+      "extended_estimate_usd": 0.76
+    },
+    {
+      "mpn": "C0805C104K3RACTU",
+      "url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167",
+      "unit_price_usd": 0.16,
+      "stock_observed": 1166564,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "breaks": [
+        [
+          1,
+          0.16
+        ],
+        [
+          10,
+          0.09
+        ],
+        [
+          50,
+          0.063
+        ]
+      ],
+      "quantity": 16,
+      "catalog_ids": [
+        "C27",
+        "C30",
+        "C37",
+        "C53"
+      ],
+      "assembly_refs": [
+        "main:C1",
+        "main:C2",
+        "main:C3",
+        "main:C4",
+        "main:C5",
+        "main:C6",
+        "main:C7",
+        "main:C15",
+        "main:C11",
+        "probe1:C1",
+        "probe2:C1",
+        "probe3:C1",
+        "main:C25",
+        "main:C29",
+        "main:C31",
+        "main:C32"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 0.09,
+      "extended_estimate_usd": 1.44
+    },
+    {
+      "mpn": "C0805C475J3RACTU",
+      "url": "https://www.digikey.com/en/products/detail/kemet/C0805C475J3RACTU/12700961",
+      "unit_price_usd": 1.09,
+      "stock_observed": 115490,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C28"
+      ],
+      "assembly_refs": [
+        "main:C8"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 1.09,
+      "extended_estimate_usd": 1.09
+    },
+    {
+      "mpn": "C0805C105K3RACTU",
+      "url": "https://www.digikey.com/en/products/detail/kemet/C0805C105K3RACTU/3471727",
+      "unit_price_usd": 0.19,
+      "stock_observed": 374062,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 6,
+      "catalog_ids": [
+        "C29",
+        "C48"
+      ],
+      "assembly_refs": [
+        "main:C9",
+        "main:C10",
+        "main:C17",
+        "main:C18",
+        "main:C23",
+        "main:C27"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 0.19,
+      "extended_estimate_usd": 1.14
+    },
+    {
+      "mpn": "RC0805FR-0710KL",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/727535",
+      "unit_price_usd": 0.1,
+      "stock_observed": 1737612,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 6,
+      "catalog_ids": [
+        "C31",
+        "C33",
+        "C49"
+      ],
+      "assembly_refs": [
+        "main:R1",
+        "main:R2",
+        "main:R15",
+        "main:R16",
+        "main:R17",
+        "main:R40"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.6
+    },
+    {
+      "mpn": "RC0805FR-07100KL",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491",
+      "unit_price_usd": 0.11,
+      "stock_observed": 808935,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "breaks": [
+        [
+          1,
+          0.11
+        ],
+        [
+          10,
+          0.036
+        ],
+        [
+          25,
+          0.0272
+        ]
+      ],
+      "quantity": 22,
+      "catalog_ids": [
+        "C32",
+        "C44"
+      ],
+      "assembly_refs": [
+        "main:R3",
+        "main:R4",
+        "main:R5",
+        "main:R6",
+        "main:R7",
+        "main:R8",
+        "main:R9",
+        "main:R10",
+        "main:R11",
+        "main:R12",
+        "main:R13",
+        "main:R14",
+        "main:R24",
+        "main:R25",
+        "main:R26",
+        "main:R27",
+        "main:R28",
+        "main:R29",
+        "main:R36",
+        "main:R38",
+        "main:R41",
+        "main:R43"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 0.036,
+      "extended_estimate_usd": 0.79
+    },
+    {
+      "mpn": "TPS259630DDAR",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS259630DDAR/10445335",
+      "unit_price_usd": 0.95,
+      "stock_observed": 3469,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C35"
+      ],
+      "assembly_refs": [
+        "main:U5"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.95,
+      "extended_estimate_usd": 0.95
+    },
+    {
+      "mpn": "RC0805FR-074K7L",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7L/730876",
+      "unit_price_usd": 0.1,
+      "stock_observed": 836698,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 3,
+      "catalog_ids": [
+        "C38"
+      ],
+      "assembly_refs": [
+        "main:R18",
+        "main:R19",
+        "main:R20"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.3
+    },
+    {
+      "mpn": "RC0805FR-07220RL",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07220RL/727741",
+      "unit_price_usd": 0.1,
+      "stock_observed": 349079,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 3,
+      "catalog_ids": [
+        "C39"
+      ],
+      "assembly_refs": [
+        "main:R21",
+        "main:R22",
+        "main:R23"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.3
+    },
+    {
+      "mpn": "RC0805FR-071KL",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-071KL/730391",
+      "unit_price_usd": 0.1,
+      "stock_observed": 499227,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 5,
+      "catalog_ids": [
+        "C41"
+      ],
+      "assembly_refs": [
+        "main:R30",
+        "main:R31",
+        "main:R32",
+        "main:R33",
+        "main:R34"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.5
+    },
+    {
+      "mpn": "61300211121",
+      "url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300211121/4846823",
+      "unit_price_usd": 0.13,
+      "stock_observed": 429083,
+      "packaging": "Bag",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C42"
+      ],
+      "assembly_refs": [
+        "main:J12"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.13,
+      "extended_estimate_usd": 0.13
+    },
+    {
+      "mpn": "RC0805FR-07249KL",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07249KL/727766",
+      "unit_price_usd": 0.1,
+      "stock_observed": 60786,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C43"
+      ],
+      "assembly_refs": [
+        "main:R35"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.1
+    },
+    {
+      "mpn": "RC0805FR-07374KL",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07374KL/727893",
+      "unit_price_usd": 0.1,
+      "stock_observed": 22990,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C45"
+      ],
+      "assembly_refs": [
+        "main:R37"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.1
+    },
+    {
+      "mpn": "RC0805FR-07464RL",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07464RL/727970",
+      "unit_price_usd": 0.1,
+      "stock_observed": 22201,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C46"
+      ],
+      "assembly_refs": [
+        "main:R39"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.1
+    },
+    {
+      "mpn": "C0805C224K3RACTU",
+      "url": "https://www.digikey.com/en/products/detail/kemet/C0805C224K3RACTU/2212304",
+      "unit_price_usd": 0.24,
+      "stock_observed": 38550,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C47"
+      ],
+      "assembly_refs": [
+        "main:C16"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.24,
+      "extended_estimate_usd": 0.24
+    },
+    {
+      "mpn": "GRM31CR71C106KAC7L",
+      "url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71C106KAC7L/965995",
+      "unit_price_usd": 0.99,
+      "stock_observed": 87136,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 2,
+      "catalog_ids": [
+        "C50"
+      ],
+      "assembly_refs": [
+        "main:C19",
+        "main:C28"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.99,
+      "extended_estimate_usd": 1.98
+    },
+    {
+      "mpn": "GRM32ER61C226KE20L",
+      "url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER61C226KE20L/586553",
+      "unit_price_usd": 1.88,
+      "stock_observed": 227876,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "NRND; retained to match v0.1.0.",
+      "quantity": 1,
+      "catalog_ids": [
+        "C51"
+      ],
+      "assembly_refs": [
+        "main:C21"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 1.88,
+      "extended_estimate_usd": 1.88
+    },
+    {
+      "mpn": "RC0805FR-0726K1L",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0726K1L/727772",
+      "unit_price_usd": 0.1,
+      "stock_observed": 27408,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C52"
+      ],
+      "assembly_refs": [
+        "main:R42"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.1
+    },
+    {
+      "mpn": "RC0805FR-07100RL",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100RL/727543",
+      "unit_price_usd": 0.1,
+      "stock_observed": 1419717,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C54"
+      ],
+      "assembly_refs": [
+        "main:R44"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.1
+    },
+    {
+      "mpn": "C0805C472J5GACTU",
+      "url": "https://www.digikey.com/en/products/detail/kemet/C0805C472J5GACTU/2212835",
+      "unit_price_usd": 0.8,
+      "stock_observed": 12247,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C55"
+      ],
+      "assembly_refs": [
+        "main:C26"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.8,
+      "extended_estimate_usd": 0.8
+    },
+    {
+      "mpn": "SN74LVC1G17DBVT",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G17DBVT/2255063",
+      "unit_price_usd": 0.96,
+      "stock_observed": 5184,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C56"
+      ],
+      "assembly_refs": [
+        "main:U13"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.96,
+      "extended_estimate_usd": 0.96
+    },
+    {
+      "mpn": "RC0805FR-0747KL",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0747KL/727973",
+      "unit_price_usd": 0.1,
+      "stock_observed": 151892,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C57"
+      ],
+      "assembly_refs": [
+        "main:R45"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.1
+    },
+    {
+      "mpn": "RC0805FR-07150KL",
+      "url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07150KL/727614",
+      "unit_price_usd": 0.1,
+      "stock_observed": 73844,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C58"
+      ],
+      "assembly_refs": [
+        "main:R46"
+      ],
+      "route": "school_conditional",
+      "unit_price_at_quantity_usd": 0.1,
+      "extended_estimate_usd": 0.1
+    },
+    {
+      "mpn": "C0805C102J5GACTU",
+      "url": "https://www.digikey.com/en/products/detail/kemet/C0805C102J5GACTU/411411",
+      "unit_price_usd": 0.17,
+      "stock_observed": 429850,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C59"
+      ],
+      "assembly_refs": [
+        "main:C30"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.17,
+      "extended_estimate_usd": 0.17
+    },
+    {
+      "mpn": "LM74700QDBVTQ1",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/LM74700QDBVTQ1/9953058",
+      "unit_price_usd": 2.58,
+      "stock_observed": 8159,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "",
+      "quantity": 1,
+      "catalog_ids": [
+        "C60"
+      ],
+      "assembly_refs": [
+        "main:U14"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 2.58,
+      "extended_estimate_usd": 2.58
+    },
+    {
+      "mpn": "AO3404A",
+      "url": "https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3404A/1855776",
+      "unit_price_usd": 0.5,
+      "stock_observed": 264744,
+      "packaging": "CT",
+      "checked": "2026-09-30",
+      "note": "NRND; retained to match v0.1.0.",
+      "quantity": 1,
+      "catalog_ids": [
+        "C61"
+      ],
+      "assembly_refs": [
+        "main:Q1"
+      ],
+      "route": "digikey",
+      "unit_price_at_quantity_usd": 0.5,
+      "extended_estimate_usd": 0.5
+    }
+  ],
+  "purchased": [
+    {
+      "id": "C01",
+      "mpn": "STM32G431RBT6",
+      "needed": 1,
+      "ordered": 2,
+      "received_recorded": 0,
+      "order_id": "262241",
+      "paid_total_usd": 15
+    },
+    {
+      "id": "C02",
+      "mpn": "28BYJ-48 + ULN2003AN module",
+      "needed": 3,
+      "ordered": 5,
+      "received_recorded": null,
+      "order_id": "user-confirmed",
+      "paid_total_usd": 15
+    },
+    {
+      "id": "C04",
+      "mpn": "B07VLDSYRW",
+      "needed": 3,
+      "ordered": 3,
+      "received_recorded": 0,
+      "order_id": "262249",
+      "paid_total_usd": 9.99
+    },
+    {
+      "id": "C12",
+      "mpn": "DRV5023AJELPGMQ1",
+      "needed": 3,
+      "ordered": 5,
+      "received_recorded": 0,
+      "order_id": "262243",
+      "paid_total_usd": 2.46
+    },
+    {
+      "id": "C13",
+      "mpn": "9098",
+      "needed": 3,
+      "ordered": 10,
+      "received_recorded": 0,
+      "order_id": "262243",
+      "paid_total_usd": 3.32
+    },
+    {
+      "id": "C62",
+      "mpn": "NUCLEO-G431KB",
+      "needed": 0,
+      "ordered": 1,
+      "received_recorded": 0,
+      "order_id": "262243",
+      "paid_total_usd": 20.13
+    }
+  ]
+}
