@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "revision": "v0.1.0",
-  "checked_at": "2026-09-30T01:21:08.360792+00:00",
+  "checked_at": "2026-10-02T00:14:08.956670+00:00",
   "kicad_version": "10.0.6",
-  "source_commit": "e58c9d9165a7d95c75cb9c38b43090f043e40565",
+  "source_commit": "26543f072cd5dbadcf1f1195b48e45b12b0d951d",
   "input_sha256": {
     "pcb/AgentDock.kicad_sym": "1eb26399d7f2c06f97feb61e80611aac1515ef5c551edb1a1f04b2ca6867b516",
     "pcb/PowerProposal.kicad_sym": "fb300be9d1d492788939fe30e9d44ffe4dfed284f5322bb41fcaf7b62e6bdee8",
@@ -17,6 +17,8 @@
     "pcb/hall_probe.kicad_pcb": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600",
     "pcb/hall_probe.kicad_pro": "fb303e496a030259bacb32b63f919a8ff9be8d93a3fe38b54aecfacabc54c4b6",
     "pcb/hall_probe.kicad_sch": "2ae44b37e71d4368d2c1e7621aa21a1ff800867296c5b764a5b6c9d969c909f6",
+    "pcb/hall_probe_readability_improvement.kicad_pro": "53e8697a1553fd2902c41199dfbd5453302f184c828349738855f68f3f1e6798",
+    "pcb/hall_probe_readability_improvement.kicad_sch": "5c72523d372f107bffa988630da20a7e47e6f1663221b0a5811d80c29f6efe01",
     "pcb/sym-lib-table": "c9615a08eb9ed5b8def3aad1980c3ef27f9268328c08de2b44e9d6c118a904ea",
     "validation/pin_net_intent.json": "a40688dce4ac3d7a09a029851e85a3678b7c4999a1f17c8cb0e3a62b32f0d134",
     "validation/hall_probe_pin_intent.json": "912f0a1582d03d96fc20d3fdeb6f5e4f56e7da21fdea1ed0dbf102c8fd24ba2a",
@@ -343,11 +345,11 @@
   "fabrication_ready": false,
   "physical_validation_performed": false,
   "output_sha256": {
-    "validation/erc.json": "02aeb2d6a5e3b9c784adab51a8ed3cb375f2041aaf288bc5eff45461252c4c35",
-    "validation/drc.json": "f8107648ecaad1a76236b5f6e4d5fd66e81f14fe2d92c454c5be11bfb583df58",
+    "validation/erc.json": "b7eea8a50376af88010afa6eb9cb6b898605cbc144b7bc904c635b221250ff43",
+    "validation/drc.json": "54ba327ccc850dad0f718535d0d322b77d89163841f0fcb9e1136fbb346d7197",
     "validation/geometry.json": "0e0bf9fddc5a1a0b88816416938367682fe27e2c3f01dceb95eb21d57120fdac",
-    "validation/hall_probe_erc.json": "230ff6a8e41e9ff847424cac1f6cc75dc159e22d3e4a57e321b8b80d234961b8",
-    "validation/hall_probe_drc.json": "17f1c2f4fc8cc3f09cd2e9e36dba95881d755ddd08a0bdc70d67093148be9687",
+    "validation/hall_probe_erc.json": "fac0fc2f21f549fcf662a2b41db096bb05b8176444f513390d29385be1303325",
+    "validation/hall_probe_drc.json": "e74d99441b62ae4910d69c5a033d83814e2b1117a5794337d9a7e45c28550f74",
     "validation/hall_probe_geometry.json": "2894a174f90b09be9688a5c52464e0e9b1997e68c8a80e669b38fe83e871d494"
   }
 }

@@ -18,7 +18,7 @@ The photos show at least one motor/module pair. The project needs three pairs; t
 
 ## Mainboard-to-module wiring
 
-**Read mainboard pad numbers, not left/right position.** The user selected a 1×6, 2.54 mm header per module. The exact header, cable and rated current are still open.
+**Read mainboard pad numbers, not left/right position.** The user selected a 1×6, 2.54 mm header per module. The current BOM selects Würth 61300611121 for each board header. Cable terminals, length, polarity and measured current remain open.
 
 | Header pin | J3 (motor 1) | J4 (motor 2) | J5 (motor 3) | Module destination |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ The harness splits at the module into four control leads and a supply pair. Plug
 ```mermaid
 flowchart LR
     MCU[STM32: four GPIOs per motor] -->|J3/J4/J5 pins 1-4| Module[External ULN2003AN module]
-    Supply[Protected 5V_MOTOR supply: source circuit pending] -->|1 mm bus; header pin 5| Module
+    Supply[TPS2553 switched 5V_MOTOR supply] -->|1 mm bus; header pin 5| Module
     Ground[Common ground plane] -->|header pin 6| Module
     Module -->|original five-wire plug| Motor[28BYJ-48: 5 V]
 ```
@@ -42,7 +42,7 @@ flowchart LR
 ## Electrical checks before power
 
 1. With power disconnected, establish which module supply terminal reaches ULN2003AN pin8 (GND). Trace the other terminal and jumper to the motor common and clamp node. The right-side markings in the photo are obscured; terminal polarity and jumper routing have not been measured.
-2. Use **5 V** for this motor. The module's printed “5–12V” describes the board range and does not authorize 12 V on the photographed 5 V motor. The mainboard `5V_MOTOR` source/switch/protection circuit remains incomplete; the routed bus is not a functioning power supply.
+2. Use **5 V** for this motor. The module's printed “5–12V” describes the board range and does not authorize 12 V on the photographed 5 V motor. The mainboard power path and TPS2553 switch are drawn; their actual electrical behavior remains untested.
 3. Verify the exact purchased module responds to STM32 3.3 V GPIOs at the measured winding current. GPIOs supply driver input current only; motor current comes through pin5 and returns through pin6. ULN2003A is a Darlington sink with clamp common on pin9 and ground on pin8, not a STEP/DIR controller. Its input requirements and voltage drop depend on load; see the [TI datasheet](https://www.ti.com/lit/ds/symlink/uln2003a.pdf).
 4. Initialize all four inputs low before energizing each module. Retain the mainboard pull-downs and verify reset/power-cycle behavior. Check phase order, current, temperature and Hall homing on one assembly before operating all three. Confirm header/cable ratings against the measured simultaneous load.
 

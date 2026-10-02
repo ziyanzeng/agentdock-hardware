@@ -1,0 +1,25 @@
+# Team 17 PCBWay quote and audit preparation
+
+Source: canonical agentdock-hardware/pcb/agentslot_g431.kicad_pcb, v0.1.0 selected LDO, merge 33f9a84. Native board hash matches release manifest. Original repository unchanged.
+
+## Verification
+
+- Native KiCad 10.0.6 verification rerun: ERC 0 errors / 0 warnings, DRC 2 accepted USB silk-edge warnings, unconnected 0, parity 0, geometry passed. Native verifier exit 1 accurately retained.
+- Course file downloaded from https://courses.engr.illinois.edu/ece445/documents/PCBWay_2layer.dru. This is an Eagle TWO-layer profile, not a KiCad import or four-layer stackup.
+- `course-drc/` is an isolated conservative screening copy: general copper clearance 0.1524 mm, minimum track 0.1524 mm (existing 0.2 mm retained), drill 0.3 mm, annular ring 0.1524 mm; stronger existing edge/hole rules retained.
+- This is a subset/conservative translation, not exact Eagle parity: the Eagle file separately allows 4 mil SMD clearances and specifies 8 mil same-layer via spacing; its autorouter/pad-generation, mask and two-layer stackup settings were not copied. No board geometry was changed.
+- Screening reports 199 annular-ring errors (159 at 0.15 mm, 40 at 0.10 mm), 96 clearance findings, 2 known silk warnings. Therefore it does NOT pass this course-derived screen. Decimal metric versus exact mil conversion contributes to findings. The 0.10 mm rings remain a substantive manufacturer-audit question.
+- Native board inventory has 51 vias sized 0.50/0.30 mm, 179 sized 0.60/0.30 mm, 44 sized 0.65/0.30 mm and 2 sized 0.80/0.40 mm. DRC finding count is not identical to total via inventory.
+- Drill export: minimum 0.30 mm; 366 plated holes including four plated slots; 4 nonplated mounting holes.
+
+## Upload package
+
+`Team17_AgentDock_v0.1.0_LDO_4Layer_Gerbers.zip` has four copper, two mask, two silk, one outline, separate PTH/NPTH drill files and fabrication notes. X2 layer attributes checked; ZIP integrity checked. No assembly or stencil requested.
+
+The generated .gbrjob is retained locally but omitted from the upload ZIP because its automatically inferred dielectric stack and unspecified finish are not authoritative. Explicit fabrication notes and the quote form define the requested parameters; supplier stackup confirmation is requested.
+
+## Quote and remaining action
+
+10 boards, 60x100 mm, four layers, 1.6 mm, FR4, 1oz outer/inner copper, 5/5 mil quote tier, 0.3 mm minimum hole, green/white, lead-free HASL. Online estimate $55.93 PCB + $26.55 shipping = $82.48; subject to review, destination and final fees.
+
+Submitted to PCBWay on 2026-09-30 at 23:19 UTC. Product W1152797AS3D1. Status: Subject to audit. No checkout or payment performed.

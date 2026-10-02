@@ -2,15 +2,15 @@
 
 [中文](zh/remote-sensors.md) · [Interfaces](interfaces.md) · [Power budget](power-feasibility.md) · [BOM](../bom/README.md)
 
-2026-09-28. The user confirms ordering **HiLetgo RC522 three-reader kit, ASIN B07VLDSYRW**, and **TI DRV5023AJELPGMQ1** Hall sensors. Design demand is three readers and three sensors. Received quantities and paid prices remain unverified. These replace the former hiBCTR reader and US5881/DRV5033 Hall candidates.
+2026-09-28. The user confirms ordering **HiLetgo RC522 three-reader kit, ASIN B07VLDSYRW**, and **TI DRV5023AJELPGMQ1** Hall sensors. Design demand is three readers and three sensors. Paid-order evidence was reconciled on 2026-09-30; received quantities remain unverified. These replace the former hiBCTR reader and US5881/DRV5033 Hall candidates.
 
-**Accepted behavior: startup homing is allowed, followed by step-count positioning.** Each slot has one Hall sensor and one unique home magnet. Display-state count and state offsets remain mechanical calibration inputs. This document defines the interface and assembly proposal; Hall interfaces, the probe candidate and NFC header/buffer circuits are now drawn in native KiCad. See [implementation record](sensor-implementation.md); exact mating parts remain open.
+**Accepted behavior: startup homing is allowed, followed by step-count positioning.** Each slot has one Hall sensor and one unique home magnet. Display-state count and state offsets remain mechanical calibration inputs. This document defines the interface and assembly proposal; Hall interfaces, the probe candidate and NFC header/buffer circuits are now drawn in native KiCad. See [current checks](../validation/README.md); exact mating parts remain open.
 
 ## Physical separation
 
 ```mermaid
 flowchart LR
-    Main[50 × 100 mm mainboard] -->|J6–J8: three SPI harnesses| NFC[Three external HiLetgo reader boards]
+    Main[60 × 100 mm LDO mainboard] -->|J6–J8: three SPI harnesses| NFC[Three external HiLetgo reader boards]
     NFC -.->|RF| Cards[Stationary cards in three slots]
     Main -->|J9–J11: three 3-wire harnesses| Heads[Three fixed Hall probe boards]
     Magnet[One magnet on each rotating drum] -.->|Magnetic home window| Heads
@@ -28,7 +28,7 @@ The [exact TI part](https://www.ti.com/product/DRV5023-Q1/part-details/DRV5023AJ
 Drawn head candidate per slot:
 
 - One DRV5023AJELPGMQ1 plus **100 nF ceramic** directly between pins 1 and 2.
-- Three connections: **1=3V3_LOGIC, 2=GND, 3=HALL_OUT**. A keyed three-position connector is preferred; exact series, mating contact, wire and footprint remain open. These are proposed harness numbers, not an existing purchased connector standard.
+- Three connections: **1=3V3_LOGIC, 2=GND, 3=HALL_OUT**. The BOM assigns Würth 61300311121 unkeyed 2.54 mm board headers. Mating contacts, wire and polarity control remain to be finalized. These are proposed harness numbers, not an existing purchased connector standard.
 - Start the mechanical study with a **12 × 18 mm** carrier envelope, subject to connector/fastener fit. Put the sensor at the edge so its marked face can approach the magnet. Support its body and relieve cable strain; do not hang the package from bent leads.
 - Use a slotted nonmagnetic bracket for gap adjustment and repeatable removal. Avoid steel fasteners next to the sensing face. A soldered prototype carrier can validate geometry before ordering three copies of a final probe PCB.
 
@@ -44,7 +44,7 @@ Drawn mainboard circuit for each channel:
                                                      GND
 ```
 
-The 1 nF filter starts DNP; populate only if the measured cable noise and homing timing support it. Cable ESD protection remains part of the protection selection; the series resistor is not an ESD clamp. Keep each return with its signal, route away from motor wiring, and scope the longest intended harness while all motors step. Keep sensors on **3V3_LOGIC**, not the switched NFC/motor supply, so position sensing remains available whenever the MCU operates. This does not provide sensing while the whole device is unpowered.
+The 1 nF filter starts DNP; populate only if the measured cable noise and homing timing support it. U11/U12 TPD2E2U06 ESD clamps are drawn on the mainboard raw-signal side; the series resistor is not an ESD clamp. System ESD performance remains untested. Keep each return with its signal, route away from motor wiring, and scope the longest intended harness while all motors step. Keep sensors on **3V3_LOGIC**, not the switched NFC/motor supply, so position sensing remains available whenever the MCU operates. This does not provide sensing while the whole device is unpowered.
 
 | Slot | Connector | Return signal | STM32G431RBT6 |
 |---|---|---|---|
@@ -52,11 +52,11 @@ The 1 nF filter starts DNP; populate only if the measured cable noise and homing
 | 2 | J10, pin 3 | HALL2_RESERVED | PA1 / pin 13 / EXTI1 |
 | 3 | J11, pin 3 | HALL3_RESERVED | PA2 / pin 14 / EXTI2 |
 
-The connector signal is HALLx_RAW; R21–R23 lead to the preserved MCU HALLx_RESERVED net names. All three connectors use pin 1=3.3 V and pin 2=GND. At the datasheet's 3.5 mA upper current entry, three sensors plus three asserted 4.7 kΩ pull-ups budget approximately **12.6 mA**, about **42 mW at 3.3 V**; reserve **15 mA** within the existing 0.60 A logic allocation, not in addition to it.
+The connector signal is HALLx_RAW; R21–R23 lead to the preserved MCU HALLx_RESERVED net names. All three connectors use pin 1=3.3 V and pin 2=GND. At the datasheet's 3.5 mA upper current entry, three sensors plus three asserted 4.7 kΩ pull-ups budget approximately **12.6 mA**, about **42 mW at 3.3 V**; reserve **15 mA** as part of total logic load, not in addition to it. The earlier 0.60 A allocation is historical; the selected LDO uses a provisional 0.20 A sustained review limit pending thermal measurement.
 
 ## Magnet placement and recovery
 
-For AJ, the specified operate threshold spans 3–12 mT and release threshold 1–5 mT. Design the home position above **12 mT with margin** and the clear region below **1 mT with margin**, considering field direction, neighboring magnets, motor fields and tolerances. No fixed working distance is confirmed: magnet grade, dimensions, gap and mounting material are unresolved. The old 3 × 1.5 mm magnet size is only a candidate.
+For AJ, the specified operate threshold spans 3–12 mT and release threshold 1–5 mT. Design the home position above **12 mT with margin** and the clear region below **1 mT with margin**, considering field direction, neighboring magnets, motor fields and tolerances. No fixed working distance is confirmed: the purchased Radial Magnets 9098 is a 3 mm diameter × 2.5 mm N35 diametrically magnetized disk. Its actual pole orientation, gap and mounting material still need checking; the old 3 × 1.5 mm candidate is superseded.
 
 One Hall plus one magnet gives **home / not-home**, not an absolute page number. A high level also cannot distinguish magnet absence from an open cable. Stepping estimates position between home passages; a jammed flap or missed steps can remain undetected until a reference discrepancy. Firmware must expose that distinction.
 
@@ -78,7 +78,7 @@ Keep J6–J8's existing logical numbering and use a documented cross-wired harne
 
 | Mainboard J6/J7/J8 pin | Connect to corresponding reader label |
 |---|---|
-| 1 | 3.3V, from planned switched reader rail |
+| 1 | 3.3V, from the TPS22918 switched reader rail |
 | 2 | GND |
 | 3 | SCK, shared PA5 |
 | 4 | MOSI, shared PA7 |
@@ -89,16 +89,16 @@ Keep J6–J8's existing logical numbering and use a documented cross-wired harne
 
 Maintain separate CS/reset/IRQ controls, the drawn CS-gated MISO buffer and one active RF field at a time. Start with short serviceable cables and conservative SPI speed; validate waveform settling and three-reader operation before increasing speed. Provide connector-side ground return and optional source-termination provisions only after topology review. Do not power a reader at 5 V or drive a switched-off module's signal pins high.
 
-Listing dimensions are **40 × 60 mm**, and listed peak current is below 30 mA per module. Treat these as seller claims: measure board holes, connector height, wiring bend space and load before final enclosure/rail decisions. The existing 0.60 A logic allocation is retained. Keep antenna areas away from mainboard copper, metal brackets, motors and the other readers; determine placement with tags installed. The bundled S50 cards/keyfobs are not automatically NTAG215 media or interchangeable with the chosen tag-memory workflow.
+Listing dimensions are **40 × 60 mm**, and listed peak current is below 30 mA per module. Treat these as seller claims: measure board holes, connector height, wiring bend space and load before final enclosure/rail decisions. The historical 0.60 A logic allocation is not validated LDO capacity; the selected LDO review limit is 0.20 A sustained, pending thermal tests. Keep antenna areas away from mainboard copper, metal brackets, motors and the other readers; determine placement with tags installed. The bundled S50 cards/keyfobs are not automatically NTAG215 media or interchangeable with the chosen tag-memory workflow.
 
 ## Implementation checklist
 
 - [x] User confirmed both purchased models and startup homing policy; paired BOM and interface plan updated.
 - [x] Exact Hall datasheet saved and public NFC pin-label photograph reviewed.
-- [ ] Count/inspect received parts and confirm paid prices; select magnet and mating connectors.
+- [ ] Count/inspect received parts; confirm magnet orientation and mating harnesses. Paid records and board-header MPNs are in the current BOM.
 - [ ] Prototype one remote Hall head and calibrate home window, gap, direction and state offsets.
 - [x] Draw J9–J11, pull-ups/filter provisions, a probe candidate and J6–J8 with generic header footprints.
 - [ ] Freeze exact mating connector models and inspect received module labels.
 - [x] Draw reader MISO isolation and inspect the single-sheet schematic in KiCad.
-- [ ] Complete reader power and input protection after team selection; use current validation reports for routing state.
+- [x] Reader power, input protection and Hall ESD are drawn in the selected LDO design; electrical tests remain pending.
 - [ ] Validate three-slot power, RF separation, cable noise, homing, release/hold behavior and fault recovery before fabrication.

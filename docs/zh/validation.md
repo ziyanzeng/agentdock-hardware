@@ -8,6 +8,6 @@ Hall 探头 ERC/DRC/未连线/一致性全部为零；独立八焊盘、12×18 m
 
 [verification.json](../../validation/verification.json) 用 SHA-256 绑定设计、工具和结果。`source_commit` 表示父提交来源，哈希确定本次实际检查的字节。`python3 tools/hw.py status --json` 校验新鲜度。原生文件改后运行 `verify --record`、`docs`、`check`；仓库检查只证明一致性，不代表电气或实物验收。
 
-当前预览：[易读主图](../../releases/v0.1.0/mainboard-readable.pdf)、[PCB 正面](../../releases/v0.1.0/pcb-front.svg)、[Hall 易读版](../../proposals/hall-probe-readability/review/README.zh-CN.md)。validation 中旧 R1 PDF、布局调整记录及放置导出保留为历史，不可替代根目录 LDO 设计。[版本 manifest](../../releases/v0.1.0/manifest.json) 记录提升、易读图等价性及策略适配。
+当前预览：[易读主图](../../releases/v0.1.0/mainboard-readable.pdf)、[PCB 正面](../../releases/v0.1.0/pcb-front.svg)、[Hall 易读版](../../validation/hall-readability/README.zh-CN.md)。旧 R1 导出通过 Git 历史恢复，不作为当前验证输入。[版本 manifest](../../releases/v0.1.0/manifest.json) 记录提升、易读图等价性及策略适配。
 
 忽略的建议性 DRC 类别在报告中列出；零问题不能证明已测试被禁用类别。本版本不包含 Gerber/钻孔制造包、台架测试结果或制板批准。

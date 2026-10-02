@@ -9,9 +9,9 @@
 - STM32G431RBT6、60×100 mm、四层铜、四角定位孔；共 117 个 PCB 封装，含四个仅在 PCB 上的安装孔。
 - LDL1117S33R 3.3 V LDO、TPS259630 输入 eFuse、LM74700/Q1 防回灌、TPS2553 电机电源、TPS22918 NFC 电源、ESD/TVS 与 VBUS 检测。
 - 三路外置电机接口、三路带 CS 控制 MISO 隔离的 NFC 接口、三个远端 Hall、复位、LED 及六个 4×4 mm 测试点。
-- 通过 U9/C29 摆件及局部重布改善 USB，无蛇形线；D+/D− 主路径长度差 **0.041421 mm**。[详细证据](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md)
-- 保留 USB-C 内部 Rd；NFC 复位为独立推挽 GPIO + 100 kΩ 弱下拉，正常工作为 HIGH。[制板前设计决定](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md)
-- 主板紧凑审阅图与独立 Hall 紧凑审阅图。[主板 PDF](mainboard-readable.pdf) · [正面 PCB](pcb-front.svg) · [Hall PDF](../../proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf)
+- 通过 U9/C29 摆件及局部重布改善 USB，无蛇形线；D+/D− 主路径长度差 **0.041421 mm**。[详细证据](../../docs/zh/usb.md)
+- 保留 USB-C 内部 Rd；NFC 复位为独立推挽 GPIO + 100 kΩ 弱下拉，正常工作为 HIGH。[制板前设计决定](../../docs/zh/nfc-reset.md)
+- 主板紧凑审阅图与独立 Hall 紧凑审阅图。[主板 PDF](mainboard-readable.pdf) · [正面 PCB](pcb-front.svg) · [Hall PDF](../../validation/hall-readability/hall_probe_readability_improvement.pdf)
 
 ## 检查及边界
 
@@ -25,8 +25,10 @@ LDO 初始设计审阅限制为**持续 0.2 A**，仍需热验证。Mac 供电�
 
 - 标签发布后可用 `git switch --detach v0.1.0` 取回该版本；修改前从它创建分支。
 - 电源补全前的局部板可从 `r1-pre-power-tbd-20260928` 标签恢复。
-- A/B 历史方案保留在 `proposals/power-options/`，后续主板修改进入 `pcb/`。
+- A/B 历史方案通过[原发布文件树](https://github.com/ziyanzeng/agentdock-hardware/tree/33f9a84da829732c5e2d785affbf45659f0e3aff/proposals/power-options)恢复；后续主板修改进入 pcb。
 - 固件仓库继续预留；不包含 Gerber／钻孔输出、采购操作或实物验收。
 
 
 另外审计并记录 34 条既有局部接地短线（0.15–3 mm）的实际几何例外，总数为 179；原 145 条未覆盖这些短线。公共接地铺铜未变，这是检查元数据补全，不是新增电流能力结论。三个原理图电源标记不计入实体焊盘预期。[审计](ground-escape-audit.json)
+
+[后续制造记录](../../docs/zh/manufacturing-review.md)：9 月 30 日送审不改变本发布的验收边界。

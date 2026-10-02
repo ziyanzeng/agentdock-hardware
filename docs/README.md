@@ -1,27 +1,19 @@
 # Documentation map
 
-> Current starting point: [v0.1.0 LDO release](../releases/v0.1.0/README.md), [assembly list](../bom/assembly-v0.1.0.md), [interfaces](interfaces.md). Design-review/decision pages marked historical preserve R1 work; STATUS and root PCB describe the current design.
+[中文](zh/index.md) · [Project](../README.md) · [Design notebook](../notebooks/tom/README.md)
 
-[中文](zh/index.md) · [Project home](../README.md)
+These pages describe the selected **LDO v0.1.0**. Read the notebook for the sequence of proposals, rejected options and implementation changes.
 
-| Read in this order | What you learn |
+| Read in order | Purpose |
 |---|---|
-| [Architecture](architecture.md) | Device purpose, repository boundaries and source-of-truth rules |
-| [Current status](../STATUS.md) | Implemented modules, blockers and current evidence |
-| [Getting started](getting-started.md) | Clone, review, open KiCad and run tools |
-| [Interfaces](interfaces.md) | MCU pin map, supply/clock policy and logical connectors |
-| [Design review](design-review.md) | R1 layout constraints, known omissions and design history |
-| [Decisions](decisions.md) | Accepted directions and still-pending implementation details |
-| [Assembly and validation](assembly-validation.md) | Inspection, bring-up and bench evidence requirements |
-| [Contribution workflow](../CONTRIBUTING.md) | Claim tasks, edit, verify and review |
-| [Original references](references/README.md) | Supplied documents and reconciliation |
+| [Architecture](architecture.md) and [getting started](getting-started.md) | System boundary, design authority and tools |
+| [Interfaces](interfaces.md) | Pin, rail and harness contract |
+| [Power](power-feasibility.md) | LDO limits, protection, load calculations and sequencing |
+| [USB](usb.md) | Type-C Rd, data routing and remaining checks |
+| [Motors](motor-interface.md), [remote sensors](remote-sensors.md), [NFC reset](nfc-reset.md) | External modules, Hall probes and GPIO behavior |
+| [Routing and test points](routing-widths.md) | Width policy and measurement access |
+| [Assembly and validation](assembly-validation.md), [manufacturing review](manufacturing-review.md) | Inspection, test and dated supplier-audit state |
+| [Current decisions](decisions.md), [status](../STATUS.md) | Selected outcomes and open work |
+| [Source references](references/README.md), [component files](../components/INDEX.md), [BOM](../bom/README.md) | Original specifications and current procurement |
 
-English is canonical. [translations.json](translations.json) pairs team pages with their Chinese versions; update both within one change. Third-party references retain their original language and ownership.
-
-- [Motor photo inspection and six-pin harness](motor-interface.md)
-- [Actual track widths, USB selection and test points](routing-widths.md)
-- [Mac power budget, motor retention and school-stock review](power-feasibility.md)
-
-- [Purchased NFC readers, remote Hall probes and reset recovery](remote-sensors.md)
-
-- [NFC, Hall and simple peripheral implementation](sensor-implementation.md)
+English is canonical; [translation map](translations.json) pairs the Chinese documents. Historical evidence uses fixed Git revisions rather than obsolete live project copies.

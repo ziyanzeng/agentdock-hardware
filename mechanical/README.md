@@ -2,7 +2,7 @@
 
 [中文](../docs/zh/mechanical.md) · [Current board source](../pcb/agentslot_g431.kicad_pcb) · [Release](../releases/v0.1.0/README.md)
 
-The selected v0.1.0 substrate is **60 × 100 mm**, four layers, with four corner mounting holes and edge-accessible motor connectors. Use the native board/3D viewer for the current placement. The [R1 placement STEP](agentslot_g431_R1_placement.step) is an explicitly historical **50 × 100 mm** model; it has not been regenerated as an LDO assembly and must not set the new enclosure width.
+The selected v0.1.0 substrate is **60 × 100 mm**, four layers, with four corner mounting holes and edge-accessible motor connectors. Use the native board/3D viewer for the current placement. The obsolete 50 × 100 mm R1 STEP has been removed from main. A current LDO mainboard STEP has not been generated; do not use the old model to size the enclosure.
 
 The [Hall probe STEP](hall_probe_placement.step) represents the unchanged separate 12 × 18 mm probe, needed three times. Actual sensor lead form, marked-face orientation and cable clearance still require checking. No complete enclosure or whole-device assembly is present.
 

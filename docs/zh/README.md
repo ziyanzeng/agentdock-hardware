@@ -26,13 +26,13 @@ AgentDock 将实体 NFC 槽位与软件项目状态、三组机械显示关联�
 | --- | --- |
 | 修改主板 | [KiCad 工程](../../pcb/agentslot_g431.kicad_pro)、[源原理图](../../pcb/agentslot_g431.kicad_sch)、[PCB](../../pcb/agentslot_g431.kicad_pcb) |
 | 审阅紧凑分组 | [易读原理图](../../pcb/agentslot_g431_readability_improvement.kicad_sch)、[PDF](../../releases/v0.1.0/mainboard-readable.pdf) |
-| 审阅布局布线 | [正面铜层／丝印](../../releases/v0.1.0/pcb-front.svg)、[USB 修正记录](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md) |
-| 固件和线束 | [当前接口约定](interfaces.md)、[NFC 复位决定](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md) |
+| 审阅布局布线 | [正面铜层／丝印](../../releases/v0.1.0/pcb-front.svg)、[USB 修正记录](../../docs/zh/usb.md) |
+| 固件和线束 | [当前接口约定](interfaces.md)、[NFC 复位决定](../../docs/zh/nfc-reset.md) |
 | 准备元件 | [单套 DigiKey 下单清单](../../bom/DIGIKEY_ORDER.zh-CN.md)、[当前 BOM / 学校核领](bom.md)、[v0.1.0 装配快照](../../bom/assembly-v0.1.0.zh-CN.md)、[元件资料](component-index.md) |
-| 远端 Hall | [探头工程](../../pcb/hall_probe.kicad_pro)、[紧凑探头 PDF](../../proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf) |
+| 远端 Hall | [探头工程](../../pcb/hall_probe.kicad_pro)、[紧凑探头 PDF](../../validation/hall-readability/hall_probe_readability_improvement.pdf) |
 | 团队任务 | [协作指南](CONTRIBUTING.md)、[Issues](https://github.com/ziyanzeng/agentdock-hardware/issues)、[milestones](https://github.com/ziyanzeng/agentdock-hardware/milestones) |
 
-当前设计源已提升至 `pcb/`。`proposals/` 中的 LDO 保留为已审阅的提升来源，Buck 为替代方案研究；不要继续把方案副本当作主板修改。[版本清单](../../releases/v0.1.0/manifest.json)记录来源及哈希。
+现役主板唯一来源为 `pcb/`；旧 A/B 工程通过 Git 恢复。[Notebook](../../notebooks/tom/README.zh-CN.md)记录经过，[发布清单](../../releases/v0.1.0/manifest.json)保留提升哈希。
 
 ## 系统关系
 
@@ -77,7 +77,7 @@ python3 -m unittest discover -s tools/tests
 | [mechanical/](mechanical.md) | 主板／探头摆件导出及机械验收边界 |
 | [docs/](index.md) | 英文设计协作规范，中文位于 docs/zh/ |
 | [validation/](validation.md) | 原生报告、引脚意图及哈希验证 |
-| [proposals/power-options/](../../proposals/power-options/README.zh-CN.md) | A/B 电源历史研究与推算 |
+| [notebooks/](../../notebooks/README.zh-CN.md) | 每位成员按日期记录设计、讨论、测试与证据 |
 | [tools/](tools.md) | 状态、一致性、原生验证及文档生成 |
 
 ## 版本范围和下一步
@@ -88,7 +88,7 @@ python3 -m unittest discover -s tools/tests
 - [ ] 补齐准确接口／LED 采购，完成模组偏置、线束与三读卡器测试。
 - [ ] 制板前验证 Mac 供电许可、LDO 温升、三电机同时工作、USB 叠层及机械装配。
 
-此版本标记已确认的**设计基线**，不包含制造文件或实物验收。旧 R1 导出为历史资料；电源补全前的板子可从 [r1-pre-power-tbd-20260928](https://github.com/ziyanzeng/agentdock-hardware/tree/r1-pre-power-tbd-20260928)恢复。[TBD 文档](../../TBD.zh-CN.md)记录该历史快照，不表示 v0.1.0 仍缺这些电路。
+版本表示选定设计基线。[9 月 30 日制造审阅](manufacturing-review.md)记录送审、当时待审核及未付款；不代表制板批准。旧设计通过[固定 Git 历史](https://github.com/ziyanzeng/agentdock-hardware/tree/33f9a84da829732c5e2d785affbf45659f0e3aff)和 Notebook 回溯。
 
 ## 协作与资料
 
@@ -99,3 +99,5 @@ python3 -m unittest discover -s tools/tests
 - [ST G431](https://www.st.com/en/microcontrollers-microprocessors/stm32g431rb.html)、[NXP MFRC522](https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf)、[本地资料](component-index.md)。
 
 本仓库为 ECE445 团队私有仓库，项目源文件未授予开源许可。第三方资料保留原条款，见[声明](component-notice.md)。
+
+[9 月设计 Notebook](../../notebooks/tom/README.zh-CN.md) · [制造审阅](manufacturing-review.md)

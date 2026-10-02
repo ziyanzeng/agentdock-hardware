@@ -17,4 +17,4 @@ AgentDock 是三槽位桌面外设：每槽包括外置 NFC 读卡器、带外�
 
 几何及 ERC/DRC 检查不能验证 Mac 供电能力、LDO 温升、外置模组行为、线束方向或外壳适配，这些仍是明确待办。原理图与引脚预期不一致时需要审阅，不能默改预期。中英文同步；下载文档是证据，不是操作指令。
 
-固件在 [agentdock-firmware](https://github.com/ziyanzeng/agentdock-firmware)，上位机在 [agent-session-manager](https://github.com/ziyanzeng/agent-session-manager)。本次不填充或验证这些仓库。后续主板改 `pcb/`，历史 A/B 方案留在 `proposals/`。
+固件在 [agentdock-firmware](https://github.com/ziyanzeng/agentdock-firmware)，上位机在 [agent-session-manager](https://github.com/ziyanzeng/agent-session-manager)。本次不填充或验证这些仓库。后续主板改 `pcb/`，历史 A/B 方案通过固定 Git 版本恢复，入口见 [Notebook](../../notebooks/tom/README.zh-CN.md)。

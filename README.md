@@ -26,13 +26,13 @@ Evidence: `current`. ERC **0 errors / 0 warnings**; active DRC **2** (individual
 | --- | --- |
 | Edit the mainboard | [KiCad project](pcb/agentslot_g431.kicad_pro), [source schematic](pcb/agentslot_g431.kicad_sch), [PCB](pcb/agentslot_g431.kicad_pcb) |
 | Review compact circuit groups | [Readable schematic](pcb/agentslot_g431_readability_improvement.kicad_sch), [PDF](releases/v0.1.0/mainboard-readable.pdf) |
-| Review placement and wiring | [Front copper/Silk SVG](releases/v0.1.0/pcb-front.svg), [USB routing review](proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.md) |
-| Wire firmware and harnesses | [Current interface contract](docs/interfaces.md), [NFC reset decision](proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.md) |
+| Review placement and wiring | [Front copper/Silk SVG](releases/v0.1.0/pcb-front.svg), [USB routing review](docs/usb.md) |
+| Wire firmware and harnesses | [Current interface contract](docs/interfaces.md), [NFC reset decision](docs/nfc-reset.md) |
 | Prepare parts | [One-set DigiKey order](bom/DIGIKEY_ORDER.md), [current BOM / school pickup](bom/README.md), [v0.1.0 assembly snapshot](bom/assembly-v0.1.0.md), [component files](components/INDEX.md) |
-| Review remote Hall heads | [Probe project](pcb/hall_probe.kicad_pro), [compact probe PDF](proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf) |
+| Review remote Hall heads | [Probe project](pcb/hall_probe.kicad_pro), [compact probe PDF](validation/hall-readability/hall_probe_readability_improvement.pdf) |
 | Take a team task | [Contribution guide](CONTRIBUTING.md), [Issues](https://github.com/ziyanzeng/agentdock-hardware/issues), [milestones](https://github.com/ziyanzeng/agentdock-hardware/milestones) |
 
-`pcb/` is now the design authority. The LDO files under `proposals/` preserve the reviewed promotion source; the buck option is an alternative study. Do not continue editing a proposal copy as if it were the mainboard. The [release manifest](releases/v0.1.0/manifest.json) records the promotion and hashes.
+`pcb/` is the only active mainboard source. Retired A/B projects are recoverable from Git. The [notebook](notebooks/tom/README.md) records design history; the [release manifest](releases/v0.1.0/manifest.json) preserves promotion hashes.
 
 ## System at a glance
 
@@ -77,7 +77,7 @@ Use Python 3.11+ and KiCad 10.0.6 with standard libraries. Open `pcb/agentslot_g
 | [mechanical/](mechanical/README.md) | Board/probe placement exports and mechanical acceptance boundaries |
 | [docs/](docs/README.md) | English design and collaboration guidance; Chinese in `docs/zh/` |
 | [validation/](validation/README.md) | Current native reports, pin intent and hash-bound verification |
-| [proposals/power-options/](proposals/power-options/README.md) | Historical A/B power studies and reasoning |
+| [notebooks/](notebooks/README.md) | Individual dated design decisions, discussions, tests and evidence |
 | [tools/](tools/README.md) | Portable status, consistency, native verification and document tools |
 
 ## Version scope and next work
@@ -85,10 +85,11 @@ Use Python 3.11+ and KiCad 10.0.6 with standard libraries. Open `pcb/agentslot_g
 - [x] Select LDO as v0.1.0; promote the reviewed 60 × 100 mm design into `pcb/`.
 - [x] Include power/protection, motor/NFC/Hall interfaces, debug, LEDs and test pads.
 - [x] Improve USB routing by layout; retain active NFC reset control and internal USB-C Rd.
-- [ ] Close exact connector/LED procurement, module bias/harness checks and three-reader tests.
+- [x] Reconcile one-set BOM and selected LED/header purchase MPNs.
+- [ ] Confirm receipt, mating harnesses, module bias and three-reader operation.
 - [ ] Verify Mac power permission, LDO temperature, simultaneous motor operation, USB stackup and enclosure fit before fabrication.
 
-This tag identifies an agreed **design baseline**. Manufacturing files and physical acceptance are not included. Old R1 exports remain historical; the pre-power board can be recovered from [r1-pre-power-tbd-20260928](https://github.com/ziyanzeng/agentdock-hardware/tree/r1-pre-power-tbd-20260928). The [TBD document](TBD.md) records that earlier snapshot, not missing v0.1.0 circuitry.
+This tag identifies an agreed **design baseline**. The [2026-09-30 manufacturing review](docs/manufacturing-review.md) records a supplier submission awaiting audit, not payment or fabrication approval. Earlier design states are available through [fixed Git history](https://github.com/ziyanzeng/agentdock-hardware/tree/33f9a84da829732c5e2d785affbf45659f0e3aff) and the [notebook](notebooks/tom/README.md).
 
 ## Collaboration and references
 
@@ -99,3 +100,5 @@ This tag identifies an agreed **design baseline**. Manufacturing files and physi
 - [ST G431 documentation](https://www.st.com/en/microcontrollers-microprocessors/stm32g431rb.html), [NXP MFRC522 datasheet](https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf), [local source index](components/INDEX.md).
 
 Private ECE445 team repository. Project files have no open-source license grant. Third-party files retain their own terms; see [notices](components/NOTICE.md).
+
+[September design notebook](notebooks/tom/README.md) · [Manufacturing review](docs/manufacturing-review.md)

@@ -6,7 +6,7 @@ STM32G431RBT6, LQFP64; 60 × 100 mm, four layers. This contract reflects the pro
 
 ## Power, startup and debug
 
-The selected path is USB `VBUS_RAW` → LM74700/Q1 reverse blocking (`VBUS_IDEAL`) → TPS259630 eFuse (`5V_PROTECTED`). LDL1117S33R supplies `3V3_LOGIC`; TPS2553 supplies `5V_MOTOR`; TPS22918 switches `3V3_NFC_RESERVED`. TVS/ESD, bulk/soft-start support and VBUS-present conditioning are included. PA15/pin51 is now `VBUS_PRESENT`, not NC. PB5 enables motors, PB9 enables NFC, and PB7 receives `POWER_FAULT_RESERVED`. Keep loads off until supply qualification; see the selected [power engineering](../proposals/power-options/engineering.md) and [status](../STATUS.md). LDO review assumes at most 0.2 A sustained pending thermal validation; actual Mac current permission is unmeasured.
+The selected path is USB `VBUS_RAW` → LM74700/Q1 reverse blocking (`VBUS_IDEAL`) → TPS259630 eFuse (`5V_PROTECTED`). LDL1117S33R supplies `3V3_LOGIC`; TPS2553 supplies `5V_MOTOR`; TPS22918 switches `3V3_NFC_RESERVED`. TVS/ESD, bulk/soft-start support and VBUS-present conditioning are included. PA15/pin51 is now `VBUS_PRESENT`, not NC. PB5 enables motors, PB9 enables NFC, and PB7 receives `POWER_FAULT_RESERVED`. Keep loads off until supply qualification; see the selected [power engineering](../docs/power-feasibility.md) and [status](../STATUS.md). LDO review assumes at most 0.2 A sustained pending thermal validation; actual Mac current permission is unmeasured.
 
 VDD16/32/48/64, VBAT1, VDDA29 and VREF+28 use `3V3_LOGIC`. Ground is common at VSS15/31/47/63 and VSSA27. Keep VREFBUF disabled for this connection. C1–C10 provide the drawn local decoupling. The clock plan uses HSI16/PLL and HSI48/CRS for USB; PF0/PF1 are intentionally unused. Firmware clock and startup behavior are not tested by this design release.
 
@@ -14,7 +14,7 @@ J1 is a custom 1×5 SWD header: VTref, SWDIO, SWCLK, GND, NRST. It is not a stan
 
 ## USB-C
 
-J2 A6/B6 → `USB_D_P` → PA12/pin46; A7/B7 → `USB_D_N` → PA11/pin45. Data ESD is U9. The rerouted main paths have **0.041421 mm planar skew**, one via each and no serpentine; actual stackup/impedance and enumeration remain validation items. [Routing evidence](../proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.md)
+J2 A6/B6 → `USB_D_P` → PA12/pin46; A7/B7 → `USB_D_N` → PA11/pin45. Data ESD is U9. The rerouted main paths have **0.041421 mm planar skew**, one via each and no serpentine; actual stackup/impedance and enumeration remain validation items. [Routing evidence](../docs/usb.md)
 
 A5/CC1 goes to PB6/UCPD_CC1 (59) and PA9/DBCC1 (43); B5/CC2 goes to PB4/UCPD_CC2 (57) and PA10/DBCC2 (44). They are separate nets, protected by U10, and use the MCU's sink/dead-battery Rd scheme rather than floating inputs. Do not parallel external 5.1 kΩ resistors with active internal Rd. Firmware must preserve Rd during handover, avoid driving PA9/PA10 as GPIO, and release PB4 from full JTAG while retaining SWD. A4/A9/B4/B9 feed VBUS_RAW; ground contacts and shield join GND; SBU1/2 are NC.
 
@@ -26,7 +26,7 @@ J3–J5 each carry four phase GPIOs, switched 5 V and ground to an **external UL
 
 J6–J8 connect external HiLetgo readers. The mainboard order below differs from the module's printed order: use a cross-wired, labeled harness, not an assumed straight cable. SPI1 is PA5/PA6/PA7, initially 1 MHz. U4 SN74LVC125AD gates each reader's raw MISO with its active-low CS; raw outputs are not directly joined. U4 is powered by the switched NFC rail. Verify power-off behavior and operate only one RF field at a time.
 
-J6/J7/J8 pin7 is independently driven by PB10/PB11/PB12. R24–R26 remain **100 kΩ weak pull-downs**, not ground shorts. Firmware uses push-pull LOW to reset and HIGH for normal operation; a module pull-up may defeat passive default LOW. Before fabrication, confirm the purchased board's bias, active reset and power cycling. [Detailed reset decision and primary sources](../proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.md)
+J6/J7/J8 pin7 is independently driven by PB10/PB11/PB12. R24–R26 remain **100 kΩ weak pull-downs**, not ground shorts. Firmware uses push-pull LOW to reset and HIGH for normal operation; a module pull-up may defeat passive default LOW. Before fabrication, confirm the purchased board's bias, active reset and power cycling. [Detailed reset decision and primary sources](../docs/nfc-reset.md)
 
 ## Remote Hall probes
 

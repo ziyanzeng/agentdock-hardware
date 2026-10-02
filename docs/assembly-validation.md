@@ -1,31 +1,21 @@
-# Assembly and validation record
+# Assembly and validation
 
-[中文](zh/assembly-validation.md) · [Home](../README.md)
+[中文](zh/assembly-validation.md) · [Interfaces](interfaces.md) · [Status](../STATUS.md) · [Manufacturing review](manufacturing-review.md)
 
-2026-09-27 · R1 · **Physical assembly and powered tests have not been performed.**
+One system uses one LDO mainboard and three identical Hall probes. The circuit is drawn and routed; no powered hardware acceptance is recorded. Use the [current one-set BOM](../bom/DIGIKEY_ORDER.md), not a superseded proposal list.
 
-Use [design progress](../STATUS.md) for module completion and [pin assignment](interfaces.md) for the electrical interface contract. The firmware repository is reserved and intentionally empty. A generic logical connector does not establish a purchased module's keyed pin order.
+| Stage | Evidence still needed |
+|---|---|
+| Incoming inventory | Count received MCU, motor/driver, readers, sensors and magnets; verify packages, polarity, school pickups and harness terminals |
+| Mechanical fit | 60 × 100 mm mainboard, four corner holes, 12 × 18 mm probes, USB overhang, module/magnet positions and cable clearance |
+| Unpowered inspection | Independent pin review, solder/thermal-pad inspection and rail resistance/short checks |
+| First power | Current-limited bench supply; record startup, rails, inrush, eFuse/branch limits, reverse leakage and LDO temperature |
+| MCU / SWD / USB | Correct custom SWD wiring, boot/reset, firmware identity, enumeration, both C-to-C orientations and reconnect/suspend behavior |
+| One motor + Hall | Coil sequence/current, driver voltage drop, sensor polarity/gap, bounded homing and interruption recovery |
+| One / three readers | Reset bias/levels, startup cycles, register/tag operations, CS-gated MISO, RF spacing and switched-rail backfeed |
+| Concurrent operation | Three motors with USB/NFC traffic; droop, thermal behavior and invalid/stale display handling |
+| Fabrication acceptance | Supplier DFM disposition, stackup/impedance, exact parts, mechanical and electrical review; quote submission alone is insufficient |
 
-| Stage | Current state | Required evidence before completion |
-|---|---|---|
-| Incoming parts | Motor bundle purchased; at least one motor/driver pair verified by photos, total inventory pending. HiLetgo NFC and DRV5023 Hall ordered; incoming counts and MCU procurement remain open. | Exact MPN, quantity received, package, markings, polarity and source; update both BOMs. |
-| Mechanical fit | 50 × 100 mm PCB and four proposed M3 holes; package STEP available. | Actual motor, reader and connector dimensions, enclosure clearances, fastener access and cable bend space. |
-| Power-path review | Pending regulator, switches, ESD/TVS and bulk capacitor selection. | Complete schematic, source-current qualification, default-off motor branch, startup/inrush and thermal budget. |
-| Unpowered inspection | Not run. | Independent pin-by-pin review, orientation checks, solder inspection and resistance/short checks between rails. |
-| First power | Not run; incomplete design must not be powered. | Complete power design and approved limits; use a current-limited source, record voltage/current/temperature and shutdown behavior. |
-| MCU / SWD / USB | Logical wiring and imported subset routed; firmware not started here. | Correct VTref and custom SWD adapter, boot/reset, device identity, USB enumeration and unplug/replug recovery. |
-| One motor + Hall | Not run; DRV5023 selected, remote head and harness pending. | Measure winding order/current, ULN drop/temperature, sensor supply and polarity, homing repeatability and stall/fault behavior. |
-| One NFC channel | Not run; MISO buffer unselected. | Confirm module pin order, voltage, reset/IRQ, UID/NDEF operations, CS/MISO isolation and power-cycle recovery. |
-| Three-slot system | Not run. | Concurrent motor/NFC behavior, peak current, thermal behavior, USB disconnect recovery and mechanical interference. |
-| Fabrication release | Not released. | Close pending parts, electrical and mechanical review, ERC/DRC/parity, manufacturer stackup/impedance/current-width rules, then reviewed fabrication and assembly outputs. |
+Reflow SMD parts using a qualified paste/profile. Fit through-hole connectors, TO-92 sensors and switch afterward unless those exact parts support the chosen reflow process. The eFuse has visible perimeter leads and a hidden thermal pad; inspect stencil/thermal-via design separately. Check NFC wiring by signal names, Hall face/pin orientation, LED cathodes and SW1 terminal pairs. See [sensor wiring](remote-sensors.md) and [test pads](routing-widths.md).
 
-For each actual test, record date, operator, hardware revision/Git commit, firmware commit, exact setup/instruments, expected result, measured result, pass/fail, evidence path and follow-up. Keep measured results separate from planned limits; no test row above is an acceptance record.
-
-Repository workflow: change the relevant design and both language documents together, rerun affected checks, update `validation/verification.json`, review `git diff`, and commit one coherent change. Purchase, download, schematic completion, routing completion and physical validation are separate statuses. Do not commit tool caches, editor locks, temporary routing candidates or credentials.
-
-Use the [six test points](routing-widths.md) for unpowered continuity and later controlled bring-up. Confirm external driver supply polarity/jumper before connecting the split harness. The selected USB connector and added pads do not complete the power path.
-
-
-## NFC / Hall assembly additions
-
-Follow the [implementation record](sensor-implementation.md) for J6–J12 harnesses, LED polarity, SW1 terminal pairs and sensor orientation. Build three copies of the probe board. Reflow the SMD parts; fit through-hole parts afterward unless the exact parts and a qualified process support through-hole reflow. Confirm the NFC cross-wired harness with continuity checks before connecting readers. Probe checks alone do not validate cable ESD, magnetic gap or the incomplete mainboard supply.
+Each test entry needs date/operator, hardware and firmware revision, instruments/setup, limits, measured data, pass/fail and follow-up. Keep procedures separate from completed results. Manufacturing screening findings remain in the dated review; do not waive them through a documentation cleanup.

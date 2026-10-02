@@ -6,7 +6,7 @@ STM32G431RBT6、LQFP64，60×100 mm 四层板。本文根据提升后的源工�
 
 ## 电源、启动和调试
 
-USB `VBUS_RAW` → LM74700/Q1 防回灌（`VBUS_IDEAL`）→ TPS259630 eFuse（`5V_PROTECTED`）。LDL1117S33R 产生 `3V3_LOGIC`；TPS2553 产生 `5V_MOTOR`；TPS22918 控制 `3V3_NFC_RESERVED`。已包含 TVS/ESD、储能/软启动及 VBUS 检测。PA15/51 现为 `VBUS_PRESENT`，不是 NC。PB5 控制电机使能，PB9 控制 NFC，PB7 接 `POWER_FAULT_RESERVED`。供电资格确认前保持负载关闭，见[电源推算](../../proposals/power-options/engineering.zh-CN.md)及[状态](STATUS.md)。LDO 暂按持续不超过 0.2 A 审阅，需温升验证；Mac 实际供电许可尚未测量。
+USB `VBUS_RAW` → LM74700/Q1 防回灌（`VBUS_IDEAL`）→ TPS259630 eFuse（`5V_PROTECTED`）。LDL1117S33R 产生 `3V3_LOGIC`；TPS2553 产生 `5V_MOTOR`；TPS22918 控制 `3V3_NFC_RESERVED`。已包含 TVS/ESD、储能/软启动及 VBUS 检测。PA15/51 现为 `VBUS_PRESENT`，不是 NC。PB5 控制电机使能，PB9 控制 NFC，PB7 接 `POWER_FAULT_RESERVED`。供电资格确认前保持负载关闭，见[电源推算](../../docs/zh/power-feasibility.md)及[状态](STATUS.md)。LDO 暂按持续不超过 0.2 A 审阅，需温升验证；Mac 实际供电许可尚未测量。
 
 VDD16/32/48/64、VBAT1、VDDA29、VREF+28 用 `3V3_LOGIC`；VSS15/31/47/63、VSSA27 接公共地。此接法保持 VREFBUF 禁用。C1–C10 为局部去耦。时钟计划 HSI16/PLL 与 USB HSI48/CRS，PF0/PF1 未使用；固件时钟和启动行为没有因版本发布而通过实测。
 
@@ -14,7 +14,7 @@ J1 为自定义 1×5 SWD：VTref、SWDIO、SWCLK、GND、NRST，不是标准 Cor
 
 ## USB-C
 
-A6/B6 → `USB_D_P` → PA12/46；A7/B7 → `USB_D_N` → PA11/45。数据 ESD 为 U9。新版主路径平面长度差 **0.041421 mm**，各一个过孔，没有蛇形补长；叠层/阻抗及枚举仍待验证。[布线证据](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md)
+A6/B6 → `USB_D_P` → PA12/46；A7/B7 → `USB_D_N` → PA11/45。数据 ESD 为 U9。新版主路径平面长度差 **0.041421 mm**，各一个过孔，没有蛇形补长；叠层/阻抗及枚举仍待验证。[布线证据](../../docs/zh/usb.md)
 
 A5/CC1 接 PB6/UCPD_CC1（59）及 PA9/DBCC1（43）；B5/CC2 接 PB4/UCPD_CC2（57）及 PA10/DBCC2（44）。两网独立，U10 保护，使用 MCU 内部 sink/dead-battery Rd，不能理解为悬空。不要在已启用内部 Rd 时并联外部 5.1 kΩ。固件衔接时保留 Rd，不把 PA9/PA10 当输出 GPIO；释放 PB4 的完整 JTAG 功能并保留 SWD。A4/A9/B4/B9 接 VBUS_RAW，地脚及外壳接 GND，SBU1/2 不接。
 
@@ -26,7 +26,7 @@ J3–J5 各带四路相位 GPIO、受控 5 V 和地，接**外置 ULN2003 板**�
 
 J6–J8 接 HiLetgo 读卡器，主板顺序不同于模组印刷顺序，必须按标签交叉接线，不能默认直通。SPI1 用 PA5/PA6/PA7，初始 1 MHz。U4 SN74LVC125AD 用各路低有效 CS 控制原始 MISO 的输出使能，不直接并联模组原始 MISO。U4 由受控 NFC 电源供电；核对掉电行为，同一时间只开一个射频场。
 
-J6/J7/J8 的 7 号脚分别由 PB10/PB11/PB12 控制。R24–R26 保留 **100 kΩ 弱下拉**，不是直接接地。固件推挽 LOW 复位、HIGH 工作；模组内部上拉可能改变被动默认电平。制板前确认已购板的偏置、主动复位及掉电重启。[复位决策和原厂依据](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md)
+J6/J7/J8 的 7 号脚分别由 PB10/PB11/PB12 控制。R24–R26 保留 **100 kΩ 弱下拉**，不是直接接地。固件推挽 LOW 复位、HIGH 工作；模组内部上拉可能改变被动默认电平。制板前确认已购板的偏置、主动复位及掉电重启。[复位决策和原厂依据](../../docs/zh/nfc-reset.md)
 
 ## 远端 Hall 探头
 

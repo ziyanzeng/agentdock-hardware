@@ -14,7 +14,7 @@ python3 -m unittest discover -s tools/tests
 
 J2 使用作业中的标准 USB4085 封装，标准 3D 库使用 `${KICAD10_3DMODEL_DIR}`。模型缺失表示库设置或器件未建模，不代表外壳完成。编辑前读[接口](interfaces.md)，协调共享文件，并保存关闭旧编辑器。
 
-[BOM 说明](bom.md)区分当前按位号列出的装配清单与历史采购表。先有意核对中英文源数据，再重新导出采购表：
+[BOM 说明](bom.md)区分当前按位号列出的装配清单与单套采购表。先有意核对中英文源数据，再重新导出采购表：
 
 ```bash
 python3 -m venv .venv

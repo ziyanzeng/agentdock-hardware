@@ -105,4 +105,3 @@ Retrieved 2026-09-30. DigiKey pages can reflect earlier crawls, not a live cart 
 - Consolidated 100nF/1uF parts use 25 V X7R; the selected 4.7uF is also 25 V X7R, meeting the schematic's >=10 V requirement. Do not substitute 0805 for the power circuit's 1206/1210 capacitors based on capacitance alone. Effective capacitance, thermal, USB power and harness validation remain in the release workflow.
 
 For MyECE, start with table 1 and add only unavailable school quantities from table 2. Add spares manually if desired. No extra quantity is included for pack rounding, price breaks or soldering loss.
-

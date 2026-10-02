@@ -1,0 +1,36 @@
+ECE445 TEAM 17 - COMPLETE PCB FABRICATION HANDOFF
+
+This package contains TWO independent PCB designs.
+For ONE complete AgentDock unit, fabricate:
+  1 x LDO MAINBOARD (4 layers, 60 x 100 mm)
+  3 x IDENTICAL HALL SENSOR PROBE BOARDS (2 layers, 12 x 18 mm)
+
+HOW TO UPLOAD TO PCBWAY
+1. Extract this outer handoff ZIP.
+2. Create a separate PCB line item for EACH inner Gerber ZIP.
+3. Upload the mainboard ZIP to the four-layer item.
+4. Upload the Hall probe ZIP to the two-layer item and request at least THREE physical copies.
+Do NOT upload the outer handoff ZIP as one PCB design. These are not panelized together.
+Do NOT upload the Hall ZIP three times: it is one design repeated by quantity.
+
+MAINBOARD
+File: Team17_AgentDock_v0.1.0_LDO_4Layer_Gerbers.zip
+Version: selected v0.1.0 LDO. Same bytes as the existing PCBWay submission.
+PCBWay audit reference: W1152797AS3D1.
+Most recently observed status: Subject to audit; approval has NOT been established.
+Previous quote: 10 mainboards for USD 55.93 before shipping, subject to review.
+One system needs one mainboard; the quoted 10-piece lot is not ten complete systems.
+Parameters: 60 x 100 mm; 4 layers; FR4 S1000H TG150; 1.6 mm; 1 oz outer and inner copper; 5/5 mil tier; minimum hole 0.3 mm; green mask; white silk; lead-free HASL; tented vias per Gerbers; no assembly/stencil.
+Layer order: F_Cu.gtl / GND.g1 / Power_Signals.g2 / B_Cu.gbl.
+DFM questions already submitted: 51 vias use 0.50 mm land / 0.30 mm drill (0.10 mm nominal ring); local clearances 0.15 mm. Supplier manufacturability and stackup confirmation remain requested. Do not modify copper without approval.
+
+HALL SENSOR PROBES
+File: Team17_Hall_Probe_2Layer_Gerbers.zip
+Quantity: at least 3 identical physical boards for ONE complete system; use the supplier minimum quantity if higher. For 10 complete systems, 30 probes are required.
+Parameters: 12 x 18 mm; 2 layers; 1.6 mm; FR4; suggested 1 oz copper, green mask, white silk, lead-free HASL; min drill 0.4 mm; no assembly/stencil.
+One design, not a three-up panel. Separate PCBWay audit has not been submitted for this probe.
+
+CHECKS
+Native KiCad 10.0.6 checks are bound to the unchanged source hashes. Hall probe: ERC 0, DRC 0, unconnected 0, parity 0; geometry 12 x 18 mm / 2 layers passed. Mainboard: ERC 0, unconnected 0, parity 0; two previously accepted USB silk-edge warnings. These checks do not substitute for PCBWay's manufacturing review.
+
+No checkout, payment or production release was performed by the assistant.

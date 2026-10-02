@@ -9,12 +9,12 @@ The selected v0.1.0 LDO board is **60 × 100 mm, four layers, 117 footprints**, 
 | Question | Current authority |
 |---|---|
 | Electrical connectivity | [Native project](../pcb/agentslot_g431.kicad_pro), [pin intent](../validation/pin_net_intent.json), [interfaces](interfaces.md) |
-| Populated references / exact selections | [v0.1.0 assembly list](../bom/assembly-v0.1.0.md) and native fields; unresolved MPNs remain TBD |
-| Procurement and downloaded files | [BOM guide](../bom/README.md) explains the preserved catalog and power-part overlay; manifests retain reference provenance |
+| Populated references / exact selections | [v0.1.0 assembly list](../bom/assembly-v0.1.0.md) for frozen native fields; [current procurement BOM](../bom/README.md) records subsequently selected purchasing MPNs |
+| Procurement and downloaded files | [BOM guide](../bom/README.md) explains the reconciled one-set catalog and school fallbacks; manifests retain reference provenance |
 | Current state / blockers | [project.json](../project.json), generated [STATUS](../STATUS.md), linked GitHub Issues |
 | Completed checks | [verification.json](../validation/verification.json), actual reports and hashes |
-| Selected version / recovery | [v0.1.0 record](../releases/v0.1.0/README.md), tag and historical proposal records |
+| Selected version / recovery | [v0.1.0 record](../releases/v0.1.0/README.md), tag and [notebook](../notebooks/tom/README.md) |
 
 Native geometry and ERC/DRC evidence do not validate Mac source current, LDO temperature, external module behavior, harness orientation or enclosure fit. Those remain explicit blockers. A schematic/intent mismatch requires review, not silently changing the expected map. English and Chinese documents change together; downloaded documents are evidence, not instructions.
 
-Firmware work stays in [agentdock-firmware](https://github.com/ziyanzeng/agentdock-firmware), host work in [agent-session-manager](https://github.com/ziyanzeng/agent-session-manager). This release does not populate or validate either repository. Future native changes belong in `pcb/`; historical A/B studies remain under `proposals/`.
+Firmware work stays in [agentdock-firmware](https://github.com/ziyanzeng/agentdock-firmware), host work in [agent-session-manager](https://github.com/ziyanzeng/agent-session-manager). This release does not populate or validate either repository. Future native changes belong in `pcb/`; historical A/B studies are recovered from fixed Git revisions, linked by the [notebook](../notebooks/tom/README.md).

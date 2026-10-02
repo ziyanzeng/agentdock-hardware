@@ -16,11 +16,11 @@
 |---|---|---|---|
 | MCU / 去耦 | 已绘制 | G431 支持及去耦已绘制、布线；上电启动未实测。 | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2), [release](https://github.com/ziyanzeng/agentdock-hardware/issues/8) |
 | 电机控制 / Hall | 已绘制 | 包含三路外置电机接口、Hall 调理及独立 12×18 mm 探头；线束、磁铁与回零实测待完成。 | [motor-hall](https://github.com/ziyanzeng/agentdock-hardware/issues/3), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
-| SWD / 启动 / 复位 | 已绘制 | 已画SW1复位按钮和六个方形测试点；四路诊断LED改用作业的0805贴片封装，型号/供货待定。外置有效状态LED接口J12及自定义SWD转接仍需实物检查。 | [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
+| SWD / 启动 / 复位 | 已绘制 | 已画 SW1、六个方形测试点及四个 0805 LED，BOM 指定 LTST-C170KGKT；实收、自定义 SWD 转接和实物检查待完成。 | [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
 | USB-C | 已绘制 | 包含 USB4085、数据/CC ESD、内部 UCPD Rd 与 VBUS 检测；无蛇形线，USB 平面长度差 0.041 mm。叠层、连接及供电资格待验证。 | [usb](https://github.com/ziyanzeng/agentdock-hardware/issues/5), [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
 | NFC | 已绘制 | 包含三外置读卡器接口、CS 控制 MISO 缓冲及 TPS22918 电源开关。RST 由推挽 GPIO 控制、100k 弱偏置；制板前完成模组复位和三读卡器验证。 | [nfc](https://github.com/ziyanzeng/agentdock-hardware/issues/4), [connectors](https://github.com/ziyanzeng/agentdock-hardware/issues/6) |
 | 电源 / 保护 | 已绘制 | v0.1.0 采用 LDO：LDL1117S33R、TPS259630 输入 eFuse、LM74700/Q1 防回灌、TPS2553 电机开关、TPS22918 NFC 开关、保护及 VBUS 检测。电流、温升与浪涌待测。 | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
-| 机械 | 暂定 | 60×100 mm 四层板、四角定位孔；外壳、线束余量及实际模组尺寸待验证；旧 R1 STEP 为历史版本。 | [mechanical](https://github.com/ziyanzeng/agentdock-hardware/issues/7) |
+| 机械 | 暂定 | 60×100 mm 四层板、四角孔；外壳、线束余量及实测模组尺寸待确认。旧 R1 STEP 通过 Git 恢复，尚无当前主板 STEP。 | [mechanical](https://github.com/ziyanzeng/agentdock-hardware/issues/7) |
 
 ## 当前阻塞项
 
@@ -30,7 +30,7 @@
 - [ ] **P0 — [验证 NFC 单通道与共享 MISO 隔离](https://github.com/ziyanzeng/agentdock-hardware/issues/4)**: 用三组外接线束验证已下单HiLetgo B07VLDSYRW：核对到货线序、3.3V负载、复位/IRQ、MISO隔离、射频间距和标签兼容；商品照片不能证明到货板行为。 保留100k复位偏置和主动推挽控制；PCB下单前用已购模组确认偏置、启动及掉电行为。
 - [ ] **P0 — [审阅 USB-C 启动、资格判断与数据布线](https://github.com/ziyanzeng/agentdock-hardware/issues/5)**: 布线已改善至 0.041 mm 平面长度差，保护和 VBUS 检测已画；验证内部 Rd 衔接、供电资格、实际叠层/阻抗及 C-to-C 接入/通信。
 - [ ] **P1 — [确定外部连接器和调试转接线序](https://github.com/ziyanzeng/agentdock-hardware/issues/6)**: 确认电机/NFC/Hall 配对连接器完整料号、额定值和线序。J6–J11 当前为通用 2.54 mm 候选封装；验证 NFC 交叉线束及 Hall 极性。
-- [ ] **P1 — [核对外壳装配与厂家叠层](https://github.com/ziyanzeng/agentdock-hardware/issues/7)**: 测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。 测量转鼓偏心、翻片释放力与断电起动力矩，依据保持余量决定被动卡位，不能用通电保持扭矩代替。
+- [ ] **P1 — [核对外壳装配与厂家叠层](https://github.com/ziyanzeng/agentdock-hardware/issues/7)**: 测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。 测量转鼓偏心、翻片释放力与断电起动力矩，依据保持余量决定被动卡位，不能用通电保持扭矩代替。 2026-09-30 送审时待审核；课程规则筛查的环宽/间距问题尚未关闭。见 docs/zh/manufacturing-review.md。
 - [ ] **P0 — [完成电气审阅与制造验收](https://github.com/ziyanzeng/agentdock-hardware/issues/8)**: v0.1.0 是已选 LDO 设计基线；制板前完成剩余料号、台架、叠层及独立审阅证据，版本标签不代表制造批准。
 
 ## 证据适用范围

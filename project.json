@@ -59,8 +59,8 @@
       "name_zh": "SWD / 启动 / 复位",
       "status": "drawn",
       "status_zh": "已绘制",
-      "summary": "SW1 reset button and six square test pads drawn. Four diagnostic LEDs now use the CAD-assignment 0805 SMD footprint; exact LED MPN/source pending. External validity-LED interface J12 added; candidate parts and custom SWD adapter need physical checks.",
-      "summary_zh": "已画SW1复位按钮和六个方形测试点；四路诊断LED改用作业的0805贴片封装，型号/供货待定。外置有效状态LED接口J12及自定义SWD转接仍需实物检查。",
+      "summary": "SW1 reset, six square test pads and four 0805 LEDs are drawn. BOM assigns LTST-C170KGKT; receipt, custom SWD adapter and physical checks remain pending.",
+      "summary_zh": "已画 SW1、六个方形测试点及四个 0805 LED，BOM 指定 LTST-C170KGKT；实收、自定义 SWD 转接和实物检查待完成。",
       "blockers": [
         "connectors"
       ]
@@ -109,8 +109,8 @@
       "name_zh": "机械",
       "status": "provisional",
       "status_zh": "暂定",
-      "summary": "60 x 100 mm four-layer board with corner mounting holes. Enclosure, harness clearance and actual module geometry remain unvalidated; older R1 STEP files are historical.",
-      "summary_zh": "60×100 mm 四层板、四角定位孔；外壳、线束余量及实际模组尺寸待验证；旧 R1 STEP 为历史版本。",
+      "summary": "60 × 100 mm four-layer board with corner holes. Enclosure, harness clearance and measured module geometry remain open. Obsolete R1 STEP is available only through Git; no current mainboard STEP is supplied.",
+      "summary_zh": "60×100 mm 四层板、四角孔；外壳、线束余量及实测模组尺寸待确认。旧 R1 STEP 通过 Git 恢复，尚无当前主板 STEP。",
       "blockers": [
         "mechanical"
       ]
@@ -240,8 +240,8 @@
       "area": "mechanical",
       "type": "validation",
       "priority": "P1",
-      "description": "Measure actual external modules and motor geometry; review provisional holes, USB overhang and cable clearance. Obtain four-layer stackup and manufacturing limits. Measure drum imbalance, flap release force and unpowered breakaway torque; decide passive detent from measured retention margin, not energized motor torque.",
-      "description_zh": "测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。 测量转鼓偏心、翻片释放力与断电起动力矩，依据保持余量决定被动卡位，不能用通电保持扭矩代替。",
+      "description": "Measure actual external modules and motor geometry; review provisional holes, USB overhang and cable clearance. Obtain four-layer stackup and manufacturing limits. Measure drum imbalance, flap release force and unpowered breakaway torque; decide passive detent from measured retention margin, not energized motor torque. The 2026-09-30 supplier submission was awaiting audit; course-derived annular-ring/clearance findings remain unresolved. See docs/manufacturing-review.md.",
+      "description_zh": "测量实际外部模块与电机尺寸，审阅暂定安装孔、USB 外伸和线缆空间；取得四层叠层与制造限制。 测量转鼓偏心、翻片释放力与断电起动力矩，依据保持余量决定被动卡位，不能用通电保持扭矩代替。 2026-09-30 送审时待审核；课程规则筛查的环宽/间距问题尚未关闭。见 docs/zh/manufacturing-review.md。",
       "acceptance": [
         "Assembly CAD uses measured module envelopes and selected connectors.",
         "60 × 100 mm substrate, corner holes and USB overhang reviewed against enclosure and cable access.",
