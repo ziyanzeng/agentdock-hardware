@@ -16,3 +16,5 @@
 | 一主板加三探头，不自动添加备件 | 最新数量要求；已购件不重复采购 | [下单清单](../../bom/DIGIKEY_ORDER.zh-CN.md) |
 
 备选方案和推理变化放入带日期的 Notebook。新决定同步更新当前接口、BOM 和验证文档。没有测量记录的实物测试保持待完成。
+
+历史依据：[power / 电源](../../notebooks/tom/2026-09-29-power-options-and-60mm-routing.zh-CN.md) · [USB / CC / NFC](../../notebooks/tom/2026-09-29-ta-usb-cc-nfc-review.zh-CN.md) · [Hall / home](../../notebooks/tom/2026-09-28-remote-hall-and-nfc.zh-CN.md) · [v0.1.0](../../notebooks/tom/2026-09-29-ldo-v010-selection.zh-CN.md)

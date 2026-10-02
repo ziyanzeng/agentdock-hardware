@@ -1,0 +1,482 @@
+# ECE 445 STM32 CAD 练习：中文操作引导
+
+依据：同目录 `stm32-cad-tutorial.pdf`。已通读文字并检查三张长页面的截图。原 PDF 是网页式长页，下文采用“PDF 页码 + 英文章节名”定位，不能把其三页当成普通三页讲义。
+
+插图说明：以下 18 张图均截取自原 PDF，保留原图内容；中文图注说明阅读重点及已发现的错误。图片位于同目录 `guide-images` 文件夹。
+
+标记规则：**教程要求**表示原文或截图明确给出的内容；**补充说明**解释操作和原理；**纠错/待确认**指出教程内部矛盾或实际硬件尚未确定的地方。本文件是学习引导，不是已经完成、经过硬件验证的工程。PDF 没有提供完整的评分细则、提交平台、截止时间或制造文件要求。
+
+**1. 先理解要完成什么**
+
+整套流程是：配置 MCU → 画原理图 → 分配封装 → 布局 → 布线与铺铜 → 规则检查与丝印 → 制造/焊接后的检查 → 烧录 → Python 控制电机 → TA 演示。
+
+| 阶段 | 使用什么 | 你在决定什么 | 完成检查 |
+|---|---|---|---|
+| MCU 配置 | STM32CubeIDE 的配置工具 | 每个引脚承担什么功能、时钟怎么来 | 保存 `.ioc`，生成代码，核对引脚 |
+| 原理图 | KiCad Schematic Editor | 哪个引脚与哪个引脚电气连接 | 模块齐全、标签一致、检查 ERC |
+| 封装 | Assign Footprints | 实物的焊盘尺寸、位置、引脚编号 | 每个实物器件有正确封装 |
+| PCB 布局 | KiCad PCB Editor | 器件放在哪里 | 75 × 50 mm 板框、4 孔、接口可插拔 |
+| 布线/铺铜 | PCB Editor | 铜怎样把电气连接实现 | 未连接项清零、DRC 检查、丝印齐全 |
+| 固件与演示 | CubeIDE、Python、ST-Link | 收到左右命令后如何驱动电机 | 电脑控制两个方向，向 TA 演示 |
+
+`.ioc` 不会自动替你画 KiCad 原理图。原理图也不会自动保证固件用了同一组引脚。整个练习最关键的工作之一，就是让 `.ioc`、原理图、PCB 和固件四者一致。
+
+建议将 CubeIDE 项目和 KiCad 项目分别放在 `firmware`、`hardware` 子目录；不要把两套工程同名文件混在一起。这是整理建议，不是课程规定。
+
+**2. 配置 STM32：先定引脚，再画板（PDF 第 1 页）**
+
+在教程使用的 CubeIDE 界面中，新建 STM32 Project，使用 MCU Selector 搜索 `STM32F103C8T6`，选 LQFP48 器件，命名项目，进入 Device Configuration。后续软件版本的菜单可能不同；下列路径按教程界面整理。
+
+按顺序配置：
+
+| 功能 | 教程菜单/选项 | 实际用途 |
+|---|---|---|
+| SWD | System Core → SYS → Debug: Serial Wire | ST-Link 下载与调试 |
+| USB 硬件 | Connectivity → USB → Device (FS) | 启用芯片的 USB 外设 |
+| USB 协议类 | Middleware and Software → USB_DEVICE → Communication Device Class (Virtual Port Com) | 让电脑识别为虚拟串口 |
+| 外部晶体 | System Core → RCC → High Speed Clock: Crystal/Ceramic Resonator | 使用板上的 8 MHz 无源晶体 |
+| I2C | Connectivity → I2C1 → I2C | 外接两线总线器件 |
+| SPI | Connectivity → SPI2 → Full-Duplex Master；Hardware NSS Output Signal | 外接 SPI 器件 |
+| UART | Connectivity → USART2 → Asynchronous | 外接普通 UART 设备 |
+
+![图 1：SWD 配置界面](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/01-swd.png)
+
+> **图 1｜SWD 配置界面。** 第 1 页 · Serial Wire Debug。重点看 Debug=Serial Wire，以及右侧 PA13/PA14 分配给 SWDIO/SWCLK。
+
+教程 USART 截图还显示：115200 bit/s、8 位、无校验、1 个停止位、禁用硬件流控。USB CDC 和 USART2 是两个不同接口：最终 Python 控制电机使用 USB CDC，并不经过 PA2/PA3 的 UART 插座。
+
+时钟设置：打开 Clock Configuration，将 HSE 输入填为 8 MHz，再执行 Resolve Clock Issues。教程成功截图对应：
+
+```text
+8 MHz HSE → PLL × 6 → 48 MHz SYSCLK
+                    → USB / 1 → 48 MHz USB clock
+AHB / 1 = 48 MHz；APB1 / 2 = 24 MHz；APB2 / 1 = 48 MHz
+```
+
+![图 2：时钟树配置结果](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/02-clock.png)
+
+> **图 2｜时钟树配置结果。** 第 1 页 · Clock Configuration pt 2。从左侧 8 MHz 沿 HSE、PLL ×6 看向 USB 的 48 MHz；ADC 未在本练习启用，不应把图中的 ADC 时钟项直接用于 ADC 设计。
+
+这里 8 MHz 是晶体频率，48 MHz 是倍频后的时钟，两者不矛盾。按教程练习无需为了芯片标称的 72 MHz 上限而主动改成 72 MHz。截图中 ADC 时钟项不能当作已启用 ADC 的合法配置示范；这份练习没有启用 ADC。
+
+然后把下面 9 个引脚设置为 GPIO_Output，并填 User Label：
+
+| MCU 引脚 | Cube User Label | KiCad 网络名 | 用途 |
+|---|---|---|---|
+| PA5 | EN3_4 | EN3_4 | L293D 后两路使能 |
+| PA6 | _2A | 2A | L293D 第 2 路输入 |
+| PA7 | _3A | 3A | L293D 第 3 路输入 |
+| PB0 | _1A | 1A | L293D 第 1 路输入 |
+| PB1 | _4A | 4A | L293D 第 4 路输入 |
+| PB2 | EN1_2 | EN1_2 | L293D 前两路使能 |
+| PB3 | LED2 | LED2 | 调试 LED2 |
+| PB4 | LED1 | LED1 | 调试 LED1 |
+| PA15 | LED3 | LED3 | 调试 LED3 |
+
+`_1A` 的下划线用于避免生成以数字开头的 C 标识符；KiCad 网络可叫 `1A`。它们属于不同软件中的命名系统，靠你核对实际引脚保持一致。
+
+![图 3：MCU 最终引脚分配](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/03-pinout.png)
+
+> **图 3｜MCU 最终引脚分配。** 第 1 页 · General Purpose Input/Output。逐一对照上方 GPIO 表；右下角清楚标明 PB14=SPI2_MISO、PB15=SPI2_MOSI。
+
+**检查点：** SWD 保留 PA13/PA14；PB3/PB4/PA15 没被完整 JTAG 配置占用；9 个 GPIO 标签无错位；保存 `.ioc` 并生成代码。先完成一次编译，可以及早发现项目或库配置问题，暂时不需要连接实物板。
+
+**3. 原理图的基本操作（第 1 页 KiCAD Schematic）**
+
+教程指定 KiCad 9.0。新建项目，打开 `.kicad_sch`，File → Page Settings → A3。
+
+- Symbol 是电气符号；Footprint 是 PCB 焊盘图形，两者通过引脚编号对应。
+- Net 是一组电气上相连的节点。同名全局标签即使不画长导线，也属于同一网络。
+- 从引脚端点拉线，确认标签的连接点落在线上。看起来挨着不等于已经连上。
+- 电阻、电容的编号由软件分配。你的 C1 不必与教程的 C1 相同，重点是器件值、连接关系和封装相同。
+- 明确不使用的引脚可放 No Connect 标记；不要用它掩盖本来应该连接的引脚。
+
+教程快捷键：A 放符号、W 拉线、R 旋转、V 编辑数值、P 放电源符号、Ctrl+L 放全局标签。Mac 上以当前菜单显示的快捷键为准；如果按键不生效，直接用菜单或右侧工具栏。
+
+按教程分成 Power、USB、Motor Driver、I/O Pins、MCU、Mounting Holes 六块。每完成一块先检查再继续。
+
+**4. Power：把 5 V 变成 3.3 V（第 1 页末至第 2 页开头）**
+
+![图 4：电源模块原理图](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/04-power.png)
+
+> **图 4｜电源模块原理图。** 第 2 页 · Power。先跟着 5V→LDO→3.3V 的主路径看，再检查两侧电容接地和右侧 LED 支路。
+
+放置 `TLV73333PDBV`、两个 0.1 µF 电容、一个 LED、一个 330 Ω 电阻以及电源符号。
+
+| 节点 | 接法 |
+|---|---|
+| LDO IN，脚 1 | 5V |
+| LDO EN，脚 3 | 5V，与 IN 同网 |
+| LDO OUT，脚 5 | 3.3V |
+| LDO GND，脚 2 | GND |
+| 输入电容 | IN 与 GND 之间，0.1 µF |
+| 输出电容 | OUT 与 GND 之间，0.1 µF |
+| 电源指示灯 | 3.3V → LED → 330 Ω → GND |
+
+LED 有极性，电阻没有。0.1 µF = 100 nF；不要输入成 0.1 pF。330 表示 330 Ω。
+
+教程还把 `5V` 全局标签连到 `+5V` 电源符号，把 `3.3V` 标签连到 `+3.3V`，并连接 GND 标签与地符号。这样后续图中的两种写法具有电气连接；不要仅凭名字相似就假定它们已连接。
+
+补充：这个具体型号采用可无输出电容稳定工作的架构，不能把其他 LDO 的最低输出电容要求直接套在它上面。教程的 0.1 µF 数值按图复现即可；实际负载瞬态和布置仍需关注。[TI TLV733P](https://www.ti.com/product/TLV733P)
+
+**检查点：** 5V 与 3.3V 没直接短接；EN 没悬空；两个电容并联到各自电源与地之间。
+
+**5. USB：按截图补全，文字器件清单不完整（第 2 页 USB Subsystem）**
+
+USB 图比文字列表信息更完整。图中有六个电阻，而不只是文字写的一个；文字提到两个电容，但该 USB 模块截图没有给出对应值和接法，不能凭空补接。其余模块已经有电源去耦电容；若课程另有 BOM，再核对这两颗的要求。
+
+![图 5：USB 模块完整原理图](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/05-usb.png)
+
+> **图 5｜USB 模块完整原理图。** 第 2 页 · USB Subsystem。左侧看 CC1/CC2 各自的 5.11 kΩ；下侧看 ESD；右侧看分压与 D+ 上拉。图中分压不是精确的 3.3V，详见本节说明。
+
+按截图连接：
+
+| 部分 | 元件/接线 |
+|---|---|
+| 接口 | `USB_C_Receptacle_USB2.0_16P` |
+| 供电 | VBUS → FerriteBead → 板上 5V |
+| 地 | 接口 GND、Shield → GND |
+| CC1 | 独立 5.11 kΩ → GND |
+| CC2 | 独立 5.11 kΩ → GND；不要与 CC1 直接短接 |
+| USB D− | A7 与 B7 合并，网络 D_N |
+| USB D+ | A6 与 B6 合并，网络 D_P |
+| SBU1/SBU2 | 教程标记为不连接 |
+| ESD 阵列 | `WE-TVS-82400102`：1=D_N，2=GND，3=D_P，4=D+，5=5V，6=D− |
+| MCU 侧 D+ | 经 1.5 kΩ 上拉到 3.3V |
+| 5V 指示灯 | 5V → LED → 500 Ω → GND |
+| VBUS 检测分压 | 5V → 33 kΩ → VBUS_SENSE → 82 kΩ → GND |
+
+数据路径为：
+
+```text
+USB-C D+ → D_P → ESD → D+ → MCU PA12
+USB-C D− → D_N → ESD → D− → MCU PA11
+```
+
+D_P/D_N 与 D+/D− 是截图中 ESD 两侧的命名。不要把 D_P 和 D_N 误连在一起。1.5 kΩ 上拉的作用是 USB Full-Speed 设备的连接/速度识别，原文“它使差分信号成为可能”的解释不准确。
+
+分压节点按理想值计算：5 × 82/(33+82) ≈ 3.57 V，并不是精确的 3.3 V。截图把它接到 PA9，但第 1 页配置截图并未配置 PA9。**待确认：** 若后续固件要使用 VBUS_SENSE，需针对该引脚的模式、电气条件和软件用途核对；不要仅凭网络名假定已启用 USB VBUS 检测，也不要把这组分压当成通用的 5V→3.3V 模板。
+
+**检查点：** 两个 CC 电阻分别接地；D+/D− 未反接；ESD 电源和地无错位；上拉接 3.3V；数据线最终到 PA12/PA11。
+
+**6. Motor Driver：GPIO 控制功率驱动器（第 2 页）**
+
+![图 6：电机驱动模块原理图](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/06-motor.png)
+
+> **图 6｜电机驱动模块原理图。** 第 2 页 · Motor Driver。左侧 A 是控制输入，右侧 Y 是电机输出；顶部两个电源和底部四个 GND 都要连接。
+
+放 `L293D`、两个 0.1 µF 电容、5V/GND 两个 TestPoint，并补上图中的 1×4 电机输出插座。
+
+| L293D 引脚 | 教程连接 |
+|---|---|
+| 16，VCC1 | 5V：逻辑供电 |
+| 8，VCC2 | 5V：电机输出级供电 |
+| 4、5、12、13 | 全部接 GND |
+| 1，EN1,2 | EN1_2 → MCU PB2 |
+| 9，EN3,4 | EN3_4 → MCU PA5 |
+| 2，1A | 1A → MCU PB0 |
+| 7，2A | 2A → MCU PA6 |
+| 10，3A | 3A → MCU PA7 |
+| 15，4A | 4A → MCU PB1 |
+| 3、6、11、14 | 依次 1Y、2Y、3Y、4Y → 电机插座 |
+
+两个电容虽然原理图画在一起，PCB 上应分别靠近两个供电脚。MCU 输出控制逻辑，电机电流从驱动器输出级流过；不要把电机直接接到 MCU 引脚。
+
+使能为高时，输出跟随相应输入；使能为低时对应输出高阻。L293D 的电流、压降和散热都有限制，加粗测试点上的导线不能提高芯片本身的能力。具体电机是否适合这块板，应核对其电压和电流。[TI L293D 数据手册](https://www.ti.com/lit/ds/symlink/l293d.pdf)
+
+**检查点：** A 是控制输入、Y 是驱动输出；使能接到了 MCU；所有地脚都接齐；电机供电不是 3.3V LDO 输出。
+
+**7. I/O 插座：逐个标清脚号（第 2 页 Input/Output Pins）**
+
+![图 7：外部接口及引脚顺序](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/07-io.png)
+
+> **图 7｜外部接口及引脚顺序。** 第 2 页 · Input/Output Pins。按标出的脚号检查信号顺序，尤其是 Power 接口中间的两个 GND。
+
+| 接口 | 类型 | 按脚 1 起的顺序 |
+|---|---|---|
+| SPI | 1×4 | NSS、SCK、MOSI、MISO |
+| UART | 1×2 | UART_TX、UART_RX |
+| I2C | 1×2 | SDA、SCL |
+| Power | 1×4 | 5V、GND、GND、3.3V |
+| Other GPIO | 1×3 | PC13、PC14、PC15 |
+| Other GPIO | 1×2 | PB10、PB11 |
+| Motor，另在驱动模块 | 1×4 | 1Y、2Y、3Y、4Y |
+
+前六项与 I/O 文字清单对应；电机插座另加，不能漏掉。外接 UART 设备时 TX 接对方 RX、RX 接对方 TX，并有共同地。I2C 实际使用需要合适的上拉；教程图没有画 SDA/SCL 上拉，不代表外接模块一定不需要。
+
+**8. MCU 最小系统：电源、时钟、复位、下载口（第 2 页 STM32 Microcontroller）**
+
+![图 8：MCU、晶体、复位与下载接口](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/08-mcu.png)
+
+> **图 8｜MCU、晶体、复位与下载接口。** 第 2 页 · STM32 Microcontroller。原图保留：其中 PB14/PB15 的 MOSI/MISO 标签反了，必须按本节更正；不要照抄这两个标签。其余重点看电源、BOOT0、晶体和 nRST。
+
+放 `STM32F103C8Tx`。以下按图核对主要网络：
+
+| MCU 引脚/功能 | 连接 |
+|---|---|
+| VBAT、VDD、VDDA | 3.3V |
+| VSS、VSSA | GND |
+| BOOT0 | GND |
+| PD0 / OSC_IN | 晶体一端 |
+| PD1 / OSC_OUT | 晶体另一端 |
+| NRST | 复位网络及 ST-Link |
+| PA2 / PA3 | UART_TX / UART_RX |
+| PA11 / PA12 | USB D− / D+ |
+| PA13 / PA14 | SWDIO / SWCLK |
+| PB6 / PB7 | I2C SCL / SDA |
+| PB12 / PB13 | SPI NSS / SCK |
+| PB14 / PB15 | **SPI MISO / MOSI，原理图截图这两个标签反了** |
+| PA9 | 截图接 VBUS_SENSE，配置用途待核对 |
+
+SPI 更正既与第 1 页 Cube pinout 一致，也与 ST 数据手册的复用功能表一致。应把 MCU PB14 的网络改为 MISO、PB15 改为 MOSI，再保持插座的标注顺序一致。[ST STM32F103x8/xB 数据手册](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf)
+
+晶体：图中 `Crystal_GND24` 使用 1/3 脚接振荡节点，2/4 脚接地，两侧各一颗 10 pF 到 GND。将晶体 Value 明确设为 8 MHz。`5032` 只决定外形，不代表频率或负载电容。图上给出晶体 CL=8 pF、杂散电容约 2–5 pF；相等负载电容的估算为 `C ≈ 2(CL − Cstray)`，10 pF 是这个示例中的取值，不是所有 8 MHz 晶体都适用。
+
+复位：3.3V 经 1 kΩ 上拉到 nRST；nRST 经 0.1 µF 接地；按钮按下将 nRST 接地。因此它是低电平有效的复位。
+
+去耦：图中五颗 0.1 µF 跨接 3.3V 与 GND。PCB 中应分布到相应供电位置，不能因为图中并排就把五颗一起放在远处。
+
+三个调试 LED：LED1/2/3 网络 → LED → 330 Ω → GND，分别由 PB4/PB3/PA15 控制。
+
+下载插座：图中 2×5 脚号连接如下；这是教程的自定义接线，应按脚号核对，不能仅凭“都是十针”直接插。
+
+| 脚号 | 网络 | 脚号 | 网络 |
+|---|---|---|---|
+| 1 | nRST | 2 | SWDIO |
+| 3 | GND | 4 | GND |
+| 5 | 不连接 | 6 | SWCLK |
+| 7 | 3.3V | 8 | 3.3V |
+| 9 | 5V | 10 | 5V |
+
+第 3 页丝印示意出现 SWIM，而原理图脚 5 未连接。给自己的板标实际网络或 NC；SWIM 不应被误当成 STM32 的 SWD 信号。插座旋转或翻面后视觉左右会改变，以 Pad 1 和实际脚号为准。
+
+**检查点：** 所有电源脚、BOOT0、复位和 SWD 都完整；10 pF 与 0.1 µF 没混；SPI 标签已纠正。
+
+**9. 先检查原理图，再分配封装（第 2 页 Assign Footprints）**
+
+教程没有详细讲 ERC，建议在这里运行 Electrical Rules Checker。检查未连接引脚、供电脚未驱动、标签拼写和错误短接。只有确认某条电源网确实由接口等外部来源供电时，才用 PWR_FLAG 声明供电；不要给所有错误都加标记掩盖。
+
+加入四个 MountingHole 后，打开 Assign Footprints。选中中间的器件，在左侧选择库、右侧选封装，保存。
+
+![图 9：Assign Footprints 操作窗口](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/09-footprints.png)
+
+> **图 9｜Assign Footprints 操作窗口。** 第 2 页 · Assign Footprints。左侧选择库，中间选择器件，右侧选择具体封装；图中使用 0805 过滤；截图上方原文的 1.6 × 0.8 mm 说明有误，0805 应约为 2.0 × 1.25 mm。完整封装名以随后的表格为准。
+
+| 器件 | 教程指定封装 |
+|---|---|
+| 所有电容 | `Capacitor_SMD:C_0805_2012Metric` |
+| 所有电阻 | `Resistor_SMD:R_0805_2012Metric` |
+| LED | `LED_SMD:LED_0805_2012Metric` |
+| FerriteBead | `Resistor_SMD:R_0805_2012Metric` |
+| MountingHole | `MountingHole:MountingHole_3.2mm_M3` |
+| 2×5 插座 | `Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical` |
+| 1×2 / 1×3 / 1×4 插座 | 同库 `PinSocket_1x02/03/04_P2.54mm_Vertical`，分别选择对应数量 |
+| USB-C | `Connector_USB:USB_C_Receptacle_GCT_USB4085` |
+| 按钮 | `Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK` |
+| 测试点 | `TestPoint:TestPoint_Pad_4.0x4.0mm` |
+| 晶体 | `Crystal:Crystal_SMD_5032-4Pin_5.0x3.2mm` |
+| L293D | `Package_DIP:DIP-16_W7.62mm` |
+| TLV73333PDBV | `Package_TO_SOT_SMD:SOT-23-5` |
+| STM32F103C8Tx | `Package_QFP:LQFP-48_7x7mm_P0.5mm` |
+| WE-TVS-82400102 | `Package_TO_SOT_SMD:SOT-23-6` |
+
+纠错：教程写“0805 是 1.6 × 0.8 mm”有误。此处英制 0805 / 公制 2012 约为 **2.0 × 1.25 mm**；1.6 × 0.8 mm 对应英制 0603。按教程指定的完整封装名选，不要因为尺寸说明选成 0603。[KiCad 封装命名表](https://klc.kicad.org/footprint/f3/f3.1.html)
+
+共享封装只说明焊盘几何相同；磁珠不能因此用普通电阻代替。图中自动带出的封装也要核对实物型号和 Pin 1。
+
+**10. 板框与布局（第 2 页 KiCAD Layout）**
+
+1. 在原理图工具栏进入 PCB Editor。
+2. 执行 Update PCB from Schematic，检查更新内容，再落下器件。
+3. 选择 Edge.Cuts 层，网格设 5 mm，画横向 75 mm、纵向 50 mm 的闭合矩形。
+4. 用属性或尺寸工具确认实际宽高，不靠目测。
+5. 网格切到 1 mm，四角放安装孔，并向内留出螺钉和边缘空间。教程没有提供精确孔心坐标。
+6. 布置剩余器件。F.Fab/B.Fab 可临时隐藏以减少文字干扰。
+
+![图 10：从原理图更新 PCB](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/10-update-pcb.png)
+
+> **图 10｜从原理图更新 PCB。** 第 2 页 · KiCAD Layout。核对更新项目后点 Update PCB；随后回到画布放下器件。本图只说明对话框位置，不表示你的工程也已经零错误。
+
+![图 11：板框与四个安装孔](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/11-board-outline.png)
+
+> **图 11｜板框与四个安装孔。** 第 2 页 · Defining the board size。尺寸线显示横向 75 mm、纵向 50 mm；安装孔向板内留边，原图未给出精确孔心坐标。
+
+建议的摆放顺序：USB 插座与其他边缘接口 → 安装孔 → MCU → 晶体和去耦 → ESD/LDO → L293D 和电机插座 → LED、按钮、其余阻容。
+
+![图 12：器件布局参考](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/12-placement.png)
+
+> **图 12｜器件布局参考。** 第 2 页 · Arranging components。观察 USB 在上、MCU 居中、晶体紧邻 MCU、电机驱动在右；细蓝线仍是未布线提示。
+
+理由：接口决定外部可达性；晶体、去耦和 USB 决定短而直接的关键连接；电机驱动部分需要避免电流回路绕过 MCU 时钟区域。图中 MCU 居中、USB 在上、电机驱动在右，可作为开始布局的参考。
+
+- 晶体与两颗 10 pF 靠近 PD0/PD1。
+- 去耦电容靠近其服务的电源脚，回地路径也要短。
+- USB ESD 靠近接口；D+/D− 尽量短、并行、少过孔。
+- LDO 输入/输出电容紧邻对应管脚。
+- 给 USB 插头、ST-Link 接线、螺钉和按钮操作留空间。
+
+**检查点：** 板框是 Edge.Cuts 而非丝印；孔不在板外；器件不重叠；关键小器件靠近对应芯片；接口朝外且可插拔。
+
+**11. 布线、过孔、铺铜（第 2 页 Drawing traces）**
+
+Airwire/ratsnest 是“还需要连接”的提示，不是铜线。推荐先布晶体和 USB，再布电源与其他信号；难以布通时优先调整布局，而不是不停绕远。
+
+| 线路类别 | 教程线宽 |
+|---|---|
+| 普通信号线 | 0.25 mm |
+| 5V/3.3V 主供电，非 MCU 分支 | 1.0 mm |
+| 到 MCU 的电源分支 | 0.5 mm |
+
+可在 Board Setup 中添加这些预设值。MCU 密脚附近可能需要短距离扇出；每段都要满足间距规则。电机输出 1Y–4Y 属于载流路径，不能仅因网络名不是 5V 就当然按细信号线处理，应结合实际电流与课程要求核对。
+
+USB 差分布线：D_P/D_N 和 D+/D− 都具有 KiCad 可识别的配对后缀；使用 Route → Route Differential Pairs，从焊盘开始成对走线。教程未给出板层叠结构和目标阻抗计算，因此其通用 0.25 mm 线宽不等于已经完成 USB 阻抗设计。[KiCad 9 布线说明](https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html)
+
+铺铜：
+
+1. 选择 B.Cu，使用 Draw Filled Zone。
+2. 网络明确选择 GND，画覆盖板框的区域。
+3. 教程图中参数：clearance 0.5 mm，minimum width 0.25 mm，thermal relief，thermal relief gap 0.5 mm，thermal spoke width 0.5 mm，remove islands=always。
+4. 按 B 填充。
+5. 在 F.Cu 再创建网络为 3.3V 的铜区，重新填充。
+6. 每次改线后重新填充，并检查连接。
+
+![图 13：底层 GND 铜区设置](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/13-zone-settings.png)
+
+> **图 13｜底层 GND 铜区设置。** 第 2 页 · Drawing traces。重点核对 Layer=B.Cu、Net=GND。窗口中的间距与热焊盘参数是教程示例，需结合你的规则检查。
+
+这些数值是教程示例，不是通用板厂规则；USB 等密脚区域需要结合实际规则处理。
+
+**纠错：过孔不会自动成为 GND。** 过孔属于某个网络并连接铜层。只有 GND 网络的过孔实际接到连续的 GND 铜区，才构成地连接；其他信号过孔会与地铜保持间距。表层存在大面积 3.3V 铜，也不保证所有 3.3V 焊盘都已连接，铜区可能被走线切断。
+
+![图 14：布线和铺铜后的参考外观](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/14-routed-board.png)
+
+> **图 14｜布线和铺铜后的参考外观。** 第 2 页 · Drawing traces。对比布局图，铜线已连接器件，铜区填充到板内；外观看起来连通仍需检查未连接项和 DRC。
+
+**检查点：** 重新铺铜后未连接项为 0；检查是否隐藏了 ratsnest；地铜没有使关键回流绕大圈；所有供电焊盘有实际连接。
+
+**12. DRC 与丝印（第 3 页）**
+
+运行 Design Rules Checker，双击每条问题定位：
+
+| 类型 | 处理思路 |
+|---|---|
+| Unconnected items | 补线，或修复铜区实际连接 |
+| Clearance violation | 查看是哪两块铜过近，调整走线/布局/正确的局部规则 |
+| Thermal relief 问题 | 检查焊盘到铜区的连接辐条是否形成、是否被相邻铜阻挡 |
+| Board outline 问题 | 检查 Edge.Cuts 是否闭合，有无重叠多余线段 |
+| Silkscreen 问题 | 移开压焊盘、越界或看不清的文字 |
+| 原理图与 PCB 不一致 | 重新从原理图更新并核对变更 |
+
+教程对 USB-C 焊盘给出局部处理：双击该封装 → Clearance Overrides and Settings → Pad clearance = 0.15 mm。只针对确认属于该封装间距规则的问题使用，并确认制造能力；不要全板降间距只为消掉错误。
+
+![图 15：USB 封装的局部间距设置](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/15-usb-clearance.png)
+
+> **图 15｜USB 封装的局部间距设置。** 第 3 页 · Design Rules Checker / Errors。0.15 mm 填在 USB 封装的 Pad clearance 中，不是随意降低全板规则。
+
+教程允许考虑忽略 USB 插座悬出板边导致的特定丝印裁切警告；这不等于所有 Warning 都可忽略。DRC 没发现错误也不等于 SPI 信号命名或固件一定正确。
+
+![图 16：USB 接口焊盘与铜连接细节](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/16-usb-thermal.png)
+
+> **图 16｜USB 接口焊盘与铜连接细节。** 第 3 页 · Design Rules Checker / Errors。观察外壳接地焊盘与地铜的连接；遇到 thermal relief 错误时要检查实际铜连接是否形成。
+
+在 F.Silkscreen 添加教程明确要求的内容：
+
+- CAD Assignment、团队编号、ECE 445。
+- UART、SPI、I2C、5V、3.3V、GND 接口标识。
+- 电机输出 1Y、2Y、3Y、4Y。
+- 测试点 5V、GND。
+- ST-Link 引脚指示，建议同时标 Pin 1。
+
+![图 17：ST-Link 丝印形式参考](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/17-stlink-labels.png)
+
+> **图 17｜ST-Link 丝印形式参考。** 第 3 页 · Adding text。参考“两列引脚图加文字”的表达方式。原图中的 SWIM 与原理图 NC 不一致，应按你板上的实际网络标注，并标清 Pin 1。
+
+最后重新铺铜并运行 DRC，检查前后层和 3D 外观。当前 PDF 没有指定 Gerber、钻孔文件、BOM 或工程压缩包怎样提交，不能据此编造提交清单。
+
+**13. 实物完成后的分阶段检查（第 3 页 Programming Overview）**
+
+这是制造/焊接之后才进行的部分，CAD 画完不表示实物已经通过检查。
+
+1. 断电后检查焊接桥连、器件方向和 Pin 1。
+2. 用万用表检查 5V–GND、3.3V–GND、5V–3.3V 是否存在短路；电容充电可能导致短暂蜂鸣，不能把一次蜂鸣直接判为硬短路。
+3. 检查 LDO 输出到 MCU 电源、地和 SWD 的连续性。
+4. 按实际供电方案上电，先验证 5V 和 3.3V，再尝试下载程序。
+5. 按手中 ST-Link 型号核对 GND、SWDIO、SWCLK、目标电压参考及需要时的 NRST。
+6. 下载最小固件，确认 MCU 可以运行，再接 USB 数据线检查 CDC 枚举。
+
+纠错/待确认：教程说 5V 与 3.3V 可以同时接入，不能把它推广到任意 ST-Link 或供电组合。下载器上的“3.3V”可能涉及供电输出或目标电压参考，不同型号不同；本板 3.3V 还与 LDO 输出相连。实际接线前需核对下载器和电源关系，避免把两个输出源直接相连。
+
+出现 Could not connect to target 时，按顺序查目标供电、共地、SWD 脚号、复位、焊接，再查下载配置和调试时钟；仅这一报错不足以断言一定是焊接错误。
+
+教程所示 Device Manager/COMx 是 Windows 流程。Mac 应查找系统实际枚举出的串口设备；它不会叫 COM3。可用 pySerial 的端口列表确认，实际端口名以本机结果为准。
+
+**14. 两个程序到底要做什么（第 3 页 Programming Assignment）**
+
+数据链路：
+
+```text
+电脑输入左右命令
+  → Python 发一个字节
+  → USB CDC 接收回调
+  → 保存方向命令
+  → main 主循环执行电机控制
+  → GPIO → L293D → 电机
+```
+
+Python：自定两个字符，例如 L 和 R。发送 `b'L'`、`b'R'`，与固件字符判断一致。教程把 keyboard 库列为提示；初次调试也可以用终端输入字符并回车，先确认通信成功，再做按键控制。
+
+固件中的两个位置：
+
+- `USB_DEVICE/App/usbd_cdc_if.c` 的 `CDC_Receive_FS`：检查接收长度，读取命令，更新待执行状态，然后保留接收缓冲设置和重新接收调用。
+- `Core/Src/main.c`：设置使能、读取命令、推进电机相序、输出 GPIO。
+
+![图 18：USB 接收回调所在文件](/Users/tomzeng/Agents/College-Courses/ECE445/CAD-Assignment/guide-images/18-cdc-file.png)
+
+> **图 18｜USB 接收回调所在文件。** 第 3 页 · USB CDC File。展开 USB_DEVICE→App，打开 usbd_cdc_if.c；电机动作的主循环在另一个文件 Core/Src/main.c。
+
+不要在 USB 接收回调里做很长的电机动作或 HAL_Delay；接收与动作分开。教程示例的“每命令 10 步、每步 100 ms”约需 1 秒；命令过快会遇到覆盖/丢失的问题。先慢速单发验证，再考虑队列或忙状态处理。
+
+下面是你需要识别的示例代码陷阱：
+
+| 教程代码 | 应怎样理解 |
+|---|---|
+| `'TODO'` | 占位符，换成与 Python 对应的单字符 |
+| `GPIOC` 和 `TODO` 引脚 | 不是本图已确定的接线；应使用生成的 GPIO_Port/Pin 宏核对 PA/PB |
+| `motor_step_command` | 接收与主循环共享的状态；volatile 不代表自动具备队列或不会丢命令 |
+| `stepSequence` | 要和线圈接法、列顺序一致，不能无条件粘贴 |
+| USER CODE 注释 | 写在生成器已有的成对保留区内，保留区名字也要保持正确 |
+
+**先确定实际电机类型。** 教程前面介绍直流电机与 H 桥，后面示例却是步进电机的相序代码，两者控制方法不同。
+
+如果是两相双极步进电机，并将线圈 A 接 1Y/2Y、线圈 B 接 3Y/4Y，那么按 `[1A,2A,3A,4A]` 排列的一种两相通电全步序列为：
+
+| 步状态 | 1A | 2A | 3A | 4A |
+|---|---|---|---|---|
+| 0 | 1 | 0 | 1 | 0 |
+| 1 | 0 | 1 | 1 | 0 |
+| 2 | 0 | 1 | 0 | 1 |
+| 3 | 1 | 0 | 0 | 1 |
+
+正向按 0→1→2→3→0，反向倒序；两个使能都需有效。这是有明确接线前提的教学示例，尚未针对你的实物验证。原文 `1100,0110,0011,1001` 如果直接按同一列顺序使用，其中有状态会让两个线圈端点都同电位，所以必须先核对列顺序和接线。
+
+如果是普通有刷 DC 电机，一个 H 桥即可通过交换两端极性改变方向，不使用四步相序。实际旋转方向还与电机接线和观察方向有关。
+
+建议调试顺序：先下载成功 → LED 可控 → USB 枚举 → 左右字符可被接收 → L293D 控制脚按预期变化 → 接电机验证两个方向。这样出问题时能明确故障位于哪一层。
+
+**15. 本次练习的核对清单**
+
+- [ ] MCU 选型、SWD、USB CDC、8 MHz HSE、I2C1、SPI2、USART2 已配置。
+- [ ] 9 个 GPIO 标签与对应引脚已检查，`.ioc` 已保存。
+- [ ] Power、USB、Motor Driver、I/O、MCU、Mounting Holes 六块齐全。
+- [ ] SPI 的 PB14=MISO、PB15=MOSI 已纠正。
+- [ ] USB 截图里的 6 个电阻与电机输出插座没有遗漏。
+- [ ] 原理图 ERC 已检查，器件封装与脚号已核对。
+- [ ] 板框 75 × 50 mm，4 个安装孔，接口与晶体/去耦布局合理。
+- [ ] 布线完成，B.Cu=GND、F.Cu=3.3V，重新铺铜后检查未连接项。
+- [ ] DRC 错误已处理，保留警告有明确理由。
+- [ ] 课程要求的丝印全部加入。
+- [ ] 制造/焊接后检查供电、短路和 SWD，完成烧录与 USB 枚举。
+- [ ] Python 左右字符与固件一致，电机类型、线圈接法与控制方式匹配。
+- [ ] 向 TA 演示电脑控制电机方向。
+
+现在最合适的第一个里程碑：完成第 2 节的 `.ioc` 配置和引脚核对；随后完成 Power 模块。每完成一个模块就检查一次，比整张图画完再找错容易得多。

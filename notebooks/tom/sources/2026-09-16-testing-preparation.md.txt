@@ -1,0 +1,75 @@
+# STM32 上板测试准备
+
+依据 `STM32 Testing Examples.docx` 和当前 `CAD-Assignment/workspace` 工程，2026-09-16。
+
+文档的目标是 (1) LED 闪烁验证 GPIO；(2) Python 方向键经 USB CDC 控制步进电机左右转。
+本目录准备了测试 1 和测试 2 的 USB 通信前置检查。**电机驱动代码尚未准备完成，需先确认实物板、驱动板和电机接线。** 当前工程未被修改，也未下载到硬件。
+
+## 文档中需要区分的内容
+
+- 文档图片和当前工程都把 LED1 放在 PB4，正文示例的 PB0 注释与图片不符。实际宏是 `LED1_GPIO_Port`、`LED1_Pin`。
+- C 固件通过 ST-Link 下载到 MCU；Python 在 Mac 上运行，不上传到 MCU。
+- 电机配图是五线单极步进电机，公共端接 5V，驱动器使用 PC13/PC14/PC15/PB10；当前 PCB 内置驱动器却使用 PB0/PA6/PA7/PB1，另有 PA5/PB2 使能。配图、IOC 图和代码列顺序也需要逐项核对，不能照抄 `GPIOC, motor2_Pin`。
+- Mac 串口不是文档里的 COM6。脚本使用实际 `/dev/cu.*` 端口，在终端中接收方向键，不需要全局键盘监听权限。
+
+## 1 先准备 LED 测试
+
+最简单的操作：在 CubeIDE 打开 `workspace > Core > Src > main.c`，只在 `while (1)` 内的 `/* USER CODE BEGIN 3 */` 后面、对应的闭合花括号前加入：
+
+```c
+HAL_GPIO_TogglePin(LED1_GPIO_Port, LED1_Pin);
+HAL_Delay(500);
+```
+
+保持初始化代码和所有 USER CODE 标记原样。不要粘贴第二个 main()。
+
+`01-led/main.c` 是依据当前工程生成的完整对照版本。它与当前工程的实质差异只有上面两行。右键工程 Build Project，确认 0 errors。
+
+## 2 ST-Link 找到以后
+
+先根据实际 ST-Link 型号核对电源/电压参考定义，不根据相同形状直接插接。按当前 PCB 原理图：J1 pin 1=NRST，2=SWDIO，3/4=GND，5=NC，6=SWCLK，7/8=3.3V，9/10=5V。这只是板端定义，不能直接当作任意 ST-Link 的定义。
+
+断电核对短路与接线；正确供电后再下载。使用 Debug As > STM32 C/C++ Application，调试器 ST-Link、接口 SWD。停在 main() 时点击 Resume。预期 LED1 半秒改变一次亮灭，一个周期约 1 秒。此测试保留当前 8MHz HSE 晶体/48MHz 系统时钟配置，因此若停在 Error_Handler，需检查时钟、供电等，不能仅凭不闪烁判定 LED 损坏。
+
+## 3 LED 通过后，检查 USB 收发
+
+先备份工程中的 main.c 和 usbd_cdc_if.c 到工程目录外，防止备用 .c 文件也参与编译。
+
+把 `02-usb-check/main.c` 的全部内容放入现有 `Core/Src/main.c`；把 `02-usb-check/usbd_cdc_if.c` 放入现有 `USB_DEVICE/App/usbd_cdc_if.c`。不要把两套 main.c 一起加入工程。这些完整文件基于 2026-09-16 当前生成代码；以后若 IOC 配置变化，应迁移 USER CODE 区块而不是覆盖新生成的初始化代码。
+
+Build，再通过 ST-Link 下载并运行。此版本保持两个电机使能为初始化时的低电平，不驱动电机。
+
+- LED1 持续闪烁：程序仍在运行。
+- 收到 L：LED2 亮、LED3 灭。
+- 收到 R：LED2 灭、LED3 亮。
+- 没有接收队列，忙时多余字节会丢弃；脚本限制发送频率，适合逐次人工测试。
+
+按文档顺序结束调试，断开 ST-Link 的连线，改用支持数据传输的 USB-C 线把板子连接到 Mac。它会通过已烧录的 USB CDC 固件枚举为串口。只有供电灯亮不代表 USB 已枚举。
+
+在 macOS Terminal/iTerm 执行：
+
+```sh
+cd /Users/tomzeng/Agents/College-Courses/ECE445/soldering-assignment/testing-prep
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install pyserial
+python send_commands.py --list
+```
+
+找到新出现的板子串口，然后用真实设备名代替下面的示例：
+
+```sh
+python send_commands.py --port /dev/cu.usbmodem实际编号
+```
+
+点击终端，让它获得键盘焦点；按左/右方向键（或 L/R），观察板上的 LED2/LED3；Q 或 Esc 退出。两个命令之间至少间隔 1.2 秒。屏幕显示 Sent 仅表示电脑成功写入串口；必须看到板上对应变化才能确认 MCU 收到命令。
+
+## 4 再完成电机测试
+
+提供电机型号、线数，以及是否使用 PCB 自带 L293D 或另接驱动器。确认各输出与线圈对应关系、公共线、额定电压电流后，才能选择相序并接上电机。
+
+最终验收仍是：左键和右键让实体步进电机以相反方向转动。LED2/LED3 响应只验证其中的 USB/命令环节，不能替代电机测试。
+
+## 已进行的验证
+
+两组 C 文件均在当前工程的临时副本内使用已安装的 ARM GCC 编译和链接成功，日志在各自目录。Python 做语法检查和终端按键解析检查。没有连接实体板，因此 LED、USB 枚举、接收和电机动作均未做实物验证。

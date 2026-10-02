@@ -1,0 +1,63 @@
+{
+  "captured_on": "2026-10-01",
+  "candidate_document_count": 488,
+  "inventory_scope": "ECE445 document candidates; dependency/build/.git trees omitted. Inventory is not a claim that every candidate was substantively read.",
+  "families": {
+    ".asm-migration-audit": 37,
+    "CAD-Assignment": 3,
+    "agent-session-manager": 39,
+    "agent-session-manager-worktrees": 67,
+    "agentdock-hardware": 97,
+    "asm-clean-candidate-20260922-163431": 39,
+    "asm-execution-20260922": 7,
+    "asm-pre-reset-backup": 173,
+    "grading-and-workload.md": 1,
+    "meeting-notes": 1,
+    "pcbway-audit": 4,
+    "project-paperwork": 9,
+    "project-proposal": 4,
+    "soldering-assignment": 2,
+    "syllabus.md": 1,
+    "team-contract": 4
+  },
+  "selected_evidence_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17"
+  ],
+  "included_scope": [
+    "course CAD workflow and submitted drawing properties",
+    "soldering test preparation",
+    "proposal and component evolution",
+    "hardware-affecting host contracts",
+    "team review and collaboration draft",
+    "hardware native Git history and reports",
+    "September 30 procurement and manufacturing handoff"
+  ],
+  "excluded_scope": [
+    "duplicate ASM backups/worktrees and unrelated host UI/backend implementation",
+    "generated dependency/build trees",
+    "unverified physical test results, hours and meeting attendance"
+  ],
+  "event_date_timezone": "America/Chicago",
+  "date_gaps": [
+    "September 1–7: no reviewed hardware design artifact supports a dated entry",
+    "September 9–10: included in assignment preparation context, no independent daily record",
+    "September 12–13: handout/source availability only; no proven physical test session",
+    "September 15,19–21,23,26: no independently supported new hardware event; do not synthesize diary entries"
+  ]
+}

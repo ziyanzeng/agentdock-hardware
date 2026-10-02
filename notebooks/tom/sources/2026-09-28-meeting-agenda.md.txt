@@ -1,0 +1,226 @@
+# AgentDock PCB Design — Meeting Agenda and Execution Schedule
+
+**Date:** September 28, 2026  
+**Start time:** To be filled in  
+**Duration:** 75 minutes  
+**Participants:** Ziyan, Kevin, Achintya  
+**Facilitator / note-taker:** Assign at the start
+
+## Meeting Objective
+
+Resolve the decisions blocking completion of the PCB design, assign the remaining measurements and reviews, and produce a clear handoff for the next design iteration.
+
+Each unresolved item must leave the meeting with an owner, a deadline, and the evidence required to close it. A meeting decision does not count as physical validation or fabrication approval.
+
+## Current Design Status
+
+- R1 is a review-stage design with a provisional 50 × 100 mm, four-layer PCB.
+- The recorded baseline uses an STM32G431RBT6, three ELEGOO stepper motors, ULN2003A drivers, three external MFRC522 readers, and NTAG215 tags.
+- Power regulation, switching and protection, Hall sensing, NFC buffering, physical connectors, and mechanical interfaces remain incomplete.
+- Existing reports show **2 ERC errors and 13 warnings**. The imported PCB subset has **0 DRC violations, 0 unconnected items, and 0 schematic/PCB parity issues**.
+- Those results do not cover components that have not yet been added. No physical validation is recorded.
+- The existing reports and design-file hashes were checked during meeting preparation; ERC/DRC were not rerun for this agenda.
+
+## Bring to the Meeting
+
+- Purchased components, packaging labels, product links, and arrival dates.
+- Exact school-stock part numbers, packages, and available quantities.
+- Motor, NFC module, Hall sensor, and connector photographs or drawings.
+- Available power-source, USB hub, and debugger model numbers.
+- A rough enclosure sketch showing the PCB, motors, readers, cable paths, and mounting points.
+- Any completed measurements, with the wiring and test conditions recorded.
+
+## Execution Schedule
+
+Times are relative to the meeting start. Suggested leads are proposals to confirm during the meeting.
+
+| Time | Topic | Suggested lead | Required output |
+|---|---|---|---|
+| 00:00–00:05 | Confirm scope and assign meeting roles | Ziyan / all | Board list, required functions, facilitator, note-taker |
+| 00:05–00:20 | Resolve power architecture and operating behavior | Kevin; Achintya for host connection | Power-source plan, load behavior, fault behavior, open power decisions |
+| 00:20–00:35 | Lock components, connectors, and procurement | Kevin / all | Exact parts or assigned selection tasks; physical interface evidence |
+| 00:35–00:45 | Freeze mechanical constraints needed for PCB layout | Ziyan; Achintya for assembly | Dimensioned layout boundaries, connector directions, clearance constraints |
+| 00:45–01:00 | Assign independent review and physical tests | Kevin / all | Review and test owners, deadlines, expected evidence |
+| 01:00–01:10 | Confirm manufacturing and milestone plan | All | Manufacturer/assembly plan, verified review and order deadlines |
+| 01:10–01:15 | Read back decisions and finalize handoff | Note-taker / all | Completed decision log, action list, remaining blockers |
+
+## 1. Scope — 5 Minutes
+
+Confirm the existing baseline unless the team explicitly changes it.
+
+- Is this revision limited to three slots? Must any expansion support be included now?
+- Will the main PCB contain two standalone ULN2003A ICs, as currently planned?
+- Are separate Hall or front-panel PCBs required, or will these parts connect by wiring?
+- Which functions are mandatory for this PCB revision?
+
+**Record:** Number and purpose of PCBs, mandatory functions, and any changes to the baseline.
+
+## 2. Power Architecture — 15 Minutes
+
+- What exact host port, powered hub, or supply will be used for the demonstration?
+- Must one USB cable carry both data and all system power?
+- If an independent supply is needed, who will define power isolation and backfeed prevention?
+- Can all three motors move simultaneously? Do they remain energized while stationary?
+- What should happen when available power is insufficient, USB disconnects, or firmware fails?
+- Which regulators and load switches are actually available from school stock?
+
+The current plan starts the logic first and enables the motor branch only after confirming the required supply capability. The implementation and measurements remain incomplete.
+
+**Parts still requiring selection or confirmation:** 3.3 V regulator, motor soft-start/load switch, NFC branch switch, USB data-line ESD protection, VBUS protection, and bulk capacitors.
+
+**Record:** Source model and connection diagram, simultaneous-load policy, fault behavior, available parts, and owners for remaining calculations or measurements. Do not treat a connector type as proof of available current.
+
+## 3. Components, Connectors, and Procurement — 15 Minutes
+
+| Item | Decision or verification needed | Evidence to collect |
+|---|---|---|
+| ELEGOO motors | Arrival status, connector type, common wire, phase sequence | Product/label photos, connector dimensions, measured winding map |
+| Main-board ULN2003A ICs | Exact orderable part and package | Stock label or supplier link; kit driver boards do not establish availability of loose SMD ICs |
+| MFRC522 readers | Confirm selected module, arrival status, pin order, dimensions | Front/back photos, pin labels, mounting dimensions, expected cable length |
+| NFC MISO buffer | Exact device and package | Datasheet and stock/procurement record |
+| Hall sensors and magnets | Sensor/module choice, supply, output type, mounting arrangement | Candidate part numbers, mechanical sketch, assigned trigger-distance test |
+| Motor/NFC/Hall connectors | Board-side and cable-side parts, keying, pin numbering | Mating-part numbers and a pin-1-marked wiring drawing |
+| USB-C connector | Exact orderable suffix and matching footprint | Stock label and manufacturer drawing |
+| SWD and reset | Actual debugger, adapter wiring, button footprint | Model numbers and connection drawing |
+
+**Review reminders:**
+
+- J3–J8 are currently logical interfaces excluded from the PCB. Their logical pin order is not a verified module connector layout.
+- The TS-24BYJ48A-25 drawing does not establish the dimensions or electrical characteristics of the purchased ELEGOO motors.
+- The recorded US5881 candidate has a supply mismatch with the proposed 3.3 V sensor arrangement; Hall selection remains open.
+- The three raw NFC MISO signals are currently separate; the buffer circuit still needs completion.
+- Record procurement separately as **purchased / received / school stock confirmed / awaiting purchase**.
+
+**Record:** Exact confirmed parts and interfaces. For anything still open, assign an owner, selection constraints, and a decision deadline.
+
+## 4. Mechanical Constraints — 10 Minutes
+
+- Is 50 × 100 mm a hard board-size limit or a provisional target?
+- Which enclosure face exposes USB? Which directions should the other connectors face?
+- Can the four provisional mounting holes be retained?
+- What are the component-height limits above and below the PCB?
+- Where are the motors, readers, Hall sensors, magnets, and cable routes?
+- What keep-out areas, tool-access spaces, and cable-bend clearances are required?
+- Who will verify NFC performance near motors, metal fasteners, and adjacent slots?
+
+The existing STEP represents the board and placed packages, not a complete assembly. The candidate USB connector body extends approximately 2.51 mm beyond the board edge.
+
+**Record:** A dimensioned top view and side view, connector orientations, height limits, mounting constraints, and expected cable lengths. A finished cosmetic enclosure is not required to define these interfaces.
+
+## 5. Review and Test Assignments — 15 Minutes
+
+| Work package | Required checks or measurements | Owner | Due | Evidence |
+|---|---|---|---|---|
+| Independent schematic review | MCU supplies, USB/CC, SWD, driver COM, connector pin 1, exact device pinouts | TBD | TBD | Annotated schematic and findings |
+| Single motor + Hall | Winding map, phase sequence, current, driver voltage drop/temperature, homing repeatability | TBD | TBD | Wiring diagram, measurements, test log |
+| Single NFC reader | Pinout, supply, reading, CS/MISO behavior, power-cycle recovery | TBD | TBD | Wiring diagram and test results |
+| Three-channel operation | Peak load, voltage stability, motor/read interference, adjacent-slot reads, reset/disconnect behavior | TBD | TBD | Recorded conditions and measured results |
+| Mechanical fit | Connectors, cable clearance, mounting, sensor/magnet placement | TBD | TBD | Dimensioned sketch or CAD and fit evidence |
+| Manufacturing review | Stackup, clearances, USB routing constraints, current-carrying paths, assembly compatibility | TBD | TBD | Manufacturer rules and review notes |
+
+Agree on expected results and acceptance criteria before testing. Record the actual hardware, firmware, wiring, instruments, and conditions with each result.
+
+## 6. Manufacturing and Milestones — 10 Minutes
+
+- Confirm the PCB manufacturer, four-layer stackup, fabrication rules, and expected lead time.
+- Decide whether assembly is manual, outsourced, or mixed; verify that selected packages are practical for that approach.
+- Confirm component availability and who handles procurement and assembly.
+- Reconfirm the dates currently recorded in the project:
+  - **Design review:** September 29, 2026, 16:00–18:00.
+  - **First PCB order deadline:** September 30, 2026, 16:45.
+  - Confirm the applicable time zone and whether these deadlines remain valid.
+- Decide the fallback schedule if critical parts, measurements, or reviews remain unresolved.
+
+**Fabrication gate:** Complete the missing circuitry and interfaces, close electrical review findings, rerun ERC/DRC/parity checks on the final design, verify mechanical fit and manufacturer rules, and review production outputs before authorizing an order.
+
+## 7. Decision Readback — 5 Minutes
+
+- [ ] Scope and board count confirmed.
+- [ ] Power architecture and operating behavior recorded.
+- [ ] Confirmed parts distinguished from candidates and unavailable parts.
+- [ ] Connector and mechanical uncertainties assigned.
+- [ ] Every review/test task has an owner and deadline.
+- [ ] Review and ordering dates reconfirmed.
+- [ ] Remaining blockers and the next decision time recorded.
+
+### Decision Log
+
+| ID | Topic | Decision | Evidence / rationale | Remaining condition |
+|---|---|---|---|---|
+| D01 | Scope and board count | | | |
+| D02 | Power source and architecture | | | |
+| D03 | Motor operation and fault behavior | | | |
+| D04 | Parts and physical interfaces | | | |
+| D05 | Mechanical boundaries | | | |
+| D06 | Manufacturing and schedule | | | |
+
+### Action Log
+
+| ID | Action | Owner | Deadline | Required evidence | Status |
+|---|---|---|---|---|---|
+| A01 | | | | | Open |
+| A02 | | | | | Open |
+| A03 | | | | | Open |
+| A04 | | | | | Open |
+| A05 | | | | | Open |
+
+## Post-Meeting Handoff
+
+Send the completed decision/action logs with the following information:
+
+```text
+1. Scope
+   Board count and purpose:
+   Required functions:
+   Changes from the current baseline:
+
+2. Power
+   Host / hub / supply model:
+   Single-USB or independent supply:
+   Simultaneous motor operation and holding policy:
+   Insufficient-power / disconnect / fault behavior:
+
+3. Parts and procurement
+   Received parts: exact models, quantities, photos
+   Confirmed school stock: exact models, packages, quantities
+   Pending purchases: links, owner, expected arrival
+   Unselected parts: constraints, owner, decision deadline
+
+4. Interfaces and mechanics
+   Motor / NFC / Hall connector parts and wiring:
+   Board-size limit:
+   USB direction, mounting holes, height limits, keep-outs:
+   Drawings / CAD / photographs:
+
+5. Validation
+   Completed measurements and evidence:
+   Motor + Hall test owner and deadline:
+   NFC test owner and deadline:
+   Power + three-channel test owner and deadline:
+   Independent schematic reviewer and deadline:
+
+6. Manufacturing
+   Manufacturer, stackup, assembly approach:
+   Confirmed review and order deadlines, including time zone:
+   Remaining blockers and fallback plan:
+```
+
+## Design Work After the Meeting
+
+1. Confirm exact components and physical interfaces.
+2. Complete the schematic, power budget, and protection circuits.
+3. Resolve ERC findings and incorporate available test evidence.
+4. Complete board placement, routing, and mechanical integration.
+5. Perform electrical, mechanical, and manufacturing reviews.
+6. Prepare production files for final review and ordering authorization.
+
+Design work can progress while parts are in transit. Unverified wiring, load, and mechanical assumptions must remain explicit release conditions.
+
+## Reference Files
+
+- [Current design progress](../agentdock-hardware/DESIGN_PROGRESS_EN.md)
+- [Pin and interface plan](../agentdock-hardware/PIN_ASSIGNMENT_PLAN_EN.md)
+- [Assembly and validation record](../agentdock-hardware/ASSEMBLY_AND_VALIDATION_EN.md)
+- [Schematic PDF](../agentdock-hardware/reports/agentslot_g431_schematic.pdf)
+- [PCB layout PDF](../agentdock-hardware/reports/PCB_LAYOUT_R1.pdf)
+- [Mechanical reference](../agentdock-hardware/mechanical/README_EN.md)

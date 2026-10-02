@@ -16,3 +16,5 @@
 | One mainboard + three probes, no automatic spares | Latest quantity direction; existing purchases excluded from buy-now totals | [Order list](../bom/DIGIKEY_ORDER.md) |
 
 Keep dated alternatives and changed reasoning in the notebook. Record new decisions there and update the affected current interface, BOM and validation documents together. All physical tests remain pending unless a measured record states otherwise.
+
+Dated decision evidence: [power / 电源](../notebooks/tom/2026-09-29-power-options-and-60mm-routing.md) · [USB / CC / NFC](../notebooks/tom/2026-09-29-ta-usb-cc-nfc-review.md) · [Hall / home](../notebooks/tom/2026-09-28-remote-hall-and-nfc.md) · [v0.1.0](../notebooks/tom/2026-09-29-ldo-v010-selection.md)

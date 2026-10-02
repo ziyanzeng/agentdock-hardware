@@ -1,0 +1,17 @@
+Retrospective selection of user instructions from the conversation available to Codex on 2026-10-01.
+This is not an independently timestamped transcript export. Quotes below record user choices, not the actual time each message was sent. Entry dates rely on cited Git/artifact evidence instead. Only relevant hardware decisions are retained; this is not meeting minutes or a record of tests.
+
+External motor connector: “每路一组 1×6 排针”
+Test pads: “统一成 4 × 4 mm 方形（推荐）”
+LED package: “改为 0805 贴片 LED（推荐）”
+USB power scope: “先只保障我的macbook pro 14英寸 2024 M4 Pro芯片，采用c-to-c直连的形式能够供电”
+Homing: “允许启动回零，按步数定位”
+Early scope: “先只画 NFC、Hall 和简单外围，电源选型等团队讨论”
+Local routing permission: “允许局部重布并完成检查”
+Width expansion: “我可以允许你将这两版方案的板子的宽度扩宽到60mm，整版尺寸变为60mm x 100mm”
+Visible-lead replacement: “允许换成兼容且有现货的型号，但是你需要保证封装采用的是引脚外露的封装，便于我们测试和检查”
+USB routing: “注意你的长度调整绝对不可以是增加固定长度的蛇形线路，你必须通过layout调整让解决方案更优雅”
+Selected version: “我们可以确认最新的LDO设计就是我们的v0.1.0版本了”
+Final component quantity: “你先按照我们需要1套来准备BOM 我会在下单的时候手动调整备件数量”
+
+Attribution: Tom supplied these decisions. Codex assisted with implementation/research and this retrospective extraction. This does not attribute the team's original proposal, all PCB implementation, or physical measurements exclusively to Tom.

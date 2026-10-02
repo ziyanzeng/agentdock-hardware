@@ -1,0 +1,93 @@
+# Project 17 MCU requirements and selection discussion
+
+Prepared for Shiyuan Duan on 18 September 2026. Team: Ziyan Zeng, Kevin Wiszowaty, Achintya Mohan. Based on `../project-proposal-revision0918.docx`; this review does not change the proposal or freeze component selections.
+
+## Recommendation
+
+Evaluate **STM32G431RB in LQFP64 on NUCLEO-G431RB first**, subject to a successful pin map and firmware build. Wired USB, NFC readers and modest stepper sequencing are the relevant needs; wireless is not required. The MCU does not execute AI sessions, summarize context, perform cloud authentication or store full context. Those functions remain on the computer/control layer.
+
+Do not select the G431 simply because it is marketed for motor control: this design requires low-rate phase sequencing rather than advanced PWM/current-loop control. Its USB, GPIO, timers and the team's ability to use CubeMX are the reasons to evaluate it. Its 128 KB Flash and 32 KB SRAM are limits to check with the chosen NFC library, USB stack and buffers. ST specifies those resources and USB device support [1]. No pin-conflict-free schematic or compiled firmware size has yet been demonstrated.
+
+**STM32L476RG remains a useful NFC software baseline**, rather than discarding the earlier report's MCU solely because the motor changed. ST's current reader-library page explicitly provides examples on NUCLEO-L476RG, including X-NUCLEO-NFC08A1/ST25R3916B [3]. This may reduce initial NFC integration effort; whether it outweighs moving to G431 should be decided by an actual example build and port. The old parts report's 12 V bipolar motor/A4988 selection is superseded and should not be sent as the current hardware plan.
+
+**ESP32-S3 is a secondary platform option** if the team already knows ESP-IDF or later needs wireless. Check the exact module's exposed pins and flash/PSRAM, USB, boot and debug reservations; chip-wide GPIO numbers do not equal usable board pins [4]. Its wireless features are currently unnecessary. ESP32-C3 has too few pins for this conservative direct-wiring budget without redesign or expansion [5]. nRF52 and STM32WB/WBA remain relevant if BLE becomes a requirement, but currently add no essential function. Nordic's internal NFC peripheral is a **tag**, not a reader: external reader hardware is still required [6].
+
+## Current components and interfaces
+
+| Element | Quantity | Interface / supply | Current status |
+|---|---:|---|---|
+| TS-24BYJ48A-25 geared stepper | 3 | 5 V, four phases, five wires; four low-side controls per motor | Supplied motor drawing is the design basis; physical sample checks pending |
+| External motor driver | 3 stages | 3.3 V input logic, 5 V winding supply; inductive recirculation | ULN2003LV is a candidate [7], not a bipolar STEP/DIR driver; final voltage drop and thermal checks pending |
+| Digital home sensor | 3 | GPIO input, 3.3 V-compatible output/pull-up | Hall switch plus magnet OR optical interrupter; exact part not selected |
+| NFC reader and antenna | 3 channels | Shared SPI, proposed 1 MHz; separate CS and IRQ; conservative reset/enable reserve | ST25R3916B is an existing research candidate; final IC/module and small-tag antenna geometry undecided |
+| Passive writable NFC tag | 3 | 13.56 MHz contactless; no wired MCU pins | Small tag in printed latched holder; target usable memory at least 504 B for up to 400 B metadata |
+| USB host link | 1 | USB 2.0 full-speed device, proposed CDC transport | Commands, slot IDs, acknowledgments, observed status and heartbeat; proposed frames at most 512 B |
+| Type-C current detection | 1 | Proposed I2C + interrupt; 3.3 V interface | TUSB320-class external controller candidate [8]; final circuit not frozen |
+| Protected high-load control | 1 logical group | Global enable output + combined fault input | Hardware protection must work without firmware; per-slot controls would add pins |
+| Live-display validity LED | 1 | GPIO output | Distinguishes live indication from an unpowered/stale retained flip page |
+
+Power architecture stays as proposed: a single USB-C data/power connection to a qualified computer port or powered data hub advertising 5 V / 3 A; custom protected 5 V distribution and 3.3 V regulation. A connector alone does not guarantee 3 A. The 10 W total and 1 W MCU/USB/logic-conversion allocation are design budgets, not measured maxima. Prototype-board USB powering is not proof of final system power compliance.
+
+## Conservative signal-pin budget
+
+| Function | Pins |
+|---|---:|
+| Three motors, four phase outputs each | 12 |
+| Three home sensor inputs | 3 |
+| Shared SPI SCK/MOSI/MISO | 3 |
+| Three NFC chip selects | 3 |
+| Three NFC IRQ inputs | 3 |
+| Three NFC reset/enable reserves | 3 |
+| CC-controller I2C plus interrupt | 3 |
+| Global load enable and combined fault | 2 |
+| Display-valid LED | 1 |
+| **Application subtotal** | **33** |
+| USB D+ / D− | 2 |
+| SWDIO / SWCLK | 2 |
+| **Baseline signal reservations** | **37** |
+| Optional UART TX/RX | 2 |
+| Optional supply/current ADC measurements | 2 |
+| Optional card-present switches | 3 |
+| Spare GPIO | 4 |
+| **Expanded planning total** | **48** |
+
+Counts include pins configured as peripheral functions, not 37 ordinary GPIO outputs. Supply, ground, NRST and oscillator pins are additional. This is a conservative design allocation, not the minimum possible circuit: the selected NFC reader may not need separate reset pins. A selected power controller may use a different status interface. Card insertion/removal initially relies on NFC polling; independent presence switches are optional. ADC monitoring requires appropriate dividers/sensing circuitry, never direct 5 V input. Check package alternate functions and board header access in CubeMX before approving a footprint. Keep SWD available and account for board LEDs, ST-LINK UART, boot and clock connections. Do not assume all optional functions fit simultaneously.
+
+## Motor and sensor requirements
+
+- Three independent timer-scheduled phase state machines, with simultaneous operation supported. A single hardware timebase can service all three; three dedicated timers are not inherently required.
+- Initial loaded test point: 100 pulses/s per motor, using the motor drawing's 1–2 phase sequence and at most two energized phases. Validate the interpretation of pulses versus output angle on the sample.
+- **Dedicated PWM channels required: 0. Quadrature encoder inputs required: 0. Mandatory ADC channels: 0.** Current regulation/PWM or encoders would be a later design change.
+- Datasheet basis: 5 V, 120 Ω ±10% at 25 °C, reduction 1:25; stated output increment 5.625°/25. The proposal's provisional worst-case transition target is 15 s. Mechanical indexing and any transmission ratio must be validated; changing the drive ratio requires recomputing that timing.
+- At nominal 5 V, assuming resistance is common-to-phase, current is 41.7 mA per energized phase; six phases across three motors give approximately 1.25 W winding power. This excludes other electronics and is not a guaranteed whole-system maximum.
+- One home input per rotor establishes a reference; step counting estimates subsequent position. It is not an encoder and cannot prove every leaf released or detect every mid-travel jam. Use bounded motion timeouts; determine whether additional feedback is needed during mechanical testing.
+- Validate home repeatability, flap release, top-stop forces, rotor holding, minimum winding voltage after driver drop, and three-motor operation during NFC transactions. Do not infer a usable loaded speed from a maximum no-load pulse rate.
+
+## Development-board acceptance before MCU commitment
+
+1. Create the exact package pin map with USB, SWD, SPI, I2C, control lines and optional reserves. Resolve alternate-function and board-header conflicts.
+2. Build the selected NFC example, note Flash/RAM consumption, and read/write/read-back one actual small tag through its printed holder. Verify library support and porting effort on the chosen MCU.
+3. Drive one selected motor through the external driver and home sensor. Measure reliable loaded steps, winding voltage and temperature; reproduce the intended flap mechanism.
+4. Exercise three reader channels and three motors with USB traffic. Enable only one RF field at a time and test adjacent-card misreads; SPI chip-select isolation alone does not isolate RF fields.
+5. Demonstrate the target MCU's native USB device connection. An ST-LINK virtual COM port is a UART bridge, not proof of the target MCU USB peripheral; inspect the exact Nucleo board revision's user-USB routing and use a suitable breakout if needed.
+6. Test power qualification, reset/USB disconnect, timeouts and stale-display indication. High loads must remain disabled with an unqualified source. Confirm final firmware memory headroom before custom-PCB layout.
+
+## Questions for TA
+
+- Is NUCLEO-G431RB a suitable first evaluation board for this interface budget and wired architecture?
+- If we retain ST25R3916B, would you favor the G431 port or starting with the documented L476RG reader example?
+- Is a digital home reference plus timed step sequencing adequate for this prototype, or would you recommend additional motion feedback?
+
+## Sources
+
+Checked 18 September 2026; manufacturer capabilities do not establish successful project integration.
+
+1. [ST STM32G431RB and datasheet](https://www.st.com/en/microcontrollers-microprocessors/stm32g431rb.html).
+2. [ST NUCLEO-G431RB](https://www.st.com/en/evaluation-tools/nucleo-g431rb.html). Check exact board manual/revision rather than generic Nucleo family features.
+3. [ST STSW-ST25R-LIB reader-library examples](https://www.st.com/en/embedded-software/stsw-st25r-lib.html).
+4. [Espressif ESP32-S3 hardware-design checklist](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html).
+5. [Espressif ESP32-C3 datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.html).
+6. [Nordic NFC overview](https://nrfconnectdocs.nordicsemi.com/ncs/latest/nrf/protocols/nfc/index.html) and [external-reader sample](https://nrfconnectdocs.nordicsemi.com/ncs/latest/nrf/samples/nfc/tag_reader/README.html).
+7. [TI ULN2003LV](https://www.ti.com/product/ULN2003LV).
+8. [TI TUSB320](https://www.ti.com/product/TUSB320).
+9. Team-supplied motor drawing: `../../components/290-028-1_ts-24byj48a-25-pxw.pdf`.
