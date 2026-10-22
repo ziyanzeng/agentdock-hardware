@@ -1,0 +1,198 @@
+[
+  {
+    "ref": "J13",
+    "value": "FH12-30S-0.5SH(55)",
+    "mpn": "FH12-30S-0.5SH(55)",
+    "footprint": "Connector_FFC-FPC:Hirose_FH12-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal",
+    "dnp": false,
+    "nets": {
+      "1": "GND",
+      "2": "ADC_AUDIO",
+      "3": "GND",
+      "4": "I2S_DATA",
+      "5": "GND",
+      "6": "I2S_BCLK",
+      "7": "GND",
+      "8": "I2S_WS",
+      "9": "GND",
+      "10": "I2C3_SCL",
+      "11": "I2C3_SDA",
+      "12": "GND",
+      "13": "IO_INT_N",
+      "14": "PRESENT_N",
+      "15": "NRST",
+      "16": "GND",
+      "17": "HALL1_RAW",
+      "18": "HALL2_RAW",
+      "19": "HALL3_RAW",
+      "20": "GND",
+      "21": "VOICE_EN",
+      "22": "REC_LED",
+      "23": "GND",
+      "24": "SPARE_PC13",
+      "25": "GND",
+      "26": "3V3_LOGIC",
+      "27": "3V3_LOGIC",
+      "28": "GND",
+      "29": "5V_PROTECTED",
+      "30": "5V_PROTECTED"
+    },
+    "uuid": "665759ce-42b7-5b56-8582-4e0e77e2c897"
+  },
+  {
+    "ref": "R49",
+    "value": "33 1%",
+    "mpn": "RC0805FR-0733RL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "I2S_WS_MCU",
+      "2": "I2S_WS"
+    },
+    "uuid": "5ec37c33-8406-5054-80ca-83b4c491c316"
+  },
+  {
+    "ref": "R50",
+    "value": "33 1%",
+    "mpn": "RC0805FR-0733RL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "I2S_BCLK_MCU",
+      "2": "I2S_BCLK"
+    },
+    "uuid": "f18b97de-74f2-5a95-acc3-0bb3e73cdd02"
+  },
+  {
+    "ref": "R51",
+    "value": "1k 1%",
+    "mpn": "RC0805FR-071KL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_AUDIO",
+      "2": "ADC_AUDIO_MCU"
+    },
+    "uuid": "5a7f7acf-ea35-5a7a-99db-e80455592499"
+  },
+  {
+    "ref": "R52",
+    "value": "10k 1%",
+    "mpn": "RC0805FR-0710KL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "3V3_LOGIC",
+      "2": "IO_INT_N"
+    },
+    "uuid": "2113ccc8-c728-574e-a6bd-a0aa9b78654d"
+  },
+  {
+    "ref": "R53",
+    "value": "10k 1%",
+    "mpn": "RC0805FR-0710KL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "3V3_LOGIC",
+      "2": "PRESENT_N"
+    },
+    "uuid": "48d4c34e-2394-5a7c-abcf-e7fefb6f1ff5"
+  },
+  {
+    "ref": "R54",
+    "value": "100k 1%",
+    "mpn": "RC0805FR-07100KL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "VOICE_EN",
+      "2": "GND"
+    },
+    "uuid": "9365bb50-61c1-5767-b3fc-2d25e110f6d5"
+  },
+  {
+    "ref": "R55",
+    "value": "100k 1%",
+    "mpn": "RC0805FR-07100KL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "REC_LED",
+      "2": "GND"
+    },
+    "uuid": "63c7a9bd-a052-5f7a-b783-76491f9e3ef8"
+  },
+  {
+    "ref": "R56",
+    "value": "4.7k 1%",
+    "mpn": "RC0805FR-074K7L",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "3V3_LOGIC",
+      "2": "I2C3_SCL"
+    },
+    "uuid": "ca1eae4f-5411-555e-891d-486868af8d91"
+  },
+  {
+    "ref": "R57",
+    "value": "4.7k 1%",
+    "mpn": "RC0805FR-074K7L",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "3V3_LOGIC",
+      "2": "I2C3_SDA"
+    },
+    "uuid": "abdddf1d-85b2-54a4-99b3-4936b34f464f"
+  },
+  {
+    "ref": "C40",
+    "value": "1nF 50V C0G 5%",
+    "mpn": "C0805C102J5GACTU",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "ADC_AUDIO_MCU",
+      "2": "GND"
+    },
+    "uuid": "ddef5d00-a75c-5a29-a665-4765e776c44e"
+  },
+  {
+    "ref": "R58",
+    "value": "100k 1%",
+    "mpn": "RC0805FR-07100KL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "HALL1_RESERVED",
+      "2": "GND"
+    },
+    "uuid": "d9f30800-8536-59b2-8444-a4d9db35ccfb"
+  },
+  {
+    "ref": "R59",
+    "value": "100k 1%",
+    "mpn": "RC0805FR-07100KL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "HALL2_RESERVED",
+      "2": "GND"
+    },
+    "uuid": "65edaf51-6a35-5a4b-883d-be2dd5cea07a"
+  },
+  {
+    "ref": "R60",
+    "value": "100k 1%",
+    "mpn": "RC0805FR-07100KL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "HALL3_RESERVED",
+      "2": "GND"
+    },
+    "uuid": "65d3577a-ce4d-597f-879e-ad5c0fc53acb"
+  }
+]
