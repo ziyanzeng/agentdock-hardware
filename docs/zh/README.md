@@ -28,7 +28,7 @@ AgentDock 将实体 NFC 槽位与软件项目状态、三组机械显示关联�
 | 审阅紧凑分组 | [易读原理图](../../pcb/agentslot_g431_readability_improvement.kicad_sch)、[PDF](../../releases/v0.1.0/mainboard-readable.pdf) |
 | 审阅布局布线 | [正面铜层／丝印](../../releases/v0.1.0/pcb-front.svg)、[USB 修正记录](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md) |
 | 固件和线束 | [当前接口约定](interfaces.md)、[NFC 复位决定](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md) |
-| 准备元件 | [v0.1.0 主板装配表](../../bom/assembly-v0.1.0.zh-CN.md)、[采购说明](bom.md)、[元件资料](component-index.md) |
+| 准备元件 | [单套 DigiKey 下单清单](../../bom/DIGIKEY_ORDER.zh-CN.md)、[当前 BOM / 学校核领](bom.md)、[v0.1.0 装配快照](../../bom/assembly-v0.1.0.zh-CN.md)、[元件资料](component-index.md) |
 | 远端 Hall | [探头工程](../../pcb/hall_probe.kicad_pro)、[紧凑探头 PDF](../../proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf) |
 | 团队任务 | [协作指南](CONTRIBUTING.md)、[Issues](https://github.com/ziyanzeng/agentdock-hardware/issues)、[milestones](https://github.com/ziyanzeng/agentdock-hardware/milestones) |
 
