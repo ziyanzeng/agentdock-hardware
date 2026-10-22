@@ -1,0 +1,109 @@
+[
+  {
+    "project": "mainboard",
+    "type": "track_not_centered_on_via",
+    "item_uuids": [
+      "6e3a3bd1-2daf-4136-a4e9-6ebf66b41793",
+      "c40ba23f-6f2f-4156-a7f4-735272696c73"
+    ],
+    "description": "Track endpoint not centered on via",
+    "reason": "Intentional same-net overlapping join. Centring this endpoint infringes an adjacent net; the retained geometry has native clearance and connectivity checks passing. The warning remains visible; it is not an exclusion.",
+    "items": [
+      {
+        "description": "Track [/5V_PROTECTED] on Power_Signals, length 2.4042 mm",
+        "pos": {
+          "x": 88.569499,
+          "y": 139.933199
+        },
+        "uuid": "c40ba23f-6f2f-4156-a7f4-735272696c73"
+      },
+      {
+        "description": "Via [/5V_PROTECTED] on F.Cu - B.Cu",
+        "pos": {
+          "x": 86.75,
+          "y": 141.85
+        },
+        "uuid": "6e3a3bd1-2daf-4136-a4e9-6ebf66b41793"
+      }
+    ],
+    "pcb_sha256": "509750f48231c8f79d99e347ee132395eb5f43426232b5ea2b3afa1b8ea8d7a6"
+  },
+  {
+    "project": "mainboard",
+    "type": "track_not_centered_on_via",
+    "item_uuids": [
+      "611e6c41-e77f-4c8b-8cb9-a710d9c8af35",
+      "71076f39-ac04-4123-9daa-9d50c0e38c2f"
+    ],
+    "description": "Track endpoint not centered on via",
+    "reason": "Intentional same-net overlapping join. Centring this endpoint infringes an adjacent net; the retained geometry has native clearance and connectivity checks passing. The warning remains visible; it is not an exclusion.",
+    "items": [
+      {
+        "description": "Track [/I2C3_SDA] on F.Cu, length 1.3000 mm",
+        "pos": {
+          "x": 74.325,
+          "y": 78.25
+        },
+        "uuid": "611e6c41-e77f-4c8b-8cb9-a710d9c8af35"
+      },
+      {
+        "description": "Via [/I2C3_SDA] on F.Cu - B.Cu",
+        "pos": {
+          "x": 75.625,
+          "y": 78.35
+        },
+        "uuid": "71076f39-ac04-4123-9daa-9d50c0e38c2f"
+      }
+    ],
+    "pcb_sha256": "509750f48231c8f79d99e347ee132395eb5f43426232b5ea2b3afa1b8ea8d7a6"
+  },
+  {
+    "project": "mainboard",
+    "type": "footprint_type_mismatch",
+    "item_uuids": [
+      "15c7902c-3038-4fc2-a2d4-17ae86abdc9f"
+    ],
+    "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+    "reason": "U5 TPS259630DDAR is an SMD PowerPAD-8 eFuse. The inherited footprint embeds plated thermal vias in exposed pad 9 (GND), causing the optional type heuristic to expect through-hole. Retain SMD assembly classification. U6 LDL1117 is a separate SOT-223 with output tab on 3V3_LOGIC.",
+    "items": [
+      {
+        "description": "Footprint U5",
+        "pos": {
+          "x": 97.0,
+          "y": 65.0
+        },
+        "uuid": "15c7902c-3038-4fc2-a2d4-17ae86abdc9f"
+      }
+    ],
+    "pcb_sha256": "509750f48231c8f79d99e347ee132395eb5f43426232b5ea2b3afa1b8ea8d7a6"
+  },
+  {
+    "project": "voice-c",
+    "type": "track_not_centered_on_via",
+    "item_uuids": [
+      "72ac6e81-a68a-4974-b438-611a9490c6f2",
+      "92c7b5db-0d4f-4e4a-a92d-ac143bd0d596"
+    ],
+    "description": "Track endpoint not centered on via",
+    "reason": "Intentional same-net overlapping join. Centring this endpoint infringes an adjacent net; the retained geometry has native clearance and connectivity checks passing. The warning remains visible; it is not an exclusion.",
+    "items": [
+      {
+        "description": "Track [/5V_PROTECTED] on Power_Signals, length 6.0000 mm",
+        "pos": {
+          "x": 86.907299,
+          "y": 135.707299
+        },
+        "uuid": "72ac6e81-a68a-4974-b438-611a9490c6f2"
+      },
+      {
+        "description": "Via [/5V_PROTECTED] on F.Cu - B.Cu",
+        "pos": {
+          "x": 86.75,
+          "y": 141.85
+        },
+        "uuid": "92c7b5db-0d4f-4e4a-a92d-ac143bd0d596"
+      }
+    ],
+    "pcb_sha256": "4460841ba7fabea15b2d80d21d2575e72375e8048d8665b5a015aeb0605abf5b"
+  }
+]

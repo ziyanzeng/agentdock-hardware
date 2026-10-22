@@ -1,4 +1,4 @@
-"""Routing for the 60 mm placement, preserving the GND plane.
+"""Routing for the 60 mm placement with explicitly enabled local MCU bridges.
 
 Short package escapes are explicit; wider trunks use user-selected widths.
 
