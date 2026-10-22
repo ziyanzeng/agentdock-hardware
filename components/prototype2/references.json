@@ -163,5 +163,154 @@
     "retrieved_utc": "2026-10-22T17:45:11.761816+00:00",
     "bytes": 284347,
     "sha256": "4f3fb714d6bd6dbe3fc8fd19f5d482f04905eebde68c1cc865f9da11584aded5"
+  },
+  {
+    "id": "P2DS15",
+    "mpn": "TL1105-lifecycle",
+    "publisher": "E-Switch",
+    "url": "https://www.e-switch.com/wp-content/uploads/2022/06/E-Switch_PCN_Listings.pdf",
+    "path": "components/prototype2/datasheets/E-Switch-PCN.pdf",
+    "retrieved_utc": "2026-10-22T18:34:37.701631+00:00",
+    "status": "downloaded",
+    "sha256": "61c38de2fbee0fb726dd35a0b5688def8dbeb499cf0a256187d879919ee9dd51",
+    "bytes": 566254
+  },
+  {
+    "id": "P2SW01",
+    "mpn": "STM32G4-RCC",
+    "publisher": "STMicroelectronics",
+    "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32g4xx-hal-driver/master/Src/stm32g4xx_hal_rcc_ex.c",
+    "path": "components/prototype2/reference-code/stm32g4xx_hal_rcc_ex.c",
+    "retrieved_utc": "2026-10-22T18:34:37.724419+00:00",
+    "status": "downloaded",
+    "sha256": "e82f43fd5c78801d126b86ea083853d6ea263935d77ae0b3da7d50fea4806ae4",
+    "bytes": 63965
+  },
+  {
+    "id": "P2SW02",
+    "mpn": "STM32G4-RCC-header",
+    "publisher": "STMicroelectronics",
+    "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32g4xx-hal-driver/master/Inc/stm32g4xx_hal_rcc_ex.h",
+    "path": "components/prototype2/reference-code/stm32g4xx_hal_rcc_ex.h",
+    "retrieved_utc": "2026-10-22T18:34:37.755534+00:00",
+    "status": "downloaded",
+    "sha256": "9056e7522c2600b29e985e7d6ef1814d5408fffb700803a11096bbba97ad3a5d",
+    "bytes": 75435
+  },
+  {
+    "id": "P2SW03",
+    "mpn": "STM32G4-I2S",
+    "publisher": "STMicroelectronics",
+    "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32g4xx-hal-driver/master/Src/stm32g4xx_hal_i2s.c",
+    "path": "components/prototype2/reference-code/stm32g4xx_hal_i2s.c",
+    "retrieved_utc": "2026-10-22T18:34:37.754108+00:00",
+    "status": "downloaded",
+    "sha256": "399803b4079d51898587011e23083f6d0649497d5769f8875fe259dd57f73953",
+    "bytes": 61542
+  },
+  {
+    "id": "P2SW04",
+    "mpn": "STM32G4-license",
+    "publisher": "STMicroelectronics",
+    "url": "https://raw.githubusercontent.com/STMicroelectronics/stm32g4xx-hal-driver/master/LICENSE.md",
+    "path": "components/prototype2/reference-code/LICENSE.md",
+    "retrieved_utc": "2026-10-22T18:34:37.714803+00:00",
+    "status": "downloaded",
+    "sha256": "1a0c3a2cf55d2d808048d452c6598d441f89890d62d0890147459ec6db61037a",
+    "bytes": 1484
+  },
+  {
+    "id": "P2DS16",
+    "mpn": "KEMET-X7R",
+    "publisher": "KEMET",
+    "url": "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD",
+    "path": "components/prototype2/datasheets/KEMET-X7R.pdf",
+    "retrieved_utc": "2026-10-22T19:01:34.531179+00:00",
+    "status": "downloaded",
+    "bytes": 3316643,
+    "sha256": "d8e6ca6631862e31a19b90b6cfe13f1b20153c2efd6c8e30f1a5d5ba147aa908"
+  },
+  {
+    "id": "P2DS17",
+    "mpn": "KEMET-C0G",
+    "publisher": "KEMET",
+    "url": "https://yageogroup.com/content/datasheet/asset/file/KEM_C1003_C0G_SMD",
+    "path": "components/prototype2/datasheets/KEMET-C0G.pdf",
+    "retrieved_utc": "2026-10-22T19:01:34.395929+00:00",
+    "status": "downloaded",
+    "bytes": 824883,
+    "sha256": "02d179914aeb9585eb2229ba8e18ef9d6b01c77c056de2af295d6950a2a5cc0d"
+  },
+  {
+    "id": "P2DS18",
+    "mpn": "YAGEO-RC",
+    "publisher": "YAGEO",
+    "url": "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L",
+    "path": "components/prototype2/datasheets/YAGEO-RC.pdf",
+    "retrieved_utc": "2026-10-22T19:01:34.387332+00:00",
+    "status": "downloaded",
+    "bytes": 542969,
+    "sha256": "7b6f0ae72708ca4b38126f84b5407a3e970a94cb60bc1a0afdaeb25a23d839bb"
+  },
+  {
+    "id": "P2DS19",
+    "mpn": "61300211121",
+    "publisher": "Wurth Elektronik",
+    "url": "https://www.we-online.com/components/products/datasheet/61300211121.pdf",
+    "path": "components/prototype2/datasheets/61300211121.pdf",
+    "retrieved_utc": "2026-10-22T19:01:34.142487+00:00",
+    "status": "download_failed",
+    "error": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0   436    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (22) The requested URL returned error: 403\n"
+  },
+  {
+    "id": "P2DS20",
+    "mpn": "61300311121",
+    "publisher": "Wurth Elektronik",
+    "url": "https://www.we-online.com/components/products/datasheet/61300311121.pdf",
+    "path": "components/prototype2/datasheets/61300311121.pdf",
+    "retrieved_utc": "2026-10-22T19:01:34.137791+00:00",
+    "status": "download_failed",
+    "error": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0   436    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (22) The requested URL returned error: 403\n"
+  },
+  {
+    "id": "P2DS21",
+    "mpn": "E-Switch-caps",
+    "publisher": "E-Switch",
+    "url": "https://configured-product-images.s3.amazonaws.com/Datasheets/CAPS.pdf",
+    "path": "components/prototype2/datasheets/E-Switch-caps.pdf",
+    "retrieved_utc": "2026-10-22T19:01:34.395717+00:00",
+    "status": "downloaded",
+    "bytes": 201173,
+    "sha256": "212d2f799378c8a9a47fcc7b333623fdd717277b812d32636d02ab2a42d45c39"
+  },
+  {
+    "id": "P2DS22",
+    "mpn": "Hirose-FH12",
+    "publisher": "Hirose",
+    "url": "https://www.hirose.com/en/product/series/FH12/documents?path=%2Fapi%2Fv1%2Fseries%2FFH12%2Fdocuments%2Fproduct_series_catalog%2Fcontent%3Flang%3DEN",
+    "path": "components/prototype2/datasheets/Hirose-FH12.pdf",
+    "retrieved_utc": "2026-10-22T19:01:34.693881+00:00",
+    "status": "download_failed",
+    "error": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0    21    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (56) The requested URL returned error: 403\n"
+  },
+  {
+    "id": "P2DS23",
+    "mpn": "0150200095",
+    "publisher": "Molex via RS",
+    "url": "https://docs.rs-online.com/9bb3/A700000007363128.pdf",
+    "path": "components/prototype2/datasheets/0150200095.pdf",
+    "retrieved_utc": "2026-10-22T19:01:34.240655+00:00",
+    "status": "download_failed",
+    "error": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0   407    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (56) The requested URL returned error: 403\n"
+  },
+  {
+    "id": "P2DS24",
+    "mpn": "Murata-GRM",
+    "publisher": "Murata via Mouser",
+    "url": "https://www.mouser.com/datasheet/2/281/murata_mured00583-1-1740351.pdf",
+    "path": "components/prototype2/datasheets/Murata-GRM.pdf",
+    "retrieved_utc": "2026-10-22T19:01:34.326090+00:00",
+    "status": "download_failed",
+    "error": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)\n"
   }
 ]

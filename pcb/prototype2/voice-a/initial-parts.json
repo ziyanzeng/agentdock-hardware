@@ -75,8 +75,8 @@
   },
   {
     "ref": "U2",
-    "value": "SN74LVC14ADR",
-    "mpn": "SN74LVC14ADR",
+    "value": "SN74LVC14ADT",
+    "mpn": "SN74LVC14ADT",
     "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
     "dnp": false,
     "nets": {
@@ -134,7 +134,7 @@
   {
     "ref": "C1",
     "value": "1uF X7R",
-    "mpn": "GRM21BR71E105KA99L",
+    "mpn": "GRM219R71E105KA88D",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
@@ -147,7 +147,7 @@
     "ref": "J5",
     "value": "REMOTE_2P",
     "mpn": "61300211121",
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "footprint": "Prototype2:WR_PHD_61300211121",
     "dnp": true,
     "nets": {
       "1": "KEY1_CONTACT",
@@ -194,7 +194,7 @@
   {
     "ref": "C2",
     "value": "1uF X7R",
-    "mpn": "GRM21BR71E105KA99L",
+    "mpn": "GRM219R71E105KA88D",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
@@ -207,7 +207,7 @@
     "ref": "J6",
     "value": "REMOTE_2P",
     "mpn": "61300211121",
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "footprint": "Prototype2:WR_PHD_61300211121",
     "dnp": true,
     "nets": {
       "1": "KEY2_CONTACT",
@@ -254,7 +254,7 @@
   {
     "ref": "C3",
     "value": "1uF X7R",
-    "mpn": "GRM21BR71E105KA99L",
+    "mpn": "GRM219R71E105KA88D",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
@@ -267,7 +267,7 @@
     "ref": "J7",
     "value": "REMOTE_2P",
     "mpn": "61300211121",
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "footprint": "Prototype2:WR_PHD_61300211121",
     "dnp": true,
     "nets": {
       "1": "KEY3_CONTACT",
@@ -314,7 +314,7 @@
   {
     "ref": "C4",
     "value": "1uF X7R",
-    "mpn": "GRM21BR71E105KA99L",
+    "mpn": "GRM219R71E105KA88D",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
@@ -327,7 +327,7 @@
     "ref": "J8",
     "value": "REMOTE_2P",
     "mpn": "61300211121",
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "footprint": "Prototype2:WR_PHD_61300211121",
     "dnp": true,
     "nets": {
       "1": "KEY4_CONTACT",
@@ -675,7 +675,7 @@
     "ref": "J2",
     "value": "REMOTE_3P",
     "mpn": "61300311121",
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "footprint": "Prototype2:WR_PHD_61300311121",
     "dnp": false,
     "nets": {
       "1": "3V3_LOGIC",
@@ -700,7 +700,7 @@
     "ref": "J3",
     "value": "REMOTE_3P",
     "mpn": "61300311121",
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "footprint": "Prototype2:WR_PHD_61300311121",
     "dnp": false,
     "nets": {
       "1": "3V3_LOGIC",
@@ -725,7 +725,7 @@
     "ref": "J4",
     "value": "REMOTE_3P",
     "mpn": "61300311121",
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "footprint": "Prototype2:WR_PHD_61300311121",
     "dnp": false,
     "nets": {
       "1": "3V3_LOGIC",
@@ -790,7 +790,7 @@
   {
     "ref": "C5",
     "value": "100nF X7R",
-    "mpn": "GRM21BR71H104KA01L",
+    "mpn": "C0805C104K5RAC7210",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
@@ -802,7 +802,7 @@
   {
     "ref": "C6",
     "value": "100nF X7R",
-    "mpn": "GRM21BR71H104KA01L",
+    "mpn": "C0805C104K5RAC7210",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
@@ -814,7 +814,7 @@
   {
     "ref": "C7",
     "value": "1uF X7R",
-    "mpn": "GRM21BR71E105KA99L",
+    "mpn": "GRM219R71E105KA88D",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
@@ -826,7 +826,7 @@
   {
     "ref": "C8",
     "value": "1uF X7R",
-    "mpn": "GRM21BR71E105KA99L",
+    "mpn": "GRM219R71E105KA88D",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
@@ -837,8 +837,8 @@
   },
   {
     "ref": "C9",
-    "value": "1uF X7R",
-    "mpn": "GRM21BR71E105KA99L",
+    "value": "2.2uF X7R",
+    "mpn": "GRM21BR71C225KA12L",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {
@@ -850,7 +850,7 @@
   {
     "ref": "C10",
     "value": "100nF X7R",
-    "mpn": "GRM21BR71H104KA01L",
+    "mpn": "C0805C104K5RAC7210",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "dnp": false,
     "nets": {

@@ -432,8 +432,8 @@
     "model_review": "pending"
   },
   {
-    "mpn": "SN74LVC14ADR",
-    "value": "SN74LVC14ADR",
+    "mpn": "SN74LVC14ADT",
+    "value": "SN74LVC14ADT",
     "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
     "positions": [
       {
@@ -486,7 +486,7 @@
     "model_review": "pending"
   },
   {
-    "mpn": "GRM21BR71E105KA99L",
+    "mpn": "GRM219R71E105KA88D",
     "value": "1uF X7R",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "positions": [
@@ -515,10 +515,6 @@
         "assembly": "fitted"
       },
       {
-        "component_id": "p2:voice-a:C9",
-        "assembly": "fitted"
-      },
-      {
         "component_id": "p2:voice-c:C1",
         "assembly": "fitted"
       },
@@ -543,10 +539,6 @@
         "assembly": "fitted"
       },
       {
-        "component_id": "p2:voice-c:C9",
-        "assembly": "fitted"
-      },
-      {
         "component_id": "p2:voice-c:C16",
         "assembly": "fitted"
       },
@@ -563,7 +555,7 @@
   {
     "mpn": "61300211121",
     "value": "REMOTE_2P",
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "footprint": "Prototype2:WR_PHD_61300211121",
     "positions": [
       {
         "component_id": "p2:voice-a:J5",
@@ -704,7 +696,7 @@
   {
     "mpn": "61300311121",
     "value": "REMOTE_3P",
-    "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "footprint": "Prototype2:WR_PHD_61300311121",
     "positions": [
       {
         "component_id": "p2:voice-a:J2",
@@ -783,7 +775,7 @@
     "model_review": "pending"
   },
   {
-    "mpn": "GRM21BR71H104KA01L",
+    "mpn": "C0805C104K5RAC7210",
     "value": "100nF X7R",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "positions": [
@@ -908,6 +900,14 @@
     "positions": [
       {
         "component_id": "p2:voice-c:C13",
+        "assembly": "fitted"
+      },
+      {
+        "component_id": "p2:voice-a:C9",
+        "assembly": "fitted"
+      },
+      {
+        "component_id": "p2:voice-c:C9",
         "assembly": "fitted"
       }
     ],

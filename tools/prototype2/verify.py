@@ -6,8 +6,8 @@ CLI='/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
 PROJECTS=['mainboard','voice-a','voice-c','mic-a']
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def inputs(name):
- paths=list((P2/name).rglob('*'))+list((P2/'libraries').rglob('*'))+[P2/'interface.json']
- return {str(p.relative_to(ROOT)):sha(p) for p in sorted(paths) if p.is_file() and (p.suffix in ['.kicad_sch','.kicad_pcb','.kicad_pro','.kicad_sym','.kicad_mod','.json'] or p.name in ['fp-lib-table','sym-lib-table']) and not p.name.endswith('prl')}
+ paths=list((P2/name).rglob('*'))+list((P2/'libraries').rglob('*'))+list((ROOT/'components/prototype2/models').rglob('*'))+[P2/'interface.json',Path(__file__)]
+ return {str(p.relative_to(ROOT)):sha(p) for p in sorted(paths) if p.is_file() and (p.suffix in ['.kicad_sch','.kicad_pcb','.kicad_pro','.kicad_sym','.kicad_mod','.json','.step','.stp','.py'] or p.name in ['fp-lib-table','sym-lib-table']) and not p.name.endswith('prl')}
 def verify(name,mode,record=False):
  out=ROOT/('validation/prototype2' if record else '.local/prototype2/checks')/name;out.mkdir(parents=True,exist_ok=True)
  before=inputs(name);logs=[];results={};version=subprocess.check_output([CLI,'version'],text=True).strip();assert version=='10.0.6',version

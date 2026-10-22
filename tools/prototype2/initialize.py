@@ -15,7 +15,7 @@ def rp(s,ref,value,a,b,x,y,dnp=False):
     mp={'33':'RC0805FR-0733RL','100':'RC0805FR-07100RL','1k':'RC0805FR-071KL','4.7k':'RC0805FR-074K7L','10k':'RC0805FR-0710KL','100k':'RC0805FR-07100KL','150k':'RC0805FR-07150KL','6.49k':'RC0805FR-076K49L','9.09k':'RC0805FR-079K09L','2.2k':'RC0805FR-072K2L','0':'RC0805JR-070RL'}
     return s.passive(ref,value+' 1%' if value!='0' else '0R',a,b,x,y,mpn=mp[value],dnp=dnp)
 def cp(s,ref,value,a,b,x,y,dnp=False):
-    mp={'100nF':'GRM21BR71H104KA01L','1uF':'GRM21BR71E105KA99L','2.2uF':'GRM21BR71C225KA12L','470nF':'GRM21BR71H474KA88L','1nF':'C0805C102J5GACTU','3.3nF':'C0805C332J5GACTU','3.9nF':'C0805C392J5GACTU','6.8nF':'C0805C682J5GACTU'}
+    mp={'100nF':'C0805C104K5RAC7210','1uF':'GRM219R71E105KA88D','2.2uF':'GRM21BR71C225KA12L','470nF':'GRM21BR71H474KA88L','1nF':'C0805C102J5GACTU','3.3nF':'C0805C332J5GACTU','3.9nF':'C0805C392J5GACTU','6.8nF':'C0805C682J5GACTU'}
     return s.passive(ref,value+(' 50V C0G 5%' if value.endswith('nF') and value not in ['100nF','470nF'] else ' X7R'),a,b,x,y,kind='C',mpn=mp[value],dnp=dnp)
 def header(s,ref,n,nets,x,y,dnp=False):
     s.add(ref,library_symbol('Connector_Generic',f'Conn_01x{n:02}'),f'REMOTE_{n}P',f'Connector_PinHeader_2.54mm:PinHeader_1x{n:02}_P2.54mm_Vertical',nets,x,y,mpn=f'61300{n}11121',dnp=dnp)
@@ -60,8 +60,8 @@ def common(name):
     tn={'24':'3V3_LOGIC','12':'GND','22':'I2C3_SCL','23':'I2C3_SDA','1':'IO_INT_N','3':'NRST','21':'GND','2':'GND','4':'SEL1','5':'SEL2','6':'SEL3','7':'REC_KEY','8':'QUAL','9':'HEARTBEAT','10':'VALID','11':'SLOT1_LED','13':'SLOT2_LED','14':'SLOT3_LED','15':'BOARD_ID0','16':'BOARD_ID1'}
     for i in range(17,21):tn[str(i)]='IO_SPARE'+str(i-17)
     s.add('U1',tca,'TCA9539PWR','Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm',tn,170,68,mpn='TCA9539PWR')
-    sch=block('SN74LVC14ADR',[(1,'1A','input'),(3,'2A','input'),(5,'3A','input'),(9,'4A','input'),(11,'5A','input'),(13,'6A','input'),(14,'VCC','power_in'),(7,'GND','power_in')],[(2,'1Y','output'),(4,'2Y','output'),(6,'3Y','output'),(8,'4Y','output'),(10,'5Y','output'),(12,'6Y','output')])
-    s.add('U2',sch,'SN74LVC14ADR','Package_SO:SOIC-14_3.9x8.7mm_P1.27mm',{'1':'KEY1_RC','3':'KEY2_RC','5':'KEY3_RC','9':'KEY4_RC','11':'GND','13':'GND','14':'3V3_LOGIC','7':'GND','2':'SEL1','4':'SEL2','6':'SEL3','8':'REC_KEY'},320,65,mpn='SN74LVC14ADR')
+    sch=block('SN74LVC14ADT',[(1,'1A','input'),(3,'2A','input'),(5,'3A','input'),(9,'4A','input'),(11,'5A','input'),(13,'6A','input'),(14,'VCC','power_in'),(7,'GND','power_in')],[(2,'1Y','output'),(4,'2Y','output'),(6,'3Y','output'),(8,'4Y','output'),(10,'5Y','output'),(12,'6Y','output')])
+    s.add('U2',sch,'SN74LVC14ADT','Package_SO:SOIC-14_3.9x8.7mm_P1.27mm',{'1':'KEY1_RC','3':'KEY2_RC','5':'KEY3_RC','9':'KEY4_RC','11':'GND','13':'GND','14':'3V3_LOGIC','7':'GND','2':'SEL1','4':'SEL2','6':'SEL3','8':'REC_KEY'},320,65,mpn='SN74LVC14ADT')
     for i in range(1,5):
         x=40+(i-1)*125;y=150
         if i<4:
@@ -87,7 +87,7 @@ def common(name):
     for i in range(2):s.add('U'+str(4+i),esd,'TPD2E2U06DRLR','Package_TO_SOT_SMD:SOT-553',{'4':'GND','3':'HALL'+str(1+i*2)+'_RAW','5':('HALL2_RAW' if i==0 else None)},330+i*90,350,mpn='TPD2E2U06DRLR')
     ldo=block('TPS7A2433DBVR',[(1,'IN','power_in'),(3,'EN','input'),(2,'GND','power_in')],[(5,'OUT','power_out'),(4,'NC_GND_OK','passive')])
     s.add('U3',ldo,'TPS7A2433DBVR','Package_TO_SOT_SMD:SOT-23-5',{'1':'5V_PROTECTED','3':'VOICE_EN','2':'GND','4':'GND','5':'3V3_VOICE'},65,430,mpn='TPS7A2433DBVR')
-    for ref,val,net,x,y in [('C5','100nF','3V3_LOGIC',380,35),('C6','100nF','3V3_LOGIC',220,35),('C7','1uF','3V3_LOGIC',255,35),('C8','1uF','5V_PROTECTED',25,470),('C9','1uF','3V3_VOICE',85,470),('C10','100nF','3V3_VOICE',125,470)]:cp(s,ref,val,net,'GND',x,y)
+    for ref,val,net,x,y in [('C5','100nF','3V3_LOGIC',380,35),('C6','100nF','3V3_LOGIC',220,35),('C7','1uF','3V3_LOGIC',255,35),('C8','1uF','5V_PROTECTED',25,470),('C9','2.2uF','3V3_VOICE',85,470),('C10','100nF','3V3_VOICE',125,470)]:cp(s,ref,val,net,'GND',x,y)
     rp(s,'R32','100k','VOICE_EN','GND',175,430)
     powerflags(s,['GND','3V3_LOGIC','5V_PROTECTED'],220,430)
     s.note('0x74: A0=A1=GND. ID (ID1:ID0): A=01, C=10.\n4 x RC -> Schmitt; firmware requires 20 ms stable.\nBoard switches OR DNP remote connectors: fit one only.\nPRESENT_N is grounded at J1. Power off before swapping.\n3V3_VOICE is NOT connected to 3V3_LOGIC.',340,430)
