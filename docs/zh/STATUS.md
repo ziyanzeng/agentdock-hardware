@@ -24,7 +24,7 @@
 
 ## 当前阻塞项
 
-- [ ] **P0 — [确认完整料号与采购状态](https://github.com/ziyanzeng/agentdock-hardware/issues/1)**: 记录 USB 领取；核对电机排针额定值与模块库存、电源、Hall载板/磁铁、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。
+- [ ] **P0 — [确认完整料号与采购状态](https://github.com/ziyanzeng/agentdock-hardware/issues/1)**: 2026-10-21：订单348739已购13件待收；学校件全部未领，须先经TA表单。113件焊装元件中4件此前报收、13件已订、96件仍需获取，其中30件为未批准的表单替代候选。见bom/PROTOTYPE1_REMAINING.zh-CN.md。线束、裸板及机械件另核实。
 - [ ] **P0 — [验证已选 LDO 电源与保护电路](https://github.com/ziyanzeng/agentdock-hardware/issues/2)**: 电源电路已画。制板前测量 Mac/线缆供电许可、三电机负载、浪涌、压降和 LDO 温升；LDO 初始审阅限制为持续 0.2 A，不能沿用 Buck 热能力。
 - [ ] **P0 — [验证单电机、驱动与 Hall 回零](https://github.com/ziyanzeng/agentdock-hardware/issues/3)**: 验证外置电机模块及装在远端探头上的DRV5023AJELPGMQ1：3.3V控制、绕组电流/温升、南极间隙余量和有限回零。已接受启动回零后按步数定位，测试信号卡死/缺失及运动中断电。见docs/zh/remote-sensors.md。
 - [ ] **P0 — [验证 NFC 单通道与共享 MISO 隔离](https://github.com/ziyanzeng/agentdock-hardware/issues/4)**: 用三组外接线束验证已下单HiLetgo B07VLDSYRW：核对到货线序、3.3V负载、复位/IRQ、MISO隔离、射频间距和标签兼容；商品照片不能证明到货板行为。 保留100k复位偏置和主动推挽控制；PCB下单前用已购模组确认偏置、启动及掉电行为。

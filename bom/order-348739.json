@@ -1,0 +1,177 @@
+{
+  "observed_on": "2026-10-21",
+  "timezone": "America/Chicago",
+  "source_url": "https://my.ece.illinois.edu/purchasing/purchases/order.asp?id=348739",
+  "order_page_id": 348739,
+  "department_order_number": "264690",
+  "purchased_on": "2026-10-20",
+  "status": "Purchased completed; Received pending; pickup not recorded",
+  "item_subtotal_usd": 14.17,
+  "shipping_tax_total_confirmed": false,
+  "evidence": "Authenticated MyECE order detail read in browser. Quantities, SKUs and prices checked against displayed ten item rows. No order mutation.",
+  "lines": [
+    {
+      "mpn": "TPS259630DDAR",
+      "digikey_part_number": "296-TPS259630DDARCT-ND",
+      "quantity": 1,
+      "units": "each",
+      "unit_price_usd": 1.07,
+      "line_subtotal_usd": 1.07,
+      "description": "Texas Instruments TPS259630DDAR input electronic fuse, 8-pin SOIC PowerPAD; Cut Tape",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS259630DDAR/10445335",
+      "assembly_refs": [
+        "main:U5"
+      ],
+      "line_number": 1,
+      "received_quantity": 0,
+      "status": "purchased_receipt_pending"
+    },
+    {
+      "mpn": "LM74700QDBVTQ1",
+      "digikey_part_number": "296-53420-1-ND",
+      "quantity": 1,
+      "units": "each",
+      "unit_price_usd": 2.92,
+      "line_subtotal_usd": 2.92,
+      "description": "Texas Instruments LM74700QDBVTQ1 ideal-diode controller for reverse-current blocking, SOT-23-6; Cut Tape",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/LM74700QDBVTQ1/9953058",
+      "assembly_refs": [
+        "main:U14"
+      ],
+      "line_number": 2,
+      "received_quantity": 0,
+      "status": "purchased_receipt_pending"
+    },
+    {
+      "mpn": "AO3404A",
+      "digikey_part_number": "785-1004-1-ND",
+      "quantity": 1,
+      "units": "each",
+      "unit_price_usd": 0.5,
+      "line_subtotal_usd": 0.5,
+      "description": "Alpha & Omega AO3404A N-channel MOSFET, 30 V, SOT-23-3; Cut Tape",
+      "url": "https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3404A/1855776",
+      "assembly_refs": [
+        "main:Q1"
+      ],
+      "line_number": 3,
+      "received_quantity": 0,
+      "status": "purchased_receipt_pending"
+    },
+    {
+      "mpn": "LDL1117S33R",
+      "digikey_part_number": "497-17239-1-ND",
+      "quantity": 1,
+      "units": "each",
+      "unit_price_usd": 0.41,
+      "line_subtotal_usd": 0.41,
+      "description": "STMicroelectronics LDL1117S33R fixed 3.3 V LDO regulator, SOT-223; Cut Tape",
+      "url": "https://www.digikey.com/en/products/detail/stmicroelectronics/LDL1117S33R/7102071",
+      "assembly_refs": [
+        "main:U6"
+      ],
+      "line_number": 4,
+      "received_quantity": 0,
+      "status": "purchased_receipt_pending"
+    },
+    {
+      "mpn": "TPS2553DBVR-1",
+      "digikey_part_number": "296-39380-1-ND",
+      "quantity": 1,
+      "units": "each",
+      "unit_price_usd": 1.06,
+      "line_subtotal_usd": 1.06,
+      "description": "Texas Instruments TPS2553DBVR-1 adjustable current-limit power switch for motors, SOT-23-6; Cut Tape",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS2553DBVR-1/2047901",
+      "assembly_refs": [
+        "main:U7"
+      ],
+      "line_number": 5,
+      "received_quantity": 0,
+      "status": "purchased_receipt_pending"
+    },
+    {
+      "mpn": "TPS22918DBVT",
+      "digikey_part_number": "296-44073-1-ND",
+      "quantity": 1,
+      "units": "each",
+      "unit_price_usd": 1.26,
+      "line_subtotal_usd": 1.26,
+      "description": "Texas Instruments TPS22918DBVT load switch for NFC power, SOT-23-6; Cut Tape",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVT/5979972",
+      "assembly_refs": [
+        "main:U8"
+      ],
+      "line_number": 6,
+      "received_quantity": 0,
+      "status": "purchased_receipt_pending"
+    },
+    {
+      "mpn": "TPD2E2U06DRLR",
+      "digikey_part_number": "296-38361-1-ND",
+      "quantity": 4,
+      "units": "each",
+      "unit_price_usd": 1.1,
+      "line_subtotal_usd": 4.4,
+      "description": "Texas Instruments TPD2E2U06DRLR dual-channel ESD protection array, DRL SOT-553 package; Cut Tape",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710",
+      "assembly_refs": [
+        "main:U9",
+        "main:U10",
+        "main:U11",
+        "main:U12"
+      ],
+      "line_number": 7,
+      "received_quantity": 0,
+      "status": "purchased_receipt_pending"
+    },
+    {
+      "mpn": "SN74LVC125AD",
+      "digikey_part_number": "296-8453-5-ND",
+      "quantity": 1,
+      "units": "each",
+      "unit_price_usd": 1.12,
+      "line_subtotal_usd": 1.12,
+      "description": "Texas Instruments SN74LVC125AD quad three-state buffer for NFC MISO isolation, SOIC-14; Tube",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC125AD/377409",
+      "assembly_refs": [
+        "main:U4"
+      ],
+      "line_number": 8,
+      "received_quantity": 0,
+      "status": "purchased_receipt_pending"
+    },
+    {
+      "mpn": "SN74LVC1G17DBVT",
+      "digikey_part_number": "296-26599-1-ND",
+      "quantity": 1,
+      "units": "each",
+      "unit_price_usd": 0.9,
+      "line_subtotal_usd": 0.9,
+      "description": "Texas Instruments SN74LVC1G17DBVT single Schmitt-trigger buffer for VBUS detection, SOT-23-5; Cut Tape",
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G17DBVT/2255063",
+      "assembly_refs": [
+        "main:U13"
+      ],
+      "line_number": 9,
+      "received_quantity": 0,
+      "status": "purchased_receipt_pending"
+    },
+    {
+      "mpn": "SMF6.0A-T13",
+      "digikey_part_number": "18-SMF6.0A-T13CT-ND",
+      "quantity": 1,
+      "units": "each",
+      "unit_price_usd": 0.53,
+      "line_subtotal_usd": 0.53,
+      "description": "Littelfuse SMF6.0A-T13 unidirectional 6 V standoff TVS diode, SOD-123F; Cut Tape",
+      "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/SMF6-0A-T13/5235578",
+      "assembly_refs": [
+        "main:D5"
+      ],
+      "line_number": 10,
+      "received_quantity": 0,
+      "status": "purchased_receipt_pending"
+    }
+  ]
+}

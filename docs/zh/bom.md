@@ -1,13 +1,11 @@
-# BOM 物料清单
+# 物料清单
 
-[English](../../bom/README.md) · [当前 v0.1.0 装配清单](../../bom/assembly-v0.1.0.zh-CN.md) · [电源元件供应信息](../../proposals/power-options/option-b-ldo/BOM.zh-CN.md)
+[English](../../bom/README.md) · [中文](bom.md)
 
-**确认当前 LDO 板上有什么，请使用 v0.1.0 装配清单。** 它从提升后的原生文件列出全部 113 个原理图封装、DNP/板级特征、已有完整料号和未定项。电源增量表提供 39 个新增位号的选型及之前核对过的 DigiKey 链接。历史价格/库存记录不等于本次报价或已购买。
+**当前入口（2026-10-21）：[Prototype 1尚缺物料、TA表单及其他渠道](../../bom/PROTOTYPE1_REMAINING.zh-CN.md)。**
 
-现有[英文 XLSX](../../bom/BOM.xlsx)、[英文 CSV](../../bom/BOM.csv)、[中文 XLSX](../../bom/BOM.zh-CN.xlsx)、[中文 CSV](../../bom/BOM.zh-CN.csv)、[catalog.json](../../bom/catalog.json) 和 [zh-CN.json](../../bom/zh-CN.json) 为 **补画电源前的采购/资料快照**，ID 为 C01–C42，不是原理图位号。部分条目仍写电源待定、旧 50×100 mm 板。保留历史证据，下单前对照装配清单核对，不能单独当作当前完整订单。
+1块LDO主板＋3块Hall探头，共113件焊装元件。4件此前报收、13件订单待收、96件仍需获取。学校部分全部未领，先向TA提交表单；其中30件仍是替代候选。
 
-电机套装已花 $15 购买，照片至少证明一套到货，总库存仍需清点；需三套。用户确认已下单三组 HiLetgo 读卡模块及 DRV5023 Hall。USB4085-GF-A 有学校供应渠道，领取及数量另行确认。新增电源选型没有记录为已下单。
+[BOM.xlsx](../../bom/BOM.xlsx) · [BOM中文](../../bom/BOM.zh-CN.xlsx) · [CSV](../../bom/BOM.csv) · [CSV中文](../../bom/BOM.zh-CN.csv) · [Order](../../bom/DIGIKEY_ORDER.md) · [School form](../../bom/request-form/AgentDock-Eshop-Request-2026-10-07.xlsx)
 
-选型、采购、文件下载状态分别维护。未知价格为 null；单位价=整包价/包内数量，分摊成本=用量×单位价，不等于整包实际支付金额，已知小计不完整。资料清单保留来源、适用性和哈希；有文件不等于实物尺寸已核对。
-
-后续核对采购时按稳定 ID 同时修改两种语言目录，运行 `python3 tools/hw.py bom`；原生设计变更后更新位号装配表。见[上手说明](getting-started.md)，不得用设计假设覆盖历史采购事实。
+按稳定Cxx ID编辑catalog.json和zh-CN.json，然后运行`python3 tools/hw.py bom`。数量是装配用量；已购分摊价与历史供应商估价并存，空白价格为未知。采购、领料、候选评审与实测分开记录。原生CAD及发布快照不因采购更新而改变。

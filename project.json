@@ -125,8 +125,8 @@
       "area": "parts",
       "type": "decision",
       "priority": "P0",
-      "description": "Record USB pickup; confirm motor header rating and module inventory, regulator, switches, Hall carrier/magnets, buffer, protection, passives and connectors. Record actual school stock and deliveries separately from proposed selections.",
-      "description_zh": "记录 USB 领取；核对电机排针额定值与模块库存、电源、Hall载板/磁铁、缓冲器、保护、无源器件与连接器。将学校实物库存、到货与候选选型分开记录。",
+      "description": "2026-10-21: order 348739 purchased, 13 pieces awaiting receipt. All school parts still to obtain through a TA form. Of 113 fitted parts, 4 were previously reported received, 13 are ordered and 96 need sourcing, including 30 unapproved form substitutions. See bom/PROTOTYPE1_REMAINING.md. Harnesses, boards and mechanical hardware remain separate.",
+      "description_zh": "2026-10-21：订单348739已购13件待收；学校件全部未领，须先经TA表单。113件焊装元件中4件此前报收、13件已订、96件仍需获取，其中30件为未批准的表单替代候选。见bom/PROTOTYPE1_REMAINING.zh-CN.md。线束、裸板及机械件另核实。",
       "acceptance": [
         "Exact MPN, package, quantity and source recorded by BOM ID.",
         "Purchase, school pickup and delivery evidence recorded; unknown prices remain blank.",
