@@ -1,0 +1,53 @@
+{
+  "project": "voice-c",
+  "checked_at": "2026-10-22T19:32:03.447502+00:00",
+  "kicad_version": "10.0.6",
+  "input_sha256": {
+    "components/prototype2/models/DMM-4026-B-I2S-R-envelope.step": "50764603a3a313e5abceadadd1267135e98d0ec6a6b956311d3c87c9f1dd4847",
+    "components/prototype2/models/TL2201xxYA.stp": "4f3fb714d6bd6dbe3fc8fd19f5d482f04905eebde68c1cc865f9da11584aded5",
+    "pcb/prototype2/interface.json": "dc95048350a9067469324a6bab51a495afaf2be1eba29826a4bb1235cedaa985",
+    "pcb/prototype2/libraries/Prototype2.kicad_sym": "800490cc4eeb07304347205dc3541e9c95cf88c1dd7d04b38add15660c5e424b",
+    "pcb/prototype2/libraries/Prototype2.pretty/DMM-4026-B-I2S-R.kicad_mod": "a6954d5dcaaddf7a42df47964dbf44fc35ff14f7dabda3382ad2b9dd66794eb1",
+    "pcb/prototype2/libraries/Prototype2.pretty/TL2201EEYA.kicad_mod": "3eac44373348190305632f22829a8471a306d534f5eabec5f16715f2ca03e0bf",
+    "pcb/prototype2/libraries/Prototype2.pretty/WR_PHD_61300211121.kicad_mod": "d883161f7116d40844f3ad8a5d95f4989233c9baef80b562b263fa587cc40aef",
+    "pcb/prototype2/libraries/Prototype2.pretty/WR_PHD_61300311121.kicad_mod": "b9e066190fe7d954cff89ba6016050ea09db79c5d5e660029542599d8a8fbb2d",
+    "pcb/prototype2/voice-c/fp-lib-table": "c8f17c35b7cc6abb911b1ce9b2a4299b0a9e48d93e1d51d3e902eed72724cb19",
+    "pcb/prototype2/voice-c/initial-parts.json": "c8913d7e79a95330394c6d389bf16c7f869ca1d9f52ec7047b09b6800f7918d8",
+    "pcb/prototype2/voice-c/placement.json": "d76c80369fa74a4a11b8e15d8bee72d423b915551e9ca93e70df6ea1fb872213",
+    "pcb/prototype2/voice-c/sym-lib-table": "16379dc746ed73025bb8e8dc078bdce4a6f7271bcbce4e67fb1cece994e18413",
+    "pcb/prototype2/voice-c/voice-c.kicad_pcb": "a48cdd8a4d9595812ae56545f860ff95d7d78f37cd338af8293e1df7b825d87f",
+    "pcb/prototype2/voice-c/voice-c.kicad_pro": "9db69d2da8dc165e7b509087bcc879659c8b4a08238981685ae459960fd1d7ac",
+    "pcb/prototype2/voice-c/voice-c.kicad_sch": "991035b7eb1ee830e759715a0aa701da768adb5f7920022f93de76e281cfb175",
+    "tools/prototype2/verify.py": "a1ac178c9bd0c200fb16616f4d919c46ab3e1bca603e696ac3f32fa96282743e"
+  },
+  "checks": {
+    "erc": {
+      "errors": 0,
+      "warnings": 0,
+      "report_sha256": "8f97e5ee505d228e2b3c39e188b9d8464293d5f0a531213bc1b55c904b19ffbf"
+    },
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "report_sha256": "c10321731d8ec7888d56ce0c708b33c2857ab839e7b7321212fc429a419cb649",
+      "unconnected": 0,
+      "schematic_parity": 0
+    }
+  },
+  "commands": [
+    {
+      "check": "erc",
+      "exit_code": 0,
+      "output": "Found 0 violations\nSaved ERC Report to /Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice/validation/prototype2/voice-c/erc.json\n"
+    },
+    {
+      "check": "drc",
+      "exit_code": 0,
+      "output": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to /Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice/validation/prototype2/voice-c/drc.json\n"
+    }
+  ],
+  "checks_passed": true,
+  "cad_complete": false,
+  "physical_validation_performed": false,
+  "fabrication_ready": false
+}
