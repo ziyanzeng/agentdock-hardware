@@ -26,7 +26,7 @@
         "uuid": "6e3a3bd1-2daf-4136-a4e9-6ebf66b41793"
       }
     ],
-    "pcb_sha256": "509750f48231c8f79d99e347ee132395eb5f43426232b5ea2b3afa1b8ea8d7a6"
+    "pcb_sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
   },
   {
     "project": "mainboard",
@@ -55,7 +55,7 @@
         "uuid": "71076f39-ac04-4123-9daa-9d50c0e38c2f"
       }
     ],
-    "pcb_sha256": "509750f48231c8f79d99e347ee132395eb5f43426232b5ea2b3afa1b8ea8d7a6"
+    "pcb_sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
   },
   {
     "project": "mainboard",
@@ -64,7 +64,7 @@
       "15c7902c-3038-4fc2-a2d4-17ae86abdc9f"
     ],
     "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
-    "reason": "U5 TPS259630DDAR is an SMD PowerPAD-8 eFuse. The inherited footprint embeds plated thermal vias in exposed pad 9 (GND), causing the optional type heuristic to expect through-hole. Retain SMD assembly classification. U6 LDL1117 is a separate SOT-223 with output tab on 3V3_LOGIC.",
+    "reason": "U5 TPS259630DDAR is an SMD eFuse. Its footprint embeds plated thermal vias in grounded exposed pad 9, causing the optional through-hole-type heuristic. Keep SMD assembly classification; all thermal vias connect to GND.",
     "items": [
       {
         "description": "Footprint U5",
@@ -75,7 +75,7 @@
         "uuid": "15c7902c-3038-4fc2-a2d4-17ae86abdc9f"
       }
     ],
-    "pcb_sha256": "509750f48231c8f79d99e347ee132395eb5f43426232b5ea2b3afa1b8ea8d7a6"
+    "pcb_sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
   },
   {
     "project": "voice-c",
@@ -104,6 +104,6 @@
         "uuid": "92c7b5db-0d4f-4e4a-a92d-ac143bd0d596"
       }
     ],
-    "pcb_sha256": "4460841ba7fabea15b2d80d21d2575e72375e8048d8665b5a015aeb0605abf5b"
+    "pcb_sha256": "b4a9e70e48efab6c2460074182f37d72ef941715ff9f995dfc2ea2ee5a5a328a"
   }
 ]

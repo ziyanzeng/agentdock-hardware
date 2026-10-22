@@ -6,19 +6,19 @@
       "schematic": true,
       "pcb": true,
       "three_d": true,
-      "observation": "Native PCB full-board and 3D front/tilted inspection: J13 opens toward the bottom board edge; its body does not collide with nearby headers or C24. Original motor/NFC placement retained. New schematic reference/value fields separated from net labels."
+      "observation": "Native final PCB and 3D front inspection: Team 17 / v0.2.0 / 20261022 is clear below the LDL1117; J13 opens at the bottom edge and clears C24/headers. Original motor/NFC placement retained. Schematic unchanged from prior GUI review."
     },
     "voice-a": {
       "schematic": true,
       "pcb": true,
       "three_d": true,
-      "observation": "Native schematic, full PCB and front/tilted 3D inspected: three Y-actuator mechanical latching buttons, common momentary button, Hall headers, 30-way and microphone FFC. Optional wired-button headers are DNP alternatives. Final panel/caps and cable folds are not represented."
+      "observation": "Native schematic opened and external input/RC notes inspected. Final 60x60 mm PCB and front/tilted 3D inspected: J5/J6/J7 fitted for enclosure slot contacts, no SW1-SW3, SW4 record and SW5 reset retained; 30-way J1 opens down and 10-way J9 opens right. Team 17 / v0.2.1a / 20261022 is clear. TP1-TP10 labels now align with their pads after the GUI found ambiguous initial placement. No visible component-body collision. Final wire sockets, printed latch, cable folds and open-latch travel are not represented."
     },
     "voice-c": {
       "schematic": true,
       "pcb": true,
       "three_d": true,
-      "observation": "Native schematic, full PCB and front/tilted 3D inspected: shared button/interface geometry and separate MAX9814/TLV9062 chain. Front/back footprint and routing reviewed. Actual lead assembly and gain/noise remain bench tasks."
+      "observation": "Native updated schematic, full PCB and final 3D front inspected: J5/J6/J7 fitted, board SW1-SW3 removed; Team 17 / v0.2.1b / 20261022 sits in the upper free area. The MAX9814/TLV9062 analog section is retained. Board remains 60x100 mm; mounting holes differ from compact A. Actual leads, detector brackets and enclosure clearance remain mechanical tasks."
     },
     "mic-a": {
       "schematic": true,
@@ -28,15 +28,21 @@
     }
   },
   "pcb_sha256": {
-    "pcb/prototype2/mainboard/mainboard.kicad_pcb": "509750f48231c8f79d99e347ee132395eb5f43426232b5ea2b3afa1b8ea8d7a6",
-    "pcb/prototype2/voice-a/voice-a.kicad_pcb": "dca69dd45095ee4e0a91334cd25601131725cc20d8cc04c998f9035e5bf55a27",
-    "pcb/prototype2/voice-c/voice-c.kicad_pcb": "4460841ba7fabea15b2d80d21d2575e72375e8048d8665b5a015aeb0605abf5b",
+    "pcb/prototype2/mainboard/mainboard.kicad_pcb": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630",
+    "pcb/prototype2/voice-a/voice-a.kicad_pcb": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7",
+    "pcb/prototype2/voice-c/voice-c.kicad_pcb": "b4a9e70e48efab6c2460074182f37d72ef941715ff9f995dfc2ea2ee5a5a328a",
     "pcb/prototype2/mic-a/mic-a.kicad_pcb": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123"
   },
   "evidence_note": "Native GUI observations and screenshots were displayed in the task conversation. review/*/top.png are separately generated CLI renders, not GUI screenshots. No board edits were made in a stale GUI buffer.",
   "limits": [
     "No physical assembly or audio tests.",
-    "No final enclosure, panel cap clearance, open-latch travel or FFC bend validation.",
+    "No finalized 6-10 mm printed latch, detector cam/bracket, mating harness, open-latch travel or FFC bend validation.",
     "Standard KiCad 3D package illustrations supplement manufacturer 2D and explicit envelope review; they are not certified vendor models."
-  ]
+  ],
+  "schematic_sha256": {
+    "pcb/prototype2/mainboard/mainboard.kicad_sch": "9a7b6488ddc342cd7e164ee7c0eed70efb35330203b9b544f3a53d2477a9d189",
+    "pcb/prototype2/voice-a/voice-a.kicad_sch": "842984eb92dd6d1133272cb83874e397700e7feac49ec6d8ad0b6514783e2815",
+    "pcb/prototype2/voice-c/voice-c.kicad_sch": "fc22d0c02cd855a12733abbecded443f80d0458ae09d5663fc1e8c78a0ed023d",
+    "pcb/prototype2/mic-a/mic-a.kicad_sch": "bf27fa566bf48b0e21540b53f92dbc15dec74188dc2eb374915c2f9110e2349c"
+  }
 }

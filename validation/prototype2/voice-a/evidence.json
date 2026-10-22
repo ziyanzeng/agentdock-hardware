@@ -1,12 +1,13 @@
 {
   "project": "voice-a",
-  "checked_at": "2026-10-22T20:56:13.262838+00:00",
+  "checked_at": "2026-10-22T21:51:50.905257+00:00",
   "kicad_version": "10.0.6",
   "input_sha256": {
     "components/prototype2/models/DMM-4026-B-I2S-R-envelope.step": "50764603a3a313e5abceadadd1267135e98d0ec6a6b956311d3c87c9f1dd4847",
     "components/prototype2/models/TL2201xxYA.stp": "4f3fb714d6bd6dbe3fc8fd19f5d482f04905eebde68c1cc865f9da11584aded5",
     "components/prototype2/models/envelopes/AOM_5024-envelope.step": "036f2da9ab48ddf67a6e96d1bacbd0a074f85a5268999cc82e725bdf95cb3a2a",
     "components/prototype2/models/envelopes/C_0805-envelope.step": "c59da522f5f10c6af3762a08d705171bdd7afeb53333feb8a7c9258afe46e7e5",
+    "components/prototype2/models/envelopes/FB15ANEP4_clearance_only.step": "cad466d7064f4289f0c0aa18259614be1d24681641388889d8242380736f5fd6",
     "components/prototype2/models/envelopes/FFC10-envelope.step": "a0ce71b0fd31eb4879377893f240348b12bb52bdefe24c129945722f705a20b9",
     "components/prototype2/models/envelopes/FFC30-envelope.step": "38488f34c8050db337ffe07588aeb792c7fd649c7961240d4be9e5a4faccf638",
     "components/prototype2/models/envelopes/LED_0805-envelope.step": "4cabc4df3f0b98896ba9cb9c1830d3c46fa603227d2abd9117c94caabd0bf0d3",
@@ -20,7 +21,7 @@
     "components/prototype2/models/envelopes/TPS7A24_DBV5-envelope.step": "3dbb407ad05871d14c5f30c7d234b40dc80bb7d2b098a9ee17b79b8a35cb79b5",
     "components/prototype2/models/envelopes/WR_PHD_2-envelope.step": "3885473704967748b8e309a5393db1ecba029282f8466195228d4d060619546c",
     "components/prototype2/models/envelopes/WR_PHD_3-envelope.step": "2f971b9a3066d2a564531936ca682b1ee719def3ebd539509a52e418ebf00e20",
-    "components/prototype2/models/envelopes/manifest.json": "afc30d01e4d5d250ebdb8185091fda6f3cd58c0540e45ac375eb0d8655ba85d9",
+    "components/prototype2/models/envelopes/manifest.json": "d5d3a468af3e1a1e18cee5743482a8d48d3cc23ea2060da116a3bcd609963676",
     "pcb/prototype2/interface.json": "dc95048350a9067469324a6bab51a495afaf2be1eba29826a4bb1235cedaa985",
     "pcb/prototype2/libraries/Prototype2.kicad_sym": "e64d9765f8d28b438dbfc45dd4da1d0bee481dcca99fee0269e52846bac57859",
     "pcb/prototype2/libraries/Prototype2.pretty/DMM-4026-B-I2S-R.kicad_mod": "a6954d5dcaaddf7a42df47964dbf44fc35ff14f7dabda3382ad2b9dd66794eb1",
@@ -30,24 +31,24 @@
     "pcb/prototype2/libraries/Prototype2.pretty/WR_PHD_61300311121.kicad_mod": "b9e066190fe7d954cff89ba6016050ea09db79c5d5e660029542599d8a8fbb2d",
     "pcb/prototype2/voice-a/fp-lib-table": "c8f17c35b7cc6abb911b1ce9b2a4299b0a9e48d93e1d51d3e902eed72724cb19",
     "pcb/prototype2/voice-a/initial-parts.json": "380771b100c586ff346ff5e7baed33a250fac41f7b331ccff284fad411dfbd66",
-    "pcb/prototype2/voice-a/placement.json": "d690d5e1140bb42dc5f6bbcc083e95ffd0f2574d7708dd1060643643e93b2626",
+    "pcb/prototype2/voice-a/placement.json": "c3ea81b493456152b3012ff650e2838654c879541820f157ce08e81fe16f9bda",
     "pcb/prototype2/voice-a/sym-lib-table": "16379dc746ed73025bb8e8dc078bdce4a6f7271bcbce4e67fb1cece994e18413",
-    "pcb/prototype2/voice-a/voice-a.kicad_pcb": "dca69dd45095ee4e0a91334cd25601131725cc20d8cc04c998f9035e5bf55a27",
+    "pcb/prototype2/voice-a/voice-a.kicad_pcb": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7",
     "pcb/prototype2/voice-a/voice-a.kicad_pro": "5163f04702fa931e5391520bc584c380935f79ab3380e863cc49417ff3c34a3d",
-    "pcb/prototype2/voice-a/voice-a.kicad_sch": "6eb04b04dafb0d3d6e41e2d1e4933007efaed745916220043d296ea44eba06b2",
+    "pcb/prototype2/voice-a/voice-a.kicad_sch": "842984eb92dd6d1133272cb83874e397700e7feac49ec6d8ad0b6514783e2815",
     "tools/prototype2/verify.py": "31e33842e9dbef6af1ca833107181840d3e47f05f46bfdaaac56f7dec093ea63",
-    "validation/prototype2/warning-review.json": "1c62f05e84885a05738b2a1696d9ada8e7f143ce22e033312ec085c2462d0812"
+    "validation/prototype2/warning-review.json": "12515a55f2576470866892ee3b023831baf9063b6e7eb4a32a13de22bf1e8bd5"
   },
   "checks": {
     "erc": {
       "errors": 0,
       "warnings": 0,
-      "report_sha256": "c39c8e13c2e2df225003a96723c9822bf2a7fc5b55a4b271872ee93250c1ddc9"
+      "report_sha256": "3e02c24871628608d5cdcae766acc353da4686d52625ea5d9a0a382556e48bdb"
     },
     "drc": {
       "errors": 0,
       "warnings": 0,
-      "report_sha256": "caa1ea85f12874503e18c9836ec347545603b5378066b8742763cc62e3b1db1e",
+      "report_sha256": "f409d374a31fb135aca64c1a4de95ad53b66500f8d15ee0dde1aa99777ee1a45",
       "unconnected": 0,
       "schematic_parity": 0,
       "unreviewed_warnings": 0,
