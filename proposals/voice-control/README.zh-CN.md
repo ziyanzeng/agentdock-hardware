@@ -1,3 +1,5 @@
+> 历史提案：本轮实施以 [Prototype 2 设计](../../pcb/prototype2/README.zh-CN.md) 为准。旧直接按钮 GPIO、旧 ADC 分配及旧接口候选已被 30 针统一接口和 I/O 扩展方案取代。
+
 # 语音扩展初步方案
 
 [English](README.md) · [当前接口](../../docs/zh/interfaces.md)

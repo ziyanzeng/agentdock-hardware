@@ -1,0 +1,78 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-22T15:56:10",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "mainboard.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/5V_PROTECTED] on Power_Signals, length 2.4042 mm",
+                    "pos": {
+                        "x": 88.569499,
+                        "y": 139.933199
+                    },
+                    "uuid": "c40ba23f-6f2f-4156-a7f4-735272696c73"
+                },
+                {
+                    "description": "Via [/5V_PROTECTED] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.75,
+                        "y": 141.85
+                    },
+                    "uuid": "6e3a3bd1-2daf-4136-a4e9-6ebf66b41793"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "Track [/I2C3_SDA] on F.Cu, length 1.3000 mm",
+                    "pos": {
+                        "x": 74.325,
+                        "y": 78.25
+                    },
+                    "uuid": "611e6c41-e77f-4c8b-8cb9-a710d9c8af35"
+                },
+                {
+                    "description": "Via [/I2C3_SDA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 75.625,
+                        "y": 78.35
+                    },
+                    "uuid": "71076f39-ac04-4123-9daa-9d50c0e38c2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 65.0
+                    },
+                    "uuid": "15c7902c-3038-4fc2-a2d4-17ae86abdc9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_type_mismatch"
+        }
+    ]
+}

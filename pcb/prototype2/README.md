@@ -1,9 +1,20 @@
-# Prototype 2 modular voice development
+# Prototype 2: unified mainboard and replaceable voice boards
 
-[中文](README.zh-CN.md)
+[中文](README.zh-CN.md) · [Electrical review](../../docs/prototype2/engineering.md) · [CAD validation](../../validation/prototype2/README.md) · [BOM](../../bom/prototype2/README.md)
 
-Development branch: `hw/prototype2-modular-voice`. Base: `460e6fa`. Original Prototype 1 CAD and procurement files are immutable for this iteration. `baseline.json` records their hashes.
+Development branch: `hw/prototype2-modular-voice`, frozen baseline `460e6fa`. Four independent native KiCad 10.0.6 projects are provided. Open the `.kicad_pro` in each named directory.
 
-Mainboard is initially an exact byte copy. Voice A, Voice C and the digital microphone carrier will be independent native KiCad projects. A and C are swapped with power disconnected; one external USB-C connection. No fabrication or physical validation is claimed.
+| Project | PCB | Function |
+|---|---|---|
+| mainboard | 60 × 100 mm, four layers | Retained LDL1117/STM32/USB-C/NFC/motor interfaces; 30-way extension connector |
+| voice-a | 60 × 100 mm, four layers | Shared mechanical selectors/UI/Hall interfaces and digital microphone connection |
+| voice-c | 60 × 100 mm, four layers | Same interface/UI plus MAX9814 and fourth-order analog filter |
+| mic-a | 15 × 20 mm, two layers | DMM-4026 I²S microphone, bottom sound port and source damping |
 
-Milestones: baseline copy; references/BOM; schematics; placement; routing; native verification and review. Each milestone receives a separate commit. Main merge requires later user review.
+Install **one** A or C daughterboard and change it only with USB power disconnected. Main J13 connects to daughter J1; A J9 connects to mic-a J1. See [interface.json](interface.json) and the [harness/state contract](../../docs/prototype2/interface-and-validation.md). Use the same Type A cable conductor at both pin-1 marks; verify continuity before power.
+
+Native CAD is the editing authority. Construction scripts are migration aids, not a regeneration command. Do not rerun initialize/place/readability scripts over manual edits. KiCad standard symbol, footprint and 3D libraries are required; local libraries and model dependency hashes are supplied. Optional STEP exports and rendered previews are review aids, not fabrication files.
+
+`baseline.json` freezes the original Prototype 1 files, release and procurement history. Original CAD was not overwritten. Milestone commits preserve baseline, references, schematics, placement, each routed board and review; rollback uses a new revert commit. No force push or automatic main merge.
+
+Run `python3 tools/hw.py verify --project prototype2 --record` for all four projects, or use a project name. The default `--project prototype1` retains the legacy checks. Validation does not purchase, manufacture, flash or establish physical acceptance.

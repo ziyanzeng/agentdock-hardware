@@ -22,6 +22,10 @@
 | 电源 / 保护 | 已绘制 | v0.1.0 采用 LDO：LDL1117S33R、TPS259630 输入 eFuse、LM74700/Q1 防回灌、TPS2553 电机开关、TPS22918 NFC 开关、保护及 VBUS 检测。电流、温升与浪涌待测。 | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
 | 机械 | 暂定 | 60×100 mm 四层板、四角定位孔；外壳、线束余量及实际模组尺寸待验证；旧 R1 STEP 为历史版本。 | [mechanical](https://github.com/ziyanzeng/agentdock-hardware/issues/7) |
 
+Prototype 2 开发副本、独立验证与 BOM：
+[CAD](../../pcb/prototype2/README.md) · [Review](../../validation/prototype2/README.md) · [BOM](../../bom/prototype2/README.md)
+Prototype 1 基线保持不变；Prototype 2 尚未合入 main。
+
 ## 当前阻塞项
 
 - [ ] **P0 — [确认完整料号与采购状态](https://github.com/ziyanzeng/agentdock-hardware/issues/1)**: 2026-10-21：订单348739已购13件待收；学校件全部未领，须先经TA表单。113件焊装元件中4件此前报收、13件已订、96件仍需获取，其中30件为未批准的表单替代候选。见bom/PROTOTYPE1_REMAINING.zh-CN.md。线束、裸板及机械件另核实。

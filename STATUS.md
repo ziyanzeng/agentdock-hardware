@@ -22,6 +22,10 @@ Evidence: `current`. ERC **0 errors / 0 warnings**; active DRC **2** (individual
 | Power / protection | drawn | LDO selected for v0.1.0: LDL1117S33R, TPS259630 input eFuse, LM74700/Q1 reverse blocking, TPS2553 motor switch, TPS22918 reader switch, protection and VBUS sense. Current/thermal/inrush tests pending. | [power](https://github.com/ziyanzeng/agentdock-hardware/issues/2) |
 | Mechanics | provisional | 60 x 100 mm four-layer board with corner mounting holes. Enclosure, harness clearance and actual module geometry remain unvalidated; older R1 STEP files are historical. | [mechanical](https://github.com/ziyanzeng/agentdock-hardware/issues/7) |
 
+Prototype 2 development copies, separate validation and BOM:
+[CAD](pcb/prototype2/README.md) · [Review](validation/prototype2/README.md) · [BOM](bom/prototype2/README.md)
+Prototype 1 remains the frozen baseline; Prototype 2 has not been merged into main.
+
 ## Open blockers
 
 - [ ] **P0 — [Freeze exact parts and reconcile procurement](https://github.com/ziyanzeng/agentdock-hardware/issues/1)**: 2026-10-21: order 348739 purchased, 13 pieces awaiting receipt. All school parts still to obtain through a TA form. Of 113 fitted parts, 4 were previously reported received, 13 are ordered and 96 need sourcing, including 30 unapproved form substitutions. See bom/PROTOTYPE1_REMAINING.md. Harnesses, boards and mechanical hardware remain separate.

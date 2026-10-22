@@ -1,3 +1,5 @@
+> Historical proposal: superseded for implementation by [Prototype 2](../../pcb/prototype2/README.md). Earlier direct-button GPIO, ADC and connector candidates are not the current 30-way expander-based interface.
+
 # Voice control extension: preliminary alternatives
 
 [中文](README.zh-CN.md) · [Current interfaces](../../docs/interfaces.md)

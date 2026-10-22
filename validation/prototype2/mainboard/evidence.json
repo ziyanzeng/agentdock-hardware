@@ -1,0 +1,78 @@
+{
+  "project": "mainboard",
+  "checked_at": "2026-10-22T20:56:10.540004+00:00",
+  "kicad_version": "10.0.6",
+  "input_sha256": {
+    "components/prototype2/models/DMM-4026-B-I2S-R-envelope.step": "50764603a3a313e5abceadadd1267135e98d0ec6a6b956311d3c87c9f1dd4847",
+    "components/prototype2/models/TL2201xxYA.stp": "4f3fb714d6bd6dbe3fc8fd19f5d482f04905eebde68c1cc865f9da11584aded5",
+    "components/prototype2/models/envelopes/AOM_5024-envelope.step": "036f2da9ab48ddf67a6e96d1bacbd0a074f85a5268999cc82e725bdf95cb3a2a",
+    "components/prototype2/models/envelopes/C_0805-envelope.step": "c59da522f5f10c6af3762a08d705171bdd7afeb53333feb8a7c9258afe46e7e5",
+    "components/prototype2/models/envelopes/FFC10-envelope.step": "a0ce71b0fd31eb4879377893f240348b12bb52bdefe24c129945722f705a20b9",
+    "components/prototype2/models/envelopes/FFC30-envelope.step": "38488f34c8050db337ffe07588aeb792c7fd649c7961240d4be9e5a4faccf638",
+    "components/prototype2/models/envelopes/LED_0805-envelope.step": "4cabc4df3f0b98896ba9cb9c1830d3c46fa603227d2abd9117c94caabd0bf0d3",
+    "components/prototype2/models/envelopes/MAX9814_TDFN14-envelope.step": "b85b1ee7b868ad0f7c89429f8bb468134790cebcc88850821983efdd806ac3ba",
+    "components/prototype2/models/envelopes/R_0805-envelope.step": "f6bd76644c6576fd05fb7025d3b3a0abc6f36e64daf08888d7bbe61a51febd2a",
+    "components/prototype2/models/envelopes/SN74LVC14A_D14-envelope.step": "a5bb7bbd5b0c6c5e8a19be6fec7f80c76dfaac159de01351875dd77212d6a967",
+    "components/prototype2/models/envelopes/TCA9539_PW24-envelope.step": "e559876e64fffee69bc2be944a50366cce21815327fccf7145208ee71d06bba5",
+    "components/prototype2/models/envelopes/TL1105AF100Q-envelope.step": "d80aab956d03ac355c16903e09f96fc940bc6aa69cf8811eed08a6fa72b0e6df",
+    "components/prototype2/models/envelopes/TLV9062_D8-envelope.step": "7493d085470bc33fda273f574b1833f83490015c255e292305ceafe4b11df8d5",
+    "components/prototype2/models/envelopes/TPD2E2U06_DRL5-envelope.step": "1ad249e3677c6d9e9d6a9cf37a869de9868a9b8d2319665be5bda37f2b29d1f3",
+    "components/prototype2/models/envelopes/TPS7A24_DBV5-envelope.step": "3dbb407ad05871d14c5f30c7d234b40dc80bb7d2b098a9ee17b79b8a35cb79b5",
+    "components/prototype2/models/envelopes/WR_PHD_2-envelope.step": "3885473704967748b8e309a5393db1ecba029282f8466195228d4d060619546c",
+    "components/prototype2/models/envelopes/WR_PHD_3-envelope.step": "2f971b9a3066d2a564531936ca682b1ee719def3ebd539509a52e418ebf00e20",
+    "components/prototype2/models/envelopes/manifest.json": "afc30d01e4d5d250ebdb8185091fda6f3cd58c0540e45ac375eb0d8655ba85d9",
+    "pcb/prototype2/interface.json": "dc95048350a9067469324a6bab51a495afaf2be1eba29826a4bb1235cedaa985",
+    "pcb/prototype2/libraries/Prototype2.kicad_sym": "e64d9765f8d28b438dbfc45dd4da1d0bee481dcca99fee0269e52846bac57859",
+    "pcb/prototype2/libraries/Prototype2.pretty/DMM-4026-B-I2S-R.kicad_mod": "a6954d5dcaaddf7a42df47964dbf44fc35ff14f7dabda3382ad2b9dd66794eb1",
+    "pcb/prototype2/libraries/Prototype2.pretty/TL2201EEYA.kicad_mod": "3eac44373348190305632f22829a8471a306d534f5eabec5f16715f2ca03e0bf",
+    "pcb/prototype2/libraries/Prototype2.pretty/USB4085_Prototype1_Preserved.kicad_mod": "288324e89e26fb4aef157d70a1413db8052e27c2606978009fb5f0616ce7c469",
+    "pcb/prototype2/libraries/Prototype2.pretty/WR_PHD_61300211121.kicad_mod": "d883161f7116d40844f3ad8a5d95f4989233c9baef80b562b263fa587cc40aef",
+    "pcb/prototype2/libraries/Prototype2.pretty/WR_PHD_61300311121.kicad_mod": "b9e066190fe7d954cff89ba6016050ea09db79c5d5e660029542599d8a8fbb2d",
+    "pcb/prototype2/mainboard/.history/mainboard.kicad_sch": "9a7b6488ddc342cd7e164ee7c0eed70efb35330203b9b544f3a53d2477a9d189",
+    "pcb/prototype2/mainboard/AgentDock.kicad_sym": "1eb26399d7f2c06f97feb61e80611aac1515ef5c551edb1a1f04b2ca6867b516",
+    "pcb/prototype2/mainboard/PowerProposal.kicad_sym": "fb300be9d1d492788939fe30e9d44ffe4dfed284f5322bb41fcaf7b62e6bdee8",
+    "pcb/prototype2/mainboard/PowerProposal.pretty/TI_RPW0010A.kicad_mod": "6fc02cd2dca7c5af238a03641a63b9c9630174de1ea3a03c268bf92aa2a3a40a",
+    "pcb/prototype2/mainboard/fp-lib-table": "6710a932e2cbec5fac790a0ad3e6cf9d6ca0e2893e39ea40f39209fc680e95bb",
+    "pcb/prototype2/mainboard/initial-parts.json": "5a404312a841e242cdf9583b85e6715c6d0a316a32dd7aa885567198917f33b9",
+    "pcb/prototype2/mainboard/mainboard.kicad_pcb": "509750f48231c8f79d99e347ee132395eb5f43426232b5ea2b3afa1b8ea8d7a6",
+    "pcb/prototype2/mainboard/mainboard.kicad_pro": "9517bff955e226bececdfaf7b2e36299c7b683e91ae540ebad5f2bd93708f3cd",
+    "pcb/prototype2/mainboard/mainboard.kicad_sch": "9a7b6488ddc342cd7e164ee7c0eed70efb35330203b9b544f3a53d2477a9d189",
+    "pcb/prototype2/mainboard/mcu-pin-intent.json": "f5b830a01937def2c5d80c2c04e36bc9c2376d807d441326f69e50aab70387a2",
+    "pcb/prototype2/mainboard/placement.json": "aa6bdb84da4fcdcf2b69061a05dac0794a5b7c96362e2054e8078f8671d32876",
+    "pcb/prototype2/mainboard/sym-lib-table": "89626c0b854bbab699b3af3816d71aeccf7afdd8ab5943e193677a4f93b8ce2f",
+    "tools/prototype2/verify.py": "31e33842e9dbef6af1ca833107181840d3e47f05f46bfdaaac56f7dec093ea63",
+    "validation/prototype2/warning-review.json": "1c62f05e84885a05738b2a1696d9ada8e7f143ce22e033312ec085c2462d0812"
+  },
+  "checks": {
+    "erc": {
+      "errors": 0,
+      "warnings": 0,
+      "report_sha256": "ac527dfefe25deb023bbe15bac706bf98743e4113ce693e8f588b258bc42a0ba"
+    },
+    "drc": {
+      "errors": 0,
+      "warnings": 3,
+      "report_sha256": "f8325c6aee6d25be0052a02b85943f7e1efddebc3beb176fdbd327ef189ef956",
+      "unconnected": 0,
+      "schematic_parity": 0,
+      "unreviewed_warnings": 0,
+      "reviewed_warnings": 3
+    }
+  },
+  "commands": [
+    {
+      "check": "erc",
+      "exit_code": 0,
+      "output": "Found 0 violations\nSaved ERC Report to /Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice/validation/prototype2/mainboard/erc.json\n"
+    },
+    {
+      "check": "drc",
+      "exit_code": 5,
+      "output": "Found 3 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to /Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice/validation/prototype2/mainboard/drc.json\n"
+    }
+  ],
+  "checks_passed": true,
+  "scope": "native ERC/DRC; complete delivery status in validation/prototype2/handoff.json",
+  "physical_validation_performed": false,
+  "fabrication_ready": false
+}

@@ -63,5 +63,25 @@ def generate():
  for mpn,q,note in external:
   src=sourcing[mpn];kit.append(dict(mpn=mpn,quantity=q,component_ids=[],source_url=src['url'],source_checked=src['checked'],inventory_credit=0,quantity_to_secure=q,price_usd=src['unit_price_usd'],procurement_status='not_ordered_for_prototype2',note=note,optional=mpn=='320.08BLK'))
  write(OUT/'validation-kit.json',dict(configuration='1 mainboard + 1 voice-a + 1 voice-c + 1 mic-a; operate A or C, never both',cad_sha256=inputs,parts=kit,reuse=[dict(item='Prototype 1 Hall probe + lead',quantity=3,new_purchase=0),dict(item='Motor + external ULN2003 module',quantity=3,new_purchase=0),dict(item='NFC reader module',quantity=3,new_purchase=0)],notes=['Existing module receipts are user-reported, not newly counted.','External shielded microphone wire, mating sockets and enclosure hardware are assembly supplies; choose wire length after enclosure positioning.','Procurement quantities are gross demand. Review physical spares and Prototype 1 allocation before any order.']))
+ for zh in [False,True]:
+  lines=['# '+('Prototype 2 验证套件采购需求' if zh else 'Prototype 2 validation-kit procurement demand'),'',
+   '[English](validation-kit.md) · [中文](validation-kit.zh-CN.md) · [Machine-readable BOM](validation-kit.json)','',
+   '配置：1 主板＋1 A＋1 C＋1 麦克风载板。A/C 断电替换，运行时只装一种。以下为全部仍需获取的毛需求，尚未下单或确认本轮库存。学校元件均未领取，学校路线需先向 TA 提交表单。' if zh else 'Configuration: 1 mainboard + 1 A + 1 C + 1 microphone carrier. Swap A/C with power disconnected and operate one at a time. Every quantity below remains to be secured; no Prototype 2 orders or available-stock allocations are asserted. School parts have not been collected; submit the TA request form first.', '',
+   '258 个拟装 PCB 元件，另列排线、C 的外置麦克风和可选按钮帽。表中不扣减 Prototype 1 已订购量，以免重复占用；逐项复核实际余料后再下单。DNP 与测试焊盘/安装孔见分板 BOM。' if zh else '258 fitted PCB components, plus the listed cables, C offboard microphone and optional button caps. Prototype 1 ordered quantities are not subtracted to avoid allocating the same part twice; reconcile physical spares before an order. Per-board BOMs retain DNP and PCB features.', '',
+   '| Exact MPN | '+('需获取 | 分板需求／用途 | 采购依据' if zh else 'To secure | Board demand / use | Sourcing basis')+' |','|---|---:|---|---|']
+  for row in kit:
+   counts=defaultdict(int)
+   for cid in row['component_ids']:counts[cid.split(':')[1]]+=1
+   use=', '.join(f'{n}: {q}' for n,q in counts.items()) or row.get('note','')
+   if row.get('optional'):use=('可选；' if zh else 'Optional; ')+use
+   src=sourcing.get(row['mpn'],{})
+   basis=('MOQ '+str(src['moq'])+', '+str(src['packaging'])+', indexed stock '+str(src['stock_observed'])+', '+str(src['checked'])) if src.get('moq') else ('Prototype 1 exact-part record; recheck before order')
+   url=row.get('source_url');label=f"[{row['mpn']}](<{url}>)" if url else row['mpn']
+   lines.append(f"| {label} | {row['quantity_to_secure']} | {use} | {basis} |")
+  lines+=['',
+   '复用：3 个 Hall 探头及原线束、3 套电机及外置 ULN2003 模块、3 个 NFC 模块；本表不重复采购。线接按钮与板载按钮二选一，备用线接排针默认 DNP。屏蔽麦克风导线、配对插壳和外壳紧固件按最终装配长度选定；不属于已冻结 PCB 封装。' if zh else 'Reuse three Hall probes and their existing leads, three motor/ULN2003 assemblies and three NFC modules; do not purchase these again. Wired and board-mounted buttons are alternatives; optional wired-button headers are DNP. Shielded microphone wire, mating housings and enclosure fasteners remain length/assembly-dependent supplies, not frozen PCB footprints.', '',
+   '库存来自 DigiKey 产品页检索记录，含抓取时效；不是购物车实时保留。准确后缀、包装和采购页见 [采购记录](procurement.json)，资料与封装审核见 [器件索引](../../components/prototype2/README.zh-CN.md)。GRM219R71E105KA88D 可采购但 NRND；本轮沿用已审核封装，长期供货另行复核。' if zh else 'Stock is indexed DigiKey product-page evidence with crawl age, not a live cart reservation. Exact suffixes, packaging and source links are in [procurement records](procurement.json); see [component/package review](../../components/prototype2/README.md). GRM219R71E105KA88D is available but NRND; this iteration retains the reviewed footprint and requires a separate longevity review.', '',
+   '[Prototype 1 remaining parts](../PROTOTYPE1_REMAINING.md) · [Board BOMs](README.md)','']
+  (OUT/('validation-kit'+('.zh-CN' if zh else '')+'.md')).write_text('\n'.join(lines))
  print('BOM:',len(allrows),'positions;',sum(x['quantity'] for x in allrows),'fitted PCB components;',len(kit),'kit MPNs')
 if __name__=='__main__':generate()

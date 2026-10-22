@@ -1,5 +1,7 @@
 # AgentDock 硬件
 
+Prototype 2 的 CAD 与 BOM 在 `hw/prototype2-modular-voice` 分支单独维护：[四板工程](../../pcb/prototype2/README.zh-CN.md)、[验证与预览](../../validation/prototype2/README.zh-CN.md)、[验证套件 BOM](../../bom/prototype2/validation-kit.zh-CN.md)。下方 v0.1.0 文件仍为保留的 Prototype 1 基线。等待用户复核，不自动合并或放行打样。
+
 **v0.1.0：已选定的 LDO 版本，用于三槽 NFC 与电机机械显示桌面设备。**
 
 [English](../../README.md) · [版本说明](../../releases/v0.1.0/README.zh-CN.md) · [当前状态](STATUS.md) · [快速开始](getting-started.md) · [Agent 入口](agents.md)

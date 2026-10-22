@@ -312,5 +312,141 @@
     "retrieved_utc": "2026-10-22T19:01:34.326090+00:00",
     "status": "download_failed",
     "error": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)\n"
+  },
+  {
+    "id": "P2DS25",
+    "mpn": "FH12-30S-0.5SH(55); FH12-10S-0.5SH(55)",
+    "publisher": "Hirose, DigiKey document mirror",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/19/FH12_Series.pdf",
+    "path": "components/prototype2/datasheets/Hirose-FH12.pdf",
+    "status": "downloaded",
+    "retrieved_utc": "2026-10-22T19:35:12.396196+00:00",
+    "sha256": "4be8ac44852c95401baf6ad7a2092157efa03c033c555fbe94df84b8840d06fd",
+    "bytes": 688635
+  },
+  {
+    "id": "P2DS26",
+    "mpn": "61300311121",
+    "publisher": "Wurth, Mouser mirror",
+    "url": "https://www.mouser.com/datasheet/2/445/61300311121-3087649.pdf",
+    "path": "components/prototype2/datasheets/WR-PHD-61300311121.pdf",
+    "retrieved_utc": "2026-10-22T19:40:02.782088+00:00",
+    "status": "download_failed",
+    "error": "     0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)\n"
+  },
+  {
+    "id": "P2DS27",
+    "mpn": "GRM219R71E105KA88D",
+    "publisher": "Murata, Farnell mirror",
+    "url": "https://www.farnell.com/datasheets/2893912.pdf",
+    "path": "components/prototype2/datasheets/Murata-GRM-catalog.pdf",
+    "retrieved_utc": "2026-10-22T19:40:27.679315+00:00",
+    "status": "download_failed",
+    "error": " 0      0 --:--:--  0:00:24 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:25 --:--:--     0\ncurl: (28) Operation timed out after 25008 milliseconds with 0 bytes received\n"
+  },
+  {
+    "id": "P2DS28",
+    "mpn": "0150200095",
+    "publisher": "Molex, distributor mirror",
+    "url": "https://xonstorage.blob.core.windows.net/pdf/molex_150200095_apr22_xonlink.pdf",
+    "path": "components/prototype2/datasheets/Molex-0150200095.pdf",
+    "retrieved_utc": "2026-10-22T19:40:03.552320+00:00",
+    "status": "download_failed",
+    "error": " 0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0   223    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (22) The requested URL returned error: 404\n"
+  },
+  {
+    "id": "P2DS29",
+    "mpn": "61300311121",
+    "publisher": "Wurth Elektronik",
+    "url": "https://www.we-online.com/components/products/datasheet/61300311121.pdf",
+    "path": "components/prototype2/datasheets/WR-PHD-61300311121.pdf",
+    "status": "downloaded",
+    "method": "Browser datasheet link download",
+    "retrieved_utc": "2026-10-22T20:12:46.134921+00:00",
+    "sha256": "d8a8e70731d06c6a1b0685f3c24e2fc7b481dbbe1d25ffa9edfe14b89fb5eb8e",
+    "bytes": 383793
+  },
+  {
+    "id": "P2DS30",
+    "mpn": "GRM219R71E105KA88D",
+    "publisher": "Murata",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM219R71E105KA88-01A-EN_PDF_CERAMICCAPACITORSMD",
+    "path": "components/prototype2/datasheets/Murata-GRM219-1uF.pdf",
+    "retrieved_utc": "2026-10-22T20:17:14.548974+00:00",
+    "status": "downloaded",
+    "sha256": "791d23f9392dd1c96fa06030646f7bba37ef2b68bf6b2307fbf3fec5dff06cef",
+    "bytes": 1982580
+  },
+  {
+    "id": "P2DS31",
+    "mpn": "Murata-GRM-family",
+    "publisher": "Murata, DigiKey mirror",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/Chip_Multilayer_CAT2021_MLCC.pdf",
+    "path": "components/prototype2/datasheets/Murata-GRM-catalog.pdf",
+    "retrieved_utc": "2026-10-22T20:17:13.560388+00:00",
+    "status": "downloaded",
+    "sha256": "40827b0048b9af98017b011f5497ee063e5c4382c2d9eef3d95b5e8141530bb4",
+    "bytes": 20196532
+  },
+  {
+    "id": "P2DS32",
+    "mpn": "0150200095",
+    "publisher": "Molex",
+    "url": "https://www.molex.com/webdocs/datasheets/pdf/en-us/0150200095_CABLE.pdf",
+    "path": "components/prototype2/datasheets/Molex-0150200095.pdf",
+    "retrieved_utc": "2026-10-22T20:17:13.112829+00:00",
+    "status": "download_failed",
+    "error": "     0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)\n"
+  },
+  {
+    "id": "P2DS33",
+    "mpn": "Molex-15020",
+    "publisher": "Molex",
+    "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/150/15020/PS-15020-001-001.pdf",
+    "path": "components/prototype2/datasheets/Molex-15020-spec.pdf",
+    "retrieved_utc": "2026-10-22T20:17:13.182814+00:00",
+    "status": "download_failed",
+    "error": "     0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)\n"
+  },
+  {
+    "id": "P2DS34",
+    "mpn": "Molex-15020",
+    "publisher": "Molex",
+    "url": "https://tools.molex.com/pdm_docs/sd/150200977_sd.pdf",
+    "path": "components/prototype2/datasheets/Molex-15020-drawing.pdf",
+    "retrieved_utc": "2026-10-22T20:17:13.291577+00:00",
+    "status": "download_failed",
+    "error": "     0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)\n"
+  },
+  {
+    "id": "P2DS35",
+    "mpn": "LTST-C170KGKT",
+    "publisher": "Lite-On",
+    "url": "https://optoelectronics.liteon.com/upload/download/DS22-2000-073/LTST-C170KGKT.pdf",
+    "path": "components/prototype2/datasheets/LTST-C170KGKT.pdf",
+    "retrieved_utc": "2026-10-22T20:31:22.788197+00:00",
+    "status": "download_failed",
+    "error": "0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r100   269  100   269    0     0    140      0  0:00:01  0:00:01 --:--:--   140\n"
+  },
+  {
+    "id": "P2DS36",
+    "mpn": "TPD2E2U06DRLR",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf",
+    "path": "components/prototype2/datasheets/TPD2E2U06DRLR.pdf",
+    "retrieved_utc": "2026-10-22T20:31:21.027803+00:00",
+    "status": "downloaded",
+    "sha256": "a133b86ea3d3c3d34667339b92d3b5e98d541d10e9775d63e7cdfa153794f4ed",
+    "bytes": 785929
+  },
+  {
+    "id": "P2DS37",
+    "mpn": "61300211121",
+    "publisher": "Wurth Elektronik",
+    "url": "https://www.we-online.com/components/products/datasheet/61300211121.pdf",
+    "path": "components/prototype2/datasheets/WR-PHD-61300211121.pdf",
+    "retrieved_utc": "2026-10-22T20:31:20.961276+00:00",
+    "status": "download_failed",
+    "error": " 0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0   436    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (22) The requested URL returned error: 403\n"
   }
 ]

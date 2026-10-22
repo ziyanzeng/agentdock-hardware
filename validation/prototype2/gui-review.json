@@ -1,0 +1,42 @@
+{
+  "tool": "KiCad 10.0.6 native eeschema / pcbnew / 3D Viewer via computer use",
+  "date": "2026-10-22",
+  "projects": {
+    "mainboard": {
+      "schematic": true,
+      "pcb": true,
+      "three_d": true,
+      "observation": "Native PCB full-board and 3D front/tilted inspection: J13 opens toward the bottom board edge; its body does not collide with nearby headers or C24. Original motor/NFC placement retained. New schematic reference/value fields separated from net labels."
+    },
+    "voice-a": {
+      "schematic": true,
+      "pcb": true,
+      "three_d": true,
+      "observation": "Native schematic, full PCB and front/tilted 3D inspected: three Y-actuator mechanical latching buttons, common momentary button, Hall headers, 30-way and microphone FFC. Optional wired-button headers are DNP alternatives. Final panel/caps and cable folds are not represented."
+    },
+    "voice-c": {
+      "schematic": true,
+      "pcb": true,
+      "three_d": true,
+      "observation": "Native schematic, full PCB and front/tilted 3D inspected: shared button/interface geometry and separate MAX9814/TLV9062 chain. Front/back footprint and routing reviewed. Actual lead assembly and gain/noise remain bench tasks."
+    },
+    "mic-a": {
+      "schematic": true,
+      "pcb": true,
+      "three_d": true,
+      "observation": "Native schematic, PCB and front/tilted 3D inspected: 15x20 mm carrier, bottom sound port, maximum-size microphone envelope, decoupling, source resistor and 10-way FFC. Acoustic duct and enclosure opening remain unmodelled."
+    }
+  },
+  "pcb_sha256": {
+    "pcb/prototype2/mainboard/mainboard.kicad_pcb": "509750f48231c8f79d99e347ee132395eb5f43426232b5ea2b3afa1b8ea8d7a6",
+    "pcb/prototype2/voice-a/voice-a.kicad_pcb": "dca69dd45095ee4e0a91334cd25601131725cc20d8cc04c998f9035e5bf55a27",
+    "pcb/prototype2/voice-c/voice-c.kicad_pcb": "4460841ba7fabea15b2d80d21d2575e72375e8048d8665b5a015aeb0605abf5b",
+    "pcb/prototype2/mic-a/mic-a.kicad_pcb": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123"
+  },
+  "evidence_note": "Native GUI observations and screenshots were displayed in the task conversation. review/*/top.png are separately generated CLI renders, not GUI screenshots. No board edits were made in a stale GUI buffer.",
+  "limits": [
+    "No physical assembly or audio tests.",
+    "No final enclosure, panel cap clearance, open-latch travel or FFC bend validation.",
+    "Standard KiCad 3D package illustrations supplement manufacturer 2D and explicit envelope review; they are not certified vendor models."
+  ]
+}

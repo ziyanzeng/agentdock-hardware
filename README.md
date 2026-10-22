@@ -1,5 +1,7 @@
 # AgentDock Hardware
 
+Prototype 2 CAD and BOM are maintained separately on `hw/prototype2-modular-voice`: [four-board CAD](pcb/prototype2/README.md), [validation and previews](validation/prototype2/README.md), [validation-kit BOM](bom/prototype2/validation-kit.md). The v0.1.0 files below remain the preserved Prototype 1 baseline. Review is pending; no automatic merge or fabrication approval.
+
 **v0.1.0 — the selected LDO design for a three-slot NFC and motor-driven desktop peripheral.**
 
 [中文](docs/zh/README.md) · [v0.1.0 release notes](releases/v0.1.0/README.md) · [Status](STATUS.md) · [Start here](docs/getting-started.md) · [For agents](AGENTS.md)

@@ -76,7 +76,7 @@ def csv_text(language):
     return output.getvalue()
 
 def design_inputs():
-    paths=sorted(p for p in (ROOT/'pcb').rglob('*') if p.is_file() and
+    paths=sorted(p for p in (ROOT/'pcb').rglob('*') if p.is_file() and 'prototype2' not in p.relative_to(ROOT/'pcb').parts and
                  not any(part.startswith(('.', '~')) or part.endswith('-backups') for part in p.relative_to(ROOT/'pcb').parts) and
                  (p.suffix in ('.kicad_pcb','.kicad_sch','.kicad_pro','.kicad_mod','.kicad_sym') or p.name in ('fp-lib-table','sym-lib-table')))
     paths += [ROOT/'validation/pin_net_intent.json', ROOT/'validation/hall_probe_pin_intent.json', ROOT/'pcb/routing-policy.json',
@@ -122,7 +122,11 @@ def generated_status(language):
     for m in p['modules']:
         links=', '.join(f"[{key}]({blockers[key]['issue_url']})" if blockers[key]['issue_url'] else key for key in m['blockers'])
         lines.append('| '+' | '.join([m['name_zh' if zh else 'name'],m['status_zh' if zh else 'status'],m['summary_zh' if zh else 'summary'],links])+' |')
-    lines += ['','## 当前阻塞项' if zh else '## Open blockers','']
+    lines += ['',
+              'Prototype 2 开发副本、独立验证与 BOM：' if zh else 'Prototype 2 development copies, separate validation and BOM:',
+              f'[CAD]({pre}pcb/prototype2/README.md) · [Review]({pre}validation/prototype2/README.md) · [BOM]({pre}bom/prototype2/README.md)',
+              'Prototype 1 基线保持不变；Prototype 2 尚未合入 main。' if zh else 'Prototype 1 remains the frozen baseline; Prototype 2 has not been merged into main.',
+              '', '## 当前阻塞项' if zh else '## Open blockers','']
     for b in p['blockers']:
         title=b['title_zh' if zh else 'title']
         if b['issue_url']:title=f"[{title}]({b['issue_url']})"
@@ -308,6 +312,7 @@ def main():
     sub.add_parser('bom').add_argument('--check',action='store_true')
     sub.add_parser('docs').add_argument('--check',action='store_true')
     v=sub.add_parser('verify');v.add_argument('--record',action='store_true');v.add_argument('--json',action='store_true')
+    v.add_argument('--project',default='prototype1',choices=['prototype1','prototype2','mainboard','voice-a','voice-c','mic-a'])
     args=parser.parse_args()
     try:
         if args.command=='status':
@@ -317,6 +322,10 @@ def main():
         if args.command=='check':
             result=check();print(json.dumps(result,ensure_ascii=False,indent=2));return 0 if result['repository_integrity_passed'] else 1
         if args.command=='verify':
+            if args.project!='prototype1':
+                cmd=[sys.executable,str(ROOT/'tools/prototype2/verify.py'),'--project','all' if args.project=='prototype2' else args.project]
+                if args.record:cmd.append('--record')
+                return subprocess.call(cmd,cwd=ROOT)
             result=verify(args.record);print(json.dumps(result,ensure_ascii=False,indent=2));return 0 if result['hardware_checks_passed'] else 1
         if args.command=='docs':
             outputs=docs_outputs();drift=[p for p,t in outputs.items() if not (ROOT/p).exists() or (ROOT/p).read_text()!=t]
