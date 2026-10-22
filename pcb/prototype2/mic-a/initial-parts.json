@@ -1,0 +1,87 @@
+[
+  {
+    "ref": "J1",
+    "value": "FH12-10S-0.5SH(55)",
+    "mpn": "FH12-10S-0.5SH(55)",
+    "footprint": "Connector_FFC-FPC:Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal",
+    "dnp": false,
+    "nets": {
+      "1": "GND",
+      "2": "3V3_VOICE",
+      "3": "GND",
+      "4": "I2S_WS",
+      "5": "GND",
+      "6": "I2S_BCLK",
+      "7": "GND",
+      "8": "I2S_DATA",
+      "9": "GND",
+      "10": "GND"
+    },
+    "uuid": "383a6d60-bf1d-5363-9d56-7a83d9ec5afd"
+  },
+  {
+    "ref": "MIC1",
+    "value": "DMM-4026-B-I2S-R",
+    "mpn": "DMM-4026-B-I2S-R",
+    "footprint": "Prototype2:DMM-4026-B-I2S-R",
+    "dnp": false,
+    "nets": {
+      "1": "GND",
+      "2": "GND",
+      "3": "3V3_VOICE",
+      "4": "GND",
+      "5": "I2S_WS",
+      "6": "I2S_BCLK",
+      "7": "MIC_DATA"
+    },
+    "uuid": "1304e555-f067-59df-a428-9c486428c799"
+  },
+  {
+    "ref": "R1",
+    "value": "33 1%",
+    "mpn": "RC0805FR-0733RL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "MIC_DATA",
+      "2": "I2S_DATA"
+    },
+    "uuid": "277f7896-354e-5ced-b7ac-c4f7729ebd37"
+  },
+  {
+    "ref": "R2",
+    "value": "100k 1%",
+    "mpn": "RC0805FR-07100KL",
+    "footprint": "Resistor_SMD:R_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "MIC_DATA",
+      "2": "GND"
+    },
+    "uuid": "01099e58-3f5a-5e8e-98b1-6079b1c4b9ff"
+  },
+  {
+    "ref": "C1",
+    "value": "100nF X7R",
+    "mpn": "GRM21BR71H104KA01L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "3V3_VOICE",
+      "2": "GND"
+    },
+    "uuid": "8a39881b-3e02-5808-9240-d270fba29744"
+  },
+  {
+    "ref": "C2",
+    "value": "1uF X7R",
+    "mpn": "GRM21BR71E105KA99L",
+    "footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "dnp": false,
+    "nets": {
+      "1": "3V3_VOICE",
+      "2": "GND"
+    },
+    "uuid": "e16bf063-a188-5aa4-967f-e75a8aab0a4c"
+  }
+]
