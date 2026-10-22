@@ -1,0 +1,48 @@
+{
+  "project": "mic-a",
+  "checked_at": "2026-10-22T18:26:44.441589+00:00",
+  "kicad_version": "10.0.6",
+  "input_sha256": {
+    "pcb/prototype2/interface.json": "dc95048350a9067469324a6bab51a495afaf2be1eba29826a4bb1235cedaa985",
+    "pcb/prototype2/libraries/Prototype2.kicad_sym": "800490cc4eeb07304347205dc3541e9c95cf88c1dd7d04b38add15660c5e424b",
+    "pcb/prototype2/libraries/Prototype2.pretty/DMM-4026-B-I2S-R.kicad_mod": "896ca4fd322db447b32e294163595273eefb19fbe3c640bfb9d59b05c834e9bf",
+    "pcb/prototype2/libraries/Prototype2.pretty/TL2201EEYA.kicad_mod": "8573bd08ca287ed1e550f65a717f12b2650e68778338b4e5ea1895240374f3a1",
+    "pcb/prototype2/mic-a/fp-lib-table": "c8f17c35b7cc6abb911b1ce9b2a4299b0a9e48d93e1d51d3e902eed72724cb19",
+    "pcb/prototype2/mic-a/initial-parts.json": "af5991deaf6f964dd933c6bd5a38c2d36aa8bab11c8beea09ee714291693aa92",
+    "pcb/prototype2/mic-a/mic-a.kicad_pcb": "653a0bb4af64ace1c915890d3cb73261dbeff0766e4ba51bf7e5b8e9580fee22",
+    "pcb/prototype2/mic-a/mic-a.kicad_pro": "d0058e718a43d3ba3cdc9391db5e521e1f3317d447ff4997c812f51c3620baec",
+    "pcb/prototype2/mic-a/mic-a.kicad_sch": "55099cc03e7e415d0ddfd429f4aada06ebd88fa0f661e7ebcaf29d4269c19696",
+    "pcb/prototype2/mic-a/placement.json": "c90ef5def3b0accf60505208a8daf80141eaa31340cd93ebdb8aa806dbb15bc7",
+    "pcb/prototype2/mic-a/sym-lib-table": "16379dc746ed73025bb8e8dc078bdce4a6f7271bcbce4e67fb1cece994e18413"
+  },
+  "checks": {
+    "erc": {
+      "errors": 0,
+      "warnings": 0,
+      "report_sha256": "02346e554154ceb0ffd1f28b5f53e6b09a9427e7f6868167d994e15364751357"
+    },
+    "drc": {
+      "errors": 0,
+      "warnings": 0,
+      "report_sha256": "0fc156f361e7b824ac515589bb0959218d85ec26392fa4bdde543f399c99182a",
+      "unconnected": 0,
+      "schematic_parity": 0
+    }
+  },
+  "commands": [
+    {
+      "check": "erc",
+      "exit_code": 0,
+      "output": "Found 0 violations\nSaved ERC Report to /Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice/validation/prototype2/mic-a/erc.json\n"
+    },
+    {
+      "check": "drc",
+      "exit_code": 0,
+      "output": "Found 0 violations\nFound 0 unconnected items\nFound 0 schematic parity issues\nSaved DRC Report to /Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice/validation/prototype2/mic-a/drc.json\n"
+    }
+  ],
+  "checks_passed": true,
+  "cad_complete": false,
+  "physical_validation_performed": false,
+  "fabrication_ready": false
+}
