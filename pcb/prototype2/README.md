@@ -7,7 +7,7 @@ Development branch: `hw/prototype2-modular-voice`, frozen baseline `460e6fa`. Fo
 | Project | PCB | Function |
 |---|---|---|
 | mainboard | 60 × 100 mm, four layers | Retained LDL1117/STM32/USB-C/NFC/motor interfaces; 30-way extension connector |
-| voice-a | 60 × 100 mm, four layers | Shared mechanical selectors/UI/Hall interfaces and digital microphone connection |
+| voice-a | 60 × 60 mm, four layers | External slot-selector inputs/UI/Hall interfaces and digital microphone connection |
 | voice-c | 60 × 100 mm, four layers | Same interface/UI plus MAX9814 and fourth-order analog filter |
 | mic-a | 15 × 20 mm, two layers | DMM-4026 I²S microphone, bottom sound port and source damping |
 
@@ -18,3 +18,5 @@ Native CAD is the editing authority. Construction scripts are migration aids, no
 `baseline.json` freezes the original Prototype 1 files, release and procurement history. Original CAD was not overwritten. Milestone commits preserve baseline, references, schematics, placement, each routed board and review; rollback uses a new revert commit. No force push or automatic main merge.
 
 Run `python3 tools/hw.py verify --project prototype2 --record` for all four projects, or use a project name. The default `--project prototype1` retains the legacy checks. Validation does not purchase, manufacture, flash or establish physical acceptance.
+
+A is now 60 × 60 mm; C remains 60 × 100 mm. They share the electrical interface, but no longer share all mounting-hole positions. Silkscreen: main v0.2.0, A v0.2.1a, C v0.2.1b; Team 17 / 20261022. See [external controls](../../docs/prototype2/enclosure-controls.md).

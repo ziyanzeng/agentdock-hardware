@@ -24207,6 +24207,19 @@
 			)
 		)
 	)
+	(gr_text "Team 17\nv0.2.0\n20261022"
+		(at 74 132 0)
+		(layer "F.SilkS")
+		(uuid "7bc096cd-db24-4ab9-bc76-470074234ce9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.25)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(segment
 		(start 81.25 74.325)
 		(end 81.25 75.625)

@@ -9,7 +9,7 @@
 | Board | Bounded segments | Maximum single length (mm) |
 |---|---:|---:|
 | mainboard | 34 | 1.4250 |
-| voice-a | 9 | 2.5449 |
+| voice-a | 12 | 1.1000 |
 | voice-c | 31 | 2.4360 |
 | mic-a | 4 | 1.4156 |
 
@@ -27,7 +27,7 @@
 | /NRST | 4.778 |
 | /SPI1_MISO | 7.749 |
 
-USB D+/D− 走线和过孔几何与冻结 LDL1117 基线完全一致。上述第二层信号桥接到 USB 数据铜线的最小投影边缘间距为 0.425 mm；0.2 mm 的信号对地填铜间距不会切入这些 USB 线的正下方。原始导线长度总和包含连接器支路，不能当作差分电气延迟的测量结果。
+USB D+/D− track/via geometry is exactly preserved from the frozen LDL1117 baseline. Minimum projected copper-edge distance from the listed layer-2 signal bridges to USB data traces is 0.425 mm; the 0.2 mm signal-to-GND fill clearance does not cut directly under those USB traces. Raw summed conductor lengths include connector branches and are not a differential electrical-delay measurement.
 
 所有原先默认关闭的五类可选 DRC 提示在新工程中均已打开，没有排除项。剩余 4 项警告逐条记录在 [warning-review.json](../../validation/prototype2/warning-review.json)，与 PCB 哈希绑定：主板两个过孔旁接、C 一个过孔旁接均有真实铜重叠且通过间距/连通检查；强行对中心会侵占邻网空间。另一项是主板 U5 TPS259630DDAR eFuse 的 SMD 接地裸露焊盘 9 内置金属化散热孔，触发“应为通孔器件”的启发式提示；实际仍按 SMD 装配。警告继续可见，没有隐藏规则。
 

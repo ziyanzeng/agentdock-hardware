@@ -2,26 +2,32 @@
   "configuration": "1 mainboard + 1 voice-a + 1 voice-c + 1 mic-a; operate A or C, never both",
   "cad_sha256": {
     "pcb/prototype2/mainboard/mainboard.kicad_sch": "9a7b6488ddc342cd7e164ee7c0eed70efb35330203b9b544f3a53d2477a9d189",
-    "pcb/prototype2/mainboard/mainboard.kicad_pcb": "509750f48231c8f79d99e347ee132395eb5f43426232b5ea2b3afa1b8ea8d7a6",
-    "pcb/prototype2/voice-a/voice-a.kicad_sch": "6eb04b04dafb0d3d6e41e2d1e4933007efaed745916220043d296ea44eba06b2",
-    "pcb/prototype2/voice-a/voice-a.kicad_pcb": "dca69dd45095ee4e0a91334cd25601131725cc20d8cc04c998f9035e5bf55a27",
-    "pcb/prototype2/voice-c/voice-c.kicad_sch": "d92549d234e4119188128ab91a8a3bebf3590d53ab465f09f197ec51c8d68802",
-    "pcb/prototype2/voice-c/voice-c.kicad_pcb": "4460841ba7fabea15b2d80d21d2575e72375e8048d8665b5a015aeb0605abf5b",
+    "pcb/prototype2/mainboard/mainboard.kicad_pcb": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630",
+    "pcb/prototype2/voice-a/voice-a.kicad_sch": "842984eb92dd6d1133272cb83874e397700e7feac49ec6d8ad0b6514783e2815",
+    "pcb/prototype2/voice-a/voice-a.kicad_pcb": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7",
+    "pcb/prototype2/voice-c/voice-c.kicad_sch": "fc22d0c02cd855a12733abbecded443f80d0458ae09d5663fc1e8c78a0ed023d",
+    "pcb/prototype2/voice-c/voice-c.kicad_pcb": "b4a9e70e48efab6c2460074182f37d72ef941715ff9f995dfc2ea2ee5a5a328a",
     "pcb/prototype2/mic-a/mic-a.kicad_sch": "bf27fa566bf48b0e21540b53f92dbc15dec74188dc2eb374915c2f9110e2349c",
     "pcb/prototype2/mic-a/mic-a.kicad_pcb": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123"
   },
   "parts": [
     {
       "mpn": "61300211121",
-      "quantity": 1,
+      "quantity": 7,
       "component_ids": [
+        "p2:voice-a:J5",
+        "p2:voice-a:J6",
+        "p2:voice-a:J7",
+        "p2:voice-c:J5",
+        "p2:voice-c:J6",
+        "p2:voice-c:J7",
         "p2:voice-c:J9"
       ],
       "source_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300211121/4846823",
       "source_checked": "2026-10-22",
       "school_status": "not_collected; submit TA form if school route is chosen",
       "inventory_credit": 0,
-      "quantity_to_secure": 1,
+      "quantity_to_secure": 7,
       "price_usd": 0.13,
       "procurement_status": "not_ordered_for_prototype2"
     },
@@ -927,25 +933,6 @@
       "procurement_status": "not_ordered_for_prototype2"
     },
     {
-      "mpn": "TL2201EEYA",
-      "quantity": 6,
-      "component_ids": [
-        "p2:voice-a:SW1",
-        "p2:voice-a:SW2",
-        "p2:voice-a:SW3",
-        "p2:voice-c:SW1",
-        "p2:voice-c:SW2",
-        "p2:voice-c:SW3"
-      ],
-      "source_url": "https://www.digikey.com/en/products/detail/e-switch/TL2201EEYA/1805496",
-      "source_checked": "2026-10-22",
-      "school_status": "not_collected; submit TA form if school route is chosen",
-      "inventory_credit": 0,
-      "quantity_to_secure": 6,
-      "price_usd": 1.01,
-      "procurement_status": "not_ordered_for_prototype2"
-    },
-    {
       "mpn": "TLV9062IDR",
       "quantity": 1,
       "component_ids": [
@@ -1060,7 +1047,8 @@
       "price_usd": 4.67,
       "procurement_status": "not_ordered_for_prototype2",
       "note": "Shared 127 mm / 30-way FFC; power-off A/C swap",
-      "optional": false
+      "optional": false,
+      "selection_status": "selected"
     },
     {
       "mpn": "0150200095",
@@ -1073,7 +1061,8 @@
       "price_usd": 4.11,
       "procurement_status": "not_ordered_for_prototype2",
       "note": "30 mm / 10-way FFC for A microphone carrier",
-      "optional": false
+      "optional": false,
+      "selection_status": "selected"
     },
     {
       "mpn": "AOM-5024L-HD-R",
@@ -1086,20 +1075,22 @@
       "price_usd": 4.58,
       "procurement_status": "not_ordered_for_prototype2",
       "note": "C offboard microphone; shielded lead <=100 mm",
-      "optional": false
+      "optional": false,
+      "selection_status": "selected"
     },
     {
-      "mpn": "320.08BLK",
-      "quantity": 6,
+      "mpn": "FB15ANEP4",
+      "quantity": 3,
       "component_ids": [],
-      "source_url": "https://www.digikey.com/en/products/detail/e-switch/320-08BLK/1803863",
+      "source_url": "https://www.digikey.com/en/products/detail/nkk-switches/FB15ANEP4/1058249",
       "source_checked": "2026-10-22",
       "inventory_credit": 0,
-      "quantity_to_secure": 6,
-      "price_usd": 1.0,
+      "quantity_to_secure": 3,
+      "price_usd": 9.12,
       "procurement_status": "not_ordered_for_prototype2",
-      "note": "Optional caps for six TL2201 Y actuators; confirm final enclosure clearance",
-      "optional": true
+      "note": "Recommended external gold-contact detectors, shared between A/C; printed latch/mechanical review pending",
+      "optional": false,
+      "selection_status": "mechanical_review_pending"
     }
   ],
   "reuse": [

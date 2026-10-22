@@ -54,6 +54,7 @@ gui = read('validation/prototype2/gui-review.json')
 assert set(gui['projects']) == set(PROJECTS)
 assert all(p['schematic'] and p['pcb'] and p['three_d'] for p in gui['projects'].values())
 current(gui['pcb_sha256'])
+current(gui['schematic_sha256'])
 
 inputs_to_bind = {}
 for folder in ['pcb/prototype2', 'bom/prototype2', 'components/prototype2', 'docs/prototype2']:
@@ -68,9 +69,11 @@ report = dict(
     branch='hw/prototype2-modular-voice', baseline_commit=baseline['baseline_commit'],
     kicad_version='10.0.6', projects=evidence,
     independent_checks=len(audit['checks']), frozen_files=len(baseline['files']),
-    fitted_pcb_components=258, kit_mpns=len(kit['parts']),
+    fitted_pcb_components=sum(sum(row['quantity'] for row in read(f'bom/prototype2/{name}.json')) for name in PROJECTS), kit_mpns=len(kit['parts']),
     source_review='Exact parts and MOQ1 indexed stock checked; not live reserved inventory.',
     cad_complete=True, bom_complete=True, user_review_pending=True,
+    enclosure_controls='Printed 6-10 mm latch plus FB15ANEP4 detector recommended; mechanical review pending',
+    enclosure_finalized=False,
     physical_validation_performed=False, fabrication_ready=False,
     firmware_implemented=False, purchasing_authorized=False, main_merge_authorized=False,
     input_sha256=inputs_to_bind,

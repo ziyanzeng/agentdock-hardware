@@ -1,0 +1,42 @@
+{
+  "component_id": "p2:enclosure:slot-detector",
+  "mpn": "FB15ANEP4",
+  "quantity": 3,
+  "shared_between": [
+    "voice-a",
+    "voice-c"
+  ],
+  "status": "recommended; mechanical review pending; not ordered",
+  "datasheet_reference": "P2DS37",
+  "symbol": "normally-open dry contact; see docs/prototype2/enclosure-controls.md",
+  "pcb_footprint": null,
+  "mounting": "Offboard M5x0.5 bushing, 5.3mm panel cutout, panel <=2.8mm; two solder turret terminals",
+  "three_d_model": "components/prototype2/models/envelopes/FB15ANEP4_clearance_only.step",
+  "model_type": "conservative D8x25 envelope, not manufacturer CAD",
+  "mechanical_targets_mm": {
+    "total_travel": 8,
+    "allowed_total_travel_range": [
+      6,
+      10
+    ],
+    "stable_height_difference_target": [
+      5,
+      6
+    ]
+  },
+  "electrical": {
+    "pcb_headers": [
+      "J5",
+      "J6",
+      "J7"
+    ],
+    "pin_1": "KEYn_CONTACT",
+    "pin_2": "GND",
+    "closed_current_ma": 0.3,
+    "closed_schmitt_input_v": 0.3,
+    "closed_expander_bit": 1,
+    "gold_contact_min_current_ma": 0.1
+  },
+  "enclosure_finalized": false,
+  "physical_fit_verified": false
+}

@@ -225,31 +225,6 @@
     "physical_fit_verified": false
   },
   {
-    "mpn": "TL2201EEYA",
-    "footprint": "Prototype2:TL2201EEYA",
-    "source_reference": "P2DS08",
-    "source": {
-      "id": "P2DS08",
-      "mpn": "TL2201EEYA",
-      "publisher": "E-Switch",
-      "url": "https://configured-product-images.s3.amazonaws.com/2D/specs/TL2201EEYA.pdf",
-      "path": "components/prototype2/datasheets/TL2201EEYA.pdf",
-      "status": "downloaded",
-      "retrieved_utc": "2026-10-22T17:26:45.276855+00:00",
-      "bytes": 194052,
-      "sha256": "8a9ef45aeae748ec1eebf8dbc6229b8f31588580e1cc3526ea4e48548824c63b"
-    },
-    "package_review": "Exact Y actuator, E latching, DPDT. Custom six-hole footprint follows manufacturer drawing; official TL2201xxYA STEP is shared Y geometry.",
-    "envelope": "vendor",
-    "procurement_url": "https://www.digikey.com/en/products/detail/e-switch/TL2201EEYA/1805496",
-    "procurement_basis": "DigiKey indexed product page; not a live cart reservation",
-    "stock_observed": 6244,
-    "moq": 1,
-    "model_status": "vendor STEP",
-    "checked": "2026-10-22",
-    "physical_fit_verified": false
-  },
-  {
     "mpn": "GRM219R71E105KA88D",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
     "source_reference": "P2DS30",

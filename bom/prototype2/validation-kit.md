@@ -4,11 +4,11 @@
 
 Configuration: 1 mainboard + 1 A + 1 C + 1 microphone carrier. Swap A/C with power disconnected and operate one at a time. Every quantity below remains to be secured; no Prototype 2 orders or available-stock allocations are asserted. School parts have not been collected; submit the TA request form first.
 
-258 fitted PCB components, plus the listed cables, C offboard microphone and optional button caps. Prototype 1 ordered quantities are not subtracted to avoid allocating the same part twice; reconcile physical spares before an order. Per-board BOMs retain DNP and PCB features.
+258 fitted PCB components, plus the listed cables, C offboard microphone and three external contact detectors (mechanical review pending). Prototype 1 ordered quantities are not subtracted to avoid allocating the same part twice; reconcile physical spares before an order. Per-board BOMs retain DNP and PCB features.
 
 | Exact MPN | To secure | Board demand / use | Sourcing basis |
 |---|---:|---|---|
-| [61300211121](<https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300211121/4846823>) | 1 | voice-c: 1 | MOQ 1, Bag, indexed stock 430357, 2026-10-22 |
+| [61300211121](<https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300211121/4846823>) | 7 | voice-a: 3, voice-c: 4 | MOQ 1, Bag, indexed stock 430357, 2026-10-22 |
 | [61300311121](<https://www.digikey.com/en/products/detail/wurth-electronics-inc/61300311121/732-5316-ND/4846825>) | 6 | voice-a: 3, voice-c: 3 | MOQ 1, Bag, indexed stock 171552, 2026-10-22 |
 | [61300511121](<https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300511121/4846831>) | 1 | mainboard: 1 | Prototype 1 exact-part record; recheck before order |
 | [61300611121](<https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300611121/4846833>) | 3 | mainboard: 3 | Prototype 1 exact-part record; recheck before order |
@@ -60,7 +60,6 @@ Configuration: 1 mainboard + 1 A + 1 C + 1 microphone carrier. Swap A/C with pow
 | [STM32G431RBT6](<https://www.st.com/en/microcontrollers-microprocessors/stm32g431rb.html>) | 1 | mainboard: 1 | Prototype 1 exact-part record; recheck before order |
 | [TCA9539PWR](<https://www.digikey.com/en/products/detail/texas-instruments/TCA9539PWR/2139129>) | 2 | voice-a: 1, voice-c: 1 | MOQ 1, Cut Tape, indexed stock 36417, 2026-10-22 |
 | [TL1105AF100Q](<https://www.digikey.com/en/products/detail/e-switch/TL1105AF100Q/378961>) | 4 | voice-a: 2, voice-c: 2 | MOQ 1, Bulk, indexed stock 240, 2026-10-22 |
-| [TL2201EEYA](<https://www.digikey.com/en/products/detail/e-switch/TL2201EEYA/1805496>) | 6 | voice-a: 3, voice-c: 3 | MOQ 1, Bulk, indexed stock 6244, 2026-10-22 |
 | [TLV9062IDR](<https://www.digikey.com/en/products/detail/texas-instruments/TLV9062IDR/7364940>) | 1 | voice-c: 1 | MOQ 1, Cut Tape, indexed stock 12362, 2026-10-22 |
 | [TPD2E2U06DRLR](<https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710>) | 6 | mainboard: 2, voice-a: 2, voice-c: 2 | MOQ 1, Cut Tape, indexed stock 87875, 2026-10-22 |
 | [TPS22918DBVT](<https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVT/5979972>) | 1 | mainboard: 1 | Prototype 1 exact-part record; recheck before order |
@@ -71,9 +70,9 @@ Configuration: 1 mainboard + 1 A + 1 C + 1 microphone carrier. Swap A/C with pow
 | [0150200323](<https://www.digikey.com/en/products/detail/molex/0150200323/2972432>) | 1 | Shared 127 mm / 30-way FFC; power-off A/C swap | MOQ 1, Bag, indexed stock 4484, 2026-10-22 |
 | [0150200095](<https://www.digikey.com/en/products/detail/molex/0150200095/2817184>) | 1 | 30 mm / 10-way FFC for A microphone carrier | MOQ 1, Bag, indexed stock 381, 2026-10-22 |
 | [AOM-5024L-HD-R](<https://www.digikey.com/en/products/detail/pui-audio-inc/AOM-5024L-HD-R/7898328>) | 1 | C offboard microphone; shielded lead <=100 mm | MOQ 1, Bulk, indexed stock 12413, 2026-10-22 |
-| [320.08BLK](<https://www.digikey.com/en/products/detail/e-switch/320-08BLK/1803863>) | 6 | Optional; Optional caps for six TL2201 Y actuators; confirm final enclosure clearance | MOQ 1, Bulk, indexed stock 28, 2026-10-22 |
+| [FB15ANEP4](<https://www.digikey.com/en/products/detail/nkk-switches/FB15ANEP4/1058249>) | 3 | Recommended external gold-contact detectors, shared between A/C; printed latch/mechanical review pending | MOQ 1, Tray, indexed stock 61, 2026-10-22 |
 
-Reuse three Hall probes and their existing leads, three motor/ULN2003 assemblies and three NFC modules; do not purchase these again. Wired and board-mounted buttons are alternatives; optional wired-button headers are DNP. Shielded microphone wire, mating housings and enclosure fasteners remain length/assembly-dependent supplies, not frozen PCB footprints.
+Reuse three Hall probes and their existing leads, three motor/ULN2003 assemblies and three NFC modules; do not purchase these again. J5/J6/J7 external slot headers are fitted; board SW1–SW3 are removed. Optional J8 remote record header remains DNP. Shielded microphone wire, mating housings and enclosure fasteners remain length/assembly-dependent supplies, not frozen PCB footprints.
 
 Stock is indexed DigiKey product-page evidence with crawl age, not a live cart reservation. Exact suffixes, packaging and source links are in [procurement records](procurement.json); see [component/package review](../../components/prototype2/README.md). GRM219R71E105KA88D is available but NRND; this iteration retains the reviewed footprint and requires a separate longevity review.
 

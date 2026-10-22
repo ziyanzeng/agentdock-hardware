@@ -4,11 +4,11 @@
 
 配置：1 主板＋1 A＋1 C＋1 麦克风载板。A/C 断电替换，运行时只装一种。以下为全部仍需获取的毛需求，尚未下单或确认本轮库存。学校元件均未领取，学校路线需先向 TA 提交表单。
 
-258 个拟装 PCB 元件，另列排线、C 的外置麦克风和可选按钮帽。表中不扣减 Prototype 1 已订购量，以免重复占用；逐项复核实际余料后再下单。DNP 与测试焊盘/安装孔见分板 BOM。
+258 个拟装 PCB 元件，另列排线、C 的外置麦克风和三颗外接检测触点（机械复核待完成）。表中不扣减 Prototype 1 已订购量，以免重复占用；逐项复核实际余料后再下单。DNP 与测试焊盘/安装孔见分板 BOM。
 
 | Exact MPN | 需获取 | 分板需求／用途 | 采购依据 |
 |---|---:|---|---|
-| [61300211121](<https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300211121/4846823>) | 1 | voice-c: 1 | MOQ 1, Bag, indexed stock 430357, 2026-10-22 |
+| [61300211121](<https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300211121/4846823>) | 7 | voice-a: 3, voice-c: 4 | MOQ 1, Bag, indexed stock 430357, 2026-10-22 |
 | [61300311121](<https://www.digikey.com/en/products/detail/wurth-electronics-inc/61300311121/732-5316-ND/4846825>) | 6 | voice-a: 3, voice-c: 3 | MOQ 1, Bag, indexed stock 171552, 2026-10-22 |
 | [61300511121](<https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300511121/4846831>) | 1 | mainboard: 1 | Prototype 1 exact-part record; recheck before order |
 | [61300611121](<https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300611121/4846833>) | 3 | mainboard: 3 | Prototype 1 exact-part record; recheck before order |
@@ -60,7 +60,6 @@
 | [STM32G431RBT6](<https://www.st.com/en/microcontrollers-microprocessors/stm32g431rb.html>) | 1 | mainboard: 1 | Prototype 1 exact-part record; recheck before order |
 | [TCA9539PWR](<https://www.digikey.com/en/products/detail/texas-instruments/TCA9539PWR/2139129>) | 2 | voice-a: 1, voice-c: 1 | MOQ 1, Cut Tape, indexed stock 36417, 2026-10-22 |
 | [TL1105AF100Q](<https://www.digikey.com/en/products/detail/e-switch/TL1105AF100Q/378961>) | 4 | voice-a: 2, voice-c: 2 | MOQ 1, Bulk, indexed stock 240, 2026-10-22 |
-| [TL2201EEYA](<https://www.digikey.com/en/products/detail/e-switch/TL2201EEYA/1805496>) | 6 | voice-a: 3, voice-c: 3 | MOQ 1, Bulk, indexed stock 6244, 2026-10-22 |
 | [TLV9062IDR](<https://www.digikey.com/en/products/detail/texas-instruments/TLV9062IDR/7364940>) | 1 | voice-c: 1 | MOQ 1, Cut Tape, indexed stock 12362, 2026-10-22 |
 | [TPD2E2U06DRLR](<https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710>) | 6 | mainboard: 2, voice-a: 2, voice-c: 2 | MOQ 1, Cut Tape, indexed stock 87875, 2026-10-22 |
 | [TPS22918DBVT](<https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVT/5979972>) | 1 | mainboard: 1 | Prototype 1 exact-part record; recheck before order |
@@ -71,9 +70,9 @@
 | [0150200323](<https://www.digikey.com/en/products/detail/molex/0150200323/2972432>) | 1 | Shared 127 mm / 30-way FFC; power-off A/C swap | MOQ 1, Bag, indexed stock 4484, 2026-10-22 |
 | [0150200095](<https://www.digikey.com/en/products/detail/molex/0150200095/2817184>) | 1 | 30 mm / 10-way FFC for A microphone carrier | MOQ 1, Bag, indexed stock 381, 2026-10-22 |
 | [AOM-5024L-HD-R](<https://www.digikey.com/en/products/detail/pui-audio-inc/AOM-5024L-HD-R/7898328>) | 1 | C offboard microphone; shielded lead <=100 mm | MOQ 1, Bulk, indexed stock 12413, 2026-10-22 |
-| [320.08BLK](<https://www.digikey.com/en/products/detail/e-switch/320-08BLK/1803863>) | 6 | 可选；Optional caps for six TL2201 Y actuators; confirm final enclosure clearance | MOQ 1, Bulk, indexed stock 28, 2026-10-22 |
+| [FB15ANEP4](<https://www.digikey.com/en/products/detail/nkk-switches/FB15ANEP4/1058249>) | 3 | Recommended external gold-contact detectors, shared between A/C; printed latch/mechanical review pending | MOQ 1, Tray, indexed stock 61, 2026-10-22 |
 
-复用：3 个 Hall 探头及原线束、3 套电机及外置 ULN2003 模块、3 个 NFC 模块；本表不重复采购。线接按钮与板载按钮二选一，备用线接排针默认 DNP。屏蔽麦克风导线、配对插壳和外壳紧固件按最终装配长度选定；不属于已冻结 PCB 封装。
+复用：3 个 Hall 探头及原线束、3 套电机及外置 ULN2003 模块、3 个 NFC 模块；本表不重复采购。J5/J6/J7 线接槽位接口默认装配；板载 SW1–SW3 已删除。J8 远程录音接口仍为 DNP。屏蔽麦克风导线、配对插壳和外壳紧固件按最终装配长度选定；不属于已冻结 PCB 封装。
 
 库存来自 DigiKey 产品页检索记录，含抓取时效；不是购物车实时保留。准确后缀、包装和采购页见 [采购记录](procurement.json)，资料与封装审核见 [器件索引](../../components/prototype2/README.zh-CN.md)。GRM219R71E105KA88D 可采购但 NRND；本轮沿用已审核封装，长期供货另行复核。
 

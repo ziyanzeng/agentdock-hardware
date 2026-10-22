@@ -44,7 +44,7 @@ def objects(n):
 def run(n,start,ls,target,w):
  step=.1;a=start;starttime=time.time()
  # Use a local window when possible, expanding with both endpoints and target bounds.
- bb=target.bounds;lo_x=max(50.7,min(a[0],bb[0])-20);hi_x=min(109.3,max(a[0],bb[2])+20);lo_y=max(50.7,min(a[1],bb[1])-20);hi_y=min(149.3,max(a[1],bb[3])+20)
+ bb=target.bounds;lo_x=max(50.7,min(a[0],bb[0])-20);hi_x=min(109.3,max(a[0],bb[2])+20);lo_y=max(50.7,min(a[1],bb[1])-20);hi_y=min(109.3 if o=='voice-a' else 149.3,max(a[1],bb[3])+20)
  ox=a[0]-math.floor((a[0]-lo_x)/step)*step;oy=a[1]-math.floor((a[1]-lo_y)/step)*step
  xs=np.arange(ox,hi_x,step);ys=np.arange(oy,hi_y,step);xx,yy=np.meshgrid(xs,ys);pts=shapely.points(xx,yy);ny,nx=xx.shape
  if nx==0 or ny==0:return False

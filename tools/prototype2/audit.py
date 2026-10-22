@@ -35,7 +35,10 @@ for n,ref in [('mainboard','R51'),('voice-c','R41')]:
  vals={f.GetReference():f.GetValue() for f in boards[n].GetFootprints()};equal(n+' '+ref+' ADC isolation value',vals[ref],'1k 1%' if n=='mainboard' else '100 1%')
 for n in ['voice-a','voice-c']:
  subset(n+' Schmitt channels and unused input bias',n,'U2',{'1':'KEY1_RC','2':'SEL1','3':'KEY2_RC','4':'SEL2','5':'KEY3_RC','6':'SEL3','7':'GND','8':'REC_KEY','9':'KEY4_RC','11':'GND','13':'GND','14':'3V3_LOGIC'})
- for i in range(1,4):subset(n+' latching contact '+str(i),n,'SW'+str(i),{'2':f'KEY{i}_CONTACT','3':'GND'})
+ for i in range(1,4):
+  subset(n+' external slot contact '+str(i),n,'J'+str(i+4),{'1':f'KEY{i}_CONTACT','2':'GND'})
+  equal(n+' no board-mounted slot switch '+str(i),'SW'+str(i) in pads[n],False)
+  equal(n+' external slot header fitted '+str(i),next(f for f in boards[n].GetFootprints() if f.GetReference()=='J'+str(i+4)).IsDNP(),False)
  subset(n+' ID bit 0',n,'R23',{'1':'BOARD_ID0','2':'3V3_LOGIC' if n=='voice-a' else 'GND'})
  subset(n+' ID bit 1',n,'R24',{'1':'BOARD_ID1','2':'GND' if n=='voice-a' else '3V3_LOGIC'})
  subset(n+' Hall ESD 1/2',n,'U4',{'3':'HALL1_RAW','4':'GND','5':'HALL2_RAW'})
@@ -52,6 +55,12 @@ for n,b in boards.items():
  paths=[str(path[1]) for x in fields(s,'symbol') for ins in fields(x,'instances') for project in fields(ins,'project') for path in fields(project,'path')]
  equal(n+' schematic instance root paths',sorted(set(paths)),['/'+root])
  equal(n+' copper layer count',b.GetCopperLayerCount(),2 if n=='mic-a' else 4)
+ edge_points=[mm(pt) for g in b.GetDrawings() if g.GetLayer()==k.Edge_Cuts for pt in [g.GetStart(),g.GetEnd()]]
+ equal(n+' board outline dimensions mm',[round(max(pt[i] for pt in edge_points)-min(pt[i] for pt in edge_points),3) for i in [0,1]],{'mainboard':[60.,100.],'voice-a':[60.,60.],'voice-c':[60.,100.],'mic-a':[15.,20.]}[n])
+ if n!='mic-a':
+  ident=[g for g in b.GetDrawings() if isinstance(g,k.PCB_TEXT) and g.GetText().startswith('Team 17')]
+  equal(n+' version/date marking',[g.GetText() for g in ident],['Team 17\n'+{'mainboard':'v0.2.0','voice-a':'v0.2.1a','voice-c':'v0.2.1b'}[n]+'\n20261022'])
+  equal(n+' inherited silk typography',[(mm(g.GetTextSize()),k.ToMM(g.GetTextThickness()),g.IsBold()) for g in ident],[([1.,1.],.25,True)])
  rules=read(P/n/(n+'.kicad_pro'))['board']['design_settings']
  equal(n+' no ignored DRC categories',[key for key,val in rules['rule_severities'].items() if val=='ignore'],[])
  equal(n+' no DRC exclusions',rules.get('drc_exclusions',[]),[])

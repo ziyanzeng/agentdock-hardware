@@ -27,9 +27,9 @@
 | p2:voice-a:J2 | 1 | fitted | REMOTE_3P | 61300311121 | Prototype2:WR_PHD_61300311121 |
 | p2:voice-a:J3 | 1 | fitted | REMOTE_3P | 61300311121 | Prototype2:WR_PHD_61300311121 |
 | p2:voice-a:J4 | 1 | fitted | REMOTE_3P | 61300311121 | Prototype2:WR_PHD_61300311121 |
-| p2:voice-a:J5 | 0 | DNP | REMOTE_2P | 61300211121 | Prototype2:WR_PHD_61300211121 |
-| p2:voice-a:J6 | 0 | DNP | REMOTE_2P | 61300211121 | Prototype2:WR_PHD_61300211121 |
-| p2:voice-a:J7 | 0 | DNP | REMOTE_2P | 61300211121 | Prototype2:WR_PHD_61300211121 |
+| p2:voice-a:J5 | 1 | fitted | REMOTE_2P | 61300211121 | Prototype2:WR_PHD_61300211121 |
+| p2:voice-a:J6 | 1 | fitted | REMOTE_2P | 61300211121 | Prototype2:WR_PHD_61300211121 |
+| p2:voice-a:J7 | 1 | fitted | REMOTE_2P | 61300211121 | Prototype2:WR_PHD_61300211121 |
 | p2:voice-a:J8 | 0 | DNP | REMOTE_2P | 61300211121 | Prototype2:WR_PHD_61300211121 |
 | p2:voice-a:J9 | 1 | fitted | FH12-10S-0.5SH(55) | FH12-10S-0.5SH(55) | Connector_FFC-FPC:Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal |
 | p2:voice-a:R1 | 1 | fitted | 10k 1% | RC0805FR-0710KL | Resistor_SMD:R_0805_2012Metric |
@@ -64,9 +64,6 @@
 | p2:voice-a:R30 | 1 | fitted | 4.7k 1% | RC0805FR-074K7L | Resistor_SMD:R_0805_2012Metric |
 | p2:voice-a:R31 | 1 | fitted | 4.7k 1% | RC0805FR-074K7L | Resistor_SMD:R_0805_2012Metric |
 | p2:voice-a:R32 | 1 | fitted | 100k 1% | RC0805FR-07100KL | Resistor_SMD:R_0805_2012Metric |
-| p2:voice-a:SW1 | 1 | fitted | TL2201EEYA | TL2201EEYA | Prototype2:TL2201EEYA |
-| p2:voice-a:SW2 | 1 | fitted | TL2201EEYA | TL2201EEYA | Prototype2:TL2201EEYA |
-| p2:voice-a:SW3 | 1 | fitted | TL2201EEYA | TL2201EEYA | Prototype2:TL2201EEYA |
 | p2:voice-a:SW4 | 1 | fitted | RECORD / STOP | TL1105AF100Q | Button_Switch_THT:SW_PUSH_6mm_H5mm |
 | p2:voice-a:SW5 | 1 | fitted | RESET | TL1105AF100Q | Button_Switch_THT:SW_PUSH_6mm_H5mm |
 | p2:voice-a:U1 | 1 | fitted | TCA9539PWR | TCA9539PWR | Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm |

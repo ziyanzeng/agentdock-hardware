@@ -208,5 +208,17 @@
     "model_kind": "conservative clearance envelope; not manufacturer STEP",
     "origin": "body centre at PCB surface; not pad-1",
     "limitations": "No pins, toleranced lead geometry, latch motion, button travel or cable bend. Do not use as a soldering/fabrication drawing."
+  },
+  {
+    "id": "FB15ANEP4_clearance_only",
+    "path": "components/prototype2/models/envelopes/FB15ANEP4_clearance_only.step",
+    "sha256": "cad466d7064f4289f0c0aa18259614be1d24681641388889d8242380736f5fd6",
+    "kind": "conservative clearance envelope, not vendor CAD",
+    "dimensions_mm": {
+      "diameter": 8,
+      "height": 25
+    },
+    "source": "NKK FB family drawing, intentionally enlarged; offboard bracket still unmodelled",
+    "physical_fit_verified": false
   }
 ]

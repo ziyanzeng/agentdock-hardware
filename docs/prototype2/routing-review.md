@@ -9,7 +9,7 @@ Every below-nominal segment is enumerated under width_exceptions in the [indepen
 | Board | Bounded segments | Maximum single length (mm) |
 |---|---:|---:|
 | mainboard | 34 | 1.4250 |
-| voice-a | 9 | 2.5449 |
+| voice-a | 12 | 1.1000 |
 | voice-c | 31 | 2.4360 |
 | mic-a | 4 | 1.4156 |
 

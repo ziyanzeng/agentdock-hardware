@@ -451,41 +451,6 @@
     "model_review": "see components/prototype2/package-review.json; official STEP or labelled envelope; no physical fit claim"
   },
   {
-    "mpn": "TL2201EEYA",
-    "value": "TL2201EEYA",
-    "footprint": "Prototype2:TL2201EEYA",
-    "positions": [
-      {
-        "component_id": "p2:voice-a:SW1",
-        "assembly": "fitted"
-      },
-      {
-        "component_id": "p2:voice-a:SW2",
-        "assembly": "fitted"
-      },
-      {
-        "component_id": "p2:voice-a:SW3",
-        "assembly": "fitted"
-      },
-      {
-        "component_id": "p2:voice-c:SW1",
-        "assembly": "fitted"
-      },
-      {
-        "component_id": "p2:voice-c:SW2",
-        "assembly": "fitted"
-      },
-      {
-        "component_id": "p2:voice-c:SW3",
-        "assembly": "fitted"
-      }
-    ],
-    "procurement_status": "not_ordered",
-    "school_availability": "unconfirmed; nothing collected; TA form required or exact DigiKey fallback",
-    "procurement_review": "exact MPN, MOQ1 packaging, stock and replenishment indexed; not an order",
-    "model_review": "see components/prototype2/package-review.json; official STEP or labelled envelope; no physical fit claim"
-  },
-  {
     "mpn": "GRM219R71E105KA88D",
     "value": "1uF X7R",
     "footprint": "Capacitor_SMD:C_0805_2012Metric",
@@ -559,15 +524,15 @@
     "positions": [
       {
         "component_id": "p2:voice-a:J5",
-        "assembly": "DNP"
+        "assembly": "fitted"
       },
       {
         "component_id": "p2:voice-a:J6",
-        "assembly": "DNP"
+        "assembly": "fitted"
       },
       {
         "component_id": "p2:voice-a:J7",
-        "assembly": "DNP"
+        "assembly": "fitted"
       },
       {
         "component_id": "p2:voice-a:J8",
@@ -575,15 +540,15 @@
       },
       {
         "component_id": "p2:voice-c:J5",
-        "assembly": "DNP"
+        "assembly": "fitted"
       },
       {
         "component_id": "p2:voice-c:J6",
-        "assembly": "DNP"
+        "assembly": "fitted"
       },
       {
         "component_id": "p2:voice-c:J7",
-        "assembly": "DNP"
+        "assembly": "fitted"
       },
       {
         "component_id": "p2:voice-c:J8",

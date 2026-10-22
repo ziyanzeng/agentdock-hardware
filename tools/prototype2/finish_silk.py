@@ -24,7 +24,7 @@ for f in sorted(to_move,key=lambda f:f.GetReference()):
    for a,z in [(x+shift,top-.6-extra),(x+shift,bottom+.6+extra),(left-1.7-extra,y+shift),(right+1.7+extra,y+shift)]:candidates.append((math.hypot(a-x,z-y),a,z))
  for _,a,z in sorted(candidates):
   t.SetPosition(k.VECTOR2I(k.FromMM(a),k.FromMM(z)));bb=t.GetBoundingBox()
-  if k.ToMM(bb.GetX())<50.5 or k.ToMM(bb.GetRight())>109.5 or k.ToMM(bb.GetY())<50.5 or k.ToMM(bb.GetBottom())>149.5:continue
+  if k.ToMM(bb.GetX())<50.5 or k.ToMM(bb.GetRight())>109.5 or k.ToMM(bb.GetY())<50.5 or k.ToMM(bb.GetBottom())>(109.5 if name=='voice-a' else 149.5):continue
   if not any(bb.Intersects(o) for o in obstacles):bb.Inflate(k.FromMM(.15));obstacles.append(bb);break
  else:failed.append(f.GetReference())
 print(name,'moved',len(to_move),'unplaced',failed)
