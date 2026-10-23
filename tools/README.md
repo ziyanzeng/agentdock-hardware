@@ -25,7 +25,15 @@ Exit codes: **0** completed successfully, **1** actual findings or drift, **2** 
 
 Set `KICAD_CLI` and `KICAD_PYTHON` to override discovery. KiCad 10.0.6 is pinned for comparable evidence; version upgrades require a reviewed dependency/evidence change.
 
-## BOM generation
+## Current PCB-reference BOMs
+
+`python3 tools/bom_versions.py` writes the versioned JSON/CSV/Markdown views; `--check` performs a read-only native-CAD, package-family, frozen-baseline and generated-output check. [Assembly entrypoint](../bom/INDEX.md). Do not edit generated tables by hand or reuse old catalog IDs as silk labels.
+
+`tools/bom_workbooks.mjs` creates the two bilingual Excel workbooks with the bundled `@oai/artifact-tool` Node package. Run `node tools/bom_workbooks.mjs /absolute/path/to/repository` in an environment where that package resolves. It renders each sheet under ignored `.local/bom-review/`; inspect those previews and the highlighted C23 rows. It does not alter CAD or original order files. On this Mac, the Codex bundled runtime supplies the package; no external installation is needed. The portable JSON/CSV audit uses only Python's standard library.
+
+The first-column key is the PCB reference, qualified by the Board column. Fitted/DNP/features, external supplies and per-MPN procurement history have distinct roles. Missing receipt counts remain blank. P2 quantities do not consume P1 inventory without an explicit allocation record.
+
+## Historical catalog export
 
 Install `tools/requirements.txt` in a virtual environment. `openpyxl==3.1.5` is the only export dependency. CSV/XLSX share one normalized row model. Prices remain numeric or missing; formulas compute unit and allocated prices. Simple cached results support file preview, and Excel recalculates on open. XLSX byte identity is not required: integrity checks compare values rather than ZIP timestamps.
 

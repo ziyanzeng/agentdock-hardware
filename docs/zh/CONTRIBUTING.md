@@ -1,6 +1,6 @@
 # 团队协作指南
 
-> 当前采用 v0.1.0 LDO 设计基线。版本标签记录可回溯的设计，不等于制板批准或实测通过；ERC 已清零，严格检查仍因两条已接受 USB 丝印警告退出 1。采购目录为旧快照，新版按位号装配表见 [当前 BOM](../../bom/assembly-v0.1.0.zh-CN.md)。
+> 当前采用 v0.1.0 LDO 设计基线。版本标签记录可回溯的设计，不等于制板批准或实测通过；ERC 已清零，严格检查仍因两条已接受 USB 丝印警告退出 1。采购目录为旧快照，新版按位号装配表见 [分版本丝印 BOM](../../bom/INDEX.zh-CN.md)。
 
 [English](../../CONTRIBUTING.md) · [首页](README.md) · [任务](https://github.com/ziyanzeng/agentdock-hardware/issues)
 
@@ -24,7 +24,7 @@ python3 tools/hw.py status
 ## 更新对应数据源
 
 - 电路：电气含义改变时，同步原生文件、引脚意图和两种语言的接口说明。
-- 元件：先同步当前按位号装配表与原生字段，下单前核对历史采购快照。修改 `bom/catalog.json` 与 `bom/zh-CN.json` 对应 ID；未知价格保持 null。安装文档指定依赖后运行 `python3 tools/hw.py bom`。
+- 元件：使用[分版本丝印 BOM](../../bom/INDEX.zh-CN.md)。板名、位号和封装以原生 CAD 为准；运行 `python3 tools/bom_versions.py`，再按工具文档生成两份 Excel，`--check` 检查漂移。冻结的旧目录、订单／到货证据和 CAD 保留；后续采购变化单独追加带依据的记录。旧 `hw.py bom` 仅重现历史目录视图。
 - 资料：保留来源、适用范围、获取结果和 SHA-256。候选资料不构成选型确认。
 - 状态：修改 `project.json` 的模块、阻塞项及 Issue 链接，再运行 `python3 tools/hw.py docs`。
 - 测试：记录软硬件版本、操作人、接线仪器、限制、实测值和证据；计划中的测试仍为待完成。

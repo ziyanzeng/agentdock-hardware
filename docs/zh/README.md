@@ -1,5 +1,7 @@
 # AgentDock 硬件
 
+**装配找件请按 PCB 丝印使用：**[v0.1.0 BOM](../../bom/v0.1.0/README.zh-CN.md) · [v0.2.0 BOM](../../bom/v0.2.0/README.zh-CN.md) · [BOM 总入口及 Excel](../../bom/INDEX.zh-CN.md)。第一列已改为实际位号，旧目录 Cxx 编号仅供历史追溯。
+
 Prototype 2 的 CAD 与 BOM 在 `hw/prototype2-modular-voice` 分支单独维护：[四板工程](../../pcb/prototype2/README.zh-CN.md)、[验证与预览](../../validation/prototype2/README.zh-CN.md)、[验证套件 BOM](../../bom/prototype2/validation-kit.zh-CN.md)。下方 v0.1.0 文件仍为保留的 Prototype 1 基线。等待用户复核，不自动合并或放行打样。
 
 **v0.1.0：已选定的 LDO 版本，用于三槽 NFC 与电机机械显示桌面设备。**
@@ -30,7 +32,7 @@ AgentDock 将实体 NFC 槽位与软件项目状态、三组机械显示关联�
 | 审阅紧凑分组 | [易读原理图](../../pcb/agentslot_g431_readability_improvement.kicad_sch)、[PDF](../../releases/v0.1.0/mainboard-readable.pdf) |
 | 审阅布局布线 | [正面铜层／丝印](../../releases/v0.1.0/pcb-front.svg)、[USB 修正记录](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md) |
 | 固件和线束 | [当前接口约定](interfaces.md)、[NFC 复位决定](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md) |
-| 准备元件 | [单套 DigiKey 下单清单](../../bom/DIGIKEY_ORDER.zh-CN.md)、[当前 BOM / 学校核领](bom.md)、[v0.1.0 装配快照](../../bom/assembly-v0.1.0.zh-CN.md)、[元件资料](component-index.md) |
+| 准备元件 | [单套 DigiKey 下单清单](../../bom/DIGIKEY_ORDER.zh-CN.md)、[当前装配 BOM](../../bom/INDEX.zh-CN.md)、[学校／缺件清单](../../bom/PROTOTYPE1_REMAINING.zh-CN.md)、[元件资料](component-index.md) |
 | 远端 Hall | [探头工程](../../pcb/hall_probe.kicad_pro)、[紧凑探头 PDF](../../proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf) |
 | 团队任务 | [协作指南](CONTRIBUTING.md)、[Issues](https://github.com/ziyanzeng/agentdock-hardware/issues)、[milestones](https://github.com/ziyanzeng/agentdock-hardware/milestones) |
 

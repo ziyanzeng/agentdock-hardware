@@ -1,5 +1,7 @@
 # Prototype 2 BOM 与采购准备
 
+**当前装配入口：[按实际丝印查找的 v0.2.0 BOM / Excel](../v0.2.0/README.zh-CN.md)。下列分板导出保留设计阶段的来源记录。**
+
 [English](README.md) · [验证套件](validation-kit.zh-CN.md) · [供应记录](procurement.json) · [封装资料审查](../../components/prototype2/package-review.json)
 
 分别提供 [主板](mainboard.zh-CN.md)、[A](voice-a.zh-CN.md)、[C](voice-c.zh-CN.md)、[麦克风载板](mic-a.zh-CN.md) 的原生 CAD BOM。JSON 保留“板名＋位号”稳定 ID、装配/DNP、精确 MPN、来源及旧采购状态。运行 `python3 tools/prototype2/bom.py` 会同时检查原理图和 PCB 的值、封装、DNP 一致。

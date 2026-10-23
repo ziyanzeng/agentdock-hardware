@@ -25,7 +25,15 @@ JSON 带 `schema_version: 1`，`evidence.freshness` 为 current、stale、damage
 
 verify 核对 KiCad 版本，执行 ERC、含原理图一致性的 DRC，再由匹配的 pcbnew 检查几何。运行中输入改变或报告缺失时拒绝新记录。不填铜、不保存设计、不豁免问题、不认证实物；报告中的忽略类别仍需审阅。环境变量 KICAD_CLI/KICAD_PYTHON 可覆盖工具发现；升级 10.0.6 版本需审阅依赖和证据变化。
 
-## BOM 与 CI
+## 当前按丝印装配的 BOM
+
+`python3 tools/bom_versions.py` 生成分版本 JSON/CSV/Markdown；加 `--check` 只读检查原生 CAD、封装族、冻结基线和生成结果漂移。[装配入口](../../bom/INDEX.zh-CN.md)。不要手改生成表或把旧目录编号当成丝印位号。
+
+`tools/bom_workbooks.mjs` 通过随 Codex 提供的 `@oai/artifact-tool` Node 包生成两份双语 Excel。在可解析该包的环境运行 `node tools/bom_workbooks.mjs /仓库绝对路径`。每个工作表预览保存在忽略目录 `.local/bom-review/`，需目视检查，特别是高亮 C23。脚本不改 CAD 或原始订单。本机已有配套运行环境，无需下载新依赖；JSON/CSV 的可移植检查仅使用 Python 标准库。
+
+第一列为实际位号，板名用于区分重名；拟装、DNP、板上结构、板外配件和按型号汇总的采购各有明确范围。未知实收留空；未显式分配库存前，P2 不扣减 P1 订单。
+
+## 历史目录导出与 CI
 
 在虚拟环境安装 tools/requirements.txt，生成依赖仅 openpyxl 3.1.5。CSV/XLSX 使用相同规范行；价格为数字或缺失，公式计算单价与分摊成本。简单缓存便于预览，Excel 打开时重算。检查比较单元格含义，不要求 ZIP 时间戳相同。
 

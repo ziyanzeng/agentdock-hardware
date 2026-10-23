@@ -1,5 +1,7 @@
 # AgentDock Hardware
 
+**Assembly / find parts by PCB silk:** [v0.1.0 BOM](bom/v0.1.0/README.md) · [v0.2.0 BOM](bom/v0.2.0/README.md) · [BOM index and Excel downloads](bom/INDEX.md). The first column now matches the actual PCB reference; old catalog Cxx IDs are historical only.
+
 Prototype 2 CAD and BOM are maintained separately on `hw/prototype2-modular-voice`: [four-board CAD](pcb/prototype2/README.md), [validation and previews](validation/prototype2/README.md), [validation-kit BOM](bom/prototype2/validation-kit.md). The v0.1.0 files below remain the preserved Prototype 1 baseline. Review is pending; no automatic merge or fabrication approval.
 
 **v0.1.0 — the selected LDO design for a three-slot NFC and motor-driven desktop peripheral.**
@@ -30,7 +32,7 @@ Evidence: `current`. ERC **0 errors / 0 warnings**; active DRC **2** (individual
 | Review compact circuit groups | [Readable schematic](pcb/agentslot_g431_readability_improvement.kicad_sch), [PDF](releases/v0.1.0/mainboard-readable.pdf) |
 | Review placement and wiring | [Front copper/Silk SVG](releases/v0.1.0/pcb-front.svg), [USB routing review](proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.md) |
 | Wire firmware and harnesses | [Current interface contract](docs/interfaces.md), [NFC reset decision](proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.md) |
-| Prepare parts | [One-set DigiKey order](bom/DIGIKEY_ORDER.md), [current BOM / school pickup](bom/README.md), [v0.1.0 assembly snapshot](bom/assembly-v0.1.0.md), [component files](components/INDEX.md) |
+| Prepare parts | [One-set DigiKey order](bom/DIGIKEY_ORDER.md), [current assembly BOMs](bom/INDEX.md), [school / remaining parts](bom/PROTOTYPE1_REMAINING.md), [component files](components/INDEX.md) |
 | Review remote Hall heads | [Probe project](pcb/hall_probe.kicad_pro), [compact probe PDF](proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf) |
 | Take a team task | [Contribution guide](CONTRIBUTING.md), [Issues](https://github.com/ziyanzeng/agentdock-hardware/issues), [milestones](https://github.com/ziyanzeng/agentdock-hardware/milestones) |
 
@@ -74,7 +76,7 @@ Use Python 3.11+ and KiCad 10.0.6 with standard libraries. Open `pcb/agentslot_g
 | --- | --- |
 | [pcb/](pcb/README.md) | Current LDO mainboard, review schematic and remote Hall source |
 | [releases/v0.1.0/](releases/v0.1.0/README.md) | Version scope, promotion hashes and release review exports |
-| [bom/](bom/README.md) | Current assembly list plus clearly scoped procurement records |
+| [bom/](bom/INDEX.md) | Separate v0.1.0 / v0.2.0 PCB-reference BOMs and preserved procurement history |
 | [components/](components/README.md) | Datasheets, models and provenance |
 | [mechanical/](mechanical/README.md) | Board/probe placement exports and mechanical acceptance boundaries |
 | [docs/](docs/README.md) | English design and collaboration guidance; Chinese in `docs/zh/` |

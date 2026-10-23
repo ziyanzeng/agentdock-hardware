@@ -1,5 +1,7 @@
 # Prototype 2 BOM and procurement preparation
 
+**Current assembly entry: [v0.2.0 PCB-reference BOM / Excel](../v0.2.0/README.md). The per-board exports below retain design-stage provenance.**
+
 [中文](README.zh-CN.md) · [Validation kit](validation-kit.md) · [Exact supplier observations](procurement.json) · [Package review](../../components/prototype2/package-review.json)
 
 The four native-CAD BOMs are [mainboard](mainboard.md), [A](voice-a.md), [C](voice-c.md) and [microphone carrier](mic-a.md). JSON versions include stable `p2:board:reference` IDs, fitted/DNP state, footprint, exact MPN, source and historical procurement fields. `python3 tools/prototype2/bom.py` regenerates them and checks schematic/PCB value, footprint and DNP agreement.

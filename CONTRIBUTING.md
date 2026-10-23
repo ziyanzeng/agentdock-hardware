@@ -22,7 +22,7 @@ Coordinate in the Issue before editing the same `.kicad_sch` or `.kicad_pcb` fil
 ## Update the right sources
 
 - Design: update native files, reviewed pin intent and both interface documents when electrical meaning changes.
-- Parts: keep the current reference-level assembly list aligned with native fields; reconcile the historical procurement snapshot before orders. Edit `bom/catalog.json` and the matching ID in `bom/zh-CN.json`; preserve unknown prices as null. Run `python3 tools/hw.py bom` after installing the documented dependency.
+- Parts: use the separate [PCB-reference BOMs](bom/INDEX.md). Native CAD owns board references and footprints. Run `python3 tools/bom_versions.py`, then regenerate both workbooks as documented in `tools/README.md`; `--check` verifies generated data. Preserve the frozen Prototype 1 catalog, original order/receipt evidence and CAD; record later procurement changes separately with evidence. The old `hw.py bom` command reproduces historical catalog views only.
 - References: preserve source, applicability, retrieval result and SHA-256. A candidate file does not confirm a part.
 - Status: update `project.json` with the module state, blockers and Issue links. Run `python3 tools/hw.py docs`.
 - Tests: record the hardware/firmware revision, operator, setup, limits, measured result and evidence. Planned tests stay pending.
