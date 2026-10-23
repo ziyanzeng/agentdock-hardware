@@ -1,5 +1,10 @@
 # AgentDock 硬件
 
+**裸板已收到，正在焊接。** [按丝印查找 BOM](../../bom/v0.1.0/README.zh-CN.md) · [Excel](../../bom/v0.1.0/BOM.xlsx) · [过程记录](../../notebooks/tom/README.zh-CN.md)
+
+新版 [v0.2.0 语音](https://github.com/ziyanzeng/agentdock-hardware/tree/hw/v0.2.0-voice) PCB 尚未到手，正在备料；新版 CAD 保持独立。
+
+
 **v0.1.0：已选定的 LDO 版本，用于三槽 NFC 与电机机械显示桌面设备。**
 
 [English](../../README.md) · [版本说明](../../releases/v0.1.0/README.zh-CN.md) · [当前状态](STATUS.md) · [快速开始](getting-started.md) · [Agent 入口](agents.md)
@@ -12,11 +17,9 @@
 AgentDock 将实体 NFC 槽位与软件项目状态、三组机械显示关联。STM32G431RBT6 主板连接三块外置电机驱动板、三块 MFRC522 读卡板和三个远端 Hall 探头；硬件、固件与主机软件各自维护仓库及验收记录。
 
 <!-- status:start -->
-**v0.1.0 设计基线 · 尚未达到制造条件 · 未进行实物验证。**
+**v0.1.0 LDO：PCB 已收，焊接中；实物验证待执行。**
 
-证据状态：`current`。ERC **0 错误 / 0 警告**；DRC 活动问题 **2**（逐项忽略 **0**），未连线 **0**，一致性问题 **0**。
-
-[检查记录](../../validation/verification.json) · [当前状态](../../STATUS.md)
+ERC 0 errors; DRC 2 findings; unconnected 0. Evidence: `current`. [Native reports](../../validation/verification.json) · [Status](../../STATUS.md)
 
 <!-- status:end -->
 
@@ -26,13 +29,13 @@ AgentDock 将实体 NFC 槽位与软件项目状态、三组机械显示关联�
 | --- | --- |
 | 修改主板 | [KiCad 工程](../../pcb/agentslot_g431.kicad_pro)、[源原理图](../../pcb/agentslot_g431.kicad_sch)、[PCB](../../pcb/agentslot_g431.kicad_pcb) |
 | 审阅紧凑分组 | [易读原理图](../../pcb/agentslot_g431_readability_improvement.kicad_sch)、[PDF](../../releases/v0.1.0/mainboard-readable.pdf) |
-| 审阅布局布线 | [正面铜层／丝印](../../releases/v0.1.0/pcb-front.svg)、[USB 修正记录](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md) |
-| 固件和线束 | [当前接口约定](interfaces.md)、[NFC 复位决定](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md) |
-| 准备元件 | [单套 DigiKey 下单清单](../../bom/DIGIKEY_ORDER.zh-CN.md)、[当前 BOM / 学校核领](bom.md)、[v0.1.0 装配快照](../../bom/assembly-v0.1.0.zh-CN.md)、[元件资料](component-index.md) |
-| 远端 Hall | [探头工程](../../pcb/hall_probe.kicad_pro)、[紧凑探头 PDF](../../proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf) |
+| 审阅布局布线 | [正面铜层／丝印](../../releases/v0.1.0/pcb-front.svg)、[USB 修正记录](../../archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md) |
+| 固件和线束 | [当前接口约定](interfaces.md)、[NFC 复位决定](../../archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md) |
+| 准备元件 | [按丝印查找 BOM](../../bom/v0.1.0/README.zh-CN.md)、[Excel 及规格汇总](../../bom/v0.1.0/BOM.xlsx)、[元件资料](component-index.md) |
+| 远端 Hall | [探头工程](../../pcb/hall_probe.kicad_pro)、[紧凑探头 PDF](../../archive/proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf) |
 | 团队任务 | [协作指南](CONTRIBUTING.md)、[Issues](https://github.com/ziyanzeng/agentdock-hardware/issues)、[milestones](https://github.com/ziyanzeng/agentdock-hardware/milestones) |
 
-当前设计源已提升至 `pcb/`。`proposals/` 中的 LDO 保留为已审阅的提升来源，Buck 为替代方案研究；不要继续把方案副本当作主板修改。[版本清单](../../releases/v0.1.0/manifest.json)记录来源及哈希。
+当前设计源已提升至 `pcb/`。`archive/proposals/` 中的 LDO 保留为已审阅的提升来源，Buck 为替代方案研究；不要继续把方案副本当作主板修改。[版本清单](../../releases/v0.1.0/manifest.json)记录来源及哈希。
 
 ## 系统关系
 
@@ -77,7 +80,8 @@ python3 -m unittest discover -s tools/tests
 | [mechanical/](mechanical.md) | 主板／探头摆件导出及机械验收边界 |
 | [docs/](index.md) | 英文设计协作规范，中文位于 docs/zh/ |
 | [validation/](validation.md) | 原生报告、引脚意图及哈希验证 |
-| [proposals/power-options/](../../proposals/power-options/README.zh-CN.md) | A/B 电源历史研究与推算 |
+| [archive/](../../archive/README.md) | 电源与语音历史方案、旧表及原始记录 |
+| [notebooks/tom/](../../notebooks/tom/README.zh-CN.md) | 设计过程、取舍和最终报告材料 |
 | [tools/](tools.md) | 状态、一致性、原生验证及文档生成 |
 
 ## 版本范围和下一步
@@ -86,9 +90,9 @@ python3 -m unittest discover -s tools/tests
 - [x] 包含电源保护、电机/NFC/Hall、调试、LED 及测试点。
 - [x] 通过布局改善 USB，保留主动 NFC 复位与内部 USB-C Rd。
 - [ ] 补齐准确接口／LED 采购，完成模组偏置、线束与三读卡器测试。
-- [ ] 制板前验证 Mac 供电许可、LDO 温升、三电机同时工作、USB 叠层及机械装配。
+- [ ] 完整上电前验证 Mac 供电许可、LDO 温升、三电机同时工作、USB 叠层及机械装配。
 
-此版本标记已确认的**设计基线**，不包含制造文件或实物验收。旧 R1 导出为历史资料；电源补全前的板子可从 [r1-pre-power-tbd-20260928](https://github.com/ziyanzeng/agentdock-hardware/tree/r1-pre-power-tbd-20260928)恢复。[TBD 文档](../../TBD.zh-CN.md)记录该历史快照，不表示 v0.1.0 仍缺这些电路。
+版本 tag 记录原始**设计基线**。目前裸板已到手，正在焊接，完整实物验收仍待执行。旧 R1 导出为历史资料；电源补全前的板子可从 [r1-pre-power-tbd-20260928](https://github.com/ziyanzeng/agentdock-hardware/tree/r1-pre-power-tbd-20260928)恢复。[TBD 文档](../../archive/TBD.zh-CN.md)记录该历史快照，不表示 v0.1.0 仍缺这些电路。
 
 ## 协作与资料
 
@@ -99,3 +103,5 @@ python3 -m unittest discover -s tools/tests
 - [ST G431](https://www.st.com/en/microcontrollers-microprocessors/stm32g431rb.html)、[NXP MFRC522](https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf)、[本地资料](component-index.md)。
 
 本仓库为 ECE445 团队私有仓库，项目源文件未授予开源许可。第三方资料保留原条款，见[声明](component-notice.md)。
+
+[归档与原始资料](../../archive/README.md)

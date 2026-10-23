@@ -8,7 +8,7 @@ Run from any working directory using the path to `hw.py`; it locates the reposit
 |---|---|---|
 | `python3 tools/hw.py status --json` | Schema v1: revision, modules, blockers, paths, evidence freshness/counts | None |
 | `python3 tools/hw.py check` | Links, translations, BOM outputs, reference hashes, generated summaries, current evidence | None |
-| `python3 tools/hw.py bom` | English catalog + ID-based Chinese map → two CSV/XLSX pairs | `bom/` outputs |
+| `python3 tools/hw.py bom` | Native CAD → current versioned JSON/CSV/Markdown BOMs | `bom/v*/` outputs |
 | `python3 tools/hw.py bom --check` | Compare BOM outputs and input/reference integrity | None |
 | `python3 tools/hw.py docs` | Project state + verification → both status pages and README status blocks | Generated Markdown sections |
 | `python3 tools/hw.py docs --check` | Detect generated document drift | None |
@@ -25,7 +25,15 @@ Exit codes: **0** completed successfully, **1** actual findings or drift, **2** 
 
 Set `KICAD_CLI` and `KICAD_PYTHON` to override discovery. KiCad 10.0.6 is pinned for comparable evidence; version upgrades require a reviewed dependency/evidence change.
 
-## BOM generation
+## Current PCB-reference BOMs
+
+`python3 tools/bom_versions.py` writes the versioned JSON/CSV/Markdown views; `--check` performs a read-only native-CAD, package-family, frozen-baseline and generated-output check. [Assembly entrypoint](../bom/INDEX.md). Do not edit generated tables by hand or reuse old catalog IDs as silk labels.
+
+`tools/bom_workbooks.mjs` creates the two bilingual Excel workbooks with the bundled `@oai/artifact-tool` Node package. Run `node tools/bom_workbooks.mjs /absolute/path/to/repository` in an environment where that package resolves. It renders each sheet under ignored `.local/bom-review/`; inspect those previews and the highlighted C23 rows. It does not alter CAD or original order files. On this Mac, the Codex bundled runtime supplies the package; no external installation is needed. The portable JSON/CSV audit uses only Python's standard library.
+
+The first-column key is the PCB reference, qualified by the Board column. Fitted/DNP/features, external supplies and per-MPN procurement history have distinct roles. Missing receipt counts remain blank. P2 quantities do not consume P1 inventory without an explicit allocation record.
+
+## Historical catalog export
 
 Install `tools/requirements.txt` in a virtual environment. `openpyxl==3.1.5` is the only export dependency. CSV/XLSX share one normalized row model. Prices remain numeric or missing; formulas compute unit and allocated prices. Simple cached results support file preview, and Excel recalculates on open. XLSX byte identity is not required: integrity checks compare values rather than ZIP timestamps.
 
@@ -45,3 +53,7 @@ Native geometry verification also audits actual track widths against `pcb/routin
 DRC summaries distinguish active findings from individual exclusions. The full native report retains excluded findings and comments. KiCad `--severity-all` can return exit 5 for approved exclusions; that actual exit code is preserved rather than presented as zero.
 
 `verify --record` also runs Hall-probe ERC, DRC/parity and an independent eight-pad/12×18mm/two-layer/width audit. Probe results are stored under `hall_probe` in `validation/verification.json`; native reports use `hall_probe_*.json`. Any probe finding prevents a hardware-check pass.
+
+Historical catalog inputs and exports are retained under `archive/`; `repository_paths.py` resolves their immutable source locations. `hw.py bom` now generates the current PCB-reference tables. Rebuild Excel with `bom_workbooks.mjs`. The archive manifest verifies retained bytes; navigable archive pages have rebased links, and original pages retain their historical context. / 旧表和原始证据归档保留；现行 BOM 按实板丝印生成。
+
+Artifact Tool writes the grouped-view formulas and formatting. `bom_outline.py` adds only native Excel row-outline attributes and verifies that cell contents stay unchanged. Summaries sit above their details, initially collapsed. Regression checks reconcile every group with the CAD-derived quantity. See [Microsoft outline documentation](https://support.microsoft.com/en-us/excel/outline-group-data-in-a-worksheet).

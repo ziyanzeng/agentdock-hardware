@@ -9,7 +9,7 @@ The selected v0.1.0 LDO board is **60 × 100 mm, four layers, 117 footprints**, 
 | Question | Current authority |
 |---|---|
 | Electrical connectivity | [Native project](../pcb/agentslot_g431.kicad_pro), [pin intent](../validation/pin_net_intent.json), [interfaces](interfaces.md) |
-| Populated references / exact selections | [v0.1.0 assembly list](../bom/assembly-v0.1.0.md) and native fields; unresolved MPNs remain TBD |
+| Populated references / exact selections | [v0.1.0 assembly list](../bom/v0.1.0/README.md) and native fields; unresolved MPNs remain TBD |
 | Procurement and downloaded files | [BOM guide](../bom/README.md) explains the preserved catalog and power-part overlay; manifests retain reference provenance |
 | Current state / blockers | [project.json](../project.json), generated [STATUS](../STATUS.md), linked GitHub Issues |
 | Completed checks | [verification.json](../validation/verification.json), actual reports and hashes |

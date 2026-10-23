@@ -1,6 +1,6 @@
 # Agent entrypoint
 
-AgentDock Hardware is a private STM32G431RBT6 three-slot peripheral design. v0.1.0 selects the 60 × 100 mm LDO design in `pcb/`; physical validation and fabrication approval remain pending. The release record is `releases/v0.1.0/README.md`.
+AgentDock Hardware is a private STM32G431RBT6 three-slot peripheral design. v0.1.0 selects the 60 × 100 mm LDO design in `pcb/`; the bare PCB is received and being soldered; bench validation remains pending. v0.2.0 voice CAD lives in `pcb/prototype2/` on `hw/v0.2.0-voice`; its PCB is not received and parts are being prepared. The release record is `releases/v0.1.0/README.md`.
 
 ## Read first
 
@@ -13,7 +13,7 @@ AgentDock Hardware is a private STM32G431RBT6 three-slot peripheral design. v0.1
 
 - Python 3.11+: `python3 tools/hw.py check` (read-only repository consistency).
 - `python3 -m unittest discover -s tools/tests` (integrity regression checks).
-- `python3 tools/hw.py bom` (explicit generation; public dependency in tools/requirements.txt).
+- `python3 tools/bom_versions.py` (current PCB-reference BOM generation); workbooks use `tools/bom_workbooks.mjs`.
 - `python3 tools/hw.py verify --record` (KiCad 10.0.6 native checks and evidence write).
 - `python3 tools/hw.py docs` (regenerate state summaries after evidence/status changes).
 
@@ -36,3 +36,5 @@ AgentDock Hardware is a private STM32G431RBT6 three-slot peripheral design. v0.1
 Use `git@github.com:OWNER/REPO.git` remotes. Before a push, verify the target remote and explicit user authorization. Sandbox Keychain failures do not prove expired authentication; use host `gh auth status --hostname github.com` without displaying tokens. Never print/persist tokens or reauthenticate merely to bypass a sandbox failure.
 
 [Chinese reading guide](docs/zh/agents.md)
+
+Before replacing or archiving substantive content, record design decisions, discarded alternatives and cleanup reasons in `notebooks/tom/`. Preserve originals with commit/path/hash provenance. Use versioned BOMs; old catalog IDs are not PCB references. School sourcing is labelled **Find at school**, not restricted to a TA order.

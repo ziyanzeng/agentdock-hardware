@@ -1,0 +1,640 @@
+{
+  "observed_on": "2026-10-21",
+  "timezone": "America/Chicago",
+  "baseline_commit": "33f9a84da829732c5e2d785affbf45659f0e3aff",
+  "scope": "One LDO mainboard and three Hall probes; zero new spares",
+  "fitted_count": 113,
+  "unreceived_fitted_count": 109,
+  "counts": {
+    "ordered_pending": 13,
+    "form_match": 29,
+    "school_headers": 14,
+    "exact_other_source": 22,
+    "form_candidate": 30,
+    "received_reported": 4,
+    "school_separate": 1
+  },
+  "groups": [
+    {
+      "baseline_mpn": "SN74LVC125AD",
+      "catalog_ids": [
+        "C06"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC125AD/377409",
+      "route": "ordered_pending",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:U4"
+      ]
+    },
+    {
+      "baseline_mpn": "USB4085-GF-A",
+      "catalog_ids": [
+        "C07"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/9859662",
+      "route": "form_match",
+      "school_mpn": "USB4085-GF-A",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:J2"
+      ],
+      "note": "Exact connector.",
+      "note_zh": "准确连接器。"
+    },
+    {
+      "baseline_mpn": "61300511121",
+      "catalog_ids": [
+        "C08"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300511121/4846831",
+      "route": "school_headers",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:J1"
+      ]
+    },
+    {
+      "baseline_mpn": "LDL1117S33R",
+      "catalog_ids": [
+        "C14"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/stmicroelectronics/LDL1117S33R/7102071",
+      "route": "ordered_pending",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:U6"
+      ]
+    },
+    {
+      "baseline_mpn": "TPS2553DBVR-1",
+      "catalog_ids": [
+        "C15"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS2553DBVR-1/2047901",
+      "route": "ordered_pending",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:U7"
+      ]
+    },
+    {
+      "baseline_mpn": "TPS22918DBVT",
+      "catalog_ids": [
+        "C16"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVT/5979972",
+      "route": "ordered_pending",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:U8"
+      ]
+    },
+    {
+      "baseline_mpn": "TPD2E2U06DRLR",
+      "catalog_ids": [
+        "C17"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710",
+      "route": "ordered_pending",
+      "quantity": 4,
+      "assembly_refs": [
+        "main:U9",
+        "main:U10",
+        "main:U11",
+        "main:U12"
+      ]
+    },
+    {
+      "baseline_mpn": "SMF6.0A-T13",
+      "catalog_ids": [
+        "C18"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/littelfuse-inc/SMF6-0A-T13/5235578",
+      "route": "ordered_pending",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:D5"
+      ]
+    },
+    {
+      "baseline_mpn": "EEE-FK1A221P",
+      "catalog_ids": [
+        "C19"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/panasonic-industry/EEE-FK1A221P/766151",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:C24"
+      ]
+    },
+    {
+      "baseline_mpn": "61300611121",
+      "catalog_ids": [
+        "C20"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300611121/4846833",
+      "route": "school_headers",
+      "quantity": 3,
+      "assembly_refs": [
+        "main:J3",
+        "main:J4",
+        "main:J5"
+      ]
+    },
+    {
+      "baseline_mpn": "61300811121",
+      "catalog_ids": [
+        "C21"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300811121/4846839",
+      "route": "school_headers",
+      "quantity": 3,
+      "assembly_refs": [
+        "main:J6",
+        "main:J7",
+        "main:J8"
+      ]
+    },
+    {
+      "baseline_mpn": "61300311121",
+      "catalog_ids": [
+        "C22"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300311121/4846825",
+      "route": "school_headers",
+      "quantity": 6,
+      "assembly_refs": [
+        "main:J9",
+        "main:J10",
+        "main:J11",
+        "probe1:J1",
+        "probe2:J1",
+        "probe3:J1"
+      ]
+    },
+    {
+      "baseline_mpn": "LTST-C170KGKT",
+      "catalog_ids": [
+        "C24"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/liteon/LTST-C170KGKT/386776",
+      "route": "form_candidate",
+      "school_mpn": "LTST-C171GKT",
+      "quantity": 4,
+      "assembly_refs": [
+        "main:D1",
+        "main:D2",
+        "main:D3",
+        "main:D4"
+      ],
+      "note": "D1-D4: verify land pattern, polarity and brightness at existing current.",
+      "note_zh": "D1-D4：核对焊盘、极性和现有限流下的亮度。"
+    },
+    {
+      "baseline_mpn": "C0805C104K3RACTU",
+      "catalog_ids": [
+        "C27",
+        "C30",
+        "C37",
+        "C53"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167",
+      "route": "form_match",
+      "school_mpn": "CC0805KRX7R9BB104",
+      "quantity": 16,
+      "assembly_refs": [
+        "main:C1",
+        "main:C2",
+        "main:C3",
+        "main:C4",
+        "main:C5",
+        "main:C6",
+        "main:C7",
+        "main:C15",
+        "main:C11",
+        "probe1:C1",
+        "probe2:C1",
+        "probe3:C1",
+        "main:C25",
+        "main:C29",
+        "main:C31",
+        "main:C32"
+      ],
+      "note": "100nF, X7R, 0805, 50V school part exceeds baseline 25V rating.",
+      "note_zh": "100nF、X7R、0805；学校件50V，高于基准25V。"
+    },
+    {
+      "baseline_mpn": "C0805C475J3RACTU",
+      "catalog_ids": [
+        "C28"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/kemet/C0805C475J3RACTU/12700961",
+      "route": "form_candidate",
+      "school_mpn": "CL21A475KAQNNNE",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:C8"
+      ],
+      "note": "C8: X5R instead of X7R; review temperature and effective capacitance.",
+      "note_zh": "C8：X5R替代X7R，需评审温度及有效容量。"
+    },
+    {
+      "baseline_mpn": "C0805C105K3RACTU",
+      "catalog_ids": [
+        "C29",
+        "C48"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/kemet/C0805C105K3RACTU/3471727",
+      "route": "form_match",
+      "school_mpn": "CL21B105KAFNNNE",
+      "quantity": 6,
+      "assembly_refs": [
+        "main:C9",
+        "main:C10",
+        "main:C17",
+        "main:C18",
+        "main:C23",
+        "main:C27"
+      ],
+      "note": "1uF, 25V, X7R, 0805.",
+      "note_zh": "1uF、25V、X7R、0805。"
+    },
+    {
+      "baseline_mpn": "RC0805FR-0710KL",
+      "catalog_ids": [
+        "C31",
+        "C33",
+        "C49"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/727535",
+      "route": "form_match",
+      "school_mpn": "AA0805FR-0710KL",
+      "quantity": 6,
+      "assembly_refs": [
+        "main:R1",
+        "main:R2",
+        "main:R15",
+        "main:R16",
+        "main:R17",
+        "main:R40"
+      ],
+      "note": "10k, 1%, 0805.",
+      "note_zh": "10k、1%、0805。"
+    },
+    {
+      "baseline_mpn": "RC0805FR-07100KL",
+      "catalog_ids": [
+        "C32",
+        "C44"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491",
+      "route": "form_candidate",
+      "school_mpn": "RMCF0805JT100K",
+      "quantity": 20,
+      "assembly_refs": [
+        "main:R3",
+        "main:R4",
+        "main:R5",
+        "main:R6",
+        "main:R7",
+        "main:R8",
+        "main:R9",
+        "main:R10",
+        "main:R11",
+        "main:R12",
+        "main:R13",
+        "main:R14",
+        "main:R24",
+        "main:R25",
+        "main:R26",
+        "main:R27",
+        "main:R28",
+        "main:R29",
+        "main:R41",
+        "main:R43"
+      ],
+      "note": "20 bias positions only; R36/R38 still require 100k 1% x2.",
+      "note_zh": "仅20个偏置位置；R36/R38仍需100k 1%两颗。"
+    },
+    {
+      "baseline_mpn": "RC0805FR-07100KL",
+      "catalog_ids": [
+        "C32",
+        "C44"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491",
+      "route": "exact_other_source",
+      "quantity": 2,
+      "assembly_refs": [
+        "main:R36",
+        "main:R38"
+      ],
+      "note": "Keep 1% protection-divider tolerance.",
+      "note_zh": "保护分压保留1%容差。"
+    },
+    {
+      "baseline_mpn": "TPS259630DDAR",
+      "catalog_ids": [
+        "C35"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS259630DDAR/10445335",
+      "route": "ordered_pending",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:U5"
+      ]
+    },
+    {
+      "baseline_mpn": "RC0805FR-074K7L",
+      "catalog_ids": [
+        "C38"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7L/730876",
+      "route": "exact_other_source",
+      "quantity": 3,
+      "assembly_refs": [
+        "main:R18",
+        "main:R19",
+        "main:R20"
+      ]
+    },
+    {
+      "baseline_mpn": "RC0805FR-07220RL",
+      "catalog_ids": [
+        "C39"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07220RL/727741",
+      "route": "exact_other_source",
+      "quantity": 3,
+      "assembly_refs": [
+        "main:R21",
+        "main:R22",
+        "main:R23"
+      ]
+    },
+    {
+      "baseline_mpn": "RC0805FR-071KL",
+      "catalog_ids": [
+        "C41"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-071KL/730391",
+      "route": "form_candidate",
+      "school_mpn": "RMCF0805JT1K00",
+      "quantity": 5,
+      "assembly_refs": [
+        "main:R30",
+        "main:R31",
+        "main:R32",
+        "main:R33",
+        "main:R34"
+      ],
+      "note": "1k, 5% instead of 1%; R30-R34 LED resistors, review before substitution.",
+      "note_zh": "1k、5%替代基准1%；R30-R34限流用途，装配前评审。"
+    },
+    {
+      "baseline_mpn": "61300211121",
+      "catalog_ids": [
+        "C42"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300211121/4846823",
+      "route": "school_headers",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:J12"
+      ]
+    },
+    {
+      "baseline_mpn": "RC0805FR-07249KL",
+      "catalog_ids": [
+        "C43"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07249KL/727766",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:R35"
+      ]
+    },
+    {
+      "baseline_mpn": "RC0805FR-07374KL",
+      "catalog_ids": [
+        "C45"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07374KL/727893",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:R37"
+      ]
+    },
+    {
+      "baseline_mpn": "RC0805FR-07464RL",
+      "catalog_ids": [
+        "C46"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07464RL/727970",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:R39"
+      ]
+    },
+    {
+      "baseline_mpn": "C0805C224K3RACTU",
+      "catalog_ids": [
+        "C47"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/kemet/C0805C224K3RACTU/2212304",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:C16"
+      ]
+    },
+    {
+      "baseline_mpn": "GRM31CR71C106KAC7L",
+      "catalog_ids": [
+        "C50"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71C106KAC7L/965995",
+      "route": "exact_other_source",
+      "quantity": 2,
+      "assembly_refs": [
+        "main:C19",
+        "main:C28"
+      ]
+    },
+    {
+      "baseline_mpn": "GRM32ER61C226KE20L",
+      "catalog_ids": [
+        "C51"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER61C226KE20L/586553",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:C21"
+      ]
+    },
+    {
+      "baseline_mpn": "RC0805FR-0726K1L",
+      "catalog_ids": [
+        "C52"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0726K1L/727772",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:R42"
+      ]
+    },
+    {
+      "baseline_mpn": "RC0805FR-07100RL",
+      "catalog_ids": [
+        "C54"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100RL/727543",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:R44"
+      ]
+    },
+    {
+      "baseline_mpn": "C0805C472J5GACTU",
+      "catalog_ids": [
+        "C55"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/kemet/C0805C472J5GACTU/2212835",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:C26"
+      ]
+    },
+    {
+      "baseline_mpn": "SN74LVC1G17DBVT",
+      "catalog_ids": [
+        "C56"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G17DBVT/2255063",
+      "route": "ordered_pending",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:U13"
+      ]
+    },
+    {
+      "baseline_mpn": "RC0805FR-0747KL",
+      "catalog_ids": [
+        "C57"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0747KL/727973",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:R45"
+      ]
+    },
+    {
+      "baseline_mpn": "RC0805FR-07150KL",
+      "catalog_ids": [
+        "C58"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07150KL/727614",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:R46"
+      ]
+    },
+    {
+      "baseline_mpn": "C0805C102J5GACTU",
+      "catalog_ids": [
+        "C59"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/kemet/C0805C102J5GACTU/411411",
+      "route": "exact_other_source",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:C30"
+      ]
+    },
+    {
+      "baseline_mpn": "LM74700QDBVTQ1",
+      "catalog_ids": [
+        "C60"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/texas-instruments/LM74700QDBVTQ1/9953058",
+      "route": "ordered_pending",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:U14"
+      ]
+    },
+    {
+      "baseline_mpn": "AO3404A",
+      "catalog_ids": [
+        "C61"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3404A/1855776",
+      "route": "ordered_pending",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:Q1"
+      ]
+    },
+    {
+      "baseline_mpn": "STM32G431RBT6",
+      "catalog_ids": [
+        "C01"
+      ],
+      "route": "received_reported",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:U1"
+      ],
+      "fallback_url": "https://www.st.com/en/microcontrollers-microprocessors/stm32g431rb.html"
+    },
+    {
+      "baseline_mpn": "DRV5023AJELPGMQ1",
+      "catalog_ids": [
+        "C12"
+      ],
+      "route": "received_reported",
+      "quantity": 3,
+      "assembly_refs": [
+        "probe1:U1",
+        "probe2:U1",
+        "probe3:U1"
+      ],
+      "fallback_url": "https://www.digikey.com/en/products/detail/texas-instruments/DRV5023AJELPGMQ1/5140746"
+    },
+    {
+      "baseline_mpn": "TL1105AF100Q",
+      "catalog_ids": [
+        "C09"
+      ],
+      "route": "school_separate",
+      "quantity": 1,
+      "assembly_refs": [
+        "main:SW1"
+      ],
+      "fallback_url": "https://my.ece.illinois.edu/storeroom/catalog.asp"
+    }
+  ],
+  "native_input_sha256": {
+    "pcb/agentslot_g431.kicad_sch": "74e26ab120595c7436a27ffc174a696ef6b63e29db8c91f9fc4ae5668bf45228",
+    "pcb/hall_probe.kicad_sch": "2ae44b37e71d4368d2c1e7621aa21a1ff800867296c5b764a5b6c9d969c909f6",
+    "pcb/agentslot_g431.kicad_pcb": "fb9a50824896ca09debc51a4f9aab02be87acb033550e3b9239d39d14c24707b",
+    "pcb/hall_probe.kicad_pcb": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600"
+  },
+  "school_receipt": "User explicitly confirmed on 2026-10-21 that no school materials have been collected; submit form to TA before E-Shop fulfillment.",
+  "earlier_receipt": "Tom reported earlier MCU, Hall, reader, magnet, motor and development-board orders received on 2026-10-06. Counts derive from purchase records, not a new physical count.",
+  "school_catalog_checked": "2026-10-06; archived evidence only, current availability not rechecked",
+  "candidate_policy": "30 form pieces remain unapproved substitutions; do not change CAD or baseline MPNs from the form alone.",
+  "new_orders_submitted": false,
+  "physical_tests_performed": false
+}

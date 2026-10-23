@@ -2,7 +2,7 @@
 
 [中文](zh/getting-started.md) · [Home](../README.md)
 
-Start with [v0.1.0](../releases/v0.1.0/README.md), the [readable schematic PDF](../releases/v0.1.0/mainboard-readable.pdf), [PCB preview](../releases/v0.1.0/pcb-front.svg), [assembly list](../bom/assembly-v0.1.0.md) and [current status](../STATUS.md). Python 3.11+ is sufficient for read-only repository checks:
+Start with [v0.1.0](../releases/v0.1.0/README.md), the [readable schematic PDF](../releases/v0.1.0/mainboard-readable.pdf), [PCB preview](../releases/v0.1.0/pcb-front.svg), [assembly list](../bom/v0.1.0/README.md) and [current status](../STATUS.md). Python 3.11+ is sufficient for read-only repository checks:
 
 ```bash
 python3 tools/hw.py status --json
