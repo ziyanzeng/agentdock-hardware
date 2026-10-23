@@ -9,7 +9,7 @@ The canonical mainboard is the selected **LDO design, 60 × 100 mm, four layers,
 | [Main project](agentslot_g431.kicad_pro) | PCB-linked source schematic and board |
 | [Compact schematic project](agentslot_g431_readability_improvement.kicad_pro) | Separate review copy with short local groups, labels and ground symbols |
 | [Hall probe project](hall_probe.kicad_pro) | 12 × 18 mm, two layers; three physical copies |
-| [Compact Hall view](../proposals/hall-probe-readability/review/README.md) | Separate readable probe schematic and PDF |
+| [Compact Hall view](../archive/proposals/hall-probe-readability/review/README.md) | Separate readable probe schematic and PDF |
 
 Install standard KiCad symbol, footprint and 3D libraries. J2 uses the unchanged CAD-assignment `Connector_USB:USB_C_Receptacle_GCT_USB4085` footprint, selected USB4085-GF-A, not DNP. No custom USB footprint is needed. Project-local AgentDock and PowerProposal libraries provide Hall/power parts; their historical library names are retained for stable resolution.
 

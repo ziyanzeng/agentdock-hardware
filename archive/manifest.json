@@ -1,0 +1,2070 @@
+{
+  "date": "2026-10-23",
+  "source_commit": "460e6fa6c8997d4de8ceb888173bbc211ed053d3",
+  "reason": "Retain two active versions; preserve source bytes and design history.",
+  "baseline_locations": {
+    "bom/BOM.csv": "archive/frozen-inputs/bom/BOM.csv",
+    "bom/BOM.xlsx": "archive/frozen-inputs/bom/BOM.xlsx",
+    "bom/BOM.zh-CN.csv": "archive/frozen-inputs/bom/BOM.zh-CN.csv",
+    "bom/BOM.zh-CN.xlsx": "archive/frozen-inputs/bom/BOM.zh-CN.xlsx",
+    "bom/DIGIKEY_ORDER.csv": "archive/frozen-inputs/bom/DIGIKEY_ORDER.csv",
+    "bom/DIGIKEY_ORDER.md": "archive/frozen-inputs/bom/DIGIKEY_ORDER.md",
+    "bom/DIGIKEY_ORDER.zh-CN.md": "archive/frozen-inputs/bom/DIGIKEY_ORDER.zh-CN.md",
+    "bom/DIGIKEY_SCHOOL_FALLBACK.csv": "archive/frozen-inputs/bom/DIGIKEY_SCHOOL_FALLBACK.csv",
+    "bom/PROTOTYPE1_REMAINING.md": "archive/frozen-inputs/bom/PROTOTYPE1_REMAINING.md",
+    "bom/PROTOTYPE1_REMAINING.zh-CN.md": "archive/frozen-inputs/bom/PROTOTYPE1_REMAINING.zh-CN.md",
+    "bom/README.md": "archive/frozen-inputs/bom/README.md",
+    "bom/assembly-v0.1.0.md": "archive/frozen-inputs/bom/assembly-v0.1.0.md",
+    "bom/assembly-v0.1.0.zh-CN.md": "archive/frozen-inputs/bom/assembly-v0.1.0.zh-CN.md",
+    "bom/catalog.json": "archive/frozen-inputs/bom/catalog.json",
+    "bom/order-348739.json": "archive/frozen-inputs/bom/order-348739.json",
+    "bom/procurement-v0.1.0.json": "archive/frozen-inputs/bom/procurement-v0.1.0.json",
+    "bom/prototype1-coverage-2026-10-21.json": "archive/frozen-inputs/bom/prototype1-coverage-2026-10-21.json",
+    "bom/request-form/AgentDock-Eshop-Request-2026-10-07.xlsx": "archive/frozen-inputs/bom/request-form/AgentDock-Eshop-Request-2026-10-07.xlsx",
+    "bom/request-form/README.md": "archive/frozen-inputs/bom/request-form/README.md",
+    "bom/request-form/README.zh-CN.md": "archive/frozen-inputs/bom/request-form/README.zh-CN.md",
+    "bom/request-form/eshop-request-2026-10-07.json": "archive/frozen-inputs/bom/request-form/eshop-request-2026-10-07.json",
+    "bom/request-form/school-candidates-review-2026-10-06.json": "archive/frozen-inputs/bom/request-form/school-candidates-review-2026-10-06.json",
+    "bom/workbook-notes.json": "archive/frozen-inputs/bom/workbook-notes.json",
+    "bom/zh-CN.json": "archive/frozen-inputs/bom/zh-CN.json",
+    "pcb/README.md": "archive/frozen-inputs/pcb/README.md",
+    "releases/v0.1.0/README.md": "archive/frozen-inputs/releases/v0.1.0/README.md",
+    "releases/v0.1.0/README.zh-CN.md": "archive/frozen-inputs/releases/v0.1.0/README.zh-CN.md"
+  },
+  "files": [
+    {
+      "original": "TBD.md",
+      "path": "archive/TBD.md",
+      "sha256": "1524f8872238f581158f7ee7c8107f93867d9121cf4625c2d02a23de7741fad6",
+      "original_copy": "archive/frozen-inputs/TBD.md"
+    },
+    {
+      "original": "TBD.zh-CN.md",
+      "path": "archive/TBD.zh-CN.md",
+      "sha256": "681ac7ccaee304f7a63b38b4f41b4033cd12929890a4ba1c2a13b23ce2fe0709",
+      "original_copy": "archive/frozen-inputs/TBD.zh-CN.md"
+    },
+    {
+      "original": "bom/BOM.csv",
+      "path": "archive/legacy-bom/BOM.csv",
+      "sha256": "96441159b1aceb02bad03d1e6c9357ef6b2dff5ea4ac2e76178391247a8d0fe8"
+    },
+    {
+      "original": "bom/BOM.xlsx",
+      "path": "archive/legacy-bom/BOM.xlsx",
+      "sha256": "8e9d48846a78ad8530e0fef36ee502b80957e318c06c4e3e5124193e9c3fca42"
+    },
+    {
+      "original": "bom/BOM.zh-CN.csv",
+      "path": "archive/legacy-bom/BOM.zh-CN.csv",
+      "sha256": "5701de9fabfe39dfd78dabf0ea38ce474d1c103539b02abc0da8efd6f09bf4f5"
+    },
+    {
+      "original": "bom/BOM.zh-CN.xlsx",
+      "path": "archive/legacy-bom/BOM.zh-CN.xlsx",
+      "sha256": "5de6a9f5f6b34809fcf82ce4996614b42791b2a84edb35fc2e841c86bafc3fe1"
+    },
+    {
+      "original": "bom/DIGIKEY_ORDER.csv",
+      "path": "archive/legacy-bom/DIGIKEY_ORDER.csv",
+      "sha256": "f5a72861b27dae9b9ac75899150fb832d4401420ef792389414637bf8e11c51e"
+    },
+    {
+      "original": "bom/DIGIKEY_ORDER.md",
+      "path": "archive/legacy-bom/DIGIKEY_ORDER.md",
+      "sha256": "b91b85d82edc301f6f0cf5b37b710cc0cee2ede5f6d86c54211bd85aa8429eda"
+    },
+    {
+      "original": "bom/DIGIKEY_ORDER.zh-CN.md",
+      "path": "archive/legacy-bom/DIGIKEY_ORDER.zh-CN.md",
+      "sha256": "adf7d87e1c9553026b3bcf5c3b3cbf188b31e240bc67870fa9cdc6d6bb8f4813"
+    },
+    {
+      "original": "bom/DIGIKEY_SCHOOL_FALLBACK.csv",
+      "path": "archive/legacy-bom/DIGIKEY_SCHOOL_FALLBACK.csv",
+      "sha256": "1ba4b18810a58c0c03c764c858788571659f502210191d10f0323482e40eea23"
+    },
+    {
+      "original": "bom/PROTOTYPE1_REMAINING.md",
+      "path": "archive/legacy-bom/PROTOTYPE1_REMAINING.md",
+      "sha256": "c41ec030a10e9a6607025f1d2f0c7397338997cbe57e4764a8810cae01a6bc77"
+    },
+    {
+      "original": "bom/PROTOTYPE1_REMAINING.zh-CN.md",
+      "path": "archive/legacy-bom/PROTOTYPE1_REMAINING.zh-CN.md",
+      "sha256": "3350b92982478ea5e4b49a539b66163a1d20d33239d4c1b517066f19775c3968"
+    },
+    {
+      "original": "bom/README.md",
+      "path": "archive/legacy-bom/README.md",
+      "sha256": "6bae94aba4e4a44b0302c18896854ec98b5f76fa0c8853fc3b2590e6ecf6b7bd",
+      "original_copy": "archive/frozen-inputs/bom/README.md"
+    },
+    {
+      "original": "bom/assembly-v0.1.0.md",
+      "path": "archive/legacy-bom/assembly-v0.1.0.md",
+      "sha256": "d32c1cc6ccc66c9d0a9aa29fa7a371474e773a5111d8f5368c4386171b662c1d",
+      "original_copy": "archive/frozen-inputs/bom/assembly-v0.1.0.md"
+    },
+    {
+      "original": "bom/assembly-v0.1.0.zh-CN.md",
+      "path": "archive/legacy-bom/assembly-v0.1.0.zh-CN.md",
+      "sha256": "29e75f98e6618fe5d2bad6f38932de007c3fbda0d1dd3fb76e346cc228fc43a4",
+      "original_copy": "archive/frozen-inputs/bom/assembly-v0.1.0.zh-CN.md"
+    },
+    {
+      "original": "bom/catalog.json",
+      "path": "archive/legacy-bom/catalog.json",
+      "sha256": "c98457dae07d2fb4de3f337ddf3dfde56d8831f5c45e28eac5b2af605008666a"
+    },
+    {
+      "original": "bom/order-348739.json",
+      "path": "archive/legacy-bom/order-348739.json",
+      "sha256": "08e71b864716268de3ce9ec650e69a71bfbcdf8ed8c860f05db9c5c58f577689"
+    },
+    {
+      "original": "bom/procurement-v0.1.0.json",
+      "path": "archive/legacy-bom/procurement-v0.1.0.json",
+      "sha256": "1310f9ae8d43bdcd73f1fe9433151a459891b163a680b5bfa930b5963eaf115b"
+    },
+    {
+      "original": "bom/prototype1-coverage-2026-10-21.json",
+      "path": "archive/legacy-bom/prototype1-coverage-2026-10-21.json",
+      "sha256": "c80de37a0e2ff5de1187ac0991e471eb36f60dfe853dc7f2d1074f5db8d9f4a3"
+    },
+    {
+      "original": "bom/request-form/AgentDock-Eshop-Request-2026-10-07.xlsx",
+      "path": "archive/legacy-bom/request-form/AgentDock-Eshop-Request-2026-10-07.xlsx",
+      "sha256": "7f7e3f6a99762c1c979c2efa07d7532e4dd23fad64a574f83f8176183c7051d7"
+    },
+    {
+      "original": "bom/request-form/README.md",
+      "path": "archive/legacy-bom/request-form/README.md",
+      "sha256": "092aaeac064074f52733a608249bc6561a7bd0211fe115fa005a3448a7f12312"
+    },
+    {
+      "original": "bom/request-form/README.zh-CN.md",
+      "path": "archive/legacy-bom/request-form/README.zh-CN.md",
+      "sha256": "196128a58c3de525d0a8a06bc4e04d4171aeb1fdcab9f50c88a080fa16589fc7"
+    },
+    {
+      "original": "bom/request-form/eshop-request-2026-10-07.json",
+      "path": "archive/legacy-bom/request-form/eshop-request-2026-10-07.json",
+      "sha256": "9bf30f73d8c438846ff7f7bf469b801dd3586f964043c449ec9673ae8e8efab5"
+    },
+    {
+      "original": "bom/request-form/school-candidates-review-2026-10-06.json",
+      "path": "archive/legacy-bom/request-form/school-candidates-review-2026-10-06.json",
+      "sha256": "1876ddfcebbed00491657d9310944cecccbeb677592419972b53ed571c9eb788"
+    },
+    {
+      "original": "bom/workbook-notes.json",
+      "path": "archive/legacy-bom/workbook-notes.json",
+      "sha256": "b638faf668415e88e16e2f2ca84fa5a8f659c68cc66480360305e3e6ca11aba0"
+    },
+    {
+      "original": "bom/zh-CN.json",
+      "path": "archive/legacy-bom/zh-CN.json",
+      "sha256": "f1f24629927350b547809616c9559cf16afda418f119aa61ba988ddc64956235"
+    },
+    {
+      "original": "proposals/hall-probe-readability/hall_probe_readability_improvement.kicad_pro",
+      "path": "archive/proposals/hall-probe-readability/hall_probe_readability_improvement.kicad_pro",
+      "sha256": "53e8697a1553fd2902c41199dfbd5453302f184c828349738855f68f3f1e6798"
+    },
+    {
+      "original": "proposals/hall-probe-readability/hall_probe_readability_improvement.kicad_sch",
+      "path": "archive/proposals/hall-probe-readability/hall_probe_readability_improvement.kicad_sch",
+      "sha256": "5c72523d372f107bffa988630da20a7e47e6f1663221b0a5811d80c29f6efe01"
+    },
+    {
+      "original": "proposals/hall-probe-readability/review/README.md",
+      "path": "archive/proposals/hall-probe-readability/review/README.md",
+      "sha256": "c66790313b774e1d22427a482cfaf08c8787343d62759e53cca8c6e54b43f619",
+      "original_copy": "archive/frozen-inputs/proposals/hall-probe-readability/review/README.md"
+    },
+    {
+      "original": "proposals/hall-probe-readability/review/README.zh-CN.md",
+      "path": "archive/proposals/hall-probe-readability/review/README.zh-CN.md",
+      "sha256": "2550b19ef8533aeedd94b501e094d0595804c391a6ee8a107f3aaff7b39332be",
+      "original_copy": "archive/frozen-inputs/proposals/hall-probe-readability/review/README.zh-CN.md"
+    },
+    {
+      "original": "proposals/hall-probe-readability/review/erc.json",
+      "path": "archive/proposals/hall-probe-readability/review/erc.json",
+      "sha256": "96010d212d2079e737fe8599429bab988c754781d0b0a77e9e30903c9ce8ee76"
+    },
+    {
+      "original": "proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf",
+      "path": "archive/proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf",
+      "sha256": "9c7a17d64202b9be949a6e324327913dae36efc25a13a75a3a9f7e72e45ea4b0"
+    },
+    {
+      "original": "proposals/hall-probe-readability/review/hall_probe_readability_improvement.svg",
+      "path": "archive/proposals/hall-probe-readability/review/hall_probe_readability_improvement.svg",
+      "sha256": "07d1dfc12f981d3a61ce5c9f5bd2c81dfcc0530dd26cc1f1c50c05d0170849b5"
+    },
+    {
+      "original": "proposals/hall-probe-readability/review/netlist.net",
+      "path": "archive/proposals/hall-probe-readability/review/netlist.net",
+      "sha256": "9e386786869ea1708706f68836f5fc892037f66d29f32dc9779cd9007dac7bd1"
+    },
+    {
+      "original": "proposals/hall-probe-readability/review/preview.png",
+      "path": "archive/proposals/hall-probe-readability/review/preview.png",
+      "sha256": "ad1564bd4be32d9c1eeaa7aba3c52e674ae724846ade5d807c52a91aa5582ad4"
+    },
+    {
+      "original": "proposals/hall-probe-readability/review/source-erc.json",
+      "path": "archive/proposals/hall-probe-readability/review/source-erc.json",
+      "sha256": "d095471455975e8eddbf462d57b9b51d58cadeb57b306787d04a904747af4f5d"
+    },
+    {
+      "original": "proposals/hall-probe-readability/review/source.net",
+      "path": "archive/proposals/hall-probe-readability/review/source.net",
+      "sha256": "b1e060b7400cd82ea40a753127bda33110b31b240f5ea12f1a9f39b6662ef7a1"
+    },
+    {
+      "original": "proposals/hall-probe-readability/review/verification.json",
+      "path": "archive/proposals/hall-probe-readability/review/verification.json",
+      "sha256": "d611b0d565d9b6f0fa02d261020296d38d58870231da4f11482d6f66d261b19f"
+    },
+    {
+      "original": "proposals/hall-probe-readability/sym-lib-table",
+      "path": "archive/proposals/hall-probe-readability/sym-lib-table",
+      "sha256": "05bbd11c85ea099f755045ee494d186c6ba840f2626bdf96287ed0d7cb3941a5"
+    },
+    {
+      "original": "proposals/power-options/README.md",
+      "path": "archive/proposals/power-options/README.md",
+      "sha256": "7191d26eb4a96f6537eebaff0359d45cabd38d7d3df321abda38b3ef564a5a6b",
+      "original_copy": "archive/frozen-inputs/proposals/power-options/README.md"
+    },
+    {
+      "original": "proposals/power-options/README.zh-CN.md",
+      "path": "archive/proposals/power-options/README.zh-CN.md",
+      "sha256": "3172b8d4ac94e51e7bc43d9a9fe044d4903dc2d1bd6b029fac7ab36e44ca9075",
+      "original_copy": "archive/frozen-inputs/proposals/power-options/README.zh-CN.md"
+    },
+    {
+      "original": "proposals/power-options/engineering.md",
+      "path": "archive/proposals/power-options/engineering.md",
+      "sha256": "ed2f6268b1e9f696035dde02db5e15fc1078f89005c45e82ee7100dda594d4d4",
+      "original_copy": "archive/frozen-inputs/proposals/power-options/engineering.md"
+    },
+    {
+      "original": "proposals/power-options/engineering.zh-CN.md",
+      "path": "archive/proposals/power-options/engineering.zh-CN.md",
+      "sha256": "e496f2b63b00ce0ebf3ec01adf481c969f6675acd229a30c990b7fc520402285",
+      "original_copy": "archive/frozen-inputs/proposals/power-options/engineering.zh-CN.md"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/BOM.md",
+      "path": "archive/proposals/power-options/option-a-buck/BOM.md",
+      "sha256": "470210a194faf9b8f29f8e6e49ea538ade9e1416e6662fbc136cdde4f3c2b570"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/BOM.zh-CN.md",
+      "path": "archive/proposals/power-options/option-a-buck/BOM.zh-CN.md",
+      "sha256": "098f96539a854fe7eba4034cb85a28610755d726957ab24dea606eac740f7817"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/README.md",
+      "path": "archive/proposals/power-options/option-a-buck/README.md",
+      "sha256": "a167d726c2fde0db88c303308f2ed6ae56ee1d3d318aa5ec779188b7d42f1e1c"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/README.zh-CN.md",
+      "path": "archive/proposals/power-options/option-a-buck/README.zh-CN.md",
+      "sha256": "6d340defb6db0e0ebe8b13950ccf3972e728a367797998fb80c524e851c86c4a"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/new-parts.json",
+      "path": "archive/proposals/power-options/option-a-buck/new-parts.json",
+      "sha256": "6d24bcd62e36b2afb7fa47fef1b54eb44800f440bffc24558f215388a5a21a82"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/new-pin-intent.json",
+      "path": "archive/proposals/power-options/option-a-buck/new-pin-intent.json",
+      "sha256": "a447ac705f221080add4283573d34e4d95dd4c81c4bfa64acbb06c7dbcd48807"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/pcb/AgentDock.kicad_sym",
+      "path": "archive/proposals/power-options/option-a-buck/pcb/AgentDock.kicad_sym",
+      "sha256": "1eb26399d7f2c06f97feb61e80611aac1515ef5c551edb1a1f04b2ca6867b516"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/pcb/PowerProposal.kicad_sym",
+      "path": "archive/proposals/power-options/option-a-buck/pcb/PowerProposal.kicad_sym",
+      "sha256": "fb300be9d1d492788939fe30e9d44ffe4dfed284f5322bb41fcaf7b62e6bdee8"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/pcb/PowerProposal.pretty/Bourns_SRP4020TA.kicad_mod",
+      "path": "archive/proposals/power-options/option-a-buck/pcb/PowerProposal.pretty/Bourns_SRP4020TA.kicad_mod",
+      "sha256": "929e094cc7bdba8d3d9700db6c14e7c56a9bc46f2ed0659c036398445852110e"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/pcb/PowerProposal.pretty/TI_RPW0010A.kicad_mod",
+      "path": "archive/proposals/power-options/option-a-buck/pcb/PowerProposal.pretty/TI_RPW0010A.kicad_mod",
+      "sha256": "6fc02cd2dca7c5af238a03641a63b9c9630174de1ea3a03c268bf92aa2a3a40a"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/pcb/agentslot_g431.kicad_pcb",
+      "path": "archive/proposals/power-options/option-a-buck/pcb/agentslot_g431.kicad_pcb",
+      "sha256": "bbbc23cdfaf09722db76ab091fc7be81d8c1a6802c847d13489ad36e087bc56d"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/pcb/agentslot_g431.kicad_pro",
+      "path": "archive/proposals/power-options/option-a-buck/pcb/agentslot_g431.kicad_pro",
+      "sha256": "96a77b1e9d0d6a035cb9f4cec5dded278289f3d2e7a1cf74ed122bab422eb5d6"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/pcb/agentslot_g431.kicad_sch",
+      "path": "archive/proposals/power-options/option-a-buck/pcb/agentslot_g431.kicad_sch",
+      "sha256": "95c9863cc76782e5e5b6e25bb990f7e0ea631beb43be6ca11c4f07434bb8633b"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/pcb/fp-lib-table",
+      "path": "archive/proposals/power-options/option-a-buck/pcb/fp-lib-table",
+      "sha256": "a3cf3d2c73d5deaa34aa597a2a23a394256f3ed45a50375f5d97c64d52a60ff5"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/pcb/routing-policy.json",
+      "path": "archive/proposals/power-options/option-a-buck/pcb/routing-policy.json",
+      "sha256": "fc6697489d0c6bb5e6b031609549820cd13e2a76fc629bd3e7a92364d9797ed7"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/pcb/sym-lib-table",
+      "path": "archive/proposals/power-options/option-a-buck/pcb/sym-lib-table",
+      "sha256": "c9615a08eb9ed5b8def3aad1980c3ef27f9268328c08de2b44e9d6c118a904ea"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/placement.json",
+      "path": "archive/proposals/power-options/option-a-buck/placement.json",
+      "sha256": "f2c107d18a377f9a193dcd9ad6b4d34e39ac6f63811a5626fc9e8fca67eacf54"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/agentslot_g431.svg",
+      "path": "archive/proposals/power-options/option-a-buck/review/agentslot_g431.svg",
+      "sha256": "189fb3793f123d4286ab7da04443ec6943b16b5af8111e98faeb8fede7141ff1"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/common-escape-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/common-escape-60.json",
+      "sha256": "c87d4356edac4d2e1c83d57823db399f9caeaa3302373aff53cb20da1d9adb27"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/drc.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/drc.json",
+      "sha256": "f2dc43eaa17fa934803bb777133d9a06e764fe4a2c9498c348bf8b453ccffc47"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/erc.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/erc.json",
+      "sha256": "26881baa912774eea69f3918fe8c16bf231242f583e6d1313c961118c40fb4fd"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/explicit-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/explicit-60.json",
+      "sha256": "a61761ef42ec39036ff35a512e74250387db459cf26b7be403155d6574029044"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/fanout-60-removed.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/fanout-60-removed.json",
+      "sha256": "dc764149bfd70302ec3f9343d02a3cc31fcbd1b4dcad93897d87d82a5d55bf0e"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/fanout-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/fanout-60.import.json",
+      "sha256": "6ad1a92944602288bfdbaa9fa2674c3d71fa52cc2b5a403f62eb5cfabf74bef2"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/fanout-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/fanout-60.json",
+      "sha256": "1c5d25868a04eb6d8e73695f262da2bf96a98f5aeaa65b886fb10e27b398da63"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/fault-final-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/fault-final-60.json",
+      "sha256": "3c3aadd007ba90410d78722ef9f9acea1e6a0df710cf2e3442154ac218342dba"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/fault-finish-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/fault-finish-60.import.json",
+      "sha256": "87d1ede21a95e4a731c5f9903ba0e06c9ba58ba9e66e1bd7398fa6824f6a00b7"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/fault-finish-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/fault-finish-60.json",
+      "sha256": "fe1df4d6ffd283beb5ab4393608a163c7a73b2495bb8f4cd6595f079274f5beb"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/final-escapes-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/final-escapes-60.json",
+      "sha256": "e77615f7abb83761d3627c51c51d40afbe88f23cc38ee4dbc6d9e01d902d32b3"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/gaps-60-2.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/gaps-60-2.import.json",
+      "sha256": "987f9a9ebb720b9ce8507dd0c3071317ba4a0d2218bce528221c85366c78a51e"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/gaps-60-2.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/gaps-60-2.json",
+      "sha256": "4b16f5ac54142a27e52d56c2521804fcc6c01989abd7599523a4ebf16c2b9f93"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/gaps-60-3.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/gaps-60-3.import.json",
+      "sha256": "3f0c15888dd5dda6e36fac4403ee58a2f9c4338934357e44ec45285356995142"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/gaps-60-3.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/gaps-60-3.json",
+      "sha256": "c703e8e1d47fce965e26b8896ef35a3360e286400c23994c732e39ed7bf1c59a"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/gaps-60-4.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/gaps-60-4.json",
+      "sha256": "74fc5d0ffe15d2a44d88eda0a69e24b6bfee80aacfc0f6ed017e1e5eaa62813f"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/gaps-60-fast.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/gaps-60-fast.import.json",
+      "sha256": "bbac9213f85e291fb07d13c75686717cdeff37ff76cf37724613bafc984b3fc6"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/gaps-60-fast.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/gaps-60-fast.json",
+      "sha256": "3106e0735b7eaef2bac80309f35558033236e7948184e9c7303919829f41c12f"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/gaps-60-wide.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/gaps-60-wide.import.json",
+      "sha256": "351a245e316d6e0921974d41a77f16d0874b48fa4e3e6a06c0f4f9aefadc1e08"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/gaps-60-wide.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/gaps-60-wide.json",
+      "sha256": "f94e3a3722ca79bce2b34a67acde34bc03b094087d0c4e0a555b30b0cbff2f72"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/geometry.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/geometry.json",
+      "sha256": "5ca9d02c00416d087f20c55f90c0004ff6ad9046b0e9e6103c661fb0b37247c6"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/imported-routing.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/imported-routing.json",
+      "sha256": "b2ecfcee3e07181ba18555a1fd66ea3d4028bbeaa667506df82bc2b0084331e9"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/local-bridge-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/local-bridge-60.json",
+      "sha256": "a61761ef42ec39036ff35a512e74250387db459cf26b7be403155d6574029044"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/local-bridge-short-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/local-bridge-short-60.import.json",
+      "sha256": "24d535b2436800aa2b40b51a5c3cd8f6aac3945fc8b1d4ac9bb8267a1495112d"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/local-bridge-short-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/local-bridge-short-60.json",
+      "sha256": "702277e9ab9f1913ef4906a34bc8adaa17ac19abe71278232ab6f077507d3674"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/local-crossings-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/local-crossings-60.json",
+      "sha256": "a537cf33cd7139092b101dcc83c9b70752083ef6db4f33d210d270a16510b7a7"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/mcu-ground-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/mcu-ground-60.json",
+      "sha256": "fa9e766052114e96074ad5ac2e007198b9687c41cd8a22cbae6ef416106edb0c"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/mcu-ground-final-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/mcu-ground-final-60.import.json",
+      "sha256": "706f3b6949f5d2d2d803236b58ff453e13e74382912ad1bb0ec7ce1f719c1400"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/mcu-ground-final-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/mcu-ground-final-60.json",
+      "sha256": "46de5c353a540bd8b53339807018b270b5b9a26585cd43d0a2671158cde8bbc4"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/mcu-lower-supply-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/mcu-lower-supply-60.json",
+      "sha256": "b64f4e7db2ee36a3091953b321e0051630e27ba1d8293fa9e16a27ca2d9d2f85"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/mcu-power-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/mcu-power-60.import.json",
+      "sha256": "f24d1a8c86528a69eeca1ce0b8061f6161425bc3a8290a5cd6339f5876f0ffc1"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/mcu-power-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/mcu-power-60.json",
+      "sha256": "233d6023000b10ff73d03e460471bba97b4cf32a948def3ca5abae99ecd85d29"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/netlist.net",
+      "path": "archive/proposals/power-options/option-a-buck/review/netlist.net",
+      "sha256": "c39f2e66e892e1ad4e864a9ea841645e08b222543afd328f819e08ed82bec515"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/nfc-control-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/nfc-control-60.import.json",
+      "sha256": "31ea846bec6cb7bbd26efc5725be863ecbf1de960e5bc509d3e4a2f0e59b9f25"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/nfc-control-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/nfc-control-60.json",
+      "sha256": "adcecda0dd2c4c27f24f1fedc04d8390587022f20db962ced092ebc109b9de30"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/nfc-control-60.rejected.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/nfc-control-60.rejected.json",
+      "sha256": "f29fb4e1829a95acc44601a717d9b3f61d766bcac9dede53f98fa5b1dee4c17f"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/pcb-3d-gui.png",
+      "path": "archive/proposals/power-options/option-a-buck/review/pcb-3d-gui.png",
+      "sha256": "13b4d00ffad8f2a0fefc7a6901e3315621708e1b645a783a67ef45ca6c366dc6"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/pcb-60mm-front.svg",
+      "path": "archive/proposals/power-options/option-a-buck/review/pcb-60mm-front.svg",
+      "sha256": "c5637c0c9d97b23c2a3cbdf9a79a0e9726ec555c1c9cc9902e4c7e28ec81dcf1"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/pcb-60mm-render.png",
+      "path": "archive/proposals/power-options/option-a-buck/review/pcb-60mm-render.png",
+      "sha256": "382964f70b4ee3deaabed2e6a22668af1a888fac1f75a3de6d06b8ed3c828965"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/pcb-gui.png",
+      "path": "archive/proposals/power-options/option-a-buck/review/pcb-gui.png",
+      "sha256": "bc353b06b7b929a54a0a38460f1a4dfd137be13958845973a3d720c32419d869"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/rc-return-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/rc-return-60.import.json",
+      "sha256": "0d3f18b56a7857effd2e645eb6140b727192353ac179b8856c95cd9472071fbb"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/rc-return-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/rc-return-60.json",
+      "sha256": "470d127b10945bebee7d1836efabb4b096205dbae0cf4dc160e8b6f85cdb35d5"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/reconcile-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/reconcile-60.json",
+      "sha256": "e453684fa3fe232bee9f9d01c1440821c099d95a7a4fad0942a9da211bdc8ba1"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/README.md",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/README.md",
+      "sha256": "e5b4527cd55d009fab51a5fdd61f6d9426d1fc152edba7f0fc3c9bc7c8d8b79c"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/README.zh-CN.md",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/README.zh-CN.md",
+      "sha256": "12291dc916a4a61ccfe367ad1b62140f2da6e647f026657fc07d56cef22c78da"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/agentslot_g431.svg",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/agentslot_g431.svg",
+      "sha256": "b36d0b5afd613c7a9bad2073ad14493726fd0299f7f61663c33183b5b9e9b795"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/drc.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/drc.json",
+      "sha256": "53e14f2d42bce72800492802d2f74b791c4edcbfdf0bbf81b6e8daea6fb80895"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/erc.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/erc.json",
+      "sha256": "b61b66c64b2e430445ed43be921824891dbd5a10fc387d5bd94ee18d547f8f65"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/geometry.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/geometry.json",
+      "sha256": "163297573374059851d5843619b655740d19a8da089ed1bed4e70e745439c490"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/clearance-repair.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/clearance-repair.json",
+      "sha256": "19709e636ddb6b331ff558ad2bab6ed71024d0928ce7cd36821d4783d5c387c8"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/drc-escapes.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/drc-escapes.json",
+      "sha256": "097b95af5508f155aeafc236a8c81ae10bc60ec888447a7e96a22fb338fa2c53"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/drc-filled.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/drc-filled.json",
+      "sha256": "fd76a69945db50c180974511ee5a3afef8dc98522f4e35727ba55768011392fc"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/drc-merged.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/drc-merged.json",
+      "sha256": "dbd77c59af470d454027da5443d3d66d34d1faccf4293de5b976ba2810baa07d"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/drc-placement.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/drc-placement.json",
+      "sha256": "5bcccec0d98a5a38f9d0334c858d0a440fc26dfd211330b05b6da2da0acb0b6f"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/drc-route1.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/drc-route1.json",
+      "sha256": "58b7c36107f1ec1482637725e44c36f9c29d6217b8b6210a01e16d7d6082fd5d"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/duplicate-usb-track.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/duplicate-usb-track.json",
+      "sha256": "961afa37e390c17c6d94d583b5d49a5e3b860015fb7295de687d8dbc342fa510"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/escapes.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/escapes.import.json",
+      "sha256": "90869acab39c3a82960533b197f5263d8dc72802fefd559b2b9e0b9d3b30e49b"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/escapes.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/escapes.json",
+      "sha256": "7edb84fd270a8119204323fda5f70887f4eadfdd5faec248f11a0ad51b3fa226"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/gaps1.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/gaps1.import.json",
+      "sha256": "1e14b329a84f702545a2206bb090dd155b2b5ee43f70576e0aa0c418c03764cf"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/gaps1.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/gaps1.json",
+      "sha256": "7835f855ddeb253334b5505bb1a4a4b3f313fca3209e6b9e1b291dd631f95f02"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/gaps2.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/gaps2.import.json",
+      "sha256": "40e83c132c26b74265ebf47c198614cd6af4666800b8e9cd44151ff0447ebfb0"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/gaps2.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/gaps2.json",
+      "sha256": "f95fdb67457da905a64d0d6cd295b5f9abae06fca4059ae7c71912b43c32b2ff"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/hall3-escape-reroute.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/hall3-escape-reroute.json",
+      "sha256": "a12c1e696c58bef8091f6442e509b30ba6a1dd866e94d8af66bb9838f8329825"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/labels.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/labels.json",
+      "sha256": "b9a88f33149fb1e8bafb33b50618dfb722422c6f6e85e27407369cde960e52b9"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/last-mcu-escape.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/last-mcu-escape.json",
+      "sha256": "16f567bdcc8e1c468297cca57fcf387297e0543d265a88bd56e6d3c4201c170a"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/nfc1-escape-reroute.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/nfc1-escape-reroute.json",
+      "sha256": "1ad80e4fb9a0a3cb30fbeffd1551b83b7d08ec505258db8195e2988ba767852c"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/placement-audit.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/placement-audit.json",
+      "sha256": "09ea59e8dc1928bdaa3ccf581b5600867210fcfd130411f17d4106a16f8064f7"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps1.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps1.import.json",
+      "sha256": "fd5d931ae7abbd3b452f77e6a3e672412f3f28057eea0c0c5eb06a131f064617"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps1.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps1.json",
+      "sha256": "47b6b87a2be8e7f56a24b95b5ecd23caca74de1ead2520e174eecb38b24f521e"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps2.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps2.import.json",
+      "sha256": "332c53d160e3298ef8bfb70c53075405b3a42093486e525a87b76ec497630f4b"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps2.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps2.json",
+      "sha256": "625131d6a83a1e918985f57bdfee7ecdcaf35a1c72d41e0216d0aa5642c15a5d"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps3.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps3.import.json",
+      "sha256": "cd919ab0170ef7bb375b0b20cc45a553c19f6d7c0d940a11274f8bfa96b3bc7d"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps3.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps3.json",
+      "sha256": "9f2645e493e81acf853cff0927c4da30669fc4ed15235c2823febb8fc87561f6"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps4.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps4.json",
+      "sha256": "6c99389d0a9036f943ed05dfee6839ba924f7eafaa0b6366d7d6961e417f7610"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps5.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps5.json",
+      "sha256": "6c99389d0a9036f943ed05dfee6839ba924f7eafaa0b6366d7d6961e417f7610"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps6.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps6.import.json",
+      "sha256": "f2acf4440dcb9d8ed50bb9a4261569312ea8cb9bab7887283e85253f3acefe29"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps6.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-gaps6.json",
+      "sha256": "943f1aff8915c69f6aa49c343e9e2e6497492270045f7b25471b5859372d612a"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/power-reroute.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/power-reroute.json",
+      "sha256": "db635b7a434e449f4e4a9bbb468f1beb71f4d611495cda273a4b4a3240c7edc7"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/signal-finish.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/signal-finish.import.json",
+      "sha256": "b74fa521eec5da2d8a0b60f74251ede1b55a03d8ebf7d3d8f384e8271f2721d7"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/signal-finish.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/signal-finish.json",
+      "sha256": "0d1846e1e68a2d06cada9b979d41edfe34251df23cb2cc40a2bb89e6050c9cb3"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/tp5-move.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/tp5-move.json",
+      "sha256": "5da52dd7a99d4903827d1ac3c61743eab1c39e2fd01b1ee3d4be78cb1260aec3"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-1.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-1.json",
+      "sha256": "961b54cac1887877a93f513287ed4b7b8c6eeff0a0d7abb61f8047e996f5bc2c"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-3.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-3.json",
+      "sha256": "a6729aafd41e2a47218ffac68af1cd96c26c6b17cf9f53708e8faa6d1ff0582a"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-4.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-4.json",
+      "sha256": "bf4f262454eeb2f28c332ca3f33b93eb4249ac3e0a9e6e0be863d3c422ee64d7"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-5.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-5.json",
+      "sha256": "d36617c0358823744a3e59376d35b6af677a5c2bfd729e0e843e48d703a8b82e"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-6.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-6.json",
+      "sha256": "4ccd818efe594b15570be808552c44b4e2af6d5e26f9825ec44cea5701e04ec4"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-7.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-7.json",
+      "sha256": "4b188070ab346f2c60f6fe9335e523d0846e46e1aadb2d4460fb2552b286a233"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-8.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-8.json",
+      "sha256": "28fda70edeac156e7e75ca9dbad4c36984aca7b496eec3a327bef8bf5762b9cc"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-9.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-tails-9.json",
+      "sha256": "a85280cf2e031f32d26633995fa64b1fca1d5cb64b40940cd2a54dd921fd13c7"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-3.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-3.json",
+      "sha256": "2564fde1739108f4752d8565c32b2a142ca2d29f015d88d9365d43a2bad2e5fe"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-4.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-4.json",
+      "sha256": "5426621d90de87e00d966bfbf477ec7ea516289fa38d9f740c87d08f48f0f7b6"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-5.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-5.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-6.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-6.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-7.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-7.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-9.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/trim-vias-9.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/usb-escapes.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/usb-escapes.import.json",
+      "sha256": "398547abc7c5368b5693f7ba4ec9aa02afe757fd2f2686ea4f550db1c816b55d"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/usb-escapes.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/usb-escapes.json",
+      "sha256": "81096dfcea5a60267ee8319c6aebe50883f75d755c5de1df7c2615b77af08c6f"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/usb-pin-pairs.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/usb-pin-pairs.import.json",
+      "sha256": "a982d1ccd9f66602ff9b48d601e5b3c329512c7c569350962afeb7e0a6f9c720"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/iterations/usb-pin-pairs.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/iterations/usb-pin-pairs.json",
+      "sha256": "32202980908a1119eebc8ae9a39cf75c6fc4250521496b98e97ff6c79ce6a536"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/netlist.net",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/netlist.net",
+      "sha256": "1ab1e0dc0937ed2aac76102122c472d331b897ef538d853c6b7171af56b197d5"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/pcb-front.svg",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/pcb-front.svg",
+      "sha256": "b3818e4f1f6f38b45a34a9f3be04ea5f7a252dc94bf816959d589f9b6c0486fa"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/pcb-power.svg",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/pcb-power.svg",
+      "sha256": "4c89bb46c3ca67f4aa397f14a2bf8511af2d17a2a30fa5829fc8d20a79e59122"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/pcb-render.png",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/pcb-render.png",
+      "sha256": "5c305d7c3e52521a999fb34f0ce51d8487c1e130234ea11c5c001bb74dfd03ff"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/relayout/visual-review.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/relayout/visual-review.json",
+      "sha256": "94178ce6a37d2f54da368e80d9e7801eef1a5cb70d8f28662bfef979effa4eb5"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/removed-baseline-copper.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/removed-baseline-copper.json",
+      "sha256": "fc59b4fe43b3730c209830402f574510e3e86d191971d4c8fa84bb9c7667124a"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/resize.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/resize.json",
+      "sha256": "16f8b1876d29718fdf766bd3f036151f17c7b4dc6969d97255aaef8d65097393"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/routing-60-progress.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/routing-60-progress.import.json",
+      "sha256": "30ae3fd15a6e388d0330643bbc15aa3f17c8c7f5b431bbb7bad9c9e2c33ba3f7"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/routing-60-progress.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/routing-60-progress.json",
+      "sha256": "ee981866fea574bcbfb4d0a06b5fb6bc99770f2b40fb774f7da784f9f57437f8"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/routing-progress.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/routing-progress.json",
+      "sha256": "bb273dbdff31afdbc417c6e1a6f982e951cd2f04144498ce9622866a41c9fd42"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/schematic-gui.png",
+      "path": "archive/proposals/power-options/option-a-buck/review/schematic-gui.png",
+      "sha256": "8f45a6e88fb31070498ba46da37abb211d687b32253f092ce9d914c64757d160"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/stitch-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/stitch-60.import.json",
+      "sha256": "a6156dd8f62e0b35de2caf4d9ddbd6dba1c85986c3234ece92243239be798ac8"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/stitch-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/stitch-60.json",
+      "sha256": "f00974d0c2815f713a585638689227375c742d2822b245c41f3d6e8432241882"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/supply-bridge-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/supply-bridge-60.import.json",
+      "sha256": "c04796c8f0d754c9f76ee839fbf8f8ee7b8e29c882571ecb5bef50b090355b10"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/supply-bridge-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/supply-bridge-60.json",
+      "sha256": "bf7c5f193ab407be73b6b57c673441e7bd114ee466591eda4b07a5e3df037bb2"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/supply-finish-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/supply-finish-60.import.json",
+      "sha256": "433d475dad2a6db7856a219e85b71848f8eeb85a12b9713ed175ffdc05dd4640"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/supply-finish-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/supply-finish-60.json",
+      "sha256": "0cae9f07100cc62b2584d7903c959d4906c38eba18bcf9d6f86c7e5d9c97e196"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/top-supply-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/top-supply-60.json",
+      "sha256": "73f267295a958a967670718c4ab81283a9d4da78d49dce362312353bec099314"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/trim-1-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/trim-1-60.json",
+      "sha256": "1d2f90bb1a6374160c99a0fa90a7bf8336c1dd913dfb564e0f48acbd554f5d9a"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/trim-reconnect-60.import.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/trim-reconnect-60.import.json",
+      "sha256": "9f7e0acf9ca4ffe3d2ad9ac0dcfd3456677ce4351d610d9b96f4ac8d5b4d2bc1"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/trim-reconnect-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/trim-reconnect-60.json",
+      "sha256": "548a7577247ee0cf525d74c62dd2bc3dd1b80894b5b87ae059f4f25bdb643b5e"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/visual-review-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/visual-review-60.json",
+      "sha256": "234bad34deb5880c49c827cdec4556bf1d380c8cff070c9a276f2fae5cc736db"
+    },
+    {
+      "original": "proposals/power-options/option-a-buck/review/zones-60.json",
+      "path": "archive/proposals/power-options/option-a-buck/review/zones-60.json",
+      "sha256": "7d8197e0c283c5dffc90d1957cf5863e8b9f095af46b03aa90905ec973827db3"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/BOM.md",
+      "path": "archive/proposals/power-options/option-b-ldo/BOM.md",
+      "sha256": "e4388bfe414198536917ca0909c3834aa0d68c1680aff4d77842a68b22a48419"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/BOM.zh-CN.md",
+      "path": "archive/proposals/power-options/option-b-ldo/BOM.zh-CN.md",
+      "sha256": "e823c8272ede09b55e864e54e1c9953a5ef9dcb34cb23cae30b7a5ae0c5412fd"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/README.md",
+      "path": "archive/proposals/power-options/option-b-ldo/README.md",
+      "sha256": "d3a1868c48f8795ff706b2f90cb31fa1695a471c907231ebb92ae974a7d7e92a",
+      "original_copy": "archive/frozen-inputs/proposals/power-options/option-b-ldo/README.md"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/README.zh-CN.md",
+      "path": "archive/proposals/power-options/option-b-ldo/README.zh-CN.md",
+      "sha256": "00dacaf088284f7c26c9b404011eda1a5fa85c67769172bd3ba4c9aa7cfbd115",
+      "original_copy": "archive/frozen-inputs/proposals/power-options/option-b-ldo/README.zh-CN.md"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/new-parts.json",
+      "path": "archive/proposals/power-options/option-b-ldo/new-parts.json",
+      "sha256": "a0512a9d282949bf292b2746ec131d601142517094b7187bd0088346a0a3b1d6"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/new-pin-intent.json",
+      "path": "archive/proposals/power-options/option-b-ldo/new-pin-intent.json",
+      "sha256": "b0e912a3e8495c83f72d09c15399505fe718dc5a2532aa81df8619fd946becc4"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/AgentDock.kicad_sym",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/AgentDock.kicad_sym",
+      "sha256": "1eb26399d7f2c06f97feb61e80611aac1515ef5c551edb1a1f04b2ca6867b516"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/PowerProposal.kicad_sym",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/PowerProposal.kicad_sym",
+      "sha256": "fb300be9d1d492788939fe30e9d44ffe4dfed284f5322bb41fcaf7b62e6bdee8"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/PowerProposal.pretty/TI_RPW0010A.kicad_mod",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/PowerProposal.pretty/TI_RPW0010A.kicad_mod",
+      "sha256": "6fc02cd2dca7c5af238a03641a63b9c9630174de1ea3a03c268bf92aa2a3a40a"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_pcb",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_pcb",
+      "sha256": "fb9a50824896ca09debc51a4f9aab02be87acb033550e3b9239d39d14c24707b"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_pro",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_pro",
+      "sha256": "27f5de92275e6612892bf2e8fdc9be139d2676d16c1ddec1ecc575ab17de0843"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_sch",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_sch",
+      "sha256": "74e26ab120595c7436a27ffc174a696ef6b63e29db8c91f9fc4ae5668bf45228"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/agentslot_g431_readability_improvement.kicad_pro",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/agentslot_g431_readability_improvement.kicad_pro",
+      "sha256": "d19f638d21e196a5707df1136c8efc52b5b3fba63d9d747ecc0b313c5ec0ebf5"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/agentslot_g431_readability_improvement.kicad_sch",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/agentslot_g431_readability_improvement.kicad_sch",
+      "sha256": "916722eef88d6eb1a2377fb9da3b7172d6b53614bd844e52f9fe1637917dae63"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/fp-lib-table",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/fp-lib-table",
+      "sha256": "a3cf3d2c73d5deaa34aa597a2a23a394256f3ed45a50375f5d97c64d52a60ff5"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/routing-policy.json",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/routing-policy.json",
+      "sha256": "08a37c630a04ded9c6a2110003c43a55a519a86941111a8519fa34231c94db0c"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/pcb/sym-lib-table",
+      "path": "archive/proposals/power-options/option-b-ldo/pcb/sym-lib-table",
+      "sha256": "c9615a08eb9ed5b8def3aad1980c3ef27f9268328c08de2b44e9d6c118a904ea"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/placement.json",
+      "path": "archive/proposals/power-options/option-b-ldo/placement.json",
+      "sha256": "5e19e9f0a1f55ee997289d71b6ba7190a4aa25c4eb1f346f17414ab59601b776"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/agentslot_g431.svg",
+      "path": "archive/proposals/power-options/option-b-ldo/review/agentslot_g431.svg",
+      "sha256": "fcb8ca04ba4558fd2ed55d125e92351d19992bb7f20517c9c59c6d2700f1080f"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/common-escape-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/common-escape-60.json",
+      "sha256": "a3b1eb9807936ba776358a2802c68e6f7d5d7edd947feb87b8144257ce4b9f9b"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/debug-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/debug-60.json",
+      "sha256": "a61761ef42ec39036ff35a512e74250387db459cf26b7be403155d6574029044"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/drc.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/drc.json",
+      "sha256": "a136510e30cd54d3de4c13b79fbc23578503725ded8cebda87cd5d4944742f3c"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/erc.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/erc.json",
+      "sha256": "4f7f6f4ad20a06adc02d2d6e10d6751bdc641e897d7fab1f6a8fcfcc09ecb793"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/explicit-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/explicit-60.json",
+      "sha256": "a61761ef42ec39036ff35a512e74250387db459cf26b7be403155d6574029044"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/fanout-60-removed.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/fanout-60-removed.json",
+      "sha256": "ef9efbd669850ae74fa38c2cfd1e1f4dbf7887aac14211fcd0c4aa30d952c581"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/fanout-60.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/fanout-60.import.json",
+      "sha256": "d059fcb27a559a7890e5a002fc4d639634ff8fff7c33f7e00ac4161bb2227a87"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/fanout-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/fanout-60.json",
+      "sha256": "1c5d25868a04eb6d8e73695f262da2bf96a98f5aeaa65b886fb10e27b398da63"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/final-escapes-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/final-escapes-60.json",
+      "sha256": "379317ac1522767fb9e50f00ded99aed48d3b430f0a8a13dbc24727bd388e848"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/gaps-60-2.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/gaps-60-2.import.json",
+      "sha256": "7de969d9fe19be92fa51b85aa6523119c404f1bf668e757cd7a0a9820478f30a"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/gaps-60-2.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/gaps-60-2.json",
+      "sha256": "ced866ead104cea0f77984f914d64235714f5dd276da1e71f464e6e6f022686b"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/gaps-60-3.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/gaps-60-3.import.json",
+      "sha256": "3fa168f0f706630e76ce0e94992b9833a1a1e6ee71333c76e1d44287a37f5ee5"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/gaps-60-3.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/gaps-60-3.json",
+      "sha256": "ba27e64a76337978f132bcd8badb602560e1f74046b81649262ac6b32337a31e"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/gaps-60-4.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/gaps-60-4.json",
+      "sha256": "27e55ace3175485e62c5dec0bed59681758374c6bd0b7cee40dda6b0afaadbd3"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/gaps-60-fast.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/gaps-60-fast.import.json",
+      "sha256": "13add443c5df53fbc5348eec37d5c3406f8f608ad98dfa1bd780337fde30c292"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/gaps-60-fast.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/gaps-60-fast.json",
+      "sha256": "c493dc0e3a3f74fe0de26936c1458857ab5184b4ee69c56633fd6f22418e2fc5"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/gaps-60-wide.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/gaps-60-wide.import.json",
+      "sha256": "2e1957e31ef16d72f258c00103dbbcdb2fd11218836373ea61dd04351632afde"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/gaps-60-wide.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/gaps-60-wide.json",
+      "sha256": "fd14ee88a52d157d494871490c2ba9893ff813ac09c3f1f6771c414ec13d4c31"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/geometry.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/geometry.json",
+      "sha256": "f44550750896db43c40df309e8815f788530d54f95a4705616de9a6e974e635e"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/imported-routing.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/imported-routing.json",
+      "sha256": "897d3f7ee0692cb7d68ae2426f24ca19728811509f294e2d5a06912d1664a2e7"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/local-bridge-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/local-bridge-60.json",
+      "sha256": "a61761ef42ec39036ff35a512e74250387db459cf26b7be403155d6574029044"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/local-bridge-60b.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/local-bridge-60b.json",
+      "sha256": "edff9fc44d33e81dc37f2aba50e6ab11712024b65f56eae2a5030cc2d39eb6bb"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/local-bridge-short-60.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/local-bridge-short-60.import.json",
+      "sha256": "41083be3472d636e903ad799bc2d48f1e2d27ecb177b37f3f0558ec094f783f9"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/local-bridge-short-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/local-bridge-short-60.json",
+      "sha256": "702277e9ab9f1913ef4906a34bc8adaa17ac19abe71278232ab6f077507d3674"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/local-crossings-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/local-crossings-60.json",
+      "sha256": "c3a79cd9eed86ee44fe7f4b8707f9cd19658e8053b4b126cef67ce2faec2b826"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/mcu-ground-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/mcu-ground-60.json",
+      "sha256": "fa9e766052114e96074ad5ac2e007198b9687c41cd8a22cbae6ef416106edb0c"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/mcu-ground-final-60.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/mcu-ground-final-60.import.json",
+      "sha256": "9ef00e3ba43d62ff166650c326570206aa20a1a533cb097f513282d061e31136"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/mcu-ground-final-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/mcu-ground-final-60.json",
+      "sha256": "46de5c353a540bd8b53339807018b270b5b9a26585cd43d0a2671158cde8bbc4"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/mcu-lower-supply-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/mcu-lower-supply-60.json",
+      "sha256": "bdc25360caa06a7a96208d77433aeb8b5ca3db6eabe34cf2ffcc65a378d22903"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/mcu-power-60.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/mcu-power-60.import.json",
+      "sha256": "fcffce5522e09389102397e84a440ad15cde2fa3520ad65414ad3e6e338c5592"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/mcu-power-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/mcu-power-60.json",
+      "sha256": "233d6023000b10ff73d03e460471bba97b4cf32a948def3ca5abae99ecd85d29"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/netlist.net",
+      "path": "archive/proposals/power-options/option-b-ldo/review/netlist.net",
+      "sha256": "a6d4f317368f35d0553e6b3408cd30c4d6a3789d4bdf3531ee7c1b8eb521c7a8"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/nfc-control-60.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/nfc-control-60.import.json",
+      "sha256": "8af21a3541f0757e8ae5b5eebdb9cbec5ac6c116bd35a28bbcb1241eb4138aaa"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/nfc-control-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/nfc-control-60.json",
+      "sha256": "adcecda0dd2c4c27f24f1fedc04d8390587022f20db962ced092ebc109b9de30"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/pcb-60mm-front.svg",
+      "path": "archive/proposals/power-options/option-b-ldo/review/pcb-60mm-front.svg",
+      "sha256": "c9cf7d6785236503b9af5f71f73f895ddf02fe6316dc8a4975811f42843fd6f1"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/pcb-60mm-render.png",
+      "path": "archive/proposals/power-options/option-b-ldo/review/pcb-60mm-render.png",
+      "sha256": "4b7389b4e0fb5abb8c903c2f8115f28152b2ae45cbf7675ca0dbd2dcfca7f2b2"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/pcb-gui.png",
+      "path": "archive/proposals/power-options/option-b-ldo/review/pcb-gui.png",
+      "sha256": "db5575af35339e1a8c0982df594bdd3209d451274b31e51a58d470fde62a8aa5"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/rc-return-60.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/rc-return-60.import.json",
+      "sha256": "fa8fbc61159edf815bbf61ba4a9447c629872c50907ca0ae44cf3b94e219ebef"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/rc-return-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/rc-return-60.json",
+      "sha256": "1ba34c66da34192dc5cfcc43852028a2bb6fc2306d467fb36d0129f60c074c49"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/README.md",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/README.md",
+      "sha256": "9400e5fc4d5e7e9675e149e09c36b3dfe41813edd5bad104c6ab30bacb3e3e18",
+      "original_copy": "archive/frozen-inputs/proposals/power-options/option-b-ldo/review/readability_improvement/README.md"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/README.zh-CN.md",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/README.zh-CN.md",
+      "sha256": "3d8ab6403382f4ca31fe93fbb6c51dc3b12c87df15f53c5931531b03526c4170",
+      "original_copy": "archive/frozen-inputs/proposals/power-options/option-b-ldo/review/readability_improvement/README.zh-CN.md"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/agentslot_g431_readability_improvement.pdf",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/agentslot_g431_readability_improvement.pdf",
+      "sha256": "a45d1fea316218b9d6199dd3f0b8bc15ef69229132269c454b10a3ed3f11e491"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/agentslot_g431_readability_improvement.svg",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/agentslot_g431_readability_improvement.svg",
+      "sha256": "321c6771c3cbee37ba9d16a6ba307ae1c8b32c2a2bf781cf35a46ccd149a40fa"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/drawing-intent.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/drawing-intent.json",
+      "sha256": "5e814a86f88def5a412ec257f7ceff590b6f230babd4b5e88497b7745cd38592"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/erc.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/erc.json",
+      "sha256": "6d884ddccad54fa6eb6eb2e70d6e1da5cc7681afdc691e8b7e5f5da5b60c3ad7"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/hall-detail.png",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/hall-detail.png",
+      "sha256": "15f976952dec7846433d196eab2d58840c7969d733398fd6e8fc737f36d41862"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/mcu-detail.png",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/mcu-detail.png",
+      "sha256": "b9e88ceb83326036e59b60e6a8ee31e39dc31a0d7466f8af1760e8428219dae7"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/netlist.net",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/netlist.net",
+      "sha256": "5457d89fcdd90cca08c3c79b6ad1fa17cd803d5ec57b63bba5e8d0639a8fd38d"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/source.net",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/source.net",
+      "sha256": "3d5f9ccea3781fdac30c016837e8e91633d4cff3205731ac05f0ee02e530ad0e"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/readability_improvement/verification.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/readability_improvement/verification.json",
+      "sha256": "f2d4f785a2aada94711b3cb843fc0319727d0a13b209a72f8a1aba029eb3ad9a"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/reconcile-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/reconcile-60.json",
+      "sha256": "a139150885bcd67073aaa22f4c30b472992b3b73cca2befce3314060e8f88050"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/README.md",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/README.md",
+      "sha256": "e5b4527cd55d009fab51a5fdd61f6d9426d1fc152edba7f0fc3c9bc7c8d8b79c"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/README.zh-CN.md",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/README.zh-CN.md",
+      "sha256": "12291dc916a4a61ccfe367ad1b62140f2da6e647f026657fc07d56cef22c78da"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/agentslot_g431.svg",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/agentslot_g431.svg",
+      "sha256": "9b0ad9fbd2887ff562c26a8683163a0fa0b4d2597a80f2a5bf230feaf0a577e5"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/drc.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/drc.json",
+      "sha256": "53e14f2d42bce72800492802d2f74b791c4edcbfdf0bbf81b6e8daea6fb80895"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/erc.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/erc.json",
+      "sha256": "07dc498ad6accbb8cd438ce74eb25692b2aa80f5b04fbe42b53b2ae6681a5531"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/geometry.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/geometry.json",
+      "sha256": "76fa9ee8fd766b094009ccf9c9c161194c9e540de48a48b69ddbc0b3dd89b2c9"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/clearance-repair.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/clearance-repair.json",
+      "sha256": "a5e1f7843ef048b0e94bcdd4943f914d961455323125432e2c44c9de4c0a96ab"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/drc-filled.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/drc-filled.json",
+      "sha256": "95f7bfbf818b883b86995206a0108503cc4819f062e11514869f65c84e1ace02"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/drc-merged.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/drc-merged.json",
+      "sha256": "51c0f341434b11be69886f3a79ea0fa4c8de27f55c9d15deaee0507857c7ee5a"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/drc-placement.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/drc-placement.json",
+      "sha256": "d436a591410b181bb38b79346361d5e7534ed7d27a4d158cde1bb60ebed9f887"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/drc-route1.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/drc-route1.json",
+      "sha256": "090efe641be9818f3b80822ff68b0ff7ee701b88dcedfac97adb9d368be1e443"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/duplicate-usb-track.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/duplicate-usb-track.json",
+      "sha256": "5631e23fc505b5d18003aaab323ce4f00f13a7c09f2bd2f4ecad4ef11690d0f0"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/escapes.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/escapes.import.json",
+      "sha256": "d068eff79b06b9ce081c08e24624c6df6c0a41d8358c9d7d3069ea91fd408a05"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/escapes.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/escapes.json",
+      "sha256": "92ea23c7c855da8614fb9fdd2162632cbc786b7229769af96077c6b63daddf72"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/gaps1.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/gaps1.import.json",
+      "sha256": "0eb88d7cbe840e534ba92b5da532c632aca4d8685b1db8b8d9c8a23412b83e6b"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/gaps1.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/gaps1.json",
+      "sha256": "8480aceb5a0d578c8e55fa268d61604869a45563e942e539ee2e69476a337e0d"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/labels.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/labels.json",
+      "sha256": "7672fce8ccbb0a73f24e62a8aa9ee86212c58779f86ac56755b6591bcf813e98"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/placement-audit.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/placement-audit.json",
+      "sha256": "af9a81a3195ec5934c7a895ab2a32778389179b89436551c255e4a8cecfa62eb"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps1.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps1.import.json",
+      "sha256": "10e1bce143d85b5b351c1663360ea9318b9bd041250131eb38ca3ef97528f50e"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps1.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps1.json",
+      "sha256": "49df10ec8b573cca4c0d18643b312ee403b8c742c89c00171a3656e8f9a8a390"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps2.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps2.import.json",
+      "sha256": "932f9d0920046ac3ba598f48ac1c9bd54966cb97c0108897cbc9013d9506a385"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps2.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps2.json",
+      "sha256": "89cad6e1a2196c2bde433595991be94e5be12ebf135b5d37c6536f5e50541fa1"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps3.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps3.import.json",
+      "sha256": "b031da5d21f42d04342698b8b550676feceb78e679de029c6b7a06d535e5847e"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps3.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/power-gaps3.json",
+      "sha256": "e9ad41e68220b501bc8a615f8196f5272cef4a49382152d64333a37054e7b875"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/power-reroute.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/power-reroute.json",
+      "sha256": "fa6a3d5dff807d169389a72e856d16a5d34c22a3ec5bf561db791c560420617a"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/restore-nfc2-branch.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/restore-nfc2-branch.import.json",
+      "sha256": "89e10efd37a3d4624cec8ad7148a0582ea9b42260feece560563fab0c3a59918"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/restore-nfc2-branch.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/restore-nfc2-branch.json",
+      "sha256": "db402fb9be840e2ee43a8f111e69184bec4ba083b945e697740e2c175e78d7e7"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/tp5-move.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/tp5-move.json",
+      "sha256": "5da52dd7a99d4903827d1ac3c61743eab1c39e2fd01b1ee3d4be78cb1260aec3"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-1.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-1.json",
+      "sha256": "4d7376cb52e67363c95ece5a88ff85785c0fa167bcd910a122b99f1adf3f227c"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-1.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-1.json",
+      "sha256": "7b033b0f1808360dcbf369447490f1369ec2cd164a6e85df096fb104481c91d3"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-2.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-2.json",
+      "sha256": "9d69a4c966c42a40b3533ef443a0c11b2ccf9dc734d04a5288653f1f175d6bd8"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-3.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-3.json",
+      "sha256": "4a81983c4e768eb5ae85ad36d864f65d7e855ec53c3a772759cdfc5dd59d0eaa"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-4.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-4.json",
+      "sha256": "1c9010d228995bc4a749a226e4da5e957fe0a50f08a9e44cae7456a130067992"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-5.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-5.json",
+      "sha256": "867f33a135b0a7ee507681007d6fb0add52db35ce5cecbb6f416aa870e462828"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-6.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-6.json",
+      "sha256": "4b188070ab346f2c60f6fe9335e523d0846e46e1aadb2d4460fb2552b286a233"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-7.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-7.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-8.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-8.json",
+      "sha256": "a3cefdc06d8fae4caad6c29c73ce7bbd46b62bafd755ca0612bf4c2671dfab63"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-9.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-tails-9.json",
+      "sha256": "7f305df8f52d59f1dc24a18ace8619336e8c0867338e1066f3f40101d3c2ab11"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-3.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-3.json",
+      "sha256": "5426621d90de87e00d966bfbf477ec7ea516289fa38d9f740c87d08f48f0f7b6"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-4.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-4.json",
+      "sha256": "414ad99e220ddd6f5f9822cb61ea2a30ae2aa5ea49a11fcd1da074f7ece757f7"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-5.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-5.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-6.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-6.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-7.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-7.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-9.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/trim-vias-9.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/usb-escapes.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/usb-escapes.import.json",
+      "sha256": "5300cd8d8e2c3a7452f70edef60434ec3d0ddc28680c66626ec5527bd3450f4c"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/usb-escapes.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/usb-escapes.json",
+      "sha256": "81096dfcea5a60267ee8319c6aebe50883f75d755c5de1df7c2615b77af08c6f"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/usb-pin-pairs.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/usb-pin-pairs.import.json",
+      "sha256": "d95a704b042a52f36a03dad78bcb823fd8425854312e487c5c70f4dd8c0da15f"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/iterations/usb-pin-pairs.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/iterations/usb-pin-pairs.json",
+      "sha256": "32202980908a1119eebc8ae9a39cf75c6fc4250521496b98e97ff6c79ce6a536"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/netlist.net",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/netlist.net",
+      "sha256": "2e8e0a465ab8251cf3093c15e7936fc805d4beab331db37aa09884bcae99fb7a"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/pcb-front.svg",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/pcb-front.svg",
+      "sha256": "5f7990d68c0dbba00edaf86fb86c26f184d67f2845dd0cd6b0065de1766c00a1"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/pcb-power.svg",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/pcb-power.svg",
+      "sha256": "132ee07541fed143434e8d84961fb34da9b75fb878757d16c5e6fbcb53627524"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/pcb-render.png",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/pcb-render.png",
+      "sha256": "6dd9f415216517f5f203cca731fbdab88b7f39f4cb92231d30d72418d5322c9d"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/relayout/visual-review.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/relayout/visual-review.json",
+      "sha256": "62c5d279510a630fb61a11a9d657c30a3171c3eccf3bcd7eb81c3b45bfa6c6b4"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/removed-baseline-copper.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/removed-baseline-copper.json",
+      "sha256": "fc59b4fe43b3730c209830402f574510e3e86d191971d4c8fa84bb9c7667124a"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/resize.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/resize.json",
+      "sha256": "16f8b1876d29718fdf766bd3f036151f17c7b4dc6969d97255aaef8d65097393"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/routing-60-progress.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/routing-60-progress.import.json",
+      "sha256": "783724ab43b52dbf6c7dd2d497d2fd6ab35b4fb3eb350144663be294d5e5c983"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/routing-60-progress.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/routing-60-progress.json",
+      "sha256": "8e1a71812450388798e0f40065feacec43fbc01b404291f639928260abe260b8"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/routing-progress.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/routing-progress.json",
+      "sha256": "0883bee6a81f5bde837f9b5b825ca259719165f247e73a45e3b2234bd87f1ee8"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/schematic-gui.png",
+      "path": "archive/proposals/power-options/option-b-ldo/review/schematic-gui.png",
+      "sha256": "806cfab7085cb2b5085cc0a593ceb47d0b70caa3fd31ed3fc627ac5fd4f56d95"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/stitch-60.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/stitch-60.import.json",
+      "sha256": "6db7fd5d22104a3ac2fd1735207cd6e2ce70f2ccf3ce64573e1004454eeba564"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/stitch-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/stitch-60.json",
+      "sha256": "f00974d0c2815f713a585638689227375c742d2822b245c41f3d6e8432241882"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/supply-bridge-60.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/supply-bridge-60.import.json",
+      "sha256": "b27bbcfbeb464d1043af6f1c4be9daeffa1ebdfa9d6623bdf87d5e5952a8aea7"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/supply-bridge-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/supply-bridge-60.json",
+      "sha256": "bf7c5f193ab407be73b6b57c673441e7bd114ee466591eda4b07a5e3df037bb2"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/supply-finish-60.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/supply-finish-60.import.json",
+      "sha256": "1f5a4b3e8d967012933eafeb8905682ee9f06247b2811063c304845bce0b13a6"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/supply-finish-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/supply-finish-60.json",
+      "sha256": "0cae9f07100cc62b2584d7903c959d4906c38eba18bcf9d6f86c7e5d9c97e196"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/ta-usb-nfc/README.md",
+      "path": "archive/proposals/power-options/option-b-ldo/review/ta-usb-nfc/README.md",
+      "sha256": "fde170ef853080d9157038d1af47562c37ba14213822d20b05f4ecf3708e5b70"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/ta-usb-nfc/README.zh-CN.md",
+      "path": "archive/proposals/power-options/option-b-ldo/review/ta-usb-nfc/README.zh-CN.md",
+      "sha256": "0857516298de81322a47d1b6131ac9c0dc938d65502ef6ef230cdbb8ced38e81"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/ta-usb-nfc/audit.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/ta-usb-nfc/audit.json",
+      "sha256": "7b67a0ad0f2f292360173b9c95797781467ea6ca9733f3b4e37438e9047d7e8f"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/trim-1-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/trim-1-60.json",
+      "sha256": "ad45e610a6eb1acbc134da740d6639770e28b24d45a7fdc2745dece85e782427"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/trim-reconnect-60.import.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/trim-reconnect-60.import.json",
+      "sha256": "4c0c09e24c52f569f2946c56afc2ecba9857c4f0ba8cb5d3cff4b1d84d212c93"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/trim-reconnect-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/trim-reconnect-60.json",
+      "sha256": "548a7577247ee0cf525d74c62dd2bc3dd1b80894b5b87ae059f4f25bdb643b5e"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.md",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.md",
+      "sha256": "17624034519b6e9f9840d7af00056933807a088633f12465da292fdcac2dab3c"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md",
+      "sha256": "ed9658cac865fadb06612246aeee28a31d9ff3f6c232d9288712e94abda3ddfd"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/agentslot_g431_readability_improvement.pdf",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/agentslot_g431_readability_improvement.pdf",
+      "sha256": "47a95ecf14978627ed0319b677e938cb75444213efca9e9afeceba0453293874"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/agentslot_g431_readability_improvement.svg",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/agentslot_g431_readability_improvement.svg",
+      "sha256": "4d2f8c54020e86bf368f80dc40eb492996c3a485a7f68c15655a4ea6a282804b"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/change-manifest.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/change-manifest.json",
+      "sha256": "28e2d9fdb637bb2d9eadb5bc38488f78cc0f3fd79495f9900c32631f2e4243f9"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/drc.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/drc.json",
+      "sha256": "c35e250106bfd14e01544bc8284dedb7577f8a6be1f81aa85a4bce50050e6766"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/erc-readable.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/erc-readable.json",
+      "sha256": "9ee87cdb4729d37838766673b2f026e4b30b23c5ea49fc82750990820f424295"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/erc-source.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/erc-source.json",
+      "sha256": "71d4ac8475c1313f2be06c4ce06631fe845ff47f236dcc5bdf6a4efaf447c090"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/measurements.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/measurements.json",
+      "sha256": "009f19a48878ea316623d2eb05faf5f2b79b22d109966b460b800c9fdb2d31ec"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.md",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.md",
+      "sha256": "91750b0ff0e5cdf97a69446b4f8c5e372a6dda600f23c907f2f3b87879e18fb7"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md",
+      "sha256": "edfd5af04602b1c30840a365e868fdc70dd016f5d8ee7213484a0263f692f65f"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/usb-routing-layers.png",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/usb-routing-layers.png",
+      "sha256": "da0052410f7a5b0b8ceb211d9a2b9bfc56710a557dda6d87f33df96501f93421"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/usb-layout-improvement/verification.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/verification.json",
+      "sha256": "6239e5c0a13241b30cdac9c466eab50e5717a490f413f69dd827ee56ba221c64"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/visual-review-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/visual-review-60.json",
+      "sha256": "cc3c2112e7cd28bd82be12bf94d8009a6e4fa04ef162ae0aa8fcb890129b17dc"
+    },
+    {
+      "original": "proposals/power-options/option-b-ldo/review/zones-60.json",
+      "path": "archive/proposals/power-options/option-b-ldo/review/zones-60.json",
+      "sha256": "6185e9838657e14bd4408b6660489251995efa2e0512a3bbd5b5acd96b247f34"
+    },
+    {
+      "original": "proposals/power-options/procurement-evidence.json",
+      "path": "archive/proposals/power-options/procurement-evidence.json",
+      "sha256": "36ad52ceadceebd01f4fb0d9e5286e61cfc373c6e61fdfba1756b0958786811b"
+    },
+    {
+      "original": "proposals/power-options/procurement.md",
+      "path": "archive/proposals/power-options/procurement.md",
+      "sha256": "d62495393ac4284856c0882d019ffbb969824cba37511df77a89ae2fe19e6bf5"
+    },
+    {
+      "original": "proposals/power-options/procurement.zh-CN.md",
+      "path": "archive/proposals/power-options/procurement.zh-CN.md",
+      "sha256": "5db2bf8052aebdc399a98285d4849b56c4348b2c7a85d3e008b583885ea4acea"
+    },
+    {
+      "original": "proposals/power-options/relayout.md",
+      "path": "archive/proposals/power-options/relayout.md",
+      "sha256": "bf3bb10f763b9ce9c97017d3cc4811fd31d15ff971408add3fe1f9e212909af9"
+    },
+    {
+      "original": "proposals/power-options/relayout.zh-CN.md",
+      "path": "archive/proposals/power-options/relayout.zh-CN.md",
+      "sha256": "5a180bda631ac8d8cd6ae9ee1d67a7143577a6824a3c166a903b3f77fe32f64e"
+    },
+    {
+      "original": "proposals/power-options/routing-60mm.md",
+      "path": "archive/proposals/power-options/routing-60mm.md",
+      "sha256": "2b913d8ef2f627085bd8144b264970c491cb2cde7dc95e1c6170ef3a87c28720"
+    },
+    {
+      "original": "proposals/power-options/routing-60mm.zh-CN.md",
+      "path": "archive/proposals/power-options/routing-60mm.zh-CN.md",
+      "sha256": "552f8148553a976c70f701a05897949d5953152af063531276a89e61b43625c2"
+    },
+    {
+      "original": "proposals/power-options/sources/AOS_AO3404A.pdf",
+      "path": "archive/proposals/power-options/sources/AOS_AO3404A.pdf",
+      "sha256": "8c45a1ff95c4b389db113899632aa2acaea21588ae8a287611ac63982d44ecbc"
+    },
+    {
+      "original": "proposals/power-options/sources/TI_LM74700-Q1.pdf",
+      "path": "archive/proposals/power-options/sources/TI_LM74700-Q1.pdf",
+      "sha256": "e16b3a8c0023201fafa5825436f5f2dd6f885b92b84e65602b3f50d741c58b6f"
+    },
+    {
+      "original": "proposals/power-options/sources/TI_TPS2596.pdf",
+      "path": "archive/proposals/power-options/sources/TI_TPS2596.pdf",
+      "sha256": "66f6bae4494f7bfe7dfdc314e508f0291d9ca1e87265cca9b6fdfeaa5cb19fe9"
+    },
+    {
+      "original": "proposals/power-options/sources/TI_TPS62160.pdf",
+      "path": "archive/proposals/power-options/sources/TI_TPS62160.pdf",
+      "sha256": "abc824ca04ee985ede3a513172ccdd2a42c8e1fdcfc3af5acdbe2c1af31aaa72"
+    },
+    {
+      "original": "proposals/power-options/sources/ap63203.pdf",
+      "path": "archive/proposals/power-options/sources/ap63203.pdf",
+      "sha256": "ef99daa3789d835bc025dfcb4c605c5c2e6d3e7223e86d40b33e6b497ea5a722"
+    },
+    {
+      "original": "proposals/power-options/sources/manifest.json",
+      "path": "archive/proposals/power-options/sources/manifest.json",
+      "sha256": "c005ba8dacd66df1011991461ed9219e4e5ef0e59a16001aad020209d074c6ce"
+    },
+    {
+      "original": "proposals/power-options/sources/panasonic-fk.pdf",
+      "path": "archive/proposals/power-options/sources/panasonic-fk.pdf",
+      "sha256": "b36857d089adaddf3042b33bf11d0f7d83bf70734e983f33b7827152e11854e3"
+    },
+    {
+      "original": "proposals/power-options/sources/sn74lvc1g17.pdf",
+      "path": "archive/proposals/power-options/sources/sn74lvc1g17.pdf",
+      "sha256": "c76fa723fac4502423967a1aa087dd669106b52b8de620c024b26e56f5d59309"
+    },
+    {
+      "original": "proposals/power-options/sources/srp4020ta.pdf",
+      "path": "archive/proposals/power-options/sources/srp4020ta.pdf",
+      "sha256": "adf92b29afc723173e3096a66ef0449d51474147d02228a0e02d1aab5e5b03e0"
+    },
+    {
+      "original": "proposals/power-options/sources/tpd2e2u06.pdf",
+      "path": "archive/proposals/power-options/sources/tpd2e2u06.pdf",
+      "sha256": "a133b86ea3d3c3d34667339b92d3b5e98d541d10e9775d63e7cdfa153794f4ed"
+    },
+    {
+      "original": "proposals/power-options/sources/tps22918.pdf",
+      "path": "archive/proposals/power-options/sources/tps22918.pdf",
+      "sha256": "1b28eb58003d28b18bf919a15734056f296a499bebee2bd493a1e4358c4dfb1c"
+    },
+    {
+      "original": "proposals/power-options/sources/tps2553.pdf",
+      "path": "archive/proposals/power-options/sources/tps2553.pdf",
+      "sha256": "88e453700cea2b263cdb5b44fce1e883e0f6d3b975457f879ac1423eeea42071"
+    },
+    {
+      "original": "proposals/power-options/sources/tps25947.pdf",
+      "path": "archive/proposals/power-options/sources/tps25947.pdf",
+      "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4"
+    },
+    {
+      "original": "proposals/power-options/tools/apply_routes.py",
+      "path": "archive/proposals/power-options/tools/apply_routes.py",
+      "sha256": "6d20b5908cc9a380363c23443997e73ddcb90e2a2260dd989a109402bd0caca6"
+    },
+    {
+      "original": "proposals/power-options/tools/build_boards.py",
+      "path": "archive/proposals/power-options/tools/build_boards.py",
+      "sha256": "3e32482796eef4eb85c1da203d7232d131fbcae11ba881174afce39e8d7583a3"
+    },
+    {
+      "original": "proposals/power-options/tools/build_footprints.py",
+      "path": "archive/proposals/power-options/tools/build_footprints.py",
+      "sha256": "cdf56ea31df9fc4a86810a68581fad85e9dbedad382952706e76bc8c19678467"
+    },
+    {
+      "original": "proposals/power-options/tools/build_ldo_readability.py",
+      "path": "archive/proposals/power-options/tools/build_ldo_readability.py",
+      "sha256": "b0cc562efdf2a5043a4edcf80caedd2da7a11a6291c0bd1b83c1dc6f977d5f9d"
+    },
+    {
+      "original": "proposals/power-options/tools/build_schematics.py",
+      "path": "archive/proposals/power-options/tools/build_schematics.py",
+      "sha256": "ec4a7699a88423469944836a23817c06db7735c5e3cc0f77f756b69a8d65d28e"
+    },
+    {
+      "original": "proposals/power-options/tools/check_snapshot.py",
+      "path": "archive/proposals/power-options/tools/check_snapshot.py",
+      "sha256": "01cd3880185302c643d630e23a2ea18086ab713c767f6d40aa36fefd77e51504"
+    },
+    {
+      "original": "proposals/power-options/tools/clear_conflicts.py",
+      "path": "archive/proposals/power-options/tools/clear_conflicts.py",
+      "sha256": "e924baacef2dcda49a9fa71667b152621427f67145112c50a3c7b12b37e448c9"
+    },
+    {
+      "original": "proposals/power-options/tools/export_geometry.py",
+      "path": "archive/proposals/power-options/tools/export_geometry.py",
+      "sha256": "efb783b7172d678a51e1c7e6e2e493c7348a0d4f118d58cbbe4bab4457797823"
+    },
+    {
+      "original": "proposals/power-options/tools/fanout_60.py",
+      "path": "archive/proposals/power-options/tools/fanout_60.py",
+      "sha256": "beee0af9a4515d219153c5cd1ea6dfee5ab6d2b0d76e7dbb037a7d76bd7bfba6"
+    },
+    {
+      "original": "proposals/power-options/tools/import_routes.py",
+      "path": "archive/proposals/power-options/tools/import_routes.py",
+      "sha256": "dbb951565e7677039494050132c3d1432641c70e3651db1c24adee6ad14cb11a"
+    },
+    {
+      "original": "proposals/power-options/tools/labels_60.py",
+      "path": "archive/proposals/power-options/tools/labels_60.py",
+      "sha256": "4bec2d657aea3a91dd46da892f3e97f5af2c31c4771ae1786bf0483ad266eb24"
+    },
+    {
+      "original": "proposals/power-options/tools/model_two_options.py",
+      "path": "archive/proposals/power-options/tools/model_two_options.py",
+      "sha256": "af1e194403da171327f1ff9e82b1bebfeba8269e8ba75fe3c899cc43870675c7"
+    },
+    {
+      "original": "proposals/power-options/tools/pack_placement.py",
+      "path": "archive/proposals/power-options/tools/pack_placement.py",
+      "sha256": "efc4cb3f4b349d1fb4cddb0782e070afc25f9c71e439e54f16e95abecbe44f39"
+    },
+    {
+      "original": "proposals/power-options/tools/record_relayout.py",
+      "path": "archive/proposals/power-options/tools/record_relayout.py",
+      "sha256": "8d57e43089c18855044e4592fe3ae2c901273832bd034b51b502229c3fd5b9b3"
+    },
+    {
+      "original": "proposals/power-options/tools/record_snapshot.py",
+      "path": "archive/proposals/power-options/tools/record_snapshot.py",
+      "sha256": "bf090f293cf93e65f6f19c72c769747f0cd6d22d907d79d77d3765aee0578e81"
+    },
+    {
+      "original": "proposals/power-options/tools/relayout_dsn.py",
+      "path": "archive/proposals/power-options/tools/relayout_dsn.py",
+      "sha256": "06cbcf679d23cebf1d9ea7d21e9e7d8b231a270eeb3d7586db052087a96f9610"
+    },
+    {
+      "original": "proposals/power-options/tools/relayout_escape.py",
+      "path": "archive/proposals/power-options/tools/relayout_escape.py",
+      "sha256": "4860f0c41a4930afef8d82fcc7a49ec9321b95af17a8608c70090ae6bfbc30b6"
+    },
+    {
+      "original": "proposals/power-options/tools/relayout_gaps.py",
+      "path": "archive/proposals/power-options/tools/relayout_gaps.py",
+      "sha256": "d08c0f6446867a8c3e2d2e99174871651b63237c39df72841a8d6cfafc7f9c03"
+    },
+    {
+      "original": "proposals/power-options/tools/relayout_labels.py",
+      "path": "archive/proposals/power-options/tools/relayout_labels.py",
+      "sha256": "75f17f3dc9b89182c7e851c04a68a6ad0005ce0780bd5c12659dd521f9526a6a"
+    },
+    {
+      "original": "proposals/power-options/tools/relayout_place.py",
+      "path": "archive/proposals/power-options/tools/relayout_place.py",
+      "sha256": "853cea1b0203c61f7a86bbe9ead835d770b77dfe2b5651570549192bc5d360a8"
+    },
+    {
+      "original": "proposals/power-options/tools/relayout_trim_tails.py",
+      "path": "archive/proposals/power-options/tools/relayout_trim_tails.py",
+      "sha256": "3eb106f8a00048b6ee51ac5ebbe3d3bd8edc8fe3d8bf8fae2a6580a9628e82b0"
+    },
+    {
+      "original": "proposals/power-options/tools/route_60.py",
+      "path": "archive/proposals/power-options/tools/route_60.py",
+      "sha256": "a4cb5a6555f18ea7b8e37542ea89ef4da41c70d9e0ff3fb5627528bd68eccb16"
+    },
+    {
+      "original": "proposals/power-options/tools/route_fast_60.py",
+      "path": "archive/proposals/power-options/tools/route_fast_60.py",
+      "sha256": "4e98c2a94507fd05851a458ac6d63a384ed006b5a532e829717a0bca5e9629d4"
+    },
+    {
+      "original": "proposals/power-options/tools/route_fine_60.py",
+      "path": "archive/proposals/power-options/tools/route_fine_60.py",
+      "sha256": "7b398c80726354d67009d74542db26c14231f1a1a327d1c5d35f30437a822d85"
+    },
+    {
+      "original": "proposals/power-options/tools/route_gaps_60.py",
+      "path": "archive/proposals/power-options/tools/route_gaps_60.py",
+      "sha256": "1712bb8bd74c8e95ebd360a09012c725ba35b870aab291a51a51adcf6cd0d22b"
+    },
+    {
+      "original": "proposals/power-options/tools/route_study.py",
+      "path": "archive/proposals/power-options/tools/route_study.py",
+      "sha256": "bb131d390104543a6e395f62a1445a74b7ec0ae43c7bf6cb2d76ba4242ced5ee"
+    },
+    {
+      "original": "proposals/power-options/tools/route_wide_60.py",
+      "path": "archive/proposals/power-options/tools/route_wide_60.py",
+      "sha256": "cca6c548c2e46546892f41b34361c069faa6a01521f5d4145be65cfc5ff8b784"
+    },
+    {
+      "original": "proposals/power-options/tools/sexp.py",
+      "path": "archive/proposals/power-options/tools/sexp.py",
+      "sha256": "fee0d655f14ba9716a82e1975fafb67bdcdd3464a6c014cba49eb1be09bb9730"
+    },
+    {
+      "original": "proposals/power-options/tools/stitch_60.py",
+      "path": "archive/proposals/power-options/tools/stitch_60.py",
+      "sha256": "331059c1386836c6a2e65e40ff671935b965397f507b813a02e54054661cea7b"
+    },
+    {
+      "original": "proposals/power-options/tools/trim_dangling_60.py",
+      "path": "archive/proposals/power-options/tools/trim_dangling_60.py",
+      "sha256": "b97ed5e825f3485b623eb6c1f602f517a7ebd7cad275fd8d0fb9a4d701aabc05"
+    },
+    {
+      "original": "proposals/power-options/tools/widen_study.py",
+      "path": "archive/proposals/power-options/tools/widen_study.py",
+      "sha256": "244a996839230717149b2e92a6c03a7162e0b1146345925d9a56af8480f2788f"
+    },
+    {
+      "original": "proposals/power-options/verification.json",
+      "path": "archive/proposals/power-options/verification.json",
+      "sha256": "0361d356fa135d4b85f40b26f7a42667ea4896b4e52da6a2c85dd88260a91283"
+    },
+    {
+      "original": "proposals/voice-control/README.md",
+      "path": "archive/proposals/voice-control/README.md",
+      "sha256": "7da79e0440c6f76dde3e925ee144416d62abfb3464e8e09998bb747c84a66242",
+      "original_copy": "archive/frozen-inputs/proposals/voice-control/README.md"
+    },
+    {
+      "original": "proposals/voice-control/README.zh-CN.md",
+      "path": "archive/proposals/voice-control/README.zh-CN.md",
+      "sha256": "08fca074f620342df9c45b4d59923bcb9e7c9d9657a5d4517f6a96a2bbfcdfda",
+      "original_copy": "archive/frozen-inputs/proposals/voice-control/README.zh-CN.md"
+    }
+  ],
+  "replaced_documents": [
+    {
+      "original": "README.md",
+      "path": "archive/frozen-inputs/README.md",
+      "sha256": "513646b4e5fac84cb1d568fc2e8c4154801a5cd3807d2c046afbf8cc0acddc16"
+    },
+    {
+      "original": "docs/zh/README.md",
+      "path": "archive/frozen-inputs/docs/zh/README.md",
+      "sha256": "b3902b7ba2ea1ac44ee3ede5222a8b1e8e687ad1b5101b8b8a24a4cb900f1454"
+    },
+    {
+      "original": "STATUS.md",
+      "path": "archive/frozen-inputs/STATUS.md",
+      "sha256": "b04f259f9e54a1e36a61d3f7e7dfa5e6dd5275bb227006f5c35606eee2fb5741"
+    },
+    {
+      "original": "docs/zh/STATUS.md",
+      "path": "archive/frozen-inputs/docs/zh/STATUS.md",
+      "sha256": "4d65d074843377da0c551f081feb5b09b311c894b01ec4925476b21c7fdf9a6c"
+    },
+    {
+      "original": "AGENTS.md",
+      "path": "archive/frozen-inputs/AGENTS.md",
+      "sha256": "97b0ab631d934096a3c717e4f070d4dbee2c859ec8eab88dd2a17e1f05aa8bae"
+    },
+    {
+      "original": "docs/zh/agents.md",
+      "path": "archive/frozen-inputs/docs/zh/agents.md",
+      "sha256": "97a55b8246077baf49b6f865fd656fc36f609c0bfe3706b1dcd52d3ddb4f3c91"
+    },
+    {
+      "original": "project.json",
+      "path": "archive/frozen-inputs/project.json",
+      "sha256": "921148c60d2d1d4d52350e41d6845929710a253909931255ebdfab3c214c8d96"
+    },
+    {
+      "original": "docs/README.md",
+      "path": "archive/frozen-inputs/docs/README.md",
+      "sha256": "d69b8133ee81ffe893e35a05bb17dc5786a1d0c927fbd8cbddce77010fcade49"
+    },
+    {
+      "original": "docs/zh/index.md",
+      "path": "archive/frozen-inputs/docs/zh/index.md",
+      "sha256": "44d0548f1f7d22bef6355787d5c844598ac4dc0a305edd530deb4cd845d2734b"
+    },
+    {
+      "original": "docs/zh/bom.md",
+      "path": "archive/frozen-inputs/docs/zh/bom.md",
+      "sha256": "05060147258bec179018b07cca1956f78bceee2e6500217da440407c5d9f3e8f"
+    }
+  ]
+}

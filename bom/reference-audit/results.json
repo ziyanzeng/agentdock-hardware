@@ -1,0 +1,57 @@
+{
+  "reviewed_on": "2026-10-23",
+  "baseline_unchanged": 46,
+  "versions": {
+    "v0.1.0": {
+      "boards": [
+        {
+          "board": "main",
+          "pcb_positions": 117,
+          "schematic_positions": 113,
+          "fitted": 104
+        },
+        {
+          "board": "probe1",
+          "pcb_positions": 3,
+          "schematic_positions": 3,
+          "fitted": 3
+        },
+        {
+          "board": "probe2",
+          "pcb_positions": 3,
+          "schematic_positions": 3,
+          "fitted": 3
+        },
+        {
+          "board": "probe3",
+          "pcb_positions": 3,
+          "schematic_positions": 3,
+          "fitted": 3
+        }
+      ],
+      "cad_sha256": {
+        "pcb/agentslot_g431.kicad_sch": "74e26ab120595c7436a27ffc174a696ef6b63e29db8c91f9fc4ae5668bf45228",
+        "pcb/agentslot_g431.kicad_pcb": "fb9a50824896ca09debc51a4f9aab02be87acb033550e3b9239d39d14c24707b",
+        "pcb/hall_probe.kicad_sch": "2ae44b37e71d4368d2c1e7621aa21a1ff800867296c5b764a5b6c9d969c909f6",
+        "pcb/hall_probe.kicad_pcb": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600"
+      },
+      "fitted": 113,
+      "mount_counts": {
+        "SMD / 贴片": 94,
+        "THT / 通孔": 19
+      }
+    }
+  },
+  "checks": [
+    "unique board + reference",
+    "schematic/PCB value, footprint and DNP parity",
+    "all fitted MPNs mapped to independently expected package family and mounting type",
+    "all latest order MPNs retained",
+    "frozen 46-file baseline SHA-256 unchanged"
+  ],
+  "limits": [
+    "Package-family audit is not a fresh dimensional/land-pattern qualification.",
+    "No fresh physical stock count or new receipt assertion.",
+    "Native CAD was not edited. Existing hardware acceptance findings still apply."
+  ]
+}

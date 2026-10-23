@@ -9,7 +9,7 @@ AgentDock 是三槽位桌面外设：每槽包括外置 NFC 读卡器、带外�
 | 问题 | 当前依据 |
 |---|---|
 | 电气连接 | [原生工程](../../pcb/agentslot_g431.kicad_pro)、[引脚预期](../../validation/pin_net_intent.json)、[接口文档](interfaces.md) |
-| 位号及选型 | [v0.1.0 装配表](../../bom/assembly-v0.1.0.zh-CN.md)及原生字段；未定料号保持 TBD |
+| 位号及选型 | [v0.1.0 装配表](../../bom/v0.1.0/README.zh-CN.md)及原生字段；未定料号保持 TBD |
 | 采购与下载 | [BOM 指引](bom.md)解释保留的旧目录及电源增量，manifest 保留来源 |
 | 当前状态及阻塞 | [project.json](../../project.json)、生成的 [STATUS](STATUS.md)、关联 Issues |
 | 已执行检查 | [verification.json](../../validation/verification.json)、原始报告及哈希 |

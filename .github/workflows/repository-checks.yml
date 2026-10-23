@@ -18,6 +18,8 @@ jobs:
           python-version: '3.11'
       - name: Repository consistency, including recorded hardware findings
         run: python3 tools/hw.py check
+      - name: Versioned PCB-reference BOM consistency
+        run: python3 tools/bom_versions.py --check
       - name: Regression scenarios
         run: python3 -m unittest discover -s tools/tests -v
       - name: Translation changes travel together

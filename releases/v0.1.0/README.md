@@ -1,6 +1,6 @@
 # v0.1.0 — selected LDO design baseline
 
-[中文](README.zh-CN.md) · [Main project](../../pcb/agentslot_g431.kicad_pro) · [Manifest](manifest.json) · [Current checks](../../validation/verification.json) · [Assembly list](../../bom/assembly-v0.1.0.md)
+[中文](README.zh-CN.md) · [Main project](../../pcb/agentslot_g431.kicad_pro) · [Manifest](manifest.json) · [Current checks](../../validation/verification.json) · [Assembly list](../../archive/legacy-bom/assembly-v0.1.0.md)
 
 Selected by the maintainer on **2026-09-29**. This version promotes the latest Option B LDO design from commit `e58c9d9` into the canonical `pcb/` directory. The native PCB and both schematic views are copied without changing their geometry, nets or electrical content. `agentslot_g431` remains the filename to preserve KiCad associations; the version is recorded in VERSION, project.json and this manifest.
 
@@ -9,9 +9,9 @@ Selected by the maintainer on **2026-09-29**. This version promotes the latest O
 - STM32G431RBT6, 60 × 100 mm, four copper layers and four corner mounting holes; 117 PCB footprints including four board-only holes.
 - LDL1117S33R 3.3 V LDO, TPS259630 input eFuse, LM74700/Q1 reverse-current blocking, TPS2553 motor power, TPS22918 NFC power, ESD/TVS and VBUS presence sensing.
 - Three external motor interfaces, three external NFC interfaces with CS-controlled MISO isolation, three remote Hall connections, reset, LEDs and six 4 × 4 mm test pads.
-- USB routing changed through U9/C29 placement and local rerouting, without serpentine. D+/D− main-path skew: **0.041421 mm**. [Detailed evidence](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.md)
-- USB-C internal Rd retained. NFC reset remains independent push-pull GPIO plus 100 kΩ weak pull-down; HIGH for operation. [Pre-fabrication decision](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.md)
-- Mainboard compact review schematic and separate compact Hall probe view. [Mainboard PDF](mainboard-readable.pdf) · [Front PCB](pcb-front.svg) · [Hall PDF](../../proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf)
+- USB routing changed through U9/C29 placement and local rerouting, without serpentine. D+/D− main-path skew: **0.041421 mm**. [Detailed evidence](../../archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.md)
+- USB-C internal Rd retained. NFC reset remains independent push-pull GPIO plus 100 kΩ weak pull-down; HIGH for operation. [Pre-fabrication decision](../../archive/proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.md)
+- Mainboard compact review schematic and separate compact Hall probe view. [Mainboard PDF](mainboard-readable.pdf) · [Front PCB](pcb-front.svg) · [Hall PDF](../../archive/proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf)
 
 ## Evidence and limits
 

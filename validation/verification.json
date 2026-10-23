@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "revision": "v0.1.0",
-  "checked_at": "2026-09-30T01:21:08.360792+00:00",
+  "checked_at": "2026-10-23T17:33:47.256537+00:00",
   "kicad_version": "10.0.6",
-  "source_commit": "e58c9d9165a7d95c75cb9c38b43090f043e40565",
+  "source_commit": "6c7e7c935426012e0ca618f4a89f175722dcc7dc",
   "input_sha256": {
     "pcb/AgentDock.kicad_sym": "1eb26399d7f2c06f97feb61e80611aac1515ef5c551edb1a1f04b2ca6867b516",
     "pcb/PowerProposal.kicad_sym": "fb300be9d1d492788939fe30e9d44ffe4dfed284f5322bb41fcaf7b62e6bdee8",
@@ -24,7 +24,8 @@
     "tools/kicad_geometry.py": "147d8473f2e687ef77827819337b7100cbabf8b0ea5489ec2cff80b531b97eb7",
     "tools/hall_probe_geometry.py": "6576669e040f96190ad75a2281616554c0e199bc66efb29ccfc5423144f77cc5",
     "tools/routing_widths.py": "e2c92a6312873da0b85453c1d6e79efc384e655b449d6510939e3ba1283455a3",
-    "tools/hw.py": "4c1410c947bee06d44045c4fcf5c7c71eb4f2e459e5e41d1eec2147fe77adc93"
+    "tools/hw.py": "887ad0593a346653efb0c9f3c6f9ec3356e54e5a567e42e6b9b0a03a8f63f142",
+    "tools/repository_paths.py": "150e4541937d23924e58e681af2874312dde3244ca88ad7accf0cda00cb20074"
   },
   "constraints": {
     "board_target_mm": [
@@ -343,11 +344,11 @@
   "fabrication_ready": false,
   "physical_validation_performed": false,
   "output_sha256": {
-    "validation/erc.json": "02aeb2d6a5e3b9c784adab51a8ed3cb375f2041aaf288bc5eff45461252c4c35",
-    "validation/drc.json": "f8107648ecaad1a76236b5f6e4d5fd66e81f14fe2d92c454c5be11bfb583df58",
+    "validation/erc.json": "8715185563a049ecc33d743123bd777c83676a3a8468606029c0bedefb39eadf",
+    "validation/drc.json": "8c13a3429d0a36fef018568b6cb7c9a661a6d7caefc31432d921a06f8b2679b7",
     "validation/geometry.json": "0e0bf9fddc5a1a0b88816416938367682fe27e2c3f01dceb95eb21d57120fdac",
-    "validation/hall_probe_erc.json": "230ff6a8e41e9ff847424cac1f6cc75dc159e22d3e4a57e321b8b80d234961b8",
-    "validation/hall_probe_drc.json": "17f1c2f4fc8cc3f09cd2e9e36dba95881d755ddd08a0bdc70d67093148be9687",
+    "validation/hall_probe_erc.json": "0e2c07205cce18e871d9807cc27693af927d1064851821ed576e225f7c5e0e86",
+    "validation/hall_probe_drc.json": "02f72f75b3ad9ed241d9df8bef2569355c64bb933cd2bcef64bc97a9a6e5e8c6",
     "validation/hall_probe_geometry.json": "2894a174f90b09be9688a5c52464e0e9b1997e68c8a80e669b38fe83e871d494"
   }
 }

@@ -46,3 +46,5 @@ Use a branch and pull request for team changes. Request an appropriate teammate'
 ## Release boundary
 
 v0.1.0 is the maintainer-selected LDO design baseline. Version tags record reproducible design states; they do not certify fabrication or bench tests. Fabrication requires the complete circuit, exact parts, accepted stackup/current/impedance limits, independent pin and mechanical review and recorded validation. Do not create manufacturing outputs or label a design fabrication-approved while those prerequisites remain open. The [assembly and validation procedure](docs/assembly-validation.md) defines evidence to collect.
+
+Use the [versioned BOMs](bom/README.md) for assembly and parts preparation. Historical studies remain in archive; this cleanup does not change native designs.
