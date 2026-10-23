@@ -46,4 +46,6 @@ The retained TPS259630 uses 464 Ω ±1%: nominal 1.971 A, with an approximate to
 
 With 264 µF worst-case C24 and 0.908 A branch current limit, ideal 5.5 V charging is 1.60 ms; wait 20 ms after motor rail enable before applying coils. Input ramp is about 0.201 V/ms with the retained dV/dt network, adding 20.1 mA for every 100 µF charging at that rate. Include external-module capacitance and regulator startup in the bench trace. USB-C current advertisement must be qualified; the intended full-mode source advertises 3 A. A USB-C connector by itself does not promise 15 W. No source-power or thermal measurement has been performed in this CAD iteration.
 
-Sources: archived ST DS12589, TI TPS7A24/TLV9062/TCA9539/SN74LVC14A, ADI MAX9814 and PUI PDFs in [references](../../components/prototype2/references.json); inherited protection calculations and primary references in [power engineering](../../proposals/power-options/engineering.md). Re-run `python3 tools/prototype2/calculations.py` to reproduce the numeric report.
+Sources: archived ST DS12589, TI TPS7A24/TLV9062/TCA9539/SN74LVC14A, ADI MAX9814 and PUI PDFs in [references](../../components/prototype2/references.json); inherited protection calculations and primary references in [power engineering](../../archive/proposals/power-options/engineering.md). Re-run `python3 tools/prototype2/calculations.py` to reproduce the numeric report.
+
+Use the [versioned BOMs](../../bom/README.md) for assembly and parts preparation. Historical studies remain in archive; this cleanup does not change native designs.

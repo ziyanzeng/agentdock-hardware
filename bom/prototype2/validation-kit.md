@@ -2,7 +2,7 @@
 
 [English](validation-kit.md) · [中文](validation-kit.zh-CN.md) · [Machine-readable BOM](validation-kit.json)
 
-Configuration: 1 mainboard + 1 A + 1 C + 1 microphone carrier. Swap A/C with power disconnected and operate one at a time. Every quantity below remains to be secured; no Prototype 2 orders or available-stock allocations are asserted. School parts have not been collected; submit the TA request form first.
+Configuration: 1 mainboard + 1 A + 1 C + 1 microphone carrier. Swap A/C with power disconnected and operate one at a time. Every quantity below remains to be secured; no Prototype 2 orders or available-stock allocations are asserted. School parts have not been collected; find at school, including other laboratories.
 
 258 fitted PCB components, plus the listed cables, C offboard microphone and three external contact detectors (mechanical review pending). Prototype 1 ordered quantities are not subtracted to avoid allocating the same part twice; reconcile physical spares before an order. Per-board BOMs retain DNP and PCB features.
 
@@ -76,4 +76,4 @@ Reuse three Hall probes and their existing leads, three motor/ULN2003 assemblies
 
 Stock is indexed DigiKey product-page evidence with crawl age, not a live cart reservation. Exact suffixes, packaging and source links are in [procurement records](procurement.json); see [component/package review](../../components/prototype2/README.md). GRM219R71E105KA88D is available but NRND; this iteration retains the reviewed footprint and requires a separate longevity review.
 
-[Prototype 1 remaining parts](../PROTOTYPE1_REMAINING.md) · [Board BOMs](README.md)
+[Prototype 1 remaining parts](../v0.1.0/README.md) · [Board BOMs](README.md)

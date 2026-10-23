@@ -1,6 +1,6 @@
 # Prototype 2 validation-kit procurement demand
 
-[English](validation-kit.md) · [中文](validation-kit.zh-CN.md) · [Machine-readable BOM](validation-kit.json)
+[English](../../../bom/prototype2/validation-kit.md) · [中文](../../../bom/prototype2/validation-kit.zh-CN.md) · [Machine-readable BOM](../../../bom/prototype2/validation-kit.json)
 
 Configuration: 1 mainboard + 1 A + 1 C + 1 microphone carrier. Swap A/C with power disconnected and operate one at a time. Every quantity below remains to be secured; no Prototype 2 orders or available-stock allocations are asserted. School parts have not been collected; submit the TA request form first.
 
@@ -74,6 +74,6 @@ Configuration: 1 mainboard + 1 A + 1 C + 1 microphone carrier. Swap A/C with pow
 
 Reuse three Hall probes and their existing leads, three motor/ULN2003 assemblies and three NFC modules; do not purchase these again. J5/J6/J7 external slot headers are fitted; board SW1–SW3 are removed. Optional J8 remote record header remains DNP. Shielded microphone wire, mating housings and enclosure fasteners remain length/assembly-dependent supplies, not frozen PCB footprints.
 
-Stock is indexed DigiKey product-page evidence with crawl age, not a live cart reservation. Exact suffixes, packaging and source links are in [procurement records](procurement.json); see [component/package review](../../components/prototype2/README.md). GRM219R71E105KA88D is available but NRND; this iteration retains the reviewed footprint and requires a separate longevity review.
+Stock is indexed DigiKey product-page evidence with crawl age, not a live cart reservation. Exact suffixes, packaging and source links are in [procurement records](../../../bom/prototype2/procurement.json); see [component/package review](../../../components/prototype2/README.md). GRM219R71E105KA88D is available but NRND; this iteration retains the reviewed footprint and requires a separate longevity review.
 
-[Prototype 1 remaining parts](../PROTOTYPE1_REMAINING.md) · [Board BOMs](README.md)
+[Prototype 1 remaining parts](../../../archive/legacy-bom/PROTOTYPE1_REMAINING.md) · [Board BOMs](../../../bom/prototype2/README.md)

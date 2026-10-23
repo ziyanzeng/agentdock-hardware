@@ -1,105 +1,67 @@
-# AgentDock 硬件
+# AgentDock Hardware — v0.2.0 语音版
 
-**装配找件请按 PCB 丝印使用：**[v0.1.0 BOM](../../bom/v0.1.0/README.zh-CN.md) · [v0.2.0 BOM](../../bom/v0.2.0/README.zh-CN.md) · [BOM 总入口及 Excel](../../bom/INDEX.zh-CN.md)。第一列已改为实际位号，旧目录 Cxx 编号仅供历史追溯。
+[English](../../README.md) · [状态](STATUS.md) · [BOM](../../bom/README.md) · [设计记录](../../notebooks/tom/README.zh-CN.md)
 
-Prototype 2 的 CAD 与 BOM 在 `hw/prototype2-modular-voice` 分支单独维护：[四板工程](../../pcb/prototype2/README.zh-CN.md)、[验证与预览](../../validation/prototype2/README.zh-CN.md)、[验证套件 BOM](../../bom/prototype2/validation-kit.zh-CN.md)。下方 v0.1.0 文件仍为保留的 Prototype 1 基线。等待用户复核，不自动合并或放行打样。
+**此分支维护模块化麦克风版本：PCB 尚未到手，正在准备元件订单。** 已收到、正在焊接的 v0.1.0 LDO 板保持在 [main](https://github.com/ziyanzeng/agentdock-hardware/tree/main)。两版均未完成实物验收。
 
-**v0.1.0：已选定的 LDO 版本，用于三槽 NFC 与电机机械显示桌面设备。**
+| 当前版本 | GitHub 分支 | 当前工作 | 元件 |
+|---|---|---|---|
+| v0.1.0 LDO | [main](https://github.com/ziyanzeng/agentdock-hardware/tree/main) | 已收裸板，正在焊接 | [BOM](../../bom/v0.1.0/README.zh-CN.md) · [Excel](../../bom/v0.1.0/BOM.xlsx) |
+| v0.2.0 语音 | [hw/v0.2.0-voice](https://github.com/ziyanzeng/agentdock-hardware/tree/hw/v0.2.0-voice) | 新元件备料，等待 PCB | [BOM](../../bom/v0.2.0/README.zh-CN.md) · [Excel](../../bom/v0.2.0/BOM.xlsx) |
 
-[English](../../README.md) · [版本说明](../../releases/v0.1.0/README.zh-CN.md) · [当前状态](STATUS.md) · [快速开始](getting-started.md) · [Agent 入口](agents.md)
-
-[![仓库检查](https://github.com/ziyanzeng/agentdock-hardware/actions/workflows/repository-checks.yml/badge.svg)](https://github.com/ziyanzeng/agentdock-hardware/actions/workflows/repository-checks.yml)
-[![v0.1.0 LDO](../assets/review.svg)](../../releases/v0.1.0/README.zh-CN.md)
-[![KiCad 10.0.6](../assets/kicad.svg)](getting-started.md)
-[![60 × 100 mm 四层板](../assets/board.svg)](pcb.md)
-
-AgentDock 将实体 NFC 槽位与软件项目状态、三组机械显示关联。STM32G431RBT6 主板连接三块外置电机驱动板、三块 MFRC522 读卡板和三个远端 Hall 探头；硬件、固件与主机软件各自维护仓库及验收记录。
+AgentDock 将三个 NFC 槽位与软件项目状态及电机显示关联。新版加入共用语音输入和外置机械自锁槽位控制，一根 USB-C 连电脑，电脑保存录音并转录/播报。固件另行实现。
 
 <!-- status:start -->
-**v0.1.0 设计基线 · 尚未达到制造条件 · 未进行实物验证。**
+**v0.2.0：CAD 与 BOM 已完成，PCB 未收，正在备料；实物验证待执行。**
 
-证据状态：`current`。ERC **0 错误 / 0 警告**；DRC 活动问题 **2**（逐项忽略 **0**），未连线 **0**，一致性问题 **0**。
-
-[检查记录](../../validation/verification.json) · [当前状态](../../STATUS.md)
+[CAD checks](../../validation/prototype2/README.md) · [BOM](../../bom/v0.2.0/README.md)
 
 <!-- status:end -->
 
 ## 打开当前设计
 
-| 目的 | 当前入口 |
-| --- | --- |
-| 修改主板 | [KiCad 工程](../../pcb/agentslot_g431.kicad_pro)、[源原理图](../../pcb/agentslot_g431.kicad_sch)、[PCB](../../pcb/agentslot_g431.kicad_pcb) |
-| 审阅紧凑分组 | [易读原理图](../../pcb/agentslot_g431_readability_improvement.kicad_sch)、[PDF](../../releases/v0.1.0/mainboard-readable.pdf) |
-| 审阅布局布线 | [正面铜层／丝印](../../releases/v0.1.0/pcb-front.svg)、[USB 修正记录](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/README.zh-CN.md) |
-| 固件和线束 | [当前接口约定](interfaces.md)、[NFC 复位决定](../../proposals/power-options/option-b-ldo/review/usb-layout-improvement/nfc-reset-decision.zh-CN.md) |
-| 准备元件 | [单套 DigiKey 下单清单](../../bom/DIGIKEY_ORDER.zh-CN.md)、[当前装配 BOM](../../bom/INDEX.zh-CN.md)、[学校／缺件清单](../../bom/PROTOTYPE1_REMAINING.zh-CN.md)、[元件资料](component-index.md) |
-| 远端 Hall | [探头工程](../../pcb/hall_probe.kicad_pro)、[紧凑探头 PDF](../../proposals/hall-probe-readability/review/hall_probe_readability_improvement.pdf) |
-| 团队任务 | [协作指南](CONTRIBUTING.md)、[Issues](https://github.com/ziyanzeng/agentdock-hardware/issues)、[milestones](https://github.com/ziyanzeng/agentdock-hardware/milestones) |
+| 板子 | 尺寸 / 层数 | 功能 | KiCad |
+|---|---|---|---|
+| 主板 v0.2.0 | 60×100 mm / 4 | LDL1117、G431、USB、NFC、电机、30 针接口 | [工程](../../pcb/prototype2/mainboard/mainboard.kicad_pro) |
+| A v0.2.1a | 60×60 mm / 4 | I²S 音频接口、控制和 Hall 接口 | [工程](../../pcb/prototype2/voice-a/voice-a.kicad_pro) |
+| C v0.2.1b | 60×100 mm / 4 | MAX9814＋TLV9062 模拟前端、控制和 Hall 接口 | [工程](../../pcb/prototype2/voice-c/voice-c.kicad_pro) |
+| MIC-A | 15×20 mm / 2 | DMM-4026-B-I2S-R 底部声孔麦克风，只接 A | [工程](../../pcb/prototype2/mic-a/mic-a.kicad_pro) |
 
-当前设计源已提升至 `pcb/`。`proposals/` 中的 LDO 保留为已审阅的提升来源，Buck 为替代方案研究；不要继续把方案副本当作主板修改。[版本清单](../../releases/v0.1.0/manifest.json)记录来源及哈希。
-
-## 系统关系
-
-```mermaid
-flowchart LR
-    Host[主机应用] <-->|USB FS / 计划 CDC 固件| MCU[STM32G431RBT6]
-    USB[USB-C 5 V] --> Protect[TVS + 防回灌 + eFuse]
-    Protect --> LDO[LDL1117S33R 3.3 V]
-    LDO --> MCU
-    Protect --> MotorSwitch[TPS2553 电机开关]
-    MotorSwitch --> Drivers[三块外置 ULN2003 板]
-    MCU -->|12 路相位 GPIO| Drivers
-    Drivers --> Motors[三台 5 V 步进电机]
-    LDO --> NFCSwitch[TPS22918 NFC 开关]
-    NFCSwitch --> NFC[三块外置 MFRC522]
-    MCU <-->|SPI / CS / RST / IRQ| NFC
-    Hall[三个远端 Hall 探头] --> MCU
+```text
+A：电脑 — USB-C — 主板 — 30针排线 — A — 10针排线 — MIC-A
+C：电脑 — USB-C — 主板 — 30针排线 — C — 屏蔽线 — 模拟麦克风
 ```
 
-图示为已选电路，不代表固件或台架测试完成。见[架构](architecture.md)、[模块状态](STATUS.md)、[装配验证](assembly-validation.md)。
+A/C 断电替换，运行时只装一种。三个外置打印锁扣经 J5/J6/J7 接回副板，目标行程 6–10 mm，检测触点和机构仍需机械复核。共用录音/停止按钮控制采集；录音中变更槽位必须确认后才提交。
 
-## 快速开始
+## 备料与装配入口
+
+| 任务 | 文件 |
+|---|---|
+| 按实板丝印找元件 | [v0.2.0 BOM](../../bom/v0.2.0/README.zh-CN.md)，先筛板名再查位号 |
+| 核对采购量 | [验证套件需求](../../bom/prototype2/validation-kit.zh-CN.md)，不自动占用 P1 库存 |
+| 电路、电源及测试 | [工程审查](../prototype2/engineering.zh-CN.md)、[接口和测试约定](../prototype2/interface-and-validation.zh-CN.md) |
+| 器件资料和封装 | [器件索引](../../components/prototype2/README.zh-CN.md) |
+| 布局和检查证据 | [CAD 索引](../../pcb/prototype2/README.zh-CN.md)、[原生检查与预览](../../validation/prototype2/README.zh-CN.md) |
+| 外壳按钮 | [机构研究](../prototype2/enclosure-controls.zh-CN.md) |
+| 上次制造导出 | [提交记录](../../submissions/2026-10-22_Prototype2_TA/README.md) |
+| 最终 report | [设计过程、取舍和整理记录](../../notebooks/tom/2026-10-23-design-evolution-and-repository-cleanup.zh-CN.md) |
+
+## 开始工作
+
+使用 KiCad 10.0.6 及工程自带库，先打开目标板对应工程。
 
 ```bash
 git clone git@github.com:ziyanzeng/agentdock-hardware.git
 cd agentdock-hardware
-python3 tools/hw.py status --json
+git switch hw/v0.2.0-voice
 python3 tools/hw.py check
+python3 tools/bom_versions.py --check
 python3 -m unittest discover -s tools/tests
 ```
 
-使用 Python 3.11+、KiCad 10.0.6 及标准库，打开 `pcb/agentslot_g431.kicad_pro`。外部改文件前先保存关闭旧 CAD 窗口。`python3 tools/hw.py verify --record` 执行原生检查；保留警告会使严格检查返回 1。见[工具约定](tools.md)。
+原生检查：`python3 tools/hw.py verify --project prototype2`。检查不能替代实物验证，详见 [工具说明](tools.md)。
 
-## 仓库导览
+## 历史资料
 
-| 路径 | 用途 |
-| --- | --- |
-| [pcb/](pcb.md) | 当前 LDO 主板、审阅图及远端 Hall 源文件 |
-| [releases/v0.1.0/](../../releases/v0.1.0/README.zh-CN.md) | 版本范围、提升哈希及审阅导出 |
-| [bom/](bom.md) | 当前装配表与明确适用范围的采购记录 |
-| [components/](components.md) | Datasheet、模型与来源 |
-| [mechanical/](mechanical.md) | 主板／探头摆件导出及机械验收边界 |
-| [docs/](index.md) | 英文设计协作规范，中文位于 docs/zh/ |
-| [validation/](validation.md) | 原生报告、引脚意图及哈希验证 |
-| [proposals/power-options/](../../proposals/power-options/README.zh-CN.md) | A/B 电源历史研究与推算 |
-| [tools/](tools.md) | 状态、一致性、原生验证及文档生成 |
-
-## 版本范围和下一步
-
-- [x] 采用 LDO 为 v0.1.0，将已审阅的 60×100 mm 设计提升至 pcb/。
-- [x] 包含电源保护、电机/NFC/Hall、调试、LED 及测试点。
-- [x] 通过布局改善 USB，保留主动 NFC 复位与内部 USB-C Rd。
-- [ ] 补齐准确接口／LED 采购，完成模组偏置、线束与三读卡器测试。
-- [ ] 制板前验证 Mac 供电许可、LDO 温升、三电机同时工作、USB 叠层及机械装配。
-
-此版本标记已确认的**设计基线**，不包含制造文件或实物验收。旧 R1 导出为历史资料；电源补全前的板子可从 [r1-pre-power-tbd-20260928](https://github.com/ziyanzeng/agentdock-hardware/tree/r1-pre-power-tbd-20260928)恢复。[TBD 文档](../../TBD.zh-CN.md)记录该历史快照，不表示 v0.1.0 仍缺这些电路。
-
-## 协作与资料
-
-[Issues](https://github.com/ziyanzeng/agentdock-hardware/issues)记录负责人和证据。同一 KiCad 文件修改前先协调，通过分支／PR 协作，同时更新中英文。[project.json](../../project.json)驱动状态；[AGENTS.md](../../AGENTS.md)为 agent 入口。
-
-- [agentdock-firmware](https://github.com/ziyanzeng/agentdock-firmware)：预留 STM32 工作，此硬件版本未实现固件。
-- [agent-session-manager](https://github.com/ziyanzeng/agent-session-manager)：主机软件，有独立接口约定。
-- [ST G431](https://www.st.com/en/microcontrollers-microprocessors/stm32g431rb.html)、[NXP MFRC522](https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf)、[本地资料](component-index.md)。
-
-本仓库为 ECE445 团队私有仓库，项目源文件未授予开源许可。第三方资料保留原条款，见[声明](component-notice.md)。
+[archive](../../archive/README.md) 保留旧电源/语音提案和过时 BOM；[Tom 的 notebook](../../notebooks/tom/README.zh-CN.md) 持续维护。[v0.1.0 发布记录](../../releases/v0.1.0/README.zh-CN.md) 和制造提交包保留。此分支现行 CAD 为 `pcb/prototype2/`，main 现行为 `pcb/`；本次不把 P2 合入 main。

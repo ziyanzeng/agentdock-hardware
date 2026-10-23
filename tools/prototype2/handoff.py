@@ -2,10 +2,13 @@
 import datetime
 import hashlib
 import json
+import sys
 from pathlib import Path
 from verify import inputs
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0,str(ROOT/'tools'))
+from repository_paths import historical
 OUT = ROOT / 'validation/prototype2'
 PROJECTS = ['mainboard', 'voice-a', 'voice-c', 'mic-a']
 
@@ -30,7 +33,7 @@ audit = read('validation/prototype2/independent-audit.json')
 assert audit['passed']
 current(audit['input_sha256'])
 baseline = read('pcb/prototype2/baseline.json')
-current(baseline['files'])
+assert all(hashlib.sha256(historical(ROOT,p).read_bytes()).hexdigest()==h for p,h in baseline['files'].items()), 'Frozen baseline changed'
 kit = read('bom/prototype2/validation-kit.json')
 current(kit['cad_sha256'])
 for asset in read('validation/prototype2/review/manifest.json'):
@@ -66,7 +69,7 @@ report = dict(
     checked_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),
     status='CAD and BOM complete; physical validation pending',
     status_zh='CAD 与 BOM 已完成，实物验证待执行',
-    branch='hw/prototype2-modular-voice', baseline_commit=baseline['baseline_commit'],
+    branch='hw/v0.2.0-voice', baseline_commit=baseline['baseline_commit'],
     kicad_version='10.0.6', projects=evidence,
     independent_checks=len(audit['checks']), frozen_files=len(baseline['files']),
     fitted_pcb_components=sum(sum(row['quantity'] for row in read(f'bom/prototype2/{name}.json')) for name in PROJECTS), kit_mpns=len(kit['parts']),

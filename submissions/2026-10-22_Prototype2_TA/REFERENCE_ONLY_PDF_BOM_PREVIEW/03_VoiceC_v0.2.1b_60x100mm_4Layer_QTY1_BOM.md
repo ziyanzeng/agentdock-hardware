@@ -1,6 +1,6 @@
 # voice-c BOM
 
-[English](voice-c.md) · [中文](voice-c.zh-CN.md)
+[English](../../../bom/prototype2/voice-c.md) · [中文](../../../bom/prototype2/voice-c.zh-CN.md)
 
 Generated from native CAD. Quantity is fitted demand; DNP and PCB features are excluded. Historical purchases are not credited as available inventory.
 

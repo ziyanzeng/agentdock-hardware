@@ -2,7 +2,7 @@
 
 [English](README.md) · [电路审查](../../docs/prototype2/engineering.zh-CN.md) · [验证记录](../../validation/prototype2/README.zh-CN.md) · [BOM](../../bom/prototype2/README.zh-CN.md)
 
-开发分支为 `hw/prototype2-modular-voice`，冻结基线 `460e6fa`。分别打开 mainboard、voice-a、voice-c、mic-a 目录内的 `.kicad_pro`，使用 KiCad 10.0.6。
+开发分支为 `hw/v0.2.0-voice`，冻结基线 `460e6fa`。分别打开 mainboard、voice-a、voice-c、mic-a 目录内的 `.kicad_pro`，使用 KiCad 10.0.6。
 
 | 工程 | 尺寸/层数 | 功能 |
 |---|---|---|

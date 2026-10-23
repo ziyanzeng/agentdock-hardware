@@ -2,7 +2,7 @@
 
 [English](../getting-started.md) · [首页](README.md)
 
-先看 [v0.1.0](../../releases/v0.1.0/README.zh-CN.md)、[易读原理图 PDF](../../releases/v0.1.0/mainboard-readable.pdf)、[PCB 预览](../../releases/v0.1.0/pcb-front.svg)、[装配清单](../../bom/assembly-v0.1.0.zh-CN.md)及[当前状态](STATUS.md)。只读仓库检查只需 Python 3.11+：
+先看 [v0.1.0](../../releases/v0.1.0/README.zh-CN.md)、[易读原理图 PDF](../../releases/v0.1.0/mainboard-readable.pdf)、[PCB 预览](../../releases/v0.1.0/pcb-front.svg)、[装配清单](../../bom/v0.1.0/README.zh-CN.md)及[当前状态](STATUS.md)。只读仓库检查只需 Python 3.11+：
 
 ```bash
 python3 tools/hw.py status --json

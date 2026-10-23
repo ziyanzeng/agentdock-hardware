@@ -5,6 +5,8 @@ from collections import Counter,defaultdict
 import pcbnew as k
 from sexp import parse,field,fields
 ROOT=Path(__file__).resolve().parents[2];P=ROOT/'pcb/prototype2'
+sys.path.insert(0,str(ROOT/'tools'))
+from repository_paths import historical
 def read(p):return json.loads(p.read_text())
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def mm(p):return [k.ToMM(p.x),k.ToMM(p.y)]
@@ -68,7 +70,7 @@ legacy=k.LoadBoard(str(ROOT/'pcb/agentslot_g431.kicad_pcb'))
 def signature(b,net):
  return sorted((isinstance(t,k.PCB_VIA),tuple(mm(t.GetStart())),tuple(mm(t.GetEnd())),t.GetLayer(),t.GetWidth(k.F_Cu) if isinstance(t,k.PCB_VIA) else t.GetWidth()) for t in b.GetTracks() if t.GetNetname()==net)
 for net in ['/USB_D_P','/USB_D_N']:equal(net+' copper unchanged from frozen LDO baseline',signature(boards['mainboard'],net),signature(legacy,net))
-base=read(P/'baseline.json');diff=[q for q,h in base['files'].items() if not(ROOT/q).exists() or sha(ROOT/q)!=h]
+base=read(P/'baseline.json');diff=[q for q,h in base['files'].items() if not historical(ROOT,q).exists() or sha(historical(ROOT,q))!=h]
 equal('Frozen Prototype 1 file hashes',diff,[])
 copper={}
 for n,b in boards.items():

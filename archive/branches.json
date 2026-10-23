@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-23",
+  "repository": "ziyanzeng/agentdock-hardware",
+  "renames": [
+    {
+      "previous": "docs/bom-order-348739",
+      "current": "archive/docs/bom-order-348739",
+      "commit": "22ae7e16d0a572b5753c4ae5826693c6205d31de"
+    },
+    {
+      "previous": "hw/external-motors-probe-pads",
+      "current": "archive/hw/external-motors-probe-pads",
+      "commit": "5bac4c65af4efd50eb2d300fb8dcd081c2029032"
+    },
+    {
+      "previous": "hw/prototype2-modular-voice",
+      "current": "hw/v0.2.0-voice",
+      "commit": "6c7e7c935426012e0ca618f4a89f175722dcc7dc"
+    },
+    {
+      "previous": "modeling/two-power-options-leaded-protection-relayout",
+      "current": "archive/modeling/two-power-options-leaded-protection-relayout",
+      "commit": "fd144ebc34c4d480fd6ad415f9d136203a4489a5"
+    },
+    {
+      "previous": "release/v0.1.0-ldo",
+      "current": "archive/release/v0.1.0-ldo",
+      "commit": "31328a922acdc79c5336db08279f89a3631b54bd"
+    }
+  ],
+  "main_at_branch_rename": "460e6fa6c8997d4de8ceb888173bbc211ed053d3"
+}

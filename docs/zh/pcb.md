@@ -9,7 +9,7 @@
 | [主工程](../../pcb/agentslot_g431.kicad_pro) | 与 PCB 关联的源原理图及板图 |
 | [紧凑易读工程](../../pcb/agentslot_g431_readability_improvement.kicad_pro) | 独立审阅副本：短线分组、标签及接地符号 |
 | [Hall 探头工程](../../pcb/hall_probe.kicad_pro) | 12×18 mm 双层小板，装配三份 |
-| [Hall 易读版](../../proposals/hall-probe-readability/review/README.zh-CN.md) | 独立易读原理图及 PDF |
+| [Hall 易读版](../../archive/proposals/hall-probe-readability/review/README.zh-CN.md) | 独立易读原理图及 PDF |
 
 需安装 KiCad 标准符号、封装和 3D 库。J2 使用 CAD-assignment 原有的 `Connector_USB:USB_C_Receptacle_GCT_USB4085`，选定 USB4085-GF-A，非 DNP；不需要单独定制 USB 封装。项目内 AgentDock 和 PowerProposal 库用于 Hall/电源器件，保留历史库名以维持引用。
 

@@ -1,6 +1,6 @@
 # voice-a BOM
 
-[English](voice-a.md) · [中文](voice-a.zh-CN.md)
+[English](../../../bom/prototype2/voice-a.md) · [中文](../../../bom/prototype2/voice-a.zh-CN.md)
 
 Generated from native CAD. Quantity is fitted demand; DNP and PCB features are excluded. Historical purchases are not credited as available inventory.
 

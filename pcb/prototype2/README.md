@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md) · [Electrical review](../../docs/prototype2/engineering.md) · [CAD validation](../../validation/prototype2/README.md) · [BOM](../../bom/prototype2/README.md)
 
-Development branch: `hw/prototype2-modular-voice`, frozen baseline `460e6fa`. Four independent native KiCad 10.0.6 projects are provided. Open the `.kicad_pro` in each named directory.
+Development branch: `hw/v0.2.0-voice`, frozen baseline `460e6fa`. Four independent native KiCad 10.0.6 projects are provided. Open the `.kicad_pro` in each named directory.
 
 | Project | PCB | Function |
 |---|---|---|

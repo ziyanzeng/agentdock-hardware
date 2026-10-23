@@ -8,7 +8,7 @@ The four native-CAD BOMs are [mainboard](mainboard.md), [A](voice-a.md), [C](voi
 
 The validation kit counts one of each PCB, one shared 30-way cable, one short 10-way cable and one C microphone. Three recommended FB15ANEP4 external detectors are shared between A/C and remain subject to mechanical review. J5/J6/J7 are fitted; J8 remains DNP. Reuse the three existing Hall probes/leads, three motor/ULN2003 assemblies and three NFC modules. Do not order a second set based on this PCB BOM. A/C operate one at a time.
 
-All new stock remains **not ordered**. School availability is unconfirmed; **nothing has been collected, and a TA-submitted request form is required**. Prototype 1 order 348739, received counts and school-request records remain unchanged. No inventory credit is taken against old orders without a physical allocation count; kit quantities are gross demand, not an instruction to duplicate owned stock.
+All new stock remains **not ordered**. School availability is unconfirmed; **Find at school — nothing has been collected; other laboratories may supply parts**. Prototype 1 order 348739, received counts and school-request records remain unchanged. No inventory credit is taken against old orders without a physical allocation count; kit quantities are gross demand, not an instruction to duplicate owned stock.
 
 `procurement.json` records exact MPN, MOQ, cut-tape/bulk/bag packaging, observed stock, price, indexed-page age and replenishment lead time. These are October 22 research observations, not reservations; refresh exact stock at purchase. All 32 new CAD MPNs have an observed MOQ-1 DigiKey route. Inherited mainboard parts retain their earlier procurement evidence and require inventory allocation before ordering.
 

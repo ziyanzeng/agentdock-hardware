@@ -2,7 +2,7 @@
 
 [English](README.md) · [原生工程](../../pcb/prototype2/README.zh-CN.md) · [验证套件 BOM](../../bom/prototype2/validation-kit.zh-CN.md) · [机器可读交接记录](handoff.json)
 
-**CAD 与 BOM 已完成，实物验证待执行。** 所有变更保留在 `hw/prototype2-modular-voice`，以 `460e6fa` 为基线，等待用户复核；不自动合入 main，不代表采购或打样放行。
+**CAD 与 BOM 已完成，实物验证待执行。** 所有变更保留在 `hw/v0.2.0-voice`，以 `460e6fa` 为基线，等待用户复核；不自动合入 main，不代表采购或打样放行。
 
 ## 检查结果与历史保护
 
@@ -38,7 +38,7 @@ STEP 不含 DNP；渲染预览可能显示 DNP 模型，装配以 BOM 为准。�
 - 5 V 输入下新增功耗预算估算为 A **0.335 W**、C **0.375 W**，预留 **0.4 W／80 mA**。录音时保留电机保持电流。整机功率结论依赖主 3.3 V 实际负载满足 0.2 A 热评估检查线，以及 USB-C 源明确允许足够电流；完整模式按已确认 3 A 公告的源设计。这些不是实测功耗。
 - 模拟滤波标称 −3 dB 为约 **6.78 kHz**，24 kHz 处衰减 **44.07 dB**。时钟、容差、DMA、USB、热和限流假设见[电气核算](../../docs/prototype2/engineering.zh-CN.md)与[计算数据](calculations.json)。
 - 32 个新 CAD 型号已有准确后缀、封装及 MOQ1 小批量 DigiKey 采购记录；库存尚未保留。缺货 ADR 包装改为 SN74LVC14ADT；TPS7A2433 输出采用已审核的 2.2 µF 电容。选定的 Murata 1 µF 可采购但为 NRND。资料下载失败和非厂商模型均保留标记。
-- Prototype 1 下单量不等于收货或可分配库存。学校部分仍全未领取，需向 TA 提表。套件表是毛需求，采购前核对实际余料与分配。槽位接线口 J5/J6/J7 默认装配；J8 远程录音口和 AGC 禁用支路仍为 DNP 选项。
+- Prototype 1 下单量不等于收货或可分配库存。学校部分仍全未领取，在学校找。套件表是毛需求，采购前核对实际余料与分配。槽位接线口 J5/J6/J7 默认装配；J8 远程录音口和 AGC 禁用支路仍为 DNP 选项。
 
 ## 复现与后续
 
@@ -55,4 +55,4 @@ python3 tools/hw.py check
 
 按[接口和实物测试步骤](../../docs/prototype2/interface-and-validation.zh-CN.md)执行断电替换、FFC 逐针通断、七种槽位组合、目标冲突锁存、60 秒无丢帧、30/50/80 cm 收音、模拟增益/频响/削顶、三电机保持＋录音功耗、热稳态和关断回灌。实物结果均待填写。用户复核通过后才能讨论合并；固件、采购、打样继续分别处理。
 
-本次缩板前原生文件已保存在 [02fcd8a 快照](../../revisions/prototype2/02fcd8a-before-compact-a/README.md)。[6–10 mm 外壳按钮方案](../../docs/prototype2/enclosure-controls.zh-CN.md)采用打印自锁机构加常开触点检测；机械机构、最终线束和实物验证仍待完成。
+本次缩板前原生文件已保存在 [02fcd8a 快照](../../archive/revisions/prototype2/02fcd8a-before-compact-a/README.md)。[6–10 mm 外壳按钮方案](../../docs/prototype2/enclosure-controls.zh-CN.md)采用打印自锁机构加常开触点检测；机械机构、最终线束和实物验证仍待完成。

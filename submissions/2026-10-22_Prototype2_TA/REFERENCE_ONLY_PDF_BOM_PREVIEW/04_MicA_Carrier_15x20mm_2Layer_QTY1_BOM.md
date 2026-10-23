@@ -1,6 +1,6 @@
 # mic-a BOM
 
-[English](mic-a.md) · [中文](mic-a.zh-CN.md)
+[English](../../../bom/prototype2/mic-a.md) · [中文](../../../bom/prototype2/mic-a.zh-CN.md)
 
 Generated from native CAD. Quantity is fitted demand; DNP and PCB features are excluded. Historical purchases are not credited as available inventory.
 

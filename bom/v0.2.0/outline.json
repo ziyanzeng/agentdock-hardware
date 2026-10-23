@@ -1,0 +1,573 @@
+{
+  "sheet": "By Spec",
+  "groups": [
+    {
+      "summary": 6,
+      "start": 7,
+      "end": 7,
+      "mpn": "0150200095",
+      "footprint": "External",
+      "quantity": 1
+    },
+    {
+      "summary": 8,
+      "start": 9,
+      "end": 9,
+      "mpn": "0150200323",
+      "footprint": "External",
+      "quantity": 1
+    },
+    {
+      "summary": 10,
+      "start": 11,
+      "end": 11,
+      "mpn": "AOM-5024L-HD-R",
+      "footprint": "External",
+      "quantity": 1
+    },
+    {
+      "summary": 12,
+      "start": 13,
+      "end": 18,
+      "mpn": "C0805C102J5GACTU",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 3
+    },
+    {
+      "summary": 19,
+      "start": 20,
+      "end": 32,
+      "mpn": "C0805C104K3RACTU",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 13
+    },
+    {
+      "summary": 33,
+      "start": 34,
+      "end": 43,
+      "mpn": "C0805C104K5RAC7210",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 10
+    },
+    {
+      "summary": 44,
+      "start": 45,
+      "end": 50,
+      "mpn": "C0805C105K3RACTU",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 6
+    },
+    {
+      "summary": 51,
+      "start": 52,
+      "end": 52,
+      "mpn": "C0805C224K3RACTU",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 53,
+      "start": 54,
+      "end": 54,
+      "mpn": "C0805C332J5GACTU",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 55,
+      "start": 56,
+      "end": 56,
+      "mpn": "C0805C392J5GACTU",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 57,
+      "start": 58,
+      "end": 58,
+      "mpn": "C0805C472J5GACTU",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 59,
+      "start": 60,
+      "end": 60,
+      "mpn": "C0805C475J3RACTU",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 61,
+      "start": 62,
+      "end": 62,
+      "mpn": "C0805C682J5GACTU",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 63,
+      "start": 64,
+      "end": 64,
+      "mpn": "EEE-FK1A221P",
+      "footprint": "Capacitor_SMD:C_Elec_8x6.2",
+      "quantity": 1
+    },
+    {
+      "summary": 65,
+      "start": 66,
+      "end": 79,
+      "mpn": "GRM219R71E105KA88D",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 14
+    },
+    {
+      "summary": 80,
+      "start": 81,
+      "end": 83,
+      "mpn": "GRM21BR71C225KA12L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 3
+    },
+    {
+      "summary": 84,
+      "start": 85,
+      "end": 86,
+      "mpn": "GRM21BR71H474KA88L",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "quantity": 2
+    },
+    {
+      "summary": 87,
+      "start": 88,
+      "end": 89,
+      "mpn": "GRM31CR71C106KAC7L",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "quantity": 2
+    },
+    {
+      "summary": 90,
+      "start": 91,
+      "end": 91,
+      "mpn": "GRM32ER61C226KE20L",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 92,
+      "start": 93,
+      "end": 101,
+      "mpn": "61300211121",
+      "footprint": "Prototype2:WR_PHD_61300211121",
+      "quantity": 7
+    },
+    {
+      "summary": 102,
+      "start": 103,
+      "end": 108,
+      "mpn": "61300311121",
+      "footprint": "Prototype2:WR_PHD_61300311121",
+      "quantity": 6
+    },
+    {
+      "summary": 109,
+      "start": 110,
+      "end": 110,
+      "mpn": "61300511121",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+      "quantity": 1
+    },
+    {
+      "summary": 111,
+      "start": 112,
+      "end": 114,
+      "mpn": "61300611121",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+      "quantity": 3
+    },
+    {
+      "summary": 115,
+      "start": 116,
+      "end": 118,
+      "mpn": "61300811121",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",
+      "quantity": 3
+    },
+    {
+      "summary": 119,
+      "start": 120,
+      "end": 121,
+      "mpn": "FH12-10S-0.5SH(55)",
+      "footprint": "Connector_FFC-FPC:Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal",
+      "quantity": 2
+    },
+    {
+      "summary": 122,
+      "start": 123,
+      "end": 125,
+      "mpn": "FH12-30S-0.5SH(55)",
+      "footprint": "Connector_FFC-FPC:Hirose_FH12-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal",
+      "quantity": 3
+    },
+    {
+      "summary": 126,
+      "start": 127,
+      "end": 127,
+      "mpn": "USB4085-GF-A",
+      "footprint": "Prototype2:USB4085_Prototype1_Preserved",
+      "quantity": 1
+    },
+    {
+      "summary": 128,
+      "start": 129,
+      "end": 129,
+      "mpn": "Unselected: Hall harness",
+      "footprint": "External",
+      "quantity": 3
+    },
+    {
+      "summary": 130,
+      "start": 131,
+      "end": 131,
+      "mpn": "Unselected: Hall probe assembly",
+      "footprint": "External",
+      "quantity": 3
+    },
+    {
+      "summary": 132,
+      "start": 133,
+      "end": 133,
+      "mpn": "LDL1117S33R",
+      "footprint": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+      "quantity": 1
+    },
+    {
+      "summary": 134,
+      "start": 135,
+      "end": 135,
+      "mpn": "LM74700QDBVTQ1",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "quantity": 1
+    },
+    {
+      "summary": 136,
+      "start": 137,
+      "end": 137,
+      "mpn": "MAX9814ETD+T",
+      "footprint": "Package_DFN_QFN:TDFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm",
+      "quantity": 1
+    },
+    {
+      "summary": 138,
+      "start": 139,
+      "end": 139,
+      "mpn": "SN74LVC125AD",
+      "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+      "quantity": 1
+    },
+    {
+      "summary": 140,
+      "start": 141,
+      "end": 142,
+      "mpn": "SN74LVC14ADT",
+      "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+      "quantity": 2
+    },
+    {
+      "summary": 143,
+      "start": 144,
+      "end": 144,
+      "mpn": "SN74LVC1G17DBVT",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "quantity": 1
+    },
+    {
+      "summary": 145,
+      "start": 146,
+      "end": 146,
+      "mpn": "STM32G431RBT6",
+      "footprint": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
+      "quantity": 1
+    },
+    {
+      "summary": 147,
+      "start": 148,
+      "end": 149,
+      "mpn": "TCA9539PWR",
+      "footprint": "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm",
+      "quantity": 2
+    },
+    {
+      "summary": 150,
+      "start": 151,
+      "end": 151,
+      "mpn": "TLV9062IDR",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "quantity": 1
+    },
+    {
+      "summary": 152,
+      "start": 153,
+      "end": 158,
+      "mpn": "TPD2E2U06DRLR",
+      "footprint": "Package_TO_SOT_SMD:SOT-553",
+      "quantity": 6
+    },
+    {
+      "summary": 159,
+      "start": 160,
+      "end": 160,
+      "mpn": "TPS22918DBVT",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "quantity": 1
+    },
+    {
+      "summary": 161,
+      "start": 162,
+      "end": 162,
+      "mpn": "TPS2553DBVR-1",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "quantity": 1
+    },
+    {
+      "summary": 163,
+      "start": 164,
+      "end": 164,
+      "mpn": "TPS259630DDAR",
+      "footprint": "Package_SO:TI_SO-PowerPAD-8_ThermalVias",
+      "quantity": 1
+    },
+    {
+      "summary": 165,
+      "start": 166,
+      "end": 167,
+      "mpn": "TPS7A2433DBVR",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "quantity": 2
+    },
+    {
+      "summary": 168,
+      "start": 169,
+      "end": 184,
+      "mpn": "LTST-C170KGKT",
+      "footprint": "LED_SMD:LED_0805_2012Metric",
+      "quantity": 16
+    },
+    {
+      "summary": 185,
+      "start": 186,
+      "end": 186,
+      "mpn": "FB15ANEP4",
+      "footprint": "External",
+      "quantity": 3
+    },
+    {
+      "summary": 187,
+      "start": 188,
+      "end": 188,
+      "mpn": "AO3404A",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "quantity": 1
+    },
+    {
+      "summary": 189,
+      "start": 190,
+      "end": 190,
+      "mpn": "9098",
+      "footprint": "External",
+      "quantity": 3
+    },
+    {
+      "summary": 191,
+      "start": 192,
+      "end": 192,
+      "mpn": "DMM-4026-B-I2S-R",
+      "footprint": "Prototype2:DMM-4026-B-I2S-R",
+      "quantity": 1
+    },
+    {
+      "summary": 193,
+      "start": 194,
+      "end": 194,
+      "mpn": "28BYJ-48 + ULN2003AN module",
+      "footprint": "External",
+      "quantity": 3
+    },
+    {
+      "summary": 195,
+      "start": 196,
+      "end": 196,
+      "mpn": "Unselected: Motor harness",
+      "footprint": "External",
+      "quantity": 3
+    },
+    {
+      "summary": 197,
+      "start": 198,
+      "end": 198,
+      "mpn": "Unselected: NFC harness",
+      "footprint": "External",
+      "quantity": 3
+    },
+    {
+      "summary": 199,
+      "start": 200,
+      "end": 200,
+      "mpn": "B07VLDSYRW",
+      "footprint": "External",
+      "quantity": 3
+    },
+    {
+      "summary": 201,
+      "start": 202,
+      "end": 202,
+      "mpn": "SMF6.0A-T13",
+      "footprint": "Diode_SMD:D_SOD-123F",
+      "quantity": 1
+    },
+    {
+      "summary": 203,
+      "start": 204,
+      "end": 256,
+      "mpn": "RC0805FR-07100KL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 53
+    },
+    {
+      "summary": 257,
+      "start": 258,
+      "end": 259,
+      "mpn": "RC0805FR-07100RL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 2
+    },
+    {
+      "summary": 260,
+      "start": 261,
+      "end": 280,
+      "mpn": "RC0805FR-0710KL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 20
+    },
+    {
+      "summary": 281,
+      "start": 282,
+      "end": 283,
+      "mpn": "RC0805FR-07150KL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 2
+    },
+    {
+      "summary": 284,
+      "start": 285,
+      "end": 309,
+      "mpn": "RC0805FR-071KL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 25
+    },
+    {
+      "summary": 310,
+      "start": 311,
+      "end": 313,
+      "mpn": "RC0805FR-07220RL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 3
+    },
+    {
+      "summary": 314,
+      "start": 315,
+      "end": 315,
+      "mpn": "RC0805FR-07249KL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 316,
+      "start": 317,
+      "end": 317,
+      "mpn": "RC0805FR-0726K1L",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 318,
+      "start": 319,
+      "end": 319,
+      "mpn": "RC0805FR-072K2L",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 320,
+      "start": 321,
+      "end": 323,
+      "mpn": "RC0805FR-0733RL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 3
+    },
+    {
+      "summary": 324,
+      "start": 325,
+      "end": 325,
+      "mpn": "RC0805FR-07374KL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 326,
+      "start": 327,
+      "end": 327,
+      "mpn": "RC0805FR-07464RL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 328,
+      "start": 329,
+      "end": 329,
+      "mpn": "RC0805FR-0747KL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 1
+    },
+    {
+      "summary": 330,
+      "start": 331,
+      "end": 338,
+      "mpn": "RC0805FR-074K7L",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 8
+    },
+    {
+      "summary": 339,
+      "start": 340,
+      "end": 341,
+      "mpn": "RC0805FR-076K49L",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 2
+    },
+    {
+      "summary": 342,
+      "start": 343,
+      "end": 344,
+      "mpn": "RC0805FR-079K09L",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 2
+    },
+    {
+      "summary": 345,
+      "start": 346,
+      "end": 346,
+      "mpn": "RC0805JR-070RL",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "quantity": 0
+    },
+    {
+      "summary": 347,
+      "start": 348,
+      "end": 351,
+      "mpn": "TL1105AF100Q",
+      "footprint": "Button_Switch_THT:SW_PUSH_6mm_H5mm",
+      "quantity": 4
+    }
+  ]
+}

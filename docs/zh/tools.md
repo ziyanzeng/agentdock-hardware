@@ -46,3 +46,7 @@ acquire_references.py 是显式下载工具，按现有清单重试并保留成�
 DRC 摘要区分活动问题和逐项忽略；完整原生报告保留被忽略的项目与注释。KiCad `--severity-all` 可能因已批准的忽略项仍返回 5，记录保留真实退出码，不伪报为 0。
 
 `verify --record` 同时运行 Hall 探头的 ERC、DRC/一致性及独立的八焊盘、12×18mm、两层、线宽检查。结果写入 `validation/verification.json` 的 `hall_probe` 字段，原生报告为 `hall_probe_*.json`；探头有问题时整体硬件检查不能通过。
+
+Historical catalog inputs and exports are retained under `archive/`; `repository_paths.py` resolves their immutable source locations. `hw.py bom` now generates the current PCB-reference tables. Rebuild Excel with `bom_workbooks.mjs`. The archive manifest verifies retained bytes; navigable archive pages have rebased links, and original pages retain their historical context. / 旧表和原始证据归档保留；现行 BOM 按实板丝印生成。
+
+规格视图的公式与样式由 Artifact Tool 写入；`bom_outline.py` 只添加 Excel 原生行分组属性，并核对单元格内容未变。每组主行放在明细上方、默认收起，分组结果与原 CAD 数量自动对账。

@@ -1,6 +1,6 @@
 # mainboard BOM
 
-[English](mainboard.md) · [中文](mainboard.zh-CN.md)
+[English](../../../bom/prototype2/mainboard.md) · [中文](../../../bom/prototype2/mainboard.zh-CN.md)
 
 Generated from native CAD. Quantity is fitted demand; DNP and PCB features are excluded. Historical purchases are not credited as available inventory.
 

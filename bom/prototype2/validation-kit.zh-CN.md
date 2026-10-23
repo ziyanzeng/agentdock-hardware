@@ -2,7 +2,7 @@
 
 [English](validation-kit.md) · [中文](validation-kit.zh-CN.md) · [Machine-readable BOM](validation-kit.json)
 
-配置：1 主板＋1 A＋1 C＋1 麦克风载板。A/C 断电替换，运行时只装一种。以下为全部仍需获取的毛需求，尚未下单或确认本轮库存。学校元件均未领取，学校路线需先向 TA 提交表单。
+配置：1 主板＋1 A＋1 C＋1 麦克风载板。A/C 断电替换，运行时只装一种。以下为全部仍需获取的毛需求，尚未下单或确认本轮库存。学校元件均未领取，在学校找，可向其他实验室询问。
 
 258 个拟装 PCB 元件，另列排线、C 的外置麦克风和三颗外接检测触点（机械复核待完成）。表中不扣减 Prototype 1 已订购量，以免重复占用；逐项复核实际余料后再下单。DNP 与测试焊盘/安装孔见分板 BOM。
 
@@ -76,4 +76,4 @@
 
 库存来自 DigiKey 产品页检索记录，含抓取时效；不是购物车实时保留。准确后缀、包装和采购页见 [采购记录](procurement.json)，资料与封装审核见 [器件索引](../../components/prototype2/README.zh-CN.md)。GRM219R71E105KA88D 可采购但 NRND；本轮沿用已审核封装，长期供货另行复核。
 
-[Prototype 1 remaining parts](../PROTOTYPE1_REMAINING.md) · [Board BOMs](README.md)
+[Prototype 1 remaining parts](../v0.1.0/README.md) · [Board BOMs](README.md)

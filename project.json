@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "AgentDock Hardware",
   "revision": "v0.1.0",
-  "stage": "design-baseline",
+  "stage": "assembly-in-progress",
   "fabrication_ready": false,
   "physical_validation_performed": false,
   "repository": "https://github.com/ziyanzeng/agentdock-hardware",
@@ -20,11 +20,11 @@
     "project": "pcb/agentslot_g431.kicad_pro",
     "pin_intent": "validation/pin_net_intent.json",
     "evidence": "validation/verification.json",
-    "bom": "bom/catalog.json",
-    "bom_translation": "bom/zh-CN.json",
+    "bom": "bom/v0.1.0/BOM.json",
+    "bom_translation": "bom/v0.1.0/README.zh-CN.md",
     "readability_schematic": "pcb/agentslot_g431_readability_improvement.kicad_sch",
     "release": "releases/v0.1.0/README.md",
-    "assembly_bom": "bom/assembly-v0.1.0.md"
+    "assembly_bom": "bom/v0.1.0/README.md"
   },
   "modules": [
     {
@@ -59,8 +59,8 @@
       "name_zh": "SWD / 启动 / 复位",
       "status": "drawn",
       "status_zh": "已绘制",
-      "summary": "SW1 reset button and six square test pads drawn. Four diagnostic LEDs now use the CAD-assignment 0805 SMD footprint; exact LED MPN/source pending. External validity-LED interface J12 added; candidate parts and custom SWD adapter need physical checks.",
-      "summary_zh": "已画SW1复位按钮和六个方形测试点；四路诊断LED改用作业的0805贴片封装，型号/供货待定。外置有效状态LED接口J12及自定义SWD转接仍需实物检查。",
+      "summary": "SW1 reset and six debug pads are drawn. D1–D4 use LTST-C170KGKT 0805 SMD LEDs; J12 connects an external HLMP3301 panel LED. Adapter and harness fit remain untested.",
+      "summary_zh": "SW1 复位及六个调试焊盘已绘制；D1–D4 为 LTST-C170KGKT 0805 贴片灯，J12 接外置 HLMP3301。转接及线束待实测。",
       "blockers": [
         "connectors"
       ]
@@ -84,8 +84,8 @@
       "name_zh": "NFC",
       "status": "drawn",
       "status_zh": "已绘制",
-      "summary": "Three external readers, CS-gated MISO buffer and TPS22918 power switch included. RST uses push-pull GPIO with 100k bias; module reset and three-reader tests must precede fabrication.",
-      "summary_zh": "包含三外置读卡器接口、CS 控制 MISO 缓冲及 TPS22918 电源开关。RST 由推挽 GPIO 控制、100k 弱偏置；制板前完成模组复位和三读卡器验证。",
+      "summary": "Three external readers, CS-gated MISO buffer and TPS22918 power switch included. RST uses push-pull GPIO with 100k bias; module reset and three-reader tests remain pending on assembled hardware.",
+      "summary_zh": "包含三外置读卡器接口、CS 控制 MISO 缓冲及 TPS22918 电源开关。RST 由推挽 GPIO 控制、100k 弱偏置；装配后仍需完成模组复位和三读卡器验证。",
       "blockers": [
         "nfc",
         "connectors"
@@ -125,8 +125,8 @@
       "area": "parts",
       "type": "decision",
       "priority": "P0",
-      "description": "2026-10-21: order 348739 purchased, 13 pieces awaiting receipt. All school parts still to obtain through a TA form. Of 113 fitted parts, 4 were previously reported received, 13 are ordered and 96 need sourcing, including 30 unapproved form substitutions. See bom/PROTOTYPE1_REMAINING.md. Harnesses, boards and mechanical hardware remain separate.",
-      "description_zh": "2026-10-21：订单348739已购13件待收；学校件全部未领，须先经TA表单。113件焊装元件中4件此前报收、13件已订、96件仍需获取，其中30件为未批准的表单替代候选。见bom/PROTOTYPE1_REMAINING.zh-CN.md。线束、裸板及机械件另核实。",
+      "description": "Order 348739: 13 pieces ordered, receipt pending in the October 21 record. School parts remain uncollected: Find at school. Use bom/v0.1.0/README.md for printed references, exact parts and historical quantities. PCB receipt does not imply all components received.",
+      "description_zh": "348739 的 13 件为已下单，10 月 21 日记录时待收。学校件全部未领：在学校找。按 bom/v0.1.0/README.zh-CN.md 的丝印、型号及采购记录装配；裸板到货不代表元件都到货。",
       "acceptance": [
         "Exact MPN, package, quantity and source recorded by BOM ID.",
         "Purchase, school pickup and delivery evidence recorded; unknown prices remain blank.",
@@ -144,13 +144,13 @@
       "area": "power",
       "type": "design",
       "priority": "P0",
-      "description": "The power circuit is drawn. Before fabrication, measure Mac/cable current permission, three-motor load, inrush, droop and LDO temperature. The initial LDO review limit is 0.2 A sustained; do not assume buck thermal capacity.",
-      "description_zh": "电源电路已画。制板前测量 Mac/线缆供电许可、三电机负载、浪涌、压降和 LDO 温升；LDO 初始审阅限制为持续 0.2 A，不能沿用 Buck 热能力。",
+      "description": "The power circuit is drawn. Before full-power operation, measure Mac/cable current permission, three-motor load, inrush, droop and LDO temperature. The initial LDO review limit is 0.2 A sustained; do not assume buck thermal capacity.",
+      "description_zh": "电源电路已画。完整上电前测量 Mac/线缆供电许可、三电机负载、浪涌、压降和 LDO 温升；LDO 初始审阅限制为持续 0.2 A，不能沿用 Buck 热能力。",
       "acceptance": [
         "Part limits, startup sequence and current/thermal budget documented.",
         "Selected symbols/footprints and closed power nets retained; current native checks reviewed.",
-        "Voltage, sequencing and thermal limits verified on a representative pre-fabrication prototype.",
-        "Actual Mac/cable current permission, three-motor continuous load, inrush, droop and thermal evidence recorded before PCB order."
+        "Voltage, sequencing and thermal limits verified on the assembled prototype.",
+        "Actual Mac/cable current permission, three-motor continuous load, inrush, droop and thermal evidence recorded before full-power operation."
       ],
       "issue_url": "https://github.com/ziyanzeng/agentdock-hardware/issues/2",
       "owner": null,
@@ -183,8 +183,8 @@
       "area": "nfc",
       "type": "validation",
       "priority": "P0",
-      "description": "Validate ordered HiLetgo B07VLDSYRW readers via three external harnesses. Confirm received pin labels, 3.3 V load, reset/IRQ, MISO isolation, RF spacing and tag compatibility. Module photos do not establish received-board behavior. Keep 100k reset bias with active push-pull control; confirm module bias, startup and power-off behavior on the purchased modules before PCB ordering.",
-      "description_zh": "用三组外接线束验证已下单HiLetgo B07VLDSYRW：核对到货线序、3.3V负载、复位/IRQ、MISO隔离、射频间距和标签兼容；商品照片不能证明到货板行为。 保留100k复位偏置和主动推挽控制；PCB下单前用已购模组确认偏置、启动及掉电行为。",
+      "description": "Validate ordered HiLetgo B07VLDSYRW readers via three external harnesses. Confirm received pin labels, 3.3 V load, reset/IRQ, MISO isolation, RF spacing and tag compatibility. Module photos do not establish received-board behavior. Keep 100k reset bias with active push-pull control; confirm module bias, startup and power-off behavior on the purchased modules during bench bring-up.",
+      "description_zh": "用三组外接线束验证已下单HiLetgo B07VLDSYRW：核对到货线序、3.3V负载、复位/IRQ、MISO隔离、射频间距和标签兼容；商品照片不能证明到货板行为。 保留100k复位偏置和主动推挽控制；装配调试时用已购模组确认偏置、启动及掉电行为。",
       "acceptance": [
         "One reader/tag read/write test and reset/power-cycle evidence saved.",
         "Three-channel CS/MISO contention behavior measured.",
@@ -253,14 +253,14 @@
     },
     {
       "id": "release",
-      "title": "Complete electrical review and fabrication acceptance",
-      "title_zh": "完成电气审阅与制造验收",
+      "title": "Complete assembly and bench acceptance",
+      "title_zh": "完成装配及台架验收",
       "milestone": "Fabrication Review",
       "area": "pcb",
       "type": "validation",
       "priority": "P0",
-      "description": "v0.1.0 is the selected LDO design baseline. Complete remaining exact-part, bench, stackup and independent review evidence before fabrication; a version tag is not manufacturing approval.",
-      "description_zh": "v0.1.0 是已选 LDO 设计基线；制板前完成剩余料号、台架、叠层及独立审阅证据，版本标签不代表制造批准。",
+      "description": "The v0.1.0 bare PCB is received and being soldered. Electrical, thermal, harness and independent review evidence remains incomplete. Preserve the historical release record without treating board arrival as test acceptance.",
+      "description_zh": "v0.1.0 裸板已收、正在焊接；电气、热、线束及独立复核仍待完成。保留发布历史，不将裸板到货当作测试通过。",
       "acceptance": [
         "All preceding design/bench prerequisites have evidence and review.",
         "Current ERC/DRC/parity and documented advisory rules reviewed.",
@@ -270,5 +270,19 @@
       "owner": null,
       "issue_number": 8
     }
-  ]
+  ],
+  "primary_version": "v0.2.0",
+  "versions": {
+    "v0.1.0": {
+      "branch": "main",
+      "pcb_status": "received; soldering",
+      "bom": "bom/v0.1.0/README.md"
+    },
+    "v0.2.0": {
+      "branch": "hw/v0.2.0-voice",
+      "pcb_status": "not received; preparing component order",
+      "bom": "bom/v0.2.0/README.md"
+    }
+  },
+  "state_basis": "User report 2026-10-23; physical validation not performed"
 }

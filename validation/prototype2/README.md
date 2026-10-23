@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md) · [Native projects](../../pcb/prototype2/README.md) · [Kit BOM](../../bom/prototype2/validation-kit.md) · [Machine-readable handoff](handoff.json)
 
-**CAD and BOM complete; physical validation pending.** Work remains on `hw/prototype2-modular-voice`, based on `460e6fa`. This is a user-review handoff, not an authorization to merge, purchase or manufacture.
+**CAD and BOM complete; physical validation pending.** Work remains on `hw/v0.2.0-voice`, based on `460e6fa`. This is a user-review handoff, not an authorization to merge, purchase or manufacture.
 
 ## Native checks and preserved history
 
@@ -56,4 +56,4 @@ Use per-project `--project mainboard`, `voice-a`, `voice-c` or `mic-a` for nativ
 
 Follow the [state/interface and bench-test contract](../../docs/prototype2/interface-and-validation.md): power-off swaps, point-to-point FFC continuity, seven slot combinations and conflict latching, 60-second recordings without frame loss, 30/50/80 cm speech, analog gain/frequency/clipping, three motors holding during recording, thermal steady state and off-state backfeed. All physical test result fields remain pending. User review precedes any main merge; firmware, procurement and fabrication are separate next actions.
 
-The native design before this resize is preserved in the [02fcd8a snapshot](../../revisions/prototype2/02fcd8a-before-compact-a/README.md). The [6–10 mm enclosure control proposal](../../docs/prototype2/enclosure-controls.md) uses a printed latch plus a normally-open detector; mechanism, final harness and physical validation remain pending.
+The native design before this resize is preserved in the [02fcd8a snapshot](../../archive/revisions/prototype2/02fcd8a-before-compact-a/README.md). The [6–10 mm enclosure control proposal](../../docs/prototype2/enclosure-controls.md) uses a printed latch plus a normally-open detector; mechanism, final harness and physical validation remain pending.

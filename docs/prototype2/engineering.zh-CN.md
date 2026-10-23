@@ -29,3 +29,5 @@ eFuse TPS259630 的 464 Ω±1%：标称 1.971 A，初步容差筛查约 **1.749�
 C24 最坏264 µF、0.908 A充到5.5 V理想需1.60 ms，固件上电后先等20 ms再给线圈。输入斜率约0.201 V/ms，每100 µF约增20.1 mA浪涌，外接模块电容需加入实测。完整模式需核实USB-C源的3 A公告；“有USB-C”不等于有15 W。此轮没有电源、热或音频实物验收。
 
 数值可运行 `python3 tools/prototype2/calculations.py` 复算；制造商原始资料、哈希及下载状态见[资料清单](../../components/prototype2/references.json)。
+
+装配和备料请使用[分版本 BOM](../../bom/README.zh-CN.md)；历史研究资料保留在 archive，原生设计未因本轮整理改变。
