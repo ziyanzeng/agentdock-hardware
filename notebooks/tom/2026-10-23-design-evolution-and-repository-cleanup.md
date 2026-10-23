@@ -83,3 +83,17 @@ P1 has 52 groups, 126 PCB positions and 113 fitted parts. P2 has 71 groups, 304 
 The remote voice branch was renamed `hw/v0.2.0-voice`; four inactive branches received the `archive/` prefix, with each tip SHA unchanged during rename. `archive/manifest.json` records old paths and original hashes. Historical pages with rebased links retain separate byte-identical originals. Old procurement tables, the original school form, orders, CAD, Gerbers, PDFs and previews survive. Five historical submission BOM Markdown links were repaired with originals and their old hash manifest retained; fabrication data did not change.
 
 Current navigation focuses on P1 assembly and P2 parts preparation; Tom notebook stays active. Repository, package-family, group-quantity and Excel-export checks pass. P2 native CAD evidence remains bound to unchanged source bytes. The two known P1 USB silk warnings remain visible. The main cleanup was prepared in a separate documentation branch; no P2 CAD is merged into main.
+
+## Component usage column
+
+The team requested a short functional description for every BOM entry. Before
+editing the tables, we reviewed native PCB pad nets, schematic circuit groups
+and the interface/analog-front-end notes. Usage will be keyed by version,
+board and printed reference, not MPN alone: identical resistors can serve
+different pull-up, pull-down, current-limit or filter functions. Each English
+description is limited to ten words. Grouped MPN summaries with multiple uses
+refer readers to the per-reference details. Quantities, procurement evidence,
+CAD and historical exports remain unchanged. JSON, CSV, Markdown and the
+existing Excel views will read the same reviewed usage mapping.
+
+Verification completed: all 430 PCB positions and 28 external entries across both versions have 1–10-word usage descriptions. The 9,668 existing data/formula cells in the four BOM views were compared after accounting for inserted columns; values and formulas match the previous exports. Native Excel outline manifests are identical, all 18 repository regression tests pass, and the changed views were rendered and visually reviewed. Usage mappings include CAD SHA-256 bindings so later circuit changes require a fresh role review.

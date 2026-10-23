@@ -8,6 +8,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple MCU digital supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -30,6 +31,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple MCU digital supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -52,6 +54,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple MCU digital supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -74,6 +77,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple MCU digital supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -96,6 +100,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple MCU backup supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -118,6 +123,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple MCU analog supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -140,6 +146,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple MCU voltage reference supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -162,6 +169,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Buffer MCU 3.3 V supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "4.7uF 10V X7R",
@@ -184,6 +192,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple MCU analog supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1uF 10V X7R",
@@ -206,6 +215,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple MCU voltage reference supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1uF 10V X7R",
@@ -228,6 +238,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Filter MCU reset signal",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF",
@@ -250,6 +261,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 0,
+      "usage": "Optional Hall 1 input filtering",
       "assembly": "DNP / 不装",
       "mount": "SMD / 贴片",
       "value": "1nF DNP",
@@ -272,6 +284,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 0,
+      "usage": "Optional Hall 2 input filtering",
       "assembly": "DNP / 不装",
       "mount": "SMD / 贴片",
       "value": "1nF DNP",
@@ -294,6 +307,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 0,
+      "usage": "Optional Hall 3 input filtering",
       "assembly": "DNP / 不装",
       "mount": "SMD / 贴片",
       "value": "1nF DNP",
@@ -316,6 +330,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple NFC MISO buffer supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -338,6 +353,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Set eFuse output voltage rise time",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "220nF 25V X7R",
@@ -360,6 +376,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple USB input supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1uF 25V X7R",
@@ -382,6 +399,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple eFuse protected output",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1uF 16V X7R",
@@ -404,6 +422,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Buffer LDO input supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "10uF 16V X7R",
@@ -426,6 +445,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Stabilize LDO 3.3 V output",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "22uF 16V X5R",
@@ -448,6 +468,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple motor switch 5 V input",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1uF 16V X7R",
@@ -470,6 +491,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Buffer motor load transients",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "220uF 10V",
@@ -492,6 +514,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Suppress motor supply noise",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 25V X7R",
@@ -514,6 +537,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Set NFC power switch rise time",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "4.7nF 25V C0G",
@@ -536,6 +560,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple NFC power switch input",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1uF 16V X7R",
@@ -558,6 +583,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Buffer NFC reader supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "10uF 16V X7R",
@@ -580,6 +606,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple USB presence buffer supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 25V X7R",
@@ -602,6 +629,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Filter USB supply detection voltage",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1nF C0G",
@@ -624,6 +652,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple ideal diode charge pump",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 25V X7R",
@@ -646,6 +675,7 @@
       "board": "main",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple eFuse input supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 25V X7R",
@@ -668,6 +698,7 @@
       "board": "main",
       "type": "LED",
       "quantity": 1,
+      "usage": "Indicate USB input power",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "LED_0805_TBD",
@@ -690,6 +721,7 @@
       "board": "main",
       "type": "LED",
       "quantity": 1,
+      "usage": "Indicate 3.3 V logic power",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "LED_0805_TBD",
@@ -712,6 +744,7 @@
       "board": "main",
       "type": "LED",
       "quantity": 1,
+      "usage": "Indicate power qualification status",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "LED_0805_TBD",
@@ -734,6 +767,7 @@
       "board": "main",
       "type": "LED",
       "quantity": 1,
+      "usage": "Indicate MCU heartbeat",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "LED_0805_TBD",
@@ -756,6 +790,7 @@
       "board": "main",
       "type": "Protection",
       "quantity": 1,
+      "usage": "Clamp USB input voltage transients",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "SMF6.0A-T13",
@@ -778,6 +813,7 @@
       "board": "main",
       "type": "Mount hole",
       "quantity": 0,
+      "usage": "Mount mainboard to enclosure",
       "assembly": "PCB feature / 板上结构",
       "mount": "PCB feature / 板上结构",
       "value": "M3 mechanical proposal",
@@ -800,6 +836,7 @@
       "board": "main",
       "type": "Mount hole",
       "quantity": 0,
+      "usage": "Mount mainboard to enclosure",
       "assembly": "PCB feature / 板上结构",
       "mount": "PCB feature / 板上结构",
       "value": "M3 mechanical proposal",
@@ -822,6 +859,7 @@
       "board": "main",
       "type": "Mount hole",
       "quantity": 0,
+      "usage": "Mount mainboard to enclosure",
       "assembly": "PCB feature / 板上结构",
       "mount": "PCB feature / 板上结构",
       "value": "M3 mechanical proposal",
@@ -844,6 +882,7 @@
       "board": "main",
       "type": "Mount hole",
       "quantity": 0,
+      "usage": "Mount mainboard to enclosure",
       "assembly": "PCB feature / 板上结构",
       "mount": "PCB feature / 板上结构",
       "value": "M3 mechanical proposal",
@@ -866,6 +905,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect SWD programming and debug probe",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "SWD 1x5 (custom)",
@@ -888,6 +928,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect computer USB data and power",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "USB4085-GF-A",
@@ -910,6 +951,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect motor 1 driver power and controls",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "EXT_MOTOR1 1x6 [MPN TBC]",
@@ -932,6 +974,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect motor 2 driver power and controls",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "EXT_MOTOR2 1x6 [MPN TBC]",
@@ -954,6 +997,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect motor 3 driver power and controls",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "EXT_MOTOR3 1x6 [MPN TBC]",
@@ -976,6 +1020,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect NFC reader 1",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "NFC1 1x8 [TBC]",
@@ -998,6 +1043,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect NFC reader 2",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "NFC2 1x8 [TBC]",
@@ -1020,6 +1066,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect NFC reader 3",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "NFC3 1x8 [TBC]",
@@ -1042,6 +1089,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect remote Hall probe 1",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "HALL1 3-wire",
@@ -1064,6 +1112,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect remote Hall probe 2",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "HALL2 3-wire",
@@ -1086,6 +1135,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect remote Hall probe 3",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "HALL3 3-wire",
@@ -1108,6 +1158,7 @@
       "board": "main",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect external VALID status LED",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "PANEL VALID LED",
@@ -1130,6 +1181,7 @@
       "board": "main",
       "type": "MOSFET",
       "quantity": 1,
+      "usage": "Block reverse current toward USB input",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "AO3404A",
@@ -1152,6 +1204,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull up MCU reset signal",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "10k",
@@ -1174,6 +1227,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down MCU boot mode selection",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "10k",
@@ -1196,6 +1250,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 1 IN1 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1218,6 +1273,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 1 IN2 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1240,6 +1296,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 1 IN3 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1262,6 +1319,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 1 IN4 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1284,6 +1342,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 2 IN1 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1306,6 +1365,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 2 IN2 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1328,6 +1388,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 2 IN3 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1350,6 +1411,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 2 IN4 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1372,6 +1434,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 3 IN1 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1394,6 +1457,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 3 IN2 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1416,6 +1480,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 3 IN3 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1438,6 +1503,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor 3 IN4 control",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1460,6 +1526,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull up NFC 1 chip select",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "10k",
@@ -1482,6 +1549,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull up NFC 2 chip select",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "10k",
@@ -1504,6 +1572,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull up NFC 3 chip select",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "10k",
@@ -1526,6 +1595,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull up Hall 1 sensor output",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "4.7k",
@@ -1548,6 +1618,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull up Hall 2 sensor output",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "4.7k",
@@ -1570,6 +1641,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull up Hall 3 sensor output",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "4.7k",
@@ -1592,6 +1664,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Limit Hall 1 input transient current",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "220",
@@ -1614,6 +1687,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Limit Hall 2 input transient current",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "220",
@@ -1636,6 +1710,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Limit Hall 3 input transient current",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "220",
@@ -1658,6 +1733,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down NFC 1 reset signal",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1680,6 +1756,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down NFC 2 reset signal",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1702,6 +1779,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down NFC 3 reset signal",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1724,6 +1802,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down NFC 1 MISO input",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1746,6 +1825,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down NFC 2 MISO input",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1768,6 +1848,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down NFC 3 MISO input",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -1790,6 +1871,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Limit USB power LED current",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1k",
@@ -1812,6 +1894,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Limit logic power LED current",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1k",
@@ -1834,6 +1917,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Limit power qualification LED current",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1k",
@@ -1856,6 +1940,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Limit heartbeat LED current",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1k",
@@ -1878,6 +1963,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Limit external VALID LED current",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "1k",
@@ -1900,6 +1986,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Set eFuse undervoltage threshold, upper divider",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "249k 1%",
@@ -1922,6 +2009,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Set eFuse undervoltage threshold, lower divider",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k 1%",
@@ -1944,6 +2032,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Set eFuse overvoltage threshold, upper divider",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "374k 1%",
@@ -1966,6 +2055,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Set eFuse overvoltage threshold, lower divider",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k 1%",
@@ -1988,6 +2078,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Set eFuse input current limit",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "464R 1%",
@@ -2010,6 +2101,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull up shared power fault signal",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "10k",
@@ -2032,6 +2124,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down motor power enable",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -2054,6 +2147,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Set motor branch current limit",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "26.1k 1%",
@@ -2076,6 +2170,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Pull down NFC power enable",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100k",
@@ -2098,6 +2193,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Limit NFC rail discharge current",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100R",
@@ -2120,6 +2216,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Scale USB detection voltage, upper divider",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "47k 1%",
@@ -2142,6 +2239,7 @@
       "board": "main",
       "type": "Resistor",
       "quantity": 1,
+      "usage": "Scale USB detection voltage, lower divider",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "150k 1%",
@@ -2164,6 +2262,7 @@
       "board": "main",
       "type": "Switch",
       "quantity": 1,
+      "usage": "Manually reset MCU",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "TL1105AF100Q",
@@ -2186,6 +2285,7 @@
       "board": "main",
       "type": "Test pad",
       "quantity": 0,
+      "usage": "Probe raw USB input voltage",
       "assembly": "PCB feature / 板上结构",
       "mount": "SMD / 贴片",
       "value": "VBUS_RAW",
@@ -2208,6 +2308,7 @@
       "board": "main",
       "type": "Test pad",
       "quantity": 0,
+      "usage": "Connect ground reference for measurements",
       "assembly": "PCB feature / 板上结构",
       "mount": "SMD / 贴片",
       "value": "GND",
@@ -2230,6 +2331,7 @@
       "board": "main",
       "type": "Test pad",
       "quantity": 0,
+      "usage": "Probe 3.3 V logic supply",
       "assembly": "PCB feature / 板上结构",
       "mount": "SMD / 贴片",
       "value": "3V3_LOGIC",
@@ -2252,6 +2354,7 @@
       "board": "main",
       "type": "Test pad",
       "quantity": 0,
+      "usage": "Connect ground reference for measurements",
       "assembly": "PCB feature / 板上结构",
       "mount": "SMD / 贴片",
       "value": "GND",
@@ -2274,6 +2377,7 @@
       "board": "main",
       "type": "Test pad",
       "quantity": 0,
+      "usage": "Probe switched motor supply",
       "assembly": "PCB feature / 板上结构",
       "mount": "SMD / 贴片",
       "value": "5V_MOTOR",
@@ -2296,6 +2400,7 @@
       "board": "main",
       "type": "Test pad",
       "quantity": 0,
+      "usage": "Probe MCU reset signal",
       "assembly": "PCB feature / 板上结构",
       "mount": "SMD / 贴片",
       "value": "NRST",
@@ -2318,6 +2423,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Control NFC, motors, Hall sensors and USB",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "STM32G431RBT6",
@@ -2340,6 +2446,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Isolate unselected NFC reader MISO outputs",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "SN74LVC125AD",
@@ -2362,6 +2469,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Protect input against overcurrent and voltage faults",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "TPS259630DDAR",
@@ -2384,6 +2492,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Regulate protected 5 V to 3.3 V",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "LDL1117S33R",
@@ -2406,6 +2515,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Switch and current-limit motor power",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "TPS2553DBVR-1",
@@ -2428,6 +2538,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Switch NFC reader power",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "TPS22918DBVT",
@@ -2450,6 +2561,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Protect USB data lines against ESD",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "TPD2E2U06DRLR",
@@ -2472,6 +2584,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Protect USB configuration lines against ESD",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "TPD2E2U06DRLR",
@@ -2494,6 +2607,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Protect Hall 1 and 2 signals against ESD",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "TPD2E2U06DRLR",
@@ -2516,6 +2630,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Protect Hall 3 signal against ESD",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "TPD2E2U06DRLR",
@@ -2538,6 +2653,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Convert USB supply sense into digital presence",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "SN74LVC1G17DBVT",
@@ -2560,6 +2676,7 @@
       "board": "main",
       "type": "IC",
       "quantity": 1,
+      "usage": "Control reverse-current blocking MOSFET",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "LM74700QDBVTQ1",
@@ -2582,6 +2699,7 @@
       "board": "probe1",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple Hall sensor supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -2604,6 +2722,7 @@
       "board": "probe1",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect Hall probe power and output",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "TO MAINBOARD",
@@ -2626,6 +2745,7 @@
       "board": "probe1",
       "type": "IC",
       "quantity": 1,
+      "usage": "Detect magnet for motor homing",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "DRV5023AJELPGMQ1",
@@ -2648,6 +2768,7 @@
       "board": "probe2",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple Hall sensor supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -2670,6 +2791,7 @@
       "board": "probe2",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect Hall probe power and output",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "TO MAINBOARD",
@@ -2692,6 +2814,7 @@
       "board": "probe2",
       "type": "IC",
       "quantity": 1,
+      "usage": "Detect magnet for motor homing",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "DRV5023AJELPGMQ1",
@@ -2714,6 +2837,7 @@
       "board": "probe3",
       "type": "Capacitor",
       "quantity": 1,
+      "usage": "Decouple Hall sensor supply",
       "assembly": "Fitted / 装配",
       "mount": "SMD / 贴片",
       "value": "100nF 10V X7R",
@@ -2736,6 +2860,7 @@
       "board": "probe3",
       "type": "Connector",
       "quantity": 1,
+      "usage": "Connect Hall probe power and output",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "TO MAINBOARD",
@@ -2758,6 +2883,7 @@
       "board": "probe3",
       "type": "IC",
       "quantity": 1,
+      "usage": "Detect magnet for motor homing",
       "assembly": "Fitted / 装配",
       "mount": "THT / 通孔",
       "value": "DRV5023AJELPGMQ1",
@@ -2786,7 +2912,8 @@
       "notes": "User confirms five purchased motor/driver pairs; system uses three. Prior price $15/kit; total physical received count not recorded. Receipt update: user reported arrival on 2026-10-06; quantities follow order records, no fresh stock count. Earlier zero receipt fields are historical.",
       "source_url": "https://www.amazon.com/dp/B01CP18J4A",
       "legacy_catalog_id": "C02",
-      "type": "Motor + driver"
+      "type": "Motor + driver",
+      "usage": "Drive mechanical display rotation"
     },
     {
       "item": "Superseded loose ULN2003A SOIC-16 alternative — not fitted",
@@ -2797,7 +2924,8 @@
       "notes": "Mainboard U2/U3 removed after inspecting the purchased ULN2003AN driver module. Use three kit modules from C02, one per motor. Retain this zero-quantity row and SOIC references as historical evidence only.",
       "source_url": "https://www.ti.com/product/ULN2003A",
       "legacy_catalog_id": "C03",
-      "type": "Unused driver"
+      "type": "Unused driver",
+      "usage": "Historical motor driver alternative, not fitted"
     },
     {
       "item": "HiLetgo RC522 kit, one three-reader pack",
@@ -2808,7 +2936,8 @@
       "notes": "Screenshot: one 3-pack purchased for $9.99, received packs 0. Included S50 cards/key rings are not proof of NTAG215 purchase. Do not reorder readers. Receipt update: user reported arrival on 2026-10-06; quantities follow order records, no fresh stock count. Earlier zero receipt fields are historical.",
       "source_url": "https://www.amazon.com/dp/B07VLDSYRW",
       "legacy_catalog_id": "C04",
-      "type": "NFC reader"
+      "type": "NFC reader",
+      "usage": "Read slot tag identities"
     },
     {
       "item": "NTAG215 25 mm PVC coin, 20-pack / B0BKZVMPCV",
@@ -2819,7 +2948,8 @@
       "notes": "Historical NTAG215 option retained at zero order quantity. Purchased reader kit includes S50 media; firmware tag-format requirements remain a separate decision.",
       "source_url": "https://www.amazon.com/dp/B0BKZVMPCV",
       "legacy_catalog_id": "C05",
-      "type": "NFC tags"
+      "type": "NFC tags",
+      "usage": "Historical slot identification media option"
     },
     {
       "item": "8 MHz / 16 MHz HSE crystal",
@@ -2830,7 +2960,8 @@
       "notes": "No HSE crystal or load capacitors in released native schematic. HSI48/CRS design; do not buy the historical placeholder.",
       "source_url": "",
       "legacy_catalog_id": "C10",
-      "type": "Unused crystal"
+      "type": "Unused crystal",
+      "usage": "Historical external MCU clock option"
     },
     {
       "item": "HSE load capacitors",
@@ -2841,7 +2972,8 @@
       "notes": "No HSE crystal or load capacitors in released native schematic. HSI48/CRS design; do not buy the historical placeholder.",
       "source_url": "",
       "legacy_catalog_id": "C11",
-      "type": "Unused crystal caps"
+      "type": "Unused crystal caps",
+      "usage": "Historical crystal oscillator load tuning"
     },
     {
       "item": "Radial Magnets 9098, 3 mm diameter x 2.5 mm, diametric",
@@ -2852,7 +2984,8 @@
       "notes": "469-9098-ND. Paid $3.32/10, rounded unit $0.33. Replaces old 3x1.5 mm placeholder. Diametric magnet: present the south-pole side to the Hall marked face; do not assume flat-face poles. Receipt update: user reported arrival on 2026-10-06; quantities follow order records, no fresh stock count. Earlier zero receipt fields are historical.",
       "source_url": "https://www.digikey.com/en/products/detail/radial-magnets-inc/9098/22935757",
       "legacy_catalog_id": "C13",
-      "type": "Magnets"
+      "type": "Magnets",
+      "usage": "Trigger Hall sensors at motor home positions"
     },
     {
       "item": "HLMP3301 red 5 mm through-hole panel LED",
@@ -2863,7 +2996,8 @@
       "notes": "ECE 30150250: 318 listed, $0.34. External to PCB; J12 pin 1 anode via R34=1k, pin 2 ground. Panel mounting dimensions remain mechanical work. 2026-10-21: user confirms no school pickup. Find at school; other laboratories may also supply parts.",
       "source_url": "https://my.ece.illinois.edu/storeroom/catalog.asp",
       "legacy_catalog_id": "C23",
-      "type": "Panel LED"
+      "type": "Panel LED",
+      "usage": "Indicate VALID status on enclosure"
     },
     {
       "item": "v0.1.0 main PCB, 60 x 100 mm, four layers",
@@ -2874,7 +3008,8 @@
       "notes": "One physical mainboard requested. Bare board/stencil/manufacturing charges excluded from DigiKey order; release remains review-only. Bare main PCB received, soldering in progress; user report 2026-10-23.",
       "source_url": "",
       "legacy_catalog_id": "C25",
-      "type": "Main PCB"
+      "type": "Main PCB",
+      "usage": "Support and interconnect mainboard components"
     },
     {
       "item": "Four M3 mounting positions; fastener lengths TBD",
@@ -2885,7 +3020,8 @@
       "notes": "Mounting holes are PCB features. Four corner locations exist; screw/standoff length depends on enclosure. No arbitrary hardware purchase.",
       "source_url": "",
       "legacy_catalog_id": "C26",
-      "type": "M3 fasteners"
+      "type": "M3 fasteners",
+      "usage": "Secure mainboard to enclosure"
     },
     {
       "item": "Remote Hall probe PCB, 12 x 18 mm",
@@ -2896,7 +3032,8 @@
       "notes": "Three copies of pcb/hall_probe.kicad_pcb. Each needs one Hall, one 100nF, one 1x3 header; those are separately counted.",
       "source_url": "",
       "legacy_catalog_id": "C36",
-      "type": "Hall probe PCB"
+      "type": "Hall probe PCB",
+      "usage": "Support remote Hall sensor and connector"
     },
     {
       "item": "NUCLEO-G431KB development board (not mainboard BOM)",
@@ -2907,7 +3044,8 @@
       "notes": "497-19489-ND. One purchased at $20.13, received 0. Nucleo-32 / STM32G431KB, not NUCLEO-G431RB. Separate development equipment; no automatic pin/peripheral or debugger equivalence claim. Receipt update: user reported arrival on 2026-10-06; quantities follow order records, no fresh stock count. Earlier zero receipt fields are historical.",
       "source_url": "https://www.digikey.com/en/products/detail/stmicroelectronics/NUCLEO-G431KB/10231583",
       "legacy_catalog_id": "C62",
-      "type": "Development board"
+      "type": "Development board",
+      "usage": "Prototype firmware separately from custom mainboard"
     },
     {
       "item": "Motor harness",
@@ -2918,7 +3056,8 @@
       "notes": "Each board 1x6 splits into module 1x4 IN1–IN4 plus 5V/GND. Need rated wire/contacts and polarity check; not a five-wire motor connector. Length depends on mechanics.",
       "source_url": "",
       "legacy_catalog_id": "C63",
-      "type": "Motor harness"
+      "type": "Motor harness",
+      "usage": "Connect mainboard to external motor drivers"
     },
     {
       "item": "NFC harness",
@@ -2929,7 +3068,8 @@
       "notes": "Eight wires per reader; cross-wire by docs/interfaces.md labels, not numerical pin-to-pin. Reader kit connector inclusion and usable harness length need inspection.",
       "source_url": "",
       "legacy_catalog_id": "C64",
-      "type": "NFC harness"
+      "type": "NFC harness",
+      "usage": "Connect mainboard to NFC readers"
     },
     {
       "item": "Hall harness",
@@ -2940,7 +3080,8 @@
       "notes": "Three wires per probe, 1=3V3, 2=GND, 3=OUT at mainboard and probe. Both board headers already counted in C22; cable/socket terminals are not those headers.",
       "source_url": "",
       "legacy_catalog_id": "C65",
-      "type": "Hall harness"
+      "type": "Hall harness",
+      "usage": "Connect controller board to remote Hall probes"
     },
     {
       "item": "Panel LED cable",
@@ -2951,13 +3092,15 @@
       "notes": "Two insulated conductors to external LED; length/strain relief depends on enclosure. LED and board header separately counted.",
       "source_url": "",
       "legacy_catalog_id": "C66",
-      "type": "Panel LED cable"
+      "type": "Panel LED cable",
+      "usage": "Connect enclosure VALID LED to mainboard"
     }
   ],
   "procurement": [
     {
       "mpn": "28BYJ-48 + ULN2003AN module",
       "quantity": 3,
+      "usage": "Drive mechanical display rotation",
       "references": "ELEGOO 28BYJ-48 5 V + external driver, five-set kit",
       "procurement": "Received",
       "historical_ordered": 5,
@@ -2970,6 +3113,7 @@
     {
       "mpn": "61300211121",
       "quantity": 1,
+      "usage": "Connect external VALID status LED",
       "references": "main:J12",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -2982,6 +3126,7 @@
     {
       "mpn": "61300311121",
       "quantity": 6,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:J9; main:J10; main:J11; probe1:J1; probe2:J1; probe3:J1",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -2994,6 +3139,7 @@
     {
       "mpn": "61300511121",
       "quantity": 1,
+      "usage": "Connect SWD programming and debug probe",
       "references": "main:J1",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3006,6 +3152,7 @@
     {
       "mpn": "61300611121",
       "quantity": 3,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:J3; main:J4; main:J5",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3018,6 +3165,7 @@
     {
       "mpn": "61300811121",
       "quantity": 3,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:J6; main:J7; main:J8",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3030,6 +3178,7 @@
     {
       "mpn": "9098",
       "quantity": 3,
+      "usage": "Trigger Hall sensors at motor home positions",
       "references": "Radial Magnets 9098, 3 mm diameter x 2.5 mm, diametric",
       "procurement": "Received",
       "historical_ordered": 10,
@@ -3042,6 +3191,7 @@
     {
       "mpn": "AO3404A",
       "quantity": 1,
+      "usage": "Block reverse current toward USB input",
       "references": "main:Q1",
       "procurement": "Ordered",
       "historical_ordered": 1,
@@ -3054,6 +3204,7 @@
     {
       "mpn": "B07VLDSYRW",
       "quantity": 3,
+      "usage": "Read slot tag identities",
       "references": "HiLetgo RC522 kit, one three-reader pack",
       "procurement": "Received",
       "historical_ordered": 3,
@@ -3066,6 +3217,7 @@
     {
       "mpn": "C0805C102J5GACTU",
       "quantity": 1,
+      "usage": "Filter USB supply detection voltage",
       "references": "main:C30",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3078,6 +3230,7 @@
     {
       "mpn": "C0805C104K3RACTU",
       "quantity": 16,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:C1; main:C2; main:C3; main:C4; main:C5; main:C6; main:C7; main:C11; main:C15; main:C25; main:C29; main:C31; main:C32; probe1:C1; probe2:C1; probe3:C1",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3090,6 +3243,7 @@
     {
       "mpn": "C0805C105K3RACTU",
       "quantity": 6,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:C9; main:C10; main:C17; main:C18; main:C23; main:C27",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3102,6 +3256,7 @@
     {
       "mpn": "C0805C224K3RACTU",
       "quantity": 1,
+      "usage": "Set eFuse output voltage rise time",
       "references": "main:C16",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3114,6 +3269,7 @@
     {
       "mpn": "C0805C472J5GACTU",
       "quantity": 1,
+      "usage": "Set NFC power switch rise time",
       "references": "main:C26",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3126,6 +3282,7 @@
     {
       "mpn": "C0805C475J3RACTU",
       "quantity": 1,
+      "usage": "Buffer MCU 3.3 V supply",
       "references": "main:C8",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3138,6 +3295,7 @@
     {
       "mpn": "DRV5023AJELPGMQ1",
       "quantity": 3,
+      "usage": "Detect magnet for motor homing",
       "references": "probe1:U1; probe2:U1; probe3:U1",
       "procurement": "Received",
       "historical_ordered": 5,
@@ -3150,6 +3308,7 @@
     {
       "mpn": "EEE-FK1A221P",
       "quantity": 1,
+      "usage": "Buffer motor load transients",
       "references": "main:C24",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3162,6 +3321,7 @@
     {
       "mpn": "GRM31CR71C106KAC7L",
       "quantity": 2,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:C19; main:C28",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3174,6 +3334,7 @@
     {
       "mpn": "GRM32ER61C226KE20L",
       "quantity": 1,
+      "usage": "Stabilize LDO 3.3 V output",
       "references": "main:C21",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3186,6 +3347,7 @@
     {
       "mpn": "HLMP3301",
       "quantity": 1,
+      "usage": "Indicate VALID status on enclosure",
       "references": "HLMP3301 red 5 mm through-hole panel LED",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3198,6 +3360,7 @@
     {
       "mpn": "LDL1117S33R",
       "quantity": 1,
+      "usage": "Regulate protected 5 V to 3.3 V",
       "references": "main:U6",
       "procurement": "Ordered",
       "historical_ordered": 1,
@@ -3210,6 +3373,7 @@
     {
       "mpn": "LM74700QDBVTQ1",
       "quantity": 1,
+      "usage": "Control reverse-current blocking MOSFET",
       "references": "main:U14",
       "procurement": "Ordered",
       "historical_ordered": 1,
@@ -3222,6 +3386,7 @@
     {
       "mpn": "LTST-C170KGKT",
       "quantity": 4,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:D1; main:D2; main:D3; main:D4",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3234,6 +3399,7 @@
     {
       "mpn": "NUCLEO-G431KB",
       "quantity": 0,
+      "usage": "Prototype firmware separately from custom mainboard",
       "references": "NUCLEO-G431KB development board (not mainboard BOM)",
       "procurement": "Received",
       "historical_ordered": 1,
@@ -3246,6 +3412,7 @@
     {
       "mpn": "RC0805FR-07100KL",
       "quantity": 22,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:R3; main:R4; main:R5; main:R6; main:R7; main:R8; main:R9; main:R10; main:R11; main:R12; main:R13; main:R14; main:R24; main:R25; main:R26; main:R27; main:R28; main:R29; main:R36; main:R38; main:R41; main:R43",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3258,6 +3425,7 @@
     {
       "mpn": "RC0805FR-07100RL",
       "quantity": 1,
+      "usage": "Limit NFC rail discharge current",
       "references": "main:R44",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3270,6 +3438,7 @@
     {
       "mpn": "RC0805FR-0710KL",
       "quantity": 6,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:R1; main:R2; main:R15; main:R16; main:R17; main:R40",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3282,6 +3451,7 @@
     {
       "mpn": "RC0805FR-07150KL",
       "quantity": 1,
+      "usage": "Scale USB detection voltage, lower divider",
       "references": "main:R46",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3294,6 +3464,7 @@
     {
       "mpn": "RC0805FR-071KL",
       "quantity": 5,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:R30; main:R31; main:R32; main:R33; main:R34",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3306,6 +3477,7 @@
     {
       "mpn": "RC0805FR-07220RL",
       "quantity": 3,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:R21; main:R22; main:R23",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3318,6 +3490,7 @@
     {
       "mpn": "RC0805FR-07249KL",
       "quantity": 1,
+      "usage": "Set eFuse undervoltage threshold, upper divider",
       "references": "main:R35",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3330,6 +3503,7 @@
     {
       "mpn": "RC0805FR-0726K1L",
       "quantity": 1,
+      "usage": "Set motor branch current limit",
       "references": "main:R42",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3342,6 +3516,7 @@
     {
       "mpn": "RC0805FR-07374KL",
       "quantity": 1,
+      "usage": "Set eFuse overvoltage threshold, upper divider",
       "references": "main:R37",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3354,6 +3529,7 @@
     {
       "mpn": "RC0805FR-07464RL",
       "quantity": 1,
+      "usage": "Set eFuse input current limit",
       "references": "main:R39",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3366,6 +3542,7 @@
     {
       "mpn": "RC0805FR-0747KL",
       "quantity": 1,
+      "usage": "Scale USB detection voltage, upper divider",
       "references": "main:R45",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3378,6 +3555,7 @@
     {
       "mpn": "RC0805FR-074K7L",
       "quantity": 3,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:R18; main:R19; main:R20",
       "procurement": "To source",
       "historical_ordered": 0,
@@ -3390,6 +3568,7 @@
     {
       "mpn": "SMF6.0A-T13",
       "quantity": 1,
+      "usage": "Clamp USB input voltage transients",
       "references": "main:D5",
       "procurement": "Ordered",
       "historical_ordered": 1,
@@ -3402,6 +3581,7 @@
     {
       "mpn": "SN74LVC125AD",
       "quantity": 1,
+      "usage": "Isolate unselected NFC reader MISO outputs",
       "references": "main:U4",
       "procurement": "Ordered",
       "historical_ordered": 1,
@@ -3414,6 +3594,7 @@
     {
       "mpn": "SN74LVC1G17DBVT",
       "quantity": 1,
+      "usage": "Convert USB supply sense into digital presence",
       "references": "main:U13",
       "procurement": "Ordered",
       "historical_ordered": 1,
@@ -3426,6 +3607,7 @@
     {
       "mpn": "STM32G431RBT6",
       "quantity": 1,
+      "usage": "Control NFC, motors, Hall sensors and USB",
       "references": "main:U1",
       "procurement": "Received",
       "historical_ordered": 2,
@@ -3438,6 +3620,7 @@
     {
       "mpn": "TL1105AF100Q",
       "quantity": 1,
+      "usage": "Manually reset MCU",
       "references": "main:SW1",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3450,6 +3633,7 @@
     {
       "mpn": "TPD2E2U06DRLR",
       "quantity": 4,
+      "usage": "Multiple uses; see By Spec details",
       "references": "main:U9; main:U10; main:U11; main:U12",
       "procurement": "Ordered",
       "historical_ordered": 4,
@@ -3462,6 +3646,7 @@
     {
       "mpn": "TPS22918DBVT",
       "quantity": 1,
+      "usage": "Switch NFC reader power",
       "references": "main:U8",
       "procurement": "Ordered",
       "historical_ordered": 1,
@@ -3474,6 +3659,7 @@
     {
       "mpn": "TPS2553DBVR-1",
       "quantity": 1,
+      "usage": "Switch and current-limit motor power",
       "references": "main:U7",
       "procurement": "Ordered",
       "historical_ordered": 1,
@@ -3486,6 +3672,7 @@
     {
       "mpn": "TPS259630DDAR",
       "quantity": 1,
+      "usage": "Protect input against overcurrent and voltage faults",
       "references": "main:U5",
       "procurement": "Ordered",
       "historical_ordered": 1,
@@ -3498,6 +3685,7 @@
     {
       "mpn": "USB4085-GF-A",
       "quantity": 1,
+      "usage": "Connect computer USB data and power",
       "references": "main:J2",
       "procurement": "Find at school",
       "historical_ordered": 0,
@@ -3514,6 +3702,7 @@
       "footprint": "Capacitor_SMD:C_0805_2012Metric",
       "specification": "1 nF, 50 V, C0G, 5%",
       "type": "Capacitor",
+      "usage": "Filter USB supply detection voltage",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -3524,6 +3713,7 @@
           "status": "To source",
           "value": "1nF C0G",
           "type": "Capacitor",
+          "usage": "Filter USB supply detection voltage",
           "source": "'PCB BOM'!D33"
         }
       ]
@@ -3533,6 +3723,7 @@
       "footprint": "Capacitor_SMD:C_0805_2012Metric",
       "specification": "100 nF, 25 V, X7R, 10%",
       "type": "Capacitor",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 16,
       "status": "Find at school",
       "members": [
@@ -3543,6 +3734,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple MCU digital supply",
           "source": "'PCB BOM'!D6"
         },
         {
@@ -3552,6 +3744,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple MCU digital supply",
           "source": "'PCB BOM'!D7"
         },
         {
@@ -3561,6 +3754,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple MCU digital supply",
           "source": "'PCB BOM'!D8"
         },
         {
@@ -3570,6 +3764,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple MCU digital supply",
           "source": "'PCB BOM'!D9"
         },
         {
@@ -3579,6 +3774,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple MCU backup supply",
           "source": "'PCB BOM'!D10"
         },
         {
@@ -3588,6 +3784,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple MCU analog supply",
           "source": "'PCB BOM'!D11"
         },
         {
@@ -3597,6 +3794,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple MCU voltage reference supply",
           "source": "'PCB BOM'!D12"
         },
         {
@@ -3606,6 +3804,7 @@
           "status": "Find at school",
           "value": "100nF",
           "type": "Capacitor",
+          "usage": "Filter MCU reset signal",
           "source": "'PCB BOM'!D16"
         },
         {
@@ -3615,6 +3814,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple NFC MISO buffer supply",
           "source": "'PCB BOM'!D20"
         },
         {
@@ -3624,6 +3824,7 @@
           "status": "Find at school",
           "value": "100nF 25V X7R",
           "type": "Capacitor",
+          "usage": "Suppress motor supply noise",
           "source": "'PCB BOM'!D28"
         },
         {
@@ -3633,6 +3834,7 @@
           "status": "Find at school",
           "value": "100nF 25V X7R",
           "type": "Capacitor",
+          "usage": "Decouple USB presence buffer supply",
           "source": "'PCB BOM'!D32"
         },
         {
@@ -3642,6 +3844,7 @@
           "status": "Find at school",
           "value": "100nF 25V X7R",
           "type": "Capacitor",
+          "usage": "Decouple ideal diode charge pump",
           "source": "'PCB BOM'!D34"
         },
         {
@@ -3651,6 +3854,7 @@
           "status": "Find at school",
           "value": "100nF 25V X7R",
           "type": "Capacitor",
+          "usage": "Decouple eFuse input supply",
           "source": "'PCB BOM'!D35"
         },
         {
@@ -3660,6 +3864,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple Hall sensor supply",
           "source": "'PCB BOM'!D123"
         },
         {
@@ -3669,6 +3874,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple Hall sensor supply",
           "source": "'PCB BOM'!D126"
         },
         {
@@ -3678,6 +3884,7 @@
           "status": "Find at school",
           "value": "100nF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple Hall sensor supply",
           "source": "'PCB BOM'!D129"
         }
       ]
@@ -3687,6 +3894,7 @@
       "footprint": "Capacitor_SMD:C_0805_2012Metric",
       "specification": "1 µF, 25 V, X7R, 10%",
       "type": "Capacitor",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 6,
       "status": "Find at school",
       "members": [
@@ -3697,6 +3905,7 @@
           "status": "Find at school",
           "value": "1uF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple MCU analog supply",
           "source": "'PCB BOM'!D14"
         },
         {
@@ -3706,6 +3915,7 @@
           "status": "Find at school",
           "value": "1uF 10V X7R",
           "type": "Capacitor",
+          "usage": "Decouple MCU voltage reference supply",
           "source": "'PCB BOM'!D15"
         },
         {
@@ -3715,6 +3925,7 @@
           "status": "Find at school",
           "value": "1uF 25V X7R",
           "type": "Capacitor",
+          "usage": "Decouple USB input supply",
           "source": "'PCB BOM'!D22"
         },
         {
@@ -3724,6 +3935,7 @@
           "status": "Find at school",
           "value": "1uF 16V X7R",
           "type": "Capacitor",
+          "usage": "Decouple eFuse protected output",
           "source": "'PCB BOM'!D23"
         },
         {
@@ -3733,6 +3945,7 @@
           "status": "Find at school",
           "value": "1uF 16V X7R",
           "type": "Capacitor",
+          "usage": "Decouple motor switch 5 V input",
           "source": "'PCB BOM'!D26"
         },
         {
@@ -3742,6 +3955,7 @@
           "status": "Find at school",
           "value": "1uF 16V X7R",
           "type": "Capacitor",
+          "usage": "Decouple NFC power switch input",
           "source": "'PCB BOM'!D30"
         }
       ]
@@ -3751,6 +3965,7 @@
       "footprint": "Capacitor_SMD:C_0805_2012Metric",
       "specification": "220nF 25V X7R",
       "type": "Capacitor",
+      "usage": "Set eFuse output voltage rise time",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -3761,6 +3976,7 @@
           "status": "To source",
           "value": "220nF 25V X7R",
           "type": "Capacitor",
+          "usage": "Set eFuse output voltage rise time",
           "source": "'PCB BOM'!D21"
         }
       ]
@@ -3770,6 +3986,7 @@
       "footprint": "Capacitor_SMD:C_0805_2012Metric",
       "specification": "4.7nF 25V C0G",
       "type": "Capacitor",
+      "usage": "Set NFC power switch rise time",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -3780,6 +3997,7 @@
           "status": "To source",
           "value": "4.7nF 25V C0G",
           "type": "Capacitor",
+          "usage": "Set NFC power switch rise time",
           "source": "'PCB BOM'!D29"
         }
       ]
@@ -3789,6 +4007,7 @@
       "footprint": "Capacitor_SMD:C_0805_2012Metric",
       "specification": "4.7uF 10V X7R",
       "type": "Capacitor",
+      "usage": "Buffer MCU 3.3 V supply",
       "quantity": 1,
       "status": "Find at school",
       "members": [
@@ -3799,6 +4018,7 @@
           "status": "Find at school",
           "value": "4.7uF 10V X7R",
           "type": "Capacitor",
+          "usage": "Buffer MCU 3.3 V supply",
           "source": "'PCB BOM'!D13"
         }
       ]
@@ -3808,6 +4028,7 @@
       "footprint": "Capacitor_SMD:C_Elec_8x6.2",
       "specification": "220uF 10V",
       "type": "Capacitor",
+      "usage": "Buffer motor load transients",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -3818,6 +4039,7 @@
           "status": "To source",
           "value": "220uF 10V",
           "type": "Capacitor",
+          "usage": "Buffer motor load transients",
           "source": "'PCB BOM'!D27"
         }
       ]
@@ -3827,6 +4049,7 @@
       "footprint": "Capacitor_SMD:C_1206_3216Metric",
       "specification": "10uF 16V X7R",
       "type": "Capacitor",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 2,
       "status": "To source",
       "members": [
@@ -3837,6 +4060,7 @@
           "status": "To source",
           "value": "10uF 16V X7R",
           "type": "Capacitor",
+          "usage": "Buffer LDO input supply",
           "source": "'PCB BOM'!D24"
         },
         {
@@ -3846,6 +4070,7 @@
           "status": "To source",
           "value": "10uF 16V X7R",
           "type": "Capacitor",
+          "usage": "Buffer NFC reader supply",
           "source": "'PCB BOM'!D31"
         }
       ]
@@ -3855,6 +4080,7 @@
       "footprint": "Capacitor_SMD:C_1210_3225Metric",
       "specification": "22uF 16V X5R",
       "type": "Capacitor",
+      "usage": "Stabilize LDO 3.3 V output",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -3865,6 +4091,7 @@
           "status": "To source",
           "value": "22uF 16V X5R",
           "type": "Capacitor",
+          "usage": "Stabilize LDO 3.3 V output",
           "source": "'PCB BOM'!D25"
         }
       ]
@@ -3874,6 +4101,7 @@
       "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
       "specification": "1×2, 2.54 mm header",
       "type": "Connector",
+      "usage": "Connect external VALID status LED",
       "quantity": 1,
       "status": "Find at school",
       "members": [
@@ -3884,6 +4112,7 @@
           "status": "Find at school",
           "value": "PANEL VALID LED",
           "type": "Connector",
+          "usage": "Connect external VALID status LED",
           "source": "'PCB BOM'!D56"
         }
       ]
@@ -3893,6 +4122,7 @@
       "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
       "specification": "1×3, 2.54 mm header",
       "type": "Connector",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 6,
       "status": "Find at school",
       "members": [
@@ -3903,6 +4133,7 @@
           "status": "Find at school",
           "value": "HALL1 3-wire",
           "type": "Connector",
+          "usage": "Connect remote Hall probe 1",
           "source": "'PCB BOM'!D53"
         },
         {
@@ -3912,6 +4143,7 @@
           "status": "Find at school",
           "value": "HALL2 3-wire",
           "type": "Connector",
+          "usage": "Connect remote Hall probe 2",
           "source": "'PCB BOM'!D54"
         },
         {
@@ -3921,6 +4153,7 @@
           "status": "Find at school",
           "value": "HALL3 3-wire",
           "type": "Connector",
+          "usage": "Connect remote Hall probe 3",
           "source": "'PCB BOM'!D55"
         },
         {
@@ -3930,6 +4163,7 @@
           "status": "Find at school",
           "value": "TO MAINBOARD",
           "type": "Connector",
+          "usage": "Connect Hall probe power and output",
           "source": "'PCB BOM'!D124"
         },
         {
@@ -3939,6 +4173,7 @@
           "status": "Find at school",
           "value": "TO MAINBOARD",
           "type": "Connector",
+          "usage": "Connect Hall probe power and output",
           "source": "'PCB BOM'!D127"
         },
         {
@@ -3948,6 +4183,7 @@
           "status": "Find at school",
           "value": "TO MAINBOARD",
           "type": "Connector",
+          "usage": "Connect Hall probe power and output",
           "source": "'PCB BOM'!D130"
         }
       ]
@@ -3957,6 +4193,7 @@
       "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
       "specification": "1×5, 2.54 mm header",
       "type": "Connector",
+      "usage": "Connect SWD programming and debug probe",
       "quantity": 1,
       "status": "Find at school",
       "members": [
@@ -3967,6 +4204,7 @@
           "status": "Find at school",
           "value": "SWD 1x5 (custom)",
           "type": "Connector",
+          "usage": "Connect SWD programming and debug probe",
           "source": "'PCB BOM'!D45"
         }
       ]
@@ -3976,6 +4214,7 @@
       "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
       "specification": "1×6, 2.54 mm header",
       "type": "Connector",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 3,
       "status": "Find at school",
       "members": [
@@ -3986,6 +4225,7 @@
           "status": "Find at school",
           "value": "EXT_MOTOR1 1x6 [MPN TBC]",
           "type": "Connector",
+          "usage": "Connect motor 1 driver power and controls",
           "source": "'PCB BOM'!D47"
         },
         {
@@ -3995,6 +4235,7 @@
           "status": "Find at school",
           "value": "EXT_MOTOR2 1x6 [MPN TBC]",
           "type": "Connector",
+          "usage": "Connect motor 2 driver power and controls",
           "source": "'PCB BOM'!D48"
         },
         {
@@ -4004,6 +4245,7 @@
           "status": "Find at school",
           "value": "EXT_MOTOR3 1x6 [MPN TBC]",
           "type": "Connector",
+          "usage": "Connect motor 3 driver power and controls",
           "source": "'PCB BOM'!D49"
         }
       ]
@@ -4013,6 +4255,7 @@
       "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",
       "specification": "1×8, 2.54 mm header",
       "type": "Connector",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 3,
       "status": "Find at school",
       "members": [
@@ -4023,6 +4266,7 @@
           "status": "Find at school",
           "value": "NFC1 1x8 [TBC]",
           "type": "Connector",
+          "usage": "Connect NFC reader 1",
           "source": "'PCB BOM'!D50"
         },
         {
@@ -4032,6 +4276,7 @@
           "status": "Find at school",
           "value": "NFC2 1x8 [TBC]",
           "type": "Connector",
+          "usage": "Connect NFC reader 2",
           "source": "'PCB BOM'!D51"
         },
         {
@@ -4041,6 +4286,7 @@
           "status": "Find at school",
           "value": "NFC3 1x8 [TBC]",
           "type": "Connector",
+          "usage": "Connect NFC reader 3",
           "source": "'PCB BOM'!D52"
         }
       ]
@@ -4050,6 +4296,7 @@
       "footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4085",
       "specification": "USB4085-GF-A",
       "type": "Connector",
+      "usage": "Connect computer USB data and power",
       "quantity": 1,
       "status": "Find at school",
       "members": [
@@ -4060,6 +4307,7 @@
           "status": "Find at school",
           "value": "USB4085-GF-A",
           "type": "Connector",
+          "usage": "Connect computer USB data and power",
           "source": "'PCB BOM'!D46"
         }
       ]
@@ -4069,6 +4317,7 @@
       "footprint": "External",
       "specification": "Hall harness",
       "type": "Hall harness",
+      "usage": "Connect controller board to remote Hall probes",
       "quantity": 3,
       "status": "Select part",
       "members": [
@@ -4079,6 +4328,7 @@
           "status": "Select part",
           "value": "Hall harness",
           "type": "Hall harness",
+          "usage": "Connect controller board to remote Hall probes",
           "source": "'External'!B20"
         }
       ]
@@ -4088,6 +4338,7 @@
       "footprint": "External",
       "specification": "Hall probe PCB",
       "type": "Hall probe PCB",
+      "usage": "Support remote Hall sensor and connector",
       "quantity": 3,
       "status": "PCB item",
       "members": [
@@ -4098,6 +4349,7 @@
           "status": "PCB item",
           "value": "Hall probe PCB",
           "type": "Hall probe PCB",
+          "usage": "Support remote Hall sensor and connector",
           "source": "'External'!B16"
         }
       ]
@@ -4107,6 +4359,7 @@
       "footprint": "Package_TO_SOT_THT:TO-92_Inline",
       "specification": "DRV5023AJELPGMQ1",
       "type": "IC",
+      "usage": "Detect magnet for motor homing",
       "quantity": 3,
       "status": "Received",
       "members": [
@@ -4117,6 +4370,7 @@
           "status": "Received",
           "value": "DRV5023AJELPGMQ1",
           "type": "IC",
+          "usage": "Detect magnet for motor homing",
           "source": "'PCB BOM'!D125"
         },
         {
@@ -4126,6 +4380,7 @@
           "status": "Received",
           "value": "DRV5023AJELPGMQ1",
           "type": "IC",
+          "usage": "Detect magnet for motor homing",
           "source": "'PCB BOM'!D128"
         },
         {
@@ -4135,6 +4390,7 @@
           "status": "Received",
           "value": "DRV5023AJELPGMQ1",
           "type": "IC",
+          "usage": "Detect magnet for motor homing",
           "source": "'PCB BOM'!D131"
         }
       ]
@@ -4144,6 +4400,7 @@
       "footprint": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
       "specification": "LDL1117S33R",
       "type": "IC",
+      "usage": "Regulate protected 5 V to 3.3 V",
       "quantity": 1,
       "status": "Ordered",
       "members": [
@@ -4154,6 +4411,7 @@
           "status": "Ordered",
           "value": "LDL1117S33R",
           "type": "IC",
+          "usage": "Regulate protected 5 V to 3.3 V",
           "source": "'PCB BOM'!D114"
         }
       ]
@@ -4163,6 +4421,7 @@
       "footprint": "Package_TO_SOT_SMD:SOT-23-6",
       "specification": "LM74700QDBVTQ1",
       "type": "IC",
+      "usage": "Control reverse-current blocking MOSFET",
       "quantity": 1,
       "status": "Ordered",
       "members": [
@@ -4173,6 +4432,7 @@
           "status": "Ordered",
           "value": "LM74700QDBVTQ1",
           "type": "IC",
+          "usage": "Control reverse-current blocking MOSFET",
           "source": "'PCB BOM'!D122"
         }
       ]
@@ -4182,6 +4442,7 @@
       "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
       "specification": "SN74LVC125AD",
       "type": "IC",
+      "usage": "Isolate unselected NFC reader MISO outputs",
       "quantity": 1,
       "status": "Ordered",
       "members": [
@@ -4192,6 +4453,7 @@
           "status": "Ordered",
           "value": "SN74LVC125AD",
           "type": "IC",
+          "usage": "Isolate unselected NFC reader MISO outputs",
           "source": "'PCB BOM'!D112"
         }
       ]
@@ -4201,6 +4463,7 @@
       "footprint": "Package_TO_SOT_SMD:SOT-23-5",
       "specification": "SN74LVC1G17DBVT",
       "type": "IC",
+      "usage": "Convert USB supply sense into digital presence",
       "quantity": 1,
       "status": "Ordered",
       "members": [
@@ -4211,6 +4474,7 @@
           "status": "Ordered",
           "value": "SN74LVC1G17DBVT",
           "type": "IC",
+          "usage": "Convert USB supply sense into digital presence",
           "source": "'PCB BOM'!D121"
         }
       ]
@@ -4220,6 +4484,7 @@
       "footprint": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
       "specification": "STM32G431RBT6",
       "type": "IC",
+      "usage": "Control NFC, motors, Hall sensors and USB",
       "quantity": 1,
       "status": "Received",
       "members": [
@@ -4230,6 +4495,7 @@
           "status": "Received",
           "value": "STM32G431RBT6",
           "type": "IC",
+          "usage": "Control NFC, motors, Hall sensors and USB",
           "source": "'PCB BOM'!D111"
         }
       ]
@@ -4239,6 +4505,7 @@
       "footprint": "Package_TO_SOT_SMD:SOT-553",
       "specification": "TPD2E2U06DRLR",
       "type": "IC",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 4,
       "status": "Ordered",
       "members": [
@@ -4249,6 +4516,7 @@
           "status": "Ordered",
           "value": "TPD2E2U06DRLR",
           "type": "IC",
+          "usage": "Protect USB data lines against ESD",
           "source": "'PCB BOM'!D117"
         },
         {
@@ -4258,6 +4526,7 @@
           "status": "Ordered",
           "value": "TPD2E2U06DRLR",
           "type": "IC",
+          "usage": "Protect USB configuration lines against ESD",
           "source": "'PCB BOM'!D118"
         },
         {
@@ -4267,6 +4536,7 @@
           "status": "Ordered",
           "value": "TPD2E2U06DRLR",
           "type": "IC",
+          "usage": "Protect Hall 1 and 2 signals against ESD",
           "source": "'PCB BOM'!D119"
         },
         {
@@ -4276,6 +4546,7 @@
           "status": "Ordered",
           "value": "TPD2E2U06DRLR",
           "type": "IC",
+          "usage": "Protect Hall 3 signal against ESD",
           "source": "'PCB BOM'!D120"
         }
       ]
@@ -4285,6 +4556,7 @@
       "footprint": "Package_TO_SOT_SMD:SOT-23-6",
       "specification": "TPS22918DBVT",
       "type": "IC",
+      "usage": "Switch NFC reader power",
       "quantity": 1,
       "status": "Ordered",
       "members": [
@@ -4295,6 +4567,7 @@
           "status": "Ordered",
           "value": "TPS22918DBVT",
           "type": "IC",
+          "usage": "Switch NFC reader power",
           "source": "'PCB BOM'!D116"
         }
       ]
@@ -4304,6 +4577,7 @@
       "footprint": "Package_TO_SOT_SMD:SOT-23-6",
       "specification": "TPS2553DBVR-1",
       "type": "IC",
+      "usage": "Switch and current-limit motor power",
       "quantity": 1,
       "status": "Ordered",
       "members": [
@@ -4314,6 +4588,7 @@
           "status": "Ordered",
           "value": "TPS2553DBVR-1",
           "type": "IC",
+          "usage": "Switch and current-limit motor power",
           "source": "'PCB BOM'!D115"
         }
       ]
@@ -4323,6 +4598,7 @@
       "footprint": "Package_SO:TI_SO-PowerPAD-8_ThermalVias",
       "specification": "TPS259630DDAR",
       "type": "IC",
+      "usage": "Protect input against overcurrent and voltage faults",
       "quantity": 1,
       "status": "Ordered",
       "members": [
@@ -4333,6 +4609,7 @@
           "status": "Ordered",
           "value": "TPS259630DDAR",
           "type": "IC",
+          "usage": "Protect input against overcurrent and voltage faults",
           "source": "'PCB BOM'!D113"
         }
       ]
@@ -4342,6 +4619,7 @@
       "footprint": "LED_SMD:LED_0805_2012Metric",
       "specification": "Green LED, 0805",
       "type": "LED",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 4,
       "status": "Find at school",
       "members": [
@@ -4352,6 +4630,7 @@
           "status": "Find at school",
           "value": "LED_0805_TBD",
           "type": "LED",
+          "usage": "Indicate USB input power",
           "source": "'PCB BOM'!D36"
         },
         {
@@ -4361,6 +4640,7 @@
           "status": "Find at school",
           "value": "LED_0805_TBD",
           "type": "LED",
+          "usage": "Indicate 3.3 V logic power",
           "source": "'PCB BOM'!D37"
         },
         {
@@ -4370,6 +4650,7 @@
           "status": "Find at school",
           "value": "LED_0805_TBD",
           "type": "LED",
+          "usage": "Indicate power qualification status",
           "source": "'PCB BOM'!D38"
         },
         {
@@ -4379,6 +4660,7 @@
           "status": "Find at school",
           "value": "LED_0805_TBD",
           "type": "LED",
+          "usage": "Indicate MCU heartbeat",
           "source": "'PCB BOM'!D39"
         }
       ]
@@ -4388,6 +4670,7 @@
       "footprint": "External",
       "specification": "M3 fasteners",
       "type": "M3 fasteners",
+      "usage": "Secure mainboard to enclosure",
       "quantity": 4,
       "status": "Select part",
       "members": [
@@ -4398,6 +4681,7 @@
           "status": "Select part",
           "value": "M3 fasteners",
           "type": "M3 fasteners",
+          "usage": "Secure mainboard to enclosure",
           "source": "'External'!B15"
         }
       ]
@@ -4407,6 +4691,7 @@
       "footprint": "Package_TO_SOT_SMD:SOT-23",
       "specification": "AO3404A",
       "type": "MOSFET",
+      "usage": "Block reverse current toward USB input",
       "quantity": 1,
       "status": "Ordered",
       "members": [
@@ -4417,6 +4702,7 @@
           "status": "Ordered",
           "value": "AO3404A",
           "type": "MOSFET",
+          "usage": "Block reverse current toward USB input",
           "source": "'PCB BOM'!D57"
         }
       ]
@@ -4426,6 +4712,7 @@
       "footprint": "External",
       "specification": "Magnets",
       "type": "Magnets",
+      "usage": "Trigger Hall sensors at motor home positions",
       "quantity": 3,
       "status": "Received",
       "members": [
@@ -4436,6 +4723,7 @@
           "status": "Received",
           "value": "Magnets",
           "type": "Magnets",
+          "usage": "Trigger Hall sensors at motor home positions",
           "source": "'External'!B12"
         }
       ]
@@ -4445,6 +4733,7 @@
       "footprint": "External",
       "specification": "Main PCB",
       "type": "Main PCB",
+      "usage": "Support and interconnect mainboard components",
       "quantity": 1,
       "status": "Received",
       "members": [
@@ -4455,6 +4744,7 @@
           "status": "Received",
           "value": "Main PCB",
           "type": "Main PCB",
+          "usage": "Support and interconnect mainboard components",
           "source": "'External'!B14"
         }
       ]
@@ -4464,6 +4754,7 @@
       "footprint": "External",
       "specification": "Motor + driver",
       "type": "Motor + driver",
+      "usage": "Drive mechanical display rotation",
       "quantity": 3,
       "status": "Received",
       "members": [
@@ -4474,6 +4765,7 @@
           "status": "Received",
           "value": "Motor + driver",
           "type": "Motor + driver",
+          "usage": "Drive mechanical display rotation",
           "source": "'External'!B6"
         }
       ]
@@ -4483,6 +4775,7 @@
       "footprint": "External",
       "specification": "Motor harness",
       "type": "Motor harness",
+      "usage": "Connect mainboard to external motor drivers",
       "quantity": 3,
       "status": "Select part",
       "members": [
@@ -4493,6 +4786,7 @@
           "status": "Select part",
           "value": "Motor harness",
           "type": "Motor harness",
+          "usage": "Connect mainboard to external motor drivers",
           "source": "'External'!B18"
         }
       ]
@@ -4502,6 +4796,7 @@
       "footprint": "External",
       "specification": "NFC harness",
       "type": "NFC harness",
+      "usage": "Connect mainboard to NFC readers",
       "quantity": 3,
       "status": "Select part",
       "members": [
@@ -4512,6 +4807,7 @@
           "status": "Select part",
           "value": "NFC harness",
           "type": "NFC harness",
+          "usage": "Connect mainboard to NFC readers",
           "source": "'External'!B19"
         }
       ]
@@ -4521,6 +4817,7 @@
       "footprint": "External",
       "specification": "NFC reader",
       "type": "NFC reader",
+      "usage": "Read slot tag identities",
       "quantity": 3,
       "status": "Received",
       "members": [
@@ -4531,6 +4828,7 @@
           "status": "Received",
           "value": "NFC reader",
           "type": "NFC reader",
+          "usage": "Read slot tag identities",
           "source": "'External'!B8"
         }
       ]
@@ -4540,6 +4838,7 @@
       "footprint": "External",
       "specification": "Panel LED",
       "type": "Panel LED",
+      "usage": "Indicate VALID status on enclosure",
       "quantity": 1,
       "status": "Find at school",
       "members": [
@@ -4550,6 +4849,7 @@
           "status": "Find at school",
           "value": "Panel LED",
           "type": "Panel LED",
+          "usage": "Indicate VALID status on enclosure",
           "source": "'External'!B13"
         }
       ]
@@ -4559,6 +4859,7 @@
       "footprint": "External",
       "specification": "Panel LED cable",
       "type": "Panel LED cable",
+      "usage": "Connect enclosure VALID LED to mainboard",
       "quantity": 1,
       "status": "Select part",
       "members": [
@@ -4569,6 +4870,7 @@
           "status": "Select part",
           "value": "Panel LED cable",
           "type": "Panel LED cable",
+          "usage": "Connect enclosure VALID LED to mainboard",
           "source": "'External'!B21"
         }
       ]
@@ -4578,6 +4880,7 @@
       "footprint": "Diode_SMD:D_SOD-123F",
       "specification": "SMF6.0A-T13",
       "type": "Protection",
+      "usage": "Clamp USB input voltage transients",
       "quantity": 1,
       "status": "Ordered",
       "members": [
@@ -4588,6 +4891,7 @@
           "status": "Ordered",
           "value": "SMF6.0A-T13",
           "type": "Protection",
+          "usage": "Clamp USB input voltage transients",
           "source": "'PCB BOM'!D40"
         }
       ]
@@ -4597,6 +4901,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "100k 1%",
       "type": "Resistor",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 22,
       "status": "Find at school",
       "members": [
@@ -4607,6 +4912,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 1 IN1 control",
           "source": "'PCB BOM'!D60"
         },
         {
@@ -4616,6 +4922,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 1 IN2 control",
           "source": "'PCB BOM'!D61"
         },
         {
@@ -4625,6 +4932,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 1 IN3 control",
           "source": "'PCB BOM'!D62"
         },
         {
@@ -4634,6 +4942,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 1 IN4 control",
           "source": "'PCB BOM'!D63"
         },
         {
@@ -4643,6 +4952,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 2 IN1 control",
           "source": "'PCB BOM'!D64"
         },
         {
@@ -4652,6 +4962,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 2 IN2 control",
           "source": "'PCB BOM'!D65"
         },
         {
@@ -4661,6 +4972,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 2 IN3 control",
           "source": "'PCB BOM'!D66"
         },
         {
@@ -4670,6 +4982,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 2 IN4 control",
           "source": "'PCB BOM'!D67"
         },
         {
@@ -4679,6 +4992,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 3 IN1 control",
           "source": "'PCB BOM'!D68"
         },
         {
@@ -4688,6 +5002,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 3 IN2 control",
           "source": "'PCB BOM'!D69"
         },
         {
@@ -4697,6 +5012,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 3 IN3 control",
           "source": "'PCB BOM'!D70"
         },
         {
@@ -4706,6 +5022,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor 3 IN4 control",
           "source": "'PCB BOM'!D71"
         },
         {
@@ -4715,6 +5032,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down NFC 1 reset signal",
           "source": "'PCB BOM'!D81"
         },
         {
@@ -4724,6 +5042,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down NFC 2 reset signal",
           "source": "'PCB BOM'!D82"
         },
         {
@@ -4733,6 +5052,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down NFC 3 reset signal",
           "source": "'PCB BOM'!D83"
         },
         {
@@ -4742,6 +5062,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down NFC 1 MISO input",
           "source": "'PCB BOM'!D84"
         },
         {
@@ -4751,6 +5072,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down NFC 2 MISO input",
           "source": "'PCB BOM'!D85"
         },
         {
@@ -4760,6 +5082,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down NFC 3 MISO input",
           "source": "'PCB BOM'!D86"
         },
         {
@@ -4769,6 +5092,7 @@
           "status": "Find at school",
           "value": "100k 1%",
           "type": "Resistor",
+          "usage": "Set eFuse undervoltage threshold, lower divider",
           "source": "'PCB BOM'!D93"
         },
         {
@@ -4778,6 +5102,7 @@
           "status": "Find at school",
           "value": "100k 1%",
           "type": "Resistor",
+          "usage": "Set eFuse overvoltage threshold, lower divider",
           "source": "'PCB BOM'!D95"
         },
         {
@@ -4787,6 +5112,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down motor power enable",
           "source": "'PCB BOM'!D98"
         },
         {
@@ -4796,6 +5122,7 @@
           "status": "Find at school",
           "value": "100k",
           "type": "Resistor",
+          "usage": "Pull down NFC power enable",
           "source": "'PCB BOM'!D100"
         }
       ]
@@ -4805,6 +5132,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "100R",
       "type": "Resistor",
+      "usage": "Limit NFC rail discharge current",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -4815,6 +5143,7 @@
           "status": "To source",
           "value": "100R",
           "type": "Resistor",
+          "usage": "Limit NFC rail discharge current",
           "source": "'PCB BOM'!D101"
         }
       ]
@@ -4824,6 +5153,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "10k",
       "type": "Resistor",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 6,
       "status": "Find at school",
       "members": [
@@ -4834,6 +5164,7 @@
           "status": "Find at school",
           "value": "10k",
           "type": "Resistor",
+          "usage": "Pull up MCU reset signal",
           "source": "'PCB BOM'!D58"
         },
         {
@@ -4843,6 +5174,7 @@
           "status": "Find at school",
           "value": "10k",
           "type": "Resistor",
+          "usage": "Pull down MCU boot mode selection",
           "source": "'PCB BOM'!D59"
         },
         {
@@ -4852,6 +5184,7 @@
           "status": "Find at school",
           "value": "10k",
           "type": "Resistor",
+          "usage": "Pull up NFC 1 chip select",
           "source": "'PCB BOM'!D72"
         },
         {
@@ -4861,6 +5194,7 @@
           "status": "Find at school",
           "value": "10k",
           "type": "Resistor",
+          "usage": "Pull up NFC 2 chip select",
           "source": "'PCB BOM'!D73"
         },
         {
@@ -4870,6 +5204,7 @@
           "status": "Find at school",
           "value": "10k",
           "type": "Resistor",
+          "usage": "Pull up NFC 3 chip select",
           "source": "'PCB BOM'!D74"
         },
         {
@@ -4879,6 +5214,7 @@
           "status": "Find at school",
           "value": "10k",
           "type": "Resistor",
+          "usage": "Pull up shared power fault signal",
           "source": "'PCB BOM'!D97"
         }
       ]
@@ -4888,6 +5224,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "150k 1%",
       "type": "Resistor",
+      "usage": "Scale USB detection voltage, lower divider",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -4898,6 +5235,7 @@
           "status": "To source",
           "value": "150k 1%",
           "type": "Resistor",
+          "usage": "Scale USB detection voltage, lower divider",
           "source": "'PCB BOM'!D103"
         }
       ]
@@ -4907,6 +5245,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "1k",
       "type": "Resistor",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 5,
       "status": "Find at school",
       "members": [
@@ -4917,6 +5256,7 @@
           "status": "Find at school",
           "value": "1k",
           "type": "Resistor",
+          "usage": "Limit USB power LED current",
           "source": "'PCB BOM'!D87"
         },
         {
@@ -4926,6 +5266,7 @@
           "status": "Find at school",
           "value": "1k",
           "type": "Resistor",
+          "usage": "Limit logic power LED current",
           "source": "'PCB BOM'!D88"
         },
         {
@@ -4935,6 +5276,7 @@
           "status": "Find at school",
           "value": "1k",
           "type": "Resistor",
+          "usage": "Limit power qualification LED current",
           "source": "'PCB BOM'!D89"
         },
         {
@@ -4944,6 +5286,7 @@
           "status": "Find at school",
           "value": "1k",
           "type": "Resistor",
+          "usage": "Limit heartbeat LED current",
           "source": "'PCB BOM'!D90"
         },
         {
@@ -4953,6 +5296,7 @@
           "status": "Find at school",
           "value": "1k",
           "type": "Resistor",
+          "usage": "Limit external VALID LED current",
           "source": "'PCB BOM'!D91"
         }
       ]
@@ -4962,6 +5306,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "220",
       "type": "Resistor",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 3,
       "status": "To source",
       "members": [
@@ -4972,6 +5317,7 @@
           "status": "To source",
           "value": "220",
           "type": "Resistor",
+          "usage": "Limit Hall 1 input transient current",
           "source": "'PCB BOM'!D78"
         },
         {
@@ -4981,6 +5327,7 @@
           "status": "To source",
           "value": "220",
           "type": "Resistor",
+          "usage": "Limit Hall 2 input transient current",
           "source": "'PCB BOM'!D79"
         },
         {
@@ -4990,6 +5337,7 @@
           "status": "To source",
           "value": "220",
           "type": "Resistor",
+          "usage": "Limit Hall 3 input transient current",
           "source": "'PCB BOM'!D80"
         }
       ]
@@ -4999,6 +5347,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "249k 1%",
       "type": "Resistor",
+      "usage": "Set eFuse undervoltage threshold, upper divider",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -5009,6 +5358,7 @@
           "status": "To source",
           "value": "249k 1%",
           "type": "Resistor",
+          "usage": "Set eFuse undervoltage threshold, upper divider",
           "source": "'PCB BOM'!D92"
         }
       ]
@@ -5018,6 +5368,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "26.1k 1%",
       "type": "Resistor",
+      "usage": "Set motor branch current limit",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -5028,6 +5379,7 @@
           "status": "To source",
           "value": "26.1k 1%",
           "type": "Resistor",
+          "usage": "Set motor branch current limit",
           "source": "'PCB BOM'!D99"
         }
       ]
@@ -5037,6 +5389,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "374k 1%",
       "type": "Resistor",
+      "usage": "Set eFuse overvoltage threshold, upper divider",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -5047,6 +5400,7 @@
           "status": "To source",
           "value": "374k 1%",
           "type": "Resistor",
+          "usage": "Set eFuse overvoltage threshold, upper divider",
           "source": "'PCB BOM'!D94"
         }
       ]
@@ -5056,6 +5410,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "464R 1%",
       "type": "Resistor",
+      "usage": "Set eFuse input current limit",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -5066,6 +5421,7 @@
           "status": "To source",
           "value": "464R 1%",
           "type": "Resistor",
+          "usage": "Set eFuse input current limit",
           "source": "'PCB BOM'!D96"
         }
       ]
@@ -5075,6 +5431,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "47k 1%",
       "type": "Resistor",
+      "usage": "Scale USB detection voltage, upper divider",
       "quantity": 1,
       "status": "To source",
       "members": [
@@ -5085,6 +5442,7 @@
           "status": "To source",
           "value": "47k 1%",
           "type": "Resistor",
+          "usage": "Scale USB detection voltage, upper divider",
           "source": "'PCB BOM'!D102"
         }
       ]
@@ -5094,6 +5452,7 @@
       "footprint": "Resistor_SMD:R_0805_2012Metric",
       "specification": "4.7k",
       "type": "Resistor",
+      "usage": "Multiple uses; see By Spec details",
       "quantity": 3,
       "status": "To source",
       "members": [
@@ -5104,6 +5463,7 @@
           "status": "To source",
           "value": "4.7k",
           "type": "Resistor",
+          "usage": "Pull up Hall 1 sensor output",
           "source": "'PCB BOM'!D75"
         },
         {
@@ -5113,6 +5473,7 @@
           "status": "To source",
           "value": "4.7k",
           "type": "Resistor",
+          "usage": "Pull up Hall 2 sensor output",
           "source": "'PCB BOM'!D76"
         },
         {
@@ -5122,6 +5483,7 @@
           "status": "To source",
           "value": "4.7k",
           "type": "Resistor",
+          "usage": "Pull up Hall 3 sensor output",
           "source": "'PCB BOM'!D77"
         }
       ]
@@ -5131,6 +5493,7 @@
       "footprint": "Button_Switch_THT:SW_PUSH_6mm_H5mm",
       "specification": "Momentary pushbutton",
       "type": "Switch",
+      "usage": "Manually reset MCU",
       "quantity": 1,
       "status": "Find at school",
       "members": [
@@ -5141,6 +5504,7 @@
           "status": "Find at school",
           "value": "TL1105AF100Q",
           "type": "Switch",
+          "usage": "Manually reset MCU",
           "source": "'PCB BOM'!D104"
         }
       ]
@@ -5151,6 +5515,11 @@
     "pcb/agentslot_g431.kicad_pcb": "fb9a50824896ca09debc51a4f9aab02be87acb033550e3b9239d39d14c24707b",
     "pcb/hall_probe.kicad_sch": "2ae44b37e71d4368d2c1e7621aa21a1ff800867296c5b764a5b6c9d969c909f6",
     "pcb/hall_probe.kicad_pcb": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600"
+  },
+  "usage_source": {
+    "path": "bom/v0.1.0/usage.json",
+    "sha256": "3a766a05ab306000f9bb5a94ed5741340495092b6eab8cb8ca35b9ab15664cb7",
+    "basis": "Native pad nets, schematic circuit groups, interface and analog-front-end notes"
   },
   "audit": [
     {

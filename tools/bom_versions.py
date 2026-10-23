@@ -20,9 +20,9 @@ VERSIONS = {
     'v0.2.0': [(n, f'pcb/prototype2/{n}/{n}') for n in ['mainboard', 'voice-a', 'voice-c', 'mic-a']],
 }
 HEADERS = ['PCB reference / 丝印', 'Board / 板名', 'Type / 类型', 'Amount / 数量',
-           'Status / 状态', 'Value / 规格', 'MPN / 型号', 'Mount / 安装',
+           'Status / 状态', 'Usage / 用途', 'Value / 规格', 'MPN / 型号', 'Mount / 安装',
            'Assembly / 装配', 'KiCad footprint / 封装', 'X mm', 'Y mm', 'Details / 说明', 'Part source', 'Datasheet']
-KEYS = ['ref', 'board', 'type', 'quantity', 'procurement', 'value', 'mpn', 'mount',
+KEYS = ['ref', 'board', 'type', 'quantity', 'procurement', 'usage', 'value', 'mpn', 'mount',
         'assembly', 'footprint', 'x_mm', 'y_mm', 'notes', 'source_url', 'datasheet_url']
 
 
@@ -116,6 +116,8 @@ def component_type(ref, mpn):
 
 
 def generate(version):
+    usage_path = f'bom/{version}/usage.json'
+    usage = read(usage_path)
     catalog = read('bom/catalog.json')
     by_ref = {ref: c for c in catalog for ref in c.get('assembly_refs', [])}
     by_mpn = defaultdict(list)
@@ -194,6 +196,7 @@ def generate(version):
             proc = 'PCB only' if feature else 'DNP' if dnp else status_text(source_cat) if version == 'v0.1.0' else 'Not ordered'
             pos = field(fp, 'at')
             rows.append(dict(ref=ref, board=board, type=component_type(ref, mpn), quantity=0 if feature or dnp else 1,
+                usage=usage['pcb'][board][ref],
                 assembly=assembly, mount=mounting, value=p['Value'], mpn=mpn,
                 footprint=str(fp[1]), procurement=proc, x_mm=float(pos[1]), y_mm=float(pos[2]),
                 notes=' '.join(notes), source_url=source.get('url') or source_cat.get('source') or '',
@@ -204,6 +207,8 @@ def generate(version):
                           fitted=sum(r['quantity'] for r in rows if r['board'] == board)))
     board_order = [b for b, _ in VERSIONS[version]]
     rows.sort(key=lambda r: (board_order.index(r['board']), natural(r['ref'])))
+    assert usage['cad_sha256'] == source_hashes, 'Review component usage after CAD changes'
+    assert {(b, ref) for b, entries in usage['pcb'].items() for ref in entries} == {(r['board'], r['ref']) for r in rows}, 'Usage mapping differs from PCB references'
     external = []
     for c in catalog:
         if c.get('assembly_refs') or (version == 'v0.2.0' and c['id'] not in ['C02', 'C04', 'C13', 'C62', 'C63', 'C64', 'C65']):
@@ -231,12 +236,16 @@ def generate(version):
         '0150200095':'10-way FFC', 'AOM-5024L-HD-R':'Analog microphone', 'FB15ANEP4':'Latch detector'}
     for r in external:
         r['type'] = short_names.get(r['legacy_catalog_id'] or r['mpn'], 'Hall probe assembly')
+        r['usage'] = usage['external'][r['type']]
         r['notes'] = r['notes'].replace('Submit through TA; see PROTOTYPE1_REMAINING.md.', 'Find at school; other laboratories may also supply parts.')
         if version == 'v0.2.0' and r['procurement'] == 'Received':
             r['procurement'] = 'Reuse planned'
         if r['legacy_catalog_id'] == 'C25':
             r['procurement'] = 'Received'
             r['notes'] += ' Bare main PCB received, soldering in progress; user report 2026-10-23.'
+    assert set(usage['external']) == {r['type'] for r in external}, 'External usage mapping differs from BOM'
+    for r in rows + external:
+        assert isinstance(r['usage'], str) and 0 < len(r['usage'].split()) <= 10, ('Usage must contain 1–10 words', r)
     for r in rows:
         if r['quantity']:
             groups[r['mpn']].append(r)
@@ -256,6 +265,7 @@ def generate(version):
         if version == 'v0.2.0' and cat.get('procurement_status') == 'owned' and all('item' in p for p in parts):
             status = 'Reuse planned'
         procurement.append(dict(mpn=mpn, quantity=sum(r['quantity'] for r in parts),
+            usage=summary_usage(parts),
             references='; '.join(f"{r['board']}:{r['ref']}" if 'ref' in r else r['item'] for r in parts),
             procurement=status, historical_ordered=ordered, historical_received=received,
             receipt_basis='Order observed 2026-10-21; receipt pending' if line else ('User reported received 2026-10-06; count unknown' if cat.get('receipt_status') == 'user_reported_received' else 'No receipt recorded; school parts not collected'),
@@ -267,6 +277,7 @@ def generate(version):
     return dict(version=version, reviewed_on='2026-10-23',
         scope='1 main + 3 Hall probes; main silk v0.1.0b' if version == 'v0.1.0' else '1 main v0.2.0 + 1 A v0.2.1a + 1 C v0.2.1b + 1 mic-a; swap A/C with power off',
         rows=rows, external=external, procurement=procurement, groups=spec_groups(rows,external), cad_sha256=source_hashes,
+        usage_source=dict(path=usage_path, sha256=sha(usage_path), basis=usage['basis']),
         audit=audit, fitted_count=sum(r['quantity'] for r in rows),
         notes=['First column is the actual CAD/PCB reference. Use board + reference together.',
             'PCB features and DNP have quantity zero. No new spares are added.',
@@ -275,18 +286,23 @@ def generate(version):
             'Blank received quantity means unknown, never zero. P2 uses no automatic P1 inventory credit.'])
 
 
+def summary_usage(members):
+    uses = {r['usage'] for r in members}
+    return next(iter(uses)) if len(uses) == 1 else 'Multiple uses; see By Spec details'
+
+
 def spec_groups(rows, external):
     """Exact MPN and mounting footprint define a part, never nominal value alone."""
     grouped = defaultdict(list)
     for i,r in enumerate(rows,6):
         if r['mpn']:
             grouped[(r['mpn'],r['footprint'])].append(dict(board=r['board'],ref=r['ref'],
-                quantity=r['quantity'],status=r['procurement'],value=r['value'],type=r['type'],source=f"'PCB BOM'!D{i}"))
+                quantity=r['quantity'],status=r['procurement'],value=r['value'],type=r['type'],usage=r['usage'],source=f"'PCB BOM'!D{i}"))
     for i,r in enumerate(external,6):
         if r['quantity']:
             key=(r['mpn'] or 'Unselected: '+r['type'], 'External')
             grouped[key].append(dict(board='external',ref=r['type'],quantity=r['quantity'],
-                status=r['procurement'],value=r['type'],type=r['type'],source=f"'External'!B{i}"))
+                status=r['procurement'],value=r['type'],type=r['type'],usage=r['usage'],source=f"'External'!B{i}"))
     specs={'C0805C104K3RACTU':'100 nF, 25 V, X7R, 10%', 'C0805C105K3RACTU':'1 µF, 25 V, X7R, 10%',
         'C0805C102J5GACTU':'1 nF, 50 V, C0G, 5%', 'LTST-C170KGKT':'Green LED, 0805',
         'TL1105AF100Q':'Momentary pushbutton'}
@@ -296,7 +312,7 @@ def spec_groups(rows, external):
         spec=specs.get(mpn, max(values,key=len))
         if mpn.startswith('61300'):spec=f"1×{int(mpn[5])}, 2.54 mm header"
         state={r['status'] for r in members if r['quantity']}
-        result.append(dict(mpn=mpn,footprint=fp,specification=spec,type=members[0]['type'],
+        result.append(dict(mpn=mpn,footprint=fp,specification=spec,type=members[0]['type'],usage=summary_usage(members),
             quantity=sum(r['quantity'] for r in members),status=next(iter(state)) if len(state)==1 else 'Mixed' if state else 'DNP',members=members))
     return result
 
@@ -315,17 +331,18 @@ def outputs(data):
             '[English](README.md) · [中文](README.zh-CN.md) · [Excel](BOM.xlsx) · [CSV](BOM.csv) · [JSON](BOM.json) · [All versions / 全部版本](../INDEX.md)', '',
             data['scope'], '',
             ('Excel 新增 **By Spec**：主行是同型号/封装的总需求，左侧 +/− 展开或收起板名与丝印明细。数量不扣库存；DNP 为零；板外件有名称但没有虚构丝印。' if zh else 'Excel **By Spec** groups exact MPN + footprint. Use the left +/− controls to expand/collapse board and reference details. Totals are gross demand, DNP is zero, and offboard items keep names rather than invented references.'), '',
+            ('**Usage / 用途** 按实际电路连接说明每个元件的功能，英文不超过 10 词。同型号承担多种功能时，展开 By Spec 查看各丝印用途。' if zh else '**Usage** explains each component’s circuit function in ten English words or fewer. Expand By Spec for individual uses when one MPN serves multiple functions.'), '',
             f"**{data['fitted_count']} {'件拟装 PCB 元件' if zh else 'fitted PCB parts'}**. " + ('第一列直接使用板上的位号；必须同时看板名。外置元件另列，不分配虚构 Cxx 位号。' if zh else 'The first column is the PCB reference. Always select the board as well. External parts have no invented Cxx references.'), '',
             ('旧表内部编号 C23 是外置 HLMP3301 灯；实际主板 C23 是 C0805C105K3RACTU、1 µF、0805 贴片电容（选用件额定 25 V）。旧主板 D1–D4 才是 LTST-C170KGKT 0805 LED。' if zh else 'Legacy catalog ID C23 denotes the external HLMP3301 lamp. Actual mainboard C23 is C0805C105K3RACTU, a 1 µF 0805 SMD capacitor (selected part rated 25 V). Prototype 1 D1–D4 are LTST-C170KGKT 0805 LEDs.'), '',
             ('状态：Received＝已报收；Ordered＝已下单待收；Find at school＝在学校找；Not ordered＝未下单；To source＝待获取；DNP＝不装。采购证据和说明见表后。' if zh else 'Status: Received = previously reported received; Ordered = receipt pending; Find at school = not collected; Not ordered = new demand; To source = unsecured; DNP = do not fit. Detailed evidence follows the tables.'), '',
             ('DNP 数量为 0；PCB feature 是测试点／安装孔，非采购件。保留的 CAD 文本可能含 TBD，但已选型号另列。封装安装类型已逐项检查；本次不重绘 PCB，也不构成实物验收。' if zh else 'DNP quantity is zero. PCB features are test pads/mounting holes, not purchased parts. Frozen CAD values can retain TBD text; the selected MPN is listed separately. Every package mounting type was checked; this update changes no PCB and does not establish physical acceptance.'), '',
-            '| ' + ' | '.join(HEADERS[:8]) + ' |', '|' + '|'.join(['---'] * 8) + '|']
+            '| ' + ' | '.join(HEADERS[:9]) + ' |', '|' + '|'.join(['---'] * 9) + '|']
         for r in data['rows']:
-            lines.append('| ' + ' | '.join(str(r[k]).replace('|', '/') for k in KEYS[:8]) + ' |')
+            lines.append('| ' + ' | '.join(str(r[k]).replace('|', '/') for k in KEYS[:9]) + ' |')
         lines += ['', '## ' + ('板外元件、线束及历史非装配项' if zh else 'External parts, harnesses and historical non-fitted items'), '',
-                  '| Type / 类型 | MPN | Amount | Status / 状态 |', '|---|---|---:|---|']
+                  '| Type / 类型 | MPN | Amount | Status / 状态 | Usage / 用途 |', '|---|---|---:|---|---|']
         for r in data['external']:
-            lines.append('| ' + ' | '.join(str(r[k]).replace('|', '/') for k in ['type', 'mpn', 'quantity', 'procurement']) + ' |')
+            lines.append('| ' + ' | '.join(str(r[k]).replace('|', '/') for k in ['type', 'mpn', 'quantity', 'procurement', 'usage']) + ' |')
         lines += ['', '## '+('说明和采购依据' if zh else 'Details and procurement evidence'), '',
             '348739: 10 MPNs / 13 pieces, purchased 2026-10-20, receipt pending as observed 2026-10-21. Earlier six categories were reported received 2026-10-06; counts remain unknown. 学校件全部未领：在学校找，可询问其他实验室。Candidate substitutions remain unapproved. P2 stock is not automatically credited from P1.', '',
             ('Excel 后部列保留完整封装、坐标、器件说明、资料链接；Procurement 按型号只记录一次订单数量。' if zh else 'Later Excel columns retain full footprints, positions, notes and sources. Procurement records purchase quantities once per MPN.'), '',
