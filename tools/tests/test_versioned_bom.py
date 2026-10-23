@@ -62,13 +62,40 @@ class VersionedBomTests(unittest.TestCase):
                     self.assertEqual(pcb[f'C{index}'][0], row['type'])
                     self.assertEqual(int(pcb[f'D{index}'][0]), row['quantity'])
                     self.assertEqual(pcb[f'E{index}'][0], row['procurement'])
-                    self.assertEqual(pcb[f'G{index}'][0] or '', row['mpn'])
-                    self.assertEqual(pcb[f'I{index}'][0], row['footprint'])
+                    self.assertEqual(pcb[f'F{index}'][0], row['usage'])
+                    self.assertEqual(pcb[f'H{index}'][0] or '', row['mpn'])
+                    self.assertEqual(pcb[f'J{index}'][0], row['footprint'])
+                external = sheet(3)
+                for index, row in enumerate(data['external'], 6):
+                    self.assertEqual(external[f'D{index}'][0], row['usage'])
                 proc = sheet(4)
                 for index, row in enumerate(data['procurement'], 6):
                     self.assertEqual(proc[f'A{index}'], (row['mpn'], 'str'))
-                    got = proc[f'E{index}'][0]
+                    self.assertEqual(proc[f'D{index}'][0], row['usage'])
+                    got = proc[f'F{index}'][0]
                     self.assertEqual(None if got is None else int(got), row['historical_received'])
+
+    def test_usage_is_short_complete_and_tied_to_reviewed_cad(self):
+        for version in VERSIONS:
+            data = self.data(version)
+            source = data['usage_source']
+            raw = (ROOT / source['path']).read_bytes()
+            self.assertEqual(hashlib.sha256(raw).hexdigest(), source['sha256'])
+            usage = json.loads(raw)
+            self.assertEqual(usage['cad_sha256'], data['cad_sha256'])
+            for row in data['rows']:
+                self.assertEqual(row['usage'], usage['pcb'][row['board']][row['ref']])
+            for row in data['external']:
+                self.assertEqual(row['usage'], usage['external'][row['type']])
+            members = [m for g in data['groups'] for m in g['members']]
+            for row in data['rows'] + data['external'] + data['groups'] + members + data['procurement']:
+                self.assertTrue(1 <= len(row['usage'].split()) <= 10, row)
+        c23 = next(r for r in self.data('v0.1.0')['rows'] if (r['board'], r['ref']) == ('main', 'C23'))
+        self.assertEqual(c23['usage'], 'Decouple motor switch 5 V input')
+        if 'v0.2.0' in VERSIONS:
+            roles = {r['board']: r['usage'] for r in self.data('v0.2.0')['rows'] if r['ref'] == 'R41'}
+            self.assertEqual(roles['mainboard'], 'Pull down motor power enable')
+            self.assertEqual(roles['voice-c'], 'Isolate audio op-amp output from cable capacitance')
 
     def test_spec_groups_preserve_every_position_and_native_excel_outline(self):
         for version in VERSIONS:
@@ -88,9 +115,13 @@ class VersionedBomTests(unittest.TestCase):
                     cell=rows[g['summary']].find(f"s:c[@r='C{g['summary']}']",NS)
                     self.assertEqual(cell.find('s:f',NS).text,f"SUM(C{g['start']}:C{g['end']})")
                     self.assertEqual(float(cell.find('s:v',NS).text),part['quantity'])
+                    usage=rows[g['summary']].find(f"s:c[@r='F{g['summary']}']/s:v",NS)
+                    self.assertEqual(usage.text,part['usage'])
                     for n in range(g['start'],g['end']+1):
                         self.assertEqual(rows[n].get('outlineLevel'),'1')
                         self.assertEqual(rows[n].get('hidden'),'1')
+                        usage=rows[n].find(f"s:c[@r='F{n}']/s:v",NS)
+                        self.assertEqual(usage.text,part['members'][n-g['start']]['usage'])
 
 
 if __name__ == '__main__':
