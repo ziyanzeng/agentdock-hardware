@@ -1,0 +1,138 @@
+{
+  "revision": "R07",
+  "status": "exported_pending_reopen_check",
+  "geometry_base": "R06",
+  "compact_height_base": "R05",
+  "hidden_native_connectors": [
+    "AD-PCB-MAIN_R04_ACTUAL:1+body:1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+lock:1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+pins:1",
+    "AD-PCB-VOICE_R04_ACTUAL:1+body (1):1",
+    "AD-PCB-VOICE_R04_ACTUAL:1+lock (1):1",
+    "AD-PCB-VOICE_R04_ACTUAL:1+pins (1):1",
+    "AD-PCB-VOICE_R04_ACTUAL:1+body (2):1",
+    "AD-PCB-VOICE_R04_ACTUAL:1+lock (1) (1):1",
+    "AD-PCB-VOICE_R04_ACTUAL:1+pins (2):1",
+    "AD-PCB-MIC_R04_ACTUAL:1+body (3):1",
+    "AD-PCB-MIC_R04_ACTUAL:1+lock (2):1",
+    "AD-PCB-MIC_R04_ACTUAL:1+pins (3):1"
+  ],
+  "manufacturer_connectors": [
+    {
+      "reference": "MAIN_J13",
+      "mpn": "FH12-30S-0.5SH(55)",
+      "footprint_origin_mm": [
+        103,
+        40,
+        11.6
+      ],
+      "rotation_z_deg": 90,
+      "bounds_mm": {
+        "min": [
+          101.0,
+          30.45,
+          11.600000000000124
+        ],
+        "max": [
+          107.4,
+          49.55,
+          13.700000000000106
+        ]
+      },
+      "volume_mm3": 148.4497249941456
+    },
+    {
+      "reference": "VOICE_J1",
+      "mpn": "FH12-30S-0.5SH(55)",
+      "footprint_origin_mm": [
+        167,
+        16,
+        13.6
+      ],
+      "rotation_z_deg": 0,
+      "bounds_mm": {
+        "min": [
+          157.45,
+          11.600000000000012,
+          13.600000000000122
+        ],
+        "max": [
+          176.55,
+          18.00000000000001,
+          15.700000000000106
+        ]
+      },
+      "volume_mm3": 148.449724994146
+    },
+    {
+      "reference": "VOICE_J9",
+      "mpn": "FH12-10S-0.5SH(55)",
+      "footprint_origin_mm": [
+        192,
+        38,
+        13.6
+      ],
+      "rotation_z_deg": 90,
+      "bounds_mm": {
+        "min": [
+          190.0,
+          33.449999999999996,
+          13.600000000000033
+        ],
+        "max": [
+          196.39999999999998,
+          42.55,
+          15.700000000000113
+        ]
+      },
+      "volume_mm3": 65.3210813596859
+    },
+    {
+      "reference": "MIC_J1",
+      "mpn": "FH12-10S-0.5SH(55)",
+      "footprint_origin_mm": [
+        208.5,
+        40.5,
+        18.6
+      ],
+      "rotation_z_deg": 0,
+      "bounds_mm": {
+        "min": [
+          203.95,
+          36.10000000000001,
+          18.600000000000037
+        ],
+        "max": [
+          213.05,
+          42.50000000000001,
+          20.700000000000117
+        ]
+      },
+      "volume_mm3": 65.32108135968468
+    }
+  ],
+  "ffc_status": "TYPE_A_PIN_PERMUTATION_REQUIRES_ELECTRICAL_REVIEW; no routed cable claimed",
+  "source_geometry_note": "Manufacturer STEP total envelope is 2.1 mm high; nominal catalog height is 2.0 mm. Model is preserved at 1:1 scale.",
+  "components": [
+    {
+      "name": "AD-EC-FFC_MAIN_J13_HIROSE_FACTORY",
+      "evidence_class": "MANUFACTURER_STEP_FH12_30S_0_5SH_55"
+    },
+    {
+      "name": "AD-EC-FFC_VOICE_J1_HIROSE_FACTORY",
+      "evidence_class": "MANUFACTURER_STEP_FH12_30S_0_5SH_55"
+    },
+    {
+      "name": "AD-EC-FFC_VOICE_J9_HIROSE_FACTORY",
+      "evidence_class": "MANUFACTURER_STEP_FH12_10S_0_5SH_55"
+    },
+    {
+      "name": "AD-EC-FFC_MIC_J1_HIROSE_FACTORY",
+      "evidence_class": "MANUFACTURER_STEP_FH12_10S_0_5SH_55"
+    }
+  ],
+  "stage": "R07 exact connector MIC_J1",
+  "archive_export_ok": true,
+  "step_export_ok": true,
+  "cloud_save_requested": true
+}

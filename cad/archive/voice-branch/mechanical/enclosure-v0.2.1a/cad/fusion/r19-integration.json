@@ -1,0 +1,985 @@
+{
+  "revision": "R19",
+  "base": "R18",
+  "status": "exported_pending_review_checks",
+  "hidden_native_parts": [
+    "AD-R18_FRAME_S1:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+bearing_33 (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+bearing_34 (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+axle_04 (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+flapholder_24_07 (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+flapholder_24_08 (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-GEAR_R05_MOTOR_20T:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-GEAR_R05_IDLER_24T:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-GEAR_R05_DRUM_60T:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-HW-M5_IDLER_SHOULDER_FASTENER (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-MP-022_DRUM_SIDE_INDEX_CARRIER (4):1",
+    "AD-R18_FRAME_S2:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+bearing_33 (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+bearing_34 (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+axle_04 (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+flapholder_24_07 (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+flapholder_24_08 (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-GEAR_R05_MOTOR_20T (1):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-GEAR_R05_IDLER_24T (1):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-GEAR_R05_DRUM_60T (1):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-HW-M5_IDLER_SHOULDER_FASTENER (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-MP-022_DRUM_SIDE_INDEX_CARRIER (5):1",
+    "AD-R18_FRAME_S3:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+bearing_33 (6):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+bearing_34 (6):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+axle_04 (6):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+flapholder_24_07 (6):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+flapholder_24_08 (6):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-GEAR_R05_MOTOR_20T (2):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-GEAR_R05_IDLER_24T (2):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-GEAR_R05_DRUM_60T (2):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-HW-M5_IDLER_SHOULDER_FASTENER (6):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-MP-022_DRUM_SIDE_INDEX_CARRIER (6):1",
+    "AD-MP-003_LID_L:1",
+    "AD-MP-004_LID_R:1"
+  ],
+  "screws": [
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_L_S1_1",
+      "origin_mm": [
+        9.699999999999996,
+        127.0,
+        96.9323238031622
+      ],
+      "axis": "x"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_L_S1_2",
+      "origin_mm": [
+        9.699999999999996,
+        127.0,
+        115.9323238031622
+      ],
+      "axis": "x"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_R_S1_1",
+      "origin_mm": [
+        103.1,
+        127.0,
+        96.9323238031622
+      ],
+      "axis": "-x"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_R_S1_2",
+      "origin_mm": [
+        103.1,
+        127.0,
+        115.9323238031622
+      ],
+      "axis": "-x"
+    },
+    {
+      "kind": "clamp",
+      "component": "AD-R19_DRUM_CLAMP_SCREW_S1",
+      "origin_mm": [
+        4.549999999999997,
+        120,
+        106.4323238031622
+      ],
+      "axis": "y"
+    },
+    {
+      "kind": "clamp",
+      "component": "AD-R19_INDEX_CLAMP_SCREW_S1",
+      "origin_mm": [
+        106.35,
+        120,
+        106.4323238031622
+      ],
+      "axis": "y"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_L_S2_1",
+      "origin_mm": [
+        129.70000000000002,
+        127.0,
+        96.9323238031622
+      ],
+      "axis": "x"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_L_S2_2",
+      "origin_mm": [
+        129.70000000000002,
+        127.0,
+        115.9323238031622
+      ],
+      "axis": "x"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_R_S2_1",
+      "origin_mm": [
+        223.10000000000002,
+        127.0,
+        96.9323238031622
+      ],
+      "axis": "-x"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_R_S2_2",
+      "origin_mm": [
+        223.10000000000002,
+        127.0,
+        115.9323238031622
+      ],
+      "axis": "-x"
+    },
+    {
+      "kind": "clamp",
+      "component": "AD-R19_DRUM_CLAMP_SCREW_S2",
+      "origin_mm": [
+        124.55000000000001,
+        120,
+        106.4323238031622
+      ],
+      "axis": "y"
+    },
+    {
+      "kind": "clamp",
+      "component": "AD-R19_INDEX_CLAMP_SCREW_S2",
+      "origin_mm": [
+        226.35000000000002,
+        120,
+        106.4323238031622
+      ],
+      "axis": "y"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_L_S3_1",
+      "origin_mm": [
+        249.70000000000002,
+        127.0,
+        96.9323238031622
+      ],
+      "axis": "x"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_L_S3_2",
+      "origin_mm": [
+        249.70000000000002,
+        127.0,
+        115.9323238031622
+      ],
+      "axis": "x"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_R_S3_1",
+      "origin_mm": [
+        343.1,
+        127.0,
+        96.9323238031622
+      ],
+      "axis": "-x"
+    },
+    {
+      "kind": "cap",
+      "component": "AD-R19_CAP_SCREW_R_S3_2",
+      "origin_mm": [
+        343.1,
+        127.0,
+        115.9323238031622
+      ],
+      "axis": "-x"
+    },
+    {
+      "kind": "clamp",
+      "component": "AD-R19_DRUM_CLAMP_SCREW_S3",
+      "origin_mm": [
+        244.55,
+        120,
+        106.4323238031622
+      ],
+      "axis": "y"
+    },
+    {
+      "kind": "clamp",
+      "component": "AD-R19_INDEX_CLAMP_SCREW_S3",
+      "origin_mm": [
+        346.35,
+        120,
+        106.4323238031622
+      ],
+      "axis": "y"
+    }
+  ],
+  "cap_joints": [
+    {
+      "slot": 1,
+      "side": "L",
+      "index": 1,
+      "screw": "AD-R19_CAP_SCREW_L_S1_1",
+      "nut": "AD-R19_CAP_NUT_L_S1_1",
+      "cap": "AD-R19_CAP_L_S1",
+      "head_mm": [
+        9.699999999999996,
+        127.0,
+        96.9323238031622
+      ],
+      "extract_vector": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 1,
+      "side": "L",
+      "index": 2,
+      "screw": "AD-R19_CAP_SCREW_L_S1_2",
+      "nut": "AD-R19_CAP_NUT_L_S1_2",
+      "cap": "AD-R19_CAP_L_S1",
+      "head_mm": [
+        9.699999999999996,
+        127.0,
+        115.9323238031622
+      ],
+      "extract_vector": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 1,
+      "side": "R",
+      "index": 1,
+      "screw": "AD-R19_CAP_SCREW_R_S1_1",
+      "nut": "AD-R19_CAP_NUT_R_S1_1",
+      "cap": "AD-R19_CAP_R_S1",
+      "head_mm": [
+        103.1,
+        127.0,
+        96.9323238031622
+      ],
+      "extract_vector": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 1,
+      "side": "R",
+      "index": 2,
+      "screw": "AD-R19_CAP_SCREW_R_S1_2",
+      "nut": "AD-R19_CAP_NUT_R_S1_2",
+      "cap": "AD-R19_CAP_R_S1",
+      "head_mm": [
+        103.1,
+        127.0,
+        115.9323238031622
+      ],
+      "extract_vector": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 2,
+      "side": "L",
+      "index": 1,
+      "screw": "AD-R19_CAP_SCREW_L_S2_1",
+      "nut": "AD-R19_CAP_NUT_L_S2_1",
+      "cap": "AD-R19_CAP_L_S2",
+      "head_mm": [
+        129.70000000000002,
+        127.0,
+        96.9323238031622
+      ],
+      "extract_vector": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 2,
+      "side": "L",
+      "index": 2,
+      "screw": "AD-R19_CAP_SCREW_L_S2_2",
+      "nut": "AD-R19_CAP_NUT_L_S2_2",
+      "cap": "AD-R19_CAP_L_S2",
+      "head_mm": [
+        129.70000000000002,
+        127.0,
+        115.9323238031622
+      ],
+      "extract_vector": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 2,
+      "side": "R",
+      "index": 1,
+      "screw": "AD-R19_CAP_SCREW_R_S2_1",
+      "nut": "AD-R19_CAP_NUT_R_S2_1",
+      "cap": "AD-R19_CAP_R_S2",
+      "head_mm": [
+        223.10000000000002,
+        127.0,
+        96.9323238031622
+      ],
+      "extract_vector": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 2,
+      "side": "R",
+      "index": 2,
+      "screw": "AD-R19_CAP_SCREW_R_S2_2",
+      "nut": "AD-R19_CAP_NUT_R_S2_2",
+      "cap": "AD-R19_CAP_R_S2",
+      "head_mm": [
+        223.10000000000002,
+        127.0,
+        115.9323238031622
+      ],
+      "extract_vector": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 3,
+      "side": "L",
+      "index": 1,
+      "screw": "AD-R19_CAP_SCREW_L_S3_1",
+      "nut": "AD-R19_CAP_NUT_L_S3_1",
+      "cap": "AD-R19_CAP_L_S3",
+      "head_mm": [
+        249.70000000000002,
+        127.0,
+        96.9323238031622
+      ],
+      "extract_vector": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 3,
+      "side": "L",
+      "index": 2,
+      "screw": "AD-R19_CAP_SCREW_L_S3_2",
+      "nut": "AD-R19_CAP_NUT_L_S3_2",
+      "cap": "AD-R19_CAP_L_S3",
+      "head_mm": [
+        249.70000000000002,
+        127.0,
+        115.9323238031622
+      ],
+      "extract_vector": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 3,
+      "side": "R",
+      "index": 1,
+      "screw": "AD-R19_CAP_SCREW_R_S3_1",
+      "nut": "AD-R19_CAP_NUT_R_S3_1",
+      "cap": "AD-R19_CAP_R_S3",
+      "head_mm": [
+        343.1,
+        127.0,
+        96.9323238031622
+      ],
+      "extract_vector": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "slot": 3,
+      "side": "R",
+      "index": 2,
+      "screw": "AD-R19_CAP_SCREW_R_S3_2",
+      "nut": "AD-R19_CAP_NUT_R_S3_2",
+      "cap": "AD-R19_CAP_R_S3",
+      "head_mm": [
+        343.1,
+        127.0,
+        115.9323238031622
+      ],
+      "extract_vector": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "clamps": [
+    {
+      "slot": 1,
+      "hub": "AD-R19_GEAR_DRUM_S1",
+      "label": "DRUM",
+      "screw": "AD-R19_DRUM_CLAMP_SCREW_S1",
+      "nut": "AD-R19_DRUM_CLAMP_NUT_S1",
+      "origin_mm": [
+        4.549999999999997,
+        120,
+        106.4323238031622
+      ]
+    },
+    {
+      "slot": 1,
+      "hub": "AD-R19_INDEX_HUB_S1",
+      "label": "INDEX",
+      "screw": "AD-R19_INDEX_CLAMP_SCREW_S1",
+      "nut": "AD-R19_INDEX_CLAMP_NUT_S1",
+      "origin_mm": [
+        106.35,
+        120,
+        106.4323238031622
+      ]
+    },
+    {
+      "slot": 2,
+      "hub": "AD-R19_GEAR_DRUM_S2",
+      "label": "DRUM",
+      "screw": "AD-R19_DRUM_CLAMP_SCREW_S2",
+      "nut": "AD-R19_DRUM_CLAMP_NUT_S2",
+      "origin_mm": [
+        124.55000000000001,
+        120,
+        106.4323238031622
+      ]
+    },
+    {
+      "slot": 2,
+      "hub": "AD-R19_INDEX_HUB_S2",
+      "label": "INDEX",
+      "screw": "AD-R19_INDEX_CLAMP_SCREW_S2",
+      "nut": "AD-R19_INDEX_CLAMP_NUT_S2",
+      "origin_mm": [
+        226.35000000000002,
+        120,
+        106.4323238031622
+      ]
+    },
+    {
+      "slot": 3,
+      "hub": "AD-R19_GEAR_DRUM_S3",
+      "label": "DRUM",
+      "screw": "AD-R19_DRUM_CLAMP_SCREW_S3",
+      "nut": "AD-R19_DRUM_CLAMP_NUT_S3",
+      "origin_mm": [
+        244.55,
+        120,
+        106.4323238031622
+      ]
+    },
+    {
+      "slot": 3,
+      "hub": "AD-R19_INDEX_HUB_S3",
+      "label": "INDEX",
+      "screw": "AD-R19_INDEX_CLAMP_SCREW_S3",
+      "nut": "AD-R19_INDEX_CLAMP_NUT_S3",
+      "origin_mm": [
+        346.35,
+        120,
+        106.4323238031622
+      ]
+    }
+  ],
+  "electrical_CAD_changed": false,
+  "BOM_changed": false,
+  "physical_validation": false,
+  "whole_assembly_accepted": false,
+  "unresolved": [
+    "AD-ICD-FFC-001",
+    "AD-ICD-SW-001",
+    "idler hardware stack",
+    "magnet retainer fastening",
+    "full flap release motion",
+    "physical fits and torque"
+  ],
+  "components": [
+    {
+      "name": "AD-R19_FRAME_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_CAP_L_S1",
+      "evidence_class": "OUTER_RACE_CAP_REVIEW"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S1_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S1_1",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S1_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S1_2",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_R_S1",
+      "evidence_class": "OUTER_RACE_CAP_REVIEW"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S1_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S1_1",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S1_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S1_2",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_BEARING_L_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_BEARING_R_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_D_SHAFT_S1",
+      "evidence_class": "MACHINED_METAL_TARGET_NOT_VALIDATED"
+    },
+    {
+      "name": "AD-R19_DRUM_L_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_DRUM_R_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_GEAR_MOTOR_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_GEAR_IDLER_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_GEAR_DRUM_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_SCREW_S1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_NUT_S1",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_IDLER_SHOULDER_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_INDEX_HUB_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_SCREW_S1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_NUT_S1",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_FRAME_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_CAP_L_S2",
+      "evidence_class": "OUTER_RACE_CAP_REVIEW"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S2_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S2_1",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S2_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S2_2",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_R_S2",
+      "evidence_class": "OUTER_RACE_CAP_REVIEW"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S2_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S2_1",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S2_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S2_2",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_BEARING_L_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_BEARING_R_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_D_SHAFT_S2",
+      "evidence_class": "MACHINED_METAL_TARGET_NOT_VALIDATED"
+    },
+    {
+      "name": "AD-R19_DRUM_L_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_DRUM_R_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_GEAR_MOTOR_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_GEAR_IDLER_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_GEAR_DRUM_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_SCREW_S2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_NUT_S2",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_IDLER_SHOULDER_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_INDEX_HUB_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_SCREW_S2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_NUT_S2",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_FRAME_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_CAP_L_S3",
+      "evidence_class": "OUTER_RACE_CAP_REVIEW"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S3_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S3_1",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S3_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S3_2",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_R_S3",
+      "evidence_class": "OUTER_RACE_CAP_REVIEW"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S3_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S3_1",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S3_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S3_2",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_BEARING_L_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_BEARING_R_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_D_SHAFT_S3",
+      "evidence_class": "MACHINED_METAL_TARGET_NOT_VALIDATED"
+    },
+    {
+      "name": "AD-R19_DRUM_L_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_DRUM_R_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_GEAR_MOTOR_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_GEAR_IDLER_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_GEAR_DRUM_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_SCREW_S3",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_NUT_S3",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_IDLER_SHOULDER_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_INDEX_HUB_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_SCREW_S3",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_NUT_S3",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R19_LID_L",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R19_LID_R",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    }
+  ],
+  "stage": "R19 shaft and bearing caps slot 3",
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

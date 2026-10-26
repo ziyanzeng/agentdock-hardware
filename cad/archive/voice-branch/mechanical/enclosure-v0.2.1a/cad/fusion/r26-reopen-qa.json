@@ -1,0 +1,3296 @@
+{
+  "revision": "R26",
+  "archive_reopened": true,
+  "new_body_count": 21,
+  "other_body_count": 2719,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 78,
+    "interferences": [],
+    "errors": []
+  },
+  "cross_component_intersections": [],
+  "same_source_component_intersections": [
+    {
+      "a": "AD-R26_CAP_SCREW_S1:1/Source_0",
+      "b": "AD-R26_CAP_SCREW_S1:1/Source_1",
+      "volume_mm3": 0.9672050178736461,
+      "bounds_mm": {
+        "min": [
+          105.64999999999999,
+          118.65080519524193,
+          110.48085443742737
+        ],
+        "max": [
+          107.25,
+          119.59,
+          112.1
+        ]
+      }
+    },
+    {
+      "a": "AD-R26_CAP_SCREW_S1:1/Source_0",
+      "b": "AD-R26_CAP_SCREW_S1:1/Source_2",
+      "volume_mm3": 2.314706581711536,
+      "bounds_mm": {
+        "min": [
+          105.4461801625,
+          118.65080519523845,
+          110.27908262179103
+        ],
+        "max": [
+          107.45381983749999,
+          119.79999999999998,
+          112.2834404088481
+        ]
+      }
+    },
+    {
+      "a": "AD-R26_CAP_SCREW_S1:1/Source_1",
+      "b": "AD-R26_CAP_SCREW_S1:1/Source_2",
+      "volume_mm3": 1.1193661324097999,
+      "bounds_mm": {
+        "min": [
+          105.46,
+          118.6,
+          110.30999999999999
+        ],
+        "max": [
+          107.44,
+          119.59,
+          112.28999999999999
+        ]
+      }
+    },
+    {
+      "a": "AD-R26_CAP_SCREW_S2:1/Source_0",
+      "b": "AD-R26_CAP_SCREW_S2:1/Source_1",
+      "volume_mm3": 0.9672050178736369,
+      "bounds_mm": {
+        "min": [
+          225.65,
+          118.65080519524193,
+          110.48085443742738
+        ],
+        "max": [
+          227.24999999999997,
+          119.59,
+          112.1
+        ]
+      }
+    },
+    {
+      "a": "AD-R26_CAP_SCREW_S2:1/Source_0",
+      "b": "AD-R26_CAP_SCREW_S2:1/Source_2",
+      "volume_mm3": 2.3147065817115537,
+      "bounds_mm": {
+        "min": [
+          225.44618016249999,
+          118.65080519523845,
+          110.27908262179103
+        ],
+        "max": [
+          227.45381983750002,
+          119.79999999999998,
+          112.2834404088481
+        ]
+      }
+    },
+    {
+      "a": "AD-R26_CAP_SCREW_S2:1/Source_1",
+      "b": "AD-R26_CAP_SCREW_S2:1/Source_2",
+      "volume_mm3": 1.1193661324097937,
+      "bounds_mm": {
+        "min": [
+          225.45999999999998,
+          118.6,
+          110.30999999999999
+        ],
+        "max": [
+          227.44,
+          119.59,
+          112.28999999999999
+        ]
+      }
+    },
+    {
+      "a": "AD-R26_CAP_SCREW_S3:1/Source_0",
+      "b": "AD-R26_CAP_SCREW_S3:1/Source_1",
+      "volume_mm3": 0.9672050178736509,
+      "bounds_mm": {
+        "min": [
+          345.65,
+          118.65080519524193,
+          110.48085443742737
+        ],
+        "max": [
+          347.24999999999994,
+          119.59,
+          112.1
+        ]
+      }
+    },
+    {
+      "a": "AD-R26_CAP_SCREW_S3:1/Source_0",
+      "b": "AD-R26_CAP_SCREW_S3:1/Source_2",
+      "volume_mm3": 2.3147065817115022,
+      "bounds_mm": {
+        "min": [
+          345.4461801625,
+          118.65080519523845,
+          110.27908262179103
+        ],
+        "max": [
+          347.45381983749996,
+          119.79999999999998,
+          112.2834404088481
+        ]
+      }
+    },
+    {
+      "a": "AD-R26_CAP_SCREW_S3:1/Source_1",
+      "b": "AD-R26_CAP_SCREW_S3:1/Source_2",
+      "volume_mm3": 1.1193661324098017,
+      "bounds_mm": {
+        "min": [
+          345.46,
+          118.6,
+          110.30999999999999
+        ],
+        "max": [
+          347.43999999999994,
+          119.59,
+          112.28999999999999
+        ]
+      }
+    }
+  ],
+  "pair_errors": [],
+  "source_checks": [
+    {
+      "slot": 1,
+      "body_count": 3,
+      "residuals_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true
+    },
+    {
+      "slot": 2,
+      "body_count": 3,
+      "residuals_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true
+    },
+    {
+      "slot": 3,
+      "body_count": 3,
+      "residuals_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passed": true
+    }
+  ],
+  "hall_gap_mm": [
+    1.6999999999999815,
+    1.6999999999999815,
+    1.700000000000017
+  ],
+  "parts": [
+    {
+      "name": "AD-R26_INDEX_HUB_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_MAGNET_CAP_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_CAP_NUT_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_CAP_SCREW_S1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_KEYED_RESIN_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_INDEX_HUB_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_MAGNET_CAP_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_CAP_NUT_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_CAP_SCREW_S2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_KEYED_RESIN_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_INDEX_HUB_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_MAGNET_CAP_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_CAP_NUT_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_CAP_SCREW_S3",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R26_KEYED_RESIN_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    }
+  ],
+  "rotation": [
+    {
+      "angle_degrees": 0,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 150,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 5,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 147,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 10,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 147,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 15,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 147,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 20,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 150,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 25,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 150,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 30,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 150,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 35,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 150,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 40,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 150,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 45,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 144,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 50,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 55,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 60,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 65,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 70,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 75,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 80,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 85,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 90,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 95,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 100,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 105,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 110,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 115,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 120,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 125,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 130,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 135,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 140,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 145,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 150,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 155,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 138,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 160,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 165,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 141,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 170,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 147,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 175,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 147,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 180,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 147,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 185,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 147,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 190,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 150,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 195,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 153,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 200,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 162,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 205,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 162,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 210,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 162,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 215,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 162,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 220,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 162,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 225,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 162,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 230,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 162,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 235,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 162,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 240,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 165,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 245,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 250,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 255,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 260,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 265,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 270,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 275,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 280,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 285,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 290,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 295,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 300,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 168,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 305,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 165,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 310,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 165,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 315,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 165,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 320,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 165,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 325,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 159,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 330,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 159,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 335,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 150,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 340,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 150,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 345,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 147,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 350,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 153,
+      "interferences": [],
+      "errors": []
+    },
+    {
+      "angle_degrees": 355,
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 150,
+      "interferences": [],
+      "errors": []
+    }
+  ],
+  "service": [
+    {
+      "name": "S1_screw_remove",
+      "moving_count": 3,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 9,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 9,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S1_cap_remove",
+      "moving_count": 1,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S1_nut_load",
+      "moving_count": 1,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 13.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 13.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 14.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 14.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 15.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S1_magnet_insert",
+      "moving_count": 1,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S1_driver_access",
+      "samples": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S2_screw_remove",
+      "moving_count": 3,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 9,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 9,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S2_cap_remove",
+      "moving_count": 1,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S2_nut_load",
+      "moving_count": 1,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 13.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 13.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 14.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 14.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 15.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S2_magnet_insert",
+      "moving_count": 1,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S2_driver_access",
+      "samples": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S3_screw_remove",
+      "moving_count": 3,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 9,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 9,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S3_cap_remove",
+      "moving_count": 1,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S3_nut_load",
+      "moving_count": 1,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 13.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 13.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 14.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 14.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 15.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S3_magnet_insert",
+      "moving_count": 1,
+      "samples": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "S3_driver_access",
+      "samples": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "capture_checks": [
+    {
+      "slot": 1,
+      "name": "head_seat",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 3,
+        "interferences": [
+          {
+            "a": "AD-R26_CAP_SCREW_S1:1/",
+            "b": "AD-R26_MAGNET_CAP_S1:1/Curved_fastened_cap",
+            "volume_mm3": 0.22305621999751424,
+            "bounds_mm": {
+              "min": [
+                104.55,
+                118.89999999999999,
+                109.39999999999999
+              ],
+              "max": [
+                108.35,
+                119.69999999999999,
+                113.19999999999999
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 1,
+      "name": "magnet_top_stop",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "AD-R25_9098_S1:1/",
+            "b": "AD-R26_MAGNET_CAP_S1:1/Curved_fastened_cap",
+            "volume_mm3": 0.5604373775624522,
+            "bounds_mm": {
+              "min": [
+                105.34999999999998,
+                125.49999999999999,
+                114.85
+              ],
+              "max": [
+                108.35,
+                128.5,
+                114.92928567016223
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 1,
+      "name": "nut_axial_seat",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "AD-R26_CAP_NUT_S1:1/",
+            "b": "AD-R26_INDEX_HUB_S1:1/Index_hub_with_keyed_magnet_well",
+            "volume_mm3": 0.48504223357739157,
+            "bounds_mm": {
+              "min": [
+                104.45,
+                123.40000000000002,
+                108.99059892324148
+              ],
+              "max": [
+                108.44999999999999,
+                123.45,
+                113.60152878000588
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 1,
+      "name": "resin_key_stop",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "AD-R26_KEYED_RESIN_S1:1/",
+            "b": "AD-R26_INDEX_HUB_S1:1/Index_hub_with_keyed_magnet_well",
+            "volume_mm3": 0.8612112342293319,
+            "bounds_mm": {
+              "min": [
+                105.14999999999999,
+                127.04999999999998,
+                111.72928567016223
+              ],
+              "max": [
+                108.54999999999998,
+                129.4,
+                114.43216755139197
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 2,
+      "name": "head_seat",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 3,
+        "interferences": [
+          {
+            "a": "AD-R26_CAP_SCREW_S2:1/",
+            "b": "AD-R26_MAGNET_CAP_S2:1/Curved_fastened_cap",
+            "volume_mm3": 0.22305621999751424,
+            "bounds_mm": {
+              "min": [
+                224.54999999999998,
+                118.89999999999999,
+                109.39999999999999
+              ],
+              "max": [
+                228.35000000000002,
+                119.69999999999999,
+                113.19999999999999
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 2,
+      "name": "magnet_top_stop",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "AD-R25_9098_S2:1/",
+            "b": "AD-R26_MAGNET_CAP_S2:1/Curved_fastened_cap",
+            "volume_mm3": 0.5604373775624477,
+            "bounds_mm": {
+              "min": [
+                225.35000000000002,
+                125.49999999999999,
+                114.85
+              ],
+              "max": [
+                228.35000000000002,
+                128.5,
+                114.92928567016223
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 2,
+      "name": "nut_axial_seat",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "AD-R26_CAP_NUT_S2:1/",
+            "b": "AD-R26_INDEX_HUB_S2:1/Index_hub_with_keyed_magnet_well",
+            "volume_mm3": 0.48504223357739157,
+            "bounds_mm": {
+              "min": [
+                224.45,
+                123.40000000000002,
+                108.99059892324148
+              ],
+              "max": [
+                228.45,
+                123.45,
+                113.60152878000588
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 2,
+      "name": "resin_key_stop",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "AD-R26_KEYED_RESIN_S2:1/",
+            "b": "AD-R26_INDEX_HUB_S2:1/Index_hub_with_keyed_magnet_well",
+            "volume_mm3": 0.8612112342291401,
+            "bounds_mm": {
+              "min": [
+                225.14999999999998,
+                127.04999999999998,
+                111.72928567016223
+              ],
+              "max": [
+                228.55,
+                129.4,
+                114.43216755139197
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 3,
+      "name": "head_seat",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 3,
+        "interferences": [
+          {
+            "a": "AD-R26_CAP_SCREW_S3:1/",
+            "b": "AD-R26_MAGNET_CAP_S3:1/Curved_fastened_cap",
+            "volume_mm3": 0.22305621999751424,
+            "bounds_mm": {
+              "min": [
+                344.54999999999995,
+                118.89999999999999,
+                109.39999999999999
+              ],
+              "max": [
+                348.3499999999999,
+                119.69999999999999,
+                113.19999999999999
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 3,
+      "name": "magnet_top_stop",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "AD-R25_9098_S3:1/",
+            "b": "AD-R26_MAGNET_CAP_S3:1/Curved_fastened_cap",
+            "volume_mm3": 0.5604373775624515,
+            "bounds_mm": {
+              "min": [
+                345.35,
+                125.49999999999999,
+                114.85
+              ],
+              "max": [
+                348.35,
+                128.5,
+                114.92928567016223
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 3,
+      "name": "nut_axial_seat",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "AD-R26_CAP_NUT_S3:1/",
+            "b": "AD-R26_INDEX_HUB_S3:1/Index_hub_with_keyed_magnet_well",
+            "volume_mm3": 0.4850422335774048,
+            "bounds_mm": {
+              "min": [
+                344.44999999999993,
+                123.40000000000002,
+                108.99059892324148
+              ],
+              "max": [
+                348.45,
+                123.45,
+                113.60152878000588
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    },
+    {
+      "slot": 3,
+      "name": "resin_key_stop",
+      "intersection": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "AD-R26_KEYED_RESIN_S3:1/",
+            "b": "AD-R26_INDEX_HUB_S3:1/Index_hub_with_keyed_magnet_well",
+            "volume_mm3": 0.8612112342289954,
+            "bounds_mm": {
+              "min": [
+                345.15,
+                127.04999999999998,
+                111.72928567016223
+              ],
+              "max": [
+                348.55000000000007,
+                129.4,
+                114.43216755139197
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "passed": true
+    }
+  ],
+  "physical_validation": false,
+  "full_flip_kinematics_verified": false,
+  "rotation_scope": "All three output shaft/drums/index stacks/clamps relative to all visible fixed geometry, 5 degree samples. Excludes free leaves and motor/idler gear mesh. Not continuous or full flip validation.",
+  "service_scope": "90-degree drum service index (six pages, motor270 degrees); downward screw removal, frontward cap/magnet access and nut loading after cap removal; all fixed assembly geometry included. Full leaf transition to service pose remains unverified.",
+  "printed_connected_pass": true,
+  "rotation_clearance_pass": true,
+  "service_pass": true,
+  "capture_pass": true,
+  "visible_flap_count": 72,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "compact_invariants_pass": true,
+  "scoped_geometry_pass": true
+}

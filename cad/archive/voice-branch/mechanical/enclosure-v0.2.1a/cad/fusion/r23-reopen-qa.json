@@ -1,0 +1,2743 @@
+{
+  "revision": "R23",
+  "archive_reopened": true,
+  "new_body_count": 66,
+  "other_body_count": 2659,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 66,
+    "interferences": [],
+    "errors": []
+  },
+  "new_pairs": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 0,
+    "interferences": [],
+    "errors": []
+  },
+  "physical_validation": false,
+  "manufacturer_dimension_acceptance": false,
+  "scope": "Unmodified source placement, pin numbering and projected bottom-lead overlap; not complete solder geometry or source dimensional qualification.",
+  "pins": [
+    {
+      "pin": 1,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          36.098,
+          11.6
+        ],
+        "max": [
+          43.997,
+          36.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          36.1
+        ],
+        "max": [
+          44.45,
+          36.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 2,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          36.598,
+          11.6
+        ],
+        "max": [
+          43.997,
+          36.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          36.6
+        ],
+        "max": [
+          44.45,
+          36.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 3,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          37.098,
+          11.6
+        ],
+        "max": [
+          43.997,
+          37.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          37.1
+        ],
+        "max": [
+          44.45,
+          37.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 4,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          37.598,
+          11.6
+        ],
+        "max": [
+          43.997,
+          37.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          37.599999999999994
+        ],
+        "max": [
+          44.45,
+          37.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 5,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          38.098,
+          11.6
+        ],
+        "max": [
+          43.997,
+          38.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          38.1
+        ],
+        "max": [
+          44.45,
+          38.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 6,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          38.598,
+          11.6
+        ],
+        "max": [
+          43.997,
+          38.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          38.6
+        ],
+        "max": [
+          44.45,
+          38.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 7,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          39.098,
+          11.6
+        ],
+        "max": [
+          43.997,
+          39.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          39.1
+        ],
+        "max": [
+          44.45,
+          39.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 8,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          39.598,
+          11.6
+        ],
+        "max": [
+          43.997,
+          39.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          39.6
+        ],
+        "max": [
+          44.45,
+          39.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 9,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          40.098,
+          11.6
+        ],
+        "max": [
+          43.997,
+          40.401999999999994,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          40.099999999999994
+        ],
+        "max": [
+          44.45,
+          40.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.001999999999995339
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 10,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          40.598,
+          11.6
+        ],
+        "max": [
+          43.997,
+          40.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          40.599999999999994
+        ],
+        "max": [
+          44.45,
+          40.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 11,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          41.098,
+          11.6
+        ],
+        "max": [
+          43.997,
+          41.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          41.1
+        ],
+        "max": [
+          44.45,
+          41.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 12,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          41.598,
+          11.6
+        ],
+        "max": [
+          43.997,
+          41.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          41.6
+        ],
+        "max": [
+          44.45,
+          41.89999999999999
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.29999999999999005
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000095497
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 13,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          42.098,
+          11.6
+        ],
+        "max": [
+          43.997,
+          42.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          42.1
+        ],
+        "max": [
+          44.45,
+          42.400000000000006
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 14,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          42.598,
+          11.6
+        ],
+        "max": [
+          43.997,
+          42.901999999999994,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          42.599999999999994
+        ],
+        "max": [
+          44.45,
+          42.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.001999999999995339
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 15,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          43.098,
+          11.6
+        ],
+        "max": [
+          43.997,
+          43.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          43.099999999999994
+        ],
+        "max": [
+          44.45,
+          43.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 16,
+      "foot_bounds_mm": {
+        "min": [
+          43.65757354213751,
+          43.598,
+          11.6
+        ],
+        "max": [
+          43.997,
+          43.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          42.9,
+          43.6
+        ],
+        "max": [
+          44.45,
+          43.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786248704,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 17,
+      "foot_bounds_mm": {
+        "min": [
+          41.598,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          41.902,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          41.6,
+          44.900000000000006
+        ],
+        "max": [
+          41.89999999999999,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999005,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000095497,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 18,
+      "foot_bounds_mm": {
+        "min": [
+          41.098,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          41.402,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          41.099999999999994,
+          44.900000000000006
+        ],
+        "max": [
+          41.4,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 19,
+      "foot_bounds_mm": {
+        "min": [
+          40.598,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          40.902,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          40.599999999999994,
+          44.900000000000006
+        ],
+        "max": [
+          40.9,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 20,
+      "foot_bounds_mm": {
+        "min": [
+          40.098,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          40.401999999999994,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          40.099999999999994,
+          44.900000000000006
+        ],
+        "max": [
+          40.4,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.001999999999995339,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 21,
+      "foot_bounds_mm": {
+        "min": [
+          39.598,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          39.902,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          39.6,
+          44.900000000000006
+        ],
+        "max": [
+          39.9,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 22,
+      "foot_bounds_mm": {
+        "min": [
+          39.098,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          39.402,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          39.099999999999994,
+          44.900000000000006
+        ],
+        "max": [
+          39.4,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 23,
+      "foot_bounds_mm": {
+        "min": [
+          38.598,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          38.902,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          38.6,
+          44.900000000000006
+        ],
+        "max": [
+          38.9,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 24,
+      "foot_bounds_mm": {
+        "min": [
+          38.098,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          38.402,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          38.1,
+          44.900000000000006
+        ],
+        "max": [
+          38.4,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 25,
+      "foot_bounds_mm": {
+        "min": [
+          37.598,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          37.902,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          37.599999999999994,
+          44.900000000000006
+        ],
+        "max": [
+          37.9,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 26,
+      "foot_bounds_mm": {
+        "min": [
+          37.098,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          37.402,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          37.1,
+          44.900000000000006
+        ],
+        "max": [
+          37.4,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 27,
+      "foot_bounds_mm": {
+        "min": [
+          36.598,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          36.902,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          36.599999999999994,
+          44.900000000000006
+        ],
+        "max": [
+          36.9,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 28,
+      "foot_bounds_mm": {
+        "min": [
+          36.098,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          36.402,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          36.1,
+          44.900000000000006
+        ],
+        "max": [
+          36.4,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 29,
+      "foot_bounds_mm": {
+        "min": [
+          35.598,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          35.902,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          35.6,
+          44.900000000000006
+        ],
+        "max": [
+          35.9,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 30,
+      "foot_bounds_mm": {
+        "min": [
+          35.098,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          35.402,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          35.099999999999994,
+          44.900000000000006
+        ],
+        "max": [
+          35.4,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 31,
+      "foot_bounds_mm": {
+        "min": [
+          34.598,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          34.902,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          34.6,
+          44.900000000000006
+        ],
+        "max": [
+          34.9,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 32,
+      "foot_bounds_mm": {
+        "min": [
+          34.098,
+          45.65757354213751,
+          11.6
+        ],
+        "max": [
+          34.402,
+          45.997,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          34.099999999999994,
+          44.900000000000006
+        ],
+        "max": [
+          34.4,
+          46.449999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786248704
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 33,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          43.598,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          43.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          43.6
+        ],
+        "max": [
+          33.1,
+          43.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 34,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          43.098,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          43.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          43.10000000000001
+        ],
+        "max": [
+          33.1,
+          43.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.29999999999999005
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000095497
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 35,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          42.598,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          42.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          42.599999999999994
+        ],
+        "max": [
+          33.1,
+          42.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 36,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          42.098000000000006,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          42.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          42.1
+        ],
+        "max": [
+          33.1,
+          42.400000000000006
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.001999999999995339
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 37,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          41.598,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          41.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          41.6
+        ],
+        "max": [
+          33.1,
+          41.900000000000006
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 38,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          41.098,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          41.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          41.1
+        ],
+        "max": [
+          33.1,
+          41.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 39,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          40.598,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          40.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          40.60000000000001
+        ],
+        "max": [
+          33.1,
+          40.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.29999999999999005
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000095497
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 40,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          40.098,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          40.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          40.099999999999994
+        ],
+        "max": [
+          33.1,
+          40.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 41,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          39.598,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          39.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          39.6
+        ],
+        "max": [
+          33.1,
+          39.900000000000006
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 42,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          39.098,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          39.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          39.1
+        ],
+        "max": [
+          33.1,
+          39.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 43,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          38.598,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          38.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          38.6
+        ],
+        "max": [
+          33.1,
+          38.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 44,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          38.098,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          38.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          38.1
+        ],
+        "max": [
+          33.1,
+          38.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 45,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          37.598,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          37.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          37.6
+        ],
+        "max": [
+          33.1,
+          37.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 46,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          37.098,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          37.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          37.1
+        ],
+        "max": [
+          33.099999999999994,
+          37.400000000000006
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.30000000000000426
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 47,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          36.598,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          36.902,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          36.6
+        ],
+        "max": [
+          33.099999999999994,
+          36.9
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 48,
+      "foot_bounds_mm": {
+        "min": [
+          32.003,
+          36.098,
+          11.6
+        ],
+        "max": [
+          32.34242645786247,
+          36.402,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          31.549999999999997,
+          36.1
+        ],
+        "max": [
+          33.099999999999994,
+          36.4
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.33942645786247283,
+        0.29999999999999716
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0,
+        0.0020000000000024443
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 49,
+      "foot_bounds_mm": {
+        "min": [
+          34.098,
+          34.003,
+          11.6
+        ],
+        "max": [
+          34.402,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          34.099999999999994,
+          33.55
+        ],
+        "max": [
+          34.4,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 50,
+      "foot_bounds_mm": {
+        "min": [
+          34.598,
+          34.003,
+          11.6
+        ],
+        "max": [
+          34.902,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          34.6,
+          33.55
+        ],
+        "max": [
+          34.9,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 51,
+      "foot_bounds_mm": {
+        "min": [
+          35.098,
+          34.003,
+          11.6
+        ],
+        "max": [
+          35.401999999999994,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          35.099999999999994,
+          33.55
+        ],
+        "max": [
+          35.4,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.001999999999995339,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 52,
+      "foot_bounds_mm": {
+        "min": [
+          35.598,
+          34.003,
+          11.6
+        ],
+        "max": [
+          35.902,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          35.599999999999994,
+          33.55
+        ],
+        "max": [
+          35.9,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 53,
+      "foot_bounds_mm": {
+        "min": [
+          36.098,
+          34.003,
+          11.6
+        ],
+        "max": [
+          36.401999999999994,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          36.1,
+          33.55
+        ],
+        "max": [
+          36.4,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 54,
+      "foot_bounds_mm": {
+        "min": [
+          36.598,
+          34.003,
+          11.6
+        ],
+        "max": [
+          36.902,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          36.599999999999994,
+          33.55
+        ],
+        "max": [
+          36.9,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 55,
+      "foot_bounds_mm": {
+        "min": [
+          37.098,
+          34.003,
+          11.6
+        ],
+        "max": [
+          37.402,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          37.1,
+          33.55
+        ],
+        "max": [
+          37.4,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 56,
+      "foot_bounds_mm": {
+        "min": [
+          37.598,
+          34.003,
+          11.6
+        ],
+        "max": [
+          37.901999999999994,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          37.599999999999994,
+          33.55
+        ],
+        "max": [
+          37.9,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.001999999999995339,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 57,
+      "foot_bounds_mm": {
+        "min": [
+          38.098,
+          34.003,
+          11.6
+        ],
+        "max": [
+          38.402,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          38.099999999999994,
+          33.55
+        ],
+        "max": [
+          38.4,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 58,
+      "foot_bounds_mm": {
+        "min": [
+          38.598,
+          34.003,
+          11.6
+        ],
+        "max": [
+          38.901999999999994,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          38.6,
+          33.55
+        ],
+        "max": [
+          38.9,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 59,
+      "foot_bounds_mm": {
+        "min": [
+          39.098,
+          34.003,
+          11.6
+        ],
+        "max": [
+          39.402,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          39.099999999999994,
+          33.55
+        ],
+        "max": [
+          39.4,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 60,
+      "foot_bounds_mm": {
+        "min": [
+          39.598,
+          34.003,
+          11.6
+        ],
+        "max": [
+          39.902,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          39.6,
+          33.55
+        ],
+        "max": [
+          39.9,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999716,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 61,
+      "foot_bounds_mm": {
+        "min": [
+          40.09799999999999,
+          34.003,
+          11.6
+        ],
+        "max": [
+          40.401999999999994,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          40.099999999999994,
+          33.55
+        ],
+        "max": [
+          40.4,
+          35.1
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 62,
+      "foot_bounds_mm": {
+        "min": [
+          40.598,
+          34.003,
+          11.6
+        ],
+        "max": [
+          40.901999999999994,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          40.599999999999994,
+          33.55
+        ],
+        "max": [
+          40.9,
+          35.099999999999994
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.001999999999995339,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 63,
+      "foot_bounds_mm": {
+        "min": [
+          41.098,
+          34.003,
+          11.6
+        ],
+        "max": [
+          41.402,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          41.099999999999994,
+          33.55
+        ],
+        "max": [
+          41.4,
+          35.099999999999994
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000000426,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000024443,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "pin": 64,
+      "foot_bounds_mm": {
+        "min": [
+          41.598,
+          34.003,
+          11.6
+        ],
+        "max": [
+          41.902,
+          34.34242645786248,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          41.6,
+          33.55
+        ],
+        "max": [
+          41.89999999999999,
+          35.099999999999994
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999999005,
+        0.33942645786247994
+      ],
+      "maximum_overhang_per_axis_mm": [
+        0.0020000000000095497,
+        0
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    }
+  ],
+  "source_fidelity": [
+    {
+      "body": "Pin1_Mark",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Body",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_48",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_47",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_46",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_45",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_44",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_43",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_42",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_41",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_40",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_39",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_38",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_37",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_36",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_35",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_34",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_33",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_2",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_3",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_4",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_5",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_6",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_7",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_8",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_9",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_10",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_11",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_12",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_13",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_14",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_15",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_16",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_49",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_50",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_51",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_52",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_53",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_54",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_55",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_56",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_57",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_58",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_59",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_60",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_61",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_62",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_63",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_64",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_32",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_31",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_30",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_29",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_28",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_27",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_26",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_25",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_24",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_23",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_22",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_21",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_20",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_19",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_18",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "body": "Pin_17",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "source_internal_overlaps_match": true,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_pass": true,
+  "pins_pass": true,
+  "source_fidelity_pass": true,
+  "scoped_geometry_pass": true
+}

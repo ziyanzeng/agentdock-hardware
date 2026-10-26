@@ -1,0 +1,40 @@
+{
+  "revision": "R17",
+  "retrieved_at_utc": "2026-10-26T02:32:20.369331+00:00",
+  "screw": {
+    "candidate_mpn": "40243 10",
+    "manufacturer": "Wurth",
+    "file": "vendor/r17-hardware/Wurth_40243_10_M3x10.stp",
+    "sha256": "8594eae2a95ed11856411b16124b2d4bfa32d5e16c5d351b05a9bff04870d667",
+    "bytes": 555725,
+    "product_url": "https://eshop.wuerth.de/Senkschraube-mit-Innensechsrund-ISO-14581-Edelstahl-A2-070-blank-SHR-SEKPF-ISO14581-A2-070-TX10-M3X10/40243%20%2010.sku/de/DE/EUR/",
+    "cad_url": "https://cad.wuerth.com/?mandant=1401&cul=de_DE&artnr=PR01_40243__10",
+    "source_name": "Wuerth_40243__10_ISO_14581_Edelstahl_A2_blank_LOD_High_2.stp",
+    "classification": "supplier STEP; High LOD; source unmodified",
+    "nominal_mm": {
+      "thread": 3,
+      "pitch": 0.5,
+      "length": 10,
+      "head_diameter": 5.5,
+      "head_height": 1.65
+    },
+    "standard": "ISO14581",
+    "drive": "TX10",
+    "material": "A2 stainless / 070; possible magnetic properties unqualified"
+  },
+  "nut": {
+    "candidate_mpn": "030093",
+    "manufacturer": "Wurth",
+    "product_url": "https://eshop.wuerth.de/Sechskantmutter-ISO-4032-Messing-blank-MU-6KT-ISO4032-MS-SW55-M3/030093.sku/de/DE/EUR/",
+    "classification": "supplier dimension-derived; not supplier STEP; thread simplified",
+    "nominal_mm": {
+      "thread": 3,
+      "across_flats": 5.5,
+      "height": 2.4
+    },
+    "standard": "ISO4032",
+    "material": "brass"
+  },
+  "procurement": "proposed_not_purchased",
+  "tightening_torque": "unqualified for printed plastic; supplier metal-joint torque not adopted"
+}

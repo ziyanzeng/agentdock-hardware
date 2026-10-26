@@ -1,0 +1,557 @@
+{
+  "revision": "R17",
+  "geometry_base": "R16",
+  "status": "exported_pending_reopen_check",
+  "hidden_native_parts": [
+    "AD-MP-001_BASE_L:1",
+    "AD-MP-002_BASE_R:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+support L_00 (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-MP-035_COMPACT_MOTOR_BEARING_IDLER_FRAME:1",
+    "AD-R13_RIGHT_POST_S1:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+support L_00 (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-MP-035_COMPACT_MOTOR_BEARING_IDLER_FRAME (1):1",
+    "AD-R13_RIGHT_POST_S2:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+support L_00 (6):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-MP-035_COMPACT_MOTOR_BEARING_IDLER_FRAME (2):1",
+    "AD-R13_RIGHT_POST_S3:1"
+  ],
+  "frames": [
+    {
+      "slot": 1,
+      "name": "AD-R17_FRAME_S1",
+      "bounds_mm": {
+        "min": [
+          2.54999999999999,
+          98.0,
+          3.0000000000000004
+        ],
+        "max": [
+          114.54999999999998,
+          151.0,
+          145.99999999999991
+        ]
+      },
+      "bodies": 1,
+      "lumps": 1,
+      "source_paths": [
+        "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-MP-035_COMPACT_MOTOR_BEARING_IDLER_FRAME:1",
+        "AD-MA-105_COMPACT_FLIP_SLOT1:1+support L_00 (4):1",
+        "AD-R13_RIGHT_POST_S1:1"
+      ]
+    },
+    {
+      "slot": 2,
+      "name": "AD-R17_FRAME_S2",
+      "bounds_mm": {
+        "min": [
+          122.55000000000001,
+          98.0,
+          3.0000000000000004
+        ],
+        "max": [
+          234.54999999999998,
+          151.0,
+          145.99999999999991
+        ]
+      },
+      "bodies": 1,
+      "lumps": 1,
+      "source_paths": [
+        "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-MP-035_COMPACT_MOTOR_BEARING_IDLER_FRAME (1):1",
+        "AD-MA-105_COMPACT_FLIP_SLOT2:1+support L_00 (5):1",
+        "AD-R13_RIGHT_POST_S2:1"
+      ]
+    },
+    {
+      "slot": 3,
+      "name": "AD-R17_FRAME_S3",
+      "bounds_mm": {
+        "min": [
+          242.55,
+          98.0,
+          3.0000000000000004
+        ],
+        "max": [
+          354.54999999999995,
+          151.0,
+          145.99999999999991
+        ]
+      },
+      "bodies": 1,
+      "lumps": 1,
+      "source_paths": [
+        "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-MP-035_COMPACT_MOTOR_BEARING_IDLER_FRAME (2):1",
+        "AD-MA-105_COMPACT_FLIP_SLOT3:1+support L_00 (6):1",
+        "AD-R13_RIGHT_POST_S3:1"
+      ]
+    }
+  ],
+  "fasteners": [
+    {
+      "slot": 1,
+      "index": 1,
+      "xy_mm": [
+        20.549999999999997,
+        103
+      ],
+      "screw_component": "AD-R17_SCREW_S1_1",
+      "nut_component": "AD-R17_NUT_S1_1",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 1,
+      "index": 2,
+      "xy_mm": [
+        20.549999999999997,
+        142
+      ],
+      "screw_component": "AD-R17_SCREW_S1_2",
+      "nut_component": "AD-R17_NUT_S1_2",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 1,
+      "index": 3,
+      "xy_mm": [
+        106.55,
+        103
+      ],
+      "screw_component": "AD-R17_SCREW_S1_3",
+      "nut_component": "AD-R17_NUT_S1_3",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 1,
+      "index": 4,
+      "xy_mm": [
+        106.55,
+        142
+      ],
+      "screw_component": "AD-R17_SCREW_S1_4",
+      "nut_component": "AD-R17_NUT_S1_4",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 2,
+      "index": 1,
+      "xy_mm": [
+        140.55,
+        103
+      ],
+      "screw_component": "AD-R17_SCREW_S2_1",
+      "nut_component": "AD-R17_NUT_S2_1",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 2,
+      "index": 2,
+      "xy_mm": [
+        140.55,
+        142
+      ],
+      "screw_component": "AD-R17_SCREW_S2_2",
+      "nut_component": "AD-R17_NUT_S2_2",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 2,
+      "index": 3,
+      "xy_mm": [
+        226.55,
+        103
+      ],
+      "screw_component": "AD-R17_SCREW_S2_3",
+      "nut_component": "AD-R17_NUT_S2_3",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 2,
+      "index": 4,
+      "xy_mm": [
+        226.55,
+        142
+      ],
+      "screw_component": "AD-R17_SCREW_S2_4",
+      "nut_component": "AD-R17_NUT_S2_4",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 3,
+      "index": 1,
+      "xy_mm": [
+        260.55,
+        103
+      ],
+      "screw_component": "AD-R17_SCREW_S3_1",
+      "nut_component": "AD-R17_NUT_S3_1",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 3,
+      "index": 2,
+      "xy_mm": [
+        260.55,
+        142
+      ],
+      "screw_component": "AD-R17_SCREW_S3_2",
+      "nut_component": "AD-R17_NUT_S3_2",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 3,
+      "index": 3,
+      "xy_mm": [
+        346.55,
+        103
+      ],
+      "screw_component": "AD-R17_SCREW_S3_3",
+      "nut_component": "AD-R17_NUT_S3_3",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    },
+    {
+      "slot": 3,
+      "index": 4,
+      "xy_mm": [
+        346.55,
+        142
+      ],
+      "screw_component": "AD-R17_SCREW_S3_4",
+      "nut_component": "AD-R17_NUT_S3_4",
+      "head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "nut_bottom_z_mm": 6,
+      "nut_top_z_mm": 8.4,
+      "tail_beyond_nut_mm": 1.75,
+      "nut_loading_direction": [
+        0,
+        1,
+        0
+      ],
+      "nominal_bolt_clamp_stack_mm": 6,
+      "nut_pocket_AF_mm": 5.8,
+      "nut_pocket_vertical_clearance_mm": 0.25,
+      "thread_engagement_verified": false
+    }
+  ],
+  "electrical_CAD_changed": false,
+  "BOM_changed": false,
+  "physical_validation": false,
+  "whole_enclosure_removal_sequence_verified": false,
+  "procurement": "proposed_not_purchased",
+  "open_interfaces": [
+    "AD-ICD-FFC-001",
+    "AD-ICD-SW-001"
+  ],
+  "components": [
+    {
+      "name": "AD-R17_BASE_L",
+      "evidence_class": "R17_BASE_WITH_MODULE_COUNTERSINKS"
+    },
+    {
+      "name": "AD-R17_BASE_R",
+      "evidence_class": "R17_BASE_WITH_MODULE_COUNTERSINKS"
+    },
+    {
+      "name": "AD-R17_FRAME_S1",
+      "evidence_class": "ONE_PIECE_PRINTED_FRAME_TARGET"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S1_1",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S1_1",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S1_2",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S1_2",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S1_3",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S1_3",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S1_4",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S1_4",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "AD-R17_FRAME_S2",
+      "evidence_class": "ONE_PIECE_PRINTED_FRAME_TARGET"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S2_1",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S2_1",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S2_2",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S2_2",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S2_3",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S2_3",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S2_4",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S2_4",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "AD-R17_FRAME_S3",
+      "evidence_class": "ONE_PIECE_PRINTED_FRAME_TARGET"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S3_1",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S3_1",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S3_2",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S3_2",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S3_3",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S3_3",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R17_SCREW_S3_4",
+      "evidence_class": "WURTH_40243_10_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R17_NUT_S3_4",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_VENDOR_STEP"
+    }
+  ],
+  "stage": "R17 continuous frame slot 3",
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

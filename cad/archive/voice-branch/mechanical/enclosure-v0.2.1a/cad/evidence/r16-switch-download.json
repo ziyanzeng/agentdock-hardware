@@ -1,0 +1,25 @@
+{
+  "bom_mpn": "TL1105AF100Q",
+  "source_name": "TL1105AFxxxx",
+  "source_url": "https://configured-product-images.s3.amazonaws.com/stp3dmodels/TL1105AFxxxx.stp",
+  "link_source": "https://www.digikey.com/en/models/378961?tab=mfr",
+  "source_classification": "Manufacturer-provided TL1105AF variant-group source; exact drawing dimensions compared; installed lead fit unresolved",
+  "file": "vendor/r16-switch/TL1105AFxxxx.stp",
+  "sha256": "e20a0ec24d0d9a26742f0270d4de890f6aa9eb4eb95450a4ca263385e07ac422",
+  "bytes": 332246,
+  "retrieved_utc": "2026-10-26T01:49:25.180024+00:00",
+  "integrated": true,
+  "drawings": [
+    {
+      "url": "https://configured-product-images.s3.amazonaws.com/2D/specs/TL1105AF100Q.pdf",
+      "file": "vendor/r16-switch/TL1105AF100Q.pdf",
+      "sha256": "1d65ce182437ee71a3270022895bf19d78a9e9e5c7a79b06b1e608b05d4f6fe9",
+      "drawing": "J100019 rev B 2023-09-01"
+    }
+  ],
+  "alternate_drawing_url_failure": "spec_sheets.e-switch.com DNS resolution failed; same J100019 drawing obtained from linked S3 exact-part PDF.",
+  "integration_revision": "R16",
+  "fit_qualified": false,
+  "open_interface": "AD-ICD-SW-001",
+  "geometry_modified": false
+}

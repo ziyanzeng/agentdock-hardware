@@ -1,0 +1,490 @@
+{
+  "revision": "R21",
+  "base": "R20",
+  "source_class": "public exact-MPN reference; shell stitched0.01 mm,16 pins retained; internal KiCad reference retained",
+  "hidden_native_parts": [
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085:1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (18):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (19):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (20):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (21):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (22):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (23):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (24):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (25):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (26):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (27):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (28):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (29):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (30):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (31):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (32):1",
+    "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (33):1"
+  ],
+  "parts": [
+    {
+      "name": "SHELL",
+      "component": "AD-R21_USB_SHELL",
+      "source_index": 0,
+      "source_component": "USB4085-GF-A_PART2",
+      "bounds_mm": {
+        "min": [
+          5.489999999999999,
+          35.52999999999876,
+          9.5
+        ],
+        "max": [
+          14.6355860882732,
+          44.4700000000035,
+          15.06
+        ]
+      },
+      "volume_mm3": 49.00889183580415,
+      "pin_target_mm": null
+    },
+    {
+      "name": "PIN_A7",
+      "component": "AD-R21_USB_PIN_A7",
+      "source_index": 1,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          14.02500000000445,
+          39.46499999977418,
+          9.999999999995708
+        ],
+        "max": [
+          14.175,
+          39.68499999975397,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.05790000003272387,
+      "pin_target_mm": [
+        14.1,
+        39.575
+      ]
+    },
+    {
+      "name": "PIN_A9",
+      "component": "AD-R21_USB_PIN_A9",
+      "source_index": 2,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          14.02500000000445,
+          37.76499999977492,
+          9.99999999999405
+        ],
+        "max": [
+          14.175,
+          37.98499999975177,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.05790000003586372,
+      "pin_target_mm": [
+        14.1,
+        37.875
+      ]
+    },
+    {
+      "name": "PIN_A12",
+      "component": "AD-R21_USB_PIN_A12",
+      "source_index": 3,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          14.02500000000445,
+          36.91499999977492,
+          9.999999999995708
+        ],
+        "max": [
+          14.175,
+          37.13499999975487,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.05790000003473312,
+      "pin_target_mm": [
+        14.1,
+        37.025
+      ]
+    },
+    {
+      "name": "PIN_A8",
+      "component": "AD-R21_USB_PIN_A8",
+      "source_index": 4,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          14.02500000000445,
+          38.61499999977418,
+          9.9999999999957
+        ],
+        "max": [
+          14.175,
+          38.834999999753975,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.057900000033374394,
+      "pin_target_mm": [
+        14.1,
+        38.725
+      ]
+    },
+    {
+      "name": "PIN_A6",
+      "component": "AD-R21_USB_PIN_A6",
+      "source_index": 5,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          14.02500000000445,
+          40.315000000018514,
+          9.99999999999216
+        ],
+        "max": [
+          14.175,
+          40.53500000001709,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.05790000003532119,
+      "pin_target_mm": [
+        14.1,
+        40.425000000000004
+      ]
+    },
+    {
+      "name": "PIN_A5",
+      "component": "AD-R21_USB_PIN_A5",
+      "source_index": 6,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          14.02500000000445,
+          41.16500000001851,
+          9.99999999999216
+        ],
+        "max": [
+          14.175,
+          41.385000000017094,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.057900000034619495,
+      "pin_target_mm": [
+        14.1,
+        41.275
+      ]
+    },
+    {
+      "name": "PIN_A4",
+      "component": "AD-R21_USB_PIN_A4",
+      "source_index": 7,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          14.02500000000445,
+          42.01500000001851,
+          9.99999999999216
+        ],
+        "max": [
+          14.175,
+          42.2350000000171,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.05790000003392344,
+      "pin_target_mm": [
+        14.1,
+        42.125
+      ]
+    },
+    {
+      "name": "PIN_A1",
+      "component": "AD-R21_USB_PIN_A1",
+      "source_index": 8,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          14.02500000000445,
+          42.86500000002042,
+          9.99999999999665
+        ],
+        "max": [
+          14.175,
+          43.08500000001709,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.05790000004147859,
+      "pin_target_mm": [
+        14.1,
+        42.975
+      ]
+    },
+    {
+      "name": "PIN_B1",
+      "component": "AD-R21_USB_PIN_B1",
+      "source_index": 9,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          12.675,
+          36.91499999974238,
+          9.999999999993019
+        ],
+        "max": [
+          12.825,
+          37.13499999974135,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.057900000048026146,
+      "pin_target_mm": [
+        12.75,
+        37.025
+      ]
+    },
+    {
+      "name": "PIN_B4",
+      "component": "AD-R21_USB_PIN_B4",
+      "source_index": 10,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          12.675,
+          37.76499999974238,
+          9.999999999993019
+        ],
+        "max": [
+          12.825,
+          37.98499999974135,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.05790000004791393,
+      "pin_target_mm": [
+        12.75,
+        37.875
+      ]
+    },
+    {
+      "name": "PIN_B5",
+      "component": "AD-R21_USB_PIN_B5",
+      "source_index": 11,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          12.675,
+          38.61499999974138,
+          9.999999999993019
+        ],
+        "max": [
+          12.825,
+          38.834999999740354,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.057900000047842584,
+      "pin_target_mm": [
+        12.75,
+        38.725
+      ]
+    },
+    {
+      "name": "PIN_B6",
+      "component": "AD-R21_USB_PIN_B6",
+      "source_index": 12,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          12.675,
+          39.46499999974193,
+          9.99999999999228
+        ],
+        "max": [
+          12.825,
+          39.684999999741116,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.057900000046957716,
+      "pin_target_mm": [
+        12.75,
+        39.575
+      ]
+    },
+    {
+      "name": "PIN_B7",
+      "component": "AD-R21_USB_PIN_B7",
+      "source_index": 13,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          12.675,
+          40.315000000000005,
+          9.999999999999998
+        ],
+        "max": [
+          12.825,
+          40.535,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.05790000004857621,
+      "pin_target_mm": [
+        12.75,
+        40.425000000000004
+      ]
+    },
+    {
+      "name": "PIN_B8",
+      "component": "AD-R21_USB_PIN_B8",
+      "source_index": 14,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          12.675,
+          41.16500000000084,
+          9.999999999993419
+        ],
+        "max": [
+          12.825,
+          41.38500000000058,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.05790000004866078,
+      "pin_target_mm": [
+        12.75,
+        41.275
+      ]
+    },
+    {
+      "name": "PIN_B9",
+      "component": "AD-R21_USB_PIN_B9",
+      "source_index": 15,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          12.675,
+          42.01500000000084,
+          9.999999999993419
+        ],
+        "max": [
+          12.825,
+          42.23500000000059,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.05790000004866208,
+      "pin_target_mm": [
+        12.75,
+        42.125
+      ]
+    },
+    {
+      "name": "PIN_B12",
+      "component": "AD-R21_USB_PIN_B12",
+      "source_index": 16,
+      "source_component": "Part27^USB4085-GF-A_1",
+      "bounds_mm": {
+        "min": [
+          12.675,
+          42.865000000001245,
+          9.999999999993609
+        ],
+        "max": [
+          12.825,
+          43.08500000000103,
+          11.800000001472
+        ]
+      },
+      "volume_mm3": 0.057900000050084555,
+      "pin_target_mm": [
+        12.75,
+        42.975
+      ]
+    }
+  ],
+  "electrical_CAD_changed": false,
+  "BOM_changed": false,
+  "whole_USB_factory_model": false,
+  "physical_validation": false,
+  "components": [
+    {
+      "name": "AD-R21_USB_SHELL",
+      "evidence_class": "PUBLIC_CADLAB_DERIVATIVE"
+    },
+    {
+      "name": "AD-R21_USB_PIN_A7",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_A9",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_A12",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_A8",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_A6",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_A5",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_A4",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_A1",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_B1",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_B4",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_B5",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_B6",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_B7",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_B8",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_B9",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    },
+    {
+      "name": "AD-R21_USB_PIN_B12",
+      "evidence_class": "PUBLIC_CADLAB_PIN_UNMODIFIED"
+    }
+  ],
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

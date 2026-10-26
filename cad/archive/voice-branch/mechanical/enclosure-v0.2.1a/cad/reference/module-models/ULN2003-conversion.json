@@ -1,0 +1,268 @@
+{
+  "source": "ULN2003-driver-board.FCStd",
+  "source_sha256": "3a423bf00ccb7dfd6a46361a69adebfffb2e5dcf5f37bd50e55e52222f16d92c",
+  "method": "stored visible top-level B-Rep shapes; placements embedded in serialized shapes; no macros executed",
+  "classification": "PUBLIC_REFERENCE_NOT_AUTHENTICATED_ELEGOO_VARIANT",
+  "omitted": "FreeCAD generated solder arrays have no cached B-Rep; component pins are preserved",
+  "parts": [
+    {
+      "name": "led1",
+      "cache": "PartShape7.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        1.7249998999999991,
+        9.999999899999999,
+        -2.540000100000001
+      ],
+      "max_mm": [
+        5.225000100000002,
+        13.250000100000001,
+        5.250000100000001
+      ]
+    },
+    {
+      "name": "led2",
+      "cache": "PartShape8.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        -2.800000100000001,
+        9.999999899999999,
+        -2.540000100000001
+      ],
+      "max_mm": [
+        0.7000001000000016,
+        13.250000100000001,
+        5.250000100000001
+      ]
+    },
+    {
+      "name": "led3",
+      "cache": "PartShape9.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        -7.350000100000001,
+        9.999999899999999,
+        -2.540000100000001
+      ],
+      "max_mm": [
+        -3.8499998999999976,
+        13.250000100000001,
+        5.250000100000001
+      ]
+    },
+    {
+      "name": "led4",
+      "cache": "PartShape10.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        -11.900000100000002,
+        9.999999899999999,
+        -2.540000100000001
+      ],
+      "max_mm": [
+        -8.3999999,
+        13.250000100000001,
+        5.250000100000001
+      ]
+    },
+    {
+      "name": "JST_B05B_XH_A",
+      "cache": "PartShape15.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        -15.025000100010004,
+        2.0099998999899986,
+        -3.4000001000102644
+      ],
+      "max_mm": [
+        -0.12499989999000108,
+        7.760000100010002,
+        7.00000010001
+      ]
+    },
+    {
+      "name": "IC_Sockel_16P",
+      "cache": "PartShape14.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        -15.35500010001,
+        -8.300000100009997,
+        -3.300000100010002
+      ],
+      "max_mm": [
+        4.965000100010002,
+        1.8600001000100044,
+        5.1600001000099995
+      ]
+    },
+    {
+      "name": "IC",
+      "cache": "PartShape17.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        -14.835000150000006,
+        -7.290000150000001,
+        1.169999849999554
+      ],
+      "max_mm": [
+        4.465000149999999,
+        0.8300001500019394,
+        7.970000150000003
+      ]
+    },
+    {
+      "name": "C",
+      "cache": "PartShape13.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        5.809999899999984,
+        -7.0950000999999965,
+        -2.0000001
+      ],
+      "max_mm": [
+        8.310000099999984,
+        -1.5949998999999961,
+        5.100000100000002
+      ]
+    },
+    {
+      "name": "PinHeader_1x04",
+      "cache": "PartShape11.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        -11.085000099999998,
+        -11.840000100000005,
+        -3.0000001000002197
+      ],
+      "max_mm": [
+        -0.924999899999999,
+        -9.299999900000005,
+        8.540000100000219
+      ]
+    },
+    {
+      "name": "PinHeader_1x04-2",
+      "cache": "PartShape12.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        10.0199999,
+        -8.4700001,
+        -3.0000001000002197
+      ],
+      "max_mm": [
+        12.5600001,
+        1.6900001,
+        8.540000100000219
+      ]
+    },
+    {
+      "name": "Jumper",
+      "cache": "PartShape16.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        10.039999899994973,
+        -3.350000100005,
+        2.539999899995
+      ],
+      "max_mm": [
+        12.540000100004978,
+        1.6500001000050004,
+        8.540000100004999
+      ]
+    },
+    {
+      "name": "R1",
+      "cache": "PartShape18.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        6.869870278896714,
+        2.7899999,
+        -2.140000100014023
+      ],
+      "max_mm": [
+        12.770129721103286,
+        4.4900001000000005,
+        1.8900001000000002
+      ]
+    },
+    {
+      "name": "R2",
+      "cache": "PartShape19.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        6.869870278896714,
+        5.309999899999999,
+        -2.140000100014023
+      ],
+      "max_mm": [
+        12.770129721103286,
+        7.010000100000001,
+        1.8900001000000006
+      ]
+    },
+    {
+      "name": "R3",
+      "cache": "PartShape20.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        6.869870278896714,
+        7.7999999,
+        -2.140000100014023
+      ],
+      "max_mm": [
+        12.770129721103286,
+        9.5000001,
+        1.8900001000000002
+      ]
+    },
+    {
+      "name": "R4",
+      "cache": "PartShape21.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        6.869870278896714,
+        10.319999900000001,
+        -2.140000100014023
+      ],
+      "max_mm": [
+        12.770129721103286,
+        12.020000099999999,
+        1.8900001000000002
+      ]
+    },
+    {
+      "name": "pcb",
+      "cache": "PartShape47.brp",
+      "solid_count": 1,
+      "valid": true,
+      "min_mm": [
+        -15.850000099999999,
+        -17.2500001,
+        -1.6000001000000001
+      ],
+      "max_mm": [
+        15.850000099999999,
+        17.2500001,
+        0.00010010000000000001
+      ]
+    }
+  ],
+  "output": "ULN2003_PUBLIC_REFERENCE.step",
+  "output_sha256": "d2055b3c3eb32dce16fc478529207b789fd3aa9d23180001df208e4fa218d7d2",
+  "total_solids": 16
+}

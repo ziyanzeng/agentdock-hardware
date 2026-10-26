@@ -1,0 +1,384 @@
+{
+  "id": "AD-ICD-FFC-001",
+  "revision": "R07",
+  "date": "2026-10-25",
+  "status": "OPEN_CRITICAL_INTERFACE",
+  "claim": "With identical pin numbering and identical bottom-contact connectors, a same-face non-crossed FFC is predicted to map pin i to N+1-i. Routing/folding does not change conductor identity.",
+  "basis": [
+    "Molex identifies both selected cables as Type A (same side).",
+    "Hirose identifies both selected FH12 connectors as bottom-contact.",
+    "Current KiCad footprints put pin 1 at the same end relative to entry and contact face.",
+    "Place two face-up identical connectors with entries facing: their pin rows oppose. Same-face flat conductors therefore reverse pad numbers; folding preserves this topology."
+  ],
+  "sources": [
+    "https://www.molex.com/en-us/products/part-detail/150200323",
+    "https://www.molex.com/en-us/products/part-detail/150200095",
+    "https://www.hirose.com/en/product/p/CL0586-0525-1-55",
+    "https://www.hirose.com/en/product/p/CL0586-0522-3-55"
+  ],
+  "links": [
+    {
+      "name": "Main to Voice A",
+      "contacts": 30,
+      "mpn": "0150200323",
+      "connector_contact": "bottom at both ends",
+      "cable_contact": "same side",
+      "interpretation": "geometric inference, not measured continuity",
+      "mapping": [
+        {
+          "from_pin": 1,
+          "from_net": "/GND",
+          "same_side_to_pin": 30,
+          "same_side_to_net": "/5V_PROTECTED",
+          "required_to_pin": 1,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 2,
+          "from_net": "/ADC_AUDIO",
+          "same_side_to_pin": 29,
+          "same_side_to_net": "/5V_PROTECTED",
+          "required_to_pin": 2,
+          "required_to_net": "unconnected-(J1-Pad2)"
+        },
+        {
+          "from_pin": 3,
+          "from_net": "/GND",
+          "same_side_to_pin": 28,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 3,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 4,
+          "from_net": "/I2S_DATA",
+          "same_side_to_pin": 27,
+          "same_side_to_net": "/3V3_LOGIC",
+          "required_to_pin": 4,
+          "required_to_net": "/I2S_DATA"
+        },
+        {
+          "from_pin": 5,
+          "from_net": "/GND",
+          "same_side_to_pin": 26,
+          "same_side_to_net": "/3V3_LOGIC",
+          "required_to_pin": 5,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 6,
+          "from_net": "/I2S_BCLK",
+          "same_side_to_pin": 25,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 6,
+          "required_to_net": "/I2S_BCLK"
+        },
+        {
+          "from_pin": 7,
+          "from_net": "/GND",
+          "same_side_to_pin": 24,
+          "same_side_to_net": "unconnected-(J1-Pad24)",
+          "required_to_pin": 7,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 8,
+          "from_net": "/I2S_WS",
+          "same_side_to_pin": 23,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 8,
+          "required_to_net": "/I2S_WS"
+        },
+        {
+          "from_pin": 9,
+          "from_net": "/GND",
+          "same_side_to_pin": 22,
+          "same_side_to_net": "/REC_LED",
+          "required_to_pin": 9,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 10,
+          "from_net": "/I2C3_SCL",
+          "same_side_to_pin": 21,
+          "same_side_to_net": "/VOICE_EN",
+          "required_to_pin": 10,
+          "required_to_net": "/I2C3_SCL"
+        },
+        {
+          "from_pin": 11,
+          "from_net": "/I2C3_SDA",
+          "same_side_to_pin": 20,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 11,
+          "required_to_net": "/I2C3_SDA"
+        },
+        {
+          "from_pin": 12,
+          "from_net": "/GND",
+          "same_side_to_pin": 19,
+          "same_side_to_net": "/HALL3_RAW",
+          "required_to_pin": 12,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 13,
+          "from_net": "/IO_INT_N",
+          "same_side_to_pin": 18,
+          "same_side_to_net": "/HALL2_RAW",
+          "required_to_pin": 13,
+          "required_to_net": "/IO_INT_N"
+        },
+        {
+          "from_pin": 14,
+          "from_net": "/PRESENT_N",
+          "same_side_to_pin": 17,
+          "same_side_to_net": "/HALL1_RAW",
+          "required_to_pin": 14,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 15,
+          "from_net": "/NRST",
+          "same_side_to_pin": 16,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 15,
+          "required_to_net": "/NRST"
+        },
+        {
+          "from_pin": 16,
+          "from_net": "/GND",
+          "same_side_to_pin": 15,
+          "same_side_to_net": "/NRST",
+          "required_to_pin": 16,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 17,
+          "from_net": "/HALL1_RAW",
+          "same_side_to_pin": 14,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 17,
+          "required_to_net": "/HALL1_RAW"
+        },
+        {
+          "from_pin": 18,
+          "from_net": "/HALL2_RAW",
+          "same_side_to_pin": 13,
+          "same_side_to_net": "/IO_INT_N",
+          "required_to_pin": 18,
+          "required_to_net": "/HALL2_RAW"
+        },
+        {
+          "from_pin": 19,
+          "from_net": "/HALL3_RAW",
+          "same_side_to_pin": 12,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 19,
+          "required_to_net": "/HALL3_RAW"
+        },
+        {
+          "from_pin": 20,
+          "from_net": "/GND",
+          "same_side_to_pin": 11,
+          "same_side_to_net": "/I2C3_SDA",
+          "required_to_pin": 20,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 21,
+          "from_net": "/VOICE_EN",
+          "same_side_to_pin": 10,
+          "same_side_to_net": "/I2C3_SCL",
+          "required_to_pin": 21,
+          "required_to_net": "/VOICE_EN"
+        },
+        {
+          "from_pin": 22,
+          "from_net": "/REC_LED",
+          "same_side_to_pin": 9,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 22,
+          "required_to_net": "/REC_LED"
+        },
+        {
+          "from_pin": 23,
+          "from_net": "/GND",
+          "same_side_to_pin": 8,
+          "same_side_to_net": "/I2S_WS",
+          "required_to_pin": 23,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 24,
+          "from_net": "/SPARE_PC13",
+          "same_side_to_pin": 7,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 24,
+          "required_to_net": "unconnected-(J1-Pad24)"
+        },
+        {
+          "from_pin": 25,
+          "from_net": "/GND",
+          "same_side_to_pin": 6,
+          "same_side_to_net": "/I2S_BCLK",
+          "required_to_pin": 25,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 26,
+          "from_net": "/3V3_LOGIC",
+          "same_side_to_pin": 5,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 26,
+          "required_to_net": "/3V3_LOGIC"
+        },
+        {
+          "from_pin": 27,
+          "from_net": "/3V3_LOGIC",
+          "same_side_to_pin": 4,
+          "same_side_to_net": "/I2S_DATA",
+          "required_to_pin": 27,
+          "required_to_net": "/3V3_LOGIC"
+        },
+        {
+          "from_pin": 28,
+          "from_net": "/GND",
+          "same_side_to_pin": 3,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 28,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 29,
+          "from_net": "/5V_PROTECTED",
+          "same_side_to_pin": 2,
+          "same_side_to_net": "unconnected-(J1-Pad2)",
+          "required_to_pin": 29,
+          "required_to_net": "/5V_PROTECTED"
+        },
+        {
+          "from_pin": 30,
+          "from_net": "/5V_PROTECTED",
+          "same_side_to_pin": 1,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 30,
+          "required_to_net": "/5V_PROTECTED"
+        }
+      ],
+      "pcb_sources": [
+        {
+          "path": "pcb/prototype2/mainboard/mainboard.kicad_pcb",
+          "sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
+        },
+        {
+          "path": "pcb/prototype2/voice-a/voice-a.kicad_pcb",
+          "sha256": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7"
+        }
+      ]
+    },
+    {
+      "name": "Voice A to MIC-A",
+      "contacts": 10,
+      "mpn": "0150200095",
+      "connector_contact": "bottom at both ends",
+      "cable_contact": "same side",
+      "interpretation": "geometric inference, not measured continuity",
+      "mapping": [
+        {
+          "from_pin": 1,
+          "from_net": "/GND",
+          "same_side_to_pin": 10,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 1,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 2,
+          "from_net": "/3V3_VOICE",
+          "same_side_to_pin": 9,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 2,
+          "required_to_net": "/3V3_VOICE"
+        },
+        {
+          "from_pin": 3,
+          "from_net": "/GND",
+          "same_side_to_pin": 8,
+          "same_side_to_net": "/I2S_DATA",
+          "required_to_pin": 3,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 4,
+          "from_net": "/I2S_WS",
+          "same_side_to_pin": 7,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 4,
+          "required_to_net": "/I2S_WS"
+        },
+        {
+          "from_pin": 5,
+          "from_net": "/GND",
+          "same_side_to_pin": 6,
+          "same_side_to_net": "/I2S_BCLK",
+          "required_to_pin": 5,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 6,
+          "from_net": "/I2S_BCLK",
+          "same_side_to_pin": 5,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 6,
+          "required_to_net": "/I2S_BCLK"
+        },
+        {
+          "from_pin": 7,
+          "from_net": "/GND",
+          "same_side_to_pin": 4,
+          "same_side_to_net": "/I2S_WS",
+          "required_to_pin": 7,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 8,
+          "from_net": "/I2S_DATA",
+          "same_side_to_pin": 3,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 8,
+          "required_to_net": "/I2S_DATA"
+        },
+        {
+          "from_pin": 9,
+          "from_net": "/GND",
+          "same_side_to_pin": 2,
+          "same_side_to_net": "/3V3_VOICE",
+          "required_to_pin": 9,
+          "required_to_net": "/GND"
+        },
+        {
+          "from_pin": 10,
+          "from_net": "/GND",
+          "same_side_to_pin": 1,
+          "same_side_to_net": "/GND",
+          "required_to_pin": 10,
+          "required_to_net": "/GND"
+        }
+      ],
+      "pcb_sources": [
+        {
+          "path": "pcb/prototype2/voice-a/voice-a.kicad_pcb",
+          "sha256": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7"
+        },
+        {
+          "path": "pcb/prototype2/mic-a/mic-a.kicad_pcb",
+          "sha256": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123"
+        }
+      ]
+    }
+  ],
+  "native_electrical_or_bom_changed": false,
+  "candidate_resolution": "Review opposite-face-contact cable with required length, pitch and reinforced-end thickness, or intentionally remap one electrical endpoint. No exact substitution selected or ordered.",
+  "closure": "Independent pin-1 / contact-side review and all-pin continuity on unpowered actual harness; verify power-to-ground isolation before enabling power."
+}

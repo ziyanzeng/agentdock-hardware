@@ -1,0 +1,174 @@
+{
+  "revision": "R26",
+  "geometry_base": "R25",
+  "electrical_CAD_changed": false,
+  "BOM_changed": false,
+  "physical_validation": false,
+  "hardware_status": "proposed_not_purchased",
+  "hidden": [
+    "AD-R19_INDEX_HUB_S1:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-MP-023_MAGNET_POCKET_RETAINER (4):1",
+    "AD-R19_INDEX_HUB_S2:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-MP-023_MAGNET_POCKET_RETAINER (5):1",
+    "AD-R19_INDEX_HUB_S3:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-MP-023_MAGNET_POCKET_RETAINER (6):1"
+  ],
+  "slots": [
+    {
+      "slot": 1,
+      "magnet_center_xy": [
+        106.85,
+        127
+      ],
+      "screw_head_xyz": [
+        106.45,
+        121.8,
+        117.05
+      ],
+      "cap_seat_z": 115.8,
+      "well_diameter": 3.4,
+      "well_floor": 111.72928567016223,
+      "radial_resin_gap": 0.2,
+      "nominal_bottom_resin": 0.2,
+      "nominal_top_to_plug_gap": 0.42071432983776447,
+      "nut_bottom": 111.4,
+      "nut_top": 113,
+      "head_to_tip_length": 6
+    },
+    {
+      "slot": 2,
+      "magnet_center_xy": [
+        226.85,
+        127
+      ],
+      "screw_head_xyz": [
+        226.45,
+        121.8,
+        117.05
+      ],
+      "cap_seat_z": 115.8,
+      "well_diameter": 3.4,
+      "well_floor": 111.72928567016223,
+      "radial_resin_gap": 0.2,
+      "nominal_bottom_resin": 0.2,
+      "nominal_top_to_plug_gap": 0.42071432983776447,
+      "nut_bottom": 111.4,
+      "nut_top": 113,
+      "head_to_tip_length": 6
+    },
+    {
+      "slot": 3,
+      "magnet_center_xy": [
+        346.85,
+        127
+      ],
+      "screw_head_xyz": [
+        346.45,
+        121.8,
+        117.05
+      ],
+      "cap_seat_z": 115.8,
+      "well_diameter": 3.4,
+      "well_floor": 111.72928567016223,
+      "radial_resin_gap": 0.2,
+      "nominal_bottom_resin": 0.2,
+      "nominal_top_to_plug_gap": 0.42071432983776447,
+      "nut_bottom": 111.4,
+      "nut_top": 113,
+      "head_to_tip_length": 6
+    }
+  ],
+  "screw_source": "vendor/r19-hardware/Wurth_40242_6_M2x6.stp",
+  "magnet_pole": "South toward +X at home, physical identification before curing required",
+  "adhesive": "Unqualified target fill; EA3430 candidate only. Unknown filament and temperature prevent material acceptance.",
+  "cap_capture": "Retains loose magnet axially; magnet polarity relies on qualified adhesive bond, not round cap geometry.",
+  "components": [
+    {
+      "name": "AD-R26_INDEX_HUB_S1",
+      "evidence_class": "PRINTED_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R26_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R26_MAGNET_CAP_S1",
+      "evidence_class": "PRINTED_REMOVABLE_CAP"
+    },
+    {
+      "name": "AD-R26_CAP_NUT_S1",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R26_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R26_CAP_SCREW_S1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R26_KEYED_RESIN_S1",
+      "evidence_class": "TARGET_FILL_VOLUME_UNQUALIFIED_MATERIAL"
+    },
+    {
+      "name": "AD-R26_INDEX_HUB_S2",
+      "evidence_class": "PRINTED_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R26_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R26_MAGNET_CAP_S2",
+      "evidence_class": "PRINTED_REMOVABLE_CAP"
+    },
+    {
+      "name": "AD-R26_CAP_NUT_S2",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R26_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R26_CAP_SCREW_S2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R26_KEYED_RESIN_S2",
+      "evidence_class": "TARGET_FILL_VOLUME_UNQUALIFIED_MATERIAL"
+    },
+    {
+      "name": "AD-R26_INDEX_HUB_S3",
+      "evidence_class": "PRINTED_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R26_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R26_MAGNET_CAP_S3",
+      "evidence_class": "PRINTED_REMOVABLE_CAP"
+    },
+    {
+      "name": "AD-R26_CAP_NUT_S3",
+      "evidence_class": "WURTH_030092_DIMENSION_DERIVED_PROPOSED"
+    },
+    {
+      "name": "TEMP_R26_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R26_CAP_SCREW_S3",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R26_KEYED_RESIN_S3",
+      "evidence_class": "TARGET_FILL_VOLUME_UNQUALIFIED_MATERIAL"
+    }
+  ],
+  "stage": "R26 retained magnet slot 3",
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

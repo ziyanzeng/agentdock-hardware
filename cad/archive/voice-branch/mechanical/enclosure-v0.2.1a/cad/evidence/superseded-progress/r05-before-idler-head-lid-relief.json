@@ -1,0 +1,81 @@
+{
+  "threshold_mm3": 0.005,
+  "broad_phase_pairs": 62,
+  "interferences": [
+    {
+      "a": "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-HW-M5_IDLER_SHOULDER_FASTENER (4):1/AD-HW-M5_IDLER_SHOULDER_FASTENER/M5_smooth_shoulder",
+      "b": "AD-MP-003_LID_L:1/Lid_panel",
+      "volume_mm3": 55.78786996129595,
+      "bounds_mm": {
+        "min": [
+          5.524999999999993,
+          140.5470011044985,
+          68.0
+        ],
+        "max": [
+          18.525,
+          148.5470011044985,
+          71.0
+        ]
+      }
+    },
+    {
+      "a": "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-HW-M5_IDLER_SHOULDER_FASTENER (5):1/AD-HW-M5_IDLER_SHOULDER_FASTENER/M5_smooth_shoulder",
+      "b": "AD-MP-003_LID_L:1/Lid_panel",
+      "volume_mm3": 19.301198906125624,
+      "bounds_mm": {
+        "min": [
+          125.52500000000002,
+          140.5470011044985,
+          68.0
+        ],
+        "max": [
+          127.55000000000001,
+          148.5470011044985,
+          69.2
+        ]
+      }
+    },
+    {
+      "a": "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-HW-M5_IDLER_SHOULDER_FASTENER (5):1/AD-HW-M5_IDLER_SHOULDER_FASTENER/M5_smooth_shoulder",
+      "b": "AD-MP-004_LID_R:1/Lid_panel",
+      "volume_mm3": 31.80728576463576,
+      "bounds_mm": {
+        "min": [
+          125.52500000000002,
+          140.73970870996217,
+          68.0
+        ],
+        "max": [
+          138.52499999999998,
+          148.3542934990348,
+          71.0
+        ]
+      }
+    },
+    {
+      "a": "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-HW-M5_IDLER_SHOULDER_FASTENER (6):1/AD-HW-M5_IDLER_SHOULDER_FASTENER/M5_smooth_shoulder",
+      "b": "AD-MP-004_LID_R:1/Lid_panel",
+      "volume_mm3": 55.787869961299116,
+      "bounds_mm": {
+        "min": [
+          245.52500000000003,
+          140.5470011044985,
+          68.0
+        ],
+        "max": [
+          258.5250000000001,
+          148.5470011044985,
+          71.0
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "scope": "reopened R05, new compact modules/cards against remaining visible assembly",
+  "new_bodies": 234,
+  "other_bodies": 1131,
+  "motion_validated": false,
+  "visible_flap_count": 72,
+  "front_gaps_mm": []
+}

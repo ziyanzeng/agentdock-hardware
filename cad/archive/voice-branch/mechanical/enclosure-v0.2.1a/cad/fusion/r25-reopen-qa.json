@@ -1,0 +1,46 @@
+{
+  "revision": "R25",
+  "archive_reopened": true,
+  "new_body_count": 3,
+  "other_body_count": 2722,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 9,
+    "interferences": [],
+    "errors": []
+  },
+  "physical_validation": false,
+  "magnetic_validation": false,
+  "retainer_qualified": false,
+  "source_fidelity": [
+    {
+      "slot": 1,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 2,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 3,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "hall_gap_mm": [
+    1.6999999999999815,
+    1.6999999999999815,
+    1.700000000000017
+  ],
+  "scope": "Nominal source identity and inherited seating/gap, not magnetic threshold or pole retention validation",
+  "source_fidelity_pass": true,
+  "scoped_geometry_pass": true
+}

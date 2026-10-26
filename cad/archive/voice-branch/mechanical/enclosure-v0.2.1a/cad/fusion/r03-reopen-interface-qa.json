@@ -1,0 +1,20 @@
+{
+  "scope": "reopened native archive; module bodies against visible non-module assembly bodies, single pose",
+  "broad_phase_pairs": 20,
+  "interferences": [
+    {
+      "module": "AD-MA-100_COMPLETE_WIDE_FLIP_MODULE:2+module24_wide82_recessed_hall_r03:1+gear-stepper_06:1/gear-stepper_06/gear-stepper",
+      "other": "AD-MP-003_LID_L:1/Lid_panel",
+      "volume_mm3": 37.17498526972811
+    },
+    {
+      "module": "AD-MA-100_COMPLETE_WIDE_FLIP_MODULE:2+module24_wide82_recessed_hall_r03:1+AD-MP-031_WIDE_MODULE_MOTOR_AND_BEARING_FRAME:1/AD-MP-031_WIDE_MODULE_MOTOR_AND_BEARING_FRAME/Foot",
+      "other": "AD-MP-003_LID_L:1/Lid_panel",
+      "volume_mm3": 58.799999999999855
+    }
+  ],
+  "module_body_count": 243,
+  "other_body_count": 45,
+  "flap_count": 72,
+  "motion_validated": false
+}

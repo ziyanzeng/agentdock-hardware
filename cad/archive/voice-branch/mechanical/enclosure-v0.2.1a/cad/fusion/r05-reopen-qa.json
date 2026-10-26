@@ -1,0 +1,28 @@
+{
+  "threshold_mm3": 0.005,
+  "broad_phase_pairs": 62,
+  "interferences": [],
+  "errors": [],
+  "scope": "reopened R05, new compact modules/cards against remaining visible assembly",
+  "new_bodies": 234,
+  "other_bodies": 1131,
+  "motion_validated": false,
+  "visible_flap_count": 72,
+  "front_gaps_mm": [
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_25 (4):1",
+      "lower_z_mm": 74.99999999999999,
+      "lid_gap_mm": 3.999999999999986
+    },
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_25 (5):1",
+      "lower_z_mm": 74.99999999999999,
+      "lid_gap_mm": 3.999999999999986
+    },
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_25 (6):1",
+      "lower_z_mm": 74.99999999999999,
+      "lid_gap_mm": 3.999999999999986
+    }
+  ]
+}

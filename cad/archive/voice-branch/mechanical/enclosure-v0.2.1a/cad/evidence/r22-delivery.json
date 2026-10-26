@@ -1,0 +1,104 @@
+{
+  "revision": "R22",
+  "recorded_utc": "2026-10-26T05:22:54.287571+00:00",
+  "goal_complete": false,
+  "scoped_review_pass": true,
+  "physical_validation": false,
+  "cloud": {
+    "document": "AgentDock_R22_Card_Retention",
+    "saved": true,
+    "is_modified": false,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:yWpW03iKSXOuG6gSlw4puA",
+    "version": 1,
+    "processing_complete": true
+  },
+  "prior_R21_model_hashes_unchanged": true,
+  "original_visualization_sha256": "14a33021cd38f9640c4ed3906098e44858f14a9c1226767ef6e80d16e3674203",
+  "files": [
+    {
+      "path": "cad/evidence/r22-completion-audit.json",
+      "bytes": 23542,
+      "sha256": "3d2224dfb8f4974d974a0ad842cc70bd338ad7c0af7b23549a101246dba6ca9a"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R22_Card_Retention.f3d",
+      "bytes": 30507402,
+      "sha256": "dc29dce3ed76347e883cea9bee3080fb81ccb8b3b0e16a3a99ec61751f7a9da2"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R22_Card_Retention.step",
+      "bytes": 106044380,
+      "sha256": "6e6a81e42f06b165b39ec93aa81be222dbf248ea9c76f4240d828a22731e8b0c"
+    },
+    {
+      "path": "cad/fusion/R22_card_front.png",
+      "bytes": 65052,
+      "sha256": "433214df75b68deece40c3cbcb20e2c3c4a5a14e52fb85b0a5d094ed991b9a4a"
+    },
+    {
+      "path": "cad/fusion/R22_card_retention.png",
+      "bytes": 189872,
+      "sha256": "bf6d8e8d66575133b6254348c342f7e2fa8e2579ec5d87e600e0890094517e34"
+    },
+    {
+      "path": "cad/fusion/R22_card_section.png",
+      "bytes": 62364,
+      "sha256": "bac01f928dde70fe1611972e90f7334a287cbd2fa9c86e25a02236d512122a70"
+    },
+    {
+      "path": "cad/fusion/R22_empty_guide.png",
+      "bytes": 330536,
+      "sha256": "fcce60b19a57d5565dc202d25509a9fa6e7e48bd6b1319945564a2059ec9f43c"
+    },
+    {
+      "path": "cad/fusion/R22_front.png",
+      "bytes": 158446,
+      "sha256": "6ca734ef63c8dafeb28948266dd8def2f950cf972f7268de1de8a339da642d28"
+    },
+    {
+      "path": "cad/fusion/R22_iso.png",
+      "bytes": 489634,
+      "sha256": "c42cca5b567dd1fdb58327ec91af37d6942403f949f13f61afb4c0c62a06e1bd"
+    },
+    {
+      "path": "cad/fusion/R22_review.png",
+      "bytes": 150922,
+      "sha256": "b6b491a261261822a8f6139eb5b8294cadfcc545eb9f5be7258dddd968158121"
+    },
+    {
+      "path": "cad/fusion/R22_right.png",
+      "bytes": 81491,
+      "sha256": "60e5e057b79a8095041dec910c43fed8056be739c564fe0012cb1f02b799abbe"
+    },
+    {
+      "path": "cad/fusion/R22_top.png",
+      "bytes": 237509,
+      "sha256": "aefcd64e377811f0661e9a947cad0d253b72f611e698c8067ae1ee2d2e541ae4"
+    },
+    {
+      "path": "cad/fusion/r22-active-document.json",
+      "bytes": 208,
+      "sha256": "1ac64ee92f7e7031f53d1e307de291c88a7118b72b9e3cd39df7cdf41baa94b3"
+    },
+    {
+      "path": "cad/fusion/r22-integration.json",
+      "bytes": 4877,
+      "sha256": "a2a6038f8df3ed501d96b207a5a786d2e52ef1942d106f7e7d5904aa59cf7ab6"
+    },
+    {
+      "path": "cad/fusion/r22-reopen-qa.json",
+      "bytes": 104417,
+      "sha256": "ceebfe8338816f6b7f9ee23bfc818f76350a6096d14f851c98365f6bb5caf8b6"
+    },
+    {
+      "path": "inputs/r22-card-retention.md",
+      "bytes": 6006,
+      "sha256": "4d05fb1070b2aba813c894e5ccd2d8efc3890881e4ed83c5bcc217301b87c703"
+    },
+    {
+      "path": "tools/AgentDockR01/r22_cards.py",
+      "bytes": 17410,
+      "sha256": "af1d599515bf8e78e2c2d28deb7d04ad867c60d4da7f9b2819ff10486d20db67"
+    }
+  ]
+}

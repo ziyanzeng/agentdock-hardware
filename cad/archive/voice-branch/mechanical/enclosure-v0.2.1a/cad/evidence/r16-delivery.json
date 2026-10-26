@@ -1,0 +1,154 @@
+{
+  "revision": "R16",
+  "recorded_utc": "2026-10-26T02:13:29.190165+00:00",
+  "complete_model_goal_achieved": false,
+  "fit_qualified": false,
+  "open_interfaces": [
+    "AD-ICD-FFC-001",
+    "AD-ICD-SW-001"
+  ],
+  "cloud": {
+    "document": "AgentDock_R16_Tactile_Switches",
+    "saved": true,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:m_4SxBRVTyGkEZnzJfZ5RQ",
+    "version": 1,
+    "cloud_processing_complete": true
+  },
+  "files": [
+    {
+      "file": "cad/fusion/AgentDock_R16_Tactile_Switches.f3d",
+      "bytes": 22362794,
+      "sha256": "c8203bd51912c920cc46b92276273eb0d5fa149c00f65a69f2d9ffa04d7aba03"
+    },
+    {
+      "file": "cad/fusion/AgentDock_R16_Tactile_Switches.step",
+      "bytes": 87231192,
+      "sha256": "f8bc727acd84ae1f075b7cbd900651c6958b0091ceef1f5d6cd412f32fa68b3f"
+    },
+    {
+      "file": "cad/fusion/r16-active-document.json",
+      "bytes": 192,
+      "sha256": "ec370579b1cc68b5d5efe9462ec49ad467cbe9a14a63ee143cf4a0af483432f9"
+    },
+    {
+      "file": "cad/fusion/r16-inspection.json",
+      "bytes": 2214,
+      "sha256": "f6cfb7d085d2ffd9ac050922f5aac9aef148ca2610bb33ddbc8fdef7de2f2c28"
+    },
+    {
+      "file": "cad/fusion/r16-integration.json",
+      "bytes": 5878,
+      "sha256": "f4fcd1a25676bac7f5bc8a98e77dd712fb1e8146f2a34425b1347b55a188a274"
+    },
+    {
+      "file": "cad/fusion/r16-reopen-qa.json",
+      "bytes": 15437,
+      "sha256": "062bf7053b14e938d1f23bd323cc5c6c8e31aa21c3f45062a63523733d51c020"
+    },
+    {
+      "file": "cad/evidence/r16-switch-download.json",
+      "bytes": 1184,
+      "sha256": "4031e1228b626bd98ffb15fe840eb5d816623378d610ac18dde0aebe19532e41"
+    },
+    {
+      "file": "cad/evidence/r16-switch-interface.json",
+      "bytes": 1176,
+      "sha256": "a48dd70c37a8127ba4981a7f01451b6ea07a330f2605c49f47b5d75a96eb1ad2"
+    },
+    {
+      "file": "cad/evidence/r16-completion-audit.json",
+      "bytes": 21599,
+      "sha256": "2e5b31810d0930ca78f674f5b36f1d72c393fecf065ddb3e08f1abf34ba3bd65"
+    },
+    {
+      "file": "cad/evidence/r16-repository-check.json",
+      "bytes": 378,
+      "sha256": "0d1631f4ff397d924a5f8fb3046f03b0f43138fdd60be46ba2601caa7ce1cefc"
+    },
+    {
+      "file": "cad/vendor/r16-switch/TL1105AFxxxx.stp",
+      "bytes": 332246,
+      "sha256": "e20a0ec24d0d9a26742f0270d4de890f6aa9eb4eb95450a4ca263385e07ac422"
+    },
+    {
+      "file": "cad/vendor/r16-switch/TL1105AF100Q.pdf",
+      "bytes": 262200,
+      "sha256": "1d65ce182437ee71a3270022895bf19d78a9e9e5c7a79b06b1e608b05d4f6fe9"
+    },
+    {
+      "file": "inputs/r16-tactile-switches.md",
+      "bytes": 8088,
+      "sha256": "849dbac7caed91289565e77ec315eb59036d8ef010f868780318d91c17536327"
+    },
+    {
+      "file": "inputs/content.json",
+      "bytes": 81741,
+      "sha256": "d07bc81c54dfc7f71cb8bf2c83d2c365e1b3ac34a1650dbb362ee6e8020cc315"
+    },
+    {
+      "file": "cad/bom-cad-register.json",
+      "bytes": 49137,
+      "sha256": "83908f628025e817c56d68277cb2757767bf81057d62455a5ab9fccef503fb8a"
+    },
+    {
+      "file": "cad/README.md",
+      "bytes": 11076,
+      "sha256": "fb449958a09801853a756b09fa1c5e58035ca90a4f58662753c608b57d0c65db"
+    },
+    {
+      "file": "cad/README.zh-CN.md",
+      "bytes": 10032,
+      "sha256": "ff7d9899f50642d80f4c08198f2aee24750fe431d4f2f6c9bf947a5542973806"
+    },
+    {
+      "file": "tools/AgentDockR01/r16_switches.py",
+      "bytes": 14588,
+      "sha256": "aa2ba802e30adacc35202f0ef8e2ea367d1b23f41b8330f24fe662bd98c8e6a1"
+    },
+    {
+      "file": "tools/AgentDockR01/AgentDockR01.py",
+      "bytes": 67401,
+      "sha256": "7db08dc5e3419fe992ccbe46d3fab5d5bed04cd1ea1309cc7373c73e7db1f057"
+    },
+    {
+      "file": "cad/fusion/R16_front.png",
+      "bytes": 137200,
+      "sha256": "18b7ef7e7cf5f21b6805a1006138117a0f10af5b028e1b0f09042f198f795465"
+    },
+    {
+      "file": "cad/fusion/R16_top.png",
+      "bytes": 223414,
+      "sha256": "03e6b37c73f2e619a210eeed269279b2573c5a4112a62f34ef8fd25d3109f73d"
+    },
+    {
+      "file": "cad/fusion/R16_right.png",
+      "bytes": 79025,
+      "sha256": "d65eb14e5ccfd0f6522792c9db1a69977a0edc4a5a0720bb0b6bf2367a37dfe5"
+    },
+    {
+      "file": "cad/fusion/R16_iso.png",
+      "bytes": 482271,
+      "sha256": "c7ae10ee636d013ac616ca0640f11c2e14090b34a2804845aa3e3522c8dc0298"
+    },
+    {
+      "file": "cad/fusion/R16_review.png",
+      "bytes": 137186,
+      "sha256": "c06dfb718f22be30326bdf15a03a74a189031f4cfdc610e995f9c479e419385f"
+    },
+    {
+      "file": "cad/fusion/R16_voice_detail.png",
+      "bytes": 642339,
+      "sha256": "b06901522d324cc38bcb27840150e1374fc520b6c6b0b7914e27348ba82f97b5"
+    },
+    {
+      "file": "cad/fusion/R16_voice_top.png",
+      "bytes": 194319,
+      "sha256": "888beeba02e4198e0330dc749023ed5534673a86647545d6efbe05eea655f247"
+    },
+    {
+      "file": "cad/fusion/R16_SW4_hole_section.png",
+      "bytes": 45761,
+      "sha256": "f497077ebacee9d11ae4311d8e83fe2dbb065352e195f268fdacf237343072b8"
+    }
+  ]
+}

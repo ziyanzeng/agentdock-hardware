@@ -1,0 +1,119 @@
+{
+  "revision": "R07",
+  "date": "2026-10-25",
+  "goal_complete": false,
+  "cloud": {
+    "document": "AgentDock_R07_Compact_ExactFFCConnectors",
+    "saved": true,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:eHDlEc8jQi2k0-KBTzHabQ",
+    "version": 1
+  },
+  "checked": [
+    "Archive reopened; 72 leaves and three 4 mm reading gaps",
+    "Four manufacturer connectors against 1416 other visible bodies: no intersections above 0.005 mm3",
+    "Repository integrity check passed; manufacturing readiness remains false"
+  ],
+  "open_critical_interface": "AD-ICD-FFC-001",
+  "artifacts": [
+    {
+      "path": "cad/fusion/R07_front.png",
+      "bytes": 134140,
+      "sha256": "ad06abaa025e0ab278c70afb34124e0bbb06a1c549c7de02c912a14a16d1fd85"
+    },
+    {
+      "path": "cad/fusion/R07_interconnect_detail.png",
+      "bytes": 547038,
+      "sha256": "4d288c4aadea02306c36be71fb3ad0507efd5bc09a3dc81a9de3382f09e78daf"
+    },
+    {
+      "path": "cad/fusion/R07_interconnect_top.png",
+      "bytes": 141650,
+      "sha256": "a48c7b44f605b39096baffe53ab9101a237784966131a772dec6b26ade6994fe"
+    },
+    {
+      "path": "cad/fusion/R07_internal.png",
+      "bytes": 637179,
+      "sha256": "16078c5fc346fdcfa0fa31af1ff6cbed4a2df50c1c5815d4349f82b4176abe7d"
+    },
+    {
+      "path": "cad/fusion/R07_iso.png",
+      "bytes": 482160,
+      "sha256": "6ab224693bbc804668d76acfc3239a7a92dab005be1cce6a5b4abb8098fea465"
+    },
+    {
+      "path": "cad/fusion/R07_review.png",
+      "bytes": 127434,
+      "sha256": "33eb3ac6ad44a748216f22df990d5895408cf07c8a826ab17569831bd6c6d200"
+    },
+    {
+      "path": "cad/fusion/R07_right.png",
+      "bytes": 75522,
+      "sha256": "c24cd81ebcda8db9efc871fc898b0fdebc64c8cc6c0d6bdfb230761652271efe"
+    },
+    {
+      "path": "cad/fusion/R07_top.png",
+      "bytes": 223031,
+      "sha256": "a647ae95e705e03e16a0535d5367ed0b63b067e1f5b4fbe851c427f65df69c51"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R07_Compact_ExactFFCConnectors.f3d",
+      "bytes": 33085286,
+      "sha256": "c0422e908731c722d753e67d9295ace87ca22e1d0c03dd8346fa100c89db0d50"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R07_Compact_ExactFFCConnectors.step",
+      "bytes": 69462520,
+      "sha256": "02a0dfeec4915347720c38bdfb84fb9f3f5aacd29aee8a3d0f30911cdb433c6d"
+    },
+    {
+      "path": "cad/fusion/r07-integration.json",
+      "bytes": 3412,
+      "sha256": "cd12f95e2bbde3cc754c723f8747383780106d50cf526a4aff3c0d62f4280fdc"
+    },
+    {
+      "path": "cad/fusion/r07-reopen-qa.json",
+      "bytes": 5721,
+      "sha256": "a57ac41b671f601c9dd71e7b886d75a3401b12b19859771e001218330bba3a4b"
+    },
+    {
+      "path": "cad/fusion/r07-active-document.json",
+      "bytes": 165,
+      "sha256": "4157573fcabb1833206077e9daf0c777db9f436856963c77b19c9a10cae53fcb"
+    },
+    {
+      "path": "inputs/r07-exact-connectors.md",
+      "bytes": 7078,
+      "sha256": "f17722d496607e4878ab2a6ab6e56156198dd6977ef9897cf1c487718426deb2"
+    },
+    {
+      "path": "tools/AgentDockR01/r07_interconnect.py",
+      "bytes": 9350,
+      "sha256": "3f6357b6360e5b0a2d25ba93f2bc34aecfdf86a1a7991e1d03af9d94780b465f"
+    },
+    {
+      "path": "cad/evidence/r07-connector-datum.json",
+      "bytes": 14513,
+      "sha256": "e94e538b675b8c1dca3e95b027e66e24027395025014ef3f81f25e12ac7c5d63"
+    },
+    {
+      "path": "cad/evidence/r07-ffc-pin-audit.json",
+      "bytes": 11826,
+      "sha256": "1e0d9111cd94fe1db3753629ef8950507119c1b488bca23537f43c6516c9817d"
+    },
+    {
+      "path": "cad/evidence/r07-completion-audit.json",
+      "bytes": 18043,
+      "sha256": "4a1d2d33062e1b37255afe7f21ee03444301ecbe801c76bfb3f7e7c6a974a272"
+    },
+    {
+      "path": "cad/evidence/r07-repository-check.json",
+      "bytes": 150,
+      "sha256": "0aa4409a89190283ae8436eee8f51381b853969c363479b8b6b4f29ddea28ff2"
+    },
+    {
+      "path": "cad/evidence/superseded-progress/snapshot-paths-r07.json",
+      "bytes": 2922,
+      "sha256": "8c6323442cae087d6e6fdbcfbbdbf89cee4d1b92fb0c661fbcea2d2fc32e05bd"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "revision": "R27_source_cycle",
+  "source": "JoelG_source_unscaled.f3d",
+  "scope": "Source-scale candidate positions only; no force or dynamics solution",
+  "spring_omitted": "Free spring has no validated deformation model; original retained separately",
+  "source_scale": 1,
+  "physical_validation": false,
+  "integrated_into_agentdock": false,
+  "states": [
+    {
+      "label": "REST_CANDIDATE",
+      "cam_translation_z_mm": 28.0,
+      "follower_angle_from_vertical_deg": -1.95,
+      "intersections": [],
+      "errors": [],
+      "solid_count": 5
+    },
+    {
+      "label": "FIRST_PRESS_HELD",
+      "cam_translation_z_mm": 0.0,
+      "follower_angle_from_vertical_deg": -3.3593669542596314,
+      "intersections": [],
+      "errors": [],
+      "solid_count": 5
+    },
+    {
+      "label": "LATCH_SEAT_CANDIDATE",
+      "cam_translation_z_mm": 4.75,
+      "follower_angle_from_vertical_deg": 0.39,
+      "intersections": [],
+      "errors": [],
+      "solid_count": 5
+    },
+    {
+      "label": "SECOND_PRESS_HELD",
+      "cam_translation_z_mm": 0.0,
+      "follower_angle_from_vertical_deg": 6.7,
+      "intersections": [],
+      "errors": [],
+      "solid_count": 5
+    }
+  ],
+  "components": [
+    {
+      "name": "S1_REST_CANDIDATE_arm-clamp",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S1_REST_CANDIDATE_arm",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S1_REST_CANDIDATE_button-housing",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S1_REST_CANDIDATE_clip",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S1_REST_CANDIDATE_latch-cam",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S2_FIRST_PRESS_HELD_arm-clamp",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S2_FIRST_PRESS_HELD_arm",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S2_FIRST_PRESS_HELD_button-housing",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S2_FIRST_PRESS_HELD_clip",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S2_FIRST_PRESS_HELD_latch-cam",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S3_LATCH_SEAT_CANDIDATE_arm-clamp",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S3_LATCH_SEAT_CANDIDATE_arm",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S3_LATCH_SEAT_CANDIDATE_button-housing",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S3_LATCH_SEAT_CANDIDATE_clip",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S3_LATCH_SEAT_CANDIDATE_latch-cam",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S4_SECOND_PRESS_HELD_arm-clamp",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S4_SECOND_PRESS_HELD_arm",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S4_SECOND_PRESS_HELD_button-housing",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S4_SECOND_PRESS_HELD_clip",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    },
+    {
+      "name": "S4_SECOND_PRESS_HELD_latch-cam",
+      "evidence_class": "UNSCALED_SOURCE_PRESCRIBED_POSE"
+    }
+  ],
+  "stage": "R27 source state SECOND_PRESS_HELD",
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

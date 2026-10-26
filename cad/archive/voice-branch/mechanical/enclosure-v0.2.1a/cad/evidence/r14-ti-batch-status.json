@@ -1,0 +1,74 @@
+{
+  "authorized_by": "User reply: 同意本批 TI 模型下载与验证",
+  "as_of_utc": "2026-10-26T01:36:30.828034+00:00",
+  "scope_count": 11,
+  "downloaded_count": 11,
+  "exact_MPN_count": 5,
+  "family_package_count": 2,
+  "remaining_count": 0,
+  "items": [
+    {
+      "mpn": "SN74LVC125AD",
+      "status": "integrated_exact",
+      "source": "vendor/ti-ultralibrarian/SN74LVC125AD/D0014A.stp"
+    },
+    {
+      "mpn": "TPS259630DDAR",
+      "status": "integrated_family_package_linked",
+      "source": "vendor/ti-ultralibrarian/TPS259630DDAR/DDA0008E.stp"
+    },
+    {
+      "mpn": "TPS2553DBVR-1",
+      "status": "integrated_exact",
+      "source": "vendor/ti-ultralibrarian/TPS2553DBVR-1/DBV0006A.stp"
+    },
+    {
+      "mpn": "TPS22918DBVT",
+      "status": "integrated_carrier_only_equivalent",
+      "source": "vendor/ti-ultralibrarian/TPS22918DBVT/DBV0006A.stp",
+      "displayed_mpn": "TPS22918DBVR"
+    },
+    {
+      "mpn": "TPD2E2U06DRLR",
+      "status": "integrated_exact",
+      "source": "vendor/ti-ultralibrarian/TPD2E2U06DRLR/DRL0005A.stp"
+    },
+    {
+      "mpn": "SN74LVC1G17DBVT",
+      "status": "integrated_carrier_only_equivalent",
+      "source": "vendor/ti-ultralibrarian/SN74LVC1G17DBVT/DBV0005A.stp",
+      "displayed_mpn": "SN74LVC1G17DBVR"
+    },
+    {
+      "mpn": "LM74700QDBVTQ1",
+      "status": "integrated_carrier_only_equivalent",
+      "source": "vendor/ti-ultralibrarian/LM74700QDBVTQ1/DBV0006A.stp",
+      "displayed_mpn": "LM74700QDBVRQ1"
+    },
+    {
+      "mpn": "TCA9539PWR",
+      "status": "integrated_exact",
+      "source": "vendor/ti-ultralibrarian/TCA9539PWR/PW0024A.stp",
+      "displayed_mpn": "TCA9539PWR"
+    },
+    {
+      "mpn": "SN74LVC14ADT",
+      "status": "integrated_carrier_only_equivalent",
+      "source": "vendor/ti-ultralibrarian/SN74LVC14ADT/D0014A.stp",
+      "displayed_mpn": "SN74LVC14AD"
+    },
+    {
+      "mpn": "TPS7A2433DBVR",
+      "status": "integrated_family_package_linked",
+      "source": "vendor/ti-ultralibrarian/TPS7A2433DBVR/DBV0005A.stp",
+      "displayed_mpn": "TPS7A2401DBVR"
+    },
+    {
+      "mpn": "DRV5023AJELPGMQ1",
+      "status": "integrated_exact_package_body_with_derived_formed_leads",
+      "source": "vendor/ti-ultralibrarian/DRV5023AJELPGMQ1/LPG0003A.stp"
+    }
+  ],
+  "download_issue": "Resolved for this batch: short download listener plus native Submit button; local ZIP and STEP hashes retained. This is not completion of all BOM model sourcing.",
+  "carrier_only_equivalent_count": 4
+}

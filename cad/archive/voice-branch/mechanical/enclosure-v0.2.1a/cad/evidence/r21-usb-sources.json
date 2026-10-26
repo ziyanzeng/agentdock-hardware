@@ -1,0 +1,35 @@
+{
+  "recorded_utc": "2026-10-26T04:50:19.764919+00:00",
+  "mpn": "USB4085-GF-A",
+  "procurement": "unchanged; no purchase",
+  "original_source_record": "vendor/USB4085-GF-A_CADLAB_REFERENCE.source.json",
+  "manufacturer_drawing_url": "https://gct.co/download?type=PDFDrawing&name=USB4085.pdf",
+  "manufacturer_product_url": "https://gct.co/connector/usb4085",
+  "drawing_revision": "B,28/02/23",
+  "integrated_scope": "16 unchanged solid pin tails; native shell/internals retained; stitched external shell imported hidden as reference",
+  "whole_factory_model_obtained": false,
+  "original_pin_fidelity_pass": true,
+  "first_hybrid_collision_mm3": 0.14242635786367264,
+  "files": [
+    {
+      "path": "vendor/USB4085-GF-A_CADLAB_REFERENCE.STEP",
+      "sha256": "ec1984b0a3be5be7f25b5d08f79e869d7caf448df78e256250a631db641560ed",
+      "bytes": 5816396
+    },
+    {
+      "path": "vendor/USB4085_GCT_drawing.pdf",
+      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e",
+      "bytes": 201409
+    },
+    {
+      "path": "fusion/USB4085_CADLAB_stitched_review_010.f3d",
+      "sha256": "8fc195de3d5a8b92e30379322c8aea14e6005c711505cd4ab5fd951222376d58",
+      "bytes": 1466778
+    },
+    {
+      "path": "fusion/USB4085_CADLAB_stitched_review_010.step",
+      "sha256": "2bf94a9a6e89a077f90f3ea97dae55b7a3ef0883983ff3db835d134bf9e8b7fc",
+      "bytes": 3909522
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "document": "AD-MRS-001",
+  "revision": "0.1",
+  "checked_at_utc": "2026-10-25T06:51:35.877500+00:00",
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "Controlled input hashes",
+      "passed": true,
+      "detail": {
+        "records": 28,
+        "changed": []
+      }
+    },
+    {
+      "check": "Native audit findings",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Native component coverage",
+      "passed": true,
+      "detail": {
+        "fitted": 182,
+        "DNP": 4,
+        "feature": 24
+      }
+    },
+    {
+      "check": "Fitted package coverage",
+      "passed": true,
+      "detail": {
+        "fitted_MPN_groups": 51
+      }
+    },
+    {
+      "check": "Register row counts",
+      "passed": true,
+      "detail": {
+        "board-envelopes.csv": 6,
+        "package-envelopes.csv": 51,
+        "harness-register.csv": 19,
+        "external-mechanical-bom.csv": 26,
+        "dimension-register.csv": 53,
+        "requirements-trace.csv": 44,
+        "open-issues.csv": 16,
+        "source-register.csv": 16
+      }
+    },
+    {
+      "check": "Exactly five exterior LED assignments",
+      "passed": true,
+      "detail": [
+        "voice-a:D1",
+        "voice-a:D2",
+        "voice-a:D3",
+        "voice-a:D4",
+        "voice-a:D7"
+      ]
+    },
+    {
+      "check": "Requirement identity and references",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Review state preserved",
+      "passed": true,
+      "detail": "44 submitted requirements; 16 open input tasks; user approval and physical verification pending."
+    },
+    {
+      "check": "Bilingual requirement numeric review",
+      "passed": true,
+      "detail": [
+        {
+          "id": "AD-MR-NFC-01",
+          "field": "statement",
+          "en_tokens": [
+            "1",
+            "0",
+            "25"
+          ],
+          "zh_tokens": [
+            "0",
+            "25"
+          ],
+          "review": "one face = 一面; identical 25 mm tag and ASIN."
+        },
+        {
+          "id": "AD-MR-MOT-02",
+          "field": "acceptance",
+          "en_tokens": [
+            "2",
+            "02"
+          ],
+          "zh_tokens": [
+            "02"
+          ],
+          "review": "two orthogonal sections = 两个正交剖面."
+        },
+        {
+          "id": "AD-MR-MOT-04",
+          "field": "acceptance",
+          "en_tokens": [
+            "1",
+            "06"
+          ],
+          "zh_tokens": [
+            "06"
+          ],
+          "review": "one expected event per revolution = 每周仅产生预期回零事件."
+        },
+        {
+          "id": "AD-MR-AUD-02",
+          "field": "statement",
+          "en_tokens": [
+            "30",
+            "10",
+            "9",
+            "1"
+          ],
+          "zh_tokens": [
+            "9",
+            "1",
+            "30",
+            "10"
+          ],
+          "review": "30 mm, 10 conductors and J9/J1 appear in different sentence order."
+        },
+        {
+          "id": "AD-MR-OPT-04",
+          "field": "acceptance",
+          "en_tokens": [
+            "1"
+          ],
+          "zh_tokens": [],
+          "review": "one channel at a time = 逐路."
+        },
+        {
+          "id": "AD-MR-JNT-01",
+          "field": "acceptance",
+          "en_tokens": [
+            "2"
+          ],
+          "zh_tokens": [
+            "4"
+          ],
+          "review": "two assemblies = 两个总成; Chinese restates the four shell parts already named in both statements."
+        },
+        {
+          "id": "AD-MR-JNT-04",
+          "field": "acceptance",
+          "en_tokens": [
+            "2"
+          ],
+          "zh_tokens": [],
+          "review": "two-assembly = 两个总成."
+        },
+        {
+          "id": "AD-MR-VER-03",
+          "field": "acceptance",
+          "en_tokens": [
+            "2"
+          ],
+          "zh_tokens": [],
+          "review": "2D = 二维."
+        },
+        {
+          "id": "AD-MR-VER-04",
+          "field": "statement",
+          "en_tokens": [
+            "2"
+          ],
+          "zh_tokens": [],
+          "review": "2D = 二维."
+        }
+      ]
+    },
+    {
+      "check": "EN Word requirement IDs",
+      "passed": true,
+      "detail": "Each of the 44 requirement headings occurs exactly once."
+    },
+    {
+      "check": "EN PDF text and page bounds",
+      "passed": true,
+      "detail": {
+        "pages": 26,
+        "minimum_page_characters": 1239,
+        "out_of_page_glyph_pages": []
+      }
+    },
+    {
+      "check": "EN PDF requirement IDs",
+      "passed": true,
+      "detail": "All 44 headings survive PDF conversion once."
+    },
+    {
+      "check": "EN reviewed render identity",
+      "passed": true,
+      "detail": "All 26 pages visually inspected by Codex; final page 17 rechecked after height-stack correction."
+    },
+    {
+      "check": "ZH Word requirement IDs",
+      "passed": true,
+      "detail": "Each of the 44 requirement headings occurs exactly once."
+    },
+    {
+      "check": "ZH PDF text and page bounds",
+      "passed": true,
+      "detail": {
+        "pages": 26,
+        "minimum_page_characters": 478,
+        "out_of_page_glyph_pages": []
+      }
+    },
+    {
+      "check": "ZH PDF requirement IDs",
+      "passed": true,
+      "detail": "All 44 headings survive PDF conversion once."
+    },
+    {
+      "check": "ZH reviewed render identity",
+      "passed": true,
+      "detail": "All 26 pages visually inspected by Codex; final page 17 rechecked after height-stack correction."
+    }
+  ],
+  "documents": [
+    {
+      "language": "EN",
+      "pages": 26,
+      "visual_review_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "docx_sha256": "6c6ebcbf99b320504b3365ba72968f1ab3787b2196bf7d81987eb0da59f4178b",
+      "pdf_sha256": "7017d78de4a35f08f0db7e32c69ed6e8a1a66567f155787f8010b59246c04833",
+      "render_page_sha256": {
+        "page-1.png": "eb8ff1fdb38858c8bbd35b3325a7afe2b950ed6d495b07ef2cec0d04d2f23e8a",
+        "page-2.png": "aef1f6118f2143e8d8cfb6a19857037660575195513b26185ad442bbc9eebaa1",
+        "page-3.png": "fdf7dc54d106f27a4167542b2ae191fbdf4597fddc3f886b7d943e9aacf7435e",
+        "page-4.png": "8cd117f0a7a523b27abc571c286326efc4efae55bc79229410856486cee02daa",
+        "page-5.png": "c3730569578a8b338b6d91b994f5a7105cc5b98c2687751a82970983ee0447b4",
+        "page-6.png": "e0d5d40991284f03c409b4284a6404793a2ca2ef3995461419a1866415f7bf81",
+        "page-7.png": "8c0133ec1f3e216724f7b6c2d6c8bdd5f34c5d269a5fc65e197f7f847eda4073",
+        "page-8.png": "b4345782039820493444f2deea44ef1ca0f3bb0336525d39c90bf279bae5d566",
+        "page-9.png": "454b57156c42b7e9666730bfbf365c54f852329c2e423905fff848c8d4bd1267",
+        "page-10.png": "89c4bb26268b7a01fd7dcda0a59dfc0e4699897c7d5819f5295044184d0d423f",
+        "page-11.png": "26ba204ae4a50c496e230f1dbbc73dad83af862215434d2c7429ddb4b0f88900",
+        "page-12.png": "74095ddee56a93c0a0e3736a13786505d42d9fcb07664db254b8b8641bcd334d",
+        "page-13.png": "4fa2c532d3db53ead5c5c04d6d16f8a9885e9883dd51f4859c923fdf3b5ba76b",
+        "page-14.png": "e97c564135424b77c6319c97260bff1a319334b122ed733cd832eff7b819f134",
+        "page-15.png": "d817d2c0f56f162302cf5d647dece645835a0806d5f3d89ee7a5eba76164683d",
+        "page-16.png": "8ac8cf0d140359971531d5353ed4ec64cc5f00c58f7cbd96c5907f7324e2a9d2",
+        "page-17.png": "8f7e7fc7d036cbf609dcee7745c4eff57c116b27e4107b7f354e58b9f28bb928",
+        "page-18.png": "039add11f27b6b98b81194c9043c9056fd62e8f367b14b30f648b0e9d5360454",
+        "page-19.png": "2441a0c95527d70b906739673b558e33e2343c955c0dbd2568ccd3c3c9a6c313",
+        "page-20.png": "df3eab515895fd0a99c107ed33b71a86642919296b3f8dd0a0d1677d53e5cbc2",
+        "page-21.png": "489abae4ee511f35ddedd19566705d18bd812f37d09b801438806c7802e17d11",
+        "page-22.png": "8a7438ec157218eb40f622f41b4f301598d0131dc99b24e7a6fd0812432bf4cd",
+        "page-23.png": "d54953bb368504f42be2f9165491c805b7808e8b0504ba64dc9d068e6930156b",
+        "page-24.png": "48df3b4d607f66c84c92f1b74867ce975da37e605132950e14fc9b65c10d3ab4",
+        "page-25.png": "ce7d90f62d6ec7986a036ceca370fbb3490feac10d37174f8c1d3d4f5211de18",
+        "page-26.png": "183e5b4a10df83d523deabc24afb37f6ebb926d5ea348ddd872781e19e17d807"
+      }
+    },
+    {
+      "language": "ZH",
+      "pages": 26,
+      "visual_review_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "docx_sha256": "ff34db4f63d5f21d10cd0ae4ea65f6635c57fc5c1eecf8dc7de061a03d7d705b",
+      "pdf_sha256": "618da7249393e405a5c78ed64fdbd8defc6825ce3ee868f71605ae21a01f2a88",
+      "render_page_sha256": {
+        "page-1.png": "f3da293c6e3c9db8188438ee54bbb5319856fcceb17003ab7b123bd3de521684",
+        "page-2.png": "ca773c4d8103030d2353b3d6f2ecc62e50601f60615a3874f5a9cbcf8fcfde5c",
+        "page-3.png": "92e16a25c27668cb569f25a457de953b8deaeb058698c351da1eab59bf35eabe",
+        "page-4.png": "11112a4a9b00ed6302cd48b3367437f805749fd0f30800545c6b2686f3eb5c04",
+        "page-5.png": "558b4df1e5c1797702c1cf6b5c76a3d8e50e3d38b8a11d5e1c03d8f76f8bac71",
+        "page-6.png": "ccbb936f8ed7fbebce6bb8776ee619d73e6075d5846471a3a5adfdf927054d99",
+        "page-7.png": "69434ca9e91402c036d324b7f4e4816c6c5be5140891c28529920b0245111172",
+        "page-8.png": "307db54292e61d8d32746848d3baf77d39052b1bab6da3f8d39ede5bb1cb1334",
+        "page-9.png": "cb012d59aa5572016dc24722528779d38e828bed44016d7f6434d864d9f17058",
+        "page-10.png": "813f13bbb24b253d9a43018d2cefade2fed48143aafea2cc7bf39ae3266b3c8e",
+        "page-11.png": "264bc6ef6a65ce5f77e81ebfd11e5ff739d87aacc76348cda9d2283d2cfc2740",
+        "page-12.png": "006329a510e26f0a8424e82994786b72f41e0562df9732cfa22c9cf889d28964",
+        "page-13.png": "5044deafbf6964de63099a96a0003a9ad2d0c0c4e25121acc1d86b7270f1e2b2",
+        "page-14.png": "8aba8a69e7bc6c6676c28a27c708feee37ce52a592e65765b1b530f3c2f5e5de",
+        "page-15.png": "eb8102a790e6146d2d0a1506886898a633c344a46d8e3febe12157bc0ca28e07",
+        "page-16.png": "82cc6e617aab5f9c24e67de1903ab5c58ab010d7cc85e9f5f89eea32f42082c7",
+        "page-17.png": "c07c193e1ea31d3f5930a29fa0c542511ff934546a98f93a580962ed9ab99a3b",
+        "page-18.png": "4e883aab693501df5d5cffdff30f9dedd2fa593463495681a0d6dc182894cf33",
+        "page-19.png": "30e8dc0e0c9c3cff56657e2c5f890b2a67fb8033aca1d4f5b87a99080af4c94e",
+        "page-20.png": "6380f443d4766a6dd34d1f52b0f8d6ef192926267f7359c2de55e6f2282c1694",
+        "page-21.png": "c9a4da9169b8645b299a8ed5fa7cfdbc6aec338d97abbf14edd1a01a4d9f7a0b",
+        "page-22.png": "e032c0c21222b716a5052197e6b0eaaf4277876875e87935d59a4f2550748328",
+        "page-23.png": "42e79294b04346abc116d0c2224893bb9e37f5322c7fdcf1821dce4702f521a0",
+        "page-24.png": "4c663b94e3689393e46ac56d6366afd397010e4daa429af456891c20a088da8d",
+        "page-25.png": "573a3e2562a5ec4eb787d005444afd528af063db4774a7a15f163d206da9df30",
+        "page-26.png": "98d877bf044049a93df7dd04ba283daf8dcd03bfdaa3bcc7611d52b4d8e0b38f"
+      }
+    }
+  ],
+  "register_sha256": {
+    "data/board-envelopes.csv": "9ba4a905c9c6188c9f0130fd65eb31878ab0a4003c417499192740ee26de8fbb",
+    "data/board-interfaces.csv": "7dd3b0959246345a01b03c019c1feb35c6eb8064ca5cd515775c5c3f15165a4f",
+    "data/component-audit.csv": "3e3b24da73b88e7321be91d8ec3c0053d19cb997a85cf1cd817db799237f4da4",
+    "data/dimension-register.csv": "dbf889c82f6433ea1336efe20fc81a8837af0b029ce2ae10ededd68d421d037b",
+    "data/external-mechanical-bom.csv": "f58e7a995f93ef752f6ba9a200d1438fdee78dd536408b92957ec63061e4dca1",
+    "data/harness-register.csv": "5d44738f362da4c30cf75b29dcdbb8dd95bccb0e8d76c7c5e6ee4d0b94944206",
+    "data/led-visibility.csv": "43b38ccb57aff422124bf48da41bd96a93f73f251c56d8099b3996276445cf7f",
+    "data/open-issues.csv": "009996c47228e126925d6fe0d95da7d421cf6fba49b7c507d421af882e85e0fa",
+    "data/package-envelopes.csv": "be2d4455d3e55f5ebf2834f2a856711d8e9a3e2c7d90644ad75cde3a85e242a6",
+    "data/requirements-trace.csv": "533ea25fec72b5ae4a32134611b45c0fb95de361e0324eab4c10233ff99c773d",
+    "data/source-register.csv": "8de11d6dd8498487be995a86f68531d82b1ace027a87332aab9fc2fc96cc0fca"
+  },
+  "limits": [
+    "Document and register QA only; no physical fit or performance accepted.",
+    "Full installed package heights and mating/service envelopes remain open.",
+    "Mechanism original geometry has not been downloaded.",
+    "User requirements review is pending; MDD and Fusion stages have not started."
+  ]
+}

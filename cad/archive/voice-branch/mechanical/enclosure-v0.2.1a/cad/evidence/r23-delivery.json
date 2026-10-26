@@ -1,0 +1,115 @@
+{
+  "revision": "R23",
+  "recorded_utc": "2026-10-26T05:30:29.786990+00:00",
+  "goal_complete": false,
+  "scoped_review_pass": true,
+  "physical_validation": false,
+  "manufacturer_dimension_acceptance": false,
+  "cloud": {
+    "document": "AgentDock_R23_ST_Package_Review",
+    "saved": true,
+    "is_modified": false,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:swqLAjfdQdiEY3Fpr2j1Ww",
+    "version": 1,
+    "processing_complete": true
+  },
+  "prior_R22_model_hashes_unchanged": true,
+  "original_visualization_sha256": "14a33021cd38f9640c4ed3906098e44858f14a9c1226767ef6e80d16e3674203",
+  "files": [
+    {
+      "path": "cad/evidence/r23-completion-audit.json",
+      "bytes": 23825,
+      "sha256": "d2a47d29bc62e879b8056b4641dd1b1ed69ab7285e97f3301f669e21986ff900"
+    },
+    {
+      "path": "cad/evidence/r23-native-pads.json",
+      "bytes": 17741,
+      "sha256": "fe547b33fbc3e12aefd251aa6ffe781e77aaced7c7e3b16b74677d4010f0fddb"
+    },
+    {
+      "path": "cad/evidence/r23-st-downloads.json",
+      "bytes": 678,
+      "sha256": "25f7fb44ea31f6e01918b847e3e9b81dfe78c56dbbb1f2586946e78a9058a6cd"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R23_ST_Package_Review.f3d",
+      "bytes": 30723343,
+      "sha256": "f158b3815bb73ba15b4b4eb99a9e346e984427b69ae8641becfb76038aaf2ec1"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R23_ST_Package_Review.step",
+      "bytes": 105881034,
+      "sha256": "52020562b5503958ddf9df449af824d4859c84f67b4b4a6ad520bb729243d976"
+    },
+    {
+      "path": "cad/fusion/R23_MCU_iso.png",
+      "bytes": 363096,
+      "sha256": "5e816b8079d23ed97ac520f685abe186e2341472b086036f65f1d8d2acd9c653"
+    },
+    {
+      "path": "cad/fusion/R23_MCU_top.png",
+      "bytes": 74587,
+      "sha256": "dd0d44df797264805deeb14a1818efa1f3bf7f500363ccdb65622948ee6a081f"
+    },
+    {
+      "path": "cad/fusion/R23_front.png",
+      "bytes": 158439,
+      "sha256": "b9abeae8b1e15d88d3094dcebe1d096dda1b93f01fa754bfe64d591aa216d643"
+    },
+    {
+      "path": "cad/fusion/R23_iso.png",
+      "bytes": 489632,
+      "sha256": "58b0357ee66e0f1a85723a6a10574e699244d3b5f7be2cd588b4413b95db3627"
+    },
+    {
+      "path": "cad/fusion/R23_mainboard.png",
+      "bytes": 819773,
+      "sha256": "b1505bf8e9aea847ebb202b8cae4a37c67ea12f8b180bae58ede13dfc13fd853"
+    },
+    {
+      "path": "cad/fusion/R23_review.png",
+      "bytes": 150895,
+      "sha256": "fa247331c0a213dc1cd823d163e10fac4bbd2178d7f529b54155aad43be1a74b"
+    },
+    {
+      "path": "cad/fusion/R23_right.png",
+      "bytes": 81494,
+      "sha256": "cccae01c2370e84f80734b5b574436a3974b2489a21e1efb335b466bfd2dbf55"
+    },
+    {
+      "path": "cad/fusion/R23_top.png",
+      "bytes": 237505,
+      "sha256": "da8418db6b49209d81fc326437ecf9c54f2d8f7b749b9570ab93ceb27213d266"
+    },
+    {
+      "path": "cad/fusion/r23-active-document.json",
+      "bytes": 211,
+      "sha256": "010643e8e2a620b25bd0c6efac6e2637bf5bd3f5f7826850a74a335ea8238bbd"
+    },
+    {
+      "path": "cad/fusion/r23-inspection.json",
+      "bytes": 27531,
+      "sha256": "840887edf16c93d06611e9d788763d2b6b5859bc195890e8c6fa06c927c762a7"
+    },
+    {
+      "path": "cad/fusion/r23-integration.json",
+      "bytes": 46116,
+      "sha256": "766e323b830313ce792e2c88de95f0566eeac5ee21dbfd4bad9aa98a6aa1fc83"
+    },
+    {
+      "path": "cad/fusion/r23-reopen-qa.json",
+      "bytes": 49179,
+      "sha256": "40257e017abbfa77736f1ca4da074dfb9e5552e78d168256deb57ebbbabf29b7"
+    },
+    {
+      "path": "inputs/r23-st-package-review.md",
+      "bytes": 6207,
+      "sha256": "d249b89c45caecd3873f85eec0089bfae476857ffd2548434d0d278ab7b5001a"
+    },
+    {
+      "path": "tools/AgentDockR01/r23_st.py",
+      "bytes": 13335,
+      "sha256": "3057a03da8966645cd2a11857defb12f09761f19afb38cd9b42a1e76e55b7f1b"
+    }
+  ]
+}

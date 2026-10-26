@@ -1,0 +1,46 @@
+{
+  "checked_at": "2026-09-29T20:50:25.245017+00:00",
+  "scope": "Hall probe presentation copy only; no PCB change or fabrication release",
+  "source": "pcb/hall_probe.kicad_sch",
+  "review_copy": "proposals/hall-probe-readability/hall_probe_readability_improvement.kicad_sch",
+  "source_hashes_preserved": {
+    "pcb/hall_probe.kicad_sch": "2ae44b37e71d4368d2c1e7621aa21a1ff800867296c5b764a5b6c9d969c909f6",
+    "pcb/hall_probe.kicad_pro": "fb303e496a030259bacb32b63f919a8ff9be8d93a3fe38b54aecfacabc54c4b6",
+    "pcb/hall_probe.kicad_pcb": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600",
+    "proposals/power-options/option-b-ldo/pcb/agentslot_g431.kicad_pcb": "5a9e8dadce6e562f357fe64ad5af34ae7bff2a4f0a42be61e708a8e471d5cbba"
+  },
+  "copy_schematic_sha256": "2fde0d6b63863a5be6653c18cafcbd0f624b7d8d0bcae14678fabc5cbf2b0e6c",
+  "kicad_version": "10.0.6",
+  "all_component_pin_memberships_identical": true,
+  "net_name_changes": {
+    "/GND": "GND"
+  },
+  "ground_name_reason": "Standard power:GND has global scope, as in the mainboard readability view.",
+  "electrical_components": 3,
+  "original_symbol_instances_preserved": 5,
+  "added_standard_ground_symbols": 3,
+  "bare_gnd_labels": 0,
+  "local_labels": 5,
+  "wire_segments": 12,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "source_erc_errors": 0,
+  "source_erc_warnings": 0,
+  "erc_settings_changed": false,
+  "original_component_values_footprints_uuids_and_libraries_preserved": true,
+  "visual_review": {
+    "rendered_pdf_inspected": true,
+    "native_kicad_inspected": true
+  },
+  "artifacts": {
+    "preview.png": "ad1564bd4be32d9c1eeaa7aba3c52e674ae724846ade5d807c52a91aa5582ad4",
+    "erc.json": "96010d212d2079e737fe8599429bab988c754781d0b0a77e9e30903c9ce8ee76",
+    "source-erc.json": "d095471455975e8eddbf462d57b9b51d58cadeb57b306787d04a904747af4f5d",
+    "source.net": "b1e060b7400cd82ea40a753127bda33110b31b240f5ea12f1a9f39b6662ef7a1",
+    "hall_probe_readability_improvement.pdf": "9c7a17d64202b9be949a6e324327913dae36efc25a13a75a3a9f7e72e45ea4b0",
+    "hall_probe_readability_improvement.svg": "07d1dfc12f981d3a61ce5c9f5bd2c81dfcc0530dd26cc1f1c50c05d0170849b5",
+    "netlist.net": "9e386786869ea1708706f68836f5fc892037f66d29f32dc9779cd9007dac7bd1"
+  },
+  "review_project_sha256": "a23568be901adbffa02a9c7922205185621d6f15ee06c1e904d13c07080f777b",
+  "review_symbol_table_sha256": "05bbd11c85ea099f755045ee494d186c6ba840f2626bdf96287ed0d7cb3941a5"
+}

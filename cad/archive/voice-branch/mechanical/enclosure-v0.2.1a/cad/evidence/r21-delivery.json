@@ -1,0 +1,155 @@
+{
+  "revision": "R21",
+  "recorded_utc": "2026-10-26T04:51:04.830284+00:00",
+  "goal_complete": false,
+  "scoped_review_pass": true,
+  "physical_validation": false,
+  "cloud": {
+    "document": "AgentDock_R21_USB_Source_Review",
+    "saved": true,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:LuUNq3AgTTafJ80ehObj8Q",
+    "version": 1,
+    "cloud_processing_complete": true
+  },
+  "prior_R20_model_hashes_unchanged": true,
+  "original_visualization_sha256": "14a33021cd38f9640c4ed3906098e44858f14a9c1226767ef6e80d16e3674203",
+  "source_shell_reference_hidden": true,
+  "whole_factory_USB_model_obtained": false,
+  "files": [
+    {
+      "path": "cad/fusion/R21_USB_stitch_candidate.png",
+      "bytes": 530253,
+      "sha256": "e6b65493c1da383575bd38a32a7aa4f8928caf51968d704296de60e781a7cba1"
+    },
+    {
+      "path": "cad/fusion/R21_USB_stitch_candidate_010.png",
+      "bytes": 529996,
+      "sha256": "20b34d0d4e1890be55584d52fe919b3389ea307b013713e5bb11b34f812cc71d"
+    },
+    {
+      "path": "cad/fusion/R21_mainboard.png",
+      "bytes": 690833,
+      "sha256": "fc6650f3597248f607834292be974c28dab6a3d88ac161f6d7aadac1d1bffbaa"
+    },
+    {
+      "path": "cad/fusion/R21_USB_source_solids.png",
+      "bytes": 331109,
+      "sha256": "14a1129ebdda8a62a49d3cefea97e9ecd3d5a56382a18125555cc014c38ef7fc"
+    },
+    {
+      "path": "cad/fusion/R21_top.png",
+      "bytes": 237464,
+      "sha256": "651cd58e48afc9aa9fb67b20bec1b48479d29b3d9ce29bf6dc1d4edd0ed52229"
+    },
+    {
+      "path": "cad/fusion/R21_right.png",
+      "bytes": 81492,
+      "sha256": "9ba030b068b58cbb828988b94b019821e98d6dfbe52f43fb5fc65a178013db84"
+    },
+    {
+      "path": "cad/fusion/R21_front.png",
+      "bytes": 158186,
+      "sha256": "6327c78585892a3a35a4fe1ba9ea6b6978c7186de3791456007ac3b6c00c8b40"
+    },
+    {
+      "path": "cad/fusion/R21_review.png",
+      "bytes": 150745,
+      "sha256": "088bcbf3979937c767546b2dc34334d5b588fffd82d5b4aed36e09935b2651a6"
+    },
+    {
+      "path": "cad/fusion/R21_iso.png",
+      "bytes": 488327,
+      "sha256": "74441769894d3a1f0028b473fa389dde67dd4709dffdc85cd31615c8e38f56b7"
+    },
+    {
+      "path": "cad/fusion/r21-stitch-inspection_010.json",
+      "bytes": 137483,
+      "sha256": "20ff95c3de80e4ec69c3ca3831aaab17e0296a30ec7be5f4aa442aed0a8ccf05"
+    },
+    {
+      "path": "cad/fusion/r21-reopen-qa.json",
+      "bytes": 6355,
+      "sha256": "ad4b1ed52f690a20ec1d4d561c0fb3dc616ab38686f528fcde7f28bf30d24e35"
+    },
+    {
+      "path": "cad/fusion/r21-integration.json",
+      "bytes": 11868,
+      "sha256": "f6e794cef51e6143cc463aaac9bfedcbc009d4b70fdc2039c174f9b4b935749d"
+    },
+    {
+      "path": "cad/fusion/r21-original-pin-fidelity.json",
+      "bytes": 2141,
+      "sha256": "1222074a2b120a0ff12c6779b01b7b9b2ea8349717dcaa227b0b244421e2306e"
+    },
+    {
+      "path": "cad/fusion/r21-active-document.json",
+      "bytes": 193,
+      "sha256": "a8d3fd141333d5d04b94e9a3fd8515bbbf0f92ba63b1e2b5812d69747960ead3"
+    },
+    {
+      "path": "cad/fusion/r21-stitch-inspection.json",
+      "bytes": 138920,
+      "sha256": "4f8995a2e1d0c76fd12a1b9693069b0d40583ed1611df60d76ceaeab8fc5ef21"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R21_USB_Source_Review.step",
+      "bytes": 102837929,
+      "sha256": "44851b75e98a7561ee681b89a41c263d9528fb3ab887ce0c59ff353db510caac"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R21_USB_Source_Review.f3d",
+      "bytes": 29442052,
+      "sha256": "ca7646141719d7e05683195ba851bf43009a11778f75fd5de283995b2aec6c2d"
+    },
+    {
+      "path": "cad/fusion/USB4085_CADLAB_stitched_review_010.step",
+      "bytes": 3909522,
+      "sha256": "2bf94a9a6e89a077f90f3ea97dae55b7a3ef0883983ff3db835d134bf9e8b7fc"
+    },
+    {
+      "path": "cad/fusion/USB4085_CADLAB_stitched_review_010.f3d",
+      "bytes": 1466778,
+      "sha256": "8fc195de3d5a8b92e30379322c8aea14e6005c711505cd4ab5fd951222376d58"
+    },
+    {
+      "path": "cad/fusion/USB4085_CADLAB_stitched_review.f3d",
+      "bytes": 1470781,
+      "sha256": "d86947399b9775d3e82d66b0bde8c20f7710a36873b5520dfac2753b9cf0fc88"
+    },
+    {
+      "path": "cad/fusion/USB4085_CADLAB_stitched_review.step",
+      "bytes": 3927832,
+      "sha256": "34ac0ae93a5e23df79db2cc23fba77b11c4829fbbba761a85261e063808aac58"
+    },
+    {
+      "path": "inputs/r21-usb-source-review.md",
+      "bytes": 5839,
+      "sha256": "c34bd5855f779d74e8c807f8ff40a293a6baf4f6a5ea5617283ab7b439950188"
+    },
+    {
+      "path": "cad/evidence/r21-usb-sources.json",
+      "bytes": 1400,
+      "sha256": "1cd5e685080c3709a559495a684664daaa6c2fe1d78a2312fe2bf8a7828856dc"
+    },
+    {
+      "path": "cad/evidence/r21-completion-audit.json",
+      "bytes": 23131,
+      "sha256": "09822abfd7818ac392cb16c3b8d1d6498005e42e948622fb8a3e3cccf486689e"
+    },
+    {
+      "path": "cad/evidence/r21-repository-check.json",
+      "bytes": 150,
+      "sha256": "0aa4409a89190283ae8436eee8f51381b853969c363479b8b6b4f29ddea28ff2"
+    },
+    {
+      "path": "tools/AgentDockR01/r21_usb.py",
+      "bytes": 13102,
+      "sha256": "44f10b18f3f773c64b073384ada0b348f52b3f3d96adc78a8cbb12e6190213be"
+    },
+    {
+      "path": "cad/vendor/USB4085_GCT_drawing.pdf",
+      "bytes": 201409,
+      "sha256": "39afb82c5104579e8c2db4f4e758825c48cab1c4b06d4c61c62056470ff09e9e"
+    }
+  ]
+}

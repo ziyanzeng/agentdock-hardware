@@ -1,0 +1,542 @@
+{
+  "source_commit": "03ce694",
+  "native_count": 56,
+  "files": [
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/evidence/superseded-progress/r21-hybrid-first-pass-AgentDock_R21_USB_Source_Shell_Pins.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/evidence/superseded-progress/r21-hybrid-first-pass-AgentDock_R21_USB_Source_Shell_Pins.f3d",
+      "sha256": "633e45c0de974985c2c6c2138a57c674faa8841f6cd93a15da0897be7fb19c7c",
+      "bytes": 29441626,
+      "status": "rejected_or_superseded"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/evidence/superseded-progress/r22-outside-ramp-first-pass/AgentDock_R22_Card_Retention.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/evidence/superseded-progress/r22-outside-ramp-first-pass/AgentDock_R22_Card_Retention.f3d",
+      "sha256": "528c74fadc058e780c0a73d3ac98485b9ad0ad2c37712e013206e618ae2157df",
+      "bytes": 30532783,
+      "status": "rejected_or_superseded"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/evidence/superseded-progress/r26-rectangular-cap-second-pass/AgentDock_R26_Magnet_Retention_Review.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/evidence/superseded-progress/r26-rectangular-cap-second-pass/AgentDock_R26_Magnet_Retention_Review.f3d",
+      "sha256": "2fc044840778bddee5a5cf2296d0569176a64714a865da73c5bb5257441e703b",
+      "bytes": 31027024,
+      "status": "rejected_or_superseded"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/evidence/superseded-progress/r26-wide-cap-home-access-first-pass/AgentDock_R26_Magnet_Retention_Review.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/evidence/superseded-progress/r26-wide-cap-home-access-first-pass/AgentDock_R26_Magnet_Retention_Review.f3d",
+      "sha256": "a59ccb8dd6d882a335f480122d3ea0f31d06891d962ba373b0562952268c672e",
+      "bytes": 31005788,
+      "status": "rejected_or_superseded"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R01_20261025_124533.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R01_20261025_124533.f3d",
+      "sha256": "769e5a87d0ccb8682c2108a9193d96ad623bfd42a0ccecb313ecd87feb13397e",
+      "bytes": 13202785,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R01_20261025_125639.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R01_20261025_125639.f3d",
+      "sha256": "2f0cfd8a39eb7df5fd3bc8073954342b22445a56d14df8dca059cb2a2fe1193c",
+      "bytes": 1705685,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R03_WideFlip_RecessedHall.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R03_WideFlip_RecessedHall.f3d",
+      "sha256": "d0749b1a57840d1728039aa36bad2194b18e18a8924b6b44e5eae00f2328a350",
+      "bytes": 5887979,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R04_TallFlip_82x30_3to1.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R04_TallFlip_82x30_3to1.f3d",
+      "sha256": "9b88f5e8274d78403f4a71a792dcdc7221918a1081f3b97165d8f70aed363ac6",
+      "bytes": 21507475,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R05_CompactFlip_4mmGap.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R05_CompactFlip_4mmGap.f3d",
+      "sha256": "16176e8cefc6a51e7ee4a51dc4180b820675524b4964ec517e6599c38e82f11b",
+      "bytes": 27997937,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R06_Boards_SelectorInterfaces.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R06_Boards_SelectorInterfaces.f3d",
+      "sha256": "cfd5fa82b0d368f205f6fbd433326ef61402397bc26c1f432af79053fb2faca1",
+      "bytes": 31785911,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R07_Compact_ExactFFCConnectors.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R07_Compact_ExactFFCConnectors.f3d",
+      "sha256": "c0422e908731c722d753e67d9295ace87ca22e1d0c03dd8346fa100c89db0d50",
+      "bytes": 33085286,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R08_Compact_VendorHeaders_Capacitor.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R08_Compact_VendorHeaders_Capacitor.f3d",
+      "sha256": "701299d7446b395e9000e76b6b8da3c24b2f7c2c7a8af6b03796191fa0238ed5",
+      "bytes": 17770929,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R09_Compact_ExactMicrophone.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R09_Compact_ExactMicrophone.f3d",
+      "sha256": "843cc1837fe31383966435885a6d76d25e27261780a8ae987ac0b107dee705ac",
+      "bytes": 17790948,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R10_Compact_VendorResistors.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R10_Compact_VendorResistors.f3d",
+      "sha256": "5228cd1bf2ce678e5b1134c797694823c5c1a034e8d228727b623c2a6408bbcd",
+      "bytes": 20210814,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R11_Compact_TI_Packages.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R11_Compact_TI_Packages.f3d",
+      "sha256": "0c63bae78870cb9a7789822112c9c593071e8bd2560d21d1381244d2b19b5895",
+      "bytes": 20389058,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R12_Compact_TI_Hall.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R12_Compact_TI_Hall.f3d",
+      "sha256": "e92434c7c1e49faf79012593e4e0bf28b3b874bab6f5e1384d87ca7d307972a5",
+      "bytes": 20451461,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R13_Hall_Retention.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R13_Hall_Retention.f3d",
+      "sha256": "4ceee4a84fdd54a16a9cdb912fafefcfaf87f3cbbc2d2db6fc444fa9e156a9af",
+      "bytes": 20912770,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R14_TI_Batch_Complete.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R14_TI_Batch_Complete.f3d",
+      "sha256": "2f3115fe8b163fa4103f99f19912570074a0d1d3aa7e8316672b87029315156e",
+      "bytes": 21143361,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R15_KEMET_Capacitors.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R15_KEMET_Capacitors.f3d",
+      "sha256": "cce04891b505e493e0e1fb214443e25e93722eddafac6cdb66ae9ecaa0752b03",
+      "bytes": 22267613,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R16_Tactile_Switches.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R16_Tactile_Switches.f3d",
+      "sha256": "c8203bd51912c920cc46b92276273eb0d5fa149c00f65a69f2d9ffa04d7aba03",
+      "bytes": 22362794,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R17_Frame_Base_Fastening.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R17_Frame_Base_Fastening.f3d",
+      "sha256": "c969af952dc804c1ef595ee87300ff9b3f242d8e28be0b48299dea3d00a18601",
+      "bytes": 23555117,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R18_Mechanism_Retention.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R18_Mechanism_Retention.f3d",
+      "sha256": "87b13079c544e5a21f1abd26217feb14812d25b53c083088902e47b19eec405a",
+      "bytes": 24453476,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R19_Shaft_Bearing_Retention.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R19_Shaft_Bearing_Retention.f3d",
+      "sha256": "7ce944c85e9c37bec780aecda7f86fa387d40612d1c2fdf060f8dc78557718d3",
+      "bytes": 27800521,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R20_Idler_Support.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R20_Idler_Support.f3d",
+      "sha256": "597962393c7dfa00b468e37528f777622e708697e571e8ba1a2711de578a3ffc",
+      "bytes": 28616780,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R21_USB_Source_Review.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R21_USB_Source_Review.f3d",
+      "sha256": "ca7646141719d7e05683195ba851bf43009a11778f75fd5de283995b2aec6c2d",
+      "bytes": 29442052,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R21_USB_Source_Shell_Pins.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R21_USB_Source_Shell_Pins.f3d",
+      "sha256": "633e45c0de974985c2c6c2138a57c674faa8841f6cd93a15da0897be7fb19c7c",
+      "bytes": 29441626,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R22_Card_Retention.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R22_Card_Retention.f3d",
+      "sha256": "dc29dce3ed76347e883cea9bee3080fb81ccb8b3b0e16a3a99ec61751f7a9da2",
+      "bytes": 30507402,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R23_ST_Package_Review.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R23_ST_Package_Review.f3d",
+      "sha256": "f158b3815bb73ba15b4b4eb99a9e346e984427b69ae8641becfb76038aaf2ec1",
+      "bytes": 30723343,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R24_Reader_Envelope_Review.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R24_Reader_Envelope_Review.f3d",
+      "sha256": "aa0da575ae2bf6d200d27c810c52bac6b1d92be24ddff7b780ed33434387c245",
+      "bytes": 30736834,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R25_Magnet_Source_Review.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R25_Magnet_Source_Review.f3d",
+      "sha256": "e36a9f5160b9564845a37111a1411526899fc1c4359769a8eaed246e89de5a9a",
+      "bytes": 30742137,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R26_Magnet_Retention_Review.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R26_Magnet_Retention_Review.f3d",
+      "sha256": "a096f54a2af1e4958eaaa2916b92fd58693449f54db5b0401479d799b2ae566e",
+      "bytes": 31043617,
+      "status": "assembly_baseline"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/USB4085_CADLAB_stitched_review.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/USB4085_CADLAB_stitched_review.f3d",
+      "sha256": "d86947399b9775d3e82d66b0bde8c20f7710a36873b5520dfac2753b9cf0fc88",
+      "bytes": 1470781,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/USB4085_CADLAB_stitched_review_010.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/USB4085_CADLAB_stitched_review_010.f3d",
+      "sha256": "8fc195de3d5a8b92e30379322c8aea14e6005c711505cd4ab5fd951222376d58",
+      "bytes": 1466778,
+      "status": "historical"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/library/FB15ANEP4_DATASHEET_NOMINAL.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/library/FB15ANEP4_DATASHEET_NOMINAL.f3d",
+      "sha256": "9ba81c4ccdcdfa7cd4e05ef422d35be9abc8a7e7fc4801ad69e6b61f120648bd",
+      "bytes": 173482,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/3d/flip-clock.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/3d/flip-clock.f3d",
+      "sha256": "5af97c7af01ecffe620cc5fe87ff4715c26cb88102c544165cbcf12b325e5bc3",
+      "bytes": 5610830,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/R04_gearset_parametric.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/R04_gearset_parametric.f3d",
+      "sha256": "d709a8e76a59b933e6717f3838887657ad0ba5e48f8d0b416526bedd02ce7ac5",
+      "bytes": 1627015,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/R05_gearset_parametric.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/R05_gearset_parametric.f3d",
+      "sha256": "7c947a00dfaec9be6756c04f1a8ccfa535def8261efbb46b05c7c193a0e744a3",
+      "bytes": 1270215,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/_XRef_/module24_tall82x30_hall_r04.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/_XRef_/module24_tall82x30_hall_r04.f3d",
+      "sha256": "6f7489702a2e54f472e75b37227844fef4c510636f14a06062da08eb1c0ff344",
+      "bytes": 2174710,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/_XRef_/module24_wide82_recessed_hall_r03.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/_XRef_/module24_wide82_recessed_hall_r03.f3d",
+      "sha256": "e1df1457feaa181fc1c7f2e00d55582e120837d4f0e6f7dde27f7314d826bb1e",
+      "bytes": 2649662,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_buried_motor.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_buried_motor.f3d",
+      "sha256": "f6a47dc9e6b560490d652588d93dd2eb815b33a76c2cb0e4d0b9990cf5615340",
+      "bytes": 1175545,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_compact82x30_hall_r05.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_compact82x30_hall_r05.f3d",
+      "sha256": "5fb85dd82b3d81a0ba735bda738cba06fd1a899d27dbbde7ae4fa52e4f35e112",
+      "bytes": 1906160,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_hall_motor_r02.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_hall_motor_r02.f3d",
+      "sha256": "10cd52cc29d5a33c098f47541f92d99729830fa9adef3e3d5c9a9ec70fa9d906",
+      "bytes": 2718233,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_tall82x30_hall_r04.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_tall82x30_hall_r04.f3d",
+      "sha256": "552107f851a3e1477adf6a135f72777b11b5e30c085168f712711d8d44c31c28",
+      "bytes": 2108475,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_wide82_recessed_hall_r03.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_wide82_recessed_hall_r03.f3d",
+      "sha256": "e1df1457feaa181fc1c7f2e00d55582e120837d4f0e6f7dde27f7314d826bb1e",
+      "bytes": 2649662,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/joelg-push-push/JoelG_source_cycle_study.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/joelg-push-push/JoelG_source_cycle_study.f3d",
+      "sha256": "2704daefd458c5a7b9b301b3169e85bebe666b52ad0d73dec84545fb4c8d0380",
+      "bytes": 2631613,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/reference/joelg-push-push/JoelG_source_unscaled.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/joelg-push-push/JoelG_source_unscaled.f3d",
+      "sha256": "57ad7135dfc12cad3d74c2047d660a905b1cd618a45795e449138a0efd7805a1",
+      "bytes": 1029325,
+      "status": "reference"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B1_assembly.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B1_assembly.f3d",
+      "sha256": "89d5736de301ab90da6017e905464a6a43eccad3bf51369c58ead447f673f828",
+      "bytes": 259094,
+      "status": "experimental"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B1_print_layout.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B1_print_layout.f3d",
+      "sha256": "2bace5204528c4be1cebca25ae529323060b8eaf95110cc75c8092257c0fb673",
+      "bytes": 365169,
+      "status": "experimental"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B2_assembly.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B2_assembly.f3d",
+      "sha256": "15e535c6c1287d42dfeb789e28667f22c67e309dfe4d746e536f1f2868dab367",
+      "bytes": 275233,
+      "status": "experimental"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B2_print_layout.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B2_print_layout.f3d",
+      "sha256": "02b9306ae00f89b410488685514962fbc2e5972ed4466a9dbf591a25f5bc8fe1",
+      "bytes": 378055,
+      "status": "experimental"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/G0_assembly.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/G0_assembly.f3d",
+      "sha256": "37fe474f5c79959c546740749d247dd4538a1a2f151e4a41a45ca9cc3ab47237",
+      "bytes": 103697,
+      "status": "experimental"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/G0_print_layout.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/G0_print_layout.f3d",
+      "sha256": "835841a64c2be97fe6c329d556a92ee8a27a34420a47f1b066c7399c8eaf2abc",
+      "bytes": 119759,
+      "status": "experimental"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N1_assembly.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N1_assembly.f3d",
+      "sha256": "4e51bd032e6d6168070c2b104003c26a82427f613021a3f43136bc063c5f24f1",
+      "bytes": 142574,
+      "status": "experimental"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N1_print_layout.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N1_print_layout.f3d",
+      "sha256": "6d3a0d4ddee75e0a9f4ee277ce4e8ad1b5d998a51e9bed88bd662edbed6b7e79",
+      "bytes": 177535,
+      "status": "experimental"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N2_assembly.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N2_assembly.f3d",
+      "sha256": "853e1dda2229a4bc167bc6d6bf7a80c50e1e704e5f9af97f7aa006528358e113",
+      "bytes": 137020,
+      "status": "experimental"
+    },
+    {
+      "source_checkout": "hw/v0.2.0-voice@03ce694 plus local mechanical work",
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N2_print_layout.f3d",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N2_print_layout.f3d",
+      "sha256": "9239874ade3b6e24ff11a050a456eee130a7559f6909065ff7442cfc692fc651",
+      "bytes": 171945,
+      "status": "experimental"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R26_Magnet_Retention_Review.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R26_Magnet_Retention_Review.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "6a148b4fe37e1f16bb86393034bd84bbea77a4ee4be26452fce52b308a245f01",
+      "sha256": "50a00b10aa1755e0d288e696451359ed20c6bc0cf7ced4f222249642dfb67b51",
+      "status": "derived_interchange"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N2_assembly.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N2_assembly.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "3819a49952ce2b7e451fda4707f3f79752d18fa8818a7f20c58fef717454b45e",
+      "sha256": "7e15330ec494c40fa3a06b680e82c850e4be28f78dd4d7af21a8ce8e3074570a",
+      "status": "derived_interchange"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N2_print_layout.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N2_print_layout.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "060cbfef4a7e5e353104e86eeac28198e6d5dcef441af8f6193dd3912b742efe",
+      "sha256": "564363453a377cf02b60ebad4d7f2d9df57afd112bd15d068829243586d5b79e",
+      "status": "derived_interchange"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N1_assembly.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N1_assembly.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "7b348d6e56f67e1248c764f01a06248b5bead8754a03b3b3495d066418498e6b",
+      "sha256": "adf462c2ac3a9f9de3675ad1e90f9d6169879776096685edc100a50b4e1ae859",
+      "status": "derived_interchange"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N1_print_layout.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N1_print_layout.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "1096f0c27df0a39598d03581a0a847197b2f7bfa6ad55fdc83cd1080fbffa0d1",
+      "sha256": "4c7bf5487099415c51adadfd71e77eea5dae94800cc98a5514e8fa38c5da673b",
+      "status": "derived_interchange"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B2_assembly.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B2_assembly.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "46f74b6a053c0b1b6e0119038ef7273be1ae3211b04f158030412697c7d55906",
+      "sha256": "67585f8252ce18cada350c3165fc283779c5efdbf6f339da355bf894b945bdf2",
+      "status": "derived_interchange"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B1_assembly.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B1_assembly.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "301ead2d3256f34f3d0ba2687423ff183d8e2ce619ec1aed21acef8a1989b6d2",
+      "sha256": "c6d8ff080f3355ca7651dd3686d747764a08ad7e3545c48e4de66f35139a5c55",
+      "status": "derived_interchange"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B1_print_layout.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B1_print_layout.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "65698111d17bc988ae4de7072a08dcad3c793f6e847deb18342c1e311e78291c",
+      "sha256": "5883ec336f65f3a4f30983e1b52bc610fefd396b9452a7a341f437d5cda9941a",
+      "status": "derived_interchange"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B2_print_layout.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/B2_print_layout.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "74c078ac2fb19ed6a6537f9bf2eee520ed8af960ed2898938be22655d97f12a3",
+      "sha256": "b7234153c8463b7e37318d531b5910fb812623bfe5c3c4b74e2c29004648ed28",
+      "status": "derived_interchange"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/G0_print_layout.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/G0_print_layout.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "081e70e99c6ef879ffb7736ba1398a32d068f7fb68dfc1eb0a789945e7941e94",
+      "sha256": "4276e14b5ee26a7e81ee2474a15b0ac1f572117f5fdceb951576a8e875c50a66",
+      "status": "derived_interchange"
+    },
+    {
+      "source_path": "mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/G0_assembly.step",
+      "path": "archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/G0_assembly.step.gz",
+      "encoding": "gzip",
+      "original_sha256": "e3244ff42c59e0335c2ea93d0c5460926ff48cbf5c38038c56edbfb81343e0cd",
+      "sha256": "8ef47c9c5bc2353654188ef445b42bbd778ad09087e8f8fc3ac13147c5b6e7d4",
+      "status": "derived_interchange"
+    }
+  ]
+}

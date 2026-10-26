@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-09-29T15:02:37.788370+00:00",
+  "native_gui_review_complete": false,
+  "native_gui_status": "pending_user_unlock",
+  "computer_use_attempt": "KiCad getApp returned no window; Finder reported Mac locked and unable to unlock. User asked to unlock via async input.",
+  "cli_render_review_complete": true,
+  "cli_visual_checks": [
+    "Four mounting holes form the new corner rectangle",
+    "MCU and USB body centered across board width",
+    "Three motor headers at right edge; pin labels aligned and readable",
+    "Motor resistor array compact; power components occupy central lower region",
+    "U5 and U6 visible perimeter leads shown",
+    "No visible component overlap in available models"
+  ],
+  "limitations": [
+    "No validated manufacturer L1 body model in A; inspect 2D courtyard and datasheet",
+    "CLI renders are not native computer-use GUI verification",
+    "Visual inspection does not validate electrical, thermal, reflow or mechanical behavior"
+  ]
+}

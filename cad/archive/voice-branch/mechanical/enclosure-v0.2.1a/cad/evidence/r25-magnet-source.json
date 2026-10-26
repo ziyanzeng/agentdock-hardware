@@ -1,0 +1,31 @@
+{
+  "mpn": "9098",
+  "manufacturer": "Radial Magnets",
+  "source_url": "https://radialmagnet.com/our-magnets/neodymium-magnet-disk-sensor-n35-d3mm-x-2-5mma-100-sorted-with-a-max-3-degree-angle-deviation/",
+  "generator_url": "https://radialmagnet.com/cad-downloads/?shape=disc&unit=mm&d1=3&d2=2.5&sku=9098&grade=N35",
+  "retrieved_utc": "2026-10-26T05:35:05.610373+00:00",
+  "settings": {
+    "diameter_mm": 3,
+    "thickness_mm": 2.5,
+    "magnetization": "Diametric",
+    "material": "Sintered NdFeB",
+    "grade": "N35",
+    "coating": "Ni-Cu-Ni",
+    "tolerance_mm": 0.1016
+  },
+  "classification": "manufacturer-hosted nominal geometry generator; no chamfer/coating thickness; not lot measured",
+  "distributor_discrepancy": "DigiKey listing says N35SH while manufacturer current page says N35; retained unresolved, no BOM edit",
+  "files": [
+    {
+      "file": "vendor/r25-magnet/RadialMagnets_9098_disc_3x2.5mm_N35_Diam_drawing.pdf",
+      "sha256": "5bd359dba6a8f268815b165e83aef4969c6ca56facedef727db66e1a9a55b888",
+      "bytes": 229273
+    },
+    {
+      "file": "vendor/r25-magnet/RadialMagnets_9098_disc_3x2.5mm_N35_Diam.step",
+      "sha256": "167e836803a27d6054f1d24731a0714959e3b44cdd2ef813804bc9622c48f557",
+      "bytes": 4975
+    }
+  ],
+  "procurement_changed": false
+}

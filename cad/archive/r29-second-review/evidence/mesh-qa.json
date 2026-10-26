@@ -1,0 +1,376 @@
+{
+  "stl_count": 18,
+  "all_closed_single_shell": true,
+  "all_mm_bounds_match_fusion": true,
+  "files": [
+    {
+      "file": "B3_01_guide.stl",
+      "sha256": "0b5622434dce86f7dd36d5c6875edef76c008b07a26cb964edf7037462b10e13",
+      "triangles": 3372,
+      "vertices": 1676,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 3375.0673143937925,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        34.0,
+        35.8,
+        7.7
+      ]
+    },
+    {
+      "file": "B3_02_slider_and_cap.stl",
+      "sha256": "0a0b6f9e70e6c0862ec133fb46dee7b27b3c9666b58904afc90f1fa3547aa37e",
+      "triangles": 1326,
+      "vertices": 663,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 7248.016743883618,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        24.0,
+        31.0,
+        31.0
+      ]
+    },
+    {
+      "file": "B3_03_keeper_L.stl",
+      "sha256": "44d36458ee2b0a808fb5431e3d4847cc124b7207c3ebc99934b2f9f957fbe660",
+      "triangles": 580,
+      "vertices": 288,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 350.5231806025601,
+      "min_mm": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        7.2,
+        32.8,
+        1.6
+      ]
+    },
+    {
+      "file": "B3_03_keeper_R.stl",
+      "sha256": "cf255a6bd3ee65391915ffba67f61a1ecc2a9f5b139c815a078e3bc947b0507c",
+      "triangles": 580,
+      "vertices": 288,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 350.5231806025601,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        7.2,
+        32.8,
+        1.6
+      ]
+    },
+    {
+      "file": "B3_04_follower_arm.stl",
+      "sha256": "13c07eaafb29fcf1de9874ba38f64081174aadbb112bf4ee060ab615ed92e67a",
+      "triangles": 1284,
+      "vertices": 640,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 93.55894692207536,
+      "min_mm": [
+        8e-05,
+        0.00066,
+        0.0
+      ],
+      "max_mm": [
+        7.3,
+        24.07341,
+        2.7
+      ]
+    },
+    {
+      "file": "B3_05_follower_pin.stl",
+      "sha256": "9a7916d6ed91c01d37f92c91edf7ca5a8e955fa7ee25e9a7cc38c7515942bbbb",
+      "triangles": 2450,
+      "vertices": 1227,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 36.8157439396467,
+      "min_mm": [
+        0.0,
+        0.00049,
+        0.0
+      ],
+      "max_mm": [
+        5.0,
+        4.99951,
+        7.0
+      ]
+    },
+    {
+      "file": "B3_06_detector_spacer_L.stl",
+      "sha256": "20fde4890c72e196f5431ce7f76705a1f9688502dba0739b1f1e6056cf399cc4",
+      "triangles": 2696,
+      "vertices": 1340,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 271.37484193591257,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        4.0,
+        10.0,
+        10.9
+      ]
+    },
+    {
+      "file": "B3_06_detector_spacer_R.stl",
+      "sha256": "20fde4890c72e196f5431ce7f76705a1f9688502dba0739b1f1e6056cf399cc4",
+      "triangles": 2696,
+      "vertices": 1340,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 271.37484193591257,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        4.0,
+        10.0,
+        10.9
+      ]
+    },
+    {
+      "file": "B3_07_detector_mount.stl",
+      "sha256": "babfc029b8b3604f845d1895d8cb6628d5a5364d8206f0feacddbe617a3352a0",
+      "triangles": 1348,
+      "vertices": 674,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 520.1316650062,
+      "min_mm": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "max_mm": [
+        32.0,
+        10.0,
+        2.0
+      ]
+    },
+    {
+      "file": "B3_08_switch_overtravel_guard.stl",
+      "sha256": "95b5ef6ccc43481f049fcca7c3a4b0a237b2a888b64429394a82f49cb336618f",
+      "triangles": 684,
+      "vertices": 344,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 152.1560551071998,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        32.0,
+        7.0,
+        1.6
+      ]
+    },
+    {
+      "file": "B3_09_printed_return_spring.stl",
+      "sha256": "53667f178965b5be476f40df9f0641e9a19fa5ee7c97543a59e5ea214bb344a6",
+      "triangles": 2566,
+      "vertices": 1279,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 1762.9305797083448,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        33.5976,
+        33.0,
+        9.5
+      ]
+    },
+    {
+      "file": "B3_10_keeper_pin.stl",
+      "sha256": "cbfbc718ccf24f01e73962de0c5dc986fea45ac841e6f4bcb3eaaae8a71d7ecb",
+      "triangles": 1848,
+      "vertices": 926,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 69.18848426492828,
+      "min_mm": [
+        0.00051,
+        0.00013,
+        0.0
+      ],
+      "max_mm": [
+        5.4,
+        5.39987,
+        7.0
+      ]
+    },
+    {
+      "file": "B3_11_return_pin.stl",
+      "sha256": "7220185d7f166ba7a6c263f4880db5fc18cc5d0cd3c92331121a98ac1770bfa8",
+      "triangles": 1936,
+      "vertices": 970,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 102.07810559207975,
+      "min_mm": [
+        0.00071,
+        0.00018,
+        0.0
+      ],
+      "max_mm": [
+        5.4,
+        5.39982,
+        12.0
+      ]
+    },
+    {
+      "file": "B3_12_pivot_pin.stl",
+      "sha256": "e9eca7d1fdf7670b9a456afdaacaa9ec6ac60b2bfa7703c191fa584f9c82bee6",
+      "triangles": 1872,
+      "vertices": 938,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 59.677977705243386,
+      "min_mm": [
+        0.00063,
+        0.00016,
+        0.0
+      ],
+      "max_mm": [
+        4.4,
+        4.39984,
+        11.0
+      ]
+    },
+    {
+      "file": "N3_01_open_front_slot.stl",
+      "sha256": "10e43e374113cb224e11bf3527cdebd7fa8357a75274d903fca42c91d21606e4",
+      "triangles": 532,
+      "vertices": 264,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 8014.022915806823,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        56.0,
+        73.0,
+        10.0
+      ]
+    },
+    {
+      "file": "N3_02_card.stl",
+      "sha256": "e95e0982bf01ad83ae4aa6e169b692552af63f339de35c5777535b9ce7142eac",
+      "triangles": 664,
+      "vertices": 334,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 6989.815917705846,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        42.0,
+        45.0,
+        4.0
+      ]
+    },
+    {
+      "file": "N3_03_top_release_latch.stl",
+      "sha256": "1d771ebf5990080e18fa1f8e1c38c034cd31f1b97f979591a5f77531b28a94fc",
+      "triangles": 446,
+      "vertices": 223,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 338.8430947533051,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        7.8,
+        40.0,
+        4.3
+      ]
+    },
+    {
+      "file": "N3_04_root_pin.stl",
+      "sha256": "02dd0ad395d0e48d8fee43c8caf953419089efda1c21df1fa018348124ec2c77",
+      "triangles": 1622,
+      "vertices": 813,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 66.55735654404012,
+      "min_mm": [
+        0.0005,
+        0.00013,
+        0.0
+      ],
+      "max_mm": [
+        5.4,
+        5.39987,
+        6.6
+      ]
+    }
+  ],
+  "plates": [
+    {
+      "file": "plates/N3.3mf",
+      "object_count": 4,
+      "print_instance_count": 4,
+      "units": "mm",
+      "printer_profile_included": false,
+      "layout_offset_from_native_mm": [
+        0,
+        0
+      ]
+    },
+    {
+      "file": "plates/B3.3mf",
+      "object_count": 14,
+      "print_instance_count": 18,
+      "units": "mm",
+      "printer_profile_included": false,
+      "layout_offset_from_native_mm": [
+        0,
+        0
+      ]
+    }
+  ],
+  "physical_prints": false,
+  "slicer_validated": false,
+  "mesh_bound_tolerance_mm": 0.01
+}

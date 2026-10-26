@@ -1,0 +1,22 @@
+{
+  "revision": "R17",
+  "checks": [
+    {
+      "commands": [
+        "python3 tools/hw.py check"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"schema_version\": 1,\n  \"repository_integrity_passed\": true,\n  \"errors\": [],\n  \"hardware_readiness\": \"review_only\",\n  \"fabrication_ready\": false\n}\n"
+    },
+    {
+      "commands": [
+        "git diff --check",
+        "python3 -m py_compile r17_frame.py AgentDockR01.py",
+        "read r17-active-document.json"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"document\": \"AgentDock_R17_Frame_Base_Fastening\",\n  \"saved\": true,\n  \"data_file_id\": \"urn:adsk.wipprod:dm.lineage:t8NWEA7YQkOKZByHz0Wgkg\",\n  \"version\": 1,\n  \"cloud_processing_complete\": true\n}"
+    }
+  ],
+  "physical_validation": false
+}

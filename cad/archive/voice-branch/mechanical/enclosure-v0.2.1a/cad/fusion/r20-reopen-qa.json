@@ -1,0 +1,4449 @@
+{
+  "revision": "R20",
+  "new_body_count": 27,
+  "other_body_count": 2609,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 519,
+    "interferences": [],
+    "errors": []
+  },
+  "new_pair_errors": [],
+  "cross_component_intersections": [
+    {
+      "a": "AD-R20_IDLER_SCREW_S1:1/Source_0",
+      "b": "AD-R20_IDLER_NUT_S1:1/Source_0",
+      "volume_mm3": 0.7121687979442204,
+      "bounds_mm": {
+        "min": [
+          12.849999999999998,
+          143.04127134819848,
+          66.79824873674383
+        ],
+        "max": [
+          15.249999999999995,
+          146.0527308607985,
+          69.80478541742903
+        ]
+      }
+    },
+    {
+      "a": "AD-R20_IDLER_SCREW_S2:1/Source_0",
+      "b": "AD-R20_IDLER_NUT_S2:1/Source_0",
+      "volume_mm3": 0.7121687979450873,
+      "bounds_mm": {
+        "min": [
+          132.85000000000002,
+          143.04127134819848,
+          66.79824873674383
+        ],
+        "max": [
+          135.25000000000003,
+          146.0527308607985,
+          69.80478541742903
+        ]
+      }
+    },
+    {
+      "a": "AD-R20_IDLER_SCREW_S3:1/Source_0",
+      "b": "AD-R20_IDLER_NUT_S3:1/Source_0",
+      "volume_mm3": 0.7121688117176382,
+      "bounds_mm": {
+        "min": [
+          252.85,
+          143.04127134819848,
+          66.79824873674383
+        ],
+        "max": [
+          255.25000000000003,
+          146.0527308607985,
+          69.80478541742903
+        ]
+      }
+    }
+  ],
+  "same_component_intersections": [
+    {
+      "a": "AD-R20_IDLER_SCREW_S1:1/Source_0",
+      "b": "AD-R20_IDLER_SCREW_S1:1/Source_1",
+      "volume_mm3": 4.474549685185915,
+      "bounds_mm": {
+        "min": [
+          6.124895623377498,
+          143.3470011044985,
+          67.0734093500658
+        ],
+        "max": [
+          7.609895623377499,
+          145.74700110449848,
+          69.47340935006581
+        ]
+      }
+    },
+    {
+      "a": "AD-R20_IDLER_SCREW_S2:1/Source_0",
+      "b": "AD-R20_IDLER_SCREW_S2:1/Source_1",
+      "volume_mm3": 4.474549685185921,
+      "bounds_mm": {
+        "min": [
+          126.12489562337751,
+          143.3470011044985,
+          67.0734093500658
+        ],
+        "max": [
+          127.60989562337753,
+          145.74700110449848,
+          69.47340935006581
+        ]
+      }
+    },
+    {
+      "a": "AD-R20_IDLER_SCREW_S3:1/Source_0",
+      "b": "AD-R20_IDLER_SCREW_S3:1/Source_1",
+      "volume_mm3": 4.474549685185841,
+      "bounds_mm": {
+        "min": [
+          246.12489562337748,
+          143.3470011044985,
+          67.0734093500658
+        ],
+        "max": [
+          247.6098956233775,
+          145.74700110449848,
+          69.47340935006581
+        ]
+      }
+    }
+  ],
+  "physical_validation": false,
+  "printed_parts": [
+    {
+      "name": "AD-R20_FRAME_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R20_GEAR_IDLER_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R20_FRAME_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R20_GEAR_IDLER_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R20_FRAME_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R20_GEAR_IDLER_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    }
+  ],
+  "connected_printed_parts_pass": true,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "compact_invariants_pass": true,
+  "source_checks": [
+    {
+      "component": "AD-R20_IDLER_SCREW_S1",
+      "residual_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_WASHER_FRONT_S1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_WASHER_REAR_S1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_IDLER_NUT_S1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_IDLER_SCREW_S2",
+      "residual_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_WASHER_FRONT_S2",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_WASHER_REAR_S2",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_IDLER_NUT_S2",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_IDLER_SCREW_S3",
+      "residual_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_WASHER_FRONT_S3",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_WASHER_REAR_S3",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "component": "AD-R20_IDLER_NUT_S3",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    }
+  ],
+  "service_samples": [
+    {
+      "name": "Screw_unscrew_then_withdraw",
+      "samples": [
+        {
+          "distance_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 10,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 10,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 7,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "Nut_load_from_rear_after_screw_removed",
+      "samples": [
+        {
+          "distance_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 12.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 13.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 13.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 14.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "Front_washer_remove",
+      "samples": [
+        {
+          "distance_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "Sleeve_remove",
+      "samples": [
+        {
+          "distance_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "Idler_remove",
+      "samples": [
+        {
+          "distance_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 4,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 3,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "Rear_washer_remove",
+      "samples": [
+        {
+          "distance_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "distance_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "HS2_driver_access",
+      "samples": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "contacts": [
+    {
+      "name": "head_to_frontwasher",
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 3,
+      "interferences": [
+        {
+          "a": "AD-R20_IDLER_SCREW_S1:1/",
+          "b": "AD-R20_WASHER_FRONT_S1:1/Source_0",
+          "volume_mm3": 0.5242532740678194,
+          "bounds_mm": {
+            "min": [
+              6.124895623377498,
+              141.6970011044985,
+              65.4234093500658
+            ],
+            "max": [
+              6.154895623377498,
+              147.3970011044985,
+              71.1234093500658
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "name": "frontwasher_to_sleeve",
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 1,
+      "interferences": [
+        {
+          "a": "AD-R20_WASHER_FRONT_S1:1/",
+          "b": "AD-R20_SLEEVE_S1:1/Brass_sleeve_4_76_3_30_L3",
+          "volume_mm3": 0.2772675428278867,
+          "bounds_mm": {
+            "min": [
+              6.624895623377498,
+              142.1670011044985,
+              65.89340935006581
+            ],
+            "max": [
+              6.654895623377498,
+              146.9270011044985,
+              70.6534093500658
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "name": "sleeve_to_rearwasher",
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 1,
+      "interferences": [
+        {
+          "a": "AD-R20_SLEEVE_S1:1/",
+          "b": "AD-R20_WASHER_REAR_S1:1/Source_0",
+          "volume_mm3": 0.2772675428278764,
+          "bounds_mm": {
+            "min": [
+              9.624895623377498,
+              142.1670011044985,
+              65.89340935006581
+            ],
+            "max": [
+              9.654895623377497,
+              146.9270011044985,
+              70.6534093500658
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "name": "rearwasher_to_frame",
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 1,
+      "interferences": [
+        {
+          "a": "AD-R20_WASHER_REAR_S1:1/",
+          "b": "AD-R20_FRAME_S1:1/Continuous_frame",
+          "volume_mm3": 0.8489461754905568,
+          "bounds_mm": {
+            "min": [
+              10.124895623377498,
+              141.0755868204111,
+              64.80199506597839
+            ],
+            "max": [
+              10.154895623377495,
+              148.01841538858588,
+              71.7448236341532
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "name": "nut_to_pocket_floor",
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 1,
+      "interferences": [
+        {
+          "a": "AD-R20_IDLER_NUT_S1:1/",
+          "b": "AD-R20_FRAME_S1:1/Continuous_frame",
+          "volume_mm3": 0.23754318811136552,
+          "bounds_mm": {
+            "min": [
+              12.819999999999997,
+              142.19503958027414,
+              65.92144782584145
+            ],
+            "max": [
+              12.849999999999994,
+              146.89896262872284,
+              70.62537087429014
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "name": "gear_axial_stop_-0.28",
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 1,
+      "interferences": [
+        {
+          "a": "AD-R20_GEAR_IDLER_S1:1/",
+          "b": "AD-R20_WASHER_FRONT_S1:1/Source_0",
+          "volume_mm3": 0.5322736360087424,
+          "bounds_mm": {
+            "min": [
+              6.5948956233774965,
+              141.0755868204111,
+              64.80199506597839
+            ],
+            "max": [
+              6.624895623377498,
+              148.01841538858588,
+              71.7448236341532
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "name": "gear_axial_stop_0.28",
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 1,
+      "interferences": [
+        {
+          "a": "AD-R20_GEAR_IDLER_S1:1/",
+          "b": "AD-R20_WASHER_REAR_S1:1/Source_0",
+          "volume_mm3": 0.5322736360087295,
+          "bounds_mm": {
+            "min": [
+              9.624895623377498,
+              141.0755868204111,
+              64.80199506597839
+            ],
+            "max": [
+              9.654895623377497,
+              148.01841538858588,
+              71.7448236341532
+            ]
+          }
+        }
+      ],
+      "errors": [],
+      "pass": true
+    }
+  ],
+  "gear_samples": [
+    {
+      "motor_angle_deg": 0.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 0.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 1.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 1.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 2.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 2.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 3.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 3.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 4.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 4.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 5.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 5.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 6.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 6.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 7.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 7.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 8.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 8.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 9.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 9.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 10.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 10.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 11.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 11.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 12.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 12.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 13.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 13.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 14.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 14.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 15.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 15.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 16.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 16.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 17.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 17.5,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 18.0,
+      "idler_axial_shift_mm": -0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 0.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 0.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 1.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 1.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 2.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 2.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 3.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 3.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 4.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 4.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 5.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 5.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 6.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 6.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 7.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 7.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 8.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 8.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 9.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 9.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 10.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 10.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 11.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 11.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 12.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 12.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 13.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 13.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 14.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 14.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 15.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 15.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 16.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 16.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 17.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 17.5,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 18.0,
+      "idler_axial_shift_mm": 0,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 0.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 0.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 1.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 1.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 2.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 2.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 3.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 3.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 4.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 4.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 5.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 5.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 6.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 6.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 7.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 7.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 8.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 8.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 9.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 9.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 10.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 10.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 11.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 11.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 12.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 12.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 13.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 13.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 14.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 14.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 15.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 15.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 16.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 16.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 17.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 17.5,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    },
+    {
+      "motor_angle_deg": 18.0,
+      "idler_axial_shift_mm": 0.25,
+      "mesh_checks": [
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "idler_support_clearance": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 5,
+        "interferences": [],
+        "errors": []
+      },
+      "pass": true
+    }
+  ],
+  "scope": "Removed slot1 module for service; nominal geometry; 37 coupled tooth phases at each of three idler axial positions.",
+  "continuous_motion_proven": false,
+  "physical_fit_verified": false,
+  "full_flap_kinematics_verified": false,
+  "whole_enclosure_service_accepted": false,
+  "retained_R19_open_issue": "Hall probe extraction on assembled slots1/2 hits adjacent drum hub; remove module first. Whole module/lid removal remains open.",
+  "source_thread_limit": "Unmodified Wurth models contain tilted annular thread representations, not mating helices. Only the specified M3 screw/nut pair inside the threaded nut length and radius1.56 is treated as a source representation overlap; raw intersections remain recorded.",
+  "source_preservation_pass": true,
+  "supplier_thread_representation_overlaps": [
+    {
+      "a": "AD-R20_IDLER_SCREW_S1:1/Source_0",
+      "b": "AD-R20_IDLER_NUT_S1:1/Source_0",
+      "volume_mm3": 0.7121687979442204,
+      "bounds_mm": {
+        "min": [
+          12.849999999999998,
+          143.04127134819848,
+          66.79824873674383
+        ],
+        "max": [
+          15.249999999999995,
+          146.0527308607985,
+          69.80478541742903
+        ]
+      }
+    },
+    {
+      "a": "AD-R20_IDLER_SCREW_S2:1/Source_0",
+      "b": "AD-R20_IDLER_NUT_S2:1/Source_0",
+      "volume_mm3": 0.7121687979450873,
+      "bounds_mm": {
+        "min": [
+          132.85000000000002,
+          143.04127134819848,
+          66.79824873674383
+        ],
+        "max": [
+          135.25000000000003,
+          146.0527308607985,
+          69.80478541742903
+        ]
+      }
+    },
+    {
+      "a": "AD-R20_IDLER_SCREW_S3:1/Source_0",
+      "b": "AD-R20_IDLER_NUT_S3:1/Source_0",
+      "volume_mm3": 0.7121688117176382,
+      "bounds_mm": {
+        "min": [
+          252.85,
+          143.04127134819848,
+          66.79824873674383
+        ],
+        "max": [
+          255.25000000000003,
+          146.0527308607985,
+          69.80478541742903
+        ]
+      }
+    }
+  ],
+  "unexplained_cross_intersections": [],
+  "service_pass": true,
+  "contact_pass": true,
+  "gear_checks_pass": true,
+  "nominal_stack": {
+    "sleeve_length_mm": 3,
+    "hub_length_mm": 2.5,
+    "axial_float_mm": 0.5,
+    "radial_clearance_mm": 0.12,
+    "minimum_tooth_face_overlap_mm": 1.75,
+    "spacer_ID_mm": 3.3,
+    "screw_nominal_major_diameter_mm": 3,
+    "sleeve_radial_location_qualified": false,
+    "torque_and_locking_qualified": false,
+    "worst_case_tolerance_chain_closed": false
+  },
+  "nominal_review_pass": true,
+  "review_check_pass": true
+}

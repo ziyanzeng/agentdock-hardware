@@ -1,0 +1,137 @@
+{
+  "date": "2026-10-26",
+  "assembly_revision": "R26",
+  "study_revision": "R27",
+  "goal_complete": false,
+  "files": [
+    {
+      "path": "cad/reference/joelg-push-push/JoelG_source_cycle_study.f3d",
+      "bytes": 2631613,
+      "sha256": "2704daefd458c5a7b9b301b3169e85bebe666b52ad0d73dec84545fb4c8d0380"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/JoelG_source_cycle_study.step",
+      "bytes": 10536984,
+      "sha256": "fb6d2e51a75ef262a4d5ecb44b2902f8fb0d5286e744da3253873b9399382cb2"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/JoelG_source_unscaled.f3d",
+      "bytes": 1029325,
+      "sha256": "57ad7135dfc12cad3d74c2047d660a905b1cd618a45795e449138a0efd7805a1"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/JoelG_source_unscaled.step",
+      "bytes": 3648656,
+      "sha256": "f993ce7499ed5bf513a05df2f5cda7c2e407e7d497a93ddd52c70a9fe919c2d5"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/cam-floor.png",
+      "bytes": 24999,
+      "sha256": "be41416c7e0eac07f5d57d12b2a2139ac0f4b19408472c6451d46a406aab884d"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/configuration-space-samples.json",
+      "bytes": 115149,
+      "sha256": "3c96ac143c07fe5095230fb6eb459e2d431e89de224b4bf9c059a0d8fdceab98"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/configuration-space.png",
+      "bytes": 60300,
+      "sha256": "80061ee05cc037d7ace6d6dae704c4cc608ca91d801cafeeeb7dfb6b72fe7759"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/fusion-import.json",
+      "bytes": 4424,
+      "sha256": "581e1ac721ab86fb573b8132af32ca34214fd64e5842dd3b56fbdee105dbaae9"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/push-push-button-mechanism-arm-clamp.stl",
+      "bytes": 1484,
+      "sha256": "23a6bef1fd90bd230fa8e030e3fc1f38cf8c763e1dcd82ff25f981a9d2a822cc"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/push-push-button-mechanism-arm.stl",
+      "bytes": 21884,
+      "sha256": "2b37a6d3fc8dc0a03ae76aa453b9d31ba33bd1b5d19a33dd92c498ff148329e0"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/push-push-button-mechanism-button-housing.stl",
+      "bytes": 40084,
+      "sha256": "a01d0b7e816642a8776e060f7be469ce3fe173813894fc86c3f84abcecd1d604"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/push-push-button-mechanism-clip.stl",
+      "bytes": 32684,
+      "sha256": "d041e7bd1994e65eeef052174b3d62087c40125a2c61d5290889b2e72c73d8ab"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/push-push-button-mechanism-latch-cam.stl",
+      "bytes": 37284,
+      "sha256": "4e085d39c3584b2d95ab9222a5849006cfaf44184311c03beb2240a2b4e9c611"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/push-push-button-mechanism-spring.stl",
+      "bytes": 55084,
+      "sha256": "de597fff38b0b06ab9d0c0d6c960125496e1ec772e6e6de27e9a2fec6f59285d"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/push-push-latch-cardioid-up-down-button-model_files.zip",
+      "bytes": 222274,
+      "sha256": "d8622cf8c259c4d47114ef64d7c20e7c16e43bbcafa718e9c51dd1ecbf2bb14d"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/reopen-and-save.json",
+      "bytes": 386,
+      "sha256": "8d92ef526db063ba81143139b15e2e2dacdd19b83e7b0aaf07eac310173604d5"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/source-cycle-qa.json",
+      "bytes": 3670,
+      "sha256": "bd679d02ce99487a68217c40992fed5abfed30686442c638ee1d0e880aa5bedb"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/source-fidelity-qa.json",
+      "bytes": 2046,
+      "sha256": "1cfd858c1f4d60bd6741f965f9203411406c8048dc54e082721ede51e8802984"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/source.json",
+      "bytes": 1641,
+      "sha256": "754ce6848c51f6f1285bd5d288440f911de097fdc2fe94a21395d53ce48c260b"
+    },
+    {
+      "path": "tools/AgentDockR01/r27_selector.py",
+      "bytes": 7570,
+      "sha256": "40f0b0bb9dd68b9e7d2a50fbf2e0d4e841705a9a43343e36401528acd0585793"
+    },
+    {
+      "path": "tools/analyze_selector_source.py",
+      "bytes": 3011,
+      "sha256": "7b801a3f6c8c996d992be96f1d0892992989cd5cf06615d78d20c280c0d834bc"
+    },
+    {
+      "path": "inputs/r27-selector-source-study.md",
+      "bytes": 9233,
+      "sha256": "54e1b8e940ddaf086d4d34139847824a61a8f67d2f9b05e2f25b144ffa93eb0b"
+    },
+    {
+      "path": "cad/fusion/R27_source_cycle.png",
+      "bytes": 331393,
+      "sha256": "fa4c195ebb1bc19b9f109008147adc3a02fcf2a621ce1ccd90b7a6984badb63f"
+    },
+    {
+      "path": "cad/reference/joelg-push-push/cloud-status.json",
+      "bytes": 211,
+      "sha256": "11c36371c66f9c61dfb8d1e0e560eb61124cf8f7ab25e8c91921c2acef4527e4"
+    }
+  ],
+  "cloud": {
+    "name": "AgentDock_R27_Selector_Source_Study",
+    "is_modified": false,
+    "saved": true,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:iEU1bnDnTmKerkjQBMD4Tg",
+    "version": 1,
+    "processing_complete": true
+  },
+  "r26_model_hashes_unchanged": true
+}

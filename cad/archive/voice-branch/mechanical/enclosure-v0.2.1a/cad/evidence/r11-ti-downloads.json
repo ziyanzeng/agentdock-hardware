@@ -1,0 +1,78 @@
+[
+  {
+    "bom_mpn": "SN74LVC125AD",
+    "displayed_mpn": "SN74LVC125AD",
+    "classification": "exact",
+    "official_product_url": "https://www.ti.com/product/SN74LVC125A",
+    "download_page": "https://vendor.ultralibrarian.com/TI/embedded/?gpn=SN74LVC125A&package=D&pin=14",
+    "retrieved_utc": "2026-10-25T22:03:32.625529+00:00",
+    "archive_sha256": "d588ec79ee3f9f271341655beedbf0ce0305489436e5291872b33966d788b725",
+    "models": [
+      {
+        "file": "vendor/ti-ultralibrarian/SN74LVC125AD/D0014A.stp",
+        "sha256": "bf9112576a5c64b5b450fc4ca996247ce4f2e4a825a44dafc2453e0dfe2be627",
+        "bytes": 192480
+      }
+    ],
+    "integrated": true,
+    "license": "User accepted TI-sponsored Ultra Librarian batch terms; integrate in design, do not redistribute standalone commercial library.",
+    "integration_revision": "R11"
+  },
+  {
+    "bom_mpn": "TPS259630DDAR",
+    "displayed_mpn": "TPS259620DDAR",
+    "classification": "family_package_linked",
+    "official_product_url": "https://www.ti.com/product/TPS2596",
+    "download_page": "https://vendor.ultralibrarian.com/TI/embedded/?gpn=TPS2596&package=DDA&pin=8",
+    "retrieved_utc": "2026-10-25T22:03:32.627073+00:00",
+    "archive_sha256": "1e971e3d1a31deef0a6645bacf318c19d86674f72dd84be61bb6d39cce62013e",
+    "models": [
+      {
+        "file": "vendor/ti-ultralibrarian/TPS259630DDAR/DDA0008E.stp",
+        "sha256": "61303330d3383c2a1001c5c56c8834eb66a39135d1d5ef496a460ee145437484",
+        "bytes": 181966
+      }
+    ],
+    "integrated": true,
+    "license": "User accepted TI-sponsored Ultra Librarian batch terms; integrate in design, do not redistribute standalone commercial library.",
+    "integration_revision": "R11"
+  },
+  {
+    "bom_mpn": "TPS2553DBVR-1",
+    "displayed_mpn": "TPS2553DBVR-1",
+    "classification": "exact",
+    "official_product_url": "https://www.ti.com/product/TPS2553-1",
+    "download_page": "https://vendor.ultralibrarian.com/TI/embedded/?gpn=TPS2553-1&package=DBV&pin=6",
+    "retrieved_utc": "2026-10-25T22:03:32.627897+00:00",
+    "archive_sha256": "aac1c5cb8ee72999dd8403f5bd630d01142b3a96a61fe78cee23bc677564e7e7",
+    "models": [
+      {
+        "file": "vendor/ti-ultralibrarian/TPS2553DBVR-1/DBV0006A.stp",
+        "sha256": "af293fd7b80c034c3d5d82691b1cf848edbb4728162c2b319a70a4d62ffc0431",
+        "bytes": 122634
+      }
+    ],
+    "integrated": true,
+    "license": "User accepted TI-sponsored Ultra Librarian batch terms; integrate in design, do not redistribute standalone commercial library.",
+    "integration_revision": "R11"
+  },
+  {
+    "bom_mpn": "TPD2E2U06DRLR",
+    "displayed_mpn": "TPD2E2U06DRLR",
+    "classification": "exact",
+    "official_product_url": "https://www.ti.com/product/TPD2E2U06",
+    "download_page": "https://vendor.ultralibrarian.com/TI/embedded/?gpn=TPD2E2U06&package=DRL&pin=5",
+    "retrieved_utc": "2026-10-25T23:11:41.199060+00:00",
+    "archive_sha256": "a0767147c36f8133f39513a606921dd48c93e77f0b3238e3887ed4c1c10275f9",
+    "models": [
+      {
+        "file": "vendor/ti-ultralibrarian/TPD2E2U06DRLR/DRL0005A.stp",
+        "sha256": "158208a86404f25fa8467abd3beed47cc413e6a10c21e36a488a3abe6530bff2",
+        "bytes": 119238
+      }
+    ],
+    "integrated": true,
+    "license": "TI-sponsored Ultra Librarian batch terms accepted by user; design integration only, no standalone commercial library.",
+    "integration_revision": "R11"
+  }
+]

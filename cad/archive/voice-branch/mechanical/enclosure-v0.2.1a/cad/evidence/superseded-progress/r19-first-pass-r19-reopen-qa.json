@@ -1,0 +1,1561 @@
+{
+  "revision": "R19",
+  "new_body_count": 123,
+  "other_body_count": 2495,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 577,
+    "interferences": [
+      {
+        "a": "AD-R19_GEAR_IDLER_S1:1/IDLER_24T",
+        "b": "AD-MP-003_LID_L:1/Lid_panel",
+        "volume_mm3": 17.135657301936785,
+        "bounds_mm": {
+          "min": [
+            7.1248956233775385,
+            131.5470011044985,
+            68.0
+          ],
+          "max": [
+            7.549999999999999,
+            157.5470011044985,
+            71.0
+          ]
+        }
+      },
+      {
+        "a": "AD-R19_IDLER_SHOULDER_S1:1/AD-HW-M5_IDLER_SHOULDER_FASTENER/M5_smooth_shoulder",
+        "b": "AD-MP-003_LID_L:1/Lid_panel",
+        "volume_mm3": 9.420438975496984,
+        "bounds_mm": {
+          "min": [
+            3.6249999999999893,
+            140.5470011044985,
+            68.0
+          ],
+          "max": [
+            4.049999999999994,
+            148.5470011044985,
+            71.0
+          ]
+        }
+      },
+      {
+        "a": "AD-R19_GEAR_IDLER_S2:1/IDLER_24T",
+        "b": "AD-MP-003_LID_L:1/Lid_panel",
+        "volume_mm3": 7.737888453665229,
+        "bounds_mm": {
+          "min": [
+            127.12489562337758,
+            131.5470011044985,
+            68.0
+          ],
+          "max": [
+            127.55000000000001,
+            157.5470011044985,
+            69.2
+          ]
+        }
+      },
+      {
+        "a": "AD-R19_GEAR_IDLER_S2:1/IDLER_24T",
+        "b": "AD-MP-004_LID_R:1/Lid_panel",
+        "volume_mm3": 7.908697297552663,
+        "bounds_mm": {
+          "min": [
+            127.12489562337757,
+            132.13045692452846,
+            69.50000000000001
+          ],
+          "max": [
+            127.55000000000003,
+            156.63828850055222,
+            71.0
+          ]
+        }
+      },
+      {
+        "a": "AD-R19_IDLER_SHOULDER_S2:1/AD-HW-M5_IDLER_SHOULDER_FASTENER/M5_smooth_shoulder",
+        "b": "AD-MP-003_LID_L:1/Lid_panel",
+        "volume_mm3": 4.050868906223713,
+        "bounds_mm": {
+          "min": [
+            123.62500000000003,
+            140.5470011044985,
+            68.0
+          ],
+          "max": [
+            124.05000000000001,
+            148.5470011044985,
+            69.2
+          ]
+        }
+      },
+      {
+        "a": "AD-R19_IDLER_SHOULDER_S2:1/AD-HW-M5_IDLER_SHOULDER_FASTENER/M5_smooth_shoulder",
+        "b": "AD-MP-004_LID_R:1/Lid_panel",
+        "volume_mm3": 4.387476860149,
+        "bounds_mm": {
+          "min": [
+            123.62500000000004,
+            140.73970870996217,
+            69.50000000000001
+          ],
+          "max": [
+            124.05000000000001,
+            148.3542934990348,
+            71.0
+          ]
+        }
+      },
+      {
+        "a": "AD-R19_GEAR_IDLER_S3:1/IDLER_24T",
+        "b": "AD-MP-004_LID_R:1/Lid_panel",
+        "volume_mm3": 17.13565730192657,
+        "bounds_mm": {
+          "min": [
+            247.1248956233775,
+            131.5470011044985,
+            68.0
+          ],
+          "max": [
+            247.55,
+            157.5470011044985,
+            71.0
+          ]
+        }
+      },
+      {
+        "a": "AD-R19_IDLER_SHOULDER_S3:1/AD-HW-M5_IDLER_SHOULDER_FASTENER/M5_smooth_shoulder",
+        "b": "AD-MP-004_LID_R:1/Lid_panel",
+        "volume_mm3": 9.420438975497078,
+        "bounds_mm": {
+          "min": [
+            243.62499999999997,
+            140.5470011044985,
+            68.0
+          ],
+          "max": [
+            244.05,
+            148.5470011044985,
+            71.0
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  "new_pair_errors": [],
+  "cross_component_intersections": [
+    {
+      "a": "AD-R19_FRAME_S1:1/Continuous_frame",
+      "b": "AD-R19_CAP_SCREW_R_S1_1:1/Source_2",
+      "volume_mm3": 0.0132323882569322,
+      "bounds_mm": {
+        "min": [
+          102.05,
+          125.78999999999996,
+          95.7223238031622
+        ],
+        "max": [
+          102.11000000000001,
+          128.21,
+          98.14232380316224
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_FRAME_S1:1/Continuous_frame",
+      "b": "AD-R19_CAP_SCREW_R_S1_2:1/Source_2",
+      "volume_mm3": 0.0132323882569322,
+      "bounds_mm": {
+        "min": [
+          102.05,
+          125.78999999999996,
+          114.72232380316217
+        ],
+        "max": [
+          102.11000000000001,
+          128.21,
+          117.14232380316221
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_FRAME_S2:1/Continuous_frame",
+      "b": "AD-R19_CAP_SCREW_R_S2_1:1/Source_2",
+      "volume_mm3": 0.013232388256934152,
+      "bounds_mm": {
+        "min": [
+          222.05,
+          125.78999999999996,
+          95.7223238031622
+        ],
+        "max": [
+          222.11000000000007,
+          128.21,
+          98.14232380316224
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_FRAME_S2:1/Continuous_frame",
+      "b": "AD-R19_CAP_SCREW_R_S2_2:1/Source_2",
+      "volume_mm3": 0.013232388256934152,
+      "bounds_mm": {
+        "min": [
+          222.05,
+          125.78999999999996,
+          114.72232380316217
+        ],
+        "max": [
+          222.11000000000007,
+          128.21,
+          117.14232380316221
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_FRAME_S3:1/Continuous_frame",
+      "b": "AD-R19_CAP_SCREW_R_S3_1:1/Source_2",
+      "volume_mm3": 0.013232388256917119,
+      "bounds_mm": {
+        "min": [
+          342.04999999999995,
+          125.79,
+          95.72232380316223
+        ],
+        "max": [
+          342.11,
+          128.20999999999998,
+          98.1423238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_FRAME_S3:1/Continuous_frame",
+      "b": "AD-R19_CAP_SCREW_R_S3_2:1/Source_2",
+      "volume_mm3": 0.013232388256917119,
+      "bounds_mm": {
+        "min": [
+          342.04999999999995,
+          125.79,
+          114.72232380316221
+        ],
+        "max": [
+          342.11,
+          128.20999999999998,
+          117.14232380316218
+        ]
+      }
+    }
+  ],
+  "same_component_intersections": [
+    {
+      "a": "AD-R19_CAP_SCREW_L_S1_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S1_1:1/Source_1",
+      "volume_mm3": 0.9672050178736312,
+      "bounds_mm": {
+        "min": [
+          9.75080519524194,
+          126.19999999999999,
+          96.13232380316221
+        ],
+        "max": [
+          10.689999999999994,
+          127.8,
+          97.7514693657348
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S1_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S1_1:1/Source_2",
+      "volume_mm3": 2.3147065817117243,
+      "bounds_mm": {
+        "min": [
+          9.75080519523845,
+          125.9961801625,
+          95.9488833943141
+        ],
+        "max": [
+          10.899999999999995,
+          128.00381983749998,
+          97.95324118137117
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S1_1:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_L_S1_1:1/Source_2",
+      "volume_mm3": 1.1193661324097866,
+      "bounds_mm": {
+        "min": [
+          9.699999999999996,
+          126.00999999999999,
+          95.94232380316221
+        ],
+        "max": [
+          10.689999999999994,
+          127.99,
+          97.92232380316221
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S1_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S1_2:1/Source_1",
+      "volume_mm3": 0.967205017873631,
+      "bounds_mm": {
+        "min": [
+          9.75080519524194,
+          126.19999999999999,
+          115.1323238031622
+        ],
+        "max": [
+          10.689999999999994,
+          127.8,
+          116.7514693657348
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S1_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S1_2:1/Source_2",
+      "volume_mm3": 2.3147065817117247,
+      "bounds_mm": {
+        "min": [
+          9.75080519523845,
+          125.9961801625,
+          114.9488833943141
+        ],
+        "max": [
+          10.899999999999995,
+          128.00381983749998,
+          116.95324118137115
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S1_2:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_L_S1_2:1/Source_2",
+      "volume_mm3": 1.1193661324097866,
+      "bounds_mm": {
+        "min": [
+          9.699999999999996,
+          126.00999999999999,
+          114.9423238031622
+        ],
+        "max": [
+          10.689999999999994,
+          127.99,
+          116.9223238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S1_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S1_1:1/Source_1",
+      "volume_mm3": 0.9668550587943462,
+      "bounds_mm": {
+        "min": [
+          102.10999999999999,
+          126.19999999999999,
+          96.11317824058959
+        ],
+        "max": [
+          103.04919480475805,
+          127.8,
+          97.73232380316222
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S1_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S1_1:1/Source_2",
+      "volume_mm3": 2.3147137689955537,
+      "bounds_mm": {
+        "min": [
+          101.89999999999999,
+          125.9961801625,
+          95.91140642495326
+        ],
+        "max": [
+          103.04919480476153,
+          128.00381983749998,
+          97.91576421201032
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S1_1:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_R_S1_1:1/Source_2",
+      "volume_mm3": 1.118263398660334,
+      "bounds_mm": {
+        "min": [
+          102.10999999999999,
+          126.00999999999999,
+          95.94232380316221
+        ],
+        "max": [
+          103.1,
+          127.99,
+          97.92232380316221
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S1_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S1_2:1/Source_1",
+      "volume_mm3": 0.9668550587943455,
+      "bounds_mm": {
+        "min": [
+          102.10999999999999,
+          126.19999999999999,
+          115.11317824058958
+        ],
+        "max": [
+          103.04919480475805,
+          127.8,
+          116.7323238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S1_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S1_2:1/Source_2",
+      "volume_mm3": 2.3147137689955537,
+      "bounds_mm": {
+        "min": [
+          101.89999999999999,
+          125.9961801625,
+          114.91140642495324
+        ],
+        "max": [
+          103.04919480476153,
+          128.00381983749998,
+          116.91576421201032
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S1_2:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_R_S1_2:1/Source_2",
+      "volume_mm3": 1.118263398660334,
+      "bounds_mm": {
+        "min": [
+          102.10999999999999,
+          126.00999999999999,
+          114.9423238031622
+        ],
+        "max": [
+          103.1,
+          127.99,
+          116.9223238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_DRUM_CLAMP_SCREW_S1:1/Source_0",
+      "b": "AD-R19_DRUM_CLAMP_SCREW_S1:1/Source_1",
+      "volume_mm3": 1.591041993473474,
+      "bounds_mm": {
+        "min": [
+          4.749999999999997,
+          123.0,
+          105.61317824058959
+        ],
+        "max": [
+          6.349999999999998,
+          123.99000000000001,
+          107.2323238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_INDEX_CLAMP_SCREW_S1:1/Source_0",
+      "b": "AD-R19_INDEX_CLAMP_SCREW_S1:1/Source_1",
+      "volume_mm3": 1.5910419934734747,
+      "bounds_mm": {
+        "min": [
+          105.55,
+          123.0,
+          105.6131782405896
+        ],
+        "max": [
+          107.15,
+          123.99000000000001,
+          107.2323238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S2_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S2_1:1/Source_1",
+      "volume_mm3": 0.9672050178736443,
+      "bounds_mm": {
+        "min": [
+          129.75080519524195,
+          126.19999999999999,
+          96.13232380316221
+        ],
+        "max": [
+          130.69000000000003,
+          127.8,
+          97.75146936573483
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S2_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S2_1:1/Source_2",
+      "volume_mm3": 2.314706581711536,
+      "bounds_mm": {
+        "min": [
+          129.75080519523848,
+          125.9961801625,
+          95.9488833943141
+        ],
+        "max": [
+          130.9,
+          128.00381983749998,
+          97.95324118137117
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S2_1:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_L_S2_1:1/Source_2",
+      "volume_mm3": 1.1193661324097999,
+      "bounds_mm": {
+        "min": [
+          129.70000000000002,
+          126.00999999999999,
+          95.94232380316221
+        ],
+        "max": [
+          130.69000000000003,
+          127.99,
+          97.92232380316221
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S2_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S2_2:1/Source_1",
+      "volume_mm3": 0.9672050178736471,
+      "bounds_mm": {
+        "min": [
+          129.75080519524195,
+          126.19999999999999,
+          115.1323238031622
+        ],
+        "max": [
+          130.69000000000003,
+          127.8,
+          116.75146936573482
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S2_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S2_2:1/Source_2",
+      "volume_mm3": 2.314706581711538,
+      "bounds_mm": {
+        "min": [
+          129.75080519523848,
+          125.9961801625,
+          114.9488833943141
+        ],
+        "max": [
+          130.9,
+          128.00381983749998,
+          116.95324118137115
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S2_2:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_L_S2_2:1/Source_2",
+      "volume_mm3": 1.1193661324097999,
+      "bounds_mm": {
+        "min": [
+          129.70000000000002,
+          126.00999999999999,
+          114.9423238031622
+        ],
+        "max": [
+          130.69000000000003,
+          127.99,
+          116.9223238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S2_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S2_1:1/Source_1",
+      "volume_mm3": 0.9668550587942799,
+      "bounds_mm": {
+        "min": [
+          222.11,
+          126.19999999999999,
+          96.11317824058963
+        ],
+        "max": [
+          223.04919480475806,
+          127.8,
+          97.73232380316222
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S2_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S2_1:1/Source_2",
+      "volume_mm3": 2.3147137689954835,
+      "bounds_mm": {
+        "min": [
+          221.9,
+          125.9961801625,
+          95.91140642495326
+        ],
+        "max": [
+          223.04919480476158,
+          128.00381983749998,
+          97.91576421201032
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S2_1:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_R_S2_1:1/Source_2",
+      "volume_mm3": 1.118263398660302,
+      "bounds_mm": {
+        "min": [
+          222.11,
+          126.00999999999999,
+          95.94232380316221
+        ],
+        "max": [
+          223.10000000000002,
+          127.99,
+          97.92232380316221
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S2_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S2_2:1/Source_1",
+      "volume_mm3": 0.9668550587942765,
+      "bounds_mm": {
+        "min": [
+          222.11,
+          126.19999999999999,
+          115.1131782405896
+        ],
+        "max": [
+          223.04919480475806,
+          127.8,
+          116.7323238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S2_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S2_2:1/Source_2",
+      "volume_mm3": 2.3147137689954835,
+      "bounds_mm": {
+        "min": [
+          221.9,
+          125.9961801625,
+          114.91140642495324
+        ],
+        "max": [
+          223.04919480476158,
+          128.00381983749998,
+          116.91576421201032
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S2_2:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_R_S2_2:1/Source_2",
+      "volume_mm3": 1.118263398660302,
+      "bounds_mm": {
+        "min": [
+          222.11,
+          126.00999999999999,
+          114.9423238031622
+        ],
+        "max": [
+          223.10000000000002,
+          127.99,
+          116.9223238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_DRUM_CLAMP_SCREW_S2:1/Source_0",
+      "b": "AD-R19_DRUM_CLAMP_SCREW_S2:1/Source_1",
+      "volume_mm3": 1.5910419934734727,
+      "bounds_mm": {
+        "min": [
+          124.75000000000001,
+          123.0,
+          105.6131782405896
+        ],
+        "max": [
+          126.35000000000002,
+          123.99000000000001,
+          107.2323238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_INDEX_CLAMP_SCREW_S2:1/Source_0",
+      "b": "AD-R19_INDEX_CLAMP_SCREW_S2:1/Source_1",
+      "volume_mm3": 1.591041993473466,
+      "bounds_mm": {
+        "min": [
+          225.55000000000004,
+          123.0,
+          105.6131782405896
+        ],
+        "max": [
+          227.15,
+          123.99000000000001,
+          107.2323238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S3_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S3_1:1/Source_1",
+      "volume_mm3": 0.967205017873615,
+      "bounds_mm": {
+        "min": [
+          249.75080519524198,
+          126.19999999999999,
+          96.13232380316221
+        ],
+        "max": [
+          250.69000000000003,
+          127.8,
+          97.7514693657348
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S3_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S3_1:1/Source_2",
+      "volume_mm3": 2.3147065817121972,
+      "bounds_mm": {
+        "min": [
+          249.75080519523846,
+          125.9961801625,
+          95.9488833943141
+        ],
+        "max": [
+          250.90000000000003,
+          128.00381983749998,
+          97.95324118137117
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S3_1:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_L_S3_1:1/Source_2",
+      "volume_mm3": 1.119366132409761,
+      "bounds_mm": {
+        "min": [
+          249.70000000000002,
+          126.00999999999999,
+          95.94232380316221
+        ],
+        "max": [
+          250.69000000000003,
+          127.99,
+          97.92232380316221
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S3_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S3_2:1/Source_1",
+      "volume_mm3": 0.9672050178736146,
+      "bounds_mm": {
+        "min": [
+          249.75080519524198,
+          126.19999999999999,
+          115.1323238031622
+        ],
+        "max": [
+          250.69000000000003,
+          127.8,
+          116.7514693657348
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S3_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_L_S3_2:1/Source_2",
+      "volume_mm3": 2.3147065817121972,
+      "bounds_mm": {
+        "min": [
+          249.75080519523846,
+          125.9961801625,
+          114.9488833943141
+        ],
+        "max": [
+          250.90000000000003,
+          128.00381983749998,
+          116.95324118137115
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_L_S3_2:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_L_S3_2:1/Source_2",
+      "volume_mm3": 1.119366132409761,
+      "bounds_mm": {
+        "min": [
+          249.70000000000002,
+          126.00999999999999,
+          114.9423238031622
+        ],
+        "max": [
+          250.69000000000003,
+          127.99,
+          116.9223238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S3_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S3_1:1/Source_1",
+      "volume_mm3": 0.9668550587942834,
+      "bounds_mm": {
+        "min": [
+          342.11000000000007,
+          126.19999999999999,
+          96.11317824058959
+        ],
+        "max": [
+          343.0491948047581,
+          127.8,
+          97.73232380316222
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S3_1:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S3_1:1/Source_2",
+      "volume_mm3": 2.3147137689954387,
+      "bounds_mm": {
+        "min": [
+          341.90000000000003,
+          125.9961801625,
+          95.91140642495326
+        ],
+        "max": [
+          343.04919480476156,
+          128.00381983749998,
+          97.91576421201032
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S3_1:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_R_S3_1:1/Source_2",
+      "volume_mm3": 1.1182633986602841,
+      "bounds_mm": {
+        "min": [
+          342.11000000000007,
+          126.00999999999999,
+          95.94232380316221
+        ],
+        "max": [
+          343.1,
+          127.99,
+          97.92232380316221
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S3_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S3_2:1/Source_1",
+      "volume_mm3": 0.9668550587942816,
+      "bounds_mm": {
+        "min": [
+          342.11000000000007,
+          126.19999999999999,
+          115.11317824058958
+        ],
+        "max": [
+          343.0491948047581,
+          127.8,
+          116.7323238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S3_2:1/Source_0",
+      "b": "AD-R19_CAP_SCREW_R_S3_2:1/Source_2",
+      "volume_mm3": 2.3147137689954387,
+      "bounds_mm": {
+        "min": [
+          341.90000000000003,
+          125.9961801625,
+          114.91140642495324
+        ],
+        "max": [
+          343.04919480476156,
+          128.00381983749998,
+          116.91576421201032
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_CAP_SCREW_R_S3_2:1/Source_1",
+      "b": "AD-R19_CAP_SCREW_R_S3_2:1/Source_2",
+      "volume_mm3": 1.1182633986602841,
+      "bounds_mm": {
+        "min": [
+          342.11000000000007,
+          126.00999999999999,
+          114.9423238031622
+        ],
+        "max": [
+          343.1,
+          127.99,
+          116.9223238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_DRUM_CLAMP_SCREW_S3:1/Source_0",
+      "b": "AD-R19_DRUM_CLAMP_SCREW_S3:1/Source_1",
+      "volume_mm3": 1.5910419934734656,
+      "bounds_mm": {
+        "min": [
+          244.75,
+          123.0,
+          105.6131782405896
+        ],
+        "max": [
+          246.34999999999997,
+          123.99000000000001,
+          107.2323238031622
+        ]
+      }
+    },
+    {
+      "a": "AD-R19_INDEX_CLAMP_SCREW_S3:1/Source_0",
+      "b": "AD-R19_INDEX_CLAMP_SCREW_S3:1/Source_1",
+      "volume_mm3": 1.5910419934734714,
+      "bounds_mm": {
+        "min": [
+          345.55000000000007,
+          123.0,
+          105.6131782405896
+        ],
+        "max": [
+          347.15000000000003,
+          123.99000000000001,
+          107.2323238031622
+        ]
+      }
+    }
+  ],
+  "physical_validation": false,
+  "parts": [
+    {
+      "name": "AD-R19_FRAME_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_L_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S1_1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S1_1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S1_2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S1_2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_R_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S1_1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S1_1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S1_2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S1_2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_BEARING_L_S1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_BEARING_R_S1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_D_SHAFT_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_L_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_R_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_GEAR_MOTOR_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_GEAR_IDLER_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_GEAR_DRUM_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_SCREW_S1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_NUT_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_IDLER_SHOULDER_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_INDEX_HUB_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_SCREW_S1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_NUT_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_FRAME_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_L_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S2_1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S2_1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S2_2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S2_2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_R_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S2_1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S2_1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S2_2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S2_2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_BEARING_L_S2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_BEARING_R_S2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_D_SHAFT_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_L_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_R_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_GEAR_MOTOR_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_GEAR_IDLER_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_GEAR_DRUM_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_SCREW_S2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_NUT_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_IDLER_SHOULDER_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_INDEX_HUB_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_SCREW_S2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_NUT_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_FRAME_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_L_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S3_1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S3_1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S3_2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S3_2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_R_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S3_1",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S3_1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S3_2",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S3_2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_BEARING_L_S3",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_BEARING_R_S3",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_D_SHAFT_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_L_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_R_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_GEAR_MOTOR_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_GEAR_IDLER_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_GEAR_DRUM_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_SCREW_S3",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_NUT_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_IDLER_SHOULDER_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_INDEX_HUB_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_SCREW_S3",
+      "bodies": 3,
+      "lumps": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_NUT_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    }
+  ],
+  "connected_printed_parts_pass": true,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_invariants_pass": true,
+  "nominal_review_pass": false,
+  "service_and_motion_checks_complete": false,
+  "review_check_pass": false
+}

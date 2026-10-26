@@ -1,0 +1,170 @@
+{
+  "revision": "R17",
+  "recorded_utc": "2026-10-26T02:47:45.537638+00:00",
+  "complete_model_goal_achieved": false,
+  "review_geometry_checks_pass": true,
+  "physical_validation": false,
+  "open_interfaces": [
+    "AD-ICD-FFC-001",
+    "AD-ICD-SW-001"
+  ],
+  "cloud": {
+    "document": "AgentDock_R17_Frame_Base_Fastening",
+    "saved": true,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:t8NWEA7YQkOKZByHz0Wgkg",
+    "version": 1,
+    "cloud_processing_complete": true
+  },
+  "retained_R16_model_hashes_verified": [
+    {
+      "file": "cad/fusion/AgentDock_R16_Tactile_Switches.f3d",
+      "bytes": 22362794,
+      "sha256": "c8203bd51912c920cc46b92276273eb0d5fa149c00f65a69f2d9ffa04d7aba03"
+    },
+    {
+      "file": "cad/fusion/AgentDock_R16_Tactile_Switches.step",
+      "bytes": 87231192,
+      "sha256": "f8bc727acd84ae1f075b7cbd900651c6958b0091ceef1f5d6cd412f32fa68b3f"
+    }
+  ],
+  "original_html_sha256_verified": true,
+  "visually_reviewed": [
+    "R17_front.png",
+    "R17_bottom.png",
+    "R17_single_module.png",
+    "R17_frame_base.png",
+    "R17_fastener_section.png"
+  ],
+  "files": [
+    {
+      "file": "cad/fusion/AgentDock_R17_Frame_Base_Fastening.f3d",
+      "bytes": 23555117,
+      "sha256": "c969af952dc804c1ef595ee87300ff9b3f242d8e28be0b48299dea3d00a18601"
+    },
+    {
+      "file": "cad/fusion/AgentDock_R17_Frame_Base_Fastening.step",
+      "bytes": 92505988,
+      "sha256": "6ddb96663fc4521a75bb17c5ddc212102370790e63747bc5ca73572eb7d63b86"
+    },
+    {
+      "file": "cad/fusion/r17-active-document.json",
+      "bytes": 196,
+      "sha256": "7e79553ecbbfe65d264c258c9c228a56899cd67766f3dfd2d21246b64b2ef6f9"
+    },
+    {
+      "file": "cad/fusion/r17-inspection.json",
+      "bytes": 30495,
+      "sha256": "40b4329cc9bed470aee85d8d1d95c701076b0ade02c9d0634e631befd3ee5a4c"
+    },
+    {
+      "file": "cad/fusion/r17-integration.json",
+      "bytes": 14003,
+      "sha256": "f9009c4e4eb8eda4df06913658f6bb7bfb3b5ac16cd0b9a9ae72e0951c1260ce"
+    },
+    {
+      "file": "cad/fusion/r17-reopen-qa.json",
+      "bytes": 95277,
+      "sha256": "e9900e1110a8c997e30fe0495f2ad0ee4ea5aaff924783b956e4f5d7366821db"
+    },
+    {
+      "file": "cad/evidence/r17-hardware-sources.json",
+      "bytes": 1591,
+      "sha256": "be3a716b471a1f720ec44034439ce3f00e50a18b473cfb6f39cf8e74cce0e4bb"
+    },
+    {
+      "file": "cad/evidence/r17-repository-check.json",
+      "bytes": 791,
+      "sha256": "faae0bbf092887bc5c959925c6f750157311b233e129f37c586558870a72b8ce"
+    },
+    {
+      "file": "cad/evidence/r17-completion-audit.json",
+      "bytes": 22206,
+      "sha256": "99cc935ba595bdf78af61e5f4c7ab196f7c805a503815c3be894c2985a05d5ee"
+    },
+    {
+      "file": "cad/vendor/r17-hardware/Wurth_40243_10_M3x10.stp",
+      "bytes": 555725,
+      "sha256": "8594eae2a95ed11856411b16124b2d4bfa32d5e16c5d351b05a9bff04870d667"
+    },
+    {
+      "file": "inputs/r17-frame-fastening.md",
+      "bytes": 10052,
+      "sha256": "1c35af09a0e8feefdbbd7706f682c6bb77f08f80f9fc3c8705ccc14be627ce81"
+    },
+    {
+      "file": "cad/README.md",
+      "bytes": 11682,
+      "sha256": "e855cc37d123e59ad328326c9da244fc9ee06e746d2c1b9964c7b9c2a138a273"
+    },
+    {
+      "file": "cad/README.zh-CN.md",
+      "bytes": 10646,
+      "sha256": "5f7658e490334df061a8a2a2cd3b80cf9d22b15ddce424aaa80151f8b85c7e00"
+    },
+    {
+      "file": "inputs/content.json",
+      "bytes": 81762,
+      "sha256": "18f38d93d0e449bf0af1d38534b0a5a69a711ccc7e1f0b270873cc1558f7230b"
+    },
+    {
+      "file": "cad/bom-cad-register.json",
+      "bytes": 51097,
+      "sha256": "50b0125a69690101ca1739f203a005277c9fcb399f8ce04970ddb4f245cb9450"
+    },
+    {
+      "file": "tools/AgentDockR01/r17_frame.py",
+      "bytes": 17641,
+      "sha256": "9fae502375954a210ab829a75f2cb2a31acdb04b43ea1b702762aa06efabbb91"
+    },
+    {
+      "file": "tools/AgentDockR01/AgentDockR01.py",
+      "bytes": 67966,
+      "sha256": "4fdd164f34dd47b1cca19aae4f2764ba3992ca11ba7e120c48b35b334e832121"
+    },
+    {
+      "file": "cad/fusion/R17_bottom.png",
+      "bytes": 38490,
+      "sha256": "bd1b2405f9d7d1c68108350127a3d78ac6fd7e41eb36779b1395ad9ce3fc1e98"
+    },
+    {
+      "file": "cad/fusion/R17_fastener_section.png",
+      "bytes": 61826,
+      "sha256": "8620a4f99b58af4d6fdb60d4c834283d308a315524050c31b8e35b90db0e5d35"
+    },
+    {
+      "file": "cad/fusion/R17_frame_base.png",
+      "bytes": 411500,
+      "sha256": "72fa88f0bdae3784a66c95ca19ecc96b7a5f76e119106c528c592f624426a4e6"
+    },
+    {
+      "file": "cad/fusion/R17_front.png",
+      "bytes": 138055,
+      "sha256": "6178a708f4471d7999576eddcda34a75989ace422f47bb8f01e69e1977af9c72"
+    },
+    {
+      "file": "cad/fusion/R17_iso.png",
+      "bytes": 477613,
+      "sha256": "b3dfa8b28fe7537036736a8261e70645409fd2aed5e7cb631f9506b0e8b292c9"
+    },
+    {
+      "file": "cad/fusion/R17_review.png",
+      "bytes": 138058,
+      "sha256": "dae9d3c629849b40df1deed58bc69ae1d7a72d5522a5ed9b219a9da8601f1c03"
+    },
+    {
+      "file": "cad/fusion/R17_right.png",
+      "bytes": 78667,
+      "sha256": "f92db50415951811c24965450501b3d3c0fce64f56d93a84cd5f31c932ed3ce5"
+    },
+    {
+      "file": "cad/fusion/R17_single_module.png",
+      "bytes": 459235,
+      "sha256": "ddd57c5c96d31951abd65e25c226039d6c22fc2bb72f7914404ed2de68c7d372"
+    },
+    {
+      "file": "cad/fusion/R17_top.png",
+      "bytes": 223927,
+      "sha256": "4e2017ac1c8d8d2224934df05d9e8ede13a4058a259547189a9eb06649dfe400"
+    }
+  ]
+}

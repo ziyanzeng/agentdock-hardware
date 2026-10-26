@@ -1,0 +1,811 @@
+{
+  "revision": "R03",
+  "status": "created_pending_static_and_motion_review",
+  "source_flap_width_mm": 30,
+  "flap_width_target_mm": 82,
+  "half_span_extension_mm": 26,
+  "slot_pitch_mm": 120,
+  "nominal_hall_face_gap_mm": 1.7,
+  "lead_bend_angle_deg": 90,
+  "lead_bend_center_radius_target_mm": 1,
+  "lead_straight_before_bend_target_mm": 5.175,
+  "hall_board_plane": "YZ; long edge extends rearwards; connector faces inward behind drum",
+  "unvalidated": [
+    "lead forming process",
+    "harness mating volume",
+    "widened flap stiffness and release",
+    "magnetic gap margin",
+    "transmission backlash and phase"
+  ],
+  "components": [
+    {
+      "name": "support L_00",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "support R_01",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "bridge_24_03",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "axle_04",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "gear_axle_05",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "gear-stepper_06",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flapholder_24_07",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flapholder_24_08",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_09",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_10",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_11",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_12",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_13",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_14",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_15",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_16",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_17",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_18",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_19",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_20",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_21",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_22",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_23",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_24",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_25",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_26",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_27",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_28",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_29",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_30",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_31",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "flap_24_32",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "bearing_33",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "bearing_34",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "28BYJ-48-stepper_35",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "AD-MP-025_IDLER_GEAR_ROUND_BORE",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "AD-HW-M5_IDLER_SHOULDER_FASTENER",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "AD-MP-022_DRUM_SIDE_INDEX_CARRIER",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "AD-EC-9098_DIAMETRIC_MAGNET",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "AD-MP-023_MAGNET_POCKET_RETAINER",
+      "evidence_class": "AUTHOR_GEOMETRY_AXIAL_SPAN_ADAPTED_82MM"
+    },
+    {
+      "name": "AD-MP-031_WIDE_MODULE_MOTOR_AND_BEARING_FRAME",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-PCB-HALL_VERTICAL_RECESSED",
+      "evidence_class": "NATIVE_PCB_WITH_PACKAGE_MODELS"
+    },
+    {
+      "name": "AD-EC-DRV5023_LPG_90DEG_FORMED",
+      "evidence_class": "TI_NOMINAL_PACKAGE_CUSTOM_FORMING_TARGET"
+    },
+    {
+      "name": "AD-MP-032_HALL_FIXED_SHELF",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-MP-033_HALL_RECESSED_CARRIAGE",
+      "evidence_class": "SLIDING_CARRIAGE_WITH_SEPARATE_FIXED_SHELF"
+    },
+    {
+      "name": "AD-MP-034_HALL_REAR_COVER",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    }
+  ],
+  "nominal_mechanism_width_mm": 114.9,
+  "display_to_slot_pitch_ratio": 0.6833333333333333,
+  "lead_neutral_length_target_mm": 10.685796326794897,
+  "parts": [
+    {
+      "name": "support L_00",
+      "min_mm": [
+        -45.000002041458806,
+        116.99999988079036,
+        99.0030381107237
+      ],
+      "max_mm": [
+        -41.00000204145882,
+        136.99999988079034,
+        155.00303799152368
+      ]
+    },
+    {
+      "name": "support R_01",
+      "min_mm": [
+        40.99999795854117,
+        116.99999988079034,
+        99.0030381107237
+      ],
+      "max_mm": [
+        44.99999795854117,
+        136.9999998807903,
+        155.00303799152368
+      ]
+    },
+    {
+      "name": "bridge_24_03",
+      "min_mm": [
+        -47.00000215321752,
+        106.9619996590253,
+        142.00303812564908
+      ],
+      "max_mm": [
+        46.99999784678248,
+        128.34999988079073,
+        155.0033425821456
+      ]
+    },
+    {
+      "name": "axle_04",
+      "min_mm": [
+        -49.00000204145891,
+        125.59999988079035,
+        125.60303813299998
+      ],
+      "max_mm": [
+        53.00000000000001,
+        128.4,
+        129.90303781270046
+      ]
+    },
+    {
+      "name": "gear_axle_05",
+      "min_mm": [
+        -53.52510437662238,
+        108.0000000000448,
+        108.00303813338107
+      ],
+      "max_mm": [
+        -45.52510437662238,
+        146.00000000004482,
+        146.0030381333811
+      ]
+    },
+    {
+      "name": "gear-stepper_06",
+      "min_mm": [
+        -47.52510437662245,
+        108.00004694835417,
+        36.00317676197786
+      ],
+      "max_mm": [
+        -45.52510437662245,
+        146.0000469483542,
+        74.00317676197785
+      ]
+    },
+    {
+      "name": "flapholder_24_07",
+      "min_mm": [
+        -40.50000204145894,
+        118.99999988035617,
+        119.00303813317197
+      ],
+      "max_mm": [
+        -39.00000204145894,
+        134.99999988035614,
+        135.003038133172
+      ]
+    },
+    {
+      "name": "flapholder_24_08",
+      "min_mm": [
+        38.99999795854109,
+        118.9999998803562,
+        119.00303813317197
+      ],
+      "max_mm": [
+        40.499997958541094,
+        134.9999998803562,
+        135.003038133172
+      ]
+    },
+    {
+      "name": "flap_24_09",
+      "min_mm": [
+        -41.00000204145882,
+        126.69381366935205,
+        133.1968520190254
+      ],
+      "max_mm": [
+        40.99999795854117,
+        140.82914765185765,
+        137.43269107545595
+      ]
+    },
+    {
+      "name": "flap_24_10",
+      "min_mm": [
+        -41.00000204145896,
+        128.432323704179,
+        133.03155610319607
+      ],
+      "max_mm": [
+        40.99999795854103,
+        142.93232368368984,
+        133.5315560920202
+      ]
+    },
+    {
+      "name": "flap_24_11",
+      "min_mm": [
+        -41.00000204145884,
+        125.06767606770919,
+        106.47452018363674
+      ],
+      "max_mm": [
+        40.99999795854116,
+        125.56767605653332,
+        120.97452016314762
+      ]
+    },
+    {
+      "name": "flap_24_12",
+      "min_mm": [
+        -41.00000204145877,
+        132.93701150147956,
+        116.21949996038344
+      ],
+      "max_mm": [
+        40.99999795854123,
+        140.6200241882877,
+        129.02686829471992
+      ]
+    },
+    {
+      "name": "flap_24_13",
+      "min_mm": [
+        -41.00000204145877,
+        133.02851785038007,
+        111.07071432983832
+      ],
+      "max_mm": [
+        40.99999795854123,
+        133.5285178392042,
+        125.5707143093492
+      ]
+    },
+    {
+      "name": "flap_24_14",
+      "min_mm": [
+        -41.00000204145873,
+        128.432323704179,
+        106.47452018363681
+      ],
+      "max_mm": [
+        40.99999795854126,
+        128.93232369300313,
+        120.97452016314769
+      ]
+    },
+    {
+      "name": "flap_24_15",
+      "min_mm": [
+        -41.000002041458856,
+        131.34619403214552,
+        108.15684400187175
+      ],
+      "max_mm": [
+        40.99999795854114,
+        131.84619402096965,
+        122.65684398138262
+      ]
+    },
+    {
+      "name": "flap_24_16",
+      "min_mm": [
+        -41.00000204145887,
+        129.94381371778064,
+        128.70255049622526
+      ],
+      "max_mm": [
+        40.999997958541115,
+        144.07914770028617,
+        132.93838955265582
+      ]
+    },
+    {
+      "name": "flap_24_17",
+      "min_mm": [
+        -41.00000204145889,
+        129.99999993437297,
+        107.12387293959299
+      ],
+      "max_mm": [
+        40.9999979585411,
+        130.4999999231971,
+        121.62387291910386
+      ]
+    },
+    {
+      "name": "flap_24_18",
+      "min_mm": [
+        -41.00000204145893,
+        131.25468768324436,
+        124.25772593587749
+      ],
+      "max_mm": [
+        40.999997958541066,
+        144.06205601758063,
+        131.94073862268598
+      ]
+    },
+    {
+      "name": "flap_24_19",
+      "min_mm": [
+        -41.00000204145891,
+        132.2756117061452,
+        119.99998986493239
+      ],
+      "max_mm": [
+        40.99999795854109,
+        142.882213405504,
+        130.60659156429156
+      ]
+    },
+    {
+      "name": "flap_24_20",
+      "min_mm": [
+        -41.000002041458785,
+        133.19381376620956,
+        113.17389036167032
+      ],
+      "max_mm": [
+        40.99999795854121,
+        137.42965282264035,
+        127.30922434417582
+      ]
+    },
+    {
+      "name": "flap_24_21",
+      "min_mm": [
+        -41.000002041458856,
+        132.37916509442385,
+        109.50303809964453
+      ],
+      "max_mm": [
+        40.99999795854114,
+        132.87916508324798,
+        124.0030380791554
+      ]
+    },
+    {
+      "name": "flap_24_22",
+      "min_mm": [
+        -41.000002041458785,
+        126.7499998859441,
+        106.2530380512154
+      ],
+      "max_mm": [
+        40.99999795854121,
+        127.24999987476824,
+        120.75303803072627
+      ]
+    },
+    {
+      "name": "flap_24_23",
+      "min_mm": [
+        -41.0000020414588,
+        123.49999983751559,
+        107.1238729395931
+      ],
+      "max_mm": [
+        40.99999795854119,
+        123.99999982633972,
+        121.62387291910397
+      ]
+    },
+    {
+      "name": "flap_24_24",
+      "min_mm": [
+        -41.000002041458785,
+        121.12083467746402,
+        109.50303809964365
+      ],
+      "max_mm": [
+        40.99999795854121,
+        121.62083466628815,
+        124.0030380791545
+      ]
+    },
+    {
+      "name": "flap_24_25",
+      "min_mm": [
+        -41.00000204145868,
+        120.47148192150777,
+        111.0707143298378
+      ],
+      "max_mm": [
+        40.999997958541314,
+        120.9714819103319,
+        125.57071430934867
+      ]
+    },
+    {
+      "name": "flap_24_26",
+      "min_mm": [
+        -41.0000020414588,
+        122.153805739743,
+        108.15684400187166
+      ],
+      "max_mm": [
+        40.99999795854119,
+        122.65380572856714,
+        122.65684398138254
+      ]
+    },
+    {
+      "name": "flap_24_27",
+      "min_mm": [
+        -41.00000204145875,
+        116.57034693807162,
+        113.17389036167032
+      ],
+      "max_mm": [
+        40.99999795854124,
+        120.80618599450264,
+        127.30922434417579
+      ]
+    },
+    {
+      "name": "flap_24_28",
+      "min_mm": [
+        -41.000002041458785,
+        121.06464846087187,
+        129.94685197059619
+      ],
+      "max_mm": [
+        40.99999795854121,
+        125.30048751730186,
+        144.08218595310188
+      ]
+    },
+    {
+      "name": "flap_24_29",
+      "min_mm": [
+        -41.000002041458856,
+        120.47148192150787,
+        128.43536195699474
+      ],
+      "max_mm": [
+        40.99999795854114,
+        120.971481910332,
+        142.93536193650564
+      ]
+    },
+    {
+      "name": "flap_24_30",
+      "min_mm": [
+        -41.00000204145887,
+        122.06229939084196,
+        131.25772593605998
+      ],
+      "max_mm": [
+        40.999997958541115,
+        129.7453120776501,
+        144.0650942703965
+      ]
+    },
+    {
+      "name": "flap_24_31",
+      "min_mm": [
+        -41.000002041458856,
+        123.39644644923655,
+        132.27864995896127
+      ],
+      "max_mm": [
+        40.99999795854114,
+        134.0030481485956,
+        142.88525165832021
+      ]
+    },
+    {
+      "name": "flap_24_32",
+      "min_mm": [
+        -41.00000204145877,
+        124.97616971880822,
+        132.94004975429527
+      ],
+      "max_mm": [
+        40.99999795854123,
+        137.78353805314455,
+        140.62306244110368
+      ]
+    },
+    {
+      "name": "bearing_33",
+      "min_mm": [
+        -45.000002041458806,
+        121.99999988079031,
+        122.00303813307544
+      ],
+      "max_mm": [
+        -41.0000020414588,
+        131.9999998807903,
+        132.00303813307545
+      ]
+    },
+    {
+      "name": "bearing_34",
+      "min_mm": [
+        40.99999795854109,
+        121.99999988079028,
+        122.00303813307544
+      ],
+      "max_mm": [
+        44.99999795854109,
+        131.99999988079028,
+        132.00303813307545
+      ]
+    },
+    {
+      "name": "28BYJ-48-stepper_35",
+      "min_mm": [
+        -51.00000083446506,
+        104.91958904698775,
+        26.95798652708004
+      ],
+      "max_mm": [
+        -22.000000834465045,
+        146.43958510079082,
+        61.11282233306244
+      ]
+    },
+    {
+      "name": "AD-MP-025_IDLER_GEAR_ROUND_BORE",
+      "min_mm": [
+        -47.525104376622465,
+        108.04327253946148,
+        72.04638583008241
+      ],
+      "max_mm": [
+        -45.525104376622465,
+        145.9568451645646,
+        109.95995845518561
+      ]
+    },
+    {
+      "name": "AD-HW-M5_IDLER_SHOULDER_FASTENER",
+      "min_mm": [
+        -51.025,
+        122.99999999999999,
+        87.00303813299999
+      ],
+      "max_mm": [
+        -38.025,
+        131.0,
+        95.003038133
+      ]
+    },
+    {
+      "name": "AD-MP-022_DRUM_SIDE_INDEX_CARRIER",
+      "min_mm": [
+        45.300000000000004,
+        117.0,
+        117.00303813299999
+      ],
+      "max_mm": [
+        52.0,
+        137.0,
+        137.003038133
+      ]
+    },
+    {
+      "name": "AD-EC-9098_DIAMETRIC_MAGNET",
+      "min_mm": [
+        48.80000000000001,
+        125.49999999999999,
+        132.5
+      ],
+      "max_mm": [
+        51.8,
+        128.5,
+        135.0
+      ]
+    },
+    {
+      "name": "AD-MP-023_MAGNET_POCKET_RETAINER",
+      "min_mm": [
+        48.00000000000001,
+        124.0,
+        136.5
+      ],
+      "max_mm": [
+        52.0,
+        130.0,
+        137.5
+      ]
+    },
+    {
+      "name": "AD-MP-031_WIDE_MODULE_MOTOR_AND_BEARING_FRAME",
+      "min_mm": [
+        -54.0,
+        98.0,
+        3.0000000000000004
+      ],
+      "max_mm": [
+        57.999999999999986,
+        147.0,
+        99.00999999999999
+      ]
+    },
+    {
+      "name": "AD-PCB-HALL_VERTICAL_RECESSED",
+      "min_mm": [
+        47.16499999999999,
+        131.75,
+        127.74999999999999
+      ],
+      "max_mm": [
+        58.70499999999999,
+        149.75,
+        139.75
+      ]
+    },
+    {
+      "name": "AD-EC-DRV5023_LPG_90DEG_FORMED",
+      "min_mm": [
+        53.5,
+        125.42500000000001,
+        131.75
+      ],
+      "max_mm": [
+        59.2,
+        134.97,
+        135.75
+      ]
+    },
+    {
+      "name": "AD-MP-032_HALL_FIXED_SHELF",
+      "min_mm": [
+        44.0,
+        132.0,
+        140.2
+      ],
+      "max_mm": [
+        52.5,
+        139.0,
+        142.2
+      ]
+    },
+    {
+      "name": "AD-MP-033_HALL_RECESSED_CARRIAGE",
+      "min_mm": [
+        45.0,
+        124.5,
+        126.00000000000001
+      ],
+      "max_mm": [
+        59.6,
+        151.5,
+        144.5
+      ]
+    },
+    {
+      "name": "AD-MP-034_HALL_REAR_COVER",
+      "min_mm": [
+        59.7,
+        124.5,
+        126.00000000000001
+      ],
+      "max_mm": [
+        60.900000000000006,
+        151.5,
+        141.50000000000003
+      ]
+    }
+  ],
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

@@ -1,0 +1,31 @@
+Baseline MPN,Still needed quantity,Route,School candidate,References,Historical fallback URL,Condition
+USB4085-GF-A,1,form_match,USB4085-GF-A,main:J2,https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/9859662,Exact connector.
+61300511121,1,school_headers,,main:J1,https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300511121/4846831,Confirm exact school supply or source externally; not a new order
+EEE-FK1A221P,1,exact_other_source,,main:C24,https://www.digikey.com/en/products/detail/panasonic-industry/EEE-FK1A221P/766151,Confirm exact school supply or source externally; not a new order
+61300611121,3,school_headers,,"main:J3, main:J4, main:J5",https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300611121/4846833,Confirm exact school supply or source externally; not a new order
+61300811121,3,school_headers,,"main:J6, main:J7, main:J8",https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300811121/4846839,Confirm exact school supply or source externally; not a new order
+61300311121,6,school_headers,,"main:J9, main:J10, main:J11, probe1:J1, probe2:J1, probe3:J1",https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300311121/4846825,Confirm exact school supply or source externally; not a new order
+LTST-C170KGKT,4,form_candidate,LTST-C171GKT,"main:D1, main:D2, main:D3, main:D4",https://www.digikey.com/en/products/detail/liteon/LTST-C170KGKT/386776,"D1-D4: verify land pattern, polarity and brightness at existing current."
+C0805C104K3RACTU,16,form_match,CC0805KRX7R9BB104,"main:C1, main:C2, main:C3, main:C4, main:C5, main:C6, main:C7, main:C15, main:C11, probe1:C1, probe2:C1, probe3:C1, main:C25, main:C29, main:C31, main:C32",https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167,"100nF, X7R, 0805, 50V school part exceeds baseline 25V rating."
+C0805C475J3RACTU,1,form_candidate,CL21A475KAQNNNE,main:C8,https://www.digikey.com/en/products/detail/kemet/C0805C475J3RACTU/12700961,C8: X5R instead of X7R; review temperature and effective capacitance.
+C0805C105K3RACTU,6,form_match,CL21B105KAFNNNE,"main:C9, main:C10, main:C17, main:C18, main:C23, main:C27",https://www.digikey.com/en/products/detail/kemet/C0805C105K3RACTU/3471727,"1uF, 25V, X7R, 0805."
+RC0805FR-0710KL,6,form_match,AA0805FR-0710KL,"main:R1, main:R2, main:R15, main:R16, main:R17, main:R40",https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/727535,"10k, 1%, 0805."
+RC0805FR-07100KL,20,form_candidate,RMCF0805JT100K,"main:R3, main:R4, main:R5, main:R6, main:R7, main:R8, main:R9, main:R10, main:R11, main:R12, main:R13, main:R14, main:R24, main:R25, main:R26, main:R27, main:R28, main:R29, main:R41, main:R43",https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491,20 bias positions only; R36/R38 still require 100k 1% x2.
+RC0805FR-07100KL,2,exact_other_source,,"main:R36, main:R38",https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491,Keep 1% protection-divider tolerance.
+RC0805FR-074K7L,3,exact_other_source,,"main:R18, main:R19, main:R20",https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7L/730876,Confirm exact school supply or source externally; not a new order
+RC0805FR-07220RL,3,exact_other_source,,"main:R21, main:R22, main:R23",https://www.digikey.com/en/products/detail/yageo/RC0805FR-07220RL/727741,Confirm exact school supply or source externally; not a new order
+RC0805FR-071KL,5,form_candidate,RMCF0805JT1K00,"main:R30, main:R31, main:R32, main:R33, main:R34",https://www.digikey.com/en/products/detail/yageo/RC0805FR-071KL/730391,"1k, 5% instead of 1%; R30-R34 LED resistors, review before substitution."
+61300211121,1,school_headers,,main:J12,https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300211121/4846823,Confirm exact school supply or source externally; not a new order
+RC0805FR-07249KL,1,exact_other_source,,main:R35,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07249KL/727766,Confirm exact school supply or source externally; not a new order
+RC0805FR-07374KL,1,exact_other_source,,main:R37,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07374KL/727893,Confirm exact school supply or source externally; not a new order
+RC0805FR-07464RL,1,exact_other_source,,main:R39,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07464RL/727970,Confirm exact school supply or source externally; not a new order
+C0805C224K3RACTU,1,exact_other_source,,main:C16,https://www.digikey.com/en/products/detail/kemet/C0805C224K3RACTU/2212304,Confirm exact school supply or source externally; not a new order
+GRM31CR71C106KAC7L,2,exact_other_source,,"main:C19, main:C28",https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71C106KAC7L/965995,Confirm exact school supply or source externally; not a new order
+GRM32ER61C226KE20L,1,exact_other_source,,main:C21,https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER61C226KE20L/586553,Confirm exact school supply or source externally; not a new order
+RC0805FR-0726K1L,1,exact_other_source,,main:R42,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0726K1L/727772,Confirm exact school supply or source externally; not a new order
+RC0805FR-07100RL,1,exact_other_source,,main:R44,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100RL/727543,Confirm exact school supply or source externally; not a new order
+C0805C472J5GACTU,1,exact_other_source,,main:C26,https://www.digikey.com/en/products/detail/kemet/C0805C472J5GACTU/2212835,Confirm exact school supply or source externally; not a new order
+RC0805FR-0747KL,1,exact_other_source,,main:R45,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0747KL/727973,Confirm exact school supply or source externally; not a new order
+RC0805FR-07150KL,1,exact_other_source,,main:R46,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07150KL/727614,Confirm exact school supply or source externally; not a new order
+C0805C102J5GACTU,1,exact_other_source,,main:C30,https://www.digikey.com/en/products/detail/kemet/C0805C102J5GACTU/411411,Confirm exact school supply or source externally; not a new order
+TL1105AF100Q,1,school_separate,,main:SW1,https://my.ece.illinois.edu/storeroom/catalog.asp,Confirm exact school supply or source externally; not a new order

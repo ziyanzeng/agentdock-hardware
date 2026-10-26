@@ -1,0 +1,108 @@
+{
+  "revision": "R26",
+  "recorded_utc": "2026-10-26T06:22:16.765054+00:00",
+  "goal_complete": false,
+  "scoped_review_pass": true,
+  "physical_validation": false,
+  "cloud": {
+    "document": "AgentDock_R26_Magnet_Retention_Review",
+    "saved": true,
+    "is_modified": false,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:momfI0M_SSy6MLO55yXKag",
+    "version": 1,
+    "processing_complete": true
+  },
+  "prior_R25_model_hashes_unchanged": [
+    "cad/fusion/AgentDock_R25_Magnet_Source_Review.f3d",
+    "cad/fusion/AgentDock_R25_Magnet_Source_Review.step",
+    "cad/vendor/r25-magnet/RadialMagnets_9098_disc_3x2.5mm_N35_Diam.step"
+  ],
+  "original_visualization_sha256": "14a33021cd38f9640c4ed3906098e44858f14a9c1226767ef6e80d16e3674203",
+  "files": [
+    {
+      "path": "cad/evidence/r26-completion-audit.json",
+      "bytes": 24814,
+      "sha256": "d5b541baeee3f198fdb01c4a0ae77075013d1d6ceaf1cc983460e2fe979e905c"
+    },
+    {
+      "path": "cad/evidence/r26-remaining-source-recheck.json",
+      "bytes": 892,
+      "sha256": "635246e48524e093f76b64e8d2db7f0e58e8da3de4fe2a8932e227ef91f85e2e"
+    },
+    {
+      "path": "cad/evidence/r26-repository-check.json",
+      "bytes": 150,
+      "sha256": "0aa4409a89190283ae8436eee8f51381b853969c363479b8b6b4f29ddea28ff2"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R26_Magnet_Retention_Review.f3d",
+      "bytes": 31043617,
+      "sha256": "a096f54a2af1e4958eaaa2916b92fd58693449f54db5b0401479d799b2ae566e"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R26_Magnet_Retention_Review.step",
+      "bytes": 107303122,
+      "sha256": "6a148b4fe37e1f16bb86393034bd84bbea77a4ee4be26452fce52b308a245f01"
+    },
+    {
+      "path": "cad/fusion/R26_front.png",
+      "bytes": 159110,
+      "sha256": "9bee8e9ce1b3185d2ac3da0285ed05d64c162420d2825091dc7161706e1fd1c9"
+    },
+    {
+      "path": "cad/fusion/R26_iso.png",
+      "bytes": 489097,
+      "sha256": "de044d754ec16c6f1bd595a37a1e2e665be1f5b6e9702d7a89a6749c82323cf0"
+    },
+    {
+      "path": "cad/fusion/R26_magnet_closed.png",
+      "bytes": 360417,
+      "sha256": "41bf7518816e7316d902e12e8685019b68894034165b3719d158e4fda6aa1fdb"
+    },
+    {
+      "path": "cad/fusion/R26_magnet_open.png",
+      "bytes": 367630,
+      "sha256": "03dc42544b326a98fdde6828cf234657aef1f98345813ca3582fb41566afb6fd"
+    },
+    {
+      "path": "cad/fusion/R26_review.png",
+      "bytes": 151699,
+      "sha256": "b263b097495512b0d48ec3098e1fce330393578e008f8cf4c25ad75d7086effd"
+    },
+    {
+      "path": "cad/fusion/R26_right.png",
+      "bytes": 81527,
+      "sha256": "cb5c7d4a67b4547be200f9238b8f356cae9b321fce3d0c10b579c4fed69bde93"
+    },
+    {
+      "path": "cad/fusion/R26_top.png",
+      "bytes": 237573,
+      "sha256": "0f268bde6ba20248eca4bf43ea224ab0ca29a3c6ec6b7ba63aee1b2d855ae0b1"
+    },
+    {
+      "path": "cad/fusion/r26-active-document.json",
+      "bytes": 217,
+      "sha256": "ee6a7e4eda8f731e19451703f23304cb6567f92807f3d9df45d7bf40e6840ce9"
+    },
+    {
+      "path": "cad/fusion/r26-integration.json",
+      "bytes": 5248,
+      "sha256": "80c15e3acb96665bcae04bf70ef59dd7592bca0b73be15a0b77272fd3ae03b07"
+    },
+    {
+      "path": "cad/fusion/r26-reopen-qa.json",
+      "bytes": 76831,
+      "sha256": "ab63046699c8b5cc1ec513da61e36f1361dfc2672b875816e12a197b796b96df"
+    },
+    {
+      "path": "inputs/r26-magnet-retention.md",
+      "bytes": 9888,
+      "sha256": "3c9b764baa97011121b1b994d671413aeccb0f4dcb01748370a5a0733a87fb3b"
+    },
+    {
+      "path": "tools/AgentDockR01/r26_magnet_retention.py",
+      "bytes": 17241,
+      "sha256": "bdef671728b8b9f184f6356fa53e8c5b2e06f532b4d571d266185ea5cfc41a3d"
+    }
+  ]
+}

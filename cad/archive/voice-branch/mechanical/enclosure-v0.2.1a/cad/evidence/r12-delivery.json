@@ -1,0 +1,117 @@
+{
+  "revision": "R12",
+  "recorded_utc": "2026-10-25T23:47:46.982689+00:00",
+  "complete_initial_assembly": false,
+  "artifacts": [
+    {
+      "file": "cad/fusion/AgentDock_R12_Compact_TI_Hall.f3d",
+      "bytes": 20451461,
+      "sha256": "e92434c7c1e49faf79012593e4e0bf28b3b874bab6f5e1384d87ca7d307972a5"
+    },
+    {
+      "file": "cad/fusion/AgentDock_R12_Compact_TI_Hall.step",
+      "bytes": 80109681,
+      "sha256": "0f321c598194169354fe926216633404fce923d9405f0ed0ce42b9bc6b2e11aa"
+    },
+    {
+      "file": "cad/fusion/r12-integration.json",
+      "bytes": 11328,
+      "sha256": "9a8b5151d90964d8f284be72c0ba486bffebc4756589f25cd10d9598451f00cd"
+    },
+    {
+      "file": "cad/fusion/r12-reopen-qa.json",
+      "bytes": 4428,
+      "sha256": "6fa5d739f84398591e620cafe55370bdd9dcc5d4b2d28e77e15236526c8d3357"
+    },
+    {
+      "file": "cad/fusion/r12-active-document.json",
+      "bytes": 154,
+      "sha256": "47171fe6beed9f9934d07519a82b859e9c49c8f44608700b09bff34ceced1c00"
+    },
+    {
+      "file": "cad/evidence/r12-hall-download.json",
+      "bytes": 960,
+      "sha256": "412a4a71144fb2ebeb175c1af69c702ce607dfe7f9738b83399eb43f3ccfd92f"
+    },
+    {
+      "file": "cad/evidence/r12-ti-batch-status.json",
+      "bytes": 1884,
+      "sha256": "5eeb7355c103f56a2353b9a2ab1e85ccc390f77db1b6576f6b2bb857e5c89506"
+    },
+    {
+      "file": "cad/evidence/r12-completion-audit.json",
+      "bytes": 19372,
+      "sha256": "95ac7778604ef070b99146d6ff27c2ec8cade6aee30218a95ec8040d5357c021"
+    },
+    {
+      "file": "cad/evidence/r12-forming-tolerance.json",
+      "bytes": 561,
+      "sha256": "940110b9dbd05bb78036e3c9f6f8d27d852d43404cf9757cbe98c265115185f3"
+    },
+    {
+      "file": "inputs/r12-ti-hall.md",
+      "bytes": 5689,
+      "sha256": "6b79b6eeac5f5521a2b506e9c4864011e2b6b31b42fb2c40805c9e7a374d5684"
+    },
+    {
+      "file": "tools/AgentDockR01/r12_hall.py",
+      "bytes": 13913,
+      "sha256": "e1726b89ef36faf47c530a54d9aa47c01c741267ac0f6ffa2a660f44954425f1"
+    },
+    {
+      "file": "cad/README.md",
+      "bytes": 8475,
+      "sha256": "ff629c5b69ffab714186303eef87d2ecca1ef97fba654ef79b15eaac9541b771"
+    },
+    {
+      "file": "cad/README.zh-CN.md",
+      "bytes": 7581,
+      "sha256": "ebff3d35e8bc3ffcde73c1eca08769cc075bdb96d81848b88f18eeb9976fb7e3"
+    },
+    {
+      "file": "cad/bom-cad-register.json",
+      "bytes": 42130,
+      "sha256": "2eb084c4fe59aeb035566d9e4e39a7cf49d0d7e9fcc9ad11e92256f9370acc68"
+    },
+    {
+      "file": "cad/fusion/R12_front.png",
+      "bytes": 134130,
+      "sha256": "08e91f53f98d694c36d13d70239a57d35113cfc95ea41389b6384447f4619738"
+    },
+    {
+      "file": "cad/fusion/R12_top.png",
+      "bytes": 222992,
+      "sha256": "fc0c69997fcb2a36cc34afe0e84978c443d026156a16b1a59d4072fcda70ff20"
+    },
+    {
+      "file": "cad/fusion/R12_right.png",
+      "bytes": 75519,
+      "sha256": "982eae75c00ad71ce8aae0d1b09d8ebcdf1be33fd1e6ccab6eaff1891582167a"
+    },
+    {
+      "file": "cad/fusion/R12_iso.png",
+      "bytes": 482149,
+      "sha256": "1361a31433fdf267d3092c2406f23c7b4ac632c3e18f3e5d1dfd2658fba564db"
+    },
+    {
+      "file": "cad/fusion/R12_review.png",
+      "bytes": 127442,
+      "sha256": "2b6c62b04dd2c25c61d9a8ea8040eb9db02a5378db67ba6eb1d84177aa137d65"
+    },
+    {
+      "file": "cad/fusion/R12_hall_detail.png",
+      "bytes": 365500,
+      "sha256": "e585885ca17c21647e3d9057f073e56ecefa6eccfe92c5a8a04c5f9955e4913e"
+    },
+    {
+      "file": "cad/fusion/R12_hall_top.png",
+      "bytes": 59349,
+      "sha256": "b6e7f0a194b65c6248ee9fa0219f1bdd1ef4f33aa2b575185df2262234574462"
+    },
+    {
+      "file": "cad/fusion/R12_module_cutaway.png",
+      "bytes": 443473,
+      "sha256": "61e21dcd81e79725ab8ffbae75241e2ddb3b195c582e99f471257e7c2ca85cbf"
+    }
+  ]
+}

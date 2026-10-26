@@ -1,0 +1,2927 @@
+{
+  "revision": "R29",
+  "physical_tests_performed": false,
+  "trials": {
+    "N3": {
+      "body_count": 3,
+      "all_single_solids": true,
+      "static_overlaps": [
+        {
+          "parts": [
+            "N3_01_open_front_slot",
+            "N3_03_top_release_latch"
+          ],
+          "mm3": 88.20865338174619
+        }
+      ]
+    },
+    "B3": {
+      "body_count": 17,
+      "all_single_solids": true,
+      "static_overlaps": [
+        {
+          "parts": [
+            "B3_01_guide",
+            "B3_03_keeper_L"
+          ],
+          "mm3": 53.946903508512044
+        },
+        {
+          "parts": [
+            "B3_01_guide",
+            "B3_03_keeper_R"
+          ],
+          "mm3": 53.946903508512044
+        },
+        {
+          "parts": [
+            "B3_02_slider_and_cap",
+            "B3_07_detector_mount"
+          ],
+          "mm3": 59.99999999999994
+        },
+        {
+          "parts": [
+            "B3_02_slider_and_cap",
+            "B3_08_switch_overtravel_guard"
+          ],
+          "mm3": 9.120000000000003
+        },
+        {
+          "parts": [
+            "B3_02_slider_and_cap",
+            "B3_09_printed_return_spring"
+          ],
+          "mm3": 2.2500000000000147
+        }
+      ]
+    }
+  },
+  "button_slider_sweep": [
+    {
+      "q_mm": 0.0,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 0.1,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 0.2,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 0.3,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 0.4,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 0.5,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 0.6,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 0.7,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 0.8,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 0.9,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 1.0,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 1.1,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 1.2,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 1.3,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 1.4,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 1.5,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 1.6,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 1.7,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 1.8,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 1.9,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 2.0,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 2.1,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 2.2,
+      "hits": [
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 2.3,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 0.22399999999998024
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 0.35199999999997666
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 0.35199999999997666
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 2.4,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 0.44799999999998064
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 0.7039999999999847
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 0.7039999999999847
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 2.5,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 0.6719999999999706
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 1.0559999999999772
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 1.0559999999999772
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 2.6,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 0.8959999999999613
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 1.4079999999999695
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 1.4079999999999695
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 2.7,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 1.1199999999999608
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 1.7599999999999774
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 1.7599999999999774
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 2.8,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 1.3439999999999512
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 2.11199999999997
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 2.11199999999997
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 2.9,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 1.5679999999999519
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 2.4639999999999773
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 2.4639999999999773
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 3.0,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 1.7919999999999425
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 2.81599999999997
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 2.81599999999997
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 3.1,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 2.015999999999942
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 3.167999999999978
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 3.167999999999978
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 3.2,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 2.239999999999933
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 3.5199999999999703
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 3.5199999999999703
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 3.3,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 2.4639999999999325
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 3.8719999999999777
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 3.8719999999999777
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 3.4,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 2.6879999999999216
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 4.223999999999971
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 4.223999999999971
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 3.5,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 2.9119999999999218
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 4.575999999999977
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 4.575999999999977
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 3.6,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 3.135999999999912
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 4.927999999999971
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 4.927999999999971
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 3.7,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 3.359999999999914
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 5.279999999999978
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 5.279999999999978
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 3.8,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 3.5839999999999024
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 5.631999999999971
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 5.631999999999971
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 3.9,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 3.8080000000000065
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 5.983999999999964
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 5.983999999999964
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 4.0,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 4.032000000000003
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 6.335999999999953
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 6.335999999999953
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 4.1,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 4.256000000000009
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 6.687999999999962
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 6.687999999999962
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 4.2,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 4.480000000000005
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 7.039999999999954
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 7.039999999999954
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 4.3,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 4.704000000000011
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 7.39199999999996
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 7.39199999999996
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 4.4,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 4.928000000000009
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 7.743999999999953
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 7.743999999999953
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 4.5,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 5.152000000000015
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 8.095999999999957
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 8.095999999999957
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 4.6,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 5.376000000000011
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 8.44799999999995
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 8.44799999999995
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 4.7,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 5.600000000000017
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 8.799999999999956
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 8.799999999999956
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 4.8,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 5.824000000000013
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 9.151999999999948
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 9.151999999999948
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 4.9,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 6.04800000000002
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 9.503999999999955
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 9.503999999999955
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 5.0,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 6.272000000000015
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 9.855999999999948
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 9.855999999999948
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 5.1,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 6.496000000000011
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 10.20799999999994
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 10.20799999999994
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 5.2,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 6.720000000000019
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 10.559999999999944
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 10.559999999999944
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 5.3,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 6.944000000000025
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 10.911999999999951
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 10.911999999999951
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 5.4,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 7.1680000000000215
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 11.263999999999944
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 11.263999999999944
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 5.5,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 7.392000000000017
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 11.615999999999936
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 11.615999999999936
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 5.6,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 7.616000000000023
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 11.967999999999941
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 11.967999999999941
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 5.7,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 7.840000000000029
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 12.319999999999947
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 12.319999999999947
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 5.8,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 8.064000000000027
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 12.67199999999994
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 12.67199999999994
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 5.9,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 8.288000000000025
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 13.023999999999932
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 13.023999999999932
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 6.0,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 8.51200000000003
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 13.375999999999939
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 13.375999999999939
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 6.1,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 8.736000000000024
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 13.727999999999929
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 13.727999999999929
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 6.2,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 8.960000000000031
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 14.079999999999936
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 14.079999999999936
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 6.3,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 9.184000000000028
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 14.43199999999993
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 14.43199999999993
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 6.4,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 9.408000000000035
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 14.783999999999935
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 14.783999999999935
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 6.5,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 9.632000000000032
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 15.135999999999928
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 15.135999999999928
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 6.6,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 9.856000000000037
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 15.487999999999932
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 15.487999999999932
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 6.7,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 10.080000000000032
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 15.839999999999923
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 15.839999999999923
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 6.8,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 10.30400000000003
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 16.191999999999915
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 16.191999999999915
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 6.9,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 10.528000000000036
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 16.543999999999922
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 16.543999999999922
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 7.0,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 10.752000000000042
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 16.895999999999933
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 16.895999999999933
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 7.1,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 10.976000000000036
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 17.247999999999923
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 17.247999999999923
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 7.2,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 11.200000000000035
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 17.599999999999913
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 17.599999999999913
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 7.3,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 11.42400000000004
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 17.95199999999992
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 17.95199999999992
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 7.4,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 11.648000000000046
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 18.30399999999993
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 18.30399999999993
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 7.5,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 11.872000000000044
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 18.655999999999924
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 18.655999999999924
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 7.6,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 12.09600000000004
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 19.00799999999991
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 19.00799999999991
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 7.7,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 12.320000000000045
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 19.359999999999918
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 19.359999999999918
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 7.8,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 12.54400000000005
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 19.711999999999925
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 19.711999999999925
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 7.9,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 12.768000000000049
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 20.063999999999915
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 20.063999999999915
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    },
+    {
+      "q_mm": 8.0,
+      "hits": [
+        {
+          "part": "B3_01_guide",
+          "mm3": 12.992000000000042
+        },
+        {
+          "part": "B3_03_keeper_L",
+          "mm3": 20.415999999999908
+        },
+        {
+          "part": "B3_03_keeper_R",
+          "mm3": 20.415999999999908
+        },
+        {
+          "part": "B3_07_detector_mount",
+          "mm3": 59.99999999999994
+        },
+        {
+          "part": "B3_08_switch_overtravel_guard",
+          "mm3": 9.120000000000003
+        }
+      ]
+    }
+  ],
+  "button_slider_poses_checked": 81,
+  "prescribed_follower_path": [
+    {
+      "leg": 0,
+      "t": 0.0,
+      "q_mm": 0.0,
+      "x_mm": -3.0,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.05,
+      "q_mm": 0.3949903735309199,
+      "x_mm": -3.1,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.1,
+      "q_mm": 0.7904993262554747,
+      "x_mm": -3.2,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.15,
+      "q_mm": 1.1865281160462757,
+      "x_mm": -3.3,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.2,
+      "q_mm": 1.5830780460473584,
+      "x_mm": -3.4,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.25,
+      "q_mm": 1.9801504652079451,
+      "x_mm": -3.5,
+      "follower_bottom_z_mm": 4.693634033203123,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.3,
+      "q_mm": 2.3777467688380547,
+      "x_mm": -3.6,
+      "follower_bottom_z_mm": 4.7325439453125,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.35,
+      "q_mm": 2.7758683991864714,
+      "x_mm": -3.7,
+      "follower_bottom_z_mm": 4.771453857421874,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.4,
+      "q_mm": 3.174516846041662,
+      "x_mm": -3.8,
+      "follower_bottom_z_mm": 4.810467529296876,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.45,
+      "q_mm": 3.573693647356251,
+      "x_mm": -3.9,
+      "follower_bottom_z_mm": 4.849377441406249,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.5,
+      "q_mm": 3.9734003898957155,
+      "x_mm": -4.0,
+      "follower_bottom_z_mm": 4.88839111328125,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.55,
+      "q_mm": 4.3736387099118765,
+      "x_mm": -4.1,
+      "follower_bottom_z_mm": 4.9273010253906255,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.6,
+      "q_mm": 4.774410293842031,
+      "x_mm": -4.2,
+      "follower_bottom_z_mm": 4.9662109375,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.65,
+      "q_mm": 5.175716879034287,
+      "x_mm": -4.3,
+      "follower_bottom_z_mm": 5.799609375,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.7,
+      "q_mm": 5.5775602545,
+      "x_mm": -4.4,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.75,
+      "q_mm": 5.979942261694035,
+      "x_mm": -4.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.8,
+      "q_mm": 6.38286479532373,
+      "x_mm": -4.6,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.85,
+      "q_mm": 6.786329804187403,
+      "x_mm": -4.7,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.9,
+      "q_mm": 7.19033929204334,
+      "x_mm": -4.8,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 0.95,
+      "q_mm": 7.5948953185102255,
+      "x_mm": -4.9,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 0,
+      "t": 1.0,
+      "q_mm": 8.0,
+      "x_mm": -5.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.0,
+      "q_mm": 8.0,
+      "x_mm": -5.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.05,
+      "q_mm": 7.843920124002302,
+      "x_mm": -4.75,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.1,
+      "q_mm": 7.691249788028298,
+      "x_mm": -4.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.15,
+      "q_mm": 7.541957890188449,
+      "x_mm": -4.25,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.2,
+      "q_mm": 7.396015442564245,
+      "x_mm": -4.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.25,
+      "q_mm": 7.253395491400674,
+      "x_mm": -3.75,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.3,
+      "q_mm": 7.114073044210741,
+      "x_mm": -3.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.35,
+      "q_mm": 6.978025003308218,
+      "x_mm": -3.25,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.4,
+      "q_mm": 6.8452301053370626,
+      "x_mm": -3.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.45,
+      "q_mm": 6.715668866412866,
+      "x_mm": -2.75,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.5,
+      "q_mm": 6.589323532534113,
+      "x_mm": -2.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.55,
+      "q_mm": 6.466178034959487,
+      "x_mm": -2.25,
+      "follower_bottom_z_mm": 5.799090576171875,
+      "nominal_switch_depression_mm": 1.2990905761718743,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.6,
+      "q_mm": 6.346217950282433,
+      "x_mm": -2.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.65,
+      "q_mm": 6.2294304649662,
+      "x_mm": -1.75,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.7,
+      "q_mm": 6.115804344131995,
+      "x_mm": -1.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.75,
+      "q_mm": 6.00532990442013,
+      "x_mm": -1.25,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.8,
+      "q_mm": 5.8979989907692385,
+      "x_mm": -1.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.85,
+      "q_mm": 5.79380495698242,
+      "x_mm": -0.75,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.9,
+      "q_mm": 5.692742649971503,
+      "x_mm": -0.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 0.95,
+      "q_mm": 5.59480839759178,
+      "x_mm": -0.25,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 1,
+      "t": 1.0,
+      "q_mm": 5.5,
+      "x_mm": 0.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.0,
+      "q_mm": 5.5,
+      "x_mm": 0.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.05,
+      "q_mm": 5.59480839759178,
+      "x_mm": 0.25,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.1,
+      "q_mm": 5.692742649971503,
+      "x_mm": 0.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.15,
+      "q_mm": 5.79380495698242,
+      "x_mm": 0.75,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.2,
+      "q_mm": 5.8979989907692385,
+      "x_mm": 1.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.25,
+      "q_mm": 6.00532990442013,
+      "x_mm": 1.25,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.3,
+      "q_mm": 6.115804344131995,
+      "x_mm": 1.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.35,
+      "q_mm": 6.2294304649662,
+      "x_mm": 1.75,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.4,
+      "q_mm": 6.346217950282433,
+      "x_mm": 2.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 1.3000244140624986,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.45,
+      "q_mm": 6.466178034959487,
+      "x_mm": 2.25,
+      "follower_bottom_z_mm": 5.799090576171875,
+      "nominal_switch_depression_mm": 1.2990905761718743,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.5,
+      "q_mm": 6.589323532534113,
+      "x_mm": 2.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.55,
+      "q_mm": 6.715668866412866,
+      "x_mm": 2.75,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.6,
+      "q_mm": 6.8452301053370626,
+      "x_mm": 3.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.65,
+      "q_mm": 6.978025003308218,
+      "x_mm": 3.25,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.7,
+      "q_mm": 7.114073044210741,
+      "x_mm": 3.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.75,
+      "q_mm": 7.253395491400674,
+      "x_mm": 3.75,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.8,
+      "q_mm": 7.396015442564245,
+      "x_mm": 4.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.85,
+      "q_mm": 7.541957890188449,
+      "x_mm": 4.25,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.9,
+      "q_mm": 7.691249788028298,
+      "x_mm": 4.5,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 0.95,
+      "q_mm": 7.843920124002302,
+      "x_mm": 4.75,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 2,
+      "t": 1.0,
+      "q_mm": 8.0,
+      "x_mm": 5.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.0,
+      "q_mm": 8.0,
+      "x_mm": 5.0,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.05,
+      "q_mm": 7.698672208445014,
+      "x_mm": 5.05,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.1,
+      "q_mm": 7.397482400526805,
+      "x_mm": 5.1,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.15,
+      "q_mm": 7.0964308572059736,
+      "x_mm": 5.15,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.2,
+      "q_mm": 6.795517863180155,
+      "x_mm": 5.2,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.25,
+      "q_mm": 6.494743706917262,
+      "x_mm": 5.25,
+      "follower_bottom_z_mm": 5.8000244140625,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.3,
+      "q_mm": 6.194108680689357,
+      "x_mm": 5.3,
+      "follower_bottom_z_mm": 4.772906494140623,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.35,
+      "q_mm": 5.893613080607054,
+      "x_mm": 5.35,
+      "follower_bottom_z_mm": 4.813787841796875,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.4,
+      "q_mm": 5.593257206654574,
+      "x_mm": 5.4,
+      "follower_bottom_z_mm": 4.8545654296875,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.45,
+      "q_mm": 5.2930413627254005,
+      "x_mm": 5.45,
+      "follower_bottom_z_mm": 4.89544677734375,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.5,
+      "q_mm": 4.992965856658589,
+      "x_mm": 5.5,
+      "follower_bottom_z_mm": 4.936224365234375,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.55,
+      "q_mm": 4.693031000275653,
+      "x_mm": 5.55,
+      "follower_bottom_z_mm": 4.977105712890624,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.6,
+      "q_mm": 4.393237109418184,
+      "x_mm": 5.6,
+      "follower_bottom_z_mm": 5.017987060546876,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.65,
+      "q_mm": 4.0935845039860475,
+      "x_mm": 5.65,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.7,
+      "q_mm": 3.7940735079763357,
+      "x_mm": 5.7,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.75,
+      "q_mm": 3.4947044495229314,
+      "x_mm": 5.75,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.8,
+      "q_mm": 3.195477660936824,
+      "x_mm": 5.8,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.85,
+      "q_mm": 2.896393478747097,
+      "x_mm": 5.85,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.9,
+      "q_mm": 2.597452243742662,
+      "x_mm": 5.9,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 0.95,
+      "q_mm": 2.2986543010147287,
+      "x_mm": 5.95,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 3,
+      "t": 1.0,
+      "q_mm": 2.0,
+      "x_mm": 6.0,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.0,
+      "q_mm": 2.0,
+      "x_mm": 6.0,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.05,
+      "q_mm": 1.7990180793087909,
+      "x_mm": 5.55,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.1,
+      "q_mm": 1.6094565585930773,
+      "x_mm": 5.1,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.15,
+      "q_mm": 1.4310964890652969,
+      "x_mm": 4.65,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.2,
+      "q_mm": 1.2637434912338712,
+      "x_mm": 4.2,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.25,
+      "q_mm": 1.1072259476983426,
+      "x_mm": 3.75,
+      "follower_bottom_z_mm": 4.6726745605468745,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.3,
+      "q_mm": 0.9613934629210981,
+      "x_mm": 3.3000000000000003,
+      "follower_bottom_z_mm": 4.7105468749999995,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.35,
+      "q_mm": 0.8261155557391291,
+      "x_mm": 2.85,
+      "follower_bottom_z_mm": 4.748522949218749,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.4,
+      "q_mm": 0.7012805567320513,
+      "x_mm": 2.4,
+      "follower_bottom_z_mm": 4.786395263671874,
+      "nominal_switch_depression_mm": 0.2863952636718743,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.45,
+      "q_mm": 0.5867946877956207,
+      "x_mm": 1.9500000000000002,
+      "follower_bottom_z_mm": 4.824371337890624,
+      "nominal_switch_depression_mm": 0.3243713378906232,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.5,
+      "q_mm": 0.48258130563291957,
+      "x_mm": 1.5,
+      "follower_bottom_z_mm": 4.86224365234375,
+      "nominal_switch_depression_mm": 0.36224365234375,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.55,
+      "q_mm": 0.38858029456343957,
+      "x_mm": 1.0499999999999998,
+      "follower_bottom_z_mm": 4.9002197265625,
+      "nominal_switch_depression_mm": 0.40021972656249893,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.6,
+      "q_mm": 0.3047475972184408,
+      "x_mm": 0.6000000000000005,
+      "follower_bottom_z_mm": 4.938092041015625,
+      "nominal_switch_depression_mm": 0.43809204101562393,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.65,
+      "q_mm": 0.23105487446436968,
+      "x_mm": 0.14999999999999947,
+      "follower_bottom_z_mm": 4.976068115234375,
+      "nominal_switch_depression_mm": 0.47606811523437287,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.7,
+      "q_mm": 0.16748928837804655,
+      "x_mm": -0.2999999999999998,
+      "follower_bottom_z_mm": 5.0139404296875005,
+      "nominal_switch_depression_mm": 0.5139404296874996,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.75,
+      "q_mm": 0.11405340437547906,
+      "x_mm": -0.75,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0.5600097656250007,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.8,
+      "q_mm": 0.07076521074748499,
+      "x_mm": -1.2000000000000002,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0.5600097656250007,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.85,
+      "q_mm": 0.037658255950248076,
+      "x_mm": -1.6499999999999995,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0.5600097656250007,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.9,
+      "q_mm": 0.014781906105056919,
+      "x_mm": -2.0999999999999996,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0.5600097656250007,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 0.95,
+      "q_mm": 0.0022017273470709142,
+      "x_mm": -2.549999999999999,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    },
+    {
+      "leg": 4,
+      "t": 1.0,
+      "q_mm": 0.0,
+      "x_mm": -3.0,
+      "follower_bottom_z_mm": 5.060009765625001,
+      "nominal_switch_depression_mm": 0,
+      "guard_clear": true
+    }
+  ],
+  "integration": {
+    "N3": [
+      {
+        "slot_cx": 60,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R19_LID_L",
+        "mm3": 388.8479999999982
+      },
+      {
+        "slot_cx": 60,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_SCREW_S1_-1",
+        "mm3": 41.96781192002765
+      },
+      {
+        "slot_cx": 60,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_NUT_S1_-1",
+        "mm3": 40.05195536203508
+      },
+      {
+        "slot_cx": 60,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_SCREW_S1_1",
+        "mm3": 41.96781192002765
+      },
+      {
+        "slot_cx": 60,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_NUT_S1_1",
+        "mm3": 40.051955362034974
+      },
+      {
+        "slot_cx": 60,
+        "new": "N3_03_top_release_latch",
+        "existing": "AD-R19_LID_L",
+        "mm3": 20.799999999999866
+      },
+      {
+        "slot_cx": 180,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R19_LID_R",
+        "mm3": 388.8479999999979
+      },
+      {
+        "slot_cx": 180,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_SCREW_S2_-1",
+        "mm3": 41.96781192002765
+      },
+      {
+        "slot_cx": 180,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_NUT_S2_-1",
+        "mm3": 40.05195536203494
+      },
+      {
+        "slot_cx": 180,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_SCREW_S2_1",
+        "mm3": 41.967811920027685
+      },
+      {
+        "slot_cx": 180,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_NUT_S2_1",
+        "mm3": 40.051955362035045
+      },
+      {
+        "slot_cx": 180,
+        "new": "N3_03_top_release_latch",
+        "existing": "AD-R19_LID_R",
+        "mm3": 20.80000000000007
+      },
+      {
+        "slot_cx": 300,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R19_LID_R",
+        "mm3": 388.84799999999785
+      },
+      {
+        "slot_cx": 300,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_SCREW_S3_-1",
+        "mm3": 41.967811920027685
+      },
+      {
+        "slot_cx": 300,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_NUT_S3_-1",
+        "mm3": 40.05195536203496
+      },
+      {
+        "slot_cx": 300,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_SCREW_S3_1",
+        "mm3": 41.96781192002751
+      },
+      {
+        "slot_cx": 300,
+        "new": "N3_01_open_front_slot",
+        "existing": "AD-R22_NUT_S3_1",
+        "mm3": 40.05195536203553
+      },
+      {
+        "slot_cx": 300,
+        "new": "N3_03_top_release_latch",
+        "existing": "AD-R19_LID_R",
+        "mm3": 20.800000000000338
+      }
+    ],
+    "B3": [
+      {
+        "slot_cx": 60,
+        "new": "B3_02_slider_and_cap",
+        "existing": "AD-R19_LID_L",
+        "mm3": 48.619999999999926
+      },
+      {
+        "slot_cx": 60,
+        "new": "B3_06_detector_spacer_L",
+        "existing": "NKK_FB15ANEP4_PLUNGER",
+        "mm3": 12.485114573210412
+      },
+      {
+        "slot_cx": 60,
+        "new": "B3_08_switch_overtravel_guard",
+        "existing": "NKK_FB15ANEP4_PLUNGER",
+        "mm3": 1.090886326692235
+      },
+      {
+        "slot_cx": 180,
+        "new": "B3_02_slider_and_cap",
+        "existing": "AD-R19_LID_R",
+        "mm3": 48.62000000000001
+      },
+      {
+        "slot_cx": 180,
+        "new": "B3_06_detector_spacer_L",
+        "existing": "NKK_FB15ANEP4_PLUNGER (1)",
+        "mm3": 12.485114573210389
+      },
+      {
+        "slot_cx": 180,
+        "new": "B3_08_switch_overtravel_guard",
+        "existing": "NKK_FB15ANEP4_PLUNGER (1)",
+        "mm3": 1.0908863266922344
+      },
+      {
+        "slot_cx": 300,
+        "new": "B3_02_slider_and_cap",
+        "existing": "AD-R19_LID_R",
+        "mm3": 48.62000000000001
+      },
+      {
+        "slot_cx": 300,
+        "new": "B3_06_detector_spacer_L",
+        "existing": "NKK_FB15ANEP4_PLUNGER (2)",
+        "mm3": 12.48511457321039
+      },
+      {
+        "slot_cx": 300,
+        "new": "B3_08_switch_overtravel_guard",
+        "existing": "NKK_FB15ANEP4_PLUNGER (2)",
+        "mm3": 1.0908863266922555
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "revision": "R27_source_study",
+  "author": "3DPrintM.D. / @JoelG",
+  "license": "CC BY-SA 4.0",
+  "url": "https://www.printables.com/model/1484621-push-push-latch-cardioid-up-down-button",
+  "source_units": "mm",
+  "geometry_scaled": false,
+  "integrated_into_agentdock": false,
+  "physical_validation": false,
+  "parts": [
+    {
+      "file": "push-push-button-mechanism-arm-clamp.stl",
+      "bodies": [
+        {
+          "name": "arm-clamp",
+          "is_solid": true,
+          "lumps": 1,
+          "volume_mm3": 224.597543095188,
+          "bounds_mm": {
+            "min": [
+              2.200000137090683,
+              -33.93200635910034,
+              -54.17253494262695
+            ],
+            "max": [
+              4.099999964237213,
+              1.3488560914993286,
+              -50.17253398895264
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "push-push-button-mechanism-arm.stl",
+      "bodies": [
+        {
+          "name": "arm",
+          "is_solid": true,
+          "lumps": 1,
+          "volume_mm3": 727.3559838034715,
+          "bounds_mm": {
+            "min": [
+              -3.0000001192092896,
+              -23.44388723373413,
+              -89.25666809082031
+            ],
+            "max": [
+              2.0999999344348907,
+              -13.4005606174469,
+              -19.047415256500244
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "push-push-button-mechanism-button-housing.stl",
+      "bodies": [
+        {
+          "name": "button-housing",
+          "is_solid": true,
+          "lumps": 1,
+          "volume_mm3": 11370.393284094189,
+          "bounds_mm": {
+            "min": [
+              -6.9999998807907104,
+              -36.835079193115234,
+              -91.89200401306152
+            ],
+            "max": [
+              5.199999809265137,
+              4.251925945281982,
+              -15.671002864837646
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "push-push-button-mechanism-clip.stl",
+      "bodies": [
+        {
+          "name": "clip",
+          "is_solid": true,
+          "lumps": 1,
+          "volume_mm3": 13.175096476921624,
+          "bounds_mm": {
+            "min": [
+              2.250000089406967,
+              -19.438339471817017,
+              -89.56992149353027
+            ],
+            "max": [
+              2.849999964237213,
+              -13.083183765411377,
+              -83.26253890991211
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "push-push-button-mechanism-latch-cam.stl",
+      "bodies": [
+        {
+          "name": "latch-cam",
+          "is_solid": true,
+          "lumps": 1,
+          "volume_mm3": 5741.307124054291,
+          "bounds_mm": {
+            "min": [
+              -4.900000095367432,
+              -34.68507766723633,
+              -55.1997709274292
+            ],
+            "max": [
+              0.15000000596046448,
+              2.1019256114959717,
+              -16.371233463287354
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "file": "push-push-button-mechanism-spring.stl",
+      "bodies": [
+        {
+          "name": "spring",
+          "is_solid": true,
+          "lumps": 1,
+          "volume_mm3": 2081.6835480559403,
+          "bounds_mm": {
+            "min": [
+              -4.500000178813934,
+              -33.174588680267334,
+              -87.33332633972168
+            ],
+            "max": [
+              -5.551115123125783e-16,
+              0.4656299576163292,
+              50.43426513671875
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "name": "SOURCE_JOELG_arm-clamp",
+      "evidence_class": "UNMODIFIED_SOURCE_FACETED_CONVERSION"
+    },
+    {
+      "name": "SOURCE_JOELG_arm",
+      "evidence_class": "UNMODIFIED_SOURCE_FACETED_CONVERSION"
+    },
+    {
+      "name": "SOURCE_JOELG_button-housing",
+      "evidence_class": "UNMODIFIED_SOURCE_FACETED_CONVERSION"
+    },
+    {
+      "name": "SOURCE_JOELG_clip",
+      "evidence_class": "UNMODIFIED_SOURCE_FACETED_CONVERSION"
+    },
+    {
+      "name": "SOURCE_JOELG_latch-cam",
+      "evidence_class": "UNMODIFIED_SOURCE_FACETED_CONVERSION"
+    },
+    {
+      "name": "SOURCE_JOELG_spring",
+      "evidence_class": "UNMODIFIED_SOURCE_FACETED_CONVERSION"
+    }
+  ],
+  "stage": "R27 source spring",
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

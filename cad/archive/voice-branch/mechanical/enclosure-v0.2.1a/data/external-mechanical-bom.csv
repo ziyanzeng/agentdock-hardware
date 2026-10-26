@@ -1,0 +1,27 @@
+﻿part_id,name_en,name_zh,quantity,configuration_basis,mechanical_closure,procurement
+AD-MP-001,Base left,底座左件,1,User confirmed,OI-12 OI-15,Selection or design scope only; receipt not newly verified
+AD-MP-002,Base right,底座右件,1,User confirmed,OI-12 OI-15,Selection or design scope only; receipt not newly verified
+AD-MP-003,Lid left,上盖左件,1,User confirmed,OI-12 OI-15,Selection or design scope only; receipt not newly verified
+AD-MP-004,Lid right,上盖右件,1,User confirmed,OI-12 OI-15,Selection or design scope only; receipt not newly verified
+AD-MP-010,Custom card body,定制卡片本体,3,Opposite NFC/label recesses and slot retention,OI-01 OI-08,Selection or design scope only; receipt not newly verified
+AD-EC-010,NTAG215 tag ASIN B0BKZVMPCV,NTAG215 标签,3,25 mm seller nominal; no adhesive,OI-01,Selection or design scope only; receipt not newly verified
+AD-EC-020,RC522 reader module,RC522 读卡模块,3,Actual purchased variant must be measured,OI-04,Selection or design scope only; receipt not newly verified
+AD-MA-020,Flip display mechanism,翻页显示机构,3,iz2k complete source replaces unavailable MakerWorld; R05 compact derivative; five-state release validation open,OI-02,Selection or design scope only; receipt not newly verified
+AD-EC-030,ELEGOO 28BYJ-48 5 V motor,ELEGOO 5 V 电机,3,Existing kit; batch geometry open,OI-05,Selection or design scope only; receipt not newly verified
+AD-EC-031,ULN2003 driver module,ULN2003 驱动模块,3,Existing kit; input and output plugs distinct,OI-05,Selection or design scope only; receipt not newly verified
+AD-MP-030,Radial 9098 magnet,Radial 9098 磁铁,3,Diameter 3 × 2.5 mm; diametric,OI-06,Selection or design scope only; receipt not newly verified
+AD-MA-040,Voice push-push latch assembly,语音按压锁止总成,3,Includes cap/slider/cam/guide/spring/stops,OI-07,Selection or design scope only; receipt not newly verified
+AD-EC-040,FB15ANEP4 detector,FB15ANEP4 检测器,3,Proposed; not confirmed physically fitted,OI-07,Selection or design scope only; receipt not newly verified
+AD-MP-041,Card slot retention and release,卡槽保持与释放结构,3,Distinct from voice selectors,OI-08,Selection or design scope only; receipt not newly verified
+AD-MP-050,Five optical channel assemblies,五路导光总成,5,Guide/window/diffuser/opaque separator,OI-11,Selection or design scope only; receipt not newly verified
+AD-MP-060,MIC-A support and acoustic stack,MIC-A 支撑与声学层叠,1,"Carrier holder, gasket/mesh as selected",OI-09,Selection or design scope only; receipt not newly verified
+AD-MP-070,REC plunger and guarded RESET access,REC 推杆与受保护复位入口,TBD,On-board switches are in fitted BOM,OI-08,Selection or design scope only; receipt not newly verified
+AD-MP-080,Feet and base traction,脚垫及底部防滑,TBD,Support polygon from stability analysis,OI-12,Selection or design scope only; receipt not newly verified
+AD-FA-001,Lid screws nuts or inserts,上盖螺钉螺母或嵌件,TBD,Reusable upper/lower connection,OI-12,Selection or design scope only; receipt not newly verified
+AD-FA-002,PCB and mechanism fasteners,PCB 与机构紧固件,TBD,M3 main / M2.5 Voice intent; actual selection open,OI-12,Selection or design scope only; receipt not newly verified
+AD-AD-001,Structural adhesive,结构胶,TBD,Both permanent lap seams,OI-12 OI-15,Selection or design scope only; receipt not newly verified
+AD-AD-002,Tag and label adhesive,标签粘接材料,TBD,Selected tag has no self-adhesive backing,OI-01,Selection or design scope only; receipt not newly verified
+AD-MP-090,Brackets cable clips and isolation parts,支架线夹与隔离件,TBD,All actual routes require retention,OI-10,Selection or design scope only; receipt not newly verified
+REF-623-2RS,623-2RS bearing reference,623-2RS 参考轴承,TBD,Current iz2k source README and R05 derivative; exact vendor and final adapted count not frozen,OI-02,Selection or design scope only; receipt not newly verified
+REF-BT2X8,BT2×8 screw reference,BT2×8 参考螺钉,TBD,Original model BOM pack20; not an AgentDock installation count,OI-02,Selection or design scope only; receipt not newly verified
+REF-SHAFT,Shafts hubs leaves and spring latch,轴轮毂翻片与弹性挡片,TBD,iz2k source obtained; R05 derivative geometry present; materials and release action unqualified,OI-02 OI-15,Selection or design scope only; receipt not newly verified

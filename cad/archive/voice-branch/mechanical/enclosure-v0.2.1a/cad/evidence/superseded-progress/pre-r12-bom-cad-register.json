@@ -1,0 +1,1133 @@
+[
+  {
+    "mpn": "C0805C104K3RACTU",
+    "refs": [
+      "mainboard:C1",
+      "mainboard:C2",
+      "mainboard:C3",
+      "mainboard:C4",
+      "mainboard:C5",
+      "mainboard:C6",
+      "mainboard:C7",
+      "mainboard:C11",
+      "mainboard:C15",
+      "mainboard:C25",
+      "mainboard:C29",
+      "mainboard:C31",
+      "mainboard:C32",
+      "probe1:C1",
+      "probe2:C1",
+      "probe3:C1"
+    ],
+    "quantity": 16,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "C0805C475J3RACTU",
+    "refs": [
+      "mainboard:C8"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C475J3RACTU/12700961",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "C0805C105K3RACTU",
+    "refs": [
+      "mainboard:C9",
+      "mainboard:C10",
+      "mainboard:C17",
+      "mainboard:C18",
+      "mainboard:C23",
+      "mainboard:C27"
+    ],
+    "quantity": 6,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C105K3RACTU/3471727",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "C0805C224K3RACTU",
+    "refs": [
+      "mainboard:C16"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C224K3RACTU/2212304",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "GRM31CR71C106KAC7L",
+    "refs": [
+      "mainboard:C19",
+      "mainboard:C28"
+    ],
+    "quantity": 2,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71C106KAC7L/965995",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_1206_3216Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "GRM32ER61C226KE20L",
+    "refs": [
+      "mainboard:C21"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER61C226KE20L/586553",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_1210_3225Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "EEE-FK1A221P",
+    "refs": [
+      "mainboard:C24"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/panasonic-industry/EEE-FK1A221P/766151",
+    "model_status": "manufacturer_size_code_E_reference_integrated_R08",
+    "exact_model_file": "",
+    "fit_status": "native_static_CAD_checked_physical_and_polarity_fit_unqualified",
+    "library_models": [
+      "library/C_Elec_8x6.2.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "manufacturer_reference_file": "vendor/Panasonic_DS_Alumi_E.stp",
+    "integration_revision": "R08",
+    "source_evidence": "vendor/Panasonic_DS_Alumi_E.source.json",
+    "placement_evidence": "fusion/r08-integration.json"
+  },
+  {
+    "mpn": "C0805C472J5GACTU",
+    "refs": [
+      "mainboard:C26"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C472J5GACTU/2212835",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "C0805C102J5GACTU",
+    "refs": [
+      "mainboard:C30",
+      "mainboard:C40"
+    ],
+    "quantity": 2,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C102J5GACTU/411411",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "LTST-C170KGKT",
+    "refs": [
+      "mainboard:D1",
+      "mainboard:D2",
+      "voice-a:D1",
+      "voice-a:D2",
+      "voice-a:D3",
+      "voice-a:D4",
+      "voice-a:D5",
+      "voice-a:D6",
+      "voice-a:D7"
+    ],
+    "quantity": 9,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/liteon/LTST-C170KGKT/386777",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/LED_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "SMF6.0A-T13",
+    "refs": [
+      "mainboard:D5"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/littelfuse-inc/SMF6-0A-T13/5235578",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/D_SOD-123F.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "61300511121",
+    "refs": [
+      "mainboard:J1"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300511121/4846831",
+    "model_status": "exact_manufacturer_cad_integrated_R08",
+    "exact_model_file": "vendor/61300511121.stp",
+    "fit_status": "native_static_CAD_checked_physical_and_mating_fit_unqualified",
+    "library_models": [
+      "library/PinHeader_1x05_P2.54mm_Vertical.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R08",
+    "source_evidence": "vendor/61300511121.source.json",
+    "placement_evidence": "fusion/r08-integration.json"
+  },
+  {
+    "mpn": "USB4085-GF-A",
+    "refs": [
+      "mainboard:J2"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/9859662",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/USB_C_Receptacle_GCT_USB4085.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "model_download_note": "Exact manufacturer configuration verified; GCT embedded PARTcommunity download redirects to sign-in; no CAD downloaded"
+  },
+  {
+    "mpn": "61300611121",
+    "refs": [
+      "mainboard:J3",
+      "mainboard:J4",
+      "mainboard:J5"
+    ],
+    "quantity": 3,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300611121/4846833",
+    "model_status": "exact_manufacturer_cad_integrated_R08",
+    "exact_model_file": "vendor/61300611121.stp",
+    "fit_status": "native_static_CAD_checked_physical_and_mating_fit_unqualified",
+    "library_models": [
+      "library/PinHeader_1x06_P2.54mm_Vertical.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R08",
+    "source_evidence": "vendor/61300611121.source.json",
+    "placement_evidence": "fusion/r08-integration.json"
+  },
+  {
+    "mpn": "61300811121",
+    "refs": [
+      "mainboard:J6",
+      "mainboard:J7",
+      "mainboard:J8"
+    ],
+    "quantity": 3,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300811121/4846839",
+    "model_status": "exact_manufacturer_cad_integrated_R08",
+    "exact_model_file": "vendor/61300811121.stp",
+    "fit_status": "native_static_CAD_checked_physical_and_mating_fit_unqualified",
+    "library_models": [
+      "library/PinHeader_1x08_P2.54mm_Vertical.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R08",
+    "source_evidence": "vendor/61300811121.source.json",
+    "placement_evidence": "fusion/r08-integration.json"
+  },
+  {
+    "mpn": "FH12-30S-0.5SH(55)",
+    "refs": [
+      "mainboard:J13",
+      "voice-a:J1"
+    ],
+    "quantity": 2,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/FH12-30S-0-5SH-55/1110383",
+    "model_status": "manufacturer_step_integrated_r07",
+    "exact_model_file": "vendor/FH12-30S-0.5SH.stp",
+    "fit_status": "static CAD no interference >0.005 mm3; physical solder/FFC mating not validated",
+    "model_source_url": "https://www.hirose.com/en/product/p/CL0586-0525-1-55/documents?path=%2Fapi%2Fv1%2Fproducts%2FCL0586-0525-1-55%2Fdocuments%2Fmodel_3d_step%2Fcontent",
+    "model_sha256": "c23e76e6cb5d6cf570ec6af625f8f8b8c9177ace1a4a88fc3b0bf692f89e30a2",
+    "fusion_status": "Exact Hirose source rigidly placed at current native PCB footprints; prior generic solids hidden",
+    "library_models": [
+      "library/Hirose_FH12-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "assembly_evidence": "fusion/r07-reopen-qa.json"
+  },
+  {
+    "mpn": "AO3404A",
+    "refs": [
+      "mainboard:Q1"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3404A/1855776",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/SOT-23.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "RC0805FR-0710KL",
+    "refs": [
+      "mainboard:R1",
+      "mainboard:R2",
+      "mainboard:R15",
+      "mainboard:R16",
+      "mainboard:R17",
+      "mainboard:R40",
+      "mainboard:R52",
+      "mainboard:R53",
+      "voice-a:R1",
+      "voice-a:R3",
+      "voice-a:R5",
+      "voice-a:R7",
+      "voice-a:R23",
+      "voice-a:R24"
+    ],
+    "quantity": 14,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/727535",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-0710KL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-0710KL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-07100KL",
+    "refs": [
+      "mainboard:R3",
+      "mainboard:R4",
+      "mainboard:R5",
+      "mainboard:R6",
+      "mainboard:R7",
+      "mainboard:R8",
+      "mainboard:R9",
+      "mainboard:R10",
+      "mainboard:R11",
+      "mainboard:R12",
+      "mainboard:R13",
+      "mainboard:R14",
+      "mainboard:R24",
+      "mainboard:R25",
+      "mainboard:R26",
+      "mainboard:R27",
+      "mainboard:R28",
+      "mainboard:R29",
+      "mainboard:R36",
+      "mainboard:R38",
+      "mainboard:R41",
+      "mainboard:R43",
+      "mainboard:R54",
+      "mainboard:R55",
+      "mainboard:R58",
+      "mainboard:R59",
+      "mainboard:R60",
+      "voice-a:R16",
+      "voice-a:R17",
+      "voice-a:R18",
+      "voice-a:R19",
+      "voice-a:R20",
+      "voice-a:R21",
+      "voice-a:R22",
+      "voice-a:R25",
+      "voice-a:R26",
+      "voice-a:R27",
+      "voice-a:R28",
+      "voice-a:R32",
+      "mic-a:R2"
+    ],
+    "quantity": 40,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/727544",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-07100KL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-07100KL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-07220RL",
+    "refs": [
+      "mainboard:R21",
+      "mainboard:R22",
+      "mainboard:R23"
+    ],
+    "quantity": 3,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07220RL/727741",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-07220RL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-07220RL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-071KL",
+    "refs": [
+      "mainboard:R30",
+      "mainboard:R31",
+      "mainboard:R51",
+      "voice-a:R2",
+      "voice-a:R4",
+      "voice-a:R6",
+      "voice-a:R8",
+      "voice-a:R9",
+      "voice-a:R10",
+      "voice-a:R11",
+      "voice-a:R12",
+      "voice-a:R13",
+      "voice-a:R14",
+      "voice-a:R15"
+    ],
+    "quantity": 14,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-071KL/727444",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-071KL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-071KL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-07249KL",
+    "refs": [
+      "mainboard:R35"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07249KL/727766",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-07249KL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-07249KL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-07374KL",
+    "refs": [
+      "mainboard:R37"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07374KL/727893",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-07374KL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-07374KL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-07464RL",
+    "refs": [
+      "mainboard:R39"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07464RL/727970",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-07464RL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-07464RL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-0726K1L",
+    "refs": [
+      "mainboard:R42"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0726K1L/727772",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-0726K1L.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-0726K1L.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-07100RL",
+    "refs": [
+      "mainboard:R44"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100RL/730490",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-07100RL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-07100RL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-0747KL",
+    "refs": [
+      "mainboard:R45"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0747KL/727973",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-0747KL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-0747KL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-07150KL",
+    "refs": [
+      "mainboard:R46"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07150KL/727614",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-07150KL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-07150KL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-0733RL",
+    "refs": [
+      "mainboard:R49",
+      "mainboard:R50",
+      "mic-a:R1"
+    ],
+    "quantity": 3,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0733RL/727862",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-0733RL.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-0733RL.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "RC0805FR-074K7L",
+    "refs": [
+      "mainboard:R56",
+      "mainboard:R57",
+      "voice-a:R29",
+      "voice-a:R30",
+      "voice-a:R31"
+    ],
+    "quantity": 5,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7L/727929",
+    "model_status": "manufacturer_shared_package_exact_MPN_specsheet_link_integrated_R10",
+    "exact_model_file": "vendor/r10-passives/RC0805FR-074K7L.STEP",
+    "fit_status": "native_static_CAD_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/R_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R10",
+    "source_evidence": "vendor/r10-passives/RC0805FR-074K7L.source.json",
+    "placement_evidence": "fusion/r10-integration.json",
+    "model_provenance": "All 13 exact-MPN manufacturer spec sheets link the identical RC0805 maximum-package model; not 13 unique model geometries."
+  },
+  {
+    "mpn": "STM32G431RBT6",
+    "refs": [
+      "mainboard:U1"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.st.com/en/microcontrollers-microprocessors/stm32g431rb.html",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/LQFP-64_10x10mm_P0.5mm.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "SN74LVC125AD",
+    "refs": [
+      "mainboard:U4"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC125AD/377409",
+    "model_status": "exact_MPN_TI_linked_UltraLibrarian_integrated_R11",
+    "exact_model_file": "vendor/ti-ultralibrarian/SN74LVC125AD/D0014A.stp",
+    "fit_status": "native_placement_and_lead_projection_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/SOIC-14_3.9x8.7mm_P1.27mm.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "reference_model_file": "vendor/ti-ultralibrarian/SN74LVC125AD/D0014A.stp",
+    "source_evidence": "vendor/ti-ultralibrarian/SN74LVC125AD/provenance.json",
+    "integration_revision": "R11",
+    "placement_evidence": "fusion/r11-integration.json"
+  },
+  {
+    "mpn": "TPS259630DDAR",
+    "refs": [
+      "mainboard:U5"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS259630DDAR/10445335",
+    "model_status": "TI_family_package_reference_integrated_R11_exact_MPN_unresolved",
+    "exact_model_file": "",
+    "fit_status": "native_placement_and_lead_projection_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/HTSOP-8-1EP_3.9x4.9mm_P1.27mm.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "reference_model_file": "vendor/ti-ultralibrarian/TPS259630DDAR/DDA0008E.stp",
+    "source_evidence": "vendor/ti-ultralibrarian/TPS259630DDAR/provenance.json",
+    "integration_revision": "R11",
+    "placement_evidence": "fusion/r11-integration.json"
+  },
+  {
+    "mpn": "LDL1117S33R",
+    "refs": [
+      "mainboard:U6"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/stmicroelectronics/LDL1117S33R/7102071",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/SOT-223.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "TPS2553DBVR-1",
+    "refs": [
+      "mainboard:U7"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS2553DBVR-1/2047901",
+    "model_status": "exact_MPN_TI_linked_UltraLibrarian_integrated_R11",
+    "exact_model_file": "vendor/ti-ultralibrarian/TPS2553DBVR-1/DBV0006A.stp",
+    "fit_status": "native_placement_and_lead_projection_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/SOT-23-6.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "reference_model_file": "vendor/ti-ultralibrarian/TPS2553DBVR-1/DBV0006A.stp",
+    "source_evidence": "vendor/ti-ultralibrarian/TPS2553DBVR-1/provenance.json",
+    "integration_revision": "R11",
+    "placement_evidence": "fusion/r11-integration.json"
+  },
+  {
+    "mpn": "TPS22918DBVT",
+    "refs": [
+      "mainboard:U8"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVT/5979972",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/SOT-23-6.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "TPD2E2U06DRLR",
+    "refs": [
+      "mainboard:U9",
+      "mainboard:U10",
+      "voice-a:U4",
+      "voice-a:U5"
+    ],
+    "quantity": 4,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710",
+    "model_status": "exact_MPN_TI_linked_UltraLibrarian_integrated_R11",
+    "exact_model_file": "vendor/ti-ultralibrarian/TPD2E2U06DRLR/DRL0005A.stp",
+    "fit_status": "native_placement_and_lead_projection_checked_physical_fit_unqualified",
+    "library_models": [
+      "library/SOT-553.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "reference_model_file": "vendor/ti-ultralibrarian/TPD2E2U06DRLR/DRL0005A.stp",
+    "source_evidence": "vendor/ti-ultralibrarian/TPD2E2U06DRLR/provenance.json",
+    "integration_revision": "R11",
+    "placement_evidence": "fusion/r11-integration.json"
+  },
+  {
+    "mpn": "SN74LVC1G17DBVT",
+    "refs": [
+      "mainboard:U13"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G17DBVT/2255063",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/SOT-23-5.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "LM74700QDBVTQ1",
+    "refs": [
+      "mainboard:U14"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/LM74700QDBVTQ1/9953058",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/SOT-23-6.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "GRM219R71E105KA88D",
+    "refs": [
+      "voice-a:C1",
+      "voice-a:C2",
+      "voice-a:C3",
+      "voice-a:C4",
+      "voice-a:C7",
+      "voice-a:C8",
+      "mic-a:C2"
+    ],
+    "quantity": 7,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM219R71E105KA88D/2546469",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "C0805C104K5RAC7210",
+    "refs": [
+      "voice-a:C5",
+      "voice-a:C6",
+      "voice-a:C10",
+      "mic-a:C1"
+    ],
+    "quantity": 4,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K5RAC7210/3317003",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "GRM21BR71C225KA12L",
+    "refs": [
+      "voice-a:C9"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71C225KA12L/965920",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/C_0805_2012Metric.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "61300311121",
+    "refs": [
+      "voice-a:J2",
+      "voice-a:J3",
+      "voice-a:J4",
+      "probe1:J1",
+      "probe2:J1",
+      "probe3:J1"
+    ],
+    "quantity": 6,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/wurth-electronics-inc/61300311121/732-5316-ND/4846825",
+    "model_status": "exact_manufacturer_cad_integrated_R08",
+    "exact_model_file": "vendor/61300311121.stp",
+    "fit_status": "native_static_CAD_checked_physical_and_mating_fit_unqualified",
+    "library_models": [
+      "library/PinHeader_1x03_P2.54mm_Vertical.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R08",
+    "source_evidence": "vendor/61300311121.source.json",
+    "placement_evidence": "fusion/r08-integration.json"
+  },
+  {
+    "mpn": "61300211121",
+    "refs": [
+      "voice-a:J5",
+      "voice-a:J6",
+      "voice-a:J7"
+    ],
+    "quantity": 3,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300211121/4846823",
+    "model_status": "exact_manufacturer_cad_integrated_R08",
+    "exact_model_file": "vendor/61300211121.stp",
+    "fit_status": "native_static_CAD_checked_physical_and_mating_fit_unqualified",
+    "library_models": [
+      "library/PinHeader_1x02_P2.54mm_Vertical.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "integration_revision": "R08",
+    "source_evidence": "vendor/61300211121.source.json",
+    "placement_evidence": "fusion/r08-integration.json"
+  },
+  {
+    "mpn": "FH12-10S-0.5SH(55)",
+    "refs": [
+      "voice-a:J9",
+      "mic-a:J1"
+    ],
+    "quantity": 2,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/FH12-10S-0-5SH-55/1110314",
+    "model_status": "manufacturer_step_integrated_r07",
+    "exact_model_file": "vendor/FH12-10S-0.5SH.stp",
+    "fit_status": "static CAD no interference >0.005 mm3; physical solder/FFC mating not validated",
+    "model_source_url": "https://www.hirose.com/en/product/p/CL0586-0522-3-55/documents?path=%2Fapi%2Fv1%2Fproducts%2FCL0586-0522-3-55%2Fdocuments%2Fmodel_3d_step%2Fcontent",
+    "model_sha256": "538cd07e7e55485dfedd7f4ed359d22e90daa817779e35827b43d90553c77d13",
+    "fusion_status": "Exact Hirose source rigidly placed at current native PCB footprints; prior generic solids hidden",
+    "library_models": [
+      "library/Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "assembly_evidence": "fusion/r07-reopen-qa.json"
+  },
+  {
+    "mpn": "TL1105AF100Q",
+    "refs": [
+      "voice-a:SW4",
+      "voice-a:SW5"
+    ],
+    "quantity": 2,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/e-switch/TL1105AF100Q/378961",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/SW_PUSH_6mm_H5mm.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "manufacturer_drawing_file": "vendor/TL1105AF100Q.pdf",
+    "model_download_note": "Exact configuration verified; CAD download route requires contact-detail request form; not submitted"
+  },
+  {
+    "mpn": "TCA9539PWR",
+    "refs": [
+      "voice-a:U1"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TCA9539PWR/2139129",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/TSSOP-24_4.4x7.8mm_P0.65mm.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "SN74LVC14ADT",
+    "refs": [
+      "voice-a:U2"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC14ADT/1591863",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/SOIC-14_3.9x8.7mm_P1.27mm.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "TPS7A2433DBVR",
+    "refs": [
+      "voice-a:U3"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS7A2433DBVR/11502221",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/SOT-23-5.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  },
+  {
+    "mpn": "DMM-4026-B-I2S-R",
+    "refs": [
+      "mic-a:MIC1"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.csv",
+    "source_url": "https://www.digikey.com/en/products/detail/pui-audio-inc/DMM-4026-B-I2S-R/11587483",
+    "model_status": "exact_MPN_manufacturer_embedded_SnapMagic_integrated_R09",
+    "exact_model_file": "vendor/DMM-4026-B-I2S-R_SnapMagic.STEP",
+    "fit_status": "R09_nominal_pad_and_port_alignment_checked_physical_and_enclosure_acoustics_open",
+    "library_models": [
+      "library/DMM-4026-B-I2S-R-envelope.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export",
+    "model_provenance": "PUI product page embedded SnapMagic; source and license retained",
+    "procurement_evidence": "evidence/mic-digikey-availability-2026-10-25.json"
+  },
+  {
+    "mpn": "28BYJ-48 + ULN2003AN module",
+    "refs": [
+      "external"
+    ],
+    "quantity": 3,
+    "bom": "bom/v0.2.0/BOM.json:external",
+    "source_url": "https://www.amazon.com/dp/B01CP18J4A",
+    "model_status": "public_references_integrated_exact_elegoo_lot_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "reference_model_file": "reference/module-models/ULN2003_PUBLIC_REFERENCE.step",
+    "fusion_status": "R06: three 16-solid driver assemblies; R05 motor source preserved",
+    "qualification": "Downloaded board reference and adapted source motor are not authenticated to purchased kit"
+  },
+  {
+    "mpn": "B07VLDSYRW",
+    "refs": [
+      "external"
+    ],
+    "quantity": 3,
+    "bom": "bom/v0.2.0/BOM.json:external",
+    "source_url": "https://www.amazon.com/dp/B07VLDSYRW",
+    "model_status": "candidate_rejected_only_sketch_exact_module_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "qualification": "HiLetgo page states 40x60 mm; old R06 envelope 40x47 mm needs correction; no frozen mounting holes"
+  },
+  {
+    "mpn": "9098",
+    "refs": [
+      "external"
+    ],
+    "quantity": 3,
+    "bom": "bom/v0.2.0/BOM.json:external",
+    "source_url": "https://www.digikey.com/en/products/detail/radial-magnets-inc/9098/22935757",
+    "model_status": "search_pending",
+    "exact_model_file": "",
+    "fit_status": "unverified"
+  },
+  {
+    "mpn": "0150200323",
+    "refs": [
+      "external"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.json:external",
+    "source_url": "https://www.digikey.com/en/products/detail/molex/0150200323/2972432",
+    "model_status": "manufacturer_dimensions_verified_cable_solid_pending",
+    "exact_model_file": "",
+    "fit_status": "AD-ICD-FFC-001: same-side / bottom-contact pin reversal predicted; physical continuity unverified",
+    "model_source_url": "https://www.molex.com/en-us/products/part-detail/150200323",
+    "fusion_status": "full routed cable deferred pending electrical interface resolution"
+  },
+  {
+    "mpn": "0150200095",
+    "refs": [
+      "external"
+    ],
+    "quantity": 1,
+    "bom": "bom/v0.2.0/BOM.json:external",
+    "source_url": "https://www.digikey.com/en/products/detail/molex/0150200095/2817184",
+    "model_status": "manufacturer_dimensions_verified_cable_solid_pending",
+    "exact_model_file": "",
+    "fit_status": "AD-ICD-FFC-001: same-side / bottom-contact pin reversal predicted; physical continuity unverified",
+    "model_source_url": "https://www.molex.com/en-us/products/part-detail/150200095",
+    "fusion_status": "full routed cable deferred pending electrical interface resolution"
+  },
+  {
+    "mpn": "FB15ANEP4",
+    "refs": [
+      "external"
+    ],
+    "quantity": 3,
+    "bom": "bom/v0.2.0/BOM.json:external",
+    "source_url": "https://www.digikey.com/en/products/detail/nkk-switches/FB15ANEP4/1058249",
+    "model_status": "manufacturer_drawing_nominal_derivative_integrated",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "derived_model_file": "library/FB15ANEP4_DATASHEET_NOMINAL.step",
+    "model_source_url": "https://www.nkkswitches.com/pdf/FB.pdf",
+    "fusion_status": "R06: three five-solid assemblies plus separate brackets and ramps",
+    "qualification": "Not factory CAD; family drawing dimensions and conservative envelope; threads and exact terminals omitted"
+  },
+  {
+    "mpn": "DRV5023AJELPGMQ1",
+    "refs": [
+      "probe1:U1",
+      "probe2:U1",
+      "probe3:U1"
+    ],
+    "quantity": 3,
+    "bom": "bom/v0.1.0/BOM.json",
+    "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/DRV5023AJELPGMQ1/5140746",
+    "model_status": "package_model_available_exact_vendor_model_unresolved",
+    "exact_model_file": "",
+    "fit_status": "unverified",
+    "library_models": [
+      "library/TO-92_Inline.step"
+    ],
+    "library_model_status": "available_in_native_pcb_export"
+  }
+]

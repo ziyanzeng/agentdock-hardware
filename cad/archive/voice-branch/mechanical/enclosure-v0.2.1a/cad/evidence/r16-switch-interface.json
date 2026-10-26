@@ -1,0 +1,31 @@
+{
+  "id": "AD-ICD-SW-001",
+  "status": "OPEN",
+  "introduced_in": "R16",
+  "references": [
+    "voice-a:SW4",
+    "voice-a:SW5"
+  ],
+  "source_file": "vendor/r16-switch/TL1105AFxxxx.stp",
+  "source_modified": false,
+  "native_PCB_modified": false,
+  "full_board_thickness_mm": 1.6,
+  "hole_diameter_mm": 1.1,
+  "failed_holes": 8,
+  "outside_volume_per_hole_mm3": [
+    0.020969955130462375,
+    0.020969955130431907,
+    0.02096995513046635,
+    0.020969955130427115,
+    0.020969955130459458,
+    0.02096995513042396,
+    0.020969955130464027,
+    0.020969955130420864
+  ],
+  "interpretation": "Supplier free-state formed lead geometry intersects lower hole wall; actual elastic insertion and current exact-part source applicability remain unverified. Not a proven PCB incompatibility.",
+  "closure": "Qualify actual selected switch insertion/seated dimensions or obtain a verified installed-state source. Do not freeze external REC transmission and PCB support loads before closure.",
+  "proposed_owner": "Electrical and mechanical owners",
+  "physical_validation": false,
+  "evidence": "fusion/r16-reopen-qa.json",
+  "diagnostic_image": "fusion/R16_SW4_hole_section.png"
+}

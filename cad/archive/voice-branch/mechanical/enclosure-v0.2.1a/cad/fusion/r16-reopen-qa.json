@@ -1,0 +1,573 @@
+{
+  "revision": "R16",
+  "new_body_count": 2,
+  "other_body_count": 2436,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 28,
+    "interferences": [
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW4:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (119):1/\u5b9e\u4f53120",
+        "volume_mm3": 0.005652421920981593,
+        "bounds_mm": {
+          "min": [
+            180.31091452728174,
+            48.15000000000001,
+            11.959999999999997
+          ],
+          "max": [
+            180.60868810393754,
+            48.849999999999994,
+            12.000000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW4:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (120):1/\u5b9e\u4f53121",
+        "volume_mm3": 0.0070548073841135055,
+        "bounds_mm": {
+          "min": [
+            180.45000000000002,
+            48.15000000000001,
+            11.959999999999997
+          ],
+          "max": [
+            180.60868810393754,
+            48.85000000000001,
+            12.486184960569549
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW4:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (122):1/\u5b9e\u4f53123",
+        "volume_mm3": 0.005652421920940623,
+        "bounds_mm": {
+          "min": [
+            187.8913118960625,
+            48.15000000000001,
+            11.959999999999999
+          ],
+          "max": [
+            188.1890854727181,
+            48.849999999999994,
+            11.999999999999996
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW4:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (123):1/\u5b9e\u4f53124",
+        "volume_mm3": 0.00705480738410997,
+        "bounds_mm": {
+          "min": [
+            187.8913118960625,
+            48.15000000000001,
+            11.96
+          ],
+          "max": [
+            188.05,
+            48.85000000000001,
+            12.486184960569307
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW4:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (210):1/\u5b9e\u4f53211",
+        "volume_mm3": 0.005652421920967285,
+        "bounds_mm": {
+          "min": [
+            180.31091452728177,
+            52.65,
+            11.959999999999999
+          ],
+          "max": [
+            180.60868810393757,
+            53.35000000000001,
+            12.0
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW4:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (211):1/\u5b9e\u4f53212",
+        "volume_mm3": 0.007054807384115179,
+        "bounds_mm": {
+          "min": [
+            180.45000000000002,
+            52.65,
+            11.959999999999999
+          ],
+          "max": [
+            180.60868810393757,
+            53.35000000000001,
+            12.486184960569602
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW4:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (213):1/\u5b9e\u4f53214",
+        "volume_mm3": 0.0056524219209761846,
+        "bounds_mm": {
+          "min": [
+            187.8913118960625,
+            52.64999999999999,
+            11.96
+          ],
+          "max": [
+            188.1890854727181,
+            53.349999999999994,
+            11.999999999999996
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW4:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (214):1/\u5b9e\u4f53215",
+        "volume_mm3": 0.007054807384108776,
+        "bounds_mm": {
+          "min": [
+            187.8913118960625,
+            52.65,
+            11.96
+          ],
+          "max": [
+            188.05,
+            53.349999999999994,
+            12.486184960569307
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW4:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_PCB:1/\u5b9e\u4f531",
+        "volume_mm3": 0.08387982052177488,
+        "bounds_mm": {
+          "min": [
+            180.3199435241931,
+            48.15000000000001,
+            11.999999999999996
+          ],
+          "max": [
+            188.18005647580674,
+            53.349999999999994,
+            12.435887136564522
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW5:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (103):1/\u5b9e\u4f53104",
+        "volume_mm3": 0.005652421920965187,
+        "bounds_mm": {
+          "min": [
+            140.31091452728174,
+            55.15000000000001,
+            11.959999999999997
+          ],
+          "max": [
+            140.6086881039375,
+            55.85000000000001,
+            12.000000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW5:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (104):1/\u5b9e\u4f53105",
+        "volume_mm3": 0.007054807384112678,
+        "bounds_mm": {
+          "min": [
+            140.45,
+            55.15000000000001,
+            11.959999999999997
+          ],
+          "max": [
+            140.6086881039375,
+            55.85000000000001,
+            12.486184960569549
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW5:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (106):1/\u5b9e\u4f53107",
+        "volume_mm3": 0.0056524219209552595,
+        "bounds_mm": {
+          "min": [
+            147.8913118960625,
+            55.15000000000001,
+            11.959999999999999
+          ],
+          "max": [
+            148.1890854727181,
+            55.85000000000001,
+            11.999999999999996
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW5:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (107):1/\u5b9e\u4f53108",
+        "volume_mm3": 0.007054807384107975,
+        "bounds_mm": {
+          "min": [
+            147.8913118960625,
+            55.15000000000001,
+            11.96
+          ],
+          "max": [
+            148.05,
+            55.85000000000001,
+            12.486184960569254
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW5:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (237):1/\u5b9e\u4f53238",
+        "volume_mm3": 0.005652421920962665,
+        "bounds_mm": {
+          "min": [
+            140.31091452728177,
+            59.65,
+            11.959999999999999
+          ],
+          "max": [
+            140.60868810393754,
+            60.35000000000002,
+            12.0
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW5:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (238):1/\u5b9e\u4f53239",
+        "volume_mm3": 0.007054807384113258,
+        "bounds_mm": {
+          "min": [
+            140.45,
+            59.65,
+            11.959999999999999
+          ],
+          "max": [
+            140.60868810393754,
+            60.35000000000001,
+            12.486184960569576
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW5:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (240):1/\u5b9e\u4f53241",
+        "volume_mm3": 0.0056524219209552595,
+        "bounds_mm": {
+          "min": [
+            147.89131189606246,
+            59.65,
+            11.96
+          ],
+          "max": [
+            148.1890854727181,
+            60.349999999999994,
+            11.999999999999996
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW5:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_pad (241):1/\u5b9e\u4f53242",
+        "volume_mm3": 0.0070548073841071885,
+        "bounds_mm": {
+          "min": [
+            147.89131189606246,
+            59.65,
+            11.96
+          ],
+          "max": [
+            148.05,
+            60.349999999999994,
+            12.486184960569279
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-ESWITCH_voice-a_SW5:1/TL1105AF_SUPPLIER_UNMODIFIED",
+        "b": "AD-PCB-VOICE_R04_ACTUAL:1+voice-a_PCB:1/\u5b9e\u4f531",
+        "volume_mm3": 0.0838798205217671,
+        "bounds_mm": {
+          "min": [
+            140.31994352419312,
+            55.15000000000001,
+            11.999999999999996
+          ],
+          "max": [
+            148.1800564758067,
+            60.349999999999994,
+            12.43588713656447
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  "new_internal": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 0,
+    "interferences": [],
+    "errors": []
+  },
+  "placements": [
+    {
+      "reference": "voice-a:SW4",
+      "center_error_xy_mm": 5.684341886080802e-14,
+      "height_error_mm": 1.4210854715202004e-14,
+      "source_volume_error_mm3": 7.531752999057062e-13,
+      "tail_below_board_mm": 1.950000000000001
+    },
+    {
+      "reference": "voice-a:SW5",
+      "center_error_xy_mm": 5.684341886080802e-14,
+      "height_error_mm": 1.4210854715202004e-14,
+      "source_volume_error_mm3": 4.547473508864641e-13,
+      "tail_below_board_mm": 1.950000000000001
+    }
+  ],
+  "through_holes": [
+    {
+      "reference": "voice-a:SW4",
+      "number": "1",
+      "net": "/KEY4_CONTACT",
+      "center_mm": [
+        181.0,
+        53.0,
+        13.599999999999998
+      ],
+      "diameter_mm": 1.1,
+      "lead_slab_bounds_mm": {
+        "min": [
+          180.31994352419315,
+          52.65,
+          11.999999999999996
+        ],
+        "max": [
+          181.14999999999998,
+          53.35000000000001,
+          13.599999999999998
+        ]
+      },
+      "lead_slab_volume_mm3": 0.36696875293531694,
+      "lead_volume_outside_hole_mm3": 0.020969955130462375,
+      "conservative_bbox_radial_clearance_mm": -0.21483776729894766
+    },
+    {
+      "reference": "voice-a:SW4",
+      "number": "1",
+      "net": "/KEY4_CONTACT",
+      "center_mm": [
+        187.5,
+        53.0,
+        13.599999999999998
+      ],
+      "diameter_mm": 1.1,
+      "lead_slab_bounds_mm": {
+        "min": [
+          187.35,
+          52.65,
+          11.999999999999996
+        ],
+        "max": [
+          188.18005647580674,
+          53.349999999999994,
+          13.599999999999998
+        ]
+      },
+      "lead_slab_volume_mm3": 0.36696875293525705,
+      "lead_volume_outside_hole_mm3": 0.020969955130431907,
+      "conservative_bbox_radial_clearance_mm": -0.2148377672988433
+    },
+    {
+      "reference": "voice-a:SW4",
+      "number": "2",
+      "net": "/GND",
+      "center_mm": [
+        181.0,
+        48.5,
+        13.599999999999998
+      ],
+      "diameter_mm": 1.1,
+      "lead_slab_bounds_mm": {
+        "min": [
+          180.3199435241931,
+          48.15000000000001,
+          11.999999999999996
+        ],
+        "max": [
+          181.14999999999995,
+          48.85000000000001,
+          13.599999999999998
+        ]
+      },
+      "lead_slab_volume_mm3": 0.3669687529353485,
+      "lead_volume_outside_hole_mm3": 0.02096995513046635,
+      "conservative_bbox_radial_clearance_mm": -0.21483776729899817
+    },
+    {
+      "reference": "voice-a:SW4",
+      "number": "2",
+      "net": "/GND",
+      "center_mm": [
+        187.5,
+        48.5,
+        13.599999999999998
+      ],
+      "diameter_mm": 1.1,
+      "lead_slab_bounds_mm": {
+        "min": [
+          187.35,
+          48.15000000000001,
+          11.999999999999996
+        ],
+        "max": [
+          188.18005647580674,
+          48.85000000000001,
+          13.599999999999998
+        ]
+      },
+      "lead_slab_volume_mm3": 0.3669687529353989,
+      "lead_volume_outside_hole_mm3": 0.020969955130427115,
+      "conservative_bbox_radial_clearance_mm": -0.21483776729884652
+    },
+    {
+      "reference": "voice-a:SW5",
+      "number": "1",
+      "net": "/NRST",
+      "center_mm": [
+        141.0,
+        60.0,
+        13.599999999999998
+      ],
+      "diameter_mm": 1.1,
+      "lead_slab_bounds_mm": {
+        "min": [
+          140.31994352419315,
+          59.65,
+          11.999999999999996
+        ],
+        "max": [
+          141.14999999999995,
+          60.35000000000001,
+          13.599999999999998
+        ]
+      },
+      "lead_slab_volume_mm3": 0.36696875293526715,
+      "lead_volume_outside_hole_mm3": 0.020969955130459458,
+      "conservative_bbox_radial_clearance_mm": -0.21483776729894766
+    },
+    {
+      "reference": "voice-a:SW5",
+      "number": "1",
+      "net": "/NRST",
+      "center_mm": [
+        147.5,
+        60.0,
+        13.599999999999998
+      ],
+      "diameter_mm": 1.1,
+      "lead_slab_bounds_mm": {
+        "min": [
+          147.35,
+          59.65,
+          11.999999999999996
+        ],
+        "max": [
+          148.1800564758067,
+          60.349999999999994,
+          13.599999999999998
+        ]
+      },
+      "lead_slab_volume_mm3": 0.36696875293536463,
+      "lead_volume_outside_hole_mm3": 0.02096995513042396,
+      "conservative_bbox_radial_clearance_mm": -0.21483776729881798
+    },
+    {
+      "reference": "voice-a:SW5",
+      "number": "2",
+      "net": "/GND",
+      "center_mm": [
+        141.0,
+        55.5,
+        13.599999999999998
+      ],
+      "diameter_mm": 1.1,
+      "lead_slab_bounds_mm": {
+        "min": [
+          140.31994352419312,
+          55.15000000000001,
+          11.999999999999996
+        ],
+        "max": [
+          141.14999999999992,
+          55.85000000000001,
+          13.599999999999998
+        ]
+      },
+      "lead_slab_volume_mm3": 0.36696875293540454,
+      "lead_volume_outside_hole_mm3": 0.020969955130464027,
+      "conservative_bbox_radial_clearance_mm": -0.21483776729897286
+    },
+    {
+      "reference": "voice-a:SW5",
+      "number": "2",
+      "net": "/GND",
+      "center_mm": [
+        147.5,
+        55.5,
+        13.599999999999998
+      ],
+      "diameter_mm": 1.1,
+      "lead_slab_bounds_mm": {
+        "min": [
+          147.35,
+          55.15000000000001,
+          11.999999999999996
+        ],
+        "max": [
+          148.1800564758067,
+          55.85000000000001,
+          13.599999999999998
+        ]
+      },
+      "lead_slab_volume_mm3": 0.3669687529352844,
+      "lead_volume_outside_hole_mm3": 0.020969955130420864,
+      "conservative_bbox_radial_clearance_mm": -0.2148377672988213
+    }
+  ],
+  "physical_validation": false,
+  "full_board_thickness_checked_mm": 1.6,
+  "actuator_motion_verified": false,
+  "placements_pass": true,
+  "through_holes_pass": false,
+  "known_interface_issue": "AD-ICD-SW-001",
+  "fit_qualified": false,
+  "contact_interpretation": "Unmodified supplier free-state formed leads intersect the lower PCB/hole walls. Elastic insertion or a source-shape discrepancy is unverified; this is not a confirmed physical defect or an accepted interference.",
+  "unclassified_interferences": [],
+  "review_export_check_pass": true,
+  "source_counts_pass": true,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_invariants_pass": true
+}

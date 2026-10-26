@@ -1,0 +1,243 @@
+{
+  "revision": "R20",
+  "base": "R19",
+  "status": "exported_pending_check",
+  "sources": [
+    {
+      "kind": "screw",
+      "component": "AD-R20_IDLER_SCREW_S1",
+      "origin_mm": [
+        6.124895623377498,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_009801310_M3x10.stp"
+    },
+    {
+      "kind": "washer",
+      "component": "AD-R20_WASHER_FRONT_S1",
+      "origin_mm": [
+        6.124895623377498,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_464381603_M3_washer.stp"
+    },
+    {
+      "kind": "washer",
+      "component": "AD-R20_WASHER_REAR_S1",
+      "origin_mm": [
+        9.624895623377498,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_464381603_M3_washer.stp"
+    },
+    {
+      "kind": "nut",
+      "component": "AD-R20_IDLER_NUT_S1",
+      "origin_mm": [
+        12.849999999999994,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_032293_M3_nut.stp"
+    },
+    {
+      "kind": "screw",
+      "component": "AD-R20_IDLER_SCREW_S2",
+      "origin_mm": [
+        126.12489562337751,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_009801310_M3x10.stp"
+    },
+    {
+      "kind": "washer",
+      "component": "AD-R20_WASHER_FRONT_S2",
+      "origin_mm": [
+        126.12489562337751,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_464381603_M3_washer.stp"
+    },
+    {
+      "kind": "washer",
+      "component": "AD-R20_WASHER_REAR_S2",
+      "origin_mm": [
+        129.6248956233775,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_464381603_M3_washer.stp"
+    },
+    {
+      "kind": "nut",
+      "component": "AD-R20_IDLER_NUT_S2",
+      "origin_mm": [
+        132.85000000000002,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_032293_M3_nut.stp"
+    },
+    {
+      "kind": "screw",
+      "component": "AD-R20_IDLER_SCREW_S3",
+      "origin_mm": [
+        246.1248956233775,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_009801310_M3x10.stp"
+    },
+    {
+      "kind": "washer",
+      "component": "AD-R20_WASHER_FRONT_S3",
+      "origin_mm": [
+        246.1248956233775,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_464381603_M3_washer.stp"
+    },
+    {
+      "kind": "washer",
+      "component": "AD-R20_WASHER_REAR_S3",
+      "origin_mm": [
+        249.6248956233775,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_464381603_M3_washer.stp"
+    },
+    {
+      "kind": "nut",
+      "component": "AD-R20_IDLER_NUT_S3",
+      "origin_mm": [
+        252.85000000000002,
+        144.5470011044985,
+        68.2734093500658
+      ],
+      "file": "Wurth_032293_M3_nut.stp"
+    }
+  ],
+  "hidden_native_parts": [
+    "AD-R19_FRAME_S1:1",
+    "AD-R19_GEAR_IDLER_S1:1",
+    "AD-R19_IDLER_SHOULDER_S1:1",
+    "AD-R19_FRAME_S2:1",
+    "AD-R19_GEAR_IDLER_S2:1",
+    "AD-R19_IDLER_SHOULDER_S2:1",
+    "AD-R19_FRAME_S3:1",
+    "AD-R19_GEAR_IDLER_S3:1",
+    "AD-R19_IDLER_SHOULDER_S3:1"
+  ],
+  "physical_validation": false,
+  "BOM_changed": false,
+  "electrical_CAD_changed": false,
+  "whole_enclosure_service_accepted": false,
+  "components": [
+    {
+      "name": "AD-R20_FRAME_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R20_GEAR_IDLER_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R20_IDLER_SCREW_S1",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_WASHER_FRONT_S1",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_WASHER_REAR_S1",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_IDLER_NUT_S1",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_SLEEVE_S1",
+      "evidence_class": "HARWIN_R30_6010302_DRAWING_DERIVED_NOT_FACTORY_CAD"
+    },
+    {
+      "name": "AD-R20_FRAME_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R20_GEAR_IDLER_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R20_IDLER_SCREW_S2",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_WASHER_FRONT_S2",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_WASHER_REAR_S2",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_IDLER_NUT_S2",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_SLEEVE_S2",
+      "evidence_class": "HARWIN_R30_6010302_DRAWING_DERIVED_NOT_FACTORY_CAD"
+    },
+    {
+      "name": "AD-R20_FRAME_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R20_GEAR_IDLER_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_R19_HEX",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R20_IDLER_SCREW_S3",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_WASHER_FRONT_S3",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_WASHER_REAR_S3",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_IDLER_NUT_S3",
+      "evidence_class": "UNMODIFIED_WURTH_SOURCE_PROPOSED"
+    },
+    {
+      "name": "AD-R20_SLEEVE_S3",
+      "evidence_class": "HARWIN_R30_6010302_DRAWING_DERIVED_NOT_FACTORY_CAD"
+    }
+  ],
+  "stage": "R20 idler stack slot 3",
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

@@ -1,0 +1,55 @@
+{
+  "revision": "R18",
+  "retrieved_at_utc": "2026-10-26T02:56:09.808139+00:00",
+  "screw": {
+    "manufacturer": "Wurth",
+    "mpn": "00973 10",
+    "file": "vendor/r18-hardware/Wurth_00973_10_M3x10.stp",
+    "sha256": "e126a76246141d91102a55b5d55ec555e7465ebc28b9d5242036dc1da4b227b2",
+    "bytes": 207009,
+    "cad_url": "https://cad.wuerth.com/?mandant=1401&cul=de_DE&artnr=PR01_00973__10",
+    "product_url": "https://eshop.wurth.fr/Vis-a-tete-cylindrique-Avec-douille-six-pans-VIS-CHC-ISO4762-A4-70-CLE25-M3X10/00973%20%2010.sku/fr/FR/EUR/",
+    "source_class": "Unmodified supplier STEP High LOD",
+    "nominal_mm": {
+      "thread": 3,
+      "pitch": 0.5,
+      "length": 10,
+      "head_diameter": 5.5,
+      "head_height": 3
+    },
+    "standard": "ISO4762",
+    "drive": "hex 2.5",
+    "material": "A4/70 stainless"
+  },
+  "nut": {
+    "source": "r17-hardware-sources.json",
+    "candidate_mpn": "030093",
+    "source_class": "supplier dimension-derived; not vendor STEP",
+    "nominal_mm": {
+      "thread": 3,
+      "across_flats": 5.5,
+      "height": 2.4
+    }
+  },
+  "procurement": "proposed_not_purchased",
+  "bridge_screw": {
+    "manufacturer": "Wurth",
+    "mpn": "40243 8",
+    "file": "vendor/r18-hardware/Wurth_40243_8_M3x8.stp",
+    "sha256": "f6617ed67f4255127c04990ecd7fc9d4f9f81e2d43cff2b5684a491dc7427264",
+    "bytes": 486766,
+    "cad_url": "https://cad.wuerth.com/?mandant=1401&cul=de_DE&artnr=PR01_40243__8",
+    "source_class": "Unmodified supplier STEP High LOD",
+    "nominal_mm": {
+      "thread": 3,
+      "pitch": 0.5,
+      "length": 8,
+      "head_diameter": 5.5,
+      "head_height": 1.65
+    },
+    "standard": "ISO14581",
+    "drive": "TX10",
+    "material": "A2/070 stainless",
+    "retrieved_at_utc": "2026-10-26T03:07:05.931238+00:00"
+  }
+}

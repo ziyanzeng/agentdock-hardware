@@ -1,0 +1,194 @@
+{
+  "revision": "R09",
+  "geometry_base": "R08",
+  "hidden_native_parts": [
+    "AD-PCB-MIC_R04_ACTUAL:1+Open CASCADE STEP translator 7.9 1:1"
+  ],
+  "status": "exported_pending_reopen_check",
+  "electrical_CAD_changed": false,
+  "BOM_changed": false,
+  "full_acoustic_route_complete": false,
+  "components": [
+    {
+      "name": "AD-EC-MIC_MIC1_DMM4026_SNAPMAGIC",
+      "evidence_class": "EXACT_MPN_FROM_MANUFACTURER_EMBEDDED_SNAPMAGIC"
+    }
+  ],
+  "microphone": {
+    "mpn": "DMM-4026-B-I2S-R",
+    "seat_mm": [
+      208.5,
+      50.0,
+      18.6
+    ],
+    "body_envelope_mm": [
+      3,
+      4,
+      1
+    ],
+    "port_axis_xy_mm": [
+      208.5,
+      49.0
+    ],
+    "parts": [
+      {
+        "name": "Substrate",
+        "bounds_mm": {
+          "min": [
+            207.00000000000003,
+            48.0,
+            18.6
+          ],
+          "max": [
+            210.0,
+            52.0,
+            18.85
+          ]
+        },
+        "volume_mm3": 2.960604703449878
+      },
+      {
+        "name": "Pad_3",
+        "bounds_mm": {
+          "min": [
+            207.13,
+            50.06999999999999,
+            18.6
+          ],
+          "max": [
+            207.73,
+            50.47,
+            18.61
+          ]
+        },
+        "volume_mm3": 0.0023999999999996867
+      },
+      {
+        "name": "Pad_5",
+        "bounds_mm": {
+          "min": [
+            209.28,
+            50.06999999999999,
+            18.6
+          ],
+          "max": [
+            209.88000000000002,
+            50.47,
+            18.61
+          ]
+        },
+        "volume_mm3": 0.002399999999999829
+      },
+      {
+        "name": "Pad_2",
+        "bounds_mm": {
+          "min": [
+            207.13,
+            50.72,
+            18.6
+          ],
+          "max": [
+            207.73,
+            51.120000000000005,
+            18.61
+          ]
+        },
+        "volume_mm3": 0.002399999999999829
+      },
+      {
+        "name": "Pad_6",
+        "bounds_mm": {
+          "min": [
+            209.28,
+            50.72,
+            18.6
+          ],
+          "max": [
+            209.88000000000002,
+            51.120000000000005,
+            18.61
+          ]
+        },
+        "volume_mm3": 0.002399999999999829
+      },
+      {
+        "name": "Pad_1",
+        "bounds_mm": {
+          "min": [
+            207.13,
+            51.370000000000005,
+            18.6
+          ],
+          "max": [
+            207.73,
+            51.77,
+            18.61
+          ]
+        },
+        "volume_mm3": 0.0023999999999996867
+      },
+      {
+        "name": "Pad_7",
+        "bounds_mm": {
+          "min": [
+            209.28,
+            51.370000000000005,
+            18.6
+          ],
+          "max": [
+            209.88000000000002,
+            51.77,
+            18.61
+          ]
+        },
+        "volume_mm3": 0.002399999999999829
+      },
+      {
+        "name": "Ground_ring",
+        "bounds_mm": {
+          "min": [
+            207.675,
+            48.17500000000001,
+            18.6
+          ],
+          "max": [
+            209.32500000000002,
+            49.825,
+            18.61
+          ]
+        },
+        "volume_mm3": 0.01272345024703775
+      },
+      {
+        "name": "Metal_cap",
+        "bounds_mm": {
+          "min": [
+            207.07500000000005,
+            48.18000000000001,
+            18.85
+          ],
+          "max": [
+            209.925,
+            51.82000000000001,
+            19.6
+          ]
+        },
+        "volume_mm3": 2.107029183558382
+      }
+    ],
+    "rigid_transform_only": true,
+    "source_pad_rounding_mm": 0.005
+  },
+  "usb_candidate": {
+    "source": "USB4085-GF-A_CADLAB_REFERENCE.STEP",
+    "solid_bodies": 16,
+    "surface_bodies": 233,
+    "integrated": false,
+    "reason": "Incomplete housing and shield surfaces; retain complete KiCad reference pending repair or better source."
+  },
+  "procurement_evidence": "evidence/mic-digikey-availability-2026-10-25.json",
+  "acoustic_open_item": "MIC-A remains at Z17; existing lid hole is not connected to the bottom port. Carrier seal, external route and acoustic validation remain open.",
+  "archive_export_ok": true,
+  "step_export_ok": true,
+  "cloud_save_requested": true
+}

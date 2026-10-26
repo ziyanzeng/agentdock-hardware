@@ -1,0 +1,54 @@
+﻿parameter,value_mm,tolerance_mm,evidence_class,source,description_en,description_zh,status,verification
+main_w,60,TBD fabrication,native CAD,S02,Main board width,主板宽,CAD input checked,Drawing review and actual assembly measurement
+main_d,100,TBD fabrication,native CAD,S02,Main board depth,主板深,CAD input checked,Drawing review and actual assembly measurement
+voice_w,60,TBD fabrication,native CAD,S02,Voice board width,语音板宽,CAD input checked,Drawing review and actual assembly measurement
+voice_d,60,TBD fabrication,native CAD,S02,Voice board depth,语音板深,CAD input checked,Drawing review and actual assembly measurement
+mic_w,15,TBD fabrication,native CAD,S02,MIC board width,麦克风板宽,CAD input checked,Drawing review and actual assembly measurement
+mic_d,20,TBD fabrication,native CAD,S02,MIC board depth,麦克风板深,CAD input checked,Drawing review and actual assembly measurement
+pcb_t,1.6,TBD fabrication,native CAD,S02,PCB thickness nominal all boards,全部板标称厚,CAD input checked,Drawing review and actual assembly measurement
+probe_w,12,TBD fabrication,native CAD,S02,Probe width,探头宽,CAD input checked,Drawing review and actual assembly measurement
+probe_d,18,TBD fabrication,native CAD,S02,Probe depth,探头深,CAD input checked,Drawing review and actual assembly measurement
+main_hole_d,3.2,TBD fabrication,native CAD,S02,Main drill,主板孔径,CAD input checked,Drawing review and actual assembly measurement
+voice_hole_d,2.7,TBD fabrication,native CAD,S02,Voice drill,语音板孔径,CAD input checked,Drawing review and actual assembly measurement
+mic_port_d,0.5,TBD fabrication,native CAD,S02,PCB sound port only,仅 PCB 声孔,CAD input checked,Drawing review and actual assembly measurement
+slot_led_pitch,15,TBD fabrication,native CAD,S02,D1 to D2 to D3 on Voice A,Voice A D1 到 D2 到 D3 间距,CAD input checked,Drawing review and actual assembly measurement
+tag_d_nom,25,TBD actual batch,seller nominal,S13,Selected PVC coin; no adhesive,已选 PVC 圆片，无背胶,not fit qualified,Drawing review and actual assembly measurement
+ffc_main_l,127,TBD exact cable drawing,manufacturer/catalogue,S06 S11,30-way Type A overall nominal length,30 芯 Type A 标称总长,not fit qualified,Drawing review and actual assembly measurement
+ffc_mic_l,30,TBD exact cable drawing,manufacturer/catalogue,S11,10-way Type A overall nominal length,10 芯 Type A 标称总长,not fit qualified,Drawing review and actual assembly measurement
+selector_travel,8,Allowed range 6–10,design target,S07,Initial total travel,初始总行程,design target,Drawing review and actual assembly measurement
+selector_height_delta,5–6,Target range,design target,S07,Stable position height difference,稳定位置高度差,design target,Drawing review and actual assembly measurement
+display_visible_w,80,Minimum target,design target,S04,Legacy visible area width; reconfirm,既有可视宽目标，待重确认,design target,Drawing review and actual assembly measurement
+display_visible_h,60,Minimum target,design target,S04,Legacy visible area height; reconfirm,既有可视高目标，待重确认,design target,Drawing review and actual assembly measurement
+slot_pitch,100,Minimum target,design target,S04,Legacy center pitch; not final geometry,既有中心距目标，非最终几何,design target,Drawing review and actual assembly measurement
+printer_nominal_xyz,256 × 256 × 256,Not usable region guarantee,manufacturer nominal,S14,P1S volume,P1S 成型空间,not fit qualified,Drawing review and actual assembly measurement
+rec_switch_travel,0.25,±0.1,manufacturer drawing,S09,REC and RESET switch travel,录音与复位开关行程,not fit qualified,Drawing review and actual assembly measurement
+led_body_lwh,2.0 × 1.25 × 1.10,±0.1 general,manufacturer drawing,S05 S15,LED package only; not aperture,仅 LED 封装，非开孔,not fit qualified,Drawing review and actual assembly measurement
+mic_body_lwh_max,4.1 × 3.1 × 1.1,Maximum,manufacturer drawing,S10,Microphone package only,仅麦克风封装,not fit qualified,Drawing review and actual assembly measurement
+outer_w,TBD,TBD,unresolved,OI register,Overall width,整机宽,not fit qualified,Drawing review and actual assembly measurement
+outer_d,TBD,TBD,unresolved,OI register,Overall depth,整机深,not fit qualified,Drawing review and actual assembly measurement
+base_h,TBD,TBD,unresolved,OI register,Base height,底座高,not fit qualified,Drawing review and actual assembly measurement
+lid_z,TBD,TBD,unresolved,OI register,Lid elevation,上盖高度,not fit qualified,Drawing review and actual assembly measurement
+installed_h,TBD,TBD,unresolved,OI register,Full installed height,完整装配高,not fit qualified,Drawing review and actual assembly measurement
+wall_t,TBD,TBD,unresolved,OI register,Wall thickness,壁厚,not fit qualified,Drawing review and actual assembly measurement
+joint_overlap,TBD,TBD,unresolved,OI register,Bond overlap,胶接搭接,not fit qualified,Drawing review and actual assembly measurement
+joint_gap,TBD,TBD,unresolved,OI register,Adhesive bondline,胶层,not fit qualified,Drawing review and actual assembly measurement
+card_w,TBD,TBD,unresolved,OI register,Card width,卡宽,not fit qualified,Drawing review and actual assembly measurement
+card_h,TBD,TBD,unresolved,OI register,Card height,卡高,not fit qualified,Drawing review and actual assembly measurement
+card_t,TBD,TBD,unresolved,OI register,Card thickness,卡厚,not fit qualified,Drawing review and actual assembly measurement
+tag_t,TBD,TBD,unresolved,OI register,Actual tag thickness,标签实厚,not fit qualified,Drawing review and actual assembly measurement
+tag_pocket_d,TBD,TBD,unresolved,OI register,Tag pocket diameter,标签凹位直径,not fit qualified,Drawing review and actual assembly measurement
+tag_pocket_depth,TBD,TBD,unresolved,OI register,Tag pocket depth,标签凹位深,not fit qualified,Drawing review and actual assembly measurement
+label_l,TBD,TBD,unresolved,OI register,Label recess length,标签纸凹位长,not fit qualified,Drawing review and actual assembly measurement
+label_w,TBD,TBD,unresolved,OI register,Label recess width,标签纸凹位宽,not fit qualified,Drawing review and actual assembly measurement
+label_depth,TBD,TBD,unresolved,OI register,Label recess depth,标签纸凹位深,not fit qualified,Drawing review and actual assembly measurement
+slot_open_l,TBD,TBD,unresolved,OI register,Slot opening length,插口长,not fit qualified,Drawing review and actual assembly measurement
+slot_open_w,TBD,TBD,unresolved,OI register,Slot opening width,插口宽,not fit qualified,Drawing review and actual assembly measurement
+slot_insert_d,TBD,TBD,unresolved,OI register,Insertion depth,插入深,not fit qualified,Drawing review and actual assembly measurement
+card_grip_h,TBD,TBD,unresolved,OI register,Exposed grip height,露出握持高,not fit qualified,Drawing review and actual assembly measurement
+reader_gap,TBD,TBD,unresolved,OI register,Tag antenna spacing,标签天线距,not fit qualified,Drawing review and actual assembly measurement
+hall_gap,TBD,TBD,unresolved,OI register,Hall air gap,Hall 气隙,not fit qualified,Drawing review and actual assembly measurement
+shaft_z,TBD,TBD,unresolved,OI register,Shaft height,轴高,not fit qualified,Drawing review and actual assembly measurement
+motor_xyz,TBD,TBD,unresolved,OI register,Motor installed envelope,电机装配包络,not fit qualified,Drawing review and actual assembly measurement
+led_aperture,TBD,TBD,unresolved,OI register,External LED aperture,外部灯窗,not fit qualified,Drawing review and actual assembly measurement
+mic_aperture,TBD,TBD,unresolved,OI register,Exterior acoustic aperture,外部声孔,not fit qualified,Drawing review and actual assembly measurement
+ffc_bend_r,TBD,TBD,unresolved,OI register,FFC minimum bend radius,FFC 最小弯曲半径,not fit qualified,Drawing review and actual assembly measurement

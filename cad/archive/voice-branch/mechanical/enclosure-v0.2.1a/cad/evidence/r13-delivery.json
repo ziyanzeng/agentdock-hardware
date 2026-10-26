@@ -1,0 +1,125 @@
+{
+  "revision": "R13",
+  "generated_utc": "2026-10-26T01:15:40.269963+00:00",
+  "goal_complete": false,
+  "local_geometry_checks_pass": true,
+  "physical_validation": false,
+  "visual_review": [
+    "R13_hall_open.png",
+    "R13_hall_closed.png",
+    "R13_single_module.png",
+    "R13_review.png"
+  ],
+  "files": [
+    {
+      "path": "cad/fusion/R13_iso.png",
+      "bytes": 482276,
+      "sha256": "1568cfc16168c1af4666611ea04f75633df830b5861837c46d7c9d1d031ef081"
+    },
+    {
+      "path": "cad/fusion/R13_top.png",
+      "bytes": 223414,
+      "sha256": "a366fbe5b401f3644a8e634de4e305b50080e5ee38a10b6f0e986d738c6cbc0e"
+    },
+    {
+      "path": "cad/fusion/R13_hall_open.png",
+      "bytes": 399029,
+      "sha256": "e72ec736adf0176617b9d8e79a723b2a268360d9420d8ccc318eac027fde807a"
+    },
+    {
+      "path": "cad/fusion/R13_single_module.png",
+      "bytes": 418827,
+      "sha256": "a2a6841f9076d947ee57ab9c00f55ec2e633b09dcdc585c42dfe2a3ecc58f339"
+    },
+    {
+      "path": "cad/fusion/R13_hall_closed.png",
+      "bytes": 387344,
+      "sha256": "356ab5081556bf978c50ff7ef73c61e406c0faf87e4737e818c3687f4f4bc3dd"
+    },
+    {
+      "path": "cad/fusion/R13_review.png",
+      "bytes": 137171,
+      "sha256": "5b1005e0e6a0a7c18e9c89c75e21d5cd65d35dc211432e80772c630828151dc8"
+    },
+    {
+      "path": "cad/fusion/R13_front.png",
+      "bytes": 137185,
+      "sha256": "cf11c240828aaa761f73fe1f6990e3c74edc4cc40b2971d15e1f6214d8352454"
+    },
+    {
+      "path": "cad/fusion/R13_right.png",
+      "bytes": 79026,
+      "sha256": "ff349da8b59af0e818297c3713d91e5e116dc5d04b0463a1fb6770bb61929c53"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R13_Hall_Retention.f3d",
+      "bytes": 20912770,
+      "sha256": "4ceee4a84fdd54a16a9cdb912fafefcfaf87f3cbbc2d2db6fc444fa9e156a9af"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R13_Hall_Retention.step",
+      "bytes": 82390139,
+      "sha256": "255018f23cc573a3d727176a8d95e8dea83afc9ba1cf49518e2a452250d58e20"
+    },
+    {
+      "path": "cad/fusion/r13-integration.json",
+      "bytes": 9998,
+      "sha256": "919baf13bb3228b48c3fd2be15e4899f9a0b8b856403390f9ff9487575c658a6"
+    },
+    {
+      "path": "cad/fusion/r13-reopen-qa.json",
+      "bytes": 55867,
+      "sha256": "debe83a65bf61a07cd84f80bdbc26b7b51ce73c257829287298673a6a7be809b"
+    },
+    {
+      "path": "cad/fusion/r13-active-document.json",
+      "bytes": 190,
+      "sha256": "0dec8944cdc7c4dd9c57e77d05916c7c5ab0f87904d42f013f9e9fd4a5c5a323"
+    },
+    {
+      "path": "cad/evidence/r13-hardware-sources.json",
+      "bytes": 1637,
+      "sha256": "5e6f37ffe54a2346bbd14d112f97707f31f9b7540df93749400ad00a7ac0c7c9"
+    },
+    {
+      "path": "cad/evidence/r13-completion-audit.json",
+      "bytes": 20185,
+      "sha256": "30e2b5a10eb22876244042fa03ed18298e52ab25a154ddadcc5a8252bf5ecd89"
+    },
+    {
+      "path": "inputs/r13-hall-retention.md",
+      "bytes": 6798,
+      "sha256": "d3f1c1fc1585e233b1d9a03da05862258b423e74a30727f526d4111fc38c33ef"
+    },
+    {
+      "path": "cad/README.md",
+      "bytes": 9334,
+      "sha256": "59f9b16244f45a6162bccaccd0de1159815e786ae324f1d0c16d017ebe41bc80"
+    },
+    {
+      "path": "cad/README.zh-CN.md",
+      "bytes": 8381,
+      "sha256": "6083458482e65d049f3aaf54e95065f81bfcc6b447913303f960d825b2735de9"
+    },
+    {
+      "path": "cad/bom-cad-register.json",
+      "bytes": 42354,
+      "sha256": "d23d335a61906204fe2a8c949d8db82eca28c7bc3a04693dc337cef716004739"
+    },
+    {
+      "path": "inputs/content.json",
+      "bytes": 81729,
+      "sha256": "7e7d2205ef238e29bdfc2930afd23f5008d3004edeca533922e4fc596bf284e8"
+    },
+    {
+      "path": "tools/AgentDockR01/r13_retention.py",
+      "bytes": 21729,
+      "sha256": "f2d50886518fee9a9a6ff79d100efb5bb8b36a096d889273885b45d3a37b411a"
+    },
+    {
+      "path": "tools/AgentDockR01/AgentDockR01.py",
+      "bytes": 65697,
+      "sha256": "0aeb467b93518e8d465e720db46a05e728ed7f01cd4284b09e36e4517c73b02e"
+    }
+  ]
+}

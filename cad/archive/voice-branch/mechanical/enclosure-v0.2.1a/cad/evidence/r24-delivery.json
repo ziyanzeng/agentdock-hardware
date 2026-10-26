@@ -1,0 +1,94 @@
+{
+  "revision": "R24",
+  "recorded_utc": "2026-10-26T05:39:42.361786+00:00",
+  "goal_complete": false,
+  "scoped_review_pass": true,
+  "physical_validation": false,
+  "cloud": {
+    "document": "AgentDock_R24_Reader_Envelope_Review",
+    "saved": true,
+    "is_modified": false,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:pkzCl7neQ7-AWDtFe5myzQ",
+    "version": 1,
+    "processing_complete": true
+  },
+  "prior_R23_model_hashes_unchanged": true,
+  "original_visualization_sha256": "14a33021cd38f9640c4ed3906098e44858f14a9c1226767ef6e80d16e3674203",
+  "files": [
+    {
+      "path": "cad/evidence/r24-completion-audit.json",
+      "bytes": 23926,
+      "sha256": "4ac20c32ae0bee20380299950551430dc04dd6ae9ef217498a85ff92408f8db3"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R24_Reader_Envelope_Review.f3d",
+      "bytes": 30736834,
+      "sha256": "aa0da575ae2bf6d200d27c810c52bac6b1d92be24ddff7b780ed33434387c245"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R24_Reader_Envelope_Review.step",
+      "bytes": 105880901,
+      "sha256": "59fd1019424881c11b013be2b96315d2017f0ba0db8ea2ef43d2fa4c21db65bd"
+    },
+    {
+      "path": "cad/fusion/R24_card_reader.png",
+      "bytes": 379085,
+      "sha256": "952536423ad57384772c6b6f2449c53c6001ed8d9444f4adaf640cdc3c284d7a"
+    },
+    {
+      "path": "cad/fusion/R24_front.png",
+      "bytes": 158440,
+      "sha256": "5c47648ec2c4d2629c5e1cc67966d3cfd59f799935dd8e7295e65d6180d63e0f"
+    },
+    {
+      "path": "cad/fusion/R24_iso.png",
+      "bytes": 489634,
+      "sha256": "8aa1004553918e671346921fbebd34805dbefa1e98c291290f4ed851c6b640eb"
+    },
+    {
+      "path": "cad/fusion/R24_reader_side.png",
+      "bytes": 28888,
+      "sha256": "d91d05c9cdafb94deffcbd8a1266586baa9523a80037c0cda4b90c76fcafb8c7"
+    },
+    {
+      "path": "cad/fusion/R24_review.png",
+      "bytes": 150931,
+      "sha256": "a78c6737b1e5e99a9bf0cda5944d6843dd3696b23d95f52ec731d061e2200678"
+    },
+    {
+      "path": "cad/fusion/R24_right.png",
+      "bytes": 81502,
+      "sha256": "dd9f98475af6eee6e23659bad3293037d30e9d77df9d2496866f9bac2337133c"
+    },
+    {
+      "path": "cad/fusion/R24_top.png",
+      "bytes": 237506,
+      "sha256": "1f687f218e9a6057d720f591477e5bf4de6adddcfe26b52a1a10caa5962c7569"
+    },
+    {
+      "path": "cad/fusion/r24-active-document.json",
+      "bytes": 216,
+      "sha256": "ab88f948bd2c13fb84c7cc6e880b80875202a26ead819e8731d316d84d1c9dc2"
+    },
+    {
+      "path": "cad/fusion/r24-integration.json",
+      "bytes": 2530,
+      "sha256": "92bc9f63fa9cdfaf1b542c97d886e68a3e6808131eb29deacb753e34fa908634"
+    },
+    {
+      "path": "cad/fusion/r24-reopen-qa.json",
+      "bytes": 1927,
+      "sha256": "0f1e84a1b6046b3b4ee3459abfb7b8d0372648179067af98a0b551e5bdcde1ac"
+    },
+    {
+      "path": "inputs/r24-reader-envelope.md",
+      "bytes": 2768,
+      "sha256": "17e75f7146b6d0f0d13d107fd908632d6e5db1c5f03a5cddb1c5a257879046a5"
+    },
+    {
+      "path": "tools/AgentDockR01/r24_reader.py",
+      "bytes": 6325,
+      "sha256": "96c8b4d299be0ad09e52c1138ca9c4ba4f054a9eb9c595bed51512f976091d2d"
+    }
+  ]
+}

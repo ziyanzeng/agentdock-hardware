@@ -1,0 +1,141 @@
+{
+  "revision": "R05",
+  "status": "saved_review_not_manufacturing_release",
+  "hidden_superseded": [
+    "AD-MP-010_CARD_1",
+    "AD-MP-010_CARD_2",
+    "AD-MP-010_CARD_3",
+    "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT1",
+    "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT2",
+    "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT3"
+  ],
+  "module_offsets_mm": [
+    56.55,
+    176.55,
+    296.55
+  ],
+  "components": [
+    {
+      "name": "AD-MP-010_CARD_R05_LOW_1",
+      "evidence_class": "45MM_CARD_12MM_EXPOSURE_LABEL_34x8"
+    },
+    {
+      "name": "AD-MP-010_CARD_R05_LOW_2",
+      "evidence_class": "45MM_CARD_12MM_EXPOSURE_LABEL_34x8"
+    },
+    {
+      "name": "AD-MP-010_CARD_R05_LOW_3",
+      "evidence_class": "45MM_CARD_12MM_EXPOSURE_LABEL_34x8"
+    },
+    {
+      "name": "AD-MA-105_COMPACT_FLIP_SLOT1",
+      "evidence_class": "R05_82x30_FRONT_GAP_4MM_REAR_IDLER"
+    },
+    {
+      "name": "AD-MA-105_COMPACT_FLIP_SLOT2",
+      "evidence_class": "R05_82x30_FRONT_GAP_4MM_REAR_IDLER"
+    },
+    {
+      "name": "AD-MA-105_COMPACT_FLIP_SLOT3",
+      "evidence_class": "R05_82x30_FRONT_GAP_4MM_REAR_IDLER"
+    }
+  ],
+  "visible_flap_count": 72,
+  "modules": [
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1",
+      "bounds_mm": {
+        "min": [
+          2.54999999999999,
+          96.00239496406206,
+          3.0000000000000004
+        ],
+        "max": [
+          117.45000000000002,
+          159.05099800776674,
+          146.0
+        ]
+      }
+    },
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1",
+      "bounds_mm": {
+        "min": [
+          122.55000000000001,
+          96.00239496406206,
+          3.0000000000000004
+        ],
+        "max": [
+          237.45000000000002,
+          159.05099800776674,
+          146.0
+        ]
+      }
+    },
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1",
+      "bounds_mm": {
+        "min": [
+          242.55,
+          96.00239496406206,
+          3.0000000000000004
+        ],
+        "max": [
+          357.45000000000005,
+          159.05099800776674,
+          146.0
+        ]
+      }
+    }
+  ],
+  "cards": [
+    {
+      "path": "AD-MP-010_CARD_R05_LOW_1:1",
+      "bounds_mm": {
+        "min": [
+          39.0,
+          80.0,
+          38.0
+        ],
+        "max": [
+          81.0,
+          84.0,
+          83.0
+        ]
+      }
+    },
+    {
+      "path": "AD-MP-010_CARD_R05_LOW_2:1",
+      "bounds_mm": {
+        "min": [
+          159.0,
+          80.0,
+          38.0
+        ],
+        "max": [
+          201.0,
+          84.0,
+          83.0
+        ]
+      }
+    },
+    {
+      "path": "AD-MP-010_CARD_R05_LOW_3:1",
+      "bounds_mm": {
+        "min": [
+          279.0,
+          80.0,
+          38.0
+        ],
+        "max": [
+          321.0,
+          84.0,
+          83.0
+        ]
+      }
+    }
+  ],
+  "archive_export_ok": true,
+  "step_export_ok": true,
+  "cloud_save_requested": true
+}

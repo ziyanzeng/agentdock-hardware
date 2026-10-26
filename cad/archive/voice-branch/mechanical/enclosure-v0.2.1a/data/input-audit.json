@@ -1,0 +1,188 @@
+{
+  "document": "AD-MRS-001",
+  "revision": "0.1",
+  "date": "2026-10-25",
+  "timezone": "America/Chicago",
+  "branch": "hw/v0.2.0-voice",
+  "commit": "03ce694616a7f1f797079bf53010b97a1a297e06",
+  "sources": [
+    {
+      "path": "pcb/prototype2/mainboard/mainboard.kicad_pcb",
+      "sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630",
+      "kind": "native CAD"
+    },
+    {
+      "path": "pcb/prototype2/mainboard/mainboard.kicad_sch",
+      "sha256": "9a7b6488ddc342cd7e164ee7c0eed70efb35330203b9b544f3a53d2477a9d189",
+      "kind": "native CAD"
+    },
+    {
+      "path": "pcb/prototype2/voice-a/voice-a.kicad_pcb",
+      "sha256": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7",
+      "kind": "native CAD"
+    },
+    {
+      "path": "pcb/prototype2/voice-a/voice-a.kicad_sch",
+      "sha256": "842984eb92dd6d1133272cb83874e397700e7feac49ec6d8ad0b6514783e2815",
+      "kind": "native CAD"
+    },
+    {
+      "path": "pcb/prototype2/mic-a/mic-a.kicad_pcb",
+      "sha256": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123",
+      "kind": "native CAD"
+    },
+    {
+      "path": "pcb/prototype2/mic-a/mic-a.kicad_sch",
+      "sha256": "bf27fa566bf48b0e21540b53f92dbc15dec74188dc2eb374915c2f9110e2349c",
+      "kind": "native CAD"
+    },
+    {
+      "path": "pcb/hall_probe.kicad_pcb",
+      "sha256": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600",
+      "kind": "native CAD"
+    },
+    {
+      "path": "pcb/hall_probe.kicad_sch",
+      "sha256": "2ae44b37e71d4368d2c1e7621aa21a1ff800867296c5b764a5b6c9d969c909f6",
+      "kind": "native CAD"
+    },
+    {
+      "path": "bom/v0.2.0/BOM.json",
+      "sha256": "74bd6ad0f84c5011590f13a05307b6d9e6ff7c0bd159299363da94a2a46a3f25",
+      "kind": "versioned design input"
+    },
+    {
+      "path": "bom/v0.1.0/BOM.json",
+      "sha256": "5d835ed448799934721c97a549c527cb24914479a5608fa9352e7b3efe8cd53f",
+      "kind": "versioned design input"
+    },
+    {
+      "path": "components/prototype2/package-review.json",
+      "sha256": "8d7e24dc2df124dcbf154451e38812e5c1c9d0ac723acb5cabaf1d3be6744d59",
+      "kind": "versioned design input"
+    },
+    {
+      "path": "components/prototype2/external-controls.json",
+      "sha256": "67e80f76fe7783af8c84cd265e3044b1dcc9f5bba1dafd14d3d9e7ea136baec7",
+      "kind": "versioned design input"
+    },
+    {
+      "path": "docs/prototype2/engineering.md",
+      "sha256": "f087bd0b42d1ef3166ba21228c928e3d5dd07be6178e9e73b0ca82d73e48cfb7",
+      "kind": "versioned design input"
+    },
+    {
+      "path": "docs/prototype2/interface-and-validation.md",
+      "sha256": "610abac3a60dd733f5644a52762f4575b486ebbd8bc21caca5536e4030b99d35",
+      "kind": "versioned design input"
+    },
+    {
+      "path": "docs/prototype2/enclosure-controls.md",
+      "sha256": "2a060860b13619d1169b5435a21be831d6dc4a90f275afa2d79048e95dea3f64",
+      "kind": "versioned design input"
+    },
+    {
+      "path": "pcb/prototype2/interface.json",
+      "sha256": "dc95048350a9067469324a6bab51a495afaf2be1eba29826a4bb1235cedaa985",
+      "kind": "versioned design input"
+    }
+  ],
+  "findings": [],
+  "boards": [
+    {
+      "board": "mainboard",
+      "quantity": 1,
+      "width_mm": 60.0,
+      "depth_mm": 100.0,
+      "thickness_mm": 1.6,
+      "kicad_origin_x_mm": 50.0,
+      "kicad_origin_y_mm": 50.0,
+      "local_frame": "+u right, +v down in PCB top view; not enclosure XYZ",
+      "fitted_count": 103,
+      "dnp_count": 3,
+      "feature_count": 10,
+      "source_pcb": "pcb/prototype2/mainboard/mainboard.kicad_pcb",
+      "sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
+    },
+    {
+      "board": "voice-a",
+      "quantity": 1,
+      "width_mm": 60.0,
+      "depth_mm": 60.0,
+      "thickness_mm": 1.6,
+      "kicad_origin_x_mm": 50.0,
+      "kicad_origin_y_mm": 50.0,
+      "local_frame": "+u right, +v down in PCB top view; not enclosure XYZ",
+      "fitted_count": 64,
+      "dnp_count": 1,
+      "feature_count": 14,
+      "source_pcb": "pcb/prototype2/voice-a/voice-a.kicad_pcb",
+      "sha256": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7"
+    },
+    {
+      "board": "mic-a",
+      "quantity": 1,
+      "width_mm": 15.0,
+      "depth_mm": 20.0,
+      "thickness_mm": 1.6,
+      "kicad_origin_x_mm": 50.0,
+      "kicad_origin_y_mm": 50.0,
+      "local_frame": "+u right, +v down in PCB top view; not enclosure XYZ",
+      "fitted_count": 6,
+      "dnp_count": 0,
+      "feature_count": 0,
+      "source_pcb": "pcb/prototype2/mic-a/mic-a.kicad_pcb",
+      "sha256": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123"
+    },
+    {
+      "board": "probe1",
+      "quantity": 1,
+      "width_mm": 12.0,
+      "depth_mm": 18.0,
+      "thickness_mm": 1.6,
+      "kicad_origin_x_mm": 100.0,
+      "kicad_origin_y_mm": 100.0,
+      "local_frame": "+u right, +v down in PCB top view; not enclosure XYZ",
+      "fitted_count": 3,
+      "dnp_count": 0,
+      "feature_count": 0,
+      "source_pcb": "pcb/hall_probe.kicad_pcb",
+      "sha256": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600"
+    },
+    {
+      "board": "probe2",
+      "quantity": 1,
+      "width_mm": 12.0,
+      "depth_mm": 18.0,
+      "thickness_mm": 1.6,
+      "kicad_origin_x_mm": 100.0,
+      "kicad_origin_y_mm": 100.0,
+      "local_frame": "+u right, +v down in PCB top view; not enclosure XYZ",
+      "fitted_count": 3,
+      "dnp_count": 0,
+      "feature_count": 0,
+      "source_pcb": "pcb/hall_probe.kicad_pcb",
+      "sha256": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600"
+    },
+    {
+      "board": "probe3",
+      "quantity": 1,
+      "width_mm": 12.0,
+      "depth_mm": 18.0,
+      "thickness_mm": 1.6,
+      "kicad_origin_x_mm": 100.0,
+      "kicad_origin_y_mm": 100.0,
+      "local_frame": "+u right, +v down in PCB top view; not enclosure XYZ",
+      "fitted_count": 3,
+      "dnp_count": 0,
+      "feature_count": 0,
+      "source_pcb": "pcb/hall_probe.kicad_pcb",
+      "sha256": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600"
+    }
+  ],
+  "coverage": {
+    "all_native_footprints": 210,
+    "fitted_components": 182,
+    "manufacturing_fit_verified": false
+  }
+}

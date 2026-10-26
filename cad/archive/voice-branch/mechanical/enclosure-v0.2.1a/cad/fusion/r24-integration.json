@@ -1,0 +1,122 @@
+{
+  "revision": "R24",
+  "geometry_base": "R23",
+  "source": "docs/remote-sensors.md:92 (seller claim; not measurement)",
+  "source_mpn": "HiLetgo B07VLDSYRW",
+  "source_dimensions_mm": [
+    40,
+    60
+  ],
+  "inherited_depth_reserve_mm": 4,
+  "model_class": "provisional envelope; exact module CAD not obtained",
+  "electrical_CAD_changed": false,
+  "BOM_changed": false,
+  "readers": [
+    {
+      "slot": 1,
+      "old_path": "AD-EC-020_RC522_1_EXACT_BOARD_TBD:1",
+      "old_bounds_mm": {
+        "min": [
+          40.0,
+          90.0,
+          19.0
+        ],
+        "max": [
+          80.0,
+          94.0,
+          66.0
+        ]
+      },
+      "new_bounds_mm": {
+        "min": [
+          40.0,
+          90.0,
+          6.000000000000001
+        ],
+        "max": [
+          80.0,
+          93.99999999999999,
+          66.0
+        ]
+      },
+      "lid_inner_nominal_clearance_mm": 2,
+      "base_floor_nominal_clearance_mm": 3
+    },
+    {
+      "slot": 2,
+      "old_path": "AD-EC-020_RC522_2_EXACT_BOARD_TBD:1",
+      "old_bounds_mm": {
+        "min": [
+          160.0,
+          90.0,
+          19.0
+        ],
+        "max": [
+          200.0,
+          94.0,
+          66.0
+        ]
+      },
+      "new_bounds_mm": {
+        "min": [
+          160.0,
+          90.0,
+          6.000000000000001
+        ],
+        "max": [
+          200.0,
+          93.99999999999999,
+          66.0
+        ]
+      },
+      "lid_inner_nominal_clearance_mm": 2,
+      "base_floor_nominal_clearance_mm": 3
+    },
+    {
+      "slot": 3,
+      "old_path": "AD-EC-020_RC522_3_EXACT_BOARD_TBD:1",
+      "old_bounds_mm": {
+        "min": [
+          280.0,
+          90.0,
+          19.0
+        ],
+        "max": [
+          320.0,
+          94.0,
+          66.0
+        ]
+      },
+      "new_bounds_mm": {
+        "min": [
+          280.0,
+          90.0,
+          6.000000000000001
+        ],
+        "max": [
+          320.0,
+          93.99999999999999,
+          66.0
+        ]
+      },
+      "lid_inner_nominal_clearance_mm": 2,
+      "base_floor_nominal_clearance_mm": 3
+    }
+  ],
+  "components": [
+    {
+      "name": "AD-R24_RC522_1_PROVISIONAL",
+      "evidence_class": "SELLER_SIZE_ENVELOPE_NOT_MODULE_CAD"
+    },
+    {
+      "name": "AD-R24_RC522_2_PROVISIONAL",
+      "evidence_class": "SELLER_SIZE_ENVELOPE_NOT_MODULE_CAD"
+    },
+    {
+      "name": "AD-R24_RC522_3_PROVISIONAL",
+      "evidence_class": "SELLER_SIZE_ENVELOPE_NOT_MODULE_CAD"
+    }
+  ],
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

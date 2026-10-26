@@ -1,0 +1,401 @@
+{
+  "revision": "R18",
+  "geometry_base": "R17",
+  "hidden_native_parts": [
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+bridge_24_03 (4):1",
+    "AD-R17_FRAME_S1:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+bridge_24_03 (5):1",
+    "AD-R17_FRAME_S2:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+bridge_24_03 (6):1",
+    "AD-R17_FRAME_S3:1"
+  ],
+  "fasteners": [
+    {
+      "kind": "motor",
+      "slot": 1,
+      "index": 1,
+      "screw_component": "AD-R18_MOTOR_SCREW_S1_1",
+      "nut_component": "AD-R18_MOTOR_NUT_S1_1",
+      "origin_mm": [
+        16.349999165534996,
+        108.419589046988,
+        50.0011554356244
+      ],
+      "tail_beyond_nut_mm": 2.800000834465,
+      "pad_diameter_mm": 6.6,
+      "unsupported_ear_gap_mm": 0,
+      "tool_scope": "removed single-slot module; assembled enclosure access not claimed"
+    },
+    {
+      "kind": "motor",
+      "slot": 1,
+      "index": 2,
+      "screw_component": "AD-R18_MOTOR_SCREW_S1_2",
+      "nut_component": "AD-R18_MOTOR_NUT_S1_2",
+      "origin_mm": [
+        16.349999165534996,
+        142.939585100791,
+        44.2244892305005
+      ],
+      "tail_beyond_nut_mm": 2.800000834465,
+      "pad_diameter_mm": 6.6,
+      "unsupported_ear_gap_mm": 0,
+      "tool_scope": "removed single-slot module; assembled enclosure access not claimed"
+    },
+    {
+      "kind": "bridge",
+      "slot": 1,
+      "index": 1,
+      "screw_component": "AD-R18_BRIDGE_SCREW_S1_1",
+      "nut_component": "AD-R18_BRIDGE_NUT_S1_1",
+      "origin_mm": [
+        11.25,
+        125.5,
+        145.85
+      ],
+      "tail_beyond_nut_mm": 1.0,
+      "nut_top_seat_z_mm": 141.25,
+      "nominal_pocket_floor_clearance_mm": 0.25,
+      "gear_tip_z_mm": 137.432323803,
+      "screw_tip_z_mm": 137.85,
+      "axial_gear_envelope_vertical_gap_mm": 0.417676197
+    },
+    {
+      "kind": "bridge",
+      "slot": 1,
+      "index": 2,
+      "screw_component": "AD-R18_BRIDGE_SCREW_S1_2",
+      "nut_component": "AD-R18_BRIDGE_NUT_S1_2",
+      "origin_mm": [
+        101.85,
+        125.5,
+        145.85
+      ],
+      "tail_beyond_nut_mm": 1.0,
+      "nut_top_seat_z_mm": 141.25,
+      "nominal_pocket_floor_clearance_mm": 0.25,
+      "gear_tip_z_mm": 137.432323803,
+      "screw_tip_z_mm": 137.85,
+      "axial_gear_envelope_vertical_gap_mm": 0.417676197
+    },
+    {
+      "kind": "motor",
+      "slot": 2,
+      "index": 1,
+      "screw_component": "AD-R18_MOTOR_SCREW_S2_1",
+      "nut_component": "AD-R18_MOTOR_NUT_S2_1",
+      "origin_mm": [
+        136.349999165535,
+        108.419589046988,
+        50.0011554356244
+      ],
+      "tail_beyond_nut_mm": 2.800000834465,
+      "pad_diameter_mm": 6.6,
+      "unsupported_ear_gap_mm": 0,
+      "tool_scope": "removed single-slot module; assembled enclosure access not claimed"
+    },
+    {
+      "kind": "motor",
+      "slot": 2,
+      "index": 2,
+      "screw_component": "AD-R18_MOTOR_SCREW_S2_2",
+      "nut_component": "AD-R18_MOTOR_NUT_S2_2",
+      "origin_mm": [
+        136.349999165535,
+        142.939585100791,
+        44.2244892305005
+      ],
+      "tail_beyond_nut_mm": 2.800000834465,
+      "pad_diameter_mm": 6.6,
+      "unsupported_ear_gap_mm": 0,
+      "tool_scope": "removed single-slot module; assembled enclosure access not claimed"
+    },
+    {
+      "kind": "bridge",
+      "slot": 2,
+      "index": 1,
+      "screw_component": "AD-R18_BRIDGE_SCREW_S2_1",
+      "nut_component": "AD-R18_BRIDGE_NUT_S2_1",
+      "origin_mm": [
+        131.25,
+        125.5,
+        145.85
+      ],
+      "tail_beyond_nut_mm": 1.0,
+      "nut_top_seat_z_mm": 141.25,
+      "nominal_pocket_floor_clearance_mm": 0.25,
+      "gear_tip_z_mm": 137.432323803,
+      "screw_tip_z_mm": 137.85,
+      "axial_gear_envelope_vertical_gap_mm": 0.417676197
+    },
+    {
+      "kind": "bridge",
+      "slot": 2,
+      "index": 2,
+      "screw_component": "AD-R18_BRIDGE_SCREW_S2_2",
+      "nut_component": "AD-R18_BRIDGE_NUT_S2_2",
+      "origin_mm": [
+        221.85000000000002,
+        125.5,
+        145.85
+      ],
+      "tail_beyond_nut_mm": 1.0,
+      "nut_top_seat_z_mm": 141.25,
+      "nominal_pocket_floor_clearance_mm": 0.25,
+      "gear_tip_z_mm": 137.432323803,
+      "screw_tip_z_mm": 137.85,
+      "axial_gear_envelope_vertical_gap_mm": 0.417676197
+    },
+    {
+      "kind": "motor",
+      "slot": 3,
+      "index": 1,
+      "screw_component": "AD-R18_MOTOR_SCREW_S3_1",
+      "nut_component": "AD-R18_MOTOR_NUT_S3_1",
+      "origin_mm": [
+        256.349999165535,
+        108.419589046988,
+        50.0011554356244
+      ],
+      "tail_beyond_nut_mm": 2.800000834465,
+      "pad_diameter_mm": 6.6,
+      "unsupported_ear_gap_mm": 0,
+      "tool_scope": "removed single-slot module; assembled enclosure access not claimed"
+    },
+    {
+      "kind": "motor",
+      "slot": 3,
+      "index": 2,
+      "screw_component": "AD-R18_MOTOR_SCREW_S3_2",
+      "nut_component": "AD-R18_MOTOR_NUT_S3_2",
+      "origin_mm": [
+        256.349999165535,
+        142.939585100791,
+        44.2244892305005
+      ],
+      "tail_beyond_nut_mm": 2.800000834465,
+      "pad_diameter_mm": 6.6,
+      "unsupported_ear_gap_mm": 0,
+      "tool_scope": "removed single-slot module; assembled enclosure access not claimed"
+    },
+    {
+      "kind": "bridge",
+      "slot": 3,
+      "index": 1,
+      "screw_component": "AD-R18_BRIDGE_SCREW_S3_1",
+      "nut_component": "AD-R18_BRIDGE_NUT_S3_1",
+      "origin_mm": [
+        251.25,
+        125.5,
+        145.85
+      ],
+      "tail_beyond_nut_mm": 1.0,
+      "nut_top_seat_z_mm": 141.25,
+      "nominal_pocket_floor_clearance_mm": 0.25,
+      "gear_tip_z_mm": 137.432323803,
+      "screw_tip_z_mm": 137.85,
+      "axial_gear_envelope_vertical_gap_mm": 0.417676197
+    },
+    {
+      "kind": "bridge",
+      "slot": 3,
+      "index": 2,
+      "screw_component": "AD-R18_BRIDGE_SCREW_S3_2",
+      "nut_component": "AD-R18_BRIDGE_NUT_S3_2",
+      "origin_mm": [
+        341.85,
+        125.5,
+        145.85
+      ],
+      "tail_beyond_nut_mm": 1.0,
+      "nut_top_seat_z_mm": 141.25,
+      "nominal_pocket_floor_clearance_mm": 0.25,
+      "gear_tip_z_mm": 137.432323803,
+      "screw_tip_z_mm": 137.85,
+      "axial_gear_envelope_vertical_gap_mm": 0.417676197
+    }
+  ],
+  "electrical_CAD_changed": false,
+  "BOM_changed": false,
+  "physical_validation": false,
+  "whole_enclosure_removal_sequence_verified": false,
+  "open_interfaces": [
+    "AD-ICD-FFC-001",
+    "AD-ICD-SW-001"
+  ],
+  "status": "exported_pending_reopen_check",
+  "shaft_bearing_axial_retention_complete": false,
+  "components": [
+    {
+      "name": "AD-R18_FRAME_S1",
+      "evidence_class": "CONTINUOUS_FRAME_WITH_MOTOR_PADS_AND_BRIDGE_SHELVES"
+    },
+    {
+      "name": "AD-R18_BRIDGE_S1",
+      "evidence_class": "SOURCE_DERIVED_BRIDGE_WITH_POSITIVE_FASTENING"
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S1_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S1_1",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S1_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S1_2",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S1_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S1_1",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S1_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S1_2",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "AD-R18_FRAME_S2",
+      "evidence_class": "CONTINUOUS_FRAME_WITH_MOTOR_PADS_AND_BRIDGE_SHELVES"
+    },
+    {
+      "name": "AD-R18_BRIDGE_S2",
+      "evidence_class": "SOURCE_DERIVED_BRIDGE_WITH_POSITIVE_FASTENING"
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S2_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S2_1",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S2_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S2_2",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S2_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S2_1",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S2_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S2_2",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "AD-R18_FRAME_S3",
+      "evidence_class": "CONTINUOUS_FRAME_WITH_MOTOR_PADS_AND_BRIDGE_SHELVES"
+    },
+    {
+      "name": "AD-R18_BRIDGE_S3",
+      "evidence_class": "SOURCE_DERIVED_BRIDGE_WITH_POSITIVE_FASTENING"
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S3_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S3_1",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S3_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S3_2",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S3_1",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S3_1",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S3_2",
+      "evidence_class": "UNMODIFIED_WURTH_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S3_2",
+      "evidence_class": "WURTH_030093_DIMENSION_DERIVED_NOT_FACTORY_STEP"
+    }
+  ],
+  "stage": "R18 motor and bridge slot 3",
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

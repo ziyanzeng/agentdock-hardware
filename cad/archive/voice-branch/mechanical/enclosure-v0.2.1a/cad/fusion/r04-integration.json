@@ -1,0 +1,147 @@
+{
+  "revision": "R04",
+  "module_offsets_mm": [
+    56.55,
+    176.55,
+    296.55
+  ],
+  "status": "review_assembly_saved_not_manufacturing_release",
+  "hidden_superseded": [
+    "AD-PCB-MAIN_v020",
+    "AD-PCB-VOICE_A_v021a",
+    "AD-PCB-MIC_A_v021a",
+    "AD-MA-100_COMPLETE_WIDE_FLIP_MODULE",
+    "AD-MA-100_COMPLETE_WIDE_FLIP_MODULE",
+    "AD-MA-100_COMPLETE_WIDE_FLIP_MODULE"
+  ],
+  "components": [
+    {
+      "name": "AD-PCB-MAIN_R04_ACTUAL",
+      "evidence_class": "CURRENT_KICAD_STEP_WITH_PACKAGE_MODELS"
+    },
+    {
+      "name": "AD-PCB-VOICE_R04_ACTUAL",
+      "evidence_class": "CURRENT_KICAD_STEP_WITH_PACKAGE_MODELS"
+    },
+    {
+      "name": "AD-PCB-MIC_R04_ACTUAL",
+      "evidence_class": "CURRENT_KICAD_STEP_WITH_PACKAGE_MODELS"
+    },
+    {
+      "name": "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT1",
+      "evidence_class": "R04_82x30_3TO1_WITH_RECESSED_HALL"
+    },
+    {
+      "name": "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT2",
+      "evidence_class": "R04_82x30_3TO1_WITH_RECESSED_HALL"
+    },
+    {
+      "name": "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT3",
+      "evidence_class": "R04_82x30_3TO1_WITH_RECESSED_HALL"
+    }
+  ],
+  "pcb_imports": [
+    {
+      "name": "AD-PCB-MAIN_R04_ACTUAL",
+      "source": "mainboard_current.step",
+      "body_count": 704,
+      "bounds_mm": {
+        "min": [
+          5.4900000000000055,
+          9.999999999999979,
+          8.594999999999999
+        ],
+        "max": [
+          108.00000000000003,
+          69.99999999999999,
+          20.135
+        ]
+      }
+    },
+    {
+      "name": "AD-PCB-VOICE_R04_ACTUAL",
+      "source": "voice-a_current.step",
+      "body_count": 349,
+      "bounds_mm": {
+        "min": [
+          137.0,
+          10.999999999999996,
+          10.094999999999999
+        ],
+        "max": [
+          197.0,
+          71.0,
+          22.134999999999998
+        ]
+      }
+    },
+    {
+      "name": "AD-PCB-MIC_R04_ACTUAL",
+      "source": "mic-a_current.step",
+      "body_count": 36,
+      "bounds_mm": {
+        "min": [
+          201.0,
+          35.0,
+          17.0
+        ],
+        "max": [
+          216.0,
+          55.0,
+          20.595
+        ]
+      }
+    }
+  ],
+  "modules": [
+    {
+      "path": "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT1:1",
+      "bounds_mm": {
+        "min": [
+          2.54999999999999,
+          96.0,
+          3.0000000000000004
+        ],
+        "max": [
+          117.45000000000002,
+          162.8009979318232,
+          206.0033425821456
+        ]
+      }
+    },
+    {
+      "path": "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT2:1",
+      "bounds_mm": {
+        "min": [
+          122.55000000000001,
+          96.0,
+          3.0000000000000004
+        ],
+        "max": [
+          237.45000000000002,
+          162.8009979318232,
+          206.0033425821456
+        ]
+      }
+    },
+    {
+      "path": "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT3:1",
+      "bounds_mm": {
+        "min": [
+          242.55,
+          96.0,
+          3.0000000000000004
+        ],
+        "max": [
+          357.45000000000005,
+          162.8009979318232,
+          206.0033425821456
+        ]
+      }
+    }
+  ],
+  "visible_flap_count": 72,
+  "archive_export_ok": true,
+  "step_export_ok": true,
+  "cloud_save_requested": true
+}

@@ -1,0 +1,19 @@
+{
+  "mpn": "FB15ANEP4",
+  "classification": "MANUFACTURER_DRAWING_DERIVED_NOMINAL_NOT_FACTORY_CAD",
+  "source_url": "https://www.nkkswitches.com/pdf/FB.pdf",
+  "source_file": "vendor/NKK_FB_series.pdf",
+  "source_sha256": "de7e0b7c752435711c48305ff6a7e251639bd20792dc7d6cffeafddfaac49a50",
+  "drawing_page": "C41",
+  "generator": "tools/AgentDockR01/r06_components.py:nkk_library",
+  "output_files": {
+    "library/FB15ANEP4_DATASHEET_NOMINAL.step": "cfb4183b5bcf93774aa590bb9fbd7ffd19c58d34d650967206ae859b0744361f",
+    "library/FB15ANEP4_DATASHEET_NOMINAL.f3d": "9ba81c4ccdcdfa7cd4e05ef422d35be9abc8a7e7fc4801ad69e6b61f120648bd"
+  },
+  "limitations": [
+    "Conservative envelope; not exact tapered housing",
+    "No helical threads or internals",
+    "Nominal terminal envelopes",
+    "No tolerance or physical qualification"
+  ]
+}

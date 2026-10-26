@@ -1,0 +1,125 @@
+{
+  "revision": "R20",
+  "recorded_utc": "2026-10-26T04:25:04.157519+00:00",
+  "goal_complete": false,
+  "files": [
+    {
+      "path": "cad/fusion/R20_review.png",
+      "bytes": 150781,
+      "sha256": "0ad70790b3a07394f44c9da4bf1aa796fe401b8c8f5e3029e29d64ecff646bc5"
+    },
+    {
+      "path": "cad/fusion/R20_top.png",
+      "bytes": 237475,
+      "sha256": "eab5aff8562cc88ef812a9d775ed846847bf91105e3dd7bdedbbb380fc1b283f"
+    },
+    {
+      "path": "cad/fusion/R20_idler_stack.png",
+      "bytes": 391111,
+      "sha256": "8f2fa79e3417f8c2925b6e68fdbbf03a3a1865dffd6d0de593a00f3fc4dd1d3e"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R20_Idler_Support.f3d",
+      "bytes": 28616780,
+      "sha256": "597962393c7dfa00b468e37528f777622e708697e571e8ba1a2711de578a3ffc"
+    },
+    {
+      "path": "cad/fusion/R20_single_module.png",
+      "bytes": 468029,
+      "sha256": "e57a76c4594e11230c4b149e7362b57c0edc9fc29803de4910cfa33362cce81c"
+    },
+    {
+      "path": "cad/fusion/R20_iso.png",
+      "bytes": 488326,
+      "sha256": "7dc35aacb62323d3eeb1d231dc35cfb4d0f4e23ac5caa87a6d3fc169d8c5ddeb"
+    },
+    {
+      "path": "cad/fusion/R20_drive_side.png",
+      "bytes": 90579,
+      "sha256": "3e56eae3c08c227953df4ce84c514dd463085a405323bea51e0d0552a56ed5aa"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R20_Idler_Support.step",
+      "bytes": 102833237,
+      "sha256": "b7e3e0e172265282f66b7cc1622087a547d46c0b957f4fb0ce37eb9e7d0c68f2"
+    },
+    {
+      "path": "cad/fusion/R20_front.png",
+      "bytes": 158178,
+      "sha256": "157a7a5019afff8343085713c9c7331467667b4e5794733f5cf8f3a1da219e44"
+    },
+    {
+      "path": "cad/fusion/R20_right.png",
+      "bytes": 81486,
+      "sha256": "6a3f95a0e4b781da49fac00cc686041c8d5325d591030737820334c0cc38140d"
+    },
+    {
+      "path": "cad/fusion/r20-source-inspection.json",
+      "bytes": 14597,
+      "sha256": "171c64c8c22edd4597af457cbdee6fa249853f72c85826ebc908a91aa6855a3e"
+    },
+    {
+      "path": "cad/fusion/r20-reopen-qa.json",
+      "bytes": 103641,
+      "sha256": "8ef5efd912b3bfbf5d817bf6ba9b9e89b037b82ca53de06eee987ea4f61adf2d"
+    },
+    {
+      "path": "cad/fusion/r20-integration.json",
+      "bytes": 5993,
+      "sha256": "360adac18cc1913f2d5cd897ff8eb8549f4aa2511cea07c46d38e9a874a7370d"
+    },
+    {
+      "path": "cad/fusion/r20-active-document.json",
+      "bytes": 189,
+      "sha256": "878acca7da1d1d8d8cc8c6770ad22e043bad60cda080afe803abd6bb106e526e"
+    },
+    {
+      "path": "inputs/r20-idler-support.md",
+      "bytes": 7639,
+      "sha256": "582cb16e1665f0024cc51b631f26fd9a1108b5649fc3df8e9e5123f301441f8a"
+    },
+    {
+      "path": "cad/evidence/r20-hardware-sources.json",
+      "bytes": 2769,
+      "sha256": "97991de78f9730db9ebb664d6dfe7eca07156aca70e168e2de773738f7d59058"
+    },
+    {
+      "path": "cad/evidence/r20-completion-audit.json",
+      "bytes": 22393,
+      "sha256": "4350b28ef54f3b84901e51b7104520a28c72d41d0685f2589f7a89b29b3567cd"
+    },
+    {
+      "path": "cad/evidence/r20-repository-check.json",
+      "bytes": 150,
+      "sha256": "0aa4409a89190283ae8436eee8f51381b853969c363479b8b6b4f29ddea28ff2"
+    },
+    {
+      "path": "tools/AgentDockR01/r20_idler.py",
+      "bytes": 16287,
+      "sha256": "6e89c7dd3dd7f6725b31344fd757caade0e15a6d4e99ec1fb2fa4634bbb680ab"
+    },
+    {
+      "path": "cad/vendor/r20-hardware/Wurth_464381603_M3_washer.stp",
+      "bytes": 19346,
+      "sha256": "d213206ea68498082e38e28767e2cc403345a5f95097d4bd9a681fce8aa3078f"
+    },
+    {
+      "path": "cad/vendor/r20-hardware/Wurth_009801310_M3x10.stp",
+      "bytes": 370612,
+      "sha256": "efdabcd0804dad6ad3ed3c2ae3d1a9651ca192db905f1f2b392a7f51ffba9776"
+    },
+    {
+      "path": "cad/vendor/r20-hardware/Wurth_032293_M3_nut.stp",
+      "bytes": 140703,
+      "sha256": "5631396af1da455d8bbfacb1945d1283585f6f712efa1346496b7e738bc20b24"
+    },
+    {
+      "path": "cad/vendor/r20-hardware/Harwin_R30-601.pdf",
+      "bytes": 92089,
+      "sha256": "4d7dab6e215c5f8ea2dcafa0d470dc10fa97ef17f1224f550a531418fc6d64a9"
+    }
+  ],
+  "original_visualization_sha256": "14a33021cd38f9640c4ed3906098e44858f14a9c1226767ef6e80d16e3674203",
+  "prior_archive_sha256": "7ce944c85e9c37bec780aecda7f86fa387d40612d1c2fdf060f8dc78557718d3",
+  "prior_step_sha256": "8d6676f0165000bce39d43a2426a646fb63688e43597ada931a519491c2404b4"
+}

@@ -1,0 +1,191 @@
+{
+  "revision": "R22",
+  "base": "R21",
+  "hidden_parts": [
+    "AD-R17_BASE_L:1",
+    "AD-R17_BASE_R:1",
+    "AD-MP-041_CARD_GUIDE_1:1",
+    "AD-MP-041_CARD_FLEXURE_1_-1_UNQUALIFIED:1",
+    "AD-MP-041_CARD_FLEXURE_1_1_UNQUALIFIED:1",
+    "AD-MP-041_CARD_GUIDE_2:1",
+    "AD-MP-041_CARD_FLEXURE_2_-1_UNQUALIFIED:1",
+    "AD-MP-041_CARD_FLEXURE_2_1_UNQUALIFIED:1",
+    "AD-MP-041_CARD_GUIDE_3:1",
+    "AD-MP-041_CARD_FLEXURE_3_-1_UNQUALIFIED:1",
+    "AD-MP-041_CARD_FLEXURE_3_1_UNQUALIFIED:1"
+  ],
+  "guides": [
+    {
+      "slot": 1,
+      "component": "AD-R22_GUIDE_S1",
+      "center_x_mm": 60,
+      "card_bottom_z_mm": 38,
+      "beam_root_z_mm": 40.5,
+      "nose_load_z_mm": 55.7,
+      "beam_section_mm": [
+        1.2,
+        4.4
+      ],
+      "edge_deflection_mm": 0.75,
+      "travel_stop_mm": 1.05,
+      "nose_flat_mm": 0.4,
+      "nut_z_span_mm": [
+        6,
+        8.4
+      ],
+      "screw_head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "fasteners": 2
+    },
+    {
+      "slot": 2,
+      "component": "AD-R22_GUIDE_S2",
+      "center_x_mm": 180,
+      "card_bottom_z_mm": 38,
+      "beam_root_z_mm": 40.5,
+      "nose_load_z_mm": 55.7,
+      "beam_section_mm": [
+        1.2,
+        4.4
+      ],
+      "edge_deflection_mm": 0.75,
+      "travel_stop_mm": 1.05,
+      "nose_flat_mm": 0.4,
+      "nut_z_span_mm": [
+        6,
+        8.4
+      ],
+      "screw_head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "fasteners": 2
+    },
+    {
+      "slot": 3,
+      "component": "AD-R22_GUIDE_S3",
+      "center_x_mm": 300,
+      "card_bottom_z_mm": 38,
+      "beam_root_z_mm": 40.5,
+      "nose_load_z_mm": 55.7,
+      "beam_section_mm": [
+        1.2,
+        4.4
+      ],
+      "edge_deflection_mm": 0.75,
+      "travel_stop_mm": 1.05,
+      "nose_flat_mm": 0.4,
+      "nut_z_span_mm": [
+        6,
+        8.4
+      ],
+      "screw_head_top_z_mm": 0.15,
+      "screw_tip_z_mm": 10.15,
+      "fasteners": 2
+    }
+  ],
+  "physical_validation": false,
+  "electrical_CAD_changed": false,
+  "BOM_changed": false,
+  "status": "exported_pending_check",
+  "sources": {
+    "screw": "vendor/r17-hardware/Wurth_40243_10_M3x10.stp",
+    "nut": "vendor/r20-hardware/Wurth_032293_M3_nut.stp"
+  },
+  "deformation_model": "geometric prescribed deflection, not FEA or force prediction",
+  "components": [
+    {
+      "name": "AD-R22_BASE_L",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R22_BASE_R",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "AD-R22_GUIDE_S1",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R22_SCREW_S1_-1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "AD-R22_NUT_S1_-1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R22_SCREW_S1_1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "AD-R22_NUT_S1_1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "AD-R22_GUIDE_S2",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R22_SCREW_S2_-1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "AD-R22_NUT_S2_-1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R22_SCREW_S2_1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "AD-R22_NUT_S2_1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "AD-R22_GUIDE_S3",
+      "evidence_class": "PROJECT_REVIEW_GEOMETRY"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R22_SCREW_S3_-1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "AD-R22_NUT_S3_-1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R22_SCREW_S3_1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    },
+    {
+      "name": "AD-R22_NUT_S3_1",
+      "evidence_class": "UNMODIFIED_SUPPLIER_STEP_PROPOSED_NOT_PURCHASED"
+    }
+  ],
+  "stage": "R22 NFC guide 3",
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

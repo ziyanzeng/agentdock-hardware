@@ -1,0 +1,101 @@
+{
+  "revision": "R08",
+  "goal_complete": false,
+  "artifacts": [
+    {
+      "path": "cad/README.md",
+      "bytes": 6872,
+      "sha256": "bc387065e2ad3aeb3a650263074b365b8004bd79356878bf2dd4a95ec3604137"
+    },
+    {
+      "path": "cad/README.zh-CN.md",
+      "bytes": 6027,
+      "sha256": "d27d87f97ea83647b3eec91dce7171ce09b8d445e2ca328324bbc1626f08d7d0"
+    },
+    {
+      "path": "cad/bom-cad-register.json",
+      "bytes": 34483,
+      "sha256": "e2e7bae04a4acf6d61a740c580a450ae54552cddc51fff05970f7e6ce03683fb"
+    },
+    {
+      "path": "cad/evidence/r08-completion-audit.json",
+      "bytes": 18285,
+      "sha256": "a07d1cac258415a78ab140f84b00bb6b20c3ba107aa991740a5f610de7eec024"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R08_Compact_VendorHeaders_Capacitor.f3d",
+      "bytes": 17770929,
+      "sha256": "701299d7446b395e9000e76b6b8da3c24b2f7c2c7a8af6b03796191fa0238ed5"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R08_Compact_VendorHeaders_Capacitor.step",
+      "bytes": 70122532,
+      "sha256": "b5111c45c06054c54c8b090e2b61269a776c3f6dd771931ec23d5dba35e110e1"
+    },
+    {
+      "path": "cad/fusion/R08_front.png",
+      "bytes": 134133,
+      "sha256": "f3e9d2e859d8fdf0173fe9241d8f1b5859020a2437b9c6943035b7262bdda936"
+    },
+    {
+      "path": "cad/fusion/R08_internal.png",
+      "bytes": 636070,
+      "sha256": "5cfd55540a8a0142a3d169e85498914e37d42a3a8e33e44147c7f1d0e6412f7c"
+    },
+    {
+      "path": "cad/fusion/R08_iso.png",
+      "bytes": 482153,
+      "sha256": "39f8e240dfe8a426b731ed4537630504d18a431c060b63b1c68cb6d2e81604f0"
+    },
+    {
+      "path": "cad/fusion/R08_pcb_detail.png",
+      "bytes": 551915,
+      "sha256": "4cf9fb014981254da47bbd2de718aae1bd249a335086ef4f961bb0242ef4f433"
+    },
+    {
+      "path": "cad/fusion/R08_review.png",
+      "bytes": 127442,
+      "sha256": "fc532d38c0d865d32169bdd24b31891da695137358ab0c5f5a9b31e394dedd4c"
+    },
+    {
+      "path": "cad/fusion/R08_right.png",
+      "bytes": 75522,
+      "sha256": "c24cd81ebcda8db9efc871fc898b0fdebc64c8cc6c0d6bdfb230761652271efe"
+    },
+    {
+      "path": "cad/fusion/R08_top.png",
+      "bytes": 223030,
+      "sha256": "12ed8a77bb94fa01ad05caa7b7cdd07b818485608079e422493c89da5360c719"
+    },
+    {
+      "path": "cad/fusion/r08-active-document.json",
+      "bytes": 170,
+      "sha256": "dec248b09b8b182af58cc679a5e9d4aa7fc122ecadfa62f55a058543a466a282"
+    },
+    {
+      "path": "cad/fusion/r08-inspection.json",
+      "bytes": 96340,
+      "sha256": "530f48d5f9ce9473c01f277ed5ac7386b84a4bcafff338e3742110eff294d69d"
+    },
+    {
+      "path": "cad/fusion/r08-integration.json",
+      "bytes": 53192,
+      "sha256": "9d26a173763e819f82a1cb82e6dbb23dae79a52148bca36d6f5f618096f63ca0"
+    },
+    {
+      "path": "cad/fusion/r08-reopen-qa.json",
+      "bytes": 10036,
+      "sha256": "4a1c95c2fa4d941dd7e32ceff0846c46342500e7231856c0fb7c5b3de2035808"
+    },
+    {
+      "path": "inputs/r08-vendor-pcb-parts.md",
+      "bytes": 6277,
+      "sha256": "3fb6788a848d303ac29705ccb5e64e12c264092e059f8d0f472b1fe768639eb0"
+    },
+    {
+      "path": "tools/AgentDockR01/r08_vendor_parts.py",
+      "bytes": 12994,
+      "sha256": "b714f6befaa6684ea42dcb3885aa2dfc378278890fe8c45e415e3565c7180ce8"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "kind": "analytical design checks; physical tests pending",
+  "filter": {
+    "topology": "two unity-gain Sallen-Key sections; 100 ohm output isolation + 1 kohm / 1 nF ADC network",
+    "nominal_stage_f0_Hz": [
+      6835.749846622019,
+      6714.316235064873
+    ],
+    "nominal_stage_Q": [
+      0.543557306504609,
+      1.3038404810405295
+    ],
+    "nominal_3dB_Hz": 6777.571720897373,
+    "nominal_dB_6800": -3.0696711973134168,
+    "nominal_dB_24000": -44.07249062789175,
+    "corners": 256,
+    "corner_3dB_Hz": [
+      6366.460234427792,
+      7205.848703126108
+    ],
+    "corner_dB_24000": [
+      -46.11218171278999,
+      -41.942621239677074
+    ],
+    "dominant_pole_GBW_10MHz_dB_24000": -44.09349401142498,
+    "limitations": "Tolerance corners use independent 1% resistors and 5% C0G capacitors; ADC RC nominal. GBW approximation excludes op-amp output impedance, PCB parasitics and ADC switching. Verify frequency response and ADC settling on hardware."
+  },
+  "clock": {
+    "source": "HSI16 nominal",
+    "pllm": 5,
+    "plln": 96,
+    "pllr": 4,
+    "pllq": 4,
+    "pllp": 8,
+    "VCO_Hz": 307200000.0,
+    "SYSCLK_Hz": 76800000.0,
+    "I2S_kernel_Hz": 76800000.0,
+    "I2SDIV": 12,
+    "ODD": 1,
+    "BCLK_Hz": 3072000.0,
+    "I2S_sample_Hz": 48000.0,
+    "ADC_clock_Hz": 38400000.0,
+    "ADC_trigger_timer_prescaler": 0,
+    "ADC_trigger_ARR": 1599,
+    "ADC_sample_Hz": 48000.0,
+    "USB_clock": "Independent HSI48 with CRS locked to USB SOF; firmware validation pending",
+    "sample_accuracy": "nominal only; internal RC tolerance must be measured and reported"
+  },
+  "dma": {
+    "A_raw_bytes": 4096,
+    "A_mono_bytes": 2048,
+    "A_USB_bytes": 512,
+    "A_total_bytes": 6656,
+    "C_raw_bytes": 2048,
+    "C_USB_bytes": 512,
+    "C_total_bytes": 2560,
+    "placement": "SRAM1 at 0x20000000; explicit linker sections, DMA-accessible",
+    "A_payload_Bps": 192000,
+    "C_payload_Bps": 96000,
+    "MCU_cycles_per_A_buffer": 409600.0,
+    "usb": "FS 12 Mbit/s signalling; payload rates exclude protocol overhead and are not a throughput measurement"
+  },
+  "power": {
+    "budget_input_V": 5,
+    "extension_budget_A": 0.08,
+    "extension_budget_W": 0.4,
+    "logic_UI_budget_A": 0.025,
+    "MCU_increment_budget_A": 0.04,
+    "A_audio_budget_A": 0.002,
+    "C_audio_budget_A": 0.01,
+    "A_extension_estimate_W": 0.335,
+    "C_extension_estimate_W": 0.375,
+    "motor_hold_pause": "pause step changes, retain coils and holding current",
+    "motor_room_resistance_low_ohm": 46.5,
+    "motor_six_coils_5V5_A": 0.7096774193548387,
+    "motor_six_coils_minus20C_5V688_A": 0.8916181544930665,
+    "efuse_nominal_A": 1.9711942809083263,
+    "efuse_screen_low_A": 1.748703045241446,
+    "efuse_screen_high_A": 2.198180289012922,
+    "efuse_screen_caveat": "Screening envelope only, not a guaranteed worst-case transfer limit; bench test and source qualification required",
+    "motor_branch_limit_A": [
+      0.908,
+      0.989,
+      1.081
+    ],
+    "logic_continuous_review_A": 0.2,
+    "total_with_motor_budget_A": 1.06,
+    "total_at_motor_limit_max_A": 1.341,
+    "old_margin_with_voice_A": 1.9125,
+    "ldl_power_at_5V_W": 0.3400000000000001,
+    "ldl_power_at_OVLO_W": 0.4776,
+    "ldl_estimated_Tj_5V_C": 80.80000000000001,
+    "ldl_estimated_Tj_OVLO_C": 97.31200000000001,
+    "ldl_thermal_caveat": "120 C/W manufacturer reference; excludes ground current and voltage tolerances. Board copper and actual aggregate NFC/MCU demand must be measured. 0.2 A is a review line, not a proved thermal rating.",
+    "motor_C24_max_start_s": 0.0015991189427312777,
+    "input_ramp_V_per_s": 201,
+    "capacitor_current_per_100uF_A": 0.0201,
+    "source": "Use only a USB-C source with verified current permission sufficient for the protection envelope; 3 A advertised source is the intended full-mode supply. No assumption that every USB-C host supplies 15 W."
+  }
+}

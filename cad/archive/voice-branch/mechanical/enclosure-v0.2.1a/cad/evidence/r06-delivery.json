@@ -1,0 +1,93 @@
+{
+  "revision": "R06",
+  "qualified_for": "initial CAD review",
+  "complete_model_goal_achieved": false,
+  "cloud": {
+    "document": "AgentDock_R06_Boards_SelectorInterfaces",
+    "saved": true,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:eFEf7I0wTea8P4Wb8FNBzw",
+    "version": 2
+  },
+  "artifacts": [
+    {
+      "path": "cad/fusion/AgentDock_R06_Boards_SelectorInterfaces.f3d",
+      "bytes": 31785911,
+      "sha256": "cfd5fa82b0d368f205f6fbd433326ef61402397bc26c1f432af79053fb2faca1"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R06_Boards_SelectorInterfaces.step",
+      "bytes": 66261499,
+      "sha256": "7c9c055e69888d6ae6795a7ea1ea5add2e8e29bf0bc54b1c71ad57b87184e638"
+    },
+    {
+      "path": "cad/fusion/r06-integration.json",
+      "bytes": 5330,
+      "sha256": "954da5ac95632027ec2a695cffc7f8f5a5368b535a8a727887c576677599b6f2"
+    },
+    {
+      "path": "cad/fusion/r06-reopen-qa.json",
+      "bytes": 9741,
+      "sha256": "c3668230d07fb4c4522564ee295a4c9e26e299836598984fe4b656c1fb806488"
+    },
+    {
+      "path": "cad/fusion/r06-active-document.json",
+      "bytes": 164,
+      "sha256": "6ca80a09ec7601947594b3f172f466b4998e39784ea3da28c0fa6e83f38bfd20"
+    },
+    {
+      "path": "inputs/r06-external-boards-controls.md",
+      "bytes": 8723,
+      "sha256": "eec8ce012db80643809be1a5fa5caad254b9b12c11ad8dc7898618c4156022b8"
+    },
+    {
+      "path": "cad/bom-cad-register.json",
+      "bytes": 32738,
+      "sha256": "506de153e7e8376fa54884918fae364b42613dbf91833c9e1c28420b33709afc"
+    },
+    {
+      "path": "data/external-mechanical-bom.csv",
+      "bytes": 4462,
+      "sha256": "467c60f11a3ee534bf541ffaed674a20d52353f83935fbbc0cc105e6cc515368"
+    },
+    {
+      "path": "cad/evidence/r06-completion-audit.json",
+      "bytes": 17849,
+      "sha256": "c41fa1840e5f570d4faf417f5b5b3a1ab8cab9f37b4df6ff248acc2db9d709f9"
+    },
+    {
+      "path": "cad/fusion/R06_driver_detail.png",
+      "bytes": 422867,
+      "sha256": "0c171e34f11285a984bfb6bcd5f4566137852c9d5fd70a9ab40aa1aa026cb9e8"
+    },
+    {
+      "path": "cad/fusion/R06_internal.png",
+      "bytes": 636009,
+      "sha256": "4d48cb4244bd967ed29abe4a1917bec09a49d6799e634291dbe12a4e1f509d63"
+    },
+    {
+      "path": "cad/fusion/R06_selector_detail.png",
+      "bytes": 313888,
+      "sha256": "d9999043652cfef4bf37ed2c76798d861ecd6caee1fc127b45b1554dfd0beead"
+    },
+    {
+      "path": "cad/fusion/R06_top.png",
+      "bytes": 223008,
+      "sha256": "adefa0a9b1443146d70c58271d7a5cc6ee51e36f9479c680a6ad1060afce57f1"
+    },
+    {
+      "path": "cad/fusion/R06_front.png",
+      "bytes": 134140,
+      "sha256": "dfdd8b5ac2d998abd82b6e4f7e4769e0e68b6a39277c1ab6e95887508686f1f4"
+    },
+    {
+      "path": "cad/fusion/R06_right.png",
+      "bytes": 75522,
+      "sha256": "c24cd81ebcda8db9efc871fc898b0fdebc64c8cc6c0d6bdfb230761652271efe"
+    },
+    {
+      "path": "cad/fusion/R06_iso.png",
+      "bytes": 482149,
+      "sha256": "2168377edca6d9fad10c3cfc99defcce8dfc7bfc2a19164457c3bbedb0e1b026"
+    }
+  ]
+}

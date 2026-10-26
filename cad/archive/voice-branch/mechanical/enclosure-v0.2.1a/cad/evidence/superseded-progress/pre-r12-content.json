@@ -1,0 +1,1703 @@
+{
+  "revision": "0.1",
+  "date": "2026-10-25",
+  "groups": [
+    {
+      "code": "CFG",
+      "title": {
+        "en": "Configuration and design authority",
+        "zh": "配置与设计依据"
+      },
+      "sheet": "AD-DRW-2D-01"
+    },
+    {
+      "code": "PCB",
+      "title": {
+        "en": "Board mounting and component clearance",
+        "zh": "电路板安装与器件净空"
+      },
+      "sheet": "AD-DRW-2D-04"
+    },
+    {
+      "code": "NFC",
+      "title": {
+        "en": "Cards slots and reader interfaces",
+        "zh": "卡片插槽与读卡接口"
+      },
+      "sheet": "AD-DRW-2D-02"
+    },
+    {
+      "code": "MOT",
+      "title": {
+        "en": "Flip mechanisms motors and Hall sensing",
+        "zh": "翻页机构电机与 Hall 感应"
+      },
+      "sheet": "AD-DRW-2D-02"
+    },
+    {
+      "code": "CTL",
+      "title": {
+        "en": "Voice selection and user controls",
+        "zh": "语音选择与用户操作"
+      },
+      "sheet": "AD-DRW-2D-03"
+    },
+    {
+      "code": "AUD",
+      "title": {
+        "en": "Digital microphone and acoustic path",
+        "zh": "数字麦克风与声学路径"
+      },
+      "sheet": "AD-DRW-2D-03"
+    },
+    {
+      "code": "OPT",
+      "title": {
+        "en": "User indicators and internal light control",
+        "zh": "用户指示与内部遮光"
+      },
+      "sheet": "AD-DRW-2D-03"
+    },
+    {
+      "code": "CAB",
+      "title": {
+        "en": "Cables connectors and maintenance motion",
+        "zh": "排线连接器与维护运动"
+      },
+      "sheet": "AD-DRW-2D-04"
+    },
+    {
+      "code": "JNT",
+      "title": {
+        "en": "Shell assemblies and permanent joints",
+        "zh": "外壳总成与永久接缝"
+      },
+      "sheet": "AD-DRW-2D-05"
+    },
+    {
+      "code": "MFG",
+      "title": {
+        "en": "Printing materials and operating conditions",
+        "zh": "打印材料与使用工况"
+      },
+      "sheet": "AD-DRW-2D-05"
+    },
+    {
+      "code": "VER",
+      "title": {
+        "en": "Verification and controlled release",
+        "zh": "验证与受控发布"
+      },
+      "sheet": "AD-DRW-2D-01"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "AD-MR-CFG-01",
+      "group": "CFG",
+      "title": {
+        "en": "Digital hardware baseline",
+        "zh": "数字硬件基线"
+      },
+      "statement": {
+        "en": "The enclosure shall accommodate one v0.2.0 mainboard, one v0.2.1a Voice A and one MIC-A, plus three identical slot assemblies. Analog Voice C, batteries, speakers and a development board are outside this configuration.",
+        "zh": "外壳必须容纳 1 块 v0.2.0 主板、1 块 v0.2.1a Voice A、1 块 MIC-A 及 3 套相同槽位组件。本配置不包含模拟 Voice C、电池、扬声器或开发板。"
+      },
+      "acceptance": {
+        "en": "Reconcile every fitted reference and external item to the controlled BOM; no analog reserve volume is mandatory.",
+        "zh": "每个应装位号及外部组件均与受控清单对应；不要求预留模拟方案空间。"
+      },
+      "source": "S01 S02 S03",
+      "verification": "I,A",
+      "issue": "—",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CFG",
+      "drawing": "AD-DRW-2D-01"
+    },
+    {
+      "id": "AD-MR-CFG-02",
+      "group": "CFG",
+      "title": {
+        "en": "Independent user functions",
+        "zh": "独立的用户功能"
+      },
+      "statement": {
+        "en": "Three slots shall be arranged along X. Each custom card stays stationary after insertion while its flip mechanism changes state. Card retention, voice selection latching and flip indexing shall be separate interfaces.",
+        "zh": "3 个槽位沿 X 方向排列。定制卡片插入后保持静止，翻页机构独立改变状态。卡片保持、语音选择锁止与翻页定位必须是独立接口。"
+      },
+      "acceptance": {
+        "en": "A state/interface diagram distinguishes insertion, release, voice selection and flip motion for every slot; no motion depends on rotating the NFC card.",
+        "zh": "每槽状态与接口图明确插入、释放、语音选择和翻页运动；不得依赖旋转 NFC 卡片实现翻页。"
+      },
+      "source": "S01 S04",
+      "verification": "I,D",
+      "issue": "—",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CFG",
+      "drawing": "AD-DRW-2D-01"
+    },
+    {
+      "id": "AD-MR-CFG-03",
+      "group": "CFG",
+      "title": {
+        "en": "Traceable dimensions",
+        "zh": "尺寸可追溯性"
+      },
+      "statement": {
+        "en": "Every dimension controlling fit shall carry a datum, tolerance or explicit open tolerance, source revision, evidence class and verification method. Legacy STEP illustrations and footprint courtyards shall not certify installed clearances.",
+        "zh": "所有影响装配的尺寸必须记录基准、公差或明确的待定公差、来源版本、证据类别和验证方法。旧 STEP 示意及封装 courtyard 不能证明装配净空。"
+      },
+      "acceptance": {
+        "en": "All frozen interface parameters have qualified evidence; unresolved inputs reference an OI item and keep the affected interface unfrozen.",
+        "zh": "所有冻结接口参数均有合格依据；未决输入对应 OI 条目，相关接口保持未冻结。"
+      },
+      "source": "S01 S02 S05",
+      "verification": "I,A",
+      "issue": "OI-03",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CFG",
+      "drawing": "AD-DRW-2D-01"
+    },
+    {
+      "id": "AD-MR-CFG-04",
+      "group": "CFG",
+      "title": {
+        "en": "Coordinates and dimensions",
+        "zh": "坐标与尺寸口径"
+      },
+      "statement": {
+        "en": "Use mm and right-handed enclosure axes: X right, Y rear, Z up when facing the device. Datum A is the desk contact plane; B is the selected front datum; C is the selected left datum. PCB u,v remain separate.",
+        "zh": "单位使用 mm；面向产品时，外壳右手坐标为 X 向右、Y 向后、Z 向上。A 为桌面接触平面，B 为选定前基准，C 为选定左基准。PCB 的 u、v 坐标独立保留。"
+      },
+      "acceptance": {
+        "en": "Record transforms from every PCB datum to XYZ; identify base height, lid elevation and full installed height including cards and leaves.",
+        "zh": "记录每块 PCB 基准到 XYZ 的变换；区分底座高度、上盖高度及含卡片和翻片的整机总高。"
+      },
+      "source": "S01 S02",
+      "verification": "I,A",
+      "issue": "—",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CFG",
+      "drawing": "AD-DRW-2D-01"
+    },
+    {
+      "id": "AD-MR-PCB-01",
+      "group": "PCB",
+      "title": {
+        "en": "Native board outlines",
+        "zh": "原生板框"
+      },
+      "statement": {
+        "en": "Mounting layouts shall use native board outlines: mainboard 60 × 100 × 1.6, Voice A 60 × 60 × 1.6, MIC-A 15 × 20 × 1.6 and each Hall probe 12 × 18 × 1.6 mm. Thickness values are CAD nominal values.",
+        "zh": "安装布置采用原生板框：主板 60 × 100 × 1.6、Voice A 60 × 60 × 1.6、MIC-A 15 × 20 × 1.6、各 Hall 探头 12 × 18 × 1.6 mm。板厚为 CAD 标称值。"
+      },
+      "acceptance": {
+        "en": "As-built board dimensions and tolerances are checked before fit freeze; no 50 × 100 mm historical mainboard geometry is used.",
+        "zh": "冻结装配前核对实物板尺寸及公差；不使用历史 50 × 100 mm 主板几何。"
+      },
+      "source": "S02",
+      "verification": "I,M",
+      "issue": "OI-03",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/PCB",
+      "drawing": "AD-DRW-2D-04"
+    },
+    {
+      "id": "AD-MR-PCB-02",
+      "group": "PCB",
+      "title": {
+        "en": "Fasteners and support keepouts",
+        "zh": "紧固与支撑禁区"
+      },
+      "statement": {
+        "en": "Mainboard holes shall follow native centers (5,5), (55,5), (5,95), (55,95), drill 3.2 mm. Voice A centers are (4,4), (56,4), (4,56), (56,56), drill 2.7 mm. Coordinates are board-local u,v.",
+        "zh": "主板孔采用原生中心 (5,5)、(55,5)、(5,95)、(55,95)，孔径 3.2 mm。Voice A 孔中心为 (4,4)、(56,4)、(4,56)、(56,56)，孔径 2.7 mm。坐标均为板局部 u、v。"
+      },
+      "acceptance": {
+        "en": "Treat M3 and M2.5 respectively as mounting intent, not common interchangeable hardware. Check heads, washers, standoffs, copper and underside solder clearance.",
+        "zh": "分别按 M3 与 M2.5 安装意图核查，不能视为同一种紧固件；检查螺头、垫圈、支柱、铜区及背面焊点净空。"
+      },
+      "source": "S02",
+      "verification": "I,A,M",
+      "issue": "OI-03 OI-12",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/PCB",
+      "drawing": "AD-DRW-2D-04"
+    },
+    {
+      "id": "AD-MR-PCB-03",
+      "group": "PCB",
+      "title": {
+        "en": "Full populated envelopes",
+        "zh": "完整装配包络"
+      },
+      "statement": {
+        "en": "The design shall include every fitted component, maximum top height, underside solder tails and mated connectors. Aggregate small passives by occupied zone; retain each reference in component-audit.csv.",
+        "zh": "设计必须包含每个应装器件、正面最大高度、背面焊脚和配对连接器。小型无源器件按实际区域汇总空间，但在 component-audit.csv 中保留每个位号。"
+      },
+      "acceptance": {
+        "en": "182 fitted instances are covered; all height-critical groups in package-envelopes.csv are qualified before local lid and standoff heights are frozen.",
+        "zh": "覆盖 182 个应装实例；冻结局部盖板和支柱高度前，核实 package-envelopes.csv 中所有影响高度的器件组。"
+      },
+      "source": "S02 S03 S05",
+      "verification": "I,A,M",
+      "issue": "OI-03",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/PCB",
+      "drawing": "AD-DRW-2D-04"
+    },
+    {
+      "id": "AD-MR-PCB-04",
+      "group": "PCB",
+      "title": {
+        "en": "Small boards and maintenance",
+        "zh": "小板与维护"
+      },
+      "statement": {
+        "en": "MIC-A and Hall probes shall have defined retention without invented PCB mounting holes. Supports shall avoid the microphone sound port, sensing face, traces and components. SWD, reset and test access shall be available after lid removal.",
+        "zh": "MIC-A 与 Hall 探头须有明确固定方式，不得虚构 PCB 安装孔。支撑避开麦克风声孔、感应面、走线和器件。拆盖后应能使用 SWD、复位及测试点。"
+      },
+      "acceptance": {
+        "en": "Show retention, insertion direction and screwdriver/probe access in section; no support loads the mic capsule or exposed solder joints.",
+        "zh": "剖面表达保持结构、装入方向及螺丝刀和探针通道；支撑不能压在麦克风本体或裸露焊点上。"
+      },
+      "source": "S02 S06",
+      "verification": "I,A,D",
+      "issue": "OI-03 OI-06",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/PCB",
+      "drawing": "AD-DRW-2D-04"
+    },
+    {
+      "id": "AD-MR-NFC-01",
+      "group": "NFC",
+      "title": {
+        "en": "Card recesses",
+        "zh": "卡片双面凹位"
+      },
+      "statement": {
+        "en": "Each custom card shall have a circular NFC recess on one face and an elongated label-paper recess on the opposite face. The selected tag is ASIN B0BKZVMPCV, seller nominal diameter 25 mm; thickness and tolerance remain open.",
+        "zh": "每张定制卡片一面设置圆形 NFC 凹位，另一面设置条形标签纸凹位。已选标签为 ASIN B0BKZVMPCV，卖家标称直径 25 mm；厚度和公差待确认。"
+      },
+      "acceptance": {
+        "en": "Size the recess from tag maximum diameter, adhesive thickness and installation allowance; preserve structural web between opposite recesses. Seller states no adhesive; specify separate retention adhesive.",
+        "zh": "按标签最大直径、胶层和装入余量确定凹位；双面凹位之间保留结构腹板。卖家标明无背胶，须另行定义粘接材料。"
+      },
+      "source": "S01 S13",
+      "verification": "I,A,M",
+      "issue": "OI-01",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/NFC",
+      "drawing": "AD-DRW-2D-02"
+    },
+    {
+      "id": "AD-MR-NFC-02",
+      "group": "NFC",
+      "title": {
+        "en": "Slot depth and usable grip",
+        "zh": "插槽深度与握持"
+      },
+      "statement": {
+        "en": "Slot length, width and depth shall be derived from the complete card including label and NFC recesses, printed variation, guides, lead-in and end stop. The exposed portion shall permit deliberate grip and visible labeling.",
+        "zh": "插槽长宽深由完整卡片、标签与 NFC 凹位、打印偏差、导向、入口和止挡推导。露出部分必须可握持并能看到标签。"
+      },
+      "acceptance": {
+        "en": "Dimension insertion depth, exposed height, label area and insertion sweep. Worst-case fit remains free from binding; numeric fit and grip targets close under OI-01 and OI-08.",
+        "zh": "标注插入深度、露出高度、标签区及插拔扫掠区。最坏公差配合不得卡死；配合和握持目标由 OI-01、OI-08 关闭。"
+      },
+      "source": "S01 S04",
+      "verification": "A,M,D",
+      "issue": "OI-01 OI-08",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/NFC",
+      "drawing": "AD-DRW-2D-02"
+    },
+    {
+      "id": "AD-MR-NFC-03",
+      "group": "NFC",
+      "title": {
+        "en": "Positive card retention",
+        "zh": "卡片可靠锁止"
+      },
+      "statement": {
+        "en": "Each card shall latch to the enclosure slot after insertion and release by a deliberate user action. Provide a positive stop and release travel independent of voice-button latching. Do not use the reader PCB as a stop or spring.",
+        "zh": "每张卡片插入后必须与外壳插槽锁止，并通过明确的用户动作释放。设置独立止挡与释放行程，与语音按钮锁止分离；读卡 PCB 不承担止挡或弹簧作用。"
+      },
+      "acceptance": {
+        "en": "Define engagement overlap, insertion/retention/release forces, flexure strain, overtravel and cycle target before interface freeze. Card remains stationary through all flip states.",
+        "zh": "接口冻结前定义啮合量、插入/保持/释放力、弹性应变、过行程及寿命目标；卡片在全部翻页状态中保持静止。"
+      },
+      "source": "S01 S04",
+      "verification": "A,D,T",
+      "issue": "OI-08",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/NFC",
+      "drawing": "AD-DRW-2D-02"
+    },
+    {
+      "id": "AD-MR-NFC-04",
+      "group": "NFC",
+      "title": {
+        "en": "Reader alignment and RF clearance",
+        "zh": "读卡对准与射频净空"
+      },
+      "statement": {
+        "en": "Three actual RC522 modules shall be located against the stationary tags. Include their antennas, board holes, headers, mated plugs and cable exits. Keep conductive parts and magnets out of the qualified RF zone.",
+        "zh": "3 块实际 RC522 模块与静止标签对准；包含天线、板孔、排针、插头及出线空间。导电件和磁铁避开经验证的射频区域。"
+      },
+      "acceptance": {
+        "en": "Measure tag-to-antenna stack and lateral offset; verify all slots occupied, adjacent tags, motor hold and motion. RF distance and success threshold shall be closed before NFC interface acceptance.",
+        "zh": "测量标签到天线的层叠距离和横向偏移；验证全槽占用、相邻标签、电机保持与运动工况。NFC 接口验收前关闭距离及成功率阈值。"
+      },
+      "source": "S01 S06 S13",
+      "verification": "A,M,T",
+      "issue": "OI-04 OI-14",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/NFC",
+      "drawing": "AD-DRW-2D-02"
+    },
+    {
+      "id": "AD-MR-MOT-01",
+      "group": "MOT",
+      "title": {
+        "en": "Qualified mechanism reference",
+        "zh": "机构参考资格"
+      },
+      "statement": {
+        "en": "Use MakerWorld model 908946 as the mechanism reference only after obtaining its original files and assembly instructions. Adapt it for three independently driven AgentDock status displays; do not assume clock ratios or original leaf count are suitable.",
+        "zh": "取得原始文件与装配说明后，使用 MakerWorld 908946 作为机构参考。须适配 3 个独立驱动的 AgentDock 状态显示，不能默认时钟传动比或原始翻片数量适用。"
+      },
+      "acceptance": {
+        "en": "Record model version/hash, axis, supports, bearings, leaves, spring and drive interface. Review five-state mapping and face labels/colors; blue/orange shell stock alone cannot provide the full status palette.",
+        "zh": "记录模型版本与哈希、轴线、支撑、轴承、翻片、弹簧和驱动接口。评审 5 状态映射及表面标签/颜色；仅蓝橙外壳耗材不能提供完整状态色。"
+      },
+      "source": "S01 S04 S12",
+      "verification": "I,A",
+      "issue": "OI-02 OI-16",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/MOT",
+      "drawing": "AD-DRW-2D-02"
+    },
+    {
+      "id": "AD-MR-MOT-02",
+      "group": "MOT",
+      "title": {
+        "en": "Full motion and access envelope",
+        "zh": "全运动与操作包络"
+      },
+      "statement": {
+        "en": "Every leaf, drum, shaft, coupler and spring shall clear cards, fingers, lid, neighboring slots and wiring over the full commanded and homing motion. Include axial play and tolerance extremes.",
+        "zh": "全部翻片、转鼓、轴、联轴件及弹簧在正常与回零运动中均须避开卡片、手指、上盖、邻槽和线束，并包含轴向窜动和最坏公差。"
+      },
+      "acceptance": {
+        "en": "Draw swept envelopes and minimum clearances in two orthogonal sections; define numerical margin after OI-02. No interference is permitted at any state or during transition.",
+        "zh": "在两个正交剖面画出运动包络和最小净空；由 OI-02 关闭数值余量。任何状态及过渡过程均不得干涉。"
+      },
+      "source": "S01 S12",
+      "verification": "A,D,T",
+      "issue": "OI-02 OI-08",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/MOT",
+      "drawing": "AD-DRW-2D-02"
+    },
+    {
+      "id": "AD-MR-MOT-03",
+      "group": "MOT",
+      "title": {
+        "en": "Embedded motors and drivers",
+        "zh": "内埋电机与驱动板"
+      },
+      "statement": {
+        "en": "All three actual 5 V ELEGOO 28BYJ-48 motors shall sit inside the base, with structural support at their mounting features. Include shaft shape/length, mounting ears, outlet, original lead and three ULN2003 boards.",
+        "zh": "3 台实际 5 V ELEGOO 28BYJ-48 电机内埋于底座，由安装特征承力。包含轴形与轴长、安装耳、出线、电机原配线及 3 块 ULN2003 驱动板。"
+      },
+      "acceptance": {
+        "en": "Measure the actual batch; do not substitute generic or 12 V family dimensions. Show motor removal path and fastener access without separating glued shell halves.",
+        "zh": "测量实际批次；不得代用通用或 12 V 型号尺寸。表达无需拆开胶接左右件的电机拆卸与紧固件通道。"
+      },
+      "source": "S03 S06",
+      "verification": "M,A,D",
+      "issue": "OI-05",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/MOT",
+      "drawing": "AD-DRW-2D-02"
+    },
+    {
+      "id": "AD-MR-MOT-04",
+      "group": "MOT",
+      "title": {
+        "en": "Hall adjustment and magnetic retention",
+        "zh": "Hall 调整与磁铁保持"
+      },
+      "statement": {
+        "en": "Each slot shall retain one Hall probe and one Radial 9098 diametrically magnetized magnet, nominal diameter 3 × 2.5 mm. Locate the correct pole relative to the DRV5023 marked sensing face and provide controlled gap adjustment.",
+        "zh": "每槽固定 1 个 Hall 探头及 1 个 Radial 9098 径向充磁磁铁，标称直径 3 × 2.5 mm。将正确磁极朝向 DRV5023 标记感应面，并提供受控气隙调整。"
+      },
+      "acceptance": {
+        "en": "Prevent magnet release under rotation and handling; verify one intended home event per cycle over adjusted gap and tolerance range. Gap and retention proof load remain OI-06.",
+        "zh": "防止磁铁在旋转和搬运时脱落；在调整气隙与公差范围内每周仅产生预期回零事件。气隙与防脱验证载荷见 OI-06。"
+      },
+      "source": "S03 S06",
+      "verification": "M,A,T",
+      "issue": "OI-06",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/MOT",
+      "drawing": "AD-DRW-2D-02"
+    },
+    {
+      "id": "AD-MR-CTL-01",
+      "group": "CTL",
+      "title": {
+        "en": "Push push travel",
+        "zh": "按压锁止行程"
+      },
+      "statement": {
+        "en": "Provide three push-push voice selectors with total travel 6–10 mm. Use 8 mm total travel and 5–6 mm stable height difference as initial targets, not measured results. Define released, latched and overtravel positions.",
+        "zh": "提供 3 套 push-push 语音选择键，总行程 6–10 mm。初始目标为总行程 8 mm、两稳定位置高度差 5–6 mm；这些并非实测结果。明确释放、锁止及过行程位置。"
+      },
+      "acceptance": {
+        "en": "A kinematic section proves both stable states, return spring, cam route, guides and stops fit; freeze the selected values after mechanism review.",
+        "zh": "运动剖面证明两稳定状态、回位弹簧、锁止路径、导向与止挡均可容纳；机构评审后冻结选定数值。"
+      },
+      "source": "S07",
+      "verification": "A,D,T",
+      "issue": "OI-07",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CTL",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-CTL-02",
+      "group": "CTL",
+      "title": {
+        "en": "Detector protection",
+        "zh": "检测开关保护"
+      },
+      "statement": {
+        "en": "FB15ANEP4 is a proposed detector, not the push-push mechanism. Use its applicable drawing and allow compliant or lost motion; the detector shall never carry the slider hard-stop load.",
+        "zh": "FB15ANEP4 是拟选检测器，不是 push-push 机构。按适用图纸设置柔顺或空行程；检测器不得承担滑块硬止挡载荷。"
+      },
+      "acceptance": {
+        "en": "Check the 1.1 mm nominal pretravel and 0.57 mm overtravel against the full 6–10 mm mechanism travel; use exact tolerances and qualified compression before release.",
+        "zh": "将 1.1 mm 标称预行程和 0.57 mm 过行程与完整 6–10 mm 机构行程核对；发布前落实精确公差与允许压缩量。"
+      },
+      "source": "S07 S08",
+      "verification": "I,A,T",
+      "issue": "OI-07",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CTL",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-CTL-03",
+      "group": "CTL",
+      "title": {
+        "en": "Selection state and actuation",
+        "zh": "选择状态与操作力"
+      },
+      "statement": {
+        "en": "Detector actuation shall represent the latched selection state. A press that does not latch shall not remain reported as selected. Provide finger room and avoid accidental neighboring actuation.",
+        "zh": "检测器动作须表示实际锁止选择状态；未成功锁止的按压不得持续报告为已选择。预留手指空间，避免误触邻键。"
+      },
+      "acceptance": {
+        "en": "Cycle every selector through latch, release and incomplete press. The initial 100-cycle screen checks jams and false states; lifetime and force limits remain a separate qualification.",
+        "zh": "每个键测试锁止、释放及不完整按压。初始 100 次筛查用于发现卡滞和误状态；寿命及操作力限值另行验证。"
+      },
+      "source": "S07",
+      "verification": "D,T",
+      "issue": "OI-07 OI-08",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CTL",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-CTL-04",
+      "group": "CTL",
+      "title": {
+        "en": "Recording and reset",
+        "zh": "录音与复位"
+      },
+      "statement": {
+        "en": "Expose user REC/STOP actuation on Voice A SW4. Keep SW5 RESET a maintenance action after lid removal or through a guarded service access. Use direct plungers only with support and independent stops.",
+        "zh": "Voice A SW4 的 REC/STOP 必须便于用户操作。SW5 RESET 为拆盖后或受保护维护入口的操作。直推结构须有支撑及独立止挡。"
+      },
+      "acceptance": {
+        "en": "TL1105AF100Q travel is 0.25 ± 0.1 mm; do not apply selector travel to it. J8 remote REC is DNP and cannot silently become a required fitted interface.",
+        "zh": "TL1105AF100Q 行程为 0.25 ± 0.1 mm，不得套用选择键行程。J8 远端 REC 为 DNP，不能默认为应装接口。"
+      },
+      "source": "S02 S03 S09",
+      "verification": "I,A,D",
+      "issue": "OI-08",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CTL",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-AUD-01",
+      "group": "AUD",
+      "title": {
+        "en": "Bottom port and sound channel",
+        "zh": "底部声孔与声道"
+      },
+      "statement": {
+        "en": "MIC-A shall use the bottom-port DMM-4026-B-I2S-R through the native 0.5 mm PCB sound hole. The external acoustic aperture, channel and seal shall be designed separately from this PCB hole.",
+        "zh": "MIC-A 使用底部拾音 DMM-4026-B-I2S-R，经原生 0.5 mm PCB 声孔拾音。外壳声孔、声道与密封结构须另行设计。"
+      },
+      "acceptance": {
+        "en": "Section shows an uninterrupted air path, no adhesive or support across the port, controlled gasket compression and a serviceable carrier. Exterior aperture size remains OI-09.",
+        "zh": "剖面须显示连续空气通道；胶与支撑不得堵孔；密封件压缩量受控，载板可维护。外壳声孔尺寸见 OI-09。"
+      },
+      "source": "S02 S10",
+      "verification": "I,A,M,T",
+      "issue": "OI-09",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/AUD",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-AUD-02",
+      "group": "AUD",
+      "title": {
+        "en": "Short microphone cable reach",
+        "zh": "短麦克风排线可达性"
+      },
+      "statement": {
+        "en": "MIC-A position shall satisfy the 30 mm 10-circuit Type A FFC route from Voice A J9 to MIC-A J1, including both insertion lengths, bend shape, connector opening and strain relief.",
+        "zh": "MIC-A 位置必须满足 Voice A J9 到 MIC-A J1 的 30 mm、10 芯 Type A FFC 路径，包含两端插入、弯折、锁扣开启及应力释放空间。"
+      },
+      "acceptance": {
+        "en": "Developed path plus insertion and service allowance does not exceed usable cable length; pin-1 and bottom-contact orientation are checked in both views.",
+        "zh": "展开路径加插入与维护余量不得超过可用线长；两视图核对 pin 1 和下接触方向。"
+      },
+      "source": "S06 S11",
+      "verification": "A,M,D",
+      "issue": "OI-10",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/AUD",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-AUD-03",
+      "group": "AUD",
+      "title": {
+        "en": "Noise and vibration isolation",
+        "zh": "噪声与振动隔离"
+      },
+      "statement": {
+        "en": "Place and support the microphone to reduce structural motor vibration, direct motor acoustic paths, button impact and cable-borne strain. Preserve the recording policy that motion pauses while holding coils may remain energized.",
+        "zh": "麦克风位置与支撑应降低电机结构振动、直达噪声、按钮冲击与线缆应力；保留录音时暂停步进但线圈可能继续通电保持的策略。"
+      },
+      "acceptance": {
+        "en": "Compare open reference and enclosed recording under idle, hold and button operation; establish an acoustic pass criterion before acoustic-interface freeze.",
+        "zh": "比较裸机参考与闭壳在静止、保持及按键工况下的录音；声学接口冻结前确立通过判据。"
+      },
+      "source": "S06",
+      "verification": "A,T",
+      "issue": "OI-09 OI-13",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/AUD",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-AUD-04",
+      "group": "AUD",
+      "title": {
+        "en": "Acoustic protection and service",
+        "zh": "声学保护与维护"
+      },
+      "statement": {
+        "en": "Any mesh, foam or gasket shall have a specified material and mounting method; it shall not shed into the sound port or require destructive removal of shell seams for microphone service.",
+        "zh": "网布、泡棉或密封件须规定材料和安装方式；不得掉屑进入声孔，麦克风维护不得要求破坏外壳胶缝。"
+      },
+      "acceptance": {
+        "en": "Inspect complete layer stack and replacement path; validate the actual acoustic stack rather than assuming an open-hole result applies to covered ports.",
+        "zh": "检查完整层叠及更换路径；实际声学层叠须验证，不能以裸孔结果代替覆网或覆膜声孔结果。"
+      },
+      "source": "S01 S10",
+      "verification": "I,D,T",
+      "issue": "OI-09",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/AUD",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-OPT-01",
+      "group": "OPT",
+      "title": {
+        "en": "Exactly five visible indicators",
+        "zh": "恰好五个外显指示点"
+      },
+      "statement": {
+        "en": "Provide five user-visible points mapped to Voice A D1, D2, D3, D4 and D7: SLOT1, SLOT2, SLOT3, REC and VALID. Each point shall have an unambiguous identity under the blue/orange shell color choices.",
+        "zh": "外显 5 个用户指示点，分别对应 Voice A D1、D2、D3、D4、D7：SLOT1、SLOT2、SLOT3、REC、VALID。蓝色或橙色外壳上均须能明确识别。"
+      },
+      "acceptance": {
+        "en": "LED visibility matrix has exactly five external rows; labels and slot association remain clear when LEDs are off and when lit. All fitted LEDs are green LTST-C170KGKT.",
+        "zh": "可见性矩阵恰好包含 5 个外显条目；熄灭和点亮时标签与槽位对应均清楚。所有应装 LED 均为绿色 LTST-C170KGKT。"
+      },
+      "source": "S01 S02 S03",
+      "verification": "I,D,T",
+      "issue": "OI-11",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/OPT",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-OPT-02",
+      "group": "OPT",
+      "title": {
+        "en": "Concealed diagnostic LEDs",
+        "zh": "内部诊断 LED"
+      },
+      "statement": {
+        "en": "Do not create external windows for mainboard D1 VBUS, D2 3V3 or Voice A D5 QUAL and D6 HEARTBEAT. Retain service visibility after lid removal.",
+        "zh": "主板 D1 VBUS、D2 3V3 及 Voice A D5 QUAL、D6 HEARTBEAT 不设置外露窗口；拆盖后保留维护观察条件。"
+      },
+      "acceptance": {
+        "en": "No direct opening or unintended light leakage presents these four diagnostic LEDs as user indicators. Audit external module LEDs as well.",
+        "zh": "这 4 个诊断 LED 不得经直接开孔或意外漏光呈现为用户指示；同时核查外部模块自带 LED。"
+      },
+      "source": "S01 S02",
+      "verification": "I,D,T",
+      "issue": "OI-11",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/OPT",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-OPT-03",
+      "group": "OPT",
+      "title": {
+        "en": "Optical routing and panel apertures",
+        "zh": "导光与面板开孔"
+      },
+      "statement": {
+        "en": "Define a supported light guide, window or diffuser for every external point. Panel aperture dimensions shall follow the optical assembly and its tolerance, not the 2.0 × 1.25 mm LED body alone.",
+        "zh": "每个外显点须定义可固定的导光件、窗口或扩散件。面板开孔由光学组件及公差确定，不能直接采用 2.0 × 1.25 mm LED 本体尺寸。"
+      },
+      "acceptance": {
+        "en": "Account for the 15 mm D1–D3 PCB spacing when mapping indicators to widely separated slots; show routing without obstruction by mechanics, card or seams.",
+        "zh": "从间距 15 mm 的 D1–D3 映射到较宽槽距时核算导光；路径不得被机构、卡片或胶缝阻挡。"
+      },
+      "source": "S02 S05",
+      "verification": "A,D,T",
+      "issue": "OI-11",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/OPT",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-OPT-04",
+      "group": "OPT",
+      "title": {
+        "en": "Optical isolation",
+        "zh": "指示隔光"
+      },
+      "statement": {
+        "en": "Provide isolation between indicator channels and internal diagnostic light. Maintain optical registration when the lid is removed and refitted; do not use LED packages as structural stops.",
+        "zh": "指示通道之间及其与内部诊断光之间须隔光。拆装上盖后仍须保持光学对准；LED 封装不能充当结构止挡。"
+      },
+      "acceptance": {
+        "en": "Test one channel at a time and all relevant combinations; define viewing conditions and cross-talk threshold before window and guide freeze.",
+        "zh": "逐路及组合点亮测试；冻结窗口和导光件前明确观察条件与串光阈值。"
+      },
+      "source": "S01 S05",
+      "verification": "A,D,T",
+      "issue": "OI-11",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/OPT",
+      "drawing": "AD-DRW-2D-03"
+    },
+    {
+      "id": "AD-MR-CAB-01",
+      "group": "CAB",
+      "title": {
+        "en": "Main FFC",
+        "zh": "主板排线"
+      },
+      "statement": {
+        "en": "Mainboard J13 to Voice A J1 shall use Molex 0150200323, 30 circuits, 0.5 mm pitch, 127 mm, Type A. Both FH12 connectors are bottom-contact; verify conductor continuity and exposed-contact orientation.",
+        "zh": "主板 J13 到 Voice A J1 使用 Molex 0150200323，30 芯、0.5 mm 间距、127 mm、Type A。两端 FH12 均为下接触，须核对导体连续性及触点朝向。"
+      },
+      "acceptance": {
+        "en": "The route is dimensioned along its developed centerline including insertion and bends, with accessible ZIF locks and no sharp folds or motor-current use.",
+        "zh": "沿展开中心线计算插入与弯折；ZIF 锁扣可操作，不能尖折，也不得传输电机电流。"
+      },
+      "source": "S06 S11",
+      "verification": "I,A,M,D",
+      "issue": "OI-10",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CAB",
+      "drawing": "AD-DRW-2D-04"
+    },
+    {
+      "id": "AD-MR-CAB-02",
+      "group": "CAB",
+      "title": {
+        "en": "Complete harness set",
+        "zh": "完整线束集合"
+      },
+      "statement": {
+        "en": "Provide three NFC 8-wire harnesses, three mainboard-to-driver 6-wire harnesses, three original motor 5-wire leads, three Hall 3-wire harnesses, three selector 2-wire harnesses, USB-C and temporary SWD service access.",
+        "zh": "覆盖 3 组 NFC 8 线、3 组主板至驱动板 6 线、3 组电机原配 5 线、3 组 Hall 3 线、3 组选择键 2 线、USB-C 及临时 SWD 维护接口。"
+      },
+      "acceptance": {
+        "en": "Every endpoint, pin map, mating housing/contact, direction, route length and clamp is recorded. NFC mapping follows module silkscreen; motor 6-wire input is not the 5-wire motor plug.",
+        "zh": "记录所有端点、针序、配对壳体与端子、方向、路径长度及固定点。NFC 按模块丝印配线；电机 6 线输入不等同于 5 线电机插头。"
+      },
+      "source": "S02 S06",
+      "verification": "I,A,D",
+      "issue": "OI-04 OI-05 OI-10",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CAB",
+      "drawing": "AD-DRW-2D-04"
+    },
+    {
+      "id": "AD-MR-CAB-03",
+      "group": "CAB",
+      "title": {
+        "en": "Lid service and strain relief",
+        "zh": "开盖维护与应力释放"
+      },
+      "statement": {
+        "en": "Any cable crossing base to lid shall allow a specified opening motion and accessible disconnection, or a qualified service loop. Cables shall not be pinched by screws, guides, adhesive joints or moving leaves.",
+        "zh": "跨越底座与上盖的线束须允许规定开盖运动，并可操作地断开，或具备验证过的维护余量。螺钉、导向、胶接缝和翻片不得夹伤线缆。"
+      },
+      "acceptance": {
+        "en": "Show lid lift direction, connector reach and minimum bend radius for every crossing cable. Include strain relief without tension at solder joints or FFC contacts.",
+        "zh": "表达开盖方向、各跨壳连接器操作空间和最小弯曲半径；设置应力释放，不得拉扯焊点或 FFC 触点。"
+      },
+      "source": "S01 S06",
+      "verification": "A,D,T",
+      "issue": "OI-10",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CAB",
+      "drawing": "AD-DRW-2D-04"
+    },
+    {
+      "id": "AD-MR-CAB-04",
+      "group": "CAB",
+      "title": {
+        "en": "USB opening and service tools",
+        "zh": "USB 开口与维护工具"
+      },
+      "statement": {
+        "en": "Locate mainboard USB4085-GF-A against the chosen outer wall with space for the actual USB-C plug overmold, finger grip and bending cable. Preserve access to SWD J1 without exterior debug openings.",
+        "zh": "主板 USB4085-GF-A 对应选定外壁布置，包含实际 USB-C 插头包胶、手指握持和线缆弯曲空间。SWD J1 拆盖后可访问，无需外部调试开口。"
+      },
+      "acceptance": {
+        "en": "Verify a fully seated plug without shell interference and tool paths for retained hardware; connector mouth dimensions alone shall not set the wall cutout.",
+        "zh": "验证插头可完全插入且不与外壳干涉，并检查紧固件工具路径；不能只凭连接器口部尺寸决定外壳开口。"
+      },
+      "source": "S02 S05",
+      "verification": "M,A,D",
+      "issue": "OI-10 OI-12",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/CAB",
+      "drawing": "AD-DRW-2D-04"
+    },
+    {
+      "id": "AD-MR-JNT-01",
+      "group": "JNT",
+      "title": {
+        "en": "Four printed shell parts",
+        "zh": "四个外壳打印主件"
+      },
+      "statement": {
+        "en": "Print base-left AD-MP-001, base-right AD-MP-002, lid-left AD-MP-003 and lid-right AD-MP-004. Permanently join each left/right pair into base AD-MA-001 and lid AD-MA-002.",
+        "zh": "打印底座左 AD-MP-001、底座右 AD-MP-002、上盖左 AD-MP-003、上盖右 AD-MP-004；左右件分别永久连接为底座 AD-MA-001 与上盖 AD-MA-002。"
+      },
+      "acceptance": {
+        "en": "The service assembly has two separable shell assemblies. Additional cards, controls and small brackets are separately listed, not counted as shell main parts.",
+        "zh": "维修时仅分离两个外壳总成。卡片、控件及小支架单独列项，不计入 4 个外壳主件。"
+      },
+      "source": "S01",
+      "verification": "I,A,D",
+      "issue": "—",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/JNT",
+      "drawing": "AD-DRW-2D-05"
+    },
+    {
+      "id": "AD-MR-JNT-02",
+      "group": "JNT",
+      "title": {
+        "en": "Located lap adhesive joints",
+        "zh": "带定位的搭接胶接"
+      },
+      "statement": {
+        "en": "Both permanent seams shall use locating features and overlapping adhesive surfaces rather than end-face contact alone. Define adhesive thickness, engagement, assembly direction, clamp access and squeeze-out control.",
+        "zh": "两条永久接缝均采用定位特征与搭接胶面，不能仅靠端面对接。明确胶层、啮合、装配方向、夹持通道及溢胶控制。"
+      },
+      "acceptance": {
+        "en": "Cross-section and load-path review covers bending, torsion and handling. Select seam positions from center-slot, PCB and cable constraints rather than forcing equal halves.",
+        "zh": "剖面与受力审查覆盖弯曲、扭转及搬运；接缝位置由中心槽、PCB 和线束决定，不强制等分。"
+      },
+      "source": "S01",
+      "verification": "A,T",
+      "issue": "OI-12",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/JNT",
+      "drawing": "AD-DRW-2D-05"
+    },
+    {
+      "id": "AD-MR-JNT-03",
+      "group": "JNT",
+      "title": {
+        "en": "Reusable lid attachment",
+        "zh": "上盖可重复拆装"
+      },
+      "statement": {
+        "en": "Use screws and qualified nuts or inserts for lid-to-base attachment. Fastener loads shall bypass delicate electronics and shall not peel apart the permanent seams during maintenance.",
+        "zh": "上盖与底座采用螺钉及经核实的螺母或嵌件连接。紧固载荷避开脆弱电子件，维护时不得剥开永久胶缝。"
+      },
+      "acceptance": {
+        "en": "Define thread, engagement, boss wall, tool access, tightening limit and repeated opening target. Lid removal requires no separation of either left/right seam.",
+        "zh": "明确螺纹、啮合长度、柱壁、工具空间、拧紧限值与重复拆装目标；拆盖不得要求拆任一左右胶缝。"
+      },
+      "source": "S01",
+      "verification": "A,M,D,T",
+      "issue": "OI-12",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/JNT",
+      "drawing": "AD-DRW-2D-05"
+    },
+    {
+      "id": "AD-MR-JNT-04",
+      "group": "JNT",
+      "title": {
+        "en": "Assembly sequence and repair",
+        "zh": "装配顺序与维修"
+      },
+      "statement": {
+        "en": "Join and cure the base halves and lid halves separately before installing electronics and mechanisms. Provide datum-controlled fixturing and prevent adhesive from bonding the lid to the base.",
+        "zh": "电子与机构安装前，分别胶合并固化底座和上盖左右件。采用受基准控制的定位夹持，防止将上盖误粘到底座。"
+      },
+      "acceptance": {
+        "en": "Assembly description identifies each insertion, fastening and cable step; replacements remain accessible within the two-assembly architecture.",
+        "zh": "装配说明逐项列明装入、紧固与布线步骤；两个总成架构下仍可更换需维护组件。"
+      },
+      "source": "S01",
+      "verification": "I,A,D",
+      "issue": "OI-12",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/JNT",
+      "drawing": "AD-DRW-2D-05"
+    },
+    {
+      "id": "AD-MR-MFG-01",
+      "group": "MFG",
+      "title": {
+        "en": "Actual printable envelope",
+        "zh": "实际打印包络"
+      },
+      "statement": {
+        "en": "Use the user-confirmed school Bambu Lab P1S. Manufacturer nominal volume is 256 × 256 × 256 mm. Each oriented shell part, including tongues, support and adhesion features, shall fit the actual permitted build region.",
+        "zh": "采用用户确认的学校拓竹 P1S。厂家标称成型空间为 256 × 256 × 256 mm。每个外壳主件的打印朝向包络必须包含定位榫、支撑和附着辅助，并落在实际允许区域内。"
+      },
+      "acceptance": {
+        "en": "Record school nozzle, plate and enabled machine profile; do not equate the nominal cube to a fully usable part bounding box. No slicing is included in this phase.",
+        "zh": "记录学校喷嘴、板材及启用的机器配置；不能将标称立方体等同于零件可占满的包围盒。本阶段不切片。"
+      },
+      "source": "S01 S14",
+      "verification": "I,A",
+      "issue": "OI-15",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/MFG",
+      "drawing": "AD-DRW-2D-05"
+    },
+    {
+      "id": "AD-MR-MFG-02",
+      "group": "MFG",
+      "title": {
+        "en": "Material and color",
+        "zh": "材料与颜色"
+      },
+      "statement": {
+        "en": "Use available blue or orange shell material; exact polymer and grade remain unconfirmed. Adhesive, flexures, inserts and optical isolation shall be qualified for that material and print orientation.",
+        "zh": "外壳使用可用的蓝色或橙色材料；具体聚合物与牌号尚未确认。胶粘、弹性结构、嵌件和隔光均须按该材料及打印方向验证。"
+      },
+      "acceptance": {
+        "en": "Do not assume ordinary material means PLA or that rigid-shell material is suitable for spring latches. Reference author recommends PETG for the flip spring latch.",
+        "zh": "不得将普通材料自动等同于 PLA，也不能默认刚性外壳材料适合弹性锁止；机构作者建议翻页弹性挡片使用 PETG。"
+      },
+      "source": "S01 S12",
+      "verification": "I,T",
+      "issue": "OI-15",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/MFG",
+      "drawing": "AD-DRW-2D-05"
+    },
+    {
+      "id": "AD-MR-MFG-03",
+      "group": "MFG",
+      "title": {
+        "en": "Thermal and continuous hold",
+        "zh": "温升与持续保持"
+      },
+      "statement": {
+        "en": "The closed enclosure shall accommodate heat from three holding motors, driver boards and regulators. Keep hot parts away from adhesive, flexures, the microphone and temperature-sensitive wire insulation.",
+        "zh": "闭壳须考虑 3 台电机持续保持、驱动板及稳压器发热；热源避开胶缝、弹性结构、麦克风和温敏线缆绝缘。"
+      },
+      "acceptance": {
+        "en": "Define ambient, supply, duty, soak and measurement locations; all components, polymer and adhesive remain below approved limits. Limits and any ventilation geometry close under OI-13.",
+        "zh": "明确环境、供电、占空比、稳态条件及测温点；器件、聚合物和胶均低于批准限值。限值与通风结构见 OI-13。"
+      },
+      "source": "S06",
+      "verification": "A,T",
+      "issue": "OI-13",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/MFG",
+      "drawing": "AD-DRW-2D-05"
+    },
+    {
+      "id": "AD-MR-MFG-04",
+      "group": "MFG",
+      "title": {
+        "en": "Stability and touch safety",
+        "zh": "稳定性与触碰安全"
+      },
+      "statement": {
+        "en": "The assembled product shall resist tipping and sliding during card insertion/release, button operation and cable handling. Guard shaft/coupler pinch points and remove hazardous sharp printed edges.",
+        "zh": "整机在插拔卡、释放、按键及线缆操作时须防止倾覆和滑移。防护轴与联轴夹点，并去除危险打印锐边。"
+      },
+      "acceptance": {
+        "en": "Locate feet and center of mass relative to applied forces; define load directions, force limits and acceptance tests before structural freeze.",
+        "zh": "根据作用力布置脚垫及重心；结构冻结前定义载荷方向、力限值和验收测试。"
+      },
+      "source": "S01",
+      "verification": "A,D,T",
+      "issue": "OI-08 OI-12",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/MFG",
+      "drawing": "AD-DRW-2D-05"
+    },
+    {
+      "id": "AD-MR-VER-01",
+      "group": "VER",
+      "title": {
+        "en": "Space budget and tolerance closure",
+        "zh": "空间预算与公差闭合"
+      },
+      "statement": {
+        "en": "Derive width, depth and height from placed static, motion, cable and service envelopes plus walls and structural features. Record worst-case minimum clearance for each critical interface.",
+        "zh": "由定位后的静态、运动、线缆与维护包络，加上壁厚和结构特征推导宽深高；记录各关键接口最坏情况下的最小净空。"
+      },
+      "acceptance": {
+        "en": "Provide a dimensional chain for slots, shaft supports, card fit, lid fit, LED registration and FFC reach. Do not sum component volumes or apply a global percentage allowance.",
+        "zh": "为槽位、轴支撑、卡片配合、盖板配合、LED 对准和 FFC 可达性建立尺寸链；不得相加体积或统一增加百分比。"
+      },
+      "source": "S01",
+      "verification": "A",
+      "issue": "OI-02 OI-03 OI-10",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/VER",
+      "drawing": "AD-DRW-2D-01"
+    },
+    {
+      "id": "AD-MR-VER-02",
+      "group": "VER",
+      "title": {
+        "en": "Bilingual requirements review",
+        "zh": "双语需求评审"
+      },
+      "statement": {
+        "en": "English and Chinese MRS editions shall share requirement IDs, part IDs, parameters, values and revision. A user review shall establish the requirements baseline before the MDD is released as design input.",
+        "zh": "中英文 MRS 必须共用需求号、零件号、参数、数值及修订号。先由用户评审形成需求基线，再将 MDD 发布为设计输入。"
+      },
+      "acceptance": {
+        "en": "Review all requirements and open issues; record accepted changes, reviewer and date. A document QA pass does not constitute user approval or physical acceptance.",
+        "zh": "评审全部需求与未决项；记录接受的修改、评审人及日期。文档 QA 通过不等同于用户批准或实物验收。"
+      },
+      "source": "S01",
+      "verification": "I",
+      "issue": "—",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/VER",
+      "drawing": "AD-DRW-2D-01"
+    },
+    {
+      "id": "AD-MR-VER-03",
+      "group": "VER",
+      "title": {
+        "en": "Fusion two dimensional deliverables",
+        "zh": "Fusion 二维交付"
+      },
+      "statement": {
+        "en": "After the MDD review, create the parameterized layout, sections and details through the Fusion interface using Computer Use. Preserve editable native design, associated drawings, per-sketch DXF and annotated PDF.",
+        "zh": "MDD 评审后，通过 Computer Use 操作 Fusion 界面创建参数化布局、剖面和详图；保留可编辑原生设计、关联图纸、分草图 DXF 与标注 PDF。"
+      },
+      "acceptance": {
+        "en": "Verify sketch-only drawing support before production. If unavailable, record the capability gap and agree an equivalent 2D path; do not create solids merely to obtain a drawing.",
+        "zh": "正式绘制前验证纯草图出图能力；若不可用，记录能力缺口并确定等价二维路径；不得仅为出图建立实体。"
+      },
+      "source": "S01 S16",
+      "verification": "I,A,D",
+      "issue": "—",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/VER",
+      "drawing": "AD-DRW-2D-01"
+    },
+    {
+      "id": "AD-MR-VER-04",
+      "group": "VER",
+      "title": {
+        "en": "Separate digital and physical gates",
+        "zh": "数字与实物验收分离"
+      },
+      "statement": {
+        "en": "2D review shall check constraints, view consistency, units, revision, service access and unresolved interfaces. Subsequent physical qualification shall separately cover glue, print fit, latch life, NFC, acoustics and closed-case temperature.",
+        "zh": "二维评审检查约束、视图一致性、单位、修订、维护路径及未决接口。后续实物验证分别覆盖胶接、打印配合、锁止寿命、NFC、声学和闭壳温升。"
+      },
+      "acceptance": {
+        "en": "Reopen PDF/DXF and check a known dimension. No document, CAD export or simulation may mark physical qualification passed without measured evidence.",
+        "zh": "重新打开 PDF/DXF 并检查已知尺寸；没有实测证据时，任何文档、CAD 导出或仿真均不能将实物验证标为通过。"
+      },
+      "source": "S01",
+      "verification": "I,A,D,T",
+      "issue": "—",
+      "status": "REVIEW / NOT VERIFIED",
+      "mdd": "AD-MDD-001/VER",
+      "drawing": "AD-DRW-2D-01"
+    },
+    {
+      "id": "AD-MR-FLIP-04",
+      "group": "MOT",
+      "title": {
+        "en": "Maximize usable display width",
+        "zh": "优先扩大有效显示宽度"
+      },
+      "statement": {
+        "en": "Adapt the entire flip mechanism to maximize usable width while preserving pivot and bearing interfaces.",
+        "zh": "成套修改翻页机构以尽量扩大有效显示宽度，并保持铰接及轴承接口尺寸。"
+      },
+      "acceptance": {
+        "en": "Review width budget, exact interface geometry and full motion; validate physical fit before release.",
+        "zh": "审查宽度预算、准确接口和完整运动；制造发布前验证实物配合。"
+      },
+      "source": "User direction 2026-10-25; inputs/r03-wide-display-recessed-hall.md",
+      "verification": "I,A,D,T",
+      "issue": "",
+      "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+      "mdd": "AD-MDD-001/FLIP-HALL",
+      "drawing": "R05 native front/top/right views"
+    },
+    {
+      "id": "AD-MR-HALL-03",
+      "group": "MOT",
+      "title": {
+        "en": "Recessed vertical probe PCB",
+        "zh": "竖直内埋探头板"
+      },
+      "statement": {
+        "en": "Recess the probe PCB vertically beside the drum; expose only the sensing head and route its connector behind the flaps.",
+        "zh": "探头 PCB 在转鼓侧面竖直内埋，仅露出传感器头；连接器移到翻片后方。"
+      },
+      "acceptance": {
+        "en": "Review width budget, exact interface geometry and full motion; validate physical fit before release.",
+        "zh": "审查宽度预算、准确接口和完整运动；制造发布前验证实物配合。"
+      },
+      "source": "User direction 2026-10-25; inputs/r03-wide-display-recessed-hall.md",
+      "verification": "I,A,D,T",
+      "issue": "",
+      "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+      "mdd": "AD-MDD-001/FLIP-HALL",
+      "drawing": "R05 native front/top/right views"
+    },
+    {
+      "id": "AD-MR-HALL-04",
+      "group": "MOT",
+      "title": {
+        "en": "Controlled 90-degree lead forming",
+        "zh": "受控的 90 度引脚成形"
+      },
+      "statement": {
+        "en": "Preserve pad order and pitch, model radiused 90-degree leads, and support the PCB and sensor without loading the leads.",
+        "zh": "保持焊盘顺序与间距，建立带圆弧的 90 度引脚，并独立支撑 PCB 和传感器。"
+      },
+      "acceptance": {
+        "en": "Review width budget, exact interface geometry and full motion; validate physical fit before release.",
+        "zh": "审查宽度预算、准确接口和完整运动；制造发布前验证实物配合。"
+      },
+      "source": "User direction 2026-10-25; inputs/r03-wide-display-recessed-hall.md",
+      "verification": "I,A,D,T",
+      "issue": "",
+      "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+      "mdd": "AD-MDD-001/FLIP-HALL",
+      "drawing": "R05 native front/top/right views"
+    },
+    {
+      "id": "AD-MR-HALL-05",
+      "group": "MOT",
+      "title": {
+        "en": "Adjustable drum-side home sensor",
+        "zh": "转鼓侧面可调归零检测"
+      },
+      "statement": {
+        "en": "Retain the rotating magnet and adjust the complete probe carrier; verify home triggering and release over a full revolution.",
+        "zh": "固定并防脱旋转磁铁，整体调节探头载架；验证完整一圈的归零触发与释放。"
+      },
+      "acceptance": {
+        "en": "Review width budget, exact interface geometry and full motion; validate physical fit before release.",
+        "zh": "审查宽度预算、准确接口和完整运动；制造发布前验证实物配合。"
+      },
+      "source": "User direction 2026-10-25; inputs/r03-wide-display-recessed-hall.md",
+      "verification": "I,A,D,T",
+      "issue": "",
+      "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+      "mdd": "AD-MDD-001/FLIP-HALL",
+      "drawing": "R05 native front/top/right views"
+    },
+    {
+      "id": "AD-MR-FLIP-05",
+      "group": "MOT",
+      "title": {
+        "en": "Increase leaf height with coupled interfaces",
+        "zh": "增高翻片并同步调整接口"
+      },
+      "statement": {
+        "en": "Retain the accepted 82 mm width and 30 mm leaf height while compacting the complete mechanism. Reposition drum, bearings, bridge and Hall together; preserve hinge and thickness details. R05 supersedes R04 overall height.",
+        "zh": "保持已认可的 82 mm 宽和 30 mm 翻片高，同时压低完整机构；同步重排转鼓、轴承、横梁与 Hall，保持铰接和厚度细节。R05 替代 R04 整体高度。"
+      },
+      "acceptance": {
+        "en": "Record actual native dimensions, full-motion bounds and card clearance. Static checks and nominal budgets do not close release motion, stiffness or worst-case tolerances.",
+        "zh": "记录原生尺寸、全运动包络与卡片净空；静态检查及名义预算不替代释放动作、刚度与最坏公差验证。"
+      },
+      "source": "User correction 2026-10-25; inputs/r05-compact-display.md",
+      "verification": "I,A,D,T",
+      "issue": "OI-02 OI-05 OI-06",
+      "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+      "mdd": "AD-MDD-001/R05",
+      "drawing": "R05 native front/top/right views"
+    },
+    {
+      "id": "AD-MR-MOT-05",
+      "group": "MOT",
+      "title": {
+        "en": "Recalculate the compact transmission",
+        "zh": "重算紧凑布局传动"
+      },
+      "statement": {
+        "en": "Recalculate gear teeth, inclined center lines, axis heights, ratio and step mapping with the motor buried. R05 uses m1 20/24/60 teeth, 22/42 mm centers and 3:1 reduction with a rear-offset idler.",
+        "zh": "电机保持内埋，重算齿数、倾斜轴心连线、轴高、传动比和控制步数。R05 使用模数 1、20/24/60 齿、22/42 mm 轴距及 3:1 减速，中间轴后偏。"
+      },
+      "acceptance": {
+        "en": "Verify the generated teeth through a full mesh cycle, lid passages, shaft engagement and retention; qualify actual motor steps, torque, temperature and loaded flip behavior before release.",
+        "zh": "核查实际齿形完整啮合周期、上盖通道、轴配合及防脱；发布前验证实际电机步数、扭矩、温升和带载翻页。"
+      },
+      "source": "User correction 2026-10-25; inputs/r05-compact-display.md",
+      "verification": "I,A,D,T",
+      "issue": "OI-02 OI-05 OI-06",
+      "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+      "mdd": "AD-MDD-001/R05",
+      "drawing": "R05 native front/top/right views"
+    },
+    {
+      "id": "AD-MR-FLIP-06",
+      "group": "MOT",
+      "title": {
+        "en": "Compact structure and lid gap",
+        "zh": "紧凑机构及盖板间距"
+      },
+      "statement": {
+        "en": "Keep the exposed flip structure approximately comparable to the base height. The front reading-leaf lower edge shall be 3–5 mm above the lid; enlarge face-area fraction without raising the whole structure.",
+        "zh": "外露翻牌机构高度须与底座大致相当。正面阅读翻片下缘距上盖须为 3–5 mm；通过布局提高面积占比，不以抬高整体实现。"
+      },
+      "acceptance": {
+        "en": "Measure front reading edge separately from rear leaf sweep. R05 nominal gap is 4 mm and exposed height is 75 mm. Close tolerance and dynamic sag before physical acceptance.",
+        "zh": "分别测量正面阅读下缘和后排扫掠；R05 名义间距 4 mm、外露机构高 75 mm。实物验收前闭合公差及动态下垂。"
+      },
+      "source": "User correction 2026-10-25; inputs/r05-compact-display.md",
+      "verification": "I,A,D,T",
+      "issue": "OI-02 OI-08",
+      "status": "R05 NOMINAL GEOMETRY CHECKED / PHYSICAL VERIFICATION OPEN",
+      "mdd": "AD-MDD-001/R05",
+      "drawing": "R05 front/right views and reopened native archive"
+    },
+    {
+      "id": "AD-MR-NFC-05",
+      "group": "NFC",
+      "title": {
+        "en": "Lower exposed stationary card",
+        "zh": "降低静止卡片外露高度"
+      },
+      "statement": {
+        "en": "Reduce NFC-card exposure to limit display occlusion while preserving a deliberate grip, label recess, tag fit and independent latch. R05 trial exposure is 12 mm.",
+        "zh": "降低 NFC 卡片外露高度以减少翻牌遮挡，同时保留握持、标签凹位、贴片配合和独立锁止。R05 试用外露高度为 12 mm。"
+      },
+      "acceptance": {
+        "en": "Verify card geometry, tag/reader alignment, projected occlusion and insertion/removal sweep. Check 34×8 mm label legibility, grip and latch forces physically.",
+        "zh": "核查卡片几何、标签天线对准、正投影遮挡和插拔扫掠；实物验证 34×8 mm 标签可读性、握持及锁止力。"
+      },
+      "source": "User correction 2026-10-25; inputs/r05-compact-display.md",
+      "verification": "I,A,D,T",
+      "issue": "OI-02 OI-08",
+      "status": "R05 NOMINAL GEOMETRY CHECKED / PHYSICAL VERIFICATION OPEN",
+      "mdd": "AD-MDD-001/R05",
+      "drawing": "R05 front/right views and reopened native archive"
+    },
+    {
+      "id": "AD-MR-AUD-05",
+      "group": "AUD",
+      "title": {
+        "en": "Microphone stock and rapid procurement",
+        "zh": "麦克风现货与快速采购"
+      },
+      "statement": {
+        "en": "The microphone shall be procurable in the required prototype quantity from available stock with prompt dispatch. Prefer DigiKey direct stock and small-quantity cut tape. Retain the controlled BOM MPN unless electrical, footprint and acoustic compatibility of a substitution is reviewed.",
+        "zh": "麦克风必须有满足原型数量的可购现货并能快速发货，优先 DigiKey 自有现货及小量剪切带。保持受控 BOM 型号；替代前须核查电气、封装与声学兼容性。"
+      },
+      "acceptance": {
+        "en": "Before ordering, record exact MPN/SKU, seller, available quantity, MOQ, price, dispatch estimate and address-specific arrival date for the selected shipping service. Manufacturer standard lead time is separate from stock dispatch. DMM-4026-B-I2S-R currently has stock; arrival remains unconfirmed.",
+        "zh": "下单前记录准确型号/SKU、卖方、现货数量、起订量、价格、预计发货时间及所选运输服务对应收货地址的到货日期。厂家标准交期与现货发货时间分开。当前 DMM-4026-B-I2S-R 有现货，具体到货日期尚未确认。"
+      },
+      "source": "User instruction 2026-10-25; inputs/r09-microphone-procurement.md; cad/evidence/mic-digikey-availability-2026-10-25.json",
+      "verification": "I",
+      "issue": "ORDER-TIME AVAILABILITY CHECK",
+      "status": "STOCK CHECKED 2026-10-25 / ARRIVAL AND ORDER OPEN",
+      "mdd": "AD-MDD-001/R09",
+      "drawing": "R09 MIC-A model; procurement record"
+    }
+  ],
+  "issues": [
+    {
+      "id": "OI-01",
+      "title": {
+        "en": "Tag and custom card geometry",
+        "zh": "标签与定制卡几何"
+      },
+      "closure": {
+        "en": "Measure actual tag diameter and thickness, including tolerance; define separate adhesive, label size/thickness and remaining web. Seller confirms 25 mm PVC, no adhesive; no thickness found.",
+        "zh": "测量实际标签直径、厚度及公差；定义独立胶层、标签纸长宽厚和剩余腹板。卖家列为 25 mm PVC、无背胶；未提供可靠厚度。"
+      },
+      "proposed_owner": "Tom + mechanical owner (proposed)",
+      "affected": "NFC-01 NFC-02",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-02",
+      "title": {
+        "en": "Reference mechanism not downloaded",
+        "zh": "参考机构尚未下载"
+      },
+      "closure": {
+        "en": "Obtain authorized model and assembly PDF, hash files, measure axes/supports/full sweep and adapt five states. Public PDF preview requests login; do not infer dimensions from pictures.",
+        "zh": "取得授权模型与装配 PDF 并记录哈希，测量轴线、支撑、全运动包络并适配 5 状态。公开 PDF 预览要求登录；不从图片估算尺寸。"
+      },
+      "proposed_owner": "Mechanical owner (proposed)",
+      "affected": "MOT-01 MOT-02 VER-01",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-03",
+      "title": {
+        "en": "Populated board dimensions",
+        "zh": "装配板尺寸"
+      },
+      "closure": {
+        "en": "Confirm board tolerances, every fitted package maximum height, formed leads, solder protrusions and copper support keepouts using exact drawings and assembled boards.",
+        "zh": "用精确图纸及装配实物确认板公差、所有应装封装最大高度、成形引脚、焊脚外伸和铜区支撑禁区。"
+      },
+      "proposed_owner": "Electrical + mechanical owners (proposed)",
+      "affected": "PCB-01..04",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-04",
+      "title": {
+        "en": "Actual RC522 modules",
+        "zh": "实际 RC522 模块"
+      },
+      "closure": {
+        "en": "Measure all three module types/variants, holes, antenna outline, header orientation and mated plug; photograph pin labels and qualify reader/tag alignment.",
+        "zh": "测量 3 块模块的板型、孔、天线边界、排针方向与插头；记录针脚丝印并验证读卡对准。"
+      },
+      "proposed_owner": "Electrical owner (proposed)",
+      "affected": "NFC-04 CAB-02",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-05",
+      "title": {
+        "en": "Motor and ULN2003 batch",
+        "zh": "电机与 ULN2003 批次"
+      },
+      "closure": {
+        "en": "Measure body, ears, shaft flat, shaft length, cable exit, driver dimensions and mounting holes on the actual 5 V kit. Record original lead usable length and plug.",
+        "zh": "实测 5 V 套件本体、耳孔、轴扁位、轴长、出线、驱动板尺寸及孔；记录原配线可用长度与插头。"
+      },
+      "proposed_owner": "Mechanical owner (proposed)",
+      "affected": "MOT-03 CAB-02",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-06",
+      "title": {
+        "en": "Hall installation and magnet",
+        "zh": "Hall 安装与磁铁"
+      },
+      "closure": {
+        "en": "Measure assembled probe and formed TO-92 leads; identify marked face and magnet polarity; sweep gap, set adjustment limits and retention test.",
+        "zh": "测量装配探头及 TO-92 成形脚；识别标记面与磁极；扫描气隙，确定调整限位及防脱测试。"
+      },
+      "proposed_owner": "Electrical + mechanical owners (proposed)",
+      "affected": "MOT-04 PCB-04",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-07",
+      "title": {
+        "en": "Voice latch mechanism",
+        "zh": "语音锁止机构"
+      },
+      "closure": {
+        "en": "Confirm FB15ANEP4 procurement and exact drawing; design cam, spring and stops; qualify actuation window, force, release and lifetime target beyond the 100-cycle screen.",
+        "zh": "确认 FB15ANEP4 采购与精确图纸；设计凸轮、弹簧及止挡；验证动作窗口、力、释放和超过 100 次筛查的寿命目标。"
+      },
+      "proposed_owner": "Mechanical owner (proposed)",
+      "affected": "CTL-01..03",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-08",
+      "title": {
+        "en": "Human operation and card latch",
+        "zh": "人机操作与卡片锁止"
+      },
+      "closure": {
+        "en": "Approve card size, grip, label area, insertion/release forces, card flexure strain and cycle life, button spacing and tip/slide test loads using a mockup.",
+        "zh": "用样件确认卡片尺寸、握持、标签区、插拔与释放力、卡片弹性应变及寿命、键间距及防倾滑测试载荷。"
+      },
+      "proposed_owner": "Tom + mechanical owner (proposed)",
+      "affected": "NFC-02 NFC-03 CTL-03 CTL-04 MFG-04",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-09",
+      "title": {
+        "en": "Acoustic stack",
+        "zh": "声学层叠"
+      },
+      "closure": {
+        "en": "Choose exterior aperture, channel length, gasket/mesh and MIC-A retention. Compare recordings with the final stack and define measurable audio degradation limits.",
+        "zh": "选定外孔、声道长度、密封/网布与 MIC-A 固定；比较最终层叠录音并定义可测的音质下降限值。"
+      },
+      "proposed_owner": "Audio + mechanical owners (proposed)",
+      "affected": "AUD-01 AUD-03 AUD-04",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-10",
+      "title": {
+        "en": "Mating cables and service paths",
+        "zh": "配对线缆与维护路径"
+      },
+      "closure": {
+        "en": "Select mating housings/contacts, gauge and actual USB cable; verify FFC insertion and vendor bend limits, all developed lengths and lid-disconnection access.",
+        "zh": "选择配对壳体/端子、线规和实际 USB 线；核对 FFC 插入与厂家弯曲限值、所有展开长度及开盖断开通道。"
+      },
+      "proposed_owner": "Electrical + mechanical owners (proposed)",
+      "affected": "AUD-02 CAB-01..04",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-11",
+      "title": {
+        "en": "Five optical channels",
+        "zh": "五路光学通道"
+      },
+      "closure": {
+        "en": "Choose per-slot or clearly labeled clustered arrangement, guide/window materials, aperture sizes and mounting. Specify viewing angle, ambient light and cross-talk limits; screen external module LEDs.",
+        "zh": "选定各槽对应或清楚标识的集中布局、导光/窗口材料、孔径和固定；规定视角、环境光与串光限值，并检查外部模块自带灯。"
+      },
+      "proposed_owner": "Tom + mechanical owner (proposed)",
+      "affected": "OPT-01..04",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-12",
+      "title": {
+        "en": "Fasteners and adhesive structure",
+        "zh": "紧固与胶接结构"
+      },
+      "closure": {
+        "en": "Select hardware, adhesive and surface preparation for actual polymer; define bond gap/area, fixtures, bending/torsion loads, proof criteria, tightening and lid-cycle target.",
+        "zh": "按实际聚合物选定紧固件、胶及表面处理；定义胶隙/面积、夹具、弯扭载荷、验证判据、拧紧与上盖拆装次数。"
+      },
+      "proposed_owner": "Mechanical owner (proposed)",
+      "affected": "PCB-02 JNT-02..04 MFG-04",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-13",
+      "title": {
+        "en": "Thermal operating limits",
+        "zh": "温升工作限值"
+      },
+      "closure": {
+        "en": "Approve ambient and operating modes, temperature limits for skin/material/electronics, soak criterion and sensors; measure all three holding motors and regulators enclosed.",
+        "zh": "确定环境与模式、接触面/材料/电子件温度限值、稳态判据及测点；闭壳测量 3 台保持电机和稳压器。"
+      },
+      "proposed_owner": "Electrical + mechanical owners (proposed)",
+      "affected": "MFG-03 AUD-03",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-14",
+      "title": {
+        "en": "NFC test acceptance",
+        "zh": "NFC 测试判据"
+      },
+      "closure": {
+        "en": "Define insertion cases, event count, acceptable false association and missed-read rate with all three cards and final materials. Inherit system targets only after their current applicability is reviewed.",
+        "zh": "定义全部卡片和最终材料下的插入工况、事件数、误关联及漏读率；系统历史目标须核对适用性后继承。"
+      },
+      "proposed_owner": "Electrical + firmware owners (proposed)",
+      "affected": "NFC-04",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-15",
+      "title": {
+        "en": "School printing process",
+        "zh": "学校打印工艺"
+      },
+      "closure": {
+        "en": "P1S and blue/orange availability are user confirmed. Record polymer/grade, actual nozzle and plate/profile keepouts; qualify fit coupons and spring material before manufacturing release.",
+        "zh": "用户已确认 P1S 及蓝/橙色材料。记录聚合物/牌号、实际喷嘴、板与配置禁区；制造发布前验证配合试片和弹簧材料。"
+      },
+      "proposed_owner": "Tom + print-lab owner (proposed)",
+      "affected": "MFG-01 MFG-02",
+      "gate": "MDD interface freeze",
+      "status": "OPEN"
+    },
+    {
+      "id": "OI-16",
+      "title": {
+        "en": "Flip status faces",
+        "zh": "翻页状态表面"
+      },
+      "closure": {
+        "en": "Retain five distinguishable states and readable symbols. Select printed labels, color film or other face treatment because school shell filament is only blue/orange; review distance and illumination targets.",
+        "zh": "保留 5 个可区分状态与可读符号。学校外壳耗材仅蓝/橙，需选择印刷标签、色膜或其他表面处理，并评审距离和照明目标。"
+      },
+      "proposed_owner": "Tom + mechanical owner (proposed)",
+      "affected": "MOT-01",
+      "gate": "MDD display interface freeze",
+      "status": "OPEN"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": {
+        "en": "Accepted user inputs",
+        "zh": "用户确认输入"
+      },
+      "path": "mechanical/enclosure-v0.2.1a/inputs/accepted-inputs.md",
+      "url": "",
+      "sha256": "602c34a352c6fdd3c46ad10b81bf4961ede73659617c37d8066d14328041bcec",
+      "status": "User confirmed; not physical test evidence",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S02",
+      "title": {
+        "en": "Native board and schematic set",
+        "zh": "原生 PCB 与原理图集合"
+      },
+      "path": "mechanical/enclosure-v0.2.1a/data/input-audit.json",
+      "url": "",
+      "sha256": "5546327c5d6e0cbe13605d88d48dd7c0f0e78ed7526e78c0a43d055d43e15514",
+      "status": "Per-file SHA-256 in input-audit.json",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S03",
+      "title": {
+        "en": "Versioned digital BOM and probe BOM",
+        "zh": "数字版本 BOM 与探头 BOM"
+      },
+      "path": "bom/v0.2.0/BOM.json",
+      "url": "",
+      "sha256": "74bd6ad0f84c5011590f13a05307b6d9e6ff7c0bd159299363da94a2a46a3f25",
+      "status": "Probe references from bom/v0.1.0/BOM.json; full manifest records both",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S04",
+      "title": {
+        "en": "Earlier product interaction targets",
+        "zh": "既有产品交互目标"
+      },
+      "path": "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/notebooks/tom/sources/2026-09-18-proposal.txt",
+      "url": "",
+      "sha256": "d40e3beef8d4642b927624597c18a19df8a05c71ac717b64d31a746de5e5c88e",
+      "status": "Original proposal: 80 × 60 mm visible area and 100 mm pitch are targets; historical motor selection is superseded by the current 5 V kit",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S05",
+      "title": {
+        "en": "Package review and local drawings",
+        "zh": "封装审查与本地图纸"
+      },
+      "path": "components/prototype2/package-review.json",
+      "url": "",
+      "sha256": "8d7e24dc2df124dcbf154451e38812e5c1c9d0ac723acb5cabaf1d3be6744d59",
+      "status": "Package evidence only; full populated assembly fit remains open",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S06",
+      "title": {
+        "en": "Digital engineering and interfaces",
+        "zh": "数字工程与接口"
+      },
+      "path": "docs/prototype2/engineering.md",
+      "url": "",
+      "sha256": "f087bd0b42d1ef3166ba21228c928e3d5dd07be6178e9e73b0ca82d73e48cfb7",
+      "status": "Also docs/prototype2/interface-and-validation.md and pcb/prototype2/interface.json in manifest",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S07",
+      "title": {
+        "en": "Existing enclosure control constraints",
+        "zh": "既有外壳控件约束"
+      },
+      "path": "docs/prototype2/enclosure-controls.md",
+      "url": "",
+      "sha256": "2a060860b13619d1169b5435a21be831d6dc4a90f275afa2d79048e95dea3f64",
+      "status": "",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S08",
+      "title": {
+        "en": "NKK FB detector drawing",
+        "zh": "NKK FB 检测开关图纸"
+      },
+      "path": "components/prototype2/datasheets/FB15ANEP4/FB.pdf",
+      "url": "",
+      "sha256": "de7e0b7c752435711c48305ff6a7e251639bd20792dc7d6cffeafddfaac49a50",
+      "status": "Family drawing; exact FB15ANEP4 applicable suffix must be retained",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S09",
+      "title": {
+        "en": "E Switch TL1105AF100Q drawing",
+        "zh": "E Switch TL1105AF100Q 图纸"
+      },
+      "path": "components/prototype2/datasheets/TL1105AF100Q.pdf",
+      "url": "",
+      "sha256": "1d65ce182437ee71a3270022895bf19d78a9e9e5c7a79b06b1e608b05d4f6fe9",
+      "status": "J100019 Rev B, 2023-09-01",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S10",
+      "title": {
+        "en": "PUI digital microphone",
+        "zh": "PUI 数字麦克风"
+      },
+      "path": "components/prototype2/datasheets/DMM-4026-B-I2S-R.pdf",
+      "url": "",
+      "sha256": "ce42c9bf03b671cd6e7e95a4bfc414a9ffbd61747dbe4c76220ce650535f1a19",
+      "status": "Dimensions page 6; native sound port separately checked",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S11",
+      "title": {
+        "en": "Hirose FFC connector and Molex cables",
+        "zh": "Hirose 连接器与 Molex 排线"
+      },
+      "path": "components/prototype2/datasheets/Hirose-FH12.pdf",
+      "url": "https://www.molex.com/en-us/products/part-detail/0150200095",
+      "sha256": "4be8ac44852c95401baf6ad7a2092157efa03c033c555fbe94df84b8840d06fd",
+      "status": "Also Molex 0150200323 product; 127 mm baseline in S06",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S12",
+      "title": {
+        "en": "NotKuro Flip Clock Mechanism",
+        "zh": "NotKuro 翻页时钟机构"
+      },
+      "path": "",
+      "url": "https://makerworld.com/en/models/908946-flip-clock-mechanism",
+      "sha256": "",
+      "status": "Public page inspected; model and assembly PDF not downloaded; PDF preview requests login",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S13",
+      "title": {
+        "en": "ZHAOYU NTAG215 selected tag",
+        "zh": "ZHAOYU NTAG215 已选标签"
+      },
+      "path": "",
+      "url": "https://www.amazon.com/dp/B0BKZVMPCV",
+      "sha256": "",
+      "status": "Live visible page: white 20pcs, 25 mm PVC, no adhesive; thickness not established; seller nominal, not manufacturer tolerance",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S14",
+      "title": {
+        "en": "Bambu P1S official specifications",
+        "zh": "拓竹 P1S 官方规格"
+      },
+      "path": "",
+      "url": "https://cdn1.bambulab.com/documentation/quick-start-59b0cefdc0fc4/P1S/English%20version-Quick%20Start%20Guide%20for%20P1S.pdf",
+      "sha256": "",
+      "status": "256 × 256 × 256 mm nominal; included 0.4 mm nozzle does not establish school installed nozzle",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S15",
+      "title": {
+        "en": "USB and LED drawings",
+        "zh": "USB 与 LED 图纸"
+      },
+      "path": "components/datasheets/USB4085/USB4085_manufacturer_drawing_Electrokit.pdf",
+      "url": "",
+      "sha256": "1f4f79d22728c13a5d0dbe9a2a957df51429ab8d1c122e7e9f3f98773d27ec01",
+      "status": "Also components/datasheets/LTST-C170KGKT/LTST-C170KGKT_mirror.pdf",
+      "date": "2026-10-25"
+    },
+    {
+      "id": "S16",
+      "title": {
+        "en": "Fusion PDF and DXF guidance",
+        "zh": "Fusion PDF 与 DXF 说明"
+      },
+      "path": "",
+      "url": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Output-PDF.html",
+      "sha256": "",
+      "status": "Future capability check required; no Fusion design produced at MRS gate",
+      "date": "2026-10-25"
+    }
+  ],
+  "cad_review_revision": "R11",
+  "published_doc_revision": "0.1; not regenerated for R03/R04/R05/R06",
+  "cad_open_critical_interfaces": [
+    "AD-ICD-FFC-001"
+  ]
+}

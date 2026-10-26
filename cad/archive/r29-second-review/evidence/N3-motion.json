@@ -1,0 +1,554 @@
+{
+  "paddle_travel_mm": 2.2,
+  "estimated_nose_translation_mm": 1.3440532684326172,
+  "estimate": "small-deflection cantilever shape, lower lock shoulder; not FEA",
+  "poses": [
+    {
+      "card_lift_mm": 0.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 0.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.22000000000001305,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 1.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 1.3200000000000098,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 1.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 2.4199999999999955,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 2.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 3.5089999999999972,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 2.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.223999999999997,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 3.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999964,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 3.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.3999999999999675,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 4.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999952,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 4.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.3999999999999675,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 5.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999975,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 5.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.3999999999999675,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 6.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999968,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 6.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.3999999999999595,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 7.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999975,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 7.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999971,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 8.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999972,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 8.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999975,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 9.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999965,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 9.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999972,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 10.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999972,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 10.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999961,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 11.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.3999999999999675,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 11.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.39999999999997,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 12.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999968,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 12.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999975,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 13.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999961,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 13.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.3999999999999675,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 14.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999965,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 14.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999966,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 15.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999972,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 15.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999972,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 16.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999977,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 16.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999968,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 17.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999967,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 17.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999968,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 18.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.39999999999997,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 18.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999951,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 19.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999956,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 19.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999967,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 20.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999972,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 20.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.39999999999997,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 21.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999968,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 21.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999968,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 22.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999966,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 22.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999972,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 23.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.3999999999999675,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 23.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999965,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 24.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999972,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 24.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.39999999999996,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 25.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999972,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 25.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.3999999999999675,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 26.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999968,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 26.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999957,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 27.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.399999999999951,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 27.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 4.3999999999999675,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 28.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 3.2999999999999745,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 28.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 2.1999999999999744,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 29.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 1.0999999999999743,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 29.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.2749999999999904,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 30.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 30.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 31.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 31.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 32.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 32.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 33.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 33.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 34.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 34.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 35.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 35.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 36.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 36.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 37.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 37.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 38.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 38.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 39.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 39.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 40.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 40.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 41.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 41.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 42.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 42.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 43.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 43.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 44.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 44.5,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    },
+    {
+      "card_lift_mm": 45.0,
+      "guide_overlap_mm3": 0.0,
+      "locked_nose_overlap_mm3": 0.0,
+      "released_nose_overlap_mm3": 0.0
+    }
+  ],
+  "physical_tested": false
+}

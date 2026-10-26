@@ -1,0 +1,60 @@
+{
+  "scope": "STL signed volume and bounds vs Fusion faceted conversion; not curvature or physical fit qualification",
+  "parts": [
+    {
+      "file": "push-push-button-mechanism-arm-clamp.stl",
+      "triangles": 28,
+      "stl_abs_volume_mm3": 224.59751811182065,
+      "brep_volume_mm3": 224.597543095188,
+      "max_bounds_difference_mm": 9.5367431640625e-07,
+      "volume_difference_mm3": 2.498336735357043e-05,
+      "passed": true
+    },
+    {
+      "file": "push-push-button-mechanism-arm.stl",
+      "triangles": 436,
+      "stl_abs_volume_mm3": 727.3558404097624,
+      "brep_volume_mm3": 727.3559838034715,
+      "max_bounds_difference_mm": 4.76837158203125e-07,
+      "volume_difference_mm3": 0.00014339370909510762,
+      "passed": true
+    },
+    {
+      "file": "push-push-button-mechanism-button-housing.stl",
+      "triangles": 800,
+      "stl_abs_volume_mm3": 11370.395464853103,
+      "brep_volume_mm3": 11370.393284094189,
+      "max_bounds_difference_mm": 1.9073486328125e-06,
+      "volume_difference_mm3": 0.0021807589146192186,
+      "passed": true
+    },
+    {
+      "file": "push-push-button-mechanism-clip.stl",
+      "triangles": 652,
+      "stl_abs_volume_mm3": 13.17509634636722,
+      "brep_volume_mm3": 13.175096476921624,
+      "max_bounds_difference_mm": 5.7220458984375e-06,
+      "volume_difference_mm3": 1.305544046203977e-07,
+      "passed": true
+    },
+    {
+      "file": "push-push-button-mechanism-latch-cam.stl",
+      "triangles": 744,
+      "stl_abs_volume_mm3": 5741.307416103061,
+      "brep_volume_mm3": 5741.307124054291,
+      "max_bounds_difference_mm": 9.5367431640625e-07,
+      "volume_difference_mm3": 0.0002920487695519114,
+      "passed": true
+    },
+    {
+      "file": "push-push-button-mechanism-spring.stl",
+      "triangles": 1100,
+      "stl_abs_volume_mm3": 2081.682767152569,
+      "brep_volume_mm3": 2081.6835480559403,
+      "max_bounds_difference_mm": 5.7220458984375e-06,
+      "volume_difference_mm3": 0.000780903371378372,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

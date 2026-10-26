@@ -1,0 +1,134 @@
+{
+  "revision": "R25",
+  "geometry_base": "R24",
+  "source": {
+    "mpn": "9098",
+    "manufacturer": "Radial Magnets",
+    "source_url": "https://radialmagnet.com/our-magnets/neodymium-magnet-disk-sensor-n35-d3mm-x-2-5mma-100-sorted-with-a-max-3-degree-angle-deviation/",
+    "generator_url": "https://radialmagnet.com/cad-downloads/?shape=disc&unit=mm&d1=3&d2=2.5&sku=9098&grade=N35",
+    "retrieved_utc": "2026-10-26T05:35:05.610373+00:00",
+    "settings": {
+      "diameter_mm": 3,
+      "thickness_mm": 2.5,
+      "magnetization": "Diametric",
+      "material": "Sintered NdFeB",
+      "grade": "N35",
+      "coating": "Ni-Cu-Ni",
+      "tolerance_mm": 0.1016
+    },
+    "classification": "manufacturer-hosted nominal geometry generator; no chamfer/coating thickness; not lot measured",
+    "distributor_discrepancy": "DigiKey listing says N35SH while manufacturer current page says N35; retained unresolved, no BOM edit",
+    "files": [
+      {
+        "file": "vendor/r25-magnet/RadialMagnets_9098_disc_3x2.5mm_N35_Diam_drawing.pdf",
+        "sha256": "5bd359dba6a8f268815b165e83aef4969c6ca56facedef727db66e1a9a55b888",
+        "bytes": 229273
+      },
+      {
+        "file": "vendor/r25-magnet/RadialMagnets_9098_disc_3x2.5mm_N35_Diam.step",
+        "sha256": "167e836803a27d6054f1d24731a0714959e3b44cdd2ef813804bc9622c48f557",
+        "bytes": 4975
+      }
+    ],
+    "procurement_changed": false
+  },
+  "placements": [
+    {
+      "slot": 1,
+      "source_translation_mm": [
+        106.85,
+        127.0,
+        111.92928567016223
+      ],
+      "old_path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-EC-9098_DIAMETRIC_MAGNET (4):1",
+      "bounds_mm": {
+        "min": [
+          105.34999999999998,
+          125.49999999999999,
+          111.92928567016223
+        ],
+        "max": [
+          108.35,
+          128.5,
+          114.42928567016223
+        ]
+      },
+      "prior_geometry_difference_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 2,
+      "source_translation_mm": [
+        226.85000000000002,
+        127.0,
+        111.92928567016223
+      ],
+      "old_path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-EC-9098_DIAMETRIC_MAGNET (5):1",
+      "bounds_mm": {
+        "min": [
+          225.35000000000002,
+          125.49999999999999,
+          111.92928567016223
+        ],
+        "max": [
+          228.35000000000002,
+          128.5,
+          114.42928567016223
+        ]
+      },
+      "prior_geometry_difference_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "slot": 3,
+      "source_translation_mm": [
+        346.85,
+        127.0,
+        111.92928567016223
+      ],
+      "old_path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-EC-9098_DIAMETRIC_MAGNET (6):1",
+      "bounds_mm": {
+        "min": [
+          345.35,
+          125.49999999999999,
+          111.92928567016223
+        ],
+        "max": [
+          348.35,
+          128.5,
+          114.42928567016223
+        ]
+      },
+      "prior_geometry_difference_mm3": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "electrical_CAD_changed": false,
+  "BOM_changed": false,
+  "magnetization": "diametric; inherited intended S pole toward +X Hall face at home; geometry has no encoded magnetic field",
+  "physical_validation": false,
+  "retainer_qualified": false,
+  "grade_conflict": "manufacturer N35; DigiKey N35SH; unresolved",
+  "components": [
+    {
+      "name": "AD-R25_9098_S1",
+      "evidence_class": "MANUFACTURER_GENERATED_NOMINAL_CAD"
+    },
+    {
+      "name": "AD-R25_9098_S2",
+      "evidence_class": "MANUFACTURER_GENERATED_NOMINAL_CAD"
+    },
+    {
+      "name": "AD-R25_9098_S3",
+      "evidence_class": "MANUFACTURER_GENERATED_NOMINAL_CAD"
+    }
+  ],
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

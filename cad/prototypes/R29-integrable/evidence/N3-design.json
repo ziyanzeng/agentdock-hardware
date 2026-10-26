@@ -1,0 +1,109 @@
+{
+  "revision": "R29",
+  "interaction": "insert to bottom stop; slide top paddle outward 2.2 mm; withdraw",
+  "card_mm": [
+    42,
+    45,
+    4
+  ],
+  "inserted_depth_mm": 33,
+  "exposure_above_lid_mm": 12,
+  "lid_global_z_mm": 71,
+  "front_face_cover_mm": 0,
+  "edge_tongue_engagement_mm": 1,
+  "nominal_latch_overlap_mm": 1,
+  "release_travel_mm": 2.2,
+  "release_stop_mm": 2.6,
+  "mount_pitch_mm": 46,
+  "maximum_moving_width_mm": 56,
+  "physical_tested": false,
+  "tag_fit_verified": false,
+  "generator_sha256": "e67c4f18d3aad05aa181728e42c47cc7858e2d9322703dc5ef7857188fdbf95d",
+  "world_transform": "(cx+x,86.3-z,38+y)",
+  "parts": [
+    {
+      "name": "N3_01_open_front_slot",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "turn": null,
+      "bounds_mm": {
+        "min": [
+          -28.0,
+          -35.0,
+          0.0
+        ],
+        "max": [
+          28.0,
+          38.0,
+          10.0
+        ]
+      },
+      "volume_mm3": 7437.760019223977
+    },
+    {
+      "name": "N3_02_card",
+      "qty": 1,
+      "printed": true,
+      "flip": true,
+      "note": "42x45x4; nominal tag recess D25.4x0.4; edge grooves capture card without a front cover.",
+      "turn": null,
+      "bounds_mm": {
+        "min": [
+          -21.0,
+          0.0,
+          2.3
+        ],
+        "max": [
+          21.0,
+          45.0,
+          6.3
+        ]
+      },
+      "volume_mm3": 6989.767008360993
+    },
+    {
+      "name": "N3_03_top_release_latch",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "Move top paddle outward 2.2 mm, then withdraw card. Positive shoulder; do not use forceful direct pull.",
+      "turn": null,
+      "bounds_mm": {
+        "min": [
+          20.0,
+          -1.9999999999999998,
+          2.0000000000000004
+        ],
+        "max": [
+          27.799999999999997,
+          38.0,
+          6.3
+        ]
+      },
+      "volume_mm3": 335.98216020258633
+    },
+    {
+      "name": "N3_04_root_pin",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "turn": null,
+      "bounds_mm": {
+        "min": [
+          -2.7,
+          -2.7,
+          0.0
+        ],
+        "max": [
+          2.7,
+          2.7,
+          6.6
+        ]
+      },
+      "volume_mm3": 66.58024673526567
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "revision": "R13",
+  "electrical_BOM_changed": false,
+  "procurement_status": "proposed_not_purchased",
+  "items": [
+    {
+      "id": "AD-HW-201",
+      "part_number": "00972  6",
+      "manufacturer": "Wurth",
+      "description": "M2x6 ISO4762 A4-70 socket cap screw",
+      "quantity": 12,
+      "head_diameter_mm": 3.8,
+      "head_height_mm": 2,
+      "shaft_length_mm": 6,
+      "thread_pitch_mm": 0.4,
+      "hex_socket_mm": 1.5,
+      "source_url": "https://eshop.wuerth.de/Socket-Head-Cap-Screw-With-hexagon-socket-SCR-CYL-ISO4762-A4-70-HS15-M2X6/00972%20%206.sku/en/US/EUR/",
+      "CAD_status": "supplier_STEP_downloaded",
+      "model_file": "vendor/r13-hardware/Wurth_00972_6_M2x6.stp",
+      "sha256": "dddf2c4edbea74d5bf35f9c4a20c40154febf1941b80759600873fa1bb639613",
+      "retrieved_utc": "2026-10-26T00:49:36.042845+00:00",
+      "source_geometry_limit": "Three supplier solids: thread representation local X=3..6 mm, shank X=0..3.99 mm, head X=-2..0 mm; overlaps retained. Product listing and CAD thread simplification differ; no physical thread qualification."
+    },
+    {
+      "id": "AD-HW-202",
+      "part_number": "030092",
+      "manufacturer": "Wurth",
+      "description": "M2 ISO4032 brass hex nut",
+      "quantity": 12,
+      "across_flats_mm": 4,
+      "height_mm": 1.6,
+      "thread_pitch_mm": 0.4,
+      "source_url": "https://eshop.wuerth.de/Hexagon-nut-ISO-4032-brass-plain-NUT-HEX-ISO4032-BRS-WS4-M2/030092.sku/en/US/EUR/",
+      "CAD_status": "supplier_dimensions_derived_CAD_not_downloaded"
+    }
+  ],
+  "scope": "12 screws and 12 nuts across three Hall modules; proposed, not purchased"
+}

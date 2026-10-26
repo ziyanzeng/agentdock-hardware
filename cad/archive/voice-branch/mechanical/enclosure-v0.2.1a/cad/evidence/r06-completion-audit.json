@@ -1,0 +1,544 @@
+{
+  "revision": "R06",
+  "date": "2026-10-25",
+  "complete_model_goal_achieved": false,
+  "status_definitions": {
+    "represented": "Nominal CAD/document representation exists; not manufacturing acceptance",
+    "partial": "Some representation exists; stated work remains",
+    "open": "Required interface or verification not completed"
+  },
+  "counts": {
+    "represented": 13,
+    "partial": 24,
+    "open": 15
+  },
+  "requirements": [
+    {
+      "id": "AD-MR-CFG-01",
+      "title": {
+        "en": "Digital hardware baseline",
+        "zh": "数字硬件基线"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "Digital main, Voice A, MIC-A and Hall references imported; analog path excluded."
+    },
+    {
+      "id": "AD-MR-CFG-02",
+      "title": {
+        "en": "Independent user functions",
+        "zh": "独立的用户功能"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Card latch, voice selector and flip indexing are distinct; voice latching unfinished."
+    },
+    {
+      "id": "AD-MR-CFG-03",
+      "title": {
+        "en": "Traceable dimensions",
+        "zh": "尺寸可追溯性"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Provenance and hashes retained; purchased module variants and vendor CAD coverage unresolved."
+    },
+    {
+      "id": "AD-MR-CFG-04",
+      "title": {
+        "en": "Coordinates and dimensions",
+        "zh": "坐标与尺寸口径"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "XYZ, lid Z71, front leaf Z75 and desk height recorded in R05/R06."
+    },
+    {
+      "id": "AD-MR-PCB-01",
+      "title": {
+        "en": "Native board outlines",
+        "zh": "原生板框"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "Native KiCad outlines imported with populated PCB STEP geometry."
+    },
+    {
+      "id": "AD-MR-PCB-02",
+      "title": {
+        "en": "Fasteners and support keepouts",
+        "zh": "紧固与支撑禁区"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Supports and pilots modeled; full keepout/fastener/tool audit remains."
+    },
+    {
+      "id": "AD-MR-PCB-03",
+      "title": {
+        "en": "Full populated envelopes",
+        "zh": "完整装配包络"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "182 fitted instances mapped to package geometry; exact manufacturer CAD not complete."
+    },
+    {
+      "id": "AD-MR-PCB-04",
+      "title": {
+        "en": "Small boards and maintenance",
+        "zh": "小板与维护"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Hall/MIC boards modeled; service/mating envelopes unfinished."
+    },
+    {
+      "id": "AD-MR-NFC-01",
+      "title": {
+        "en": "Card recesses",
+        "zh": "卡片双面凹位"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "Separate round tag and reverse label recess modeled; physical tag/adhesive tolerance open."
+    },
+    {
+      "id": "AD-MR-NFC-02",
+      "title": {
+        "en": "Slot depth and usable grip",
+        "zh": "插槽深度与握持"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "R05 12 mm exposed grip and shorter body modeled; usability not qualified."
+    },
+    {
+      "id": "AD-MR-NFC-03",
+      "title": {
+        "en": "Positive card retention",
+        "zh": "卡片可靠锁止"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Retention concept/notches present; reliable release, force and life not established."
+    },
+    {
+      "id": "AD-MR-NFC-04",
+      "title": {
+        "en": "Reader alignment and RF clearance",
+        "zh": "读卡对准与射频净空"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "RC522 lot and antenna placement not frozen; existing reader envelope needs correction."
+    },
+    {
+      "id": "AD-MR-MOT-01",
+      "title": {
+        "en": "Qualified mechanism reference",
+        "zh": "机构参考资格"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "iz2k complete source downloaded as explicit MakerWorld substitute; extensive adaptation unqualified."
+    },
+    {
+      "id": "AD-MR-MOT-02",
+      "title": {
+        "en": "Full motion and access envelope",
+        "zh": "全运动与操作包络"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Static module and gear samples checked; complete leaf release/stop motion and tool access untested."
+    },
+    {
+      "id": "AD-MR-MOT-03",
+      "title": {
+        "en": "Embedded motors and drivers",
+        "zh": "内埋电机与驱动板"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Three buried motors and R06 public driver boards with carriers modeled; actual kit dimensions unverified."
+    },
+    {
+      "id": "AD-MR-MOT-04",
+      "title": {
+        "en": "Hall adjustment and magnetic retention",
+        "zh": "Hall 调整与磁铁保持"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Drum-side magnets and adjustable Hall geometry present; retention and field response unqualified."
+    },
+    {
+      "id": "AD-MR-CTL-01",
+      "title": {
+        "en": "Push push travel",
+        "zh": "按压锁止行程"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "R06 8 mm path checked at 17 poses per selector; actual push-push cam/follower/spring unfinished."
+    },
+    {
+      "id": "AD-MR-CTL-02",
+      "title": {
+        "en": "Detector protection",
+        "zh": "检测开关保护"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "R06 ramp limits nominal switch depression to 1.3 mm; positive stops/tolerance qualification incomplete."
+    },
+    {
+      "id": "AD-MR-CTL-03",
+      "title": {
+        "en": "Selection state and actuation",
+        "zh": "选择状态与操作力"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "Stable states, operating force and mechanical state retention not validated."
+    },
+    {
+      "id": "AD-MR-CTL-04",
+      "title": {
+        "en": "Recording and reset",
+        "zh": "录音与复位"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "REC cap not linked to board switch; guarded RESET access unfinished; exact switch drawing obtained."
+    },
+    {
+      "id": "AD-MR-AUD-01",
+      "title": {
+        "en": "Bottom port and sound channel",
+        "zh": "底部声孔与声道"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "MIC-A imported; complete sealed bottom-port sound channel unfinished."
+    },
+    {
+      "id": "AD-MR-AUD-02",
+      "title": {
+        "en": "Short microphone cable reach",
+        "zh": "短麦克风排线可达性"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "30 mm Type A cable selected and dimensions sourced; routed solid and insertion/bend allowance unfinished."
+    },
+    {
+      "id": "AD-MR-AUD-03",
+      "title": {
+        "en": "Noise and vibration isolation",
+        "zh": "噪声与振动隔离"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "Motor/structure acoustic and vibration isolation not modeled and tested."
+    },
+    {
+      "id": "AD-MR-AUD-04",
+      "title": {
+        "en": "Acoustic protection and service",
+        "zh": "声学保护与维护"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "Mesh/gasket, seal and service strategy unfinished."
+    },
+    {
+      "id": "AD-MR-OPT-01",
+      "title": {
+        "en": "Exactly five visible indicators",
+        "zh": "恰好五个外显指示点"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Five panel locations and intended LED refs recorded; actual board-to-panel routes unfinished."
+    },
+    {
+      "id": "AD-MR-OPT-02",
+      "title": {
+        "en": "Concealed diagnostic LEDs",
+        "zh": "内部诊断 LED"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "Diagnostic LEDs have no dedicated external apertures; stray-light verification remains."
+    },
+    {
+      "id": "AD-MR-OPT-03",
+      "title": {
+        "en": "Optical routing and panel apertures",
+        "zh": "导光与面板开孔"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "Stub light pipes are placeholders; actual LED alignment and routes unfinished."
+    },
+    {
+      "id": "AD-MR-OPT-04",
+      "title": {
+        "en": "Optical isolation",
+        "zh": "指示隔光"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "Full opaque channels and cross-talk validation unfinished."
+    },
+    {
+      "id": "AD-MR-CAB-01",
+      "title": {
+        "en": "Main FFC",
+        "zh": "主板排线"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "127 mm Type A selected; concept centerline does not establish real reach."
+    },
+    {
+      "id": "AD-MR-CAB-02",
+      "title": {
+        "en": "Complete harness set",
+        "zh": "完整线束集合"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "Harness register exists; full plugs, routes, lengths and fixed clips not modeled."
+    },
+    {
+      "id": "AD-MR-CAB-03",
+      "title": {
+        "en": "Lid service and strain relief",
+        "zh": "开盖维护与应力释放"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "Upper/lower service loops and disconnect access not closed."
+    },
+    {
+      "id": "AD-MR-CAB-04",
+      "title": {
+        "en": "USB opening and service tools",
+        "zh": "USB 开口与维护工具"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "USB opening concept present; exact plug and tool/maintenance access not fully qualified."
+    },
+    {
+      "id": "AD-MR-JNT-01",
+      "title": {
+        "en": "Four printed shell parts",
+        "zh": "四个外壳打印主件"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "Four main shell pieces preserve two permanently joined pairs."
+    },
+    {
+      "id": "AD-MR-JNT-02",
+      "title": {
+        "en": "Located lap adhesive joints",
+        "zh": "带定位的搭接胶接"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Permanent lap joints and location geometry present; adhesive/material/strength unqualified."
+    },
+    {
+      "id": "AD-MR-JNT-03",
+      "title": {
+        "en": "Reusable lid attachment",
+        "zh": "上盖可重复拆装"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Reusable lid fastening intended; final screw/insert stack and service access open."
+    },
+    {
+      "id": "AD-MR-JNT-04",
+      "title": {
+        "en": "Assembly sequence and repair",
+        "zh": "装配顺序与维修"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "Complete install/remove sequence and cross-shell wires not yet demonstrated."
+    },
+    {
+      "id": "AD-MR-MFG-01",
+      "title": {
+        "en": "Actual printable envelope",
+        "zh": "实际打印包络"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Split shell within nominal P1S extent; brim/support/profile-specific printable area not closed."
+    },
+    {
+      "id": "AD-MR-MFG-02",
+      "title": {
+        "en": "Material and color",
+        "zh": "材料与颜色"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "P1S and blue/orange colors user confirmed; polymer/nozzle/adhesive unresolved."
+    },
+    {
+      "id": "AD-MR-MFG-03",
+      "title": {
+        "en": "Thermal and continuous hold",
+        "zh": "温升与持续保持"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "Closed enclosure thermal/continuous hold testing pending."
+    },
+    {
+      "id": "AD-MR-MFG-04",
+      "title": {
+        "en": "Stability and touch safety",
+        "zh": "稳定性与触碰安全"
+      },
+      "cad_status": "open",
+      "physical_acceptance": "not_claimed",
+      "finding": "Stability, pinch guards and touch safety need integrated review."
+    },
+    {
+      "id": "AD-MR-VER-01",
+      "title": {
+        "en": "Space budget and tolerance closure",
+        "zh": "空间预算与公差闭合"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Nominal positions and sampled clearances recorded; tolerance closure and full space budget incomplete."
+    },
+    {
+      "id": "AD-MR-VER-02",
+      "title": {
+        "en": "Bilingual requirements review",
+        "zh": "双语需求评审"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Bilingual editable requirements/addenda exist; Rev0.1 Word/PDF not updated for later revisions."
+    },
+    {
+      "id": "AD-MR-VER-03",
+      "title": {
+        "en": "Fusion two dimensional deliverables",
+        "zh": "Fusion 二维交付"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Native CAD and view images exist; complete dimensioned Fusion Drawing PDF/DXF set not delivered."
+    },
+    {
+      "id": "AD-MR-VER-04",
+      "title": {
+        "en": "Separate digital and physical gates",
+        "zh": "数字与实物验收分离"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "Digital evidence is explicitly separate from physical acceptance."
+    },
+    {
+      "id": "AD-MR-FLIP-04",
+      "title": {
+        "en": "Maximize usable display width",
+        "zh": "优先扩大有效显示宽度"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "82 mm-wide leaves and narrow recessed Hall arrangement modeled; physical release open."
+    },
+    {
+      "id": "AD-MR-HALL-03",
+      "title": {
+        "en": "Recessed vertical probe PCB",
+        "zh": "竖直内埋探头板"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "Vertical recessed Hall PCB and exposed sensor head represented."
+    },
+    {
+      "id": "AD-MR-HALL-04",
+      "title": {
+        "en": "Controlled 90-degree lead forming",
+        "zh": "受控的 90 度引脚成形"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "90-degree formed leads modeled; forming process, bend stress and actual package tolerances open."
+    },
+    {
+      "id": "AD-MR-HALL-05",
+      "title": {
+        "en": "Adjustable drum-side home sensor",
+        "zh": "转鼓侧面可调归零检测"
+      },
+      "cad_status": "partial",
+      "physical_acceptance": "not_claimed",
+      "finding": "Drum-side adjustable placement with nominal 1.7 mm gap; measured home detection open."
+    },
+    {
+      "id": "AD-MR-FLIP-05",
+      "title": {
+        "en": "Increase leaf height with coupled interfaces",
+        "zh": "增高翻片并同步调整接口"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "82x30 mm leaf size preserved with lowered coupled drum/Hall support geometry."
+    },
+    {
+      "id": "AD-MR-MOT-05",
+      "title": {
+        "en": "Recalculate the compact transmission",
+        "zh": "重算紧凑布局传动"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "R05 20/24/60 m1 gears, 3:1 ratio, inclined 22/42 mm centers; 37 gear phases checked."
+    },
+    {
+      "id": "AD-MR-FLIP-06",
+      "title": {
+        "en": "Compact structure and lid gap",
+        "zh": "紧凑机构及盖板间距"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "R06 reopens with three 4 mm front gaps and unchanged 75 mm exposed structure."
+    },
+    {
+      "id": "AD-MR-NFC-05",
+      "title": {
+        "en": "Lower exposed stationary card",
+        "zh": "降低静止卡片外露高度"
+      },
+      "cad_status": "represented",
+      "physical_acceptance": "not_claimed",
+      "finding": "12 mm card exposure retained; actual label/grip/RF checks pending."
+    }
+  ],
+  "next_work": [
+    "Complete selector heart-cam, follower, return spring and independent hard stops",
+    "Correct and qualify RC522 geometry and mounts",
+    "Replace FFC connector references and model real cable routes/service loops",
+    "Complete optics/acoustic routes and REC/reset actuation",
+    "Fasteners, full motion and assembly sequence checks; updated controlled documentation"
+  ]
+}

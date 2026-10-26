@@ -1,0 +1,56 @@
+{
+  "revision": "R04",
+  "status": "REVIEW_NOT_FABRICATION_RELEASE",
+  "artifacts": [
+    {
+      "path": "cad/fusion/AgentDock_R04_TallFlip_82x30_3to1.f3d",
+      "bytes": 21507475,
+      "sha256": "9b88f5e8274d78403f4a71a792dcdc7221918a1081f3b97165d8f70aed363ac6"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R04_TallFlip_82x30_3to1.step",
+      "bytes": 67403632,
+      "sha256": "e5d29d3a49adee08f66b7094ab2cb3a7a3dff23cede0b3ca459fbf932d57580b"
+    },
+    {
+      "path": "cad/reference/iz2k-flip-clock/derived/module24_tall82x30_hall_r04.f3d",
+      "bytes": 2108475,
+      "sha256": "552107f851a3e1477adf6a135f72777b11b5e30c085168f712711d8d44c31c28"
+    },
+    {
+      "path": "cad/reference/iz2k-flip-clock/derived/R04_gearset_parametric.f3d",
+      "bytes": 1627015,
+      "sha256": "d709a8e76a59b933e6717f3838887657ad0ba5e48f8d0b416526bedd02ce7ac5"
+    },
+    {
+      "path": "cad/reference/iz2k-flip-clock/derived/r04-static-qa.json",
+      "bytes": 129,
+      "sha256": "8576f7e2d9de08084ed96a4f923a93982d79e0dccac97a568acdca3fc0c22878"
+    },
+    {
+      "path": "cad/reference/iz2k-flip-clock/derived/r04-gear-cycle-qa.json",
+      "bytes": 3653,
+      "sha256": "e2e1bd6090ad1cf94daa88aef93edac6b663c0da9b8ee0597e57d411b6186c18"
+    },
+    {
+      "path": "cad/fusion/r04-reopen-qa.json",
+      "bytes": 14045,
+      "sha256": "36d26453be49663a1b9cb75cbb3082dacbc77ba35c7662afa8d005efe859bd56"
+    },
+    {
+      "path": "cad/fusion/r04-integration.json",
+      "bytes": 3265,
+      "sha256": "9acdadd4941725bf601f881af2767aed97f0030c2f7a607404b70ed54084c87f"
+    },
+    {
+      "path": "inputs/r04-tall-display-transmission.md",
+      "bytes": 9561,
+      "sha256": "f03a462e3e59b9ff893a8f9b6f55866fdbc07afa17321db04b17a408c35d848d"
+    },
+    {
+      "path": "tools/AgentDockR01/r04_tall.py",
+      "bytes": 28374,
+      "sha256": "415ca9a055d65da6f9b56c72705cc4539f7a074989b31965b5db2fb6e14b732d"
+    }
+  ]
+}

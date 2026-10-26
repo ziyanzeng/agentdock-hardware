@@ -1,0 +1,5170 @@
+{
+  "revision": "R18",
+  "new_body_count": 60,
+  "other_body_count": 2486,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 392,
+    "interferences": [],
+    "errors": []
+  },
+  "new_pair_errors": [],
+  "cross_component_intersections": [
+    {
+      "a": "AD-R18_BRIDGE_S1:1/Bridge_with_tabs",
+      "b": "AD-R18_BRIDGE_NUT_S1_1:1/M3_AF5_5_H2_4",
+      "volume_mm3": 0.7106243375932059,
+      "bounds_mm": {
+        "min": [
+          11.55069434395994,
+          122.49817947988612,
+          140.49969554350346
+        ],
+        "max": [
+          13.362020202321771,
+          123.54394895180147,
+          141.25
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_S1:1/Bridge_with_tabs",
+      "b": "AD-R18_BRIDGE_NUT_S1_2:1/M3_AF5_5_H2_4",
+      "volume_mm3": 0.7106217653922557,
+      "bounds_mm": {
+        "min": [
+          99.73797979767858,
+          122.49818137253965,
+          140.4996955435035
+        ],
+        "max": [
+          101.54930237786797,
+          123.54394895180127,
+          141.25
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_S2:1/Bridge_with_tabs",
+      "b": "AD-R18_BRIDGE_NUT_S2_1:1/M3_AF5_5_H2_4",
+      "volume_mm3": 0.7106243375931912,
+      "bounds_mm": {
+        "min": [
+          131.55069434395995,
+          122.49817947988615,
+          140.49969554350346
+        ],
+        "max": [
+          133.36202020232176,
+          123.54394895180147,
+          141.25
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_S2:1/Bridge_with_tabs",
+      "b": "AD-R18_BRIDGE_NUT_S2_2:1/M3_AF5_5_H2_4",
+      "volume_mm3": 0.7106217653922625,
+      "bounds_mm": {
+        "min": [
+          219.73797979767858,
+          122.49818137253968,
+          140.4996955435035
+        ],
+        "max": [
+          221.549302377868,
+          123.54394895180127,
+          141.25
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_S3:1/Bridge_with_tabs",
+      "b": "AD-R18_BRIDGE_NUT_S3_1:1/M3_AF5_5_H2_4",
+      "volume_mm3": 0.7106243375931844,
+      "bounds_mm": {
+        "min": [
+          251.55069434395998,
+          122.49817947988615,
+          140.49969554350346
+        ],
+        "max": [
+          253.36202020232176,
+          123.54394895180147,
+          141.25
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_S3:1/Bridge_with_tabs",
+      "b": "AD-R18_BRIDGE_NUT_S3_2:1/M3_AF5_5_H2_4",
+      "volume_mm3": 0.7106217653922625,
+      "bounds_mm": {
+        "min": [
+          339.7379797976786,
+          122.49818137253968,
+          140.4996955435035
+        ],
+        "max": [
+          341.549302377868,
+          123.54394895180127,
+          141.25
+        ]
+      }
+    }
+  ],
+  "same_component_intersections": [
+    {
+      "a": "AD-R18_MOTOR_SCREW_S1_1:1/Wurth_source_0",
+      "b": "AD-R18_MOTOR_SCREW_S1_1:1/Wurth_source_1",
+      "volume_mm3": 4.474549685186154,
+      "bounds_mm": {
+        "min": [
+          9.864999165534996,
+          107.219589046988,
+          48.801155435624395
+        ],
+        "max": [
+          11.349999165534996,
+          109.61958904698798,
+          51.2011554356244
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_MOTOR_SCREW_S1_2:1/Wurth_source_0",
+      "b": "AD-R18_MOTOR_SCREW_S1_2:1/Wurth_source_1",
+      "volume_mm3": 4.474549685186154,
+      "bounds_mm": {
+        "min": [
+          9.864999165534996,
+          141.739585100791,
+          43.0244892305005
+        ],
+        "max": [
+          11.349999165534996,
+          144.13958510079098,
+          45.4244892305005
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S1_1:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S1_1:1/Wurth_source_1",
+      "volume_mm3": 0.1764011284415592,
+      "bounds_mm": {
+        "min": [
+          10.082434818222419,
+          124.30000000000001,
+          145.1333832960965
+        ],
+        "max": [
+          12.417540401791062,
+          126.7,
+          145.67751298715586
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S1_1:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S1_1:1/Wurth_source_2",
+      "volume_mm3": 1.0650255803376651,
+      "bounds_mm": {
+        "min": [
+          10.321840067340071,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          12.178159932659929,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S1_1:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S1_1:1/Wurth_source_3",
+      "volume_mm3": 5.474491997140907,
+      "bounds_mm": {
+        "min": [
+          9.744270243699999,
+          123.96862393263677,
+          144.2
+        ],
+        "max": [
+          12.755729756300001,
+          126.97516061332196,
+          145.6775129871527
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S1_1:1/Wurth_source_1",
+      "b": "AD-R18_BRIDGE_SCREW_S1_1:1/Wurth_source_3",
+      "volume_mm3": 0.36581539990845835,
+      "bounds_mm": {
+        "min": [
+          9.77978448335573,
+          124.02978448335574,
+          145.13338329609653
+        ],
+        "max": [
+          12.72021551664427,
+          126.97021551664427,
+          145.8277107027581
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S1_1:1/Wurth_source_2",
+      "b": "AD-R18_BRIDGE_SCREW_S1_1:1/Wurth_source_3",
+      "volume_mm3": 1.0650255803376691,
+      "bounds_mm": {
+        "min": [
+          10.321840067340066,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          12.178159932659934,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S1_2:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S1_2:1/Wurth_source_1",
+      "volume_mm3": 0.17640112844155814,
+      "bounds_mm": {
+        "min": [
+          100.68243481822242,
+          124.30000000000001,
+          145.13338329609655
+        ],
+        "max": [
+          103.01754040179105,
+          126.7,
+          145.67751298715586
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S1_2:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S1_2:1/Wurth_source_2",
+      "volume_mm3": 1.0650255803376651,
+      "bounds_mm": {
+        "min": [
+          100.92184006734004,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          102.77815993265992,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S1_2:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S1_2:1/Wurth_source_3",
+      "volume_mm3": 5.474491997140903,
+      "bounds_mm": {
+        "min": [
+          100.34427024369998,
+          123.96862393263677,
+          144.2
+        ],
+        "max": [
+          103.3557297563,
+          126.97516061332196,
+          145.6775129871527
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S1_2:1/Wurth_source_1",
+      "b": "AD-R18_BRIDGE_SCREW_S1_2:1/Wurth_source_3",
+      "volume_mm3": 0.3658153999084575,
+      "bounds_mm": {
+        "min": [
+          100.37978448335572,
+          124.02978448335574,
+          145.13338329609655
+        ],
+        "max": [
+          103.32021551664425,
+          126.97021551664427,
+          145.8277107027581
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S1_2:1/Wurth_source_2",
+      "b": "AD-R18_BRIDGE_SCREW_S1_2:1/Wurth_source_3",
+      "volume_mm3": 1.0650255803376691,
+      "bounds_mm": {
+        "min": [
+          100.92184006734004,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          102.77815993265992,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_MOTOR_SCREW_S2_1:1/Wurth_source_0",
+      "b": "AD-R18_MOTOR_SCREW_S2_1:1/Wurth_source_1",
+      "volume_mm3": 4.474549685186133,
+      "bounds_mm": {
+        "min": [
+          129.864999165535,
+          107.219589046988,
+          48.801155435624395
+        ],
+        "max": [
+          131.349999165535,
+          109.61958904698798,
+          51.2011554356244
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_MOTOR_SCREW_S2_2:1/Wurth_source_0",
+      "b": "AD-R18_MOTOR_SCREW_S2_2:1/Wurth_source_1",
+      "volume_mm3": 4.474549685186133,
+      "bounds_mm": {
+        "min": [
+          129.864999165535,
+          141.739585100791,
+          43.0244892305005
+        ],
+        "max": [
+          131.349999165535,
+          144.13958510079098,
+          45.4244892305005
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S2_1:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S2_1:1/Wurth_source_1",
+      "volume_mm3": 0.17640112844155792,
+      "bounds_mm": {
+        "min": [
+          130.08243481822242,
+          124.30000000000001,
+          145.13338329609655
+        ],
+        "max": [
+          132.41754040179106,
+          126.7,
+          145.67751298715586
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S2_1:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S2_1:1/Wurth_source_2",
+      "volume_mm3": 1.0650255803376651,
+      "bounds_mm": {
+        "min": [
+          130.32184006734008,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          132.17815993265992,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S2_1:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S2_1:1/Wurth_source_3",
+      "volume_mm3": 5.474491997140903,
+      "bounds_mm": {
+        "min": [
+          129.7442702437,
+          123.96862393263677,
+          144.2
+        ],
+        "max": [
+          132.7557297563,
+          126.97516061332196,
+          145.6775129871527
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S2_1:1/Wurth_source_1",
+      "b": "AD-R18_BRIDGE_SCREW_S2_1:1/Wurth_source_3",
+      "volume_mm3": 0.3658153999084575,
+      "bounds_mm": {
+        "min": [
+          129.77978448335574,
+          124.02978448335574,
+          145.13338329609658
+        ],
+        "max": [
+          132.72021551664426,
+          126.97021551664427,
+          145.8277107027581
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S2_1:1/Wurth_source_2",
+      "b": "AD-R18_BRIDGE_SCREW_S2_1:1/Wurth_source_3",
+      "volume_mm3": 1.0650255803376691,
+      "bounds_mm": {
+        "min": [
+          130.32184006734008,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          132.17815993265992,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S2_2:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S2_2:1/Wurth_source_1",
+      "volume_mm3": 0.17640112844155495,
+      "bounds_mm": {
+        "min": [
+          220.68243481822242,
+          124.30000000000001,
+          145.13338329609653
+        ],
+        "max": [
+          223.01754040179108,
+          126.7,
+          145.67751298715586
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S2_2:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S2_2:1/Wurth_source_2",
+      "volume_mm3": 1.0650255803376651,
+      "bounds_mm": {
+        "min": [
+          220.9218400673401,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          222.77815993265995,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S2_2:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S2_2:1/Wurth_source_3",
+      "volume_mm3": 5.474491997140912,
+      "bounds_mm": {
+        "min": [
+          220.34427024370004,
+          123.96862393263677,
+          144.2
+        ],
+        "max": [
+          223.3557297563,
+          126.97516061332196,
+          145.6775129871527
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S2_2:1/Wurth_source_1",
+      "b": "AD-R18_BRIDGE_SCREW_S2_2:1/Wurth_source_3",
+      "volume_mm3": 0.3658153999084556,
+      "bounds_mm": {
+        "min": [
+          220.37978448335576,
+          124.02978448335574,
+          145.13338329609655
+        ],
+        "max": [
+          223.32021551664428,
+          126.97021551664427,
+          145.8277107027581
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S2_2:1/Wurth_source_2",
+      "b": "AD-R18_BRIDGE_SCREW_S2_2:1/Wurth_source_3",
+      "volume_mm3": 1.0650255803376691,
+      "bounds_mm": {
+        "min": [
+          220.9218400673401,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          222.77815993265995,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_MOTOR_SCREW_S3_1:1/Wurth_source_0",
+      "b": "AD-R18_MOTOR_SCREW_S3_1:1/Wurth_source_1",
+      "volume_mm3": 4.474549685186181,
+      "bounds_mm": {
+        "min": [
+          249.864999165535,
+          107.219589046988,
+          48.801155435624395
+        ],
+        "max": [
+          251.349999165535,
+          109.61958904698798,
+          51.2011554356244
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_MOTOR_SCREW_S3_2:1/Wurth_source_0",
+      "b": "AD-R18_MOTOR_SCREW_S3_2:1/Wurth_source_1",
+      "volume_mm3": 4.474549685186181,
+      "bounds_mm": {
+        "min": [
+          249.864999165535,
+          141.739585100791,
+          43.0244892305005
+        ],
+        "max": [
+          251.349999165535,
+          144.13958510079098,
+          45.4244892305005
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S3_1:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S3_1:1/Wurth_source_1",
+      "volume_mm3": 0.17640112844155623,
+      "bounds_mm": {
+        "min": [
+          250.0824348182224,
+          124.30000000000001,
+          145.13338329609658
+        ],
+        "max": [
+          252.41754040179106,
+          126.7,
+          145.67751298715586
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S3_1:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S3_1:1/Wurth_source_2",
+      "volume_mm3": 1.0650255803376651,
+      "bounds_mm": {
+        "min": [
+          250.32184006734008,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          252.17815993265992,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S3_1:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S3_1:1/Wurth_source_3",
+      "volume_mm3": 5.474491997140912,
+      "bounds_mm": {
+        "min": [
+          249.74427024370002,
+          123.96862393263677,
+          144.2
+        ],
+        "max": [
+          252.75572975629998,
+          126.97516061332196,
+          145.6775129871527
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S3_1:1/Wurth_source_1",
+      "b": "AD-R18_BRIDGE_SCREW_S3_1:1/Wurth_source_3",
+      "volume_mm3": 0.3658153999084556,
+      "bounds_mm": {
+        "min": [
+          249.77978448335574,
+          124.02978448335574,
+          145.13338329609658
+        ],
+        "max": [
+          252.72021551664426,
+          126.97021551664427,
+          145.8277107027581
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S3_1:1/Wurth_source_2",
+      "b": "AD-R18_BRIDGE_SCREW_S3_1:1/Wurth_source_3",
+      "volume_mm3": 1.0650255803376691,
+      "bounds_mm": {
+        "min": [
+          250.32184006734008,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          252.17815993265992,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S3_2:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S3_2:1/Wurth_source_1",
+      "volume_mm3": 0.17640112844155914,
+      "bounds_mm": {
+        "min": [
+          340.6824348182224,
+          124.30000000000001,
+          145.13338329609658
+        ],
+        "max": [
+          343.01754040179105,
+          126.7,
+          145.67751298715586
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S3_2:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S3_2:1/Wurth_source_2",
+      "volume_mm3": 1.0650255803376651,
+      "bounds_mm": {
+        "min": [
+          340.9218400673401,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          342.77815993265995,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S3_2:1/Wurth_source_0",
+      "b": "AD-R18_BRIDGE_SCREW_S3_2:1/Wurth_source_3",
+      "volume_mm3": 5.4744919971409525,
+      "bounds_mm": {
+        "min": [
+          340.34427024370007,
+          123.96862393263677,
+          144.2
+        ],
+        "max": [
+          343.3557297563,
+          126.97516061332196,
+          145.6775129871527
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S3_2:1/Wurth_source_1",
+      "b": "AD-R18_BRIDGE_SCREW_S3_2:1/Wurth_source_3",
+      "volume_mm3": 0.3658153999084581,
+      "bounds_mm": {
+        "min": [
+          340.3797844833557,
+          124.02978448335574,
+          145.1333832960964
+        ],
+        "max": [
+          343.32021551664434,
+          126.97021551664427,
+          145.8277107027581
+        ]
+      }
+    },
+    {
+      "a": "AD-R18_BRIDGE_SCREW_S3_2:1/Wurth_source_2",
+      "b": "AD-R18_BRIDGE_SCREW_S3_2:1/Wurth_source_3",
+      "volume_mm3": 1.0650255803376691,
+      "bounds_mm": {
+        "min": [
+          340.9218400673401,
+          124.57184006734008,
+          144.36499999999998
+        ],
+        "max": [
+          342.77815993265995,
+          126.42815993265995,
+          145.01049999999998
+        ]
+      }
+    }
+  ],
+  "physical_validation": false,
+  "whole_enclosure_removal_sequence_verified": false,
+  "shaft_bearing_axial_retention_complete": false,
+  "printed_parts": [
+    {
+      "name": "AD-R18_FRAME_S1",
+      "body_count": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_BRIDGE_S1",
+      "body_count": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S1_1",
+      "body_count": 4,
+      "lumps": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S1_2",
+      "body_count": 4,
+      "lumps": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_FRAME_S2",
+      "body_count": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_BRIDGE_S2",
+      "body_count": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S2_1",
+      "body_count": 4,
+      "lumps": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S2_2",
+      "body_count": 4,
+      "lumps": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_FRAME_S3",
+      "body_count": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_BRIDGE_S3",
+      "body_count": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S3_1",
+      "body_count": 4,
+      "lumps": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S3_2",
+      "body_count": 4,
+      "lumps": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "connected_printed_parts_pass": false,
+  "fasteners": [
+    {
+      "kind": "motor",
+      "slot": 1,
+      "index": 1,
+      "source_volume_errors_mm3": [
+        0.01269853495537987,
+        7.105427357601002e-15,
+        4.405364961712621e-13
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "removed module",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT1:1+28BYJ-48-stepper_35 (4):1/28BYJ-48-stepper_35/\u5b9e\u4f531",
+            "volume_mm3": 0.2017338106104001,
+            "bounds_mm": {
+              "min": [
+                16.319999165535005,
+                105.81968908731632,
+                47.40125547595271
+              ],
+              "max": [
+                16.349999165534932,
+                111.01948900665967,
+                52.60105539529608
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "motor",
+      "slot": 1,
+      "index": 2,
+      "source_volume_errors_mm3": [
+        0.012698534955372764,
+        7.105427357601002e-15,
+        3.623767952376511e-13
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "removed module",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT1:1+28BYJ-48-stepper_35 (4):1/28BYJ-48-stepper_35/\u5b9e\u4f531",
+            "volume_mm3": 0.20173381061053297,
+            "bounds_mm": {
+              "min": [
+                16.319999165535,
+                140.33968514111928,
+                41.62458927082878
+              ],
+              "max": [
+                16.34999916553495,
+                145.5394850604627,
+                46.82438919017222
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "bridge",
+      "slot": 1,
+      "index": 1,
+      "source_volume_errors_mm3": [
+        0.023465983140710023,
+        0.00406992730854977,
+        5.46229728115577e-14,
+        0.0021219552954150345
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "full assembly",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S1_1:1/",
+              "b": "AD-R18_BRIDGE_S1:1/Bridge_with_tabs",
+              "volume_mm3": 0.7106243375932059,
+              "bounds_mm": {
+                "min": [
+                  11.55069434395994,
+                  122.49817947988615,
+                  140.49969554350346
+                ],
+                "max": [
+                  13.36202020232177,
+                  123.54394895180147,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S1_1:1/",
+              "b": "AD-R18_BRIDGE_S1:1/Bridge_with_tabs",
+              "volume_mm3": 0.19354708571973633,
+              "bounds_mm": {
+                "min": [
+                  11.55069434395994,
+                  122.99817947988615,
+                  140.49969554350346
+                ],
+                "max": [
+                  12.495994798537316,
+                  123.54394895180147,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-R18_BRIDGE_S1:1/Bridge_with_tabs",
+            "volume_mm3": 0.4403727502167113,
+            "bounds_mm": {
+              "min": [
+                8.5,
+                122.75,
+                144.37
+              ],
+              "max": [
+                14.0,
+                128.25,
+                145.45
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "bridge",
+      "slot": 1,
+      "index": 2,
+      "source_volume_errors_mm3": [
+        0.023465983140702917,
+        0.004069927308550603,
+        5.46229728115577e-14,
+        0.0021219552951450282
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "full assembly",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S1_2:1/",
+              "b": "AD-R18_BRIDGE_S1:1/Bridge_with_tabs",
+              "volume_mm3": 0.7106217653922557,
+              "bounds_mm": {
+                "min": [
+                  99.73797979767858,
+                  122.49818137253968,
+                  140.4996955435035
+                ],
+                "max": [
+                  101.549302377868,
+                  123.54394895180127,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S1_2:1/",
+              "b": "AD-R18_BRIDGE_S1:1/Bridge_with_tabs",
+              "volume_mm3": 0.19354574333240984,
+              "bounds_mm": {
+                "min": [
+                  100.60400520146302,
+                  122.99818137253966,
+                  140.4996955435035
+                ],
+                "max": [
+                  101.549302377868,
+                  123.54394895180127,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-R18_BRIDGE_S1:1/Bridge_with_tabs",
+            "volume_mm3": 0.4403727502167113,
+            "bounds_mm": {
+              "min": [
+                99.09999999999998,
+                122.75,
+                144.37
+              ],
+              "max": [
+                104.6,
+                128.25,
+                145.45
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "motor",
+      "slot": 2,
+      "index": 1,
+      "source_volume_errors_mm3": [
+        0.0126985349555504,
+        7.105427357601002e-15,
+        4.334310688136611e-13
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "removed module",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+28BYJ-48-stepper_35 (5):1/28BYJ-48-stepper_35/\u5b9e\u4f531",
+            "volume_mm3": 0.2017338106104865,
+            "bounds_mm": {
+              "min": [
+                136.319999165535,
+                105.8196890873163,
+                47.4012554759527
+              ],
+              "max": [
+                136.34999916553494,
+                111.01948900665968,
+                52.601055395296086
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "motor",
+      "slot": 2,
+      "index": 2,
+      "source_volume_errors_mm3": [
+        0.0126985349555504,
+        7.105427357601002e-15,
+        3.623767952376511e-13
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "removed module",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+28BYJ-48-stepper_35 (5):1/28BYJ-48-stepper_35/\u5b9e\u4f531",
+            "volume_mm3": 0.20173381061061316,
+            "bounds_mm": {
+              "min": [
+                136.319999165535,
+                140.33968514111928,
+                41.62458927082877
+              ],
+              "max": [
+                136.34999916553497,
+                145.5394850604627,
+                46.82438919017223
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "bridge",
+      "slot": 2,
+      "index": 1,
+      "source_volume_errors_mm3": [
+        0.023465983140702917,
+        0.004069927308550603,
+        5.46229728115577e-14,
+        0.0021219552951450282
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "full assembly",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S2_1:1/",
+              "b": "AD-R18_BRIDGE_S2:1/Bridge_with_tabs",
+              "volume_mm3": 0.7106243375931912,
+              "bounds_mm": {
+                "min": [
+                  131.55069434395995,
+                  122.49817947988615,
+                  140.49969554350346
+                ],
+                "max": [
+                  133.36202020232176,
+                  123.54394895180147,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S2_1:1/",
+              "b": "AD-R18_BRIDGE_S2:1/Bridge_with_tabs",
+              "volume_mm3": 0.19354708571973525,
+              "bounds_mm": {
+                "min": [
+                  131.55069434395995,
+                  122.99817947988615,
+                  140.49969554350346
+                ],
+                "max": [
+                  132.4959947985373,
+                  123.54394895180147,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-R18_BRIDGE_S2:1/Bridge_with_tabs",
+            "volume_mm3": 0.4403727502167113,
+            "bounds_mm": {
+              "min": [
+                128.5,
+                122.75,
+                144.37
+              ],
+              "max": [
+                134.0,
+                128.25,
+                145.45
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "bridge",
+      "slot": 2,
+      "index": 2,
+      "source_volume_errors_mm3": [
+        0.02346598314074555,
+        0.004069927308552546,
+        5.46229728115577e-14,
+        0.0021219552955784593
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "full assembly",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S2_2:1/",
+              "b": "AD-R18_BRIDGE_S2:1/Bridge_with_tabs",
+              "volume_mm3": 0.7106217653922625,
+              "bounds_mm": {
+                "min": [
+                  219.73797979767858,
+                  122.49818137253968,
+                  140.4996955435035
+                ],
+                "max": [
+                  221.549302377868,
+                  123.54394895180127,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S2_2:1/",
+              "b": "AD-R18_BRIDGE_S2:1/Bridge_with_tabs",
+              "volume_mm3": 0.1935457433324711,
+              "bounds_mm": {
+                "min": [
+                  220.60400520146305,
+                  122.99818137253966,
+                  140.4996955435035
+                ],
+                "max": [
+                  221.549302377868,
+                  123.54394895180127,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-R18_BRIDGE_S2:1/Bridge_with_tabs",
+            "volume_mm3": 0.4403727502167113,
+            "bounds_mm": {
+              "min": [
+                219.10000000000002,
+                122.75,
+                144.37
+              ],
+              "max": [
+                224.60000000000002,
+                128.25,
+                145.45
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "motor",
+      "slot": 3,
+      "index": 1,
+      "source_volume_errors_mm3": [
+        0.012698534955411844,
+        4.263256414560601e-14,
+        9.734435479913373e-13
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "removed module",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+28BYJ-48-stepper_35 (6):1/28BYJ-48-stepper_35/\u5b9e\u4f531",
+            "volume_mm3": 0.20173381061061302,
+            "bounds_mm": {
+              "min": [
+                256.319999165535,
+                105.81968908731626,
+                47.40125547595267
+              ],
+              "max": [
+                256.349999165535,
+                111.01948900665973,
+                52.60105539529612
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "motor",
+      "slot": 3,
+      "index": 2,
+      "source_volume_errors_mm3": [
+        0.012698534955411844,
+        4.263256414560601e-14,
+        9.166001291305292e-13
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "removed module",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+28BYJ-48-stepper_35 (6):1/28BYJ-48-stepper_35/\u5b9e\u4f531",
+            "volume_mm3": 0.20173381061061316,
+            "bounds_mm": {
+              "min": [
+                256.319999165535,
+                140.33968514111928,
+                41.62458927082877
+              ],
+              "max": [
+                256.349999165535,
+                145.5394850604627,
+                46.82438919017223
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "bridge",
+      "slot": 3,
+      "index": 1,
+      "source_volume_errors_mm3": [
+        0.02346598314074555,
+        0.004069927308552546,
+        5.46229728115577e-14,
+        0.0021219552955784593
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "full assembly",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S3_1:1/",
+              "b": "AD-R18_BRIDGE_S3:1/Bridge_with_tabs",
+              "volume_mm3": 0.7106243375931565,
+              "bounds_mm": {
+                "min": [
+                  251.55069434395998,
+                  122.49817947988616,
+                  140.49969554350346
+                ],
+                "max": [
+                  253.36202020232176,
+                  123.54394895180147,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S3_1:1/",
+              "b": "AD-R18_BRIDGE_S3:1/Bridge_with_tabs",
+              "volume_mm3": 0.19354708571969417,
+              "bounds_mm": {
+                "min": [
+                  251.55069434395998,
+                  122.99817947988616,
+                  140.49969554350346
+                ],
+                "max": [
+                  252.4959947985373,
+                  123.54394895180147,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-R18_BRIDGE_S3:1/Bridge_with_tabs",
+            "volume_mm3": 0.4403727502167113,
+            "bounds_mm": {
+              "min": [
+                248.5,
+                122.75,
+                144.37
+              ],
+              "max": [
+                254.0,
+                128.25,
+                145.45
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    },
+    {
+      "kind": "bridge",
+      "slot": 3,
+      "index": 2,
+      "source_volume_errors_mm3": [
+        0.023465983140702917,
+        0.004069927308549992,
+        5.46229728115577e-14,
+        0.002121955296800593
+      ],
+      "source_preserved": false,
+      "driver_access": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 2,
+        "interferences": [],
+        "errors": []
+      },
+      "scope": "full assembly",
+      "screw_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 8,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 6,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 9.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 10.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 11.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 12.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "nut_extraction": [
+        {
+          "travel_mm": 0.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S3_2:1/",
+              "b": "AD-R18_BRIDGE_S3:1/Bridge_with_tabs",
+              "volume_mm3": 0.7106217653922625,
+              "bounds_mm": {
+                "min": [
+                  339.7379797976786,
+                  122.49818137253968,
+                  140.4996955435035
+                ],
+                "max": [
+                  341.549302377868,
+                  123.54394895180127,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [
+            {
+              "a": "AD-R18_BRIDGE_NUT_S3_2:1/",
+              "b": "AD-R18_BRIDGE_S3:1/Bridge_with_tabs",
+              "volume_mm3": 0.19354574333246996,
+              "bounds_mm": {
+                "min": [
+                  340.6040052014631,
+                  122.99818137253966,
+                  140.4996955435035
+                ],
+                "max": [
+                  341.549302377868,
+                  123.54394895180127,
+                  141.25
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 2,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "threshold_mm3": 0.005,
+          "broad_phase_pairs": 1,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "head_seating": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [
+          {
+            "a": "head_advanced_0_03/",
+            "b": "AD-R18_BRIDGE_S3:1/Bridge_with_tabs",
+            "volume_mm3": 0.4403727502167113,
+            "bounds_mm": {
+              "min": [
+                339.1,
+                122.75,
+                144.37
+              ],
+              "max": [
+                344.6,
+                128.25,
+                145.45
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "pass": false
+    }
+  ],
+  "fasteners_pass": false,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_invariants_pass": true,
+  "hall_service_extraction_pass": true,
+  "hall_head_capture_pass": true,
+  "review_check_pass": false
+}

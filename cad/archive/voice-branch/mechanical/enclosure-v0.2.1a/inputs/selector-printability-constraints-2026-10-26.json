@@ -1,0 +1,80 @@
+{
+  "id": "AD-DI-SEL-20261026",
+  "date": "2026-10-26",
+  "status": "DESIGN INPUT ACCEPTED; CONCEPT NOT VERIFIED",
+  "assembly_revision": "R26",
+  "source_study_revision": "R27",
+  "user_constraints": {
+    "en": [
+      "The push-push voice selector must be assemblable from 3D-printed mechanical parts and simple springs.",
+      "Consider intentionally compliant printed geometries."
+    ],
+    "zh": [
+      "按一下锁住、再按一下弹起的语音选择键须能由 3D 打印机械件和简单弹簧组装。",
+      "适当利用打印件特殊几何产生的弹性。"
+    ]
+  },
+  "development_direction": {
+    "en": [
+      "Print the housing, slider/cam and follower/guide parts; use a replaceable compliant insert where practical.",
+      "Initially target one ordinary compression spring for main return. A commercial latching switch or custom formed wire spring is not required for mechanical locking. The existing FB15ANEP4 only detects state.",
+      "Use printed compliance for local follower bias, directional guide deflection and removable assembly retention. Exact branch geometry and deterministic cycling are unverified.",
+      "Route sustained latch forces and user bottoming forces through rigid seating surfaces and independent stops; minimize long-duration flexure deflection.",
+      "Maintain total travel 6–10 mm; 8 mm total and 5–6 mm stable height difference remain targets. Redesign the source mechanism instead of uniformly scaling its thin clips and spring."
+    ],
+    "zh": [
+      "外框、滑块/凸轮和从动/导向零件采用打印件；弹性部分尽可能做成可更换嵌件。",
+      "主回位初步以一只普通压缩弹簧为目标。机械锁止不依赖成品自锁开关或定制弯线弹簧；既定 FB15ANEP4 仅检测状态。",
+      "打印弹性用于从动件轻预压、单向导向件偏转及可拆装卡扣；路径细节和确定性的循环动作尚未验证。",
+      "长期锁止载荷和按到底的载荷通过刚性承载面与独立止挡传递，尽量降低弹性件长时间保持的偏转。",
+      "保持总行程 6–10 mm；8 mm 总行程与 5–6 mm 稳定高度差仍为目标。重新设计源机构，不能统一缩小其薄卡扣和弹簧。"
+    ]
+  },
+  "single_button_review": {
+    "en": [
+      "Show the complete released → first press → latched → second press → released cycle, including reverse/incomplete presses and continuous path checks. Four manually positioned solids alone do not prove cycling.",
+      "Demonstrate detector state on both branches at identical slider height. Holding the first press down before latch engagement must not continuously indicate selected.",
+      "Check elastic deflection, clearances, independent stops and spring seats. Specify spring free length, outside diameter, rate, preload and solid height before procurement; show no coil bind at full stroke.",
+      "Check that minimum spring return force exceeds measured guide/cam/detector resistance throughout return travel. User force limits remain open.",
+      "Keep printed elastic geometry parametric and replaceable; use root fillets and a favorable layer orientation. Qualify with the actual school filament/nozzle and small coupons before assigning fatigue or holding-life claims.",
+      "Record a 100-cycle initial screen plus held-first-press, partial press, slow release and sustained-latch checks. This screen is not lifetime qualification."
+    ],
+    "zh": [
+      "展示完整的释放→第一次按压→锁止→第二次按压→释放循环，包括反向、不完整按压和连续路径检查。四个手动摆放姿态不足以证明循环成立。",
+      "比较滑块同一高度下两条路径的检测状态。第一次按住、尚未锁止时，不得持续误报已选择。",
+      "检查弹性偏转、间隙、独立止挡和弹簧座。采购前明确弹簧自由长度、外径、刚度、预压与并圈高度，证明全行程不会并圈。",
+      "验证回程全段的最小弹簧回位力大于实测导轨、凸轮和检测器阻力；用户操作力限值仍未确定。",
+      "弹性几何采用参数化和可更换设计，设置根部圆角并选合适层向。用学校实际耗材、喷嘴和小试片验证后，再给出疲劳或长期保持性能结论。",
+      "记录初始 100 次循环、首次按住、半按、慢释放和长期锁止检查；初始筛查不代表寿命验证。"
+    ]
+  },
+  "open_items": {
+    "en": [
+      "Actual school polymer, nozzle and process; blue/orange color is not a material specification.",
+      "Deterministic branch switching and protected detector coupling.",
+      "Detailed geometry, part count, spring selection, allowable strain and force limits."
+    ],
+    "zh": [
+      "学校实际聚合物、喷嘴与工艺；蓝色/橙色不是材料规格。",
+      "确定性的分支切换与受保护的检测联动。",
+      "详细几何、零件数、弹簧选型、允许应变及操作力限值。"
+    ]
+  },
+  "engineering_reference": {
+    "url": "https://www.hubs.com/knowledge-base/how-design-snap-fit-joints-3d-printing/",
+    "accessed": "2026-10-26",
+    "application_limit": {
+      "en": "Qualitative reference for creep, fatigue, root fillets and build orientation. Its generic clearance values and process-specific material advice are not adopted as AgentDock dimensions or validation.",
+      "zh": "仅参考蠕变、疲劳、根部圆角和打印层向原则。其通用间隙与其他工艺的材料建议不直接作为 AgentDock 尺寸或验证证据。"
+    }
+  },
+  "traceability": [
+    "AD-MR-CTL-01",
+    "AD-MR-CTL-02",
+    "AD-MR-CTL-03",
+    "AD-ICD-VOC-001"
+  ],
+  "geometry_changed": false,
+  "published_documents_regenerated": false,
+  "physical_validation_complete": false
+}

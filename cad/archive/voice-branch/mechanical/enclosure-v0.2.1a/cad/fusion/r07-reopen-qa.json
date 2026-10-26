@@ -1,0 +1,328 @@
+{
+  "revision": "R07",
+  "scope": "four manufacturer connectors vs rest of visible assembly; compact-height invariants",
+  "connector_count": 4,
+  "other_body_count": 1416,
+  "intersections": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 4,
+    "interferences": [],
+    "errors": []
+  },
+  "electrical_continuity_verified": false,
+  "full_routed_cables": false,
+  "physical_validation": false,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "shell_bounds": [
+    {
+      "name": "AD-MP-001_BASE_L",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          134.0,
+          180.0,
+          68.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-003_LID_L",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          68.0
+        ],
+        "max": [
+          134.0,
+          180.0,
+          71.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-002_BASE_R",
+      "bounds_mm": {
+        "min": [
+          121.29999999999998,
+          0.0,
+          0.0
+        ],
+        "max": [
+          360.0,
+          180.0,
+          68.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-004_LID_R",
+      "bounds_mm": {
+        "min": [
+          121.29999999999998,
+          0.0,
+          68.0
+        ],
+        "max": [
+          360.0,
+          180.0,
+          71.0
+        ]
+      }
+    }
+  ],
+  "nfc_bounds": [
+    {
+      "name": "AD-MP-041_CARD_GUIDE_1",
+      "bounds_mm": {
+        "min": [
+          35.0,
+          76.0,
+          3.0000000000000004
+        ],
+        "max": [
+          85.0,
+          88.0,
+          68.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_1_-1_UNQUALIFIED",
+      "bounds_mm": {
+        "min": [
+          35.2,
+          79.8,
+          38.0
+        ],
+        "max": [
+          39.5,
+          84.2,
+          60.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_1_1_UNQUALIFIED",
+      "bounds_mm": {
+        "min": [
+          80.5,
+          79.8,
+          38.0
+        ],
+        "max": [
+          84.80000000000001,
+          84.2,
+          60.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-041_CARD_GUIDE_2",
+      "bounds_mm": {
+        "min": [
+          155.0,
+          76.0,
+          3.0000000000000004
+        ],
+        "max": [
+          205.0,
+          88.0,
+          68.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_2_-1_UNQUALIFIED",
+      "bounds_mm": {
+        "min": [
+          155.2,
+          79.8,
+          38.0
+        ],
+        "max": [
+          159.5,
+          84.2,
+          60.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_2_1_UNQUALIFIED",
+      "bounds_mm": {
+        "min": [
+          200.5,
+          79.8,
+          38.0
+        ],
+        "max": [
+          204.79999999999995,
+          84.2,
+          60.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-041_CARD_GUIDE_3",
+      "bounds_mm": {
+        "min": [
+          275.0,
+          76.0,
+          3.0000000000000004
+        ],
+        "max": [
+          325.0,
+          88.0,
+          68.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_3_-1_UNQUALIFIED",
+      "bounds_mm": {
+        "min": [
+          275.2,
+          79.8,
+          38.0
+        ],
+        "max": [
+          279.5,
+          84.2,
+          60.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_3_1_UNQUALIFIED",
+      "bounds_mm": {
+        "min": [
+          320.5,
+          79.8,
+          38.0
+        ],
+        "max": [
+          324.80000000000007,
+          84.2,
+          60.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-010_CARD_R05_LOW_1",
+      "bounds_mm": {
+        "min": [
+          39.0,
+          80.0,
+          38.0
+        ],
+        "max": [
+          81.0,
+          84.0,
+          83.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-010_CARD_R05_LOW_2",
+      "bounds_mm": {
+        "min": [
+          159.0,
+          80.0,
+          38.0
+        ],
+        "max": [
+          201.0,
+          84.0,
+          83.0
+        ]
+      }
+    },
+    {
+      "name": "AD-MP-010_CARD_R05_LOW_3",
+      "bounds_mm": {
+        "min": [
+          279.0,
+          80.0,
+          38.0
+        ],
+        "max": [
+          321.0,
+          84.0,
+          83.0
+        ]
+      }
+    }
+  ],
+  "exact_connector_bounds": [
+    {
+      "name": "AD-EC-FFC_MAIN_J13_HIROSE_FACTORY:1",
+      "bounds_mm": {
+        "min": [
+          101.0,
+          30.45,
+          11.600000000000124
+        ],
+        "max": [
+          107.4,
+          49.55,
+          13.700000000000106
+        ]
+      }
+    },
+    {
+      "name": "AD-EC-FFC_VOICE_J1_HIROSE_FACTORY:1",
+      "bounds_mm": {
+        "min": [
+          157.45,
+          11.600000000000012,
+          13.600000000000122
+        ],
+        "max": [
+          176.55,
+          18.00000000000001,
+          15.700000000000106
+        ]
+      }
+    },
+    {
+      "name": "AD-EC-FFC_VOICE_J9_HIROSE_FACTORY:1",
+      "bounds_mm": {
+        "min": [
+          190.0,
+          33.449999999999996,
+          13.600000000000033
+        ],
+        "max": [
+          196.39999999999998,
+          42.55,
+          15.700000000000113
+        ]
+      }
+    },
+    {
+      "name": "AD-EC-FFC_MIC_J1_HIROSE_FACTORY:1",
+      "bounds_mm": {
+        "min": [
+          203.95,
+          36.10000000000001,
+          18.600000000000037
+        ],
+        "max": [
+          213.05,
+          42.50000000000001,
+          20.700000000000117
+        ]
+      }
+    }
+  ],
+  "compact_invariants_pass": true
+}

@@ -1,0 +1,137 @@
+{
+  "revision": "R09",
+  "checked": "2026-10-25",
+  "complete_initial_model": false,
+  "files": [
+    {
+      "path": "cad/fusion/AgentDock_R09_Compact_ExactMicrophone.f3d",
+      "bytes": 17790948,
+      "sha256": "843cc1837fe31383966435885a6d76d25e27261780a8ae987ac0b107dee705ac"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R09_Compact_ExactMicrophone.step",
+      "bytes": 70246204,
+      "sha256": "d0441ae375558ff8b40ce77f380b9414c24b3389348166a90cc1e2f9eec8114a"
+    },
+    {
+      "path": "cad/fusion/r09-integration.json",
+      "bytes": 4230,
+      "sha256": "c27c273057592f571a75fa9ef42274b2d12ee7f0928f616f3cf58ea047225e32"
+    },
+    {
+      "path": "cad/fusion/r09-reopen-qa.json",
+      "bytes": 2355,
+      "sha256": "9cc270be195cb7d323d2a784ca622b54896ba4f6d0e3714857967a7fb860b0ce"
+    },
+    {
+      "path": "cad/fusion/r09-active-document.json",
+      "bytes": 162,
+      "sha256": "e2e9b06f70ed35b3cdb09111e02362de6ce3e101a92eae57132ba02d67eae29e"
+    },
+    {
+      "path": "cad/fusion/r09-inspection.json",
+      "bytes": 138291,
+      "sha256": "29eb1242c572d4abe35a07e65298f4dfe6db774dc7fe3a15aa0886e6fc6bdaec"
+    },
+    {
+      "path": "cad/fusion/R09_front.png",
+      "bytes": 134150,
+      "sha256": "891782f16ba45f31caa14c75ce57f684cf0fc710ccb3a458ebc13b46b9e0e732"
+    },
+    {
+      "path": "cad/fusion/R09_top.png",
+      "bytes": 222991,
+      "sha256": "81fb7b89e93560f57b445a78e7b3c84bca2e21e55f3a3ccbe73cc51359b7d6c4"
+    },
+    {
+      "path": "cad/fusion/R09_right.png",
+      "bytes": 75522,
+      "sha256": "c24cd81ebcda8db9efc871fc898b0fdebc64c8cc6c0d6bdfb230761652271efe"
+    },
+    {
+      "path": "cad/fusion/R09_iso.png",
+      "bytes": 482146,
+      "sha256": "f293aeba33a0a093f62561826493445def242183a816be5d387245d97f94750a"
+    },
+    {
+      "path": "cad/fusion/R09_mic_detail.png",
+      "bytes": 414445,
+      "sha256": "404e7995e6a588ed6ea721992052602aab1c00cbde472034b1c2d8ec1c3da45b"
+    },
+    {
+      "path": "cad/fusion/R09_mic_top.png",
+      "bytes": 138702,
+      "sha256": "1c1a0cf65cbe5d3264984fc2f5b8f0d14c9e8ed946caa772b94f0c45db3ac21c"
+    },
+    {
+      "path": "cad/fusion/R09_mic_bottom.png",
+      "bytes": 32652,
+      "sha256": "7e04955bf494bac1a239406cf2512f7bb68e9c9a9473705a7b33f02aa1f25675"
+    },
+    {
+      "path": "inputs/r09-microphone-procurement.md",
+      "bytes": 6665,
+      "sha256": "8627b031df20ad505824fcf3301c684f8c41262d1a8cd47f34c4368e8570c916"
+    },
+    {
+      "path": "inputs/content.json",
+      "bytes": 81729,
+      "sha256": "d3cabc36b502f0e253795ee39257c939f8c84a67611125deb294e5ac79c98ce9"
+    },
+    {
+      "path": "inputs/mechanical-review-extensions.json",
+      "bytes": 10704,
+      "sha256": "d3257a3f7a2a700adf25274eb7100a478ba6107eac1e79ae38e84f4ef1f55941"
+    },
+    {
+      "path": "data/requirements-trace.csv",
+      "bytes": 43455,
+      "sha256": "2e0af7ef9e9d532e4221cd85d79ce510064c9377d5bb5ba685702f11e331e4fd"
+    },
+    {
+      "path": "cad/bom-cad-register.json",
+      "bytes": 34767,
+      "sha256": "8908d7e5dda6e49c76b310d939329ded5304604a6149cf00ec3cfd36248382a2"
+    },
+    {
+      "path": "cad/evidence/mic-digikey-availability-2026-10-25.json",
+      "bytes": 894,
+      "sha256": "4039ab24672d20323c3eea306294beab830358d7b78f18f7246f46623aeedcc4"
+    },
+    {
+      "path": "cad/evidence/r09-completion-audit.json",
+      "bytes": 18877,
+      "sha256": "d5072297e1c06153eb1410382e1cfd632cf4b2e1b44b7a082687b9d9e87eacf6"
+    },
+    {
+      "path": "cad/evidence/r09-trace-check.json",
+      "bytes": 153,
+      "sha256": "755b5dbab91dd01029e0d17ab71a230cf91d0727af38ac8701253ac189ec4170"
+    },
+    {
+      "path": "tools/AgentDockR01/r09_mic_usb.py",
+      "bytes": 9445,
+      "sha256": "9edd9ffbd01c864a87be7fd3fef93df81f2b7ade7b76e00c65f74960fa4a3a9a"
+    },
+    {
+      "path": "cad/vendor/DMM-4026-B-I2S-R_SnapMagic.source.json",
+      "bytes": 593,
+      "sha256": "8d3d83f4b7d532ebf9f75ca6ab89e900179ed9fbfeb4f54a4fcc22da73bba884"
+    },
+    {
+      "path": "cad/vendor/DMM-4026-B-I2S-R_SnapMagic.License.txt",
+      "bytes": 2996,
+      "sha256": "c25e6396d69447b4339be65b23ab7994bbc147d8defbe4af609badb8eb4514ea"
+    },
+    {
+      "path": "cad/vendor/DMM-4026-B-I2S-R_SnapMagic.STEP",
+      "bytes": 252919,
+      "sha256": "0f204f3e14f663ce9ce694c5f9d2a4562260b2a9c7e800ba5e9f39cb67bbec23"
+    },
+    {
+      "path": "cad/vendor/DMM-4026-B-I2S-R_SnapMagic.zip",
+      "bytes": 256750,
+      "sha256": "fba18926f4f6ffcea1c31f6f81ab099b27b7327595bf4df4dfad413d69af5e55"
+    }
+  ]
+}

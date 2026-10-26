@@ -1,0 +1,30 @@
+# AgentDock CAD 管理
+
+[English](README.md)
+
+此目录统一管理 Fusion 原生设计及后续机械试件，位于本地分支 `cad/r29-integrable-prototypes`。数字语音电路基于 `hw/v0.2.0-voice@03ce694` 及有记录的本地机械工作；本 CAD 分支不合并或放行电路改动。
+
+| 用途 | 入口 |
+|---|---|
+| 当前整机评审 | [R26 原生档案](archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R26_Magnet_Retention_Review.f3d) |
+| 当前独立试件 | [R29](prototypes/R29-integrable/) |
+| 历史文件与哈希 | [原生文件台账](registry/legacy-native-files.json) |
+| Fusion 已打开文档 | [会话盘点](registry/fusion-open-documents.json) |
+| 当前建模入口 | [AgentDockCAD](tools/AgentDockCAD/AgentDockCAD.py) |
+| 检测开关原厂图纸 | [NKK FB](references/NKK_FB.pdf) |
+
+R26 仍为总装基线。R28 保留为历史试验，其中大尺寸按钮不再作为装机候选。R29 在规定数字检查及实物试验完成前均为实验状态，不能仅因文件已输出就认为设计通过。
+
+原生 F3D/F3Z 按原字节保存，并记录来源和 SHA-256。[会话索引](archive/live-session-2026-10-26/index.html)逐份保存了清理时打开的153个完整文档，导出成功后才关闭，不按实体形状去重。[磁盘恢复台账](archive/2026-10-26-fusion-recovery/registry.json)另保留210份自动恢复文件及36份本机云缓存原生文件。它们是历史/恢复档案，不是获准设计版本。R26 和 R28 的 STEP 额外使用无损 `.step.gz` 保存，导入前解压；不重复存储所有历史 STEP，可从相应原生档案重新导出。原厂/公共参考文件保留原始来源和许可，标称几何不能当作已采购实物测量。
+
+后续每次修订放入 `prototypes/Rxx-name/` 或 `assemblies/Rxx-name/`，包含 `native/`、`stl/`、`plates/`、`images/`、`evidence/` 及中英文说明。Fusion 导出的原生文件放进 native，保留前版；每个打印零件单独导出，说明单位、材料假设、装配、需购买件、约束、检查与待做实物试验。电气参考实体不进入打印盘，不把 G-code 当作通用交换格式。
+
+修改完成后运行 `python3 cad/tools/catalog.py --write`，再运行 `python3 cad/tools/catalog.py --check`。仅暂存本次 CAD 与文档，检查暂存内容后本地提交。推送前仍须明确授权并核对 SSH remote。二进制 CAD 冲突须在 Fusion 中打开对比并作设计决定，不能文本合并。
+
+在 Fusion“脚本和附加模块”注册 `tools/AgentDockCAD/`。`cad/operation.txt` 选择已定义操作，脚本在 Fusion 内创建新设计。目前旧 AgentDockR01 注册入口会把 r29_* 操作转发至此目录。lib 保留既有建模辅助函数，其历史入口不是当前工作流。交付为可编辑的原生 B-Rep 实体，尚非完整约束的参数化特征时间线。
+
+## 会话与二进制管理规则
+
+只打开当前需要的设计。导出原生文件到本目录并校验后关闭，下次需要再打开。R29脚本完成打印盘或只读检查后立即关闭自己的文档。r29_save_close逐份完整导出再关闭，失败或含外部链接的文档保留打开等待核查。
+
+原生、STEP、网格和压缩档案使用本仓库的Git LFS，目前仅本地保存，未上传。克隆后需安装Git LFS并执行git lfs pull取得实际二进制，Git指针文本不是可打开的CAD。交付前运行git lfs fsck；文件清单记录实际工作区文件哈希，不是LFS指针哈希。推送仍须明确授权。

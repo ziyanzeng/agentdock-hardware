@@ -1,0 +1,1118 @@
+{
+  "configuration": "1 mainboard + 1 voice-a + 1 voice-c + 1 mic-a; operate A or C, never both",
+  "cad_sha256": {
+    "pcb/prototype2/mainboard/mainboard.kicad_sch": "9a7b6488ddc342cd7e164ee7c0eed70efb35330203b9b544f3a53d2477a9d189",
+    "pcb/prototype2/mainboard/mainboard.kicad_pcb": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630",
+    "pcb/prototype2/voice-a/voice-a.kicad_sch": "842984eb92dd6d1133272cb83874e397700e7feac49ec6d8ad0b6514783e2815",
+    "pcb/prototype2/voice-a/voice-a.kicad_pcb": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7",
+    "pcb/prototype2/voice-c/voice-c.kicad_sch": "fc22d0c02cd855a12733abbecded443f80d0458ae09d5663fc1e8c78a0ed023d",
+    "pcb/prototype2/voice-c/voice-c.kicad_pcb": "b4a9e70e48efab6c2460074182f37d72ef941715ff9f995dfc2ea2ee5a5a328a",
+    "pcb/prototype2/mic-a/mic-a.kicad_sch": "bf27fa566bf48b0e21540b53f92dbc15dec74188dc2eb374915c2f9110e2349c",
+    "pcb/prototype2/mic-a/mic-a.kicad_pcb": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123"
+  },
+  "parts": [
+    {
+      "mpn": "61300211121",
+      "quantity": 7,
+      "component_ids": [
+        "p2:voice-a:J5",
+        "p2:voice-a:J6",
+        "p2:voice-a:J7",
+        "p2:voice-c:J5",
+        "p2:voice-c:J6",
+        "p2:voice-c:J7",
+        "p2:voice-c:J9"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300211121/4846823",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 7,
+      "price_usd": 0.13,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "61300311121",
+      "quantity": 6,
+      "component_ids": [
+        "p2:voice-a:J2",
+        "p2:voice-a:J3",
+        "p2:voice-a:J4",
+        "p2:voice-c:J2",
+        "p2:voice-c:J3",
+        "p2:voice-c:J4"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/wurth-electronics-inc/61300311121/732-5316-ND/4846825",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 6,
+      "price_usd": 0.13,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "61300511121",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:J1"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300511121/4846831",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.25,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "61300611121",
+      "quantity": 3,
+      "component_ids": [
+        "p2:mainboard:J3",
+        "p2:mainboard:J4",
+        "p2:mainboard:J5"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300611121/4846833",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 3,
+      "price_usd": 0.33,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "61300811121",
+      "quantity": 3,
+      "component_ids": [
+        "p2:mainboard:J6",
+        "p2:mainboard:J7",
+        "p2:mainboard:J8"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/61300811121/4846839",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 3,
+      "price_usd": 0.38,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "AO3404A",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:Q1"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3404A/1855776",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.5,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "C0805C102J5GACTU",
+      "quantity": 3,
+      "component_ids": [
+        "p2:mainboard:C30",
+        "p2:mainboard:C40",
+        "p2:voice-c:C20"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C102J5GACTU/411411",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 3,
+      "price_usd": 0.17,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "C0805C104K3RACTU",
+      "quantity": 13,
+      "component_ids": [
+        "p2:mainboard:C1",
+        "p2:mainboard:C2",
+        "p2:mainboard:C3",
+        "p2:mainboard:C4",
+        "p2:mainboard:C5",
+        "p2:mainboard:C6",
+        "p2:mainboard:C7",
+        "p2:mainboard:C11",
+        "p2:mainboard:C15",
+        "p2:mainboard:C25",
+        "p2:mainboard:C29",
+        "p2:mainboard:C31",
+        "p2:mainboard:C32"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K3RACTU/411167",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 13,
+      "price_usd": 0.16,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "C0805C104K5RAC7210",
+      "quantity": 10,
+      "component_ids": [
+        "p2:voice-a:C5",
+        "p2:voice-a:C6",
+        "p2:voice-a:C10",
+        "p2:voice-c:C5",
+        "p2:voice-c:C6",
+        "p2:voice-c:C10",
+        "p2:voice-c:C11",
+        "p2:voice-c:C15",
+        "p2:voice-c:C21",
+        "p2:mic-a:C1"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C104K5RAC7210/3317003",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 10,
+      "price_usd": 0.18,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "C0805C105K3RACTU",
+      "quantity": 6,
+      "component_ids": [
+        "p2:mainboard:C9",
+        "p2:mainboard:C10",
+        "p2:mainboard:C17",
+        "p2:mainboard:C18",
+        "p2:mainboard:C23",
+        "p2:mainboard:C27"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C105K3RACTU/3471727",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 6,
+      "price_usd": 0.19,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "C0805C224K3RACTU",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:C16"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C224K3RACTU/2212304",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.24,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "C0805C332J5GACTU",
+      "quantity": 1,
+      "component_ids": [
+        "p2:voice-c:C18"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C332J5GACTU/3739599",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.75,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "C0805C392J5GACTU",
+      "quantity": 1,
+      "component_ids": [
+        "p2:voice-c:C17"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C392J5GACTU/7382163",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.58,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "C0805C472J5GACTU",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:C26"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C472J5GACTU/2212835",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.8,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "C0805C475J3RACTU",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:C8"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C475J3RACTU/12700961",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 1.09,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "C0805C682J5GACTU",
+      "quantity": 1,
+      "component_ids": [
+        "p2:voice-c:C19"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/kemet/C0805C682J5GACTU/2213110",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.98,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "DMM-4026-B-I2S-R",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mic-a:MIC1"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/pui-audio-inc/DMM-4026-B-I2S-R/11587483",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 3.36,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "EEE-FK1A221P",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:C24"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/panasonic-industry/EEE-FK1A221P/766151",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.93,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "FH12-10S-0.5SH(55)",
+      "quantity": 2,
+      "component_ids": [
+        "p2:voice-a:J9",
+        "p2:mic-a:J1"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/FH12-10S-0-5SH-55/1110314",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 2,
+      "price_usd": 1.75,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "FH12-30S-0.5SH(55)",
+      "quantity": 3,
+      "component_ids": [
+        "p2:mainboard:J13",
+        "p2:voice-a:J1",
+        "p2:voice-c:J1"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/FH12-30S-0-5SH-55/1110383",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 3,
+      "price_usd": 2.64,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "GRM219R71E105KA88D",
+      "quantity": 14,
+      "component_ids": [
+        "p2:voice-a:C1",
+        "p2:voice-a:C2",
+        "p2:voice-a:C3",
+        "p2:voice-a:C4",
+        "p2:voice-a:C7",
+        "p2:voice-a:C8",
+        "p2:voice-c:C1",
+        "p2:voice-c:C2",
+        "p2:voice-c:C3",
+        "p2:voice-c:C4",
+        "p2:voice-c:C7",
+        "p2:voice-c:C8",
+        "p2:voice-c:C16",
+        "p2:mic-a:C2"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM219R71E105KA88D/2546469",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 14,
+      "price_usd": 0.26,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "GRM21BR71C225KA12L",
+      "quantity": 3,
+      "component_ids": [
+        "p2:voice-a:C9",
+        "p2:voice-c:C9",
+        "p2:voice-c:C13"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71C225KA12L/965920",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 3,
+      "price_usd": 0.33,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "GRM21BR71H474KA88L",
+      "quantity": 2,
+      "component_ids": [
+        "p2:voice-c:C12",
+        "p2:voice-c:C14"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71H474KA88L/702592",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 2,
+      "price_usd": 0.23,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "GRM31CR71C106KAC7L",
+      "quantity": 2,
+      "component_ids": [
+        "p2:mainboard:C19",
+        "p2:mainboard:C28"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71C106KAC7L/965995",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 2,
+      "price_usd": 0.99,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "GRM32ER61C226KE20L",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:C21"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER61C226KE20L/586553",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 1.88,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "LDL1117S33R",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:U6"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/stmicroelectronics/LDL1117S33R/7102071",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.41,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "LM74700QDBVTQ1",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:U14"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/LM74700QDBVTQ1/9953058",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 2.58,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "LTST-C170KGKT",
+      "quantity": 16,
+      "component_ids": [
+        "p2:mainboard:D1",
+        "p2:mainboard:D2",
+        "p2:voice-a:D1",
+        "p2:voice-a:D2",
+        "p2:voice-a:D3",
+        "p2:voice-a:D4",
+        "p2:voice-a:D5",
+        "p2:voice-a:D6",
+        "p2:voice-a:D7",
+        "p2:voice-c:D1",
+        "p2:voice-c:D2",
+        "p2:voice-c:D3",
+        "p2:voice-c:D4",
+        "p2:voice-c:D5",
+        "p2:voice-c:D6",
+        "p2:voice-c:D7"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/liteon/LTST-C170KGKT/386777",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 16,
+      "price_usd": 0.19,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "MAX9814ETD+T",
+      "quantity": 1,
+      "component_ids": [
+        "p2:voice-c:U6"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/analog-devices-inc-maxim-integrated/MAX9814ETD-T/1703775",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 2.81,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-07100KL",
+      "quantity": 53,
+      "component_ids": [
+        "p2:mainboard:R3",
+        "p2:mainboard:R4",
+        "p2:mainboard:R5",
+        "p2:mainboard:R6",
+        "p2:mainboard:R7",
+        "p2:mainboard:R8",
+        "p2:mainboard:R9",
+        "p2:mainboard:R10",
+        "p2:mainboard:R11",
+        "p2:mainboard:R12",
+        "p2:mainboard:R13",
+        "p2:mainboard:R14",
+        "p2:mainboard:R24",
+        "p2:mainboard:R25",
+        "p2:mainboard:R26",
+        "p2:mainboard:R27",
+        "p2:mainboard:R28",
+        "p2:mainboard:R29",
+        "p2:mainboard:R36",
+        "p2:mainboard:R38",
+        "p2:mainboard:R41",
+        "p2:mainboard:R43",
+        "p2:mainboard:R54",
+        "p2:mainboard:R55",
+        "p2:mainboard:R58",
+        "p2:mainboard:R59",
+        "p2:mainboard:R60",
+        "p2:voice-a:R16",
+        "p2:voice-a:R17",
+        "p2:voice-a:R18",
+        "p2:voice-a:R19",
+        "p2:voice-a:R20",
+        "p2:voice-a:R21",
+        "p2:voice-a:R22",
+        "p2:voice-a:R25",
+        "p2:voice-a:R26",
+        "p2:voice-a:R27",
+        "p2:voice-a:R28",
+        "p2:voice-a:R32",
+        "p2:voice-c:R16",
+        "p2:voice-c:R17",
+        "p2:voice-c:R18",
+        "p2:voice-c:R19",
+        "p2:voice-c:R20",
+        "p2:voice-c:R21",
+        "p2:voice-c:R22",
+        "p2:voice-c:R25",
+        "p2:voice-c:R26",
+        "p2:voice-c:R27",
+        "p2:voice-c:R28",
+        "p2:voice-c:R32",
+        "p2:voice-c:R35",
+        "p2:mic-a:R2"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/727544",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 53,
+      "price_usd": 0.11,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-07100RL",
+      "quantity": 2,
+      "component_ids": [
+        "p2:mainboard:R44",
+        "p2:voice-c:R41"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100RL/730490",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 2,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-0710KL",
+      "quantity": 20,
+      "component_ids": [
+        "p2:mainboard:R1",
+        "p2:mainboard:R2",
+        "p2:mainboard:R15",
+        "p2:mainboard:R16",
+        "p2:mainboard:R17",
+        "p2:mainboard:R40",
+        "p2:mainboard:R52",
+        "p2:mainboard:R53",
+        "p2:voice-a:R1",
+        "p2:voice-a:R3",
+        "p2:voice-a:R5",
+        "p2:voice-a:R7",
+        "p2:voice-a:R23",
+        "p2:voice-a:R24",
+        "p2:voice-c:R1",
+        "p2:voice-c:R3",
+        "p2:voice-c:R5",
+        "p2:voice-c:R7",
+        "p2:voice-c:R23",
+        "p2:voice-c:R24"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/727535",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 20,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-07150KL",
+      "quantity": 2,
+      "component_ids": [
+        "p2:mainboard:R46",
+        "p2:voice-c:R34"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07150KL/727614",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 2,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-071KL",
+      "quantity": 25,
+      "component_ids": [
+        "p2:mainboard:R30",
+        "p2:mainboard:R31",
+        "p2:mainboard:R51",
+        "p2:voice-a:R2",
+        "p2:voice-a:R4",
+        "p2:voice-a:R6",
+        "p2:voice-a:R8",
+        "p2:voice-a:R9",
+        "p2:voice-a:R10",
+        "p2:voice-a:R11",
+        "p2:voice-a:R12",
+        "p2:voice-a:R13",
+        "p2:voice-a:R14",
+        "p2:voice-a:R15",
+        "p2:voice-c:R2",
+        "p2:voice-c:R4",
+        "p2:voice-c:R6",
+        "p2:voice-c:R8",
+        "p2:voice-c:R9",
+        "p2:voice-c:R10",
+        "p2:voice-c:R11",
+        "p2:voice-c:R12",
+        "p2:voice-c:R13",
+        "p2:voice-c:R14",
+        "p2:voice-c:R15"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-071KL/727444",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 25,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-07220RL",
+      "quantity": 3,
+      "component_ids": [
+        "p2:mainboard:R21",
+        "p2:mainboard:R22",
+        "p2:mainboard:R23"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07220RL/727741",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 3,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-07249KL",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:R35"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07249KL/727766",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-0726K1L",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:R42"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0726K1L/727772",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-072K2L",
+      "quantity": 1,
+      "component_ids": [
+        "p2:voice-c:R33"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-072K2L/727676",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-0733RL",
+      "quantity": 3,
+      "component_ids": [
+        "p2:mainboard:R49",
+        "p2:mainboard:R50",
+        "p2:mic-a:R1"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0733RL/727862",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 3,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-07374KL",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:R37"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07374KL/727893",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-07464RL",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:R39"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-07464RL/727970",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-0747KL",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:R45"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-0747KL/727973",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-074K7L",
+      "quantity": 8,
+      "component_ids": [
+        "p2:mainboard:R56",
+        "p2:mainboard:R57",
+        "p2:voice-a:R29",
+        "p2:voice-a:R30",
+        "p2:voice-a:R31",
+        "p2:voice-c:R29",
+        "p2:voice-c:R30",
+        "p2:voice-c:R31"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7L/727929",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 8,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-076K49L",
+      "quantity": 2,
+      "component_ids": [
+        "p2:voice-c:R37",
+        "p2:voice-c:R38"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-076K49L/728060",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 2,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "RC0805FR-079K09L",
+      "quantity": 2,
+      "component_ids": [
+        "p2:voice-c:R39",
+        "p2:voice-c:R40"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/yageo/RC0805FR-079K09L/731132",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 2,
+      "price_usd": 0.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "SMF6.0A-T13",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:D5"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/littelfuse-inc/SMF6-0A-T13/5235578",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.53,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "SN74LVC125AD",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:U4"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC125AD/377409",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 1.11,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "SN74LVC14ADT",
+      "quantity": 2,
+      "component_ids": [
+        "p2:voice-a:U2",
+        "p2:voice-c:U2"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC14ADT/1591863",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 2,
+      "price_usd": 1.07,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "SN74LVC1G17DBVT",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:U13"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G17DBVT/2255063",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.96,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "STM32G431RBT6",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:U1"
+      ],
+      "source_url": "https://www.st.com/en/microcontrollers-microprocessors/stm32g431rb.html",
+      "source_checked": null,
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": null,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "TCA9539PWR",
+      "quantity": 2,
+      "component_ids": [
+        "p2:voice-a:U1",
+        "p2:voice-c:U1"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TCA9539PWR/2139129",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 2,
+      "price_usd": 1.72,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "TL1105AF100Q",
+      "quantity": 4,
+      "component_ids": [
+        "p2:voice-a:SW4",
+        "p2:voice-a:SW5",
+        "p2:voice-c:SW4",
+        "p2:voice-c:SW5"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/e-switch/TL1105AF100Q/378961",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 4,
+      "price_usd": 0.35,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "TLV9062IDR",
+      "quantity": 1,
+      "component_ids": [
+        "p2:voice-c:U7"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TLV9062IDR/7364940",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 1.1,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "TPD2E2U06DRLR",
+      "quantity": 6,
+      "component_ids": [
+        "p2:mainboard:U9",
+        "p2:mainboard:U10",
+        "p2:voice-a:U4",
+        "p2:voice-a:U5",
+        "p2:voice-c:U4",
+        "p2:voice-c:U5"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPD2E2U06DRLR/4878710",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 6,
+      "price_usd": 0.99,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "TPS22918DBVT",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:U8"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS22918DBVT/5979972",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 1.26,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "TPS2553DBVR-1",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:U7"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS2553DBVR-1/2047901",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 1.13,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "TPS259630DDAR",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:U5"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS259630DDAR/10445335",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.95,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "TPS7A2433DBVR",
+      "quantity": 2,
+      "component_ids": [
+        "p2:voice-a:U3",
+        "p2:voice-c:U3"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS7A2433DBVR/11502221",
+      "source_checked": "2026-10-22",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 2,
+      "price_usd": 0.71,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "USB4085-GF-A",
+      "quantity": 1,
+      "component_ids": [
+        "p2:mainboard:J2"
+      ],
+      "source_url": "https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/9859662",
+      "source_checked": "2026-09-30",
+      "school_status": "Find at school; not collected",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 0.91,
+      "procurement_status": "not_ordered_for_prototype2"
+    },
+    {
+      "mpn": "0150200323",
+      "quantity": 1,
+      "component_ids": [],
+      "source_url": "https://www.digikey.com/en/products/detail/molex/0150200323/2972432",
+      "source_checked": "2026-10-22",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 4.67,
+      "procurement_status": "not_ordered_for_prototype2",
+      "note": "Shared 127 mm / 30-way FFC; power-off A/C swap",
+      "optional": false,
+      "selection_status": "selected"
+    },
+    {
+      "mpn": "0150200095",
+      "quantity": 1,
+      "component_ids": [],
+      "source_url": "https://www.digikey.com/en/products/detail/molex/0150200095/2817184",
+      "source_checked": "2026-10-22",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 4.11,
+      "procurement_status": "not_ordered_for_prototype2",
+      "note": "30 mm / 10-way FFC for A microphone carrier",
+      "optional": false,
+      "selection_status": "selected"
+    },
+    {
+      "mpn": "AOM-5024L-HD-R",
+      "quantity": 1,
+      "component_ids": [],
+      "source_url": "https://www.digikey.com/en/products/detail/pui-audio-inc/AOM-5024L-HD-R/7898328",
+      "source_checked": "2026-10-22",
+      "inventory_credit": 0,
+      "quantity_to_secure": 1,
+      "price_usd": 4.58,
+      "procurement_status": "not_ordered_for_prototype2",
+      "note": "C offboard microphone; shielded lead <=100 mm",
+      "optional": false,
+      "selection_status": "selected"
+    },
+    {
+      "mpn": "FB15ANEP4",
+      "quantity": 3,
+      "component_ids": [],
+      "source_url": "https://www.digikey.com/en/products/detail/nkk-switches/FB15ANEP4/1058249",
+      "source_checked": "2026-10-22",
+      "inventory_credit": 0,
+      "quantity_to_secure": 3,
+      "price_usd": 9.12,
+      "procurement_status": "not_ordered_for_prototype2",
+      "note": "Recommended external gold-contact detectors, shared between A/C; printed latch/mechanical review pending",
+      "optional": false,
+      "selection_status": "mechanical_review_pending"
+    }
+  ],
+  "reuse": [
+    {
+      "item": "Prototype 1 Hall probe + lead",
+      "quantity": 3,
+      "new_purchase": 0
+    },
+    {
+      "item": "Motor + external ULN2003 module",
+      "quantity": 3,
+      "new_purchase": 0
+    },
+    {
+      "item": "NFC reader module",
+      "quantity": 3,
+      "new_purchase": 0
+    }
+  ],
+  "notes": [
+    "Existing module receipts are user-reported, not newly counted.",
+    "External shielded microphone wire, mating sockets and enclosure hardware are assembly supplies; choose wire length after enclosure positioning.",
+    "Procurement quantities are gross demand. Review physical spares and Prototype 1 allocation before any order."
+  ]
+}

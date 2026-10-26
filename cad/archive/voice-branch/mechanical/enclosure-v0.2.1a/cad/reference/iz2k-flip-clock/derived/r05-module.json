@@ -1,0 +1,1046 @@
+{
+  "revision": "R05",
+  "status": "built_pending_checks",
+  "leaf_mm": [
+    82,
+    30,
+    0.5
+  ],
+  "leaf_count": 24,
+  "hinge_circle_radius_mm": 6.5,
+  "drum_outer_diameter_mm": 16,
+  "lid_top_z_mm": 71,
+  "front_leaf_lower_edge_target_mm": 75,
+  "front_leaf_gap_target_mm": 4,
+  "bridge_top_target_mm": 146.0,
+  "drum_axis_yz_mm": [
+    127,
+    106.4323238031622
+  ],
+  "motor_axis_yz_mm": [
+    127,
+    55.003038133
+  ],
+  "idler_axis_yz_mm": [
+    144.5470011044985,
+    68.2734093500658
+  ],
+  "gear_teeth": [
+    20,
+    24,
+    60
+  ],
+  "gear_module_mm": 1,
+  "gear_center_distances_mm": [
+    22,
+    42
+  ],
+  "reduction": 3,
+  "motor_output_deg_per_leaf": 45,
+  "gear_phases_deg": [
+    0,
+    0.5154423755483393,
+    1.3666421173302012
+  ],
+  "conservative_free_leaf_radius_mm": 36.25,
+  "conservative_lowest_leaf_z_mm": 70.1823238031622,
+  "motion_validated": false,
+  "notes": [
+    "Front reading-face gap and rear swept envelope are separate requirements.",
+    "Rear leaf clearance passes through a dedicated lid opening.",
+    "Complete flip release and actual motor torque remain unvalidated."
+  ],
+  "components": [
+    {
+      "name": "support L_00",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "support R_01",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "bridge_24_03",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "axle_04",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flapholder_24_07",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flapholder_24_08",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_09",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_10",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_11",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_12",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_13",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_14",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_15",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_16",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_17",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_18",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_19",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_20",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_21",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_22",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_23",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_24",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_25",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_26",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_27",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_28",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_29",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_30",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_31",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "flap_24_32",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "bearing_33",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "bearing_34",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "28BYJ-48-stepper_35",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "AD-HW-M5_IDLER_SHOULDER_FASTENER",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "AD-MP-022_DRUM_SIDE_INDEX_CARRIER",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "AD-EC-9098_DIAMETRIC_MAGNET",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "AD-MP-023_MAGNET_POCKET_RETAINER",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "PinHeader_1x03_P254mm_Vertical",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "C_0805_2012Metric",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "hall_probe_pad",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "hall_probe_PCB",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "AD-EC-DRV5023_LPG_90DEG_FORMED",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "AD-MP-032_HALL_FIXED_SHELF",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "AD-MP-033_HALL_RECESSED_CARRIAGE",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "AD-MP-034_HALL_REAR_COVER",
+      "evidence_class": "R05_COMPACT_REVIEW_DERIVATIVE"
+    },
+    {
+      "name": "AD-MP-035_COMPACT_MOTOR_BEARING_IDLER_FRAME",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-GEAR_R05_MOTOR_20T",
+      "evidence_class": "AUTODESK_INVOLUTE_WITH_SOURCE_SHAFT_INTERFACE"
+    },
+    {
+      "name": "AD-GEAR_R05_IDLER_24T",
+      "evidence_class": "AUTODESK_INVOLUTE_WITH_SOURCE_SHAFT_INTERFACE"
+    },
+    {
+      "name": "AD-GEAR_R05_DRUM_60T",
+      "evidence_class": "AUTODESK_INVOLUTE_WITH_SOURCE_SHAFT_INTERFACE"
+    },
+    {
+      "name": "TEMP_SHAFT_TOOL",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    }
+  ],
+  "stage": "R05 compact AD-MP-034_HALL_REAR_COVER",
+  "front_leaf_lower_edge_actual_mm": 74.99999999999999,
+  "front_leaf_gap_actual_mm": 3.999999999999986,
+  "parts": [
+    {
+      "name": "support L_00",
+      "bounds_mm": {
+        "min": [
+          -45.00000204145881,
+          116.99999988079036,
+          78.43232378088592
+        ],
+        "max": [
+          -41.00000204145882,
+          136.99999988079034,
+          145.99999999999997
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "support R_01",
+      "bounds_mm": {
+        "min": [
+          40.99999795854117,
+          116.99999988079034,
+          78.43232378088592
+        ],
+        "max": [
+          44.99999795854117,
+          136.9999998807903,
+          145.99999999999991
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "bridge_24_03",
+      "bounds_mm": {
+        "min": [
+          -47.00000215321752,
+          106.9619996590253,
+          132.9996955435035
+        ],
+        "max": [
+          46.99999784678248,
+          128.3499998807906,
+          146.0
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "axle_04",
+      "bounds_mm": {
+        "min": [
+          -49.00000204145891,
+          125.59999988079035,
+          105.03232380316221
+        ],
+        "max": [
+          53.00000000000001,
+          128.4,
+          109.33232348286269
+        ]
+      },
+      "bodies": 3
+    },
+    {
+      "name": "flapholder_24_07",
+      "bounds_mm": {
+        "min": [
+          -40.50000204145894,
+          118.99999988035617,
+          98.43232380333419
+        ],
+        "max": [
+          -39.00000204145894,
+          134.99999988035614,
+          114.4323238033342
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flapholder_24_08",
+      "bounds_mm": {
+        "min": [
+          38.99999795854109,
+          118.9999998803562,
+          98.43232380333419
+        ],
+        "max": [
+          40.499997958541094,
+          134.9999998803562,
+          114.4323238033342
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_09",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894826,
+          126.69381366935207,
+          112.62613768918767
+        ],
+        "max": [
+          40.99999795850516,
+          155.80099795933828,
+          120.87367194470717
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_10",
+      "bounds_mm": {
+        "min": [
+          -41.00000198189497,
+          128.43232370417894,
+          112.46084176777018
+        ],
+        "max": [
+          40.99999795850502,
+          158.43232368368984,
+          112.96084176777015
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_11",
+      "bounds_mm": {
+        "min": [
+          -41.00000198189484,
+          125.06767606212128,
+          70.40380585379894
+        ],
+        "max": [
+          40.99999795850515,
+          125.56767606212127,
+          100.40380583330985
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_12",
+      "bounds_mm": {
+        "min": [
+          -41.00000198189477,
+          132.93701150147956,
+          82.22539187188667
+        ],
+        "max": [
+          40.99999795850522,
+          148.37002418828735,
+          108.45615396488212
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_13",
+      "bounds_mm": {
+        "min": [
+          -41.00000198189477,
+          133.02851784479145,
+          75.00000000000053
+        ],
+        "max": [
+          40.99999795850522,
+          133.5285178447914,
+          104.99999997951143
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_14",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894734,
+          128.43232369859106,
+          70.40380585379901
+        ],
+        "max": [
+          40.999997958505254,
+          128.93232369859106,
+          100.40380583330993
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_15",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894854,
+          131.34619402655775,
+          72.08612967203395
+        ],
+        "max": [
+          40.99999795850513,
+          131.84619402655778,
+          102.08612965154487
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_16",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894876,
+          129.94381371778064,
+          104.12014096729837
+        ],
+        "max": [
+          40.99999795850511,
+          159.05099800776674,
+          112.36767522281798
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_17",
+      "bounds_mm": {
+        "min": [
+          -41.0000019818949,
+          129.9999999287851,
+          71.05315860975517
+        ],
+        "max": [
+          40.99999795850509,
+          130.49999992878512,
+          101.05315858926609
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_18",
+      "bounds_mm": {
+        "min": [
+          -41.00000198189495,
+          131.25468768324436,
+          95.93701160603953
+        ],
+        "max": [
+          40.99999795850504,
+          157.48544977623934,
+          111.3700242928482
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_19",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894926,
+          132.2756117061452,
+          88.46912042670286
+        ],
+        "max": [
+          40.99999795850506,
+          153.84236851389528,
+          110.03587723445378
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_20",
+      "bounds_mm": {
+        "min": [
+          -41.00000198189478,
+          133.1938137662095,
+          77.63132572435201
+        ],
+        "max": [
+          40.999997958505205,
+          141.4413480217296,
+          106.73851001433803
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_21",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894854,
+          132.37916508883518,
+          73.43232376980673
+        ],
+        "max": [
+          40.99999795850513,
+          132.87916508883515,
+          103.43232374931762
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_22",
+      "bounds_mm": {
+        "min": [
+          -41.00000198189478,
+          126.74999988035616,
+          70.1823237213776
+        ],
+        "max": [
+          40.999997958505205,
+          127.24999988035617,
+          100.18232370088852
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_23",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894805,
+          123.49999983192761,
+          71.0531586097553
+        ],
+        "max": [
+          40.99999795850518,
+          123.9999998319276,
+          101.05315858926619
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_24",
+      "bounds_mm": {
+        "min": [
+          -41.00000198189478,
+          121.12083467187472,
+          73.43232376980586
+        ],
+        "max": [
+          40.999997958505205,
+          121.6208346718746,
+          103.43232374931672
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_25",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894684,
+          120.47148191591904,
+          74.99999999999999
+        ],
+        "max": [
+          40.999997958505304,
+          120.97148191591897,
+          104.9999999795109
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_26",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894805,
+          122.15380573415462,
+          72.08612967203386
+        ],
+        "max": [
+          40.99999795850518,
+          122.65380573415459,
+          102.08612965154475
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_27",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894755,
+          112.55865173898201,
+          77.6313257243521
+        ],
+        "max": [
+          40.99999795850523,
+          120.80618599450263,
+          106.73851001433798
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_28",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894805,
+          121.0646484608719,
+          109.3761376407584
+        ],
+        "max": [
+          40.99999795850518,
+          129.31218271639028,
+          138.4833219307448
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_29",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894854,
+          120.47148191591944,
+          107.86464762715694
+        ],
+        "max": [
+          40.99999795850513,
+          120.97148191591948,
+          137.86464760666783
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_30",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894876,
+          122.06229939084196,
+          110.6870116062222
+        ],
+        "max": [
+          40.99999795850511,
+          137.49531207764986,
+          136.91777369921763
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_31",
+      "bounds_mm": {
+        "min": [
+          -41.000001981894854,
+          123.39644644923658,
+          111.70793562912348
+        ],
+        "max": [
+          40.99999795850511,
+          144.96320325698719,
+          133.2746924368739
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "flap_24_32",
+      "bounds_mm": {
+        "min": [
+          -41.00000198189478,
+          124.97616971880824,
+          112.36933542445743
+        ],
+        "max": [
+          40.999997958505205,
+          151.20693181180337,
+          127.80234811126587
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "bearing_33",
+      "bounds_mm": {
+        "min": [
+          -45.000002041458806,
+          121.99999988079031,
+          101.43232380323765
+        ],
+        "max": [
+          -41.0000020414588,
+          131.9999998807903,
+          111.43232380323765
+        ]
+      },
+      "bodies": 3
+    },
+    {
+      "name": "bearing_34",
+      "bounds_mm": {
+        "min": [
+          40.99999795854109,
+          121.99999988079028,
+          101.43232380323765
+        ],
+        "max": [
+          44.99999795854109,
+          131.99999988079028,
+          111.43232380323765
+        ]
+      },
+      "bodies": 3
+    },
+    {
+      "name": "28BYJ-48-stepper_35",
+      "bounds_mm": {
+        "min": [
+          -51.00000083446506,
+          104.91958904698775,
+          26.95798652708004
+        ],
+        "max": [
+          -22.000000834465045,
+          146.43958510079082,
+          61.11282233306244
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-HW-M5_IDLER_SHOULDER_FASTENER",
+      "bounds_mm": {
+        "min": [
+          -51.025,
+          140.5470011044985,
+          64.2734093500658
+        ],
+        "max": [
+          -38.025,
+          148.5470011044985,
+          72.2734093500658
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-MP-022_DRUM_SIDE_INDEX_CARRIER",
+      "bounds_mm": {
+        "min": [
+          45.300000000000004,
+          117.0,
+          96.43232380316222
+        ],
+        "max": [
+          52.0,
+          137.0,
+          116.43232380316222
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-EC-9098_DIAMETRIC_MAGNET",
+      "bounds_mm": {
+        "min": [
+          48.80000000000001,
+          125.49999999999999,
+          111.92928567016223
+        ],
+        "max": [
+          51.8,
+          128.5,
+          114.42928567016223
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-MP-023_MAGNET_POCKET_RETAINER",
+      "bounds_mm": {
+        "min": [
+          48.00000000000001,
+          124.0,
+          115.92928567016222
+        ],
+        "max": [
+          52.0,
+          130.0,
+          116.92928567016223
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "PinHeader_1x03_P254mm_Vertical",
+      "bounds_mm": {
+        "min": [
+          47.16499999999999,
+          145.48,
+          109.36928567016223
+        ],
+        "max": [
+          58.70499999999999,
+          148.02,
+          116.98928567016223
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "C_0805_2012Metric",
+      "bounds_mm": {
+        "min": [
+          54.45499999999999,
+          138.125,
+          113.17928567016223
+        ],
+        "max": [
+          55.70499999999999,
+          139.375,
+          115.17928567016222
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "hall_probe_pad",
+      "bounds_mm": {
+        "min": [
+          55.74999999999999,
+          133.999999209467,
+          109.78928667016221
+        ],
+        "max": [
+          57.33999999999999,
+          147.60000000000002,
+          116.56928567016222
+        ]
+      },
+      "bodies": 20
+    },
+    {
+      "name": "hall_probe_PCB",
+      "bounds_mm": {
+        "min": [
+          55.79,
+          131.75,
+          107.17928567016222
+        ],
+        "max": [
+          57.3,
+          149.75,
+          119.1792856701622
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-EC-DRV5023_LPG_90DEG_FORMED",
+      "bounds_mm": {
+        "min": [
+          53.5,
+          125.42500000000001,
+          111.17928567016223
+        ],
+        "max": [
+          59.2,
+          134.97,
+          115.17928567016222
+        ]
+      },
+      "bodies": 4
+    },
+    {
+      "name": "AD-MP-032_HALL_FIXED_SHELF",
+      "bounds_mm": {
+        "min": [
+          44.0,
+          132.0,
+          119.62928567016222
+        ],
+        "max": [
+          52.5,
+          139.0,
+          121.62928567016222
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-MP-033_HALL_RECESSED_CARRIAGE",
+      "bounds_mm": {
+        "min": [
+          45.0,
+          124.5,
+          105.42928567016224
+        ],
+        "max": [
+          59.6,
+          151.5,
+          123.92928567016222
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-MP-034_HALL_REAR_COVER",
+      "bounds_mm": {
+        "min": [
+          59.7,
+          124.5,
+          105.42928567016224
+        ],
+        "max": [
+          60.900000000000006,
+          151.5,
+          120.92928567016224
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-MP-035_COMPACT_MOTOR_BEARING_IDLER_FRAME",
+      "bounds_mm": {
+        "min": [
+          -54.0,
+          98.0,
+          3.0000000000000004
+        ],
+        "max": [
+          57.999999999999986,
+          151.0,
+          78.43232380316222
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-GEAR_R05_MOTOR_20T",
+      "bounds_mm": {
+        "min": [
+          -47.52510437662245,
+          115.99999999999997,
+          44.00303813299999
+        ],
+        "max": [
+          -45.52510437662246,
+          138.0,
+          66.003038133
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-GEAR_R05_IDLER_24T",
+      "bounds_mm": {
+        "min": [
+          -47.52510437662245,
+          131.5470011044985,
+          55.273409350065805
+        ],
+        "max": [
+          -45.52510437662245,
+          157.5470011044985,
+          81.27340935006579
+        ]
+      },
+      "bodies": 1
+    },
+    {
+      "name": "AD-GEAR_R05_DRUM_60T",
+      "bounds_mm": {
+        "min": [
+          -47.525104376622295,
+          96.00239496406206,
+          75.4347187672243
+        ],
+        "max": [
+          -45.525104376622316,
+          157.9976050359379,
+          137.4299288391001
+        ]
+      },
+      "bodies": 1
+    }
+  ],
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

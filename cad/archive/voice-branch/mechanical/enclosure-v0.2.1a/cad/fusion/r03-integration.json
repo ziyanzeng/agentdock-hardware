@@ -1,0 +1,43 @@
+{
+  "revision": "R03",
+  "status": "three_slot_review_assembly_created_interfaces_open",
+  "superseded": [
+    "AD-MA-020_FLIP_SUPPORT_1_INTERFACE_TBD",
+    "AD-MA-020_FLIP_DISPLAY_1_REFERENCE_ENVELOPE",
+    "AD-MA-020_FLIP_AXIS_1_REFERENCE",
+    "AD-EC-030_MOTOR_1_REFERENCE_NOT_ELEGOO",
+    "AD-PCB-HALL_1",
+    "AD-MP-030_RADIAL_9098_1",
+    "AD-MA-020_FLIP_SUPPORT_2_INTERFACE_TBD",
+    "AD-MA-020_FLIP_DISPLAY_2_REFERENCE_ENVELOPE",
+    "AD-MA-020_FLIP_AXIS_2_REFERENCE",
+    "AD-EC-030_MOTOR_2_REFERENCE_NOT_ELEGOO",
+    "AD-PCB-HALL_2",
+    "AD-MP-030_RADIAL_9098_2",
+    "AD-MA-020_FLIP_SUPPORT_3_INTERFACE_TBD",
+    "AD-MA-020_FLIP_DISPLAY_3_REFERENCE_ENVELOPE",
+    "AD-MA-020_FLIP_AXIS_3_REFERENCE",
+    "AD-EC-030_MOTOR_3_REFERENCE_NOT_ELEGOO",
+    "AD-PCB-HALL_3",
+    "AD-MP-030_RADIAL_9098_3",
+    "REVIEW_ONLY_CLEARANCE_ENVELOPES",
+    "AD-WH_ROUTE_CENTERLINES_NOT_CABLE_SOLIDS"
+  ],
+  "module_offsets_mm": [
+    56.55,
+    176.55,
+    296.55
+  ],
+  "components": [
+    {
+      "name": "AD-MA-100_COMPLETE_WIDE_FLIP_MODULE",
+      "evidence_class": "R03_SOURCE_DERIVATIVE_WITH_RECESSED_HALL"
+    }
+  ],
+  "archive_export_ok": true,
+  "step_export_ok": true,
+  "module_occurrences": 3,
+  "flap_occurrences": 72,
+  "feature_health": [],
+  "cloud_save_requested": true
+}

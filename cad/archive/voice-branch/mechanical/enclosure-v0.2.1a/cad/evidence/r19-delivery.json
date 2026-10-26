@@ -1,0 +1,167 @@
+{
+  "revision": "R19",
+  "recorded_utc": "2026-10-26T04:02:27.703530+00:00",
+  "complete_model_goal_achieved": false,
+  "review_geometry_checks_pass": true,
+  "physical_validation": false,
+  "whole_assembly_service_pass": false,
+  "hall_full_assembly_regression": "slots1/2 at8 mm extraction; removed-module service passes",
+  "open_interfaces": [
+    "AD-ICD-FFC-001",
+    "AD-ICD-SW-001"
+  ],
+  "cloud": {
+    "document": "AgentDock_R19_Shaft_Bearing_Retention",
+    "saved": true,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:vnlsb_FrRT-ijhW_sGCw3Q",
+    "version": 1,
+    "cloud_processing_complete": true
+  },
+  "retained_R18_model_hashes_verified": [
+    {
+      "file": "cad/fusion/AgentDock_R18_Mechanism_Retention.step",
+      "bytes": 96084675,
+      "sha256": "d1c472552c53b1d42122083f2e55ecf8743dbb29d5091802216e7ff91eb1deb1"
+    },
+    {
+      "file": "cad/fusion/AgentDock_R18_Mechanism_Retention.f3d",
+      "bytes": 24453476,
+      "sha256": "87b13079c544e5a21f1abd26217feb14812d25b53c083088902e47b19eec405a"
+    }
+  ],
+  "original_html_sha256_verified": true,
+  "visually_reviewed": [
+    "R19_front.png",
+    "R19_top.png",
+    "R19_right.png",
+    "R19_single_module.png",
+    "R19_shaft_stack.png"
+  ],
+  "files": [
+    {
+      "file": "cad/fusion/R19_single_module.png",
+      "bytes": 467870,
+      "sha256": "fcb9cc7386f3101c95821a82cf5b83a3e25855ddfc588131dc83b76fe7356592"
+    },
+    {
+      "file": "cad/fusion/R19_motor_side.png",
+      "bytes": 88311,
+      "sha256": "2a4b24c0cab5b7dd17af6732475a7051ee76057a333cad93e0f7ab4437f2584e"
+    },
+    {
+      "file": "cad/fusion/R19_top.png",
+      "bytes": 237130,
+      "sha256": "c59ed4effc84bbaee5f1984c1401139008f4623cb3ae58e03f592c490b000315"
+    },
+    {
+      "file": "cad/fusion/R19_iso.png",
+      "bytes": 488339,
+      "sha256": "b82ff7a9dce030abe671440c89e0c215e34016e3bcb280beba626c384ba28eb5"
+    },
+    {
+      "file": "cad/fusion/R19_shaft_stack.png",
+      "bytes": 368379,
+      "sha256": "3f765226420cfdc7c9d3a99a8aa76515b072f9aaa90e2a1c172a8798b47fe8ce"
+    },
+    {
+      "file": "cad/fusion/R19_right.png",
+      "bytes": 81496,
+      "sha256": "f958135d0adac49485106a1adb94cfb4c8843c3a7d1c115a12407197b12fbc69"
+    },
+    {
+      "file": "cad/fusion/R19_front.png",
+      "bytes": 158040,
+      "sha256": "34e0c99e5c9ccbc5fae9e81a5010fa80cfc1d3bbbac81b423c4b2d6dadcedd6f"
+    },
+    {
+      "file": "cad/fusion/R19_review.png",
+      "bytes": 150558,
+      "sha256": "feaf33cad967fba6d8d35d12d29b660dfb42c4e00f01f0d5747a7c570ebcf24f"
+    },
+    {
+      "file": "cad/fusion/AgentDock_R19_Shaft_Bearing_Retention.f3d",
+      "bytes": 27800521,
+      "sha256": "7ce944c85e9c37bec780aecda7f86fa387d40612d1c2fdf060f8dc78557718d3"
+    },
+    {
+      "file": "cad/fusion/AgentDock_R19_Shaft_Bearing_Retention.step",
+      "bytes": 101672818,
+      "sha256": "8d6676f0165000bce39d43a2426a646fb63688e43597ada931a519491c2404b4"
+    },
+    {
+      "file": "cad/fusion/r19-integration.json",
+      "bytes": 23165,
+      "sha256": "a679081fd78b303420a4d52b03bc04626566a96265ad676286d7d51dd71d81e0"
+    },
+    {
+      "file": "cad/fusion/r19-reopen-qa.json",
+      "bytes": 198242,
+      "sha256": "bf2f4477a69583d30b1a70c9ac1c68559a87163c8e919b162b6711cdebab48cb"
+    },
+    {
+      "file": "cad/fusion/r19-source-inspection.json",
+      "bytes": 2110,
+      "sha256": "232953f403d95eff063bd15ae2d82ac109ecc0d8783a43ff6a504acfca59fd52"
+    },
+    {
+      "file": "cad/fusion/r19-active-document.json",
+      "bytes": 199,
+      "sha256": "a947023b3173daf48bec48895466b87e3ea0c57391de3def77e65b899b3fd76f"
+    },
+    {
+      "file": "cad/README.md",
+      "bytes": 13402,
+      "sha256": "4a40643c65ed388c54e45f035a8bc9609caa63f676e09fa9d3964da031d80a67"
+    },
+    {
+      "file": "cad/README.zh-CN.md",
+      "bytes": 12189,
+      "sha256": "015b337d8036705aa2f859ba713b000264197d57edd58d42d3dd174a83e42d84"
+    },
+    {
+      "file": "cad/bom-cad-register.json",
+      "bytes": 51538,
+      "sha256": "ec967446ad7f29780f88f5a0a5095f65965cc24056a048ab96b710bc76dc3ae9"
+    },
+    {
+      "file": "cad/evidence/r19-hardware-sources.json",
+      "bytes": 542,
+      "sha256": "3776cb7f5c2ba7329595c85d2816e32daa7b7ecc0cb781e574dd7ea04be85cbd"
+    },
+    {
+      "file": "cad/evidence/r19-completion-audit.json",
+      "bytes": 21859,
+      "sha256": "8b2c477de95f17268af9fa19bb0a9ea94eddbd7b820adbdc79a16958be5202bb"
+    },
+    {
+      "file": "cad/evidence/r19-repository-check.json",
+      "bytes": 361,
+      "sha256": "6b94328b04a56e75da72de3ca0d06ed16c141da11ecc7344292f7685c2c4360f"
+    },
+    {
+      "file": "inputs/content.json",
+      "bytes": 81762,
+      "sha256": "b8d2a85d08345ed886f375a292e63b829545980e0f6d4403aec7bded0aefdd64"
+    },
+    {
+      "file": "inputs/r19-shaft-bearing-retention.md",
+      "bytes": 9052,
+      "sha256": "9677c006e71452e7cb4119eb2f857bee08dd71e1bedb7bd7eacf64d36a12d827"
+    },
+    {
+      "file": "tools/AgentDockR01/r19_shaft.py",
+      "bytes": 22993,
+      "sha256": "ac91d3a5d765baa9d8188a5bc878ac7d0394e5a0ce99760cef2b2e75404ecef2"
+    },
+    {
+      "file": "tools/AgentDockR01/AgentDockR01.py",
+      "bytes": 69100,
+      "sha256": "29f905c126bdc057f690d6114252c56013897968354dc5ef29b81ebb6d81597d"
+    },
+    {
+      "file": "cad/vendor/r19-hardware/Wurth_40242_6_M2x6.stp",
+      "bytes": 501855,
+      "sha256": "796e2952009944088c04bfc963cb7042a9417aa4f01faf78941397e4c28be11c"
+    }
+  ]
+}

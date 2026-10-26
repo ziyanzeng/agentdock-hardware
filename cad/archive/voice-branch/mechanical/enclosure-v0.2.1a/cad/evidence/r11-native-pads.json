@@ -1,0 +1,586 @@
+[
+  {
+    "reference": "mainboard:U4",
+    "mpn": "SN74LVC125AD",
+    "pads": [
+      {
+        "pin": 1,
+        "at_xy_model_mm": [
+          -2.475,
+          3.81
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 2,
+        "at_xy_model_mm": [
+          -2.475,
+          2.54
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 3,
+        "at_xy_model_mm": [
+          -2.475,
+          1.27
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 4,
+        "at_xy_model_mm": [
+          -2.475,
+          -0.0
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 5,
+        "at_xy_model_mm": [
+          -2.475,
+          -1.27
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 6,
+        "at_xy_model_mm": [
+          -2.475,
+          -2.54
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 7,
+        "at_xy_model_mm": [
+          -2.475,
+          -3.81
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 8,
+        "at_xy_model_mm": [
+          2.475,
+          -3.81
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 9,
+        "at_xy_model_mm": [
+          2.475,
+          -2.54
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 10,
+        "at_xy_model_mm": [
+          2.475,
+          -1.27
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 11,
+        "at_xy_model_mm": [
+          2.475,
+          -0.0
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 12,
+        "at_xy_model_mm": [
+          2.475,
+          1.27
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 13,
+        "at_xy_model_mm": [
+          2.475,
+          2.54
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      },
+      {
+        "pin": 14,
+        "at_xy_model_mm": [
+          2.475,
+          3.81
+        ],
+        "size_xy_mm": [
+          1.95,
+          0.6
+        ]
+      }
+    ],
+    "source_pcb": "pcb/prototype2/mainboard/mainboard.kicad_pcb",
+    "source_sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
+  },
+  {
+    "reference": "mainboard:U5",
+    "mpn": "TPS259630DDAR",
+    "pads": [
+      {
+        "pin": 1,
+        "at_xy_model_mm": [
+          -2.7,
+          1.905
+        ],
+        "size_xy_mm": [
+          1.55,
+          0.6
+        ]
+      },
+      {
+        "pin": 2,
+        "at_xy_model_mm": [
+          -2.7,
+          0.635
+        ],
+        "size_xy_mm": [
+          1.55,
+          0.6
+        ]
+      },
+      {
+        "pin": 3,
+        "at_xy_model_mm": [
+          -2.7,
+          -0.635
+        ],
+        "size_xy_mm": [
+          1.55,
+          0.6
+        ]
+      },
+      {
+        "pin": 4,
+        "at_xy_model_mm": [
+          -2.7,
+          -1.905
+        ],
+        "size_xy_mm": [
+          1.55,
+          0.6
+        ]
+      },
+      {
+        "pin": 5,
+        "at_xy_model_mm": [
+          2.7,
+          -1.905
+        ],
+        "size_xy_mm": [
+          1.55,
+          0.6
+        ]
+      },
+      {
+        "pin": 6,
+        "at_xy_model_mm": [
+          2.7,
+          -0.635
+        ],
+        "size_xy_mm": [
+          1.55,
+          0.6
+        ]
+      },
+      {
+        "pin": 7,
+        "at_xy_model_mm": [
+          2.7,
+          0.635
+        ],
+        "size_xy_mm": [
+          1.55,
+          0.6
+        ]
+      },
+      {
+        "pin": 8,
+        "at_xy_model_mm": [
+          2.7,
+          1.905
+        ],
+        "size_xy_mm": [
+          1.55,
+          0.6
+        ]
+      }
+    ],
+    "source_pcb": "pcb/prototype2/mainboard/mainboard.kicad_pcb",
+    "source_sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
+  },
+  {
+    "reference": "mainboard:U7",
+    "mpn": "TPS2553DBVR-1",
+    "pads": [
+      {
+        "pin": 1,
+        "at_xy_model_mm": [
+          -1.1375,
+          0.95
+        ],
+        "size_xy_mm": [
+          1.325,
+          0.6
+        ]
+      },
+      {
+        "pin": 2,
+        "at_xy_model_mm": [
+          -1.1375,
+          -0.0
+        ],
+        "size_xy_mm": [
+          1.325,
+          0.6
+        ]
+      },
+      {
+        "pin": 3,
+        "at_xy_model_mm": [
+          -1.1375,
+          -0.95
+        ],
+        "size_xy_mm": [
+          1.325,
+          0.6
+        ]
+      },
+      {
+        "pin": 4,
+        "at_xy_model_mm": [
+          1.1375,
+          -0.95
+        ],
+        "size_xy_mm": [
+          1.325,
+          0.6
+        ]
+      },
+      {
+        "pin": 5,
+        "at_xy_model_mm": [
+          1.1375,
+          -0.0
+        ],
+        "size_xy_mm": [
+          1.325,
+          0.6
+        ]
+      },
+      {
+        "pin": 6,
+        "at_xy_model_mm": [
+          1.1375,
+          0.95
+        ],
+        "size_xy_mm": [
+          1.325,
+          0.6
+        ]
+      }
+    ],
+    "source_pcb": "pcb/prototype2/mainboard/mainboard.kicad_pcb",
+    "source_sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
+  },
+  {
+    "reference": "mainboard:U9",
+    "mpn": "TPD2E2U06DRLR",
+    "pads": [
+      {
+        "pin": 1,
+        "at_xy_model_mm": [
+          -0.7125,
+          0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 2,
+        "at_xy_model_mm": [
+          -0.7125,
+          -0.0
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 3,
+        "at_xy_model_mm": [
+          -0.7125,
+          -0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 4,
+        "at_xy_model_mm": [
+          0.7125,
+          -0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 5,
+        "at_xy_model_mm": [
+          0.7125,
+          0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      }
+    ],
+    "source_pcb": "pcb/prototype2/mainboard/mainboard.kicad_pcb",
+    "source_sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
+  },
+  {
+    "reference": "mainboard:U10",
+    "mpn": "TPD2E2U06DRLR",
+    "pads": [
+      {
+        "pin": 1,
+        "at_xy_model_mm": [
+          -0.7125,
+          0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 2,
+        "at_xy_model_mm": [
+          -0.7125,
+          -0.0
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 3,
+        "at_xy_model_mm": [
+          -0.7125,
+          -0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 4,
+        "at_xy_model_mm": [
+          0.7125,
+          -0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 5,
+        "at_xy_model_mm": [
+          0.7125,
+          0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      }
+    ],
+    "source_pcb": "pcb/prototype2/mainboard/mainboard.kicad_pcb",
+    "source_sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
+  },
+  {
+    "reference": "voice-a:U4",
+    "mpn": "TPD2E2U06DRLR",
+    "pads": [
+      {
+        "pin": 1,
+        "at_xy_model_mm": [
+          -0.7125,
+          0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 2,
+        "at_xy_model_mm": [
+          -0.7125,
+          -0.0
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 3,
+        "at_xy_model_mm": [
+          -0.7125,
+          -0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 4,
+        "at_xy_model_mm": [
+          0.7125,
+          -0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 5,
+        "at_xy_model_mm": [
+          0.7125,
+          0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      }
+    ],
+    "source_pcb": "pcb/prototype2/voice-a/voice-a.kicad_pcb",
+    "source_sha256": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7"
+  },
+  {
+    "reference": "voice-a:U5",
+    "mpn": "TPD2E2U06DRLR",
+    "pads": [
+      {
+        "pin": 1,
+        "at_xy_model_mm": [
+          -0.7125,
+          0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 2,
+        "at_xy_model_mm": [
+          -0.7125,
+          -0.0
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 3,
+        "at_xy_model_mm": [
+          -0.7125,
+          -0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 4,
+        "at_xy_model_mm": [
+          0.7125,
+          -0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      },
+      {
+        "pin": 5,
+        "at_xy_model_mm": [
+          0.7125,
+          0.5
+        ],
+        "size_xy_mm": [
+          0.675,
+          0.35
+        ]
+      }
+    ],
+    "source_pcb": "pcb/prototype2/voice-a/voice-a.kicad_pcb",
+    "source_sha256": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7"
+  }
+]

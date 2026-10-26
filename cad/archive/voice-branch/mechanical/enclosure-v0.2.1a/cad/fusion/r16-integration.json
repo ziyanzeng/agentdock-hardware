@@ -1,0 +1,265 @@
+{
+  "revision": "R16",
+  "geometry_base": "R15",
+  "switches": [
+    {
+      "reference": "voice-a:SW4",
+      "MPN": "TL1105AF100Q",
+      "body_center_at_seat_mm": [
+        184.25,
+        50.75,
+        13.599999999999998
+      ],
+      "footprint_origin_mm": [
+        181.0,
+        53.0,
+        13.6
+      ],
+      "old_path": "AD-PCB-VOICE_R04_ACTUAL:1+SW_PUSH_6mm_h5mm (1):1",
+      "old_bounds_mm": {
+        "min": [
+          180.562768888758,
+          47.74999999999999,
+          10.094999999999999
+        ],
+        "max": [
+          187.737231111242,
+          53.75,
+          18.595
+        ]
+      },
+      "new_bounds_mm": {
+        "min": [
+          180.3027478323761,
+          47.750000000000014,
+          10.049999999999997
+        ],
+        "max": [
+          188.1972521676238,
+          53.75000000000001,
+          18.600000000000012
+        ]
+      },
+      "source_volume_mm3": 109.32892721462073,
+      "native_pads": [
+        {
+          "number": "1",
+          "net": "/KEY4_CONTACT",
+          "center_mm": [
+            181.0,
+            53.0,
+            13.599999999999998
+          ],
+          "diameter_mm": 1.1
+        },
+        {
+          "number": "1",
+          "net": "/KEY4_CONTACT",
+          "center_mm": [
+            187.5,
+            53.0,
+            13.599999999999998
+          ],
+          "diameter_mm": 1.1
+        },
+        {
+          "number": "2",
+          "net": "/GND",
+          "center_mm": [
+            181.0,
+            48.5,
+            13.599999999999998
+          ],
+          "diameter_mm": 1.1
+        },
+        {
+          "number": "2",
+          "net": "/GND",
+          "center_mm": [
+            187.5,
+            48.5,
+            13.599999999999998
+          ],
+          "diameter_mm": 1.1
+        }
+      ]
+    },
+    {
+      "reference": "voice-a:SW5",
+      "MPN": "TL1105AF100Q",
+      "body_center_at_seat_mm": [
+        144.25,
+        57.75,
+        13.599999999999998
+      ],
+      "footprint_origin_mm": [
+        141.0,
+        60.0,
+        13.6
+      ],
+      "old_path": "AD-PCB-VOICE_R04_ACTUAL:1+SW_PUSH_6mm_h5mm:1",
+      "old_bounds_mm": {
+        "min": [
+          140.562768888758,
+          54.75,
+          10.094999999999999
+        ],
+        "max": [
+          147.73723111124198,
+          60.74999999999999,
+          18.595
+        ]
+      },
+      "new_bounds_mm": {
+        "min": [
+          140.3027478323761,
+          54.750000000000014,
+          10.049999999999997
+        ],
+        "max": [
+          148.19725216762376,
+          60.750000000000014,
+          18.600000000000012
+        ]
+      },
+      "source_volume_mm3": 109.32892721462073,
+      "native_pads": [
+        {
+          "number": "1",
+          "net": "/NRST",
+          "center_mm": [
+            141.0,
+            60.0,
+            13.599999999999998
+          ],
+          "diameter_mm": 1.1
+        },
+        {
+          "number": "1",
+          "net": "/NRST",
+          "center_mm": [
+            147.5,
+            60.0,
+            13.599999999999998
+          ],
+          "diameter_mm": 1.1
+        },
+        {
+          "number": "2",
+          "net": "/GND",
+          "center_mm": [
+            141.0,
+            55.5,
+            13.599999999999998
+          ],
+          "diameter_mm": 1.1
+        },
+        {
+          "number": "2",
+          "net": "/GND",
+          "center_mm": [
+            147.5,
+            55.5,
+            13.599999999999998
+          ],
+          "diameter_mm": 1.1
+        }
+      ]
+    }
+  ],
+  "source": {
+    "raw_bounds_mm": {
+      "min": [
+        -3.947252167623919,
+        -2.999999999999989,
+        -5.340000000000002
+      ],
+      "max": [
+        3.947252167623767,
+        3.000000000000014,
+        3.2100000000000115
+      ]
+    },
+    "raw_volume_mm3": 109.32892721462076,
+    "raw_support_faces": [
+      {
+        "bounds_mm": {
+          "min": [
+            1.3399999999999994,
+            -2.999999999999989,
+            -1.790000000000003
+          ],
+          "max": [
+            3.000000000000014,
+            3.000000000000014,
+            -1.790000000000003
+          ]
+        },
+        "area_mm2": 7.290000000000045
+      },
+      {
+        "bounds_mm": {
+          "min": [
+            -3.0000000000000653,
+            -2.999999999999989,
+            -1.790000000000003
+          ],
+          "max": [
+            -1.3400000000000756,
+            3.000000000000014,
+            -1.790000000000003
+          ]
+        },
+        "area_mm2": 7.270000000000001
+      }
+    ],
+    "normalized_bounds_mm": {
+      "min": [
+        -0.6972521676239191,
+        -5.249999999999989,
+        -3.5500000000000016
+      ],
+      "max": [
+        7.197252167623766,
+        0.750000000000014,
+        5.000000000000011
+      ]
+    },
+    "normalization_translation_mm": [
+      3.25,
+      -2.25,
+      1.79
+    ],
+    "source_classification": "Manufacturer-provided TL1105AF variant-group fused solid",
+    "installed_height_mm": 5.0,
+    "source_housing_height_mm": 3.5,
+    "drawing_housing_height_mm": 3.6,
+    "source_tail_length_mm": 3.55,
+    "drawing_tail_length_mm": 3.5,
+    "drawing_general_XX_tolerance_mm": 0.25,
+    "drawing_travel_mm": {
+      "nominal": 0.25,
+      "tolerance": 0.1
+    }
+  },
+  "hidden_native_parts": [
+    "AD-PCB-VOICE_R04_ACTUAL:1+SW_PUSH_6mm_h5mm (1):1",
+    "AD-PCB-VOICE_R04_ACTUAL:1+SW_PUSH_6mm_h5mm:1"
+  ],
+  "electrical_CAD_changed": false,
+  "BOM_changed": false,
+  "actuator_motion_verified": false,
+  "status": "exported_pending_reopen_check",
+  "components": [
+    {
+      "name": "AD-EC-ESWITCH_voice-a_SW4",
+      "evidence_class": "MANUFACTURER_VARIANT_GROUP_STATIC"
+    },
+    {
+      "name": "AD-EC-ESWITCH_voice-a_SW5",
+      "evidence_class": "MANUFACTURER_VARIANT_GROUP_STATIC"
+    }
+  ],
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

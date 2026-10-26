@@ -1,0 +1,189 @@
+{
+  "revision": "R12",
+  "new_body_count": 12,
+  "other_body_count": 2226,
+  "intersections": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 48,
+    "interferences": [],
+    "errors": []
+  },
+  "new_internal_intersections": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 0,
+    "interferences": [],
+    "errors": []
+  },
+  "physical_validation": false,
+  "forming_validation": false,
+  "magnetic_validation": false,
+  "pin_mapping": [
+    {
+      "slot": 1,
+      "pin": 1,
+      "net": "/3V3_PROBE",
+      "actual_cross_section_yz_mm": [
+        134.75,
+        114.44928567016224
+      ],
+      "expected_pad_yz_mm": [
+        134.75,
+        114.44928567016224
+      ],
+      "center_error_mm": 0.0,
+      "minimum_radial_clearance_mm": 0.07439644047350336,
+      "tail_protrusion_mm": 1.8999999999999915
+    },
+    {
+      "slot": 1,
+      "pin": 2,
+      "net": "/GND",
+      "actual_cross_section_yz_mm": [
+        134.75,
+        113.17928567016224
+      ],
+      "expected_pad_yz_mm": [
+        134.75,
+        113.17928567016223
+      ],
+      "center_error_mm": 1.4210854715202004e-14,
+      "minimum_radial_clearance_mm": 0.07439644047350336,
+      "tail_protrusion_mm": 1.8999999999999915
+    },
+    {
+      "slot": 1,
+      "pin": 3,
+      "net": "/HALL_OUT",
+      "actual_cross_section_yz_mm": [
+        134.75,
+        111.90928567016223
+      ],
+      "expected_pad_yz_mm": [
+        134.75,
+        111.90928567016222
+      ],
+      "center_error_mm": 1.4210854715202004e-14,
+      "minimum_radial_clearance_mm": 0.07439644047350336,
+      "tail_protrusion_mm": 1.8999999999999915
+    },
+    {
+      "slot": 2,
+      "pin": 1,
+      "net": "/3V3_PROBE",
+      "actual_cross_section_yz_mm": [
+        134.75,
+        114.44928567016224
+      ],
+      "expected_pad_yz_mm": [
+        134.75,
+        114.44928567016224
+      ],
+      "center_error_mm": 0.0,
+      "minimum_radial_clearance_mm": 0.07439644047350336,
+      "tail_protrusion_mm": 1.8999999999999773
+    },
+    {
+      "slot": 2,
+      "pin": 2,
+      "net": "/GND",
+      "actual_cross_section_yz_mm": [
+        134.75,
+        113.17928567016224
+      ],
+      "expected_pad_yz_mm": [
+        134.75,
+        113.17928567016223
+      ],
+      "center_error_mm": 1.4210854715202004e-14,
+      "minimum_radial_clearance_mm": 0.07439644047350336,
+      "tail_protrusion_mm": 1.8999999999999773
+    },
+    {
+      "slot": 2,
+      "pin": 3,
+      "net": "/HALL_OUT",
+      "actual_cross_section_yz_mm": [
+        134.75,
+        111.90928567016223
+      ],
+      "expected_pad_yz_mm": [
+        134.75,
+        111.90928567016222
+      ],
+      "center_error_mm": 1.4210854715202004e-14,
+      "minimum_radial_clearance_mm": 0.07439644047350336,
+      "tail_protrusion_mm": 1.8999999999999773
+    },
+    {
+      "slot": 3,
+      "pin": 1,
+      "net": "/3V3_PROBE",
+      "actual_cross_section_yz_mm": [
+        134.75,
+        114.44928567016224
+      ],
+      "expected_pad_yz_mm": [
+        134.75,
+        114.44928567016224
+      ],
+      "center_error_mm": 0.0,
+      "minimum_radial_clearance_mm": 0.07439644047350336,
+      "tail_protrusion_mm": 1.8999999999999773
+    },
+    {
+      "slot": 3,
+      "pin": 2,
+      "net": "/GND",
+      "actual_cross_section_yz_mm": [
+        134.75,
+        113.17928567016224
+      ],
+      "expected_pad_yz_mm": [
+        134.75,
+        113.17928567016223
+      ],
+      "center_error_mm": 1.4210854715202004e-14,
+      "minimum_radial_clearance_mm": 0.07439644047350336,
+      "tail_protrusion_mm": 1.8999999999999773
+    },
+    {
+      "slot": 3,
+      "pin": 3,
+      "net": "/HALL_OUT",
+      "actual_cross_section_yz_mm": [
+        134.75,
+        111.90928567016223
+      ],
+      "expected_pad_yz_mm": [
+        134.75,
+        111.90928567016222
+      ],
+      "center_error_mm": 1.4210854715202004e-14,
+      "minimum_radial_clearance_mm": 0.07439644047350336,
+      "tail_protrusion_mm": 1.8999999999999773
+    }
+  ],
+  "body_volume_errors_mm3": [
+    4.263256414560601e-14,
+    4.263256414560601e-14,
+    9.947598300641403e-14
+  ],
+  "magnet_clearances_mm": [
+    1.6999999999999815,
+    1.6999999999999815,
+    1.700000000000017
+  ],
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_invariants_pass": true,
+  "pin_mapping_pass": true
+}

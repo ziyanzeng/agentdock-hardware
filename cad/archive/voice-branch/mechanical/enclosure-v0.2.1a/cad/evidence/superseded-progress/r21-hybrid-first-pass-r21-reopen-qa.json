@@ -1,0 +1,353 @@
+{
+  "revision": "R21",
+  "archive_reopened": true,
+  "new_body_count": 17,
+  "other_body_count": 2619,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 159,
+    "interferences": [
+      {
+        "a": "AD-R21_USB_SHELL:1/Source_0",
+        "b": "AD-PCB-MAIN_R04_ACTUAL:1+USB_C_Receptacle_GCT_USB4085 (1):1/\u5b9e\u4f532",
+        "volume_mm3": 0.14242635786367264,
+        "bounds_mm": {
+          "min": [
+            10.1550000000064,
+            35.53,
+            12.184999999999999
+          ],
+          "max": [
+            14.63033245859429,
+            44.470000000003786,
+            13.465
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  "source_checks": [
+    {
+      "path": "AD-R21_USB_SHELL:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A7:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A9:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A12:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A8:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A6:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A5:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A4:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A1:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B1:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B4:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B5:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B6:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B7:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B8:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B9:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B12:1",
+      "residual_mm3": [
+        0.0,
+        0.0
+      ],
+      "pass": true
+    }
+  ],
+  "pin_checks": [
+    {
+      "pin": "A7",
+      "target_xy_mm": [
+        14.1,
+        39.575
+      ],
+      "center_error_mm": 2.3593571540914127e-10,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "A9",
+      "target_xy_mm": [
+        14.1,
+        37.875
+      ],
+      "center_error_mm": 2.3665336357225897e-10,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "A12",
+      "target_xy_mm": [
+        14.1,
+        37.025
+      ],
+      "center_error_mm": 2.3510438040830195e-10,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "A8",
+      "target_xy_mm": [
+        14.1,
+        38.725
+      ],
+      "center_error_mm": 2.3592150455442606e-10,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "A6",
+      "target_xy_mm": [
+        14.1,
+        40.425000000000004
+      ],
+      "center_error_mm": 1.779909553079051e-11,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "A5",
+      "target_xy_mm": [
+        14.1,
+        41.275
+      ],
+      "center_error_mm": 1.780620095814811e-11,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "A4",
+      "target_xy_mm": [
+        14.1,
+        42.125
+      ],
+      "center_error_mm": 1.780620095814811e-11,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "A1",
+      "target_xy_mm": [
+        14.1,
+        42.975
+      ],
+      "center_error_mm": 1.8751222796709044e-11,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "B1",
+      "target_xy_mm": [
+        12.75,
+        37.025
+      ],
+      "center_error_mm": 2.581330704742868e-10,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "B4",
+      "target_xy_mm": [
+        12.75,
+        37.875
+      ],
+      "center_error_mm": 2.581330704742868e-10,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "B5",
+      "target_xy_mm": [
+        12.75,
+        38.725
+      ],
+      "center_error_mm": 2.5913493573170854e-10,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "B6",
+      "target_xy_mm": [
+        12.75,
+        39.575
+      ],
+      "center_error_mm": 2.5848123641480925e-10,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "B7",
+      "target_xy_mm": [
+        12.75,
+        40.425000000000004
+      ],
+      "center_error_mm": 0.0,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "B8",
+      "target_xy_mm": [
+        12.75,
+        41.275
+      ],
+      "center_error_mm": 7.034373084024992e-13,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "B9",
+      "target_xy_mm": [
+        12.75,
+        42.125
+      ],
+      "center_error_mm": 7.105427357601002e-13,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "pin": "B12",
+      "target_xy_mm": [
+        12.75,
+        42.975
+      ],
+      "center_error_mm": 1.1368683772161603e-12,
+      "outside_drill_mm3": 0.0,
+      "pass": true
+    }
+  ],
+  "physical_validation": false,
+  "complete_USB_factory_source": false,
+  "shell_dimensions": {
+    "width_mm": 8.940000000004744,
+    "overall_height_including_stakes_mm": 5.5600000000000005,
+    "height_above_PCB_mm": 3.460000000000001,
+    "length_mm": 9.145586088273202,
+    "front_x_mm": 5.489999999999999,
+    "stake_tip_z_mm": 9.5,
+    "drawing_nominal_width": 8.94,
+    "drawing_height": 3.46,
+    "drawing_length": 9.17,
+    "drawing_length_tolerance": 0.3
+  },
+  "shell_dimensions_pass": true,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "compact_invariants_pass": true,
+  "review_check_pass": false
+}

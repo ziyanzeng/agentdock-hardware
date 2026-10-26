@@ -1,0 +1,351 @@
+{
+  "source": {
+    "mpn": "9098",
+    "manufacturer": "Radial Magnets",
+    "source_url": "https://radialmagnet.com/our-magnets/neodymium-magnet-disk-sensor-n35-d3mm-x-2-5mma-100-sorted-with-a-max-3-degree-angle-deviation/",
+    "generator_url": "https://radialmagnet.com/cad-downloads/?shape=disc&unit=mm&d1=3&d2=2.5&sku=9098&grade=N35",
+    "retrieved_utc": "2026-10-26T05:35:05.610373+00:00",
+    "settings": {
+      "diameter_mm": 3,
+      "thickness_mm": 2.5,
+      "magnetization": "Diametric",
+      "material": "Sintered NdFeB",
+      "grade": "N35",
+      "coating": "Ni-Cu-Ni",
+      "tolerance_mm": 0.1016
+    },
+    "classification": "manufacturer-hosted nominal geometry generator; no chamfer/coating thickness; not lot measured",
+    "distributor_discrepancy": "DigiKey listing says N35SH while manufacturer current page says N35; retained unresolved, no BOM edit",
+    "files": [
+      {
+        "file": "vendor/r25-magnet/RadialMagnets_9098_disc_3x2.5mm_N35_Diam_drawing.pdf",
+        "sha256": "5bd359dba6a8f268815b165e83aef4969c6ca56facedef727db66e1a9a55b888",
+        "bytes": 229273
+      },
+      {
+        "file": "vendor/r25-magnet/RadialMagnets_9098_disc_3x2.5mm_N35_Diam.step",
+        "sha256": "167e836803a27d6054f1d24731a0714959e3b44cdd2ef813804bc9622c48f557",
+        "bytes": 4975
+      }
+    ],
+    "procurement_changed": false
+  },
+  "source_bodies": [
+    {
+      "name": "\u5b9e\u4f531",
+      "solid": true,
+      "bounds_mm": {
+        "min": [
+          -1.5000000000000002,
+          -1.5000000000000002,
+          0.0
+        ],
+        "max": [
+          1.5000000000000002,
+          1.5000000000000002,
+          2.5
+        ]
+      },
+      "volume_mm3": 17.67145867644335
+    }
+  ],
+  "native": [
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-EC-9098_DIAMETRIC_MAGNET (4):1",
+      "bounds_mm": {
+        "min": [
+          105.35,
+          125.49999999999999,
+          111.92928567016223
+        ],
+        "max": [
+          108.35,
+          128.5,
+          114.42928567016223
+        ]
+      },
+      "bodies": [
+        {
+          "name": "AD-EC-9098_DIAMETRIC_MAGNET/9098_S_POLE_TOWARD_HALL_PLUS_X",
+          "bounds_mm": {
+            "min": [
+              105.35,
+              125.49999999999999,
+              111.92928567016223
+            ],
+            "max": [
+              108.35,
+              128.5,
+              114.42928567016223
+            ]
+          },
+          "volume_mm3": 17.671458676443326
+        }
+      ]
+    },
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-MP-023_MAGNET_POCKET_RETAINER (4):1",
+      "bounds_mm": {
+        "min": [
+          104.55,
+          124.0,
+          115.92928567016222
+        ],
+        "max": [
+          108.55000000000001,
+          130.0,
+          116.92928567016223
+        ]
+      },
+      "bodies": [
+        {
+          "name": "AD-MP-023_MAGNET_POCKET_RETAINER/Captive_top_cover",
+          "bounds_mm": {
+            "min": [
+              104.55,
+              124.0,
+              115.92928567016222
+            ],
+            "max": [
+              108.55000000000001,
+              130.0,
+              116.92928567016223
+            ]
+          },
+          "volume_mm3": 24.000000000000348
+        }
+      ]
+    },
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-EC-9098_DIAMETRIC_MAGNET (5):1",
+      "bounds_mm": {
+        "min": [
+          225.35000000000002,
+          125.49999999999999,
+          111.92928567016223
+        ],
+        "max": [
+          228.35000000000002,
+          128.5,
+          114.42928567016223
+        ]
+      },
+      "bodies": [
+        {
+          "name": "AD-EC-9098_DIAMETRIC_MAGNET/9098_S_POLE_TOWARD_HALL_PLUS_X",
+          "bounds_mm": {
+            "min": [
+              225.35000000000002,
+              125.49999999999999,
+              111.92928567016223
+            ],
+            "max": [
+              228.35000000000002,
+              128.5,
+              114.42928567016223
+            ]
+          },
+          "volume_mm3": 17.67145867644326
+        }
+      ]
+    },
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-MP-023_MAGNET_POCKET_RETAINER (5):1",
+      "bounds_mm": {
+        "min": [
+          224.55,
+          124.0,
+          115.92928567016222
+        ],
+        "max": [
+          228.55,
+          130.0,
+          116.92928567016223
+        ]
+      },
+      "bodies": [
+        {
+          "name": "AD-MP-023_MAGNET_POCKET_RETAINER/Captive_top_cover",
+          "bounds_mm": {
+            "min": [
+              224.55,
+              124.0,
+              115.92928567016222
+            ],
+            "max": [
+              228.55,
+              130.0,
+              116.92928567016223
+            ]
+          },
+          "volume_mm3": 24.00000000000024
+        }
+      ]
+    },
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-EC-9098_DIAMETRIC_MAGNET (6):1",
+      "bounds_mm": {
+        "min": [
+          345.35,
+          125.49999999999999,
+          111.92928567016223
+        ],
+        "max": [
+          348.35,
+          128.5,
+          114.42928567016223
+        ]
+      },
+      "bodies": [
+        {
+          "name": "AD-EC-9098_DIAMETRIC_MAGNET/9098_S_POLE_TOWARD_HALL_PLUS_X",
+          "bounds_mm": {
+            "min": [
+              345.35,
+              125.49999999999999,
+              111.92928567016223
+            ],
+            "max": [
+              348.35,
+              128.5,
+              114.42928567016223
+            ]
+          },
+          "volume_mm3": 17.671458676443375
+        }
+      ]
+    },
+    {
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-MP-023_MAGNET_POCKET_RETAINER (6):1",
+      "bounds_mm": {
+        "min": [
+          344.54999999999995,
+          124.0,
+          115.92928567016222
+        ],
+        "max": [
+          348.55000000000007,
+          130.0,
+          116.92928567016223
+        ]
+      },
+      "bodies": [
+        {
+          "name": "AD-MP-023_MAGNET_POCKET_RETAINER/Captive_top_cover",
+          "bounds_mm": {
+            "min": [
+              344.54999999999995,
+              124.0,
+              115.92928567016222
+            ],
+            "max": [
+              348.55000000000007,
+              130.0,
+              116.92928567016223
+            ]
+          },
+          "volume_mm3": 24.00000000000067
+        }
+      ]
+    },
+    {
+      "path": "AD-R19_INDEX_HUB_S1:1",
+      "bounds_mm": {
+        "min": [
+          102.09999999999997,
+          117.0,
+          96.43232380316222
+        ],
+        "max": [
+          109.14999999999999,
+          137.0,
+          116.43232380316222
+        ]
+      },
+      "bodies": [
+        {
+          "name": "AD-MP-022_DRUM_SIDE_INDEX_CARRIER/Index_disk",
+          "bounds_mm": {
+            "min": [
+              102.09999999999997,
+              117.0,
+              96.43232380316222
+            ],
+            "max": [
+              109.14999999999999,
+              137.0,
+              116.43232380316222
+            ]
+          },
+          "volume_mm3": 1198.4334803843878
+        }
+      ]
+    },
+    {
+      "path": "AD-R19_INDEX_HUB_S2:1",
+      "bounds_mm": {
+        "min": [
+          222.10000000000002,
+          117.0,
+          96.43232380316222
+        ],
+        "max": [
+          229.14999999999998,
+          137.0,
+          116.43232380316222
+        ]
+      },
+      "bodies": [
+        {
+          "name": "AD-MP-022_DRUM_SIDE_INDEX_CARRIER/Index_disk",
+          "bounds_mm": {
+            "min": [
+              222.10000000000002,
+              117.0,
+              96.43232380316222
+            ],
+            "max": [
+              229.14999999999998,
+              137.0,
+              116.43232380316222
+            ]
+          },
+          "volume_mm3": 1198.4334803843894
+        }
+      ]
+    },
+    {
+      "path": "AD-R19_INDEX_HUB_S3:1",
+      "bounds_mm": {
+        "min": [
+          342.0999999999999,
+          117.0,
+          96.43232380316222
+        ],
+        "max": [
+          349.1500000000001,
+          137.0,
+          116.43232380316222
+        ]
+      },
+      "bodies": [
+        {
+          "name": "AD-MP-022_DRUM_SIDE_INDEX_CARRIER/Index_disk",
+          "bounds_mm": {
+            "min": [
+              342.0999999999999,
+              117.0,
+              96.43232380316222
+            ],
+            "max": [
+              349.1500000000001,
+              137.0,
+              116.43232380316222
+            ]
+          },
+          "volume_mm3": 1198.433480384392
+        }
+      ]
+    }
+  ]
+}

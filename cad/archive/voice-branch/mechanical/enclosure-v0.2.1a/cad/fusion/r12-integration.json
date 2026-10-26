@@ -1,0 +1,424 @@
+{
+  "revision": "R12",
+  "geometry_base": "R11",
+  "hidden_native_parts": [
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-EC-DRV5023_LPG_90DEG_FORMED (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-EC-DRV5023_LPG_90DEG_FORMED (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-EC-DRV5023_LPG_90DEG_FORMED (6):1"
+  ],
+  "hall_components": [
+    {
+      "slot": 1,
+      "reference": "probe1:U1",
+      "source_body_volume_mm3": 17.245334911831428,
+      "placed_body_volume_mm3": 17.24533491183147,
+      "body_bounds_mm": {
+        "min": [
+          110.04999999999997,
+          125.42499999999998,
+          111.17928567016223
+        ],
+        "max": [
+          111.56999999999998,
+          128.575,
+          115.17928567016222
+        ]
+      },
+      "marked_face_normal": [
+        -1,
+        0,
+        0
+      ],
+      "nominal_magnet_face_gap_mm": 1.7,
+      "bend_center_radius_mm": 1,
+      "straight_before_bend_mm": 5.175,
+      "formed_neutral_length_mm": 10.4682963267949,
+      "stock_lead_length_mm": 15.3,
+      "pin_mapping": [
+        {
+          "pin": 1,
+          "net": "/3V3_PROBE",
+          "lead_center_yz_mm": [
+            134.75,
+            114.44928567016223
+          ],
+          "native_pad_center_yz_mm": [
+            134.75,
+            114.44928567016224
+          ],
+          "hole_diameter_mm": 0.75,
+          "lead_section_mm": [
+            0.435,
+            0.415
+          ],
+          "corner_to_hole_radial_clearance_mm": 0.07439644047350336,
+          "tail_end_x_mm": 115.74999999999997,
+          "pcb_back_x_mm": 113.84999999999998,
+          "tail_protrusion_mm": 1.8999999999999915,
+          "bounds_mm": {
+            "min": [
+              110.80999999999997,
+              128.575,
+              114.16578567016222
+            ],
+            "max": [
+              115.74999999999997,
+              134.9675,
+              114.73278567016223
+            ]
+          }
+        },
+        {
+          "pin": 2,
+          "net": "/GND",
+          "lead_center_yz_mm": [
+            134.75,
+            113.17928567016223
+          ],
+          "native_pad_center_yz_mm": [
+            134.75,
+            113.17928567016223
+          ],
+          "hole_diameter_mm": 0.75,
+          "lead_section_mm": [
+            0.435,
+            0.415
+          ],
+          "corner_to_hole_radial_clearance_mm": 0.07439644047350336,
+          "tail_end_x_mm": 115.74999999999997,
+          "pcb_back_x_mm": 113.84999999999998,
+          "tail_protrusion_mm": 1.8999999999999915,
+          "bounds_mm": {
+            "min": [
+              110.80999999999997,
+              128.575,
+              112.89578567016223
+            ],
+            "max": [
+              115.74999999999997,
+              134.9675,
+              113.46278567016222
+            ]
+          }
+        },
+        {
+          "pin": 3,
+          "net": "/HALL_OUT",
+          "lead_center_yz_mm": [
+            134.75,
+            111.90928567016223
+          ],
+          "native_pad_center_yz_mm": [
+            134.75,
+            111.90928567016222
+          ],
+          "hole_diameter_mm": 0.75,
+          "lead_section_mm": [
+            0.435,
+            0.415
+          ],
+          "corner_to_hole_radial_clearance_mm": 0.07439644047350336,
+          "tail_end_x_mm": 115.74999999999997,
+          "pcb_back_x_mm": 113.84999999999998,
+          "tail_protrusion_mm": 1.8999999999999915,
+          "bounds_mm": {
+            "min": [
+              110.80999999999997,
+              128.575,
+              111.62578567016223
+            ],
+            "max": [
+              115.74999999999997,
+              134.9675,
+              112.19278567016224
+            ]
+          }
+        }
+      ],
+      "old_path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-EC-DRV5023_LPG_90DEG_FORMED (4):1"
+    },
+    {
+      "slot": 2,
+      "reference": "probe2:U1",
+      "source_body_volume_mm3": 17.245334911831428,
+      "placed_body_volume_mm3": 17.24533491183147,
+      "body_bounds_mm": {
+        "min": [
+          230.04999999999998,
+          125.42499999999998,
+          111.17928567016223
+        ],
+        "max": [
+          231.57,
+          128.575,
+          115.17928567016222
+        ]
+      },
+      "marked_face_normal": [
+        -1,
+        0,
+        0
+      ],
+      "nominal_magnet_face_gap_mm": 1.7,
+      "bend_center_radius_mm": 1,
+      "straight_before_bend_mm": 5.175,
+      "formed_neutral_length_mm": 10.4682963267949,
+      "stock_lead_length_mm": 15.3,
+      "pin_mapping": [
+        {
+          "pin": 1,
+          "net": "/3V3_PROBE",
+          "lead_center_yz_mm": [
+            134.75,
+            114.44928567016223
+          ],
+          "native_pad_center_yz_mm": [
+            134.75,
+            114.44928567016224
+          ],
+          "hole_diameter_mm": 0.75,
+          "lead_section_mm": [
+            0.435,
+            0.415
+          ],
+          "corner_to_hole_radial_clearance_mm": 0.07439644047350336,
+          "tail_end_x_mm": 235.75,
+          "pcb_back_x_mm": 233.85000000000002,
+          "tail_protrusion_mm": 1.8999999999999773,
+          "bounds_mm": {
+            "min": [
+              230.81,
+              128.575,
+              114.16578567016222
+            ],
+            "max": [
+              235.75,
+              134.9675,
+              114.73278567016223
+            ]
+          }
+        },
+        {
+          "pin": 2,
+          "net": "/GND",
+          "lead_center_yz_mm": [
+            134.75,
+            113.17928567016223
+          ],
+          "native_pad_center_yz_mm": [
+            134.75,
+            113.17928567016223
+          ],
+          "hole_diameter_mm": 0.75,
+          "lead_section_mm": [
+            0.435,
+            0.415
+          ],
+          "corner_to_hole_radial_clearance_mm": 0.07439644047350336,
+          "tail_end_x_mm": 235.75,
+          "pcb_back_x_mm": 233.85000000000002,
+          "tail_protrusion_mm": 1.8999999999999773,
+          "bounds_mm": {
+            "min": [
+              230.81,
+              128.575,
+              112.89578567016223
+            ],
+            "max": [
+              235.75,
+              134.9675,
+              113.46278567016222
+            ]
+          }
+        },
+        {
+          "pin": 3,
+          "net": "/HALL_OUT",
+          "lead_center_yz_mm": [
+            134.75,
+            111.90928567016223
+          ],
+          "native_pad_center_yz_mm": [
+            134.75,
+            111.90928567016222
+          ],
+          "hole_diameter_mm": 0.75,
+          "lead_section_mm": [
+            0.435,
+            0.415
+          ],
+          "corner_to_hole_radial_clearance_mm": 0.07439644047350336,
+          "tail_end_x_mm": 235.75,
+          "pcb_back_x_mm": 233.85000000000002,
+          "tail_protrusion_mm": 1.8999999999999773,
+          "bounds_mm": {
+            "min": [
+              230.81,
+              128.575,
+              111.62578567016223
+            ],
+            "max": [
+              235.75,
+              134.9675,
+              112.19278567016224
+            ]
+          }
+        }
+      ],
+      "old_path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-EC-DRV5023_LPG_90DEG_FORMED (5):1"
+    },
+    {
+      "slot": 3,
+      "reference": "probe3:U1",
+      "source_body_volume_mm3": 17.245334911831428,
+      "placed_body_volume_mm3": 17.245334911831527,
+      "body_bounds_mm": {
+        "min": [
+          350.05,
+          125.42499999999998,
+          111.17928567016223
+        ],
+        "max": [
+          351.57000000000005,
+          128.575,
+          115.17928567016222
+        ]
+      },
+      "marked_face_normal": [
+        -1,
+        0,
+        0
+      ],
+      "nominal_magnet_face_gap_mm": 1.7,
+      "bend_center_radius_mm": 1,
+      "straight_before_bend_mm": 5.175,
+      "formed_neutral_length_mm": 10.4682963267949,
+      "stock_lead_length_mm": 15.3,
+      "pin_mapping": [
+        {
+          "pin": 1,
+          "net": "/3V3_PROBE",
+          "lead_center_yz_mm": [
+            134.75,
+            114.44928567016223
+          ],
+          "native_pad_center_yz_mm": [
+            134.75,
+            114.44928567016224
+          ],
+          "hole_diameter_mm": 0.75,
+          "lead_section_mm": [
+            0.435,
+            0.415
+          ],
+          "corner_to_hole_radial_clearance_mm": 0.07439644047350336,
+          "tail_end_x_mm": 355.75,
+          "pcb_back_x_mm": 353.85,
+          "tail_protrusion_mm": 1.8999999999999773,
+          "bounds_mm": {
+            "min": [
+              350.81000000000006,
+              128.575,
+              114.16578567016222
+            ],
+            "max": [
+              355.75,
+              134.9675,
+              114.73278567016223
+            ]
+          }
+        },
+        {
+          "pin": 2,
+          "net": "/GND",
+          "lead_center_yz_mm": [
+            134.75,
+            113.17928567016223
+          ],
+          "native_pad_center_yz_mm": [
+            134.75,
+            113.17928567016223
+          ],
+          "hole_diameter_mm": 0.75,
+          "lead_section_mm": [
+            0.435,
+            0.415
+          ],
+          "corner_to_hole_radial_clearance_mm": 0.07439644047350336,
+          "tail_end_x_mm": 355.75,
+          "pcb_back_x_mm": 353.85,
+          "tail_protrusion_mm": 1.8999999999999773,
+          "bounds_mm": {
+            "min": [
+              350.81000000000006,
+              128.575,
+              112.89578567016223
+            ],
+            "max": [
+              355.75,
+              134.9675,
+              113.46278567016222
+            ]
+          }
+        },
+        {
+          "pin": 3,
+          "net": "/HALL_OUT",
+          "lead_center_yz_mm": [
+            134.75,
+            111.90928567016223
+          ],
+          "native_pad_center_yz_mm": [
+            134.75,
+            111.90928567016222
+          ],
+          "hole_diameter_mm": 0.75,
+          "lead_section_mm": [
+            0.435,
+            0.415
+          ],
+          "corner_to_hole_radial_clearance_mm": 0.07439644047350336,
+          "tail_end_x_mm": 355.75,
+          "pcb_back_x_mm": 353.85,
+          "tail_protrusion_mm": 1.8999999999999773,
+          "bounds_mm": {
+            "min": [
+              350.81000000000006,
+              128.575,
+              111.62578567016223
+            ],
+            "max": [
+              355.75,
+              134.9675,
+              112.19278567016224
+            ]
+          }
+        }
+      ],
+      "old_path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-EC-DRV5023_LPG_90DEG_FORMED (6):1"
+    }
+  ],
+  "status": "exported_pending_reopen_check",
+  "BOM_changed": false,
+  "electrical_CAD_changed": false,
+  "source_classification": "Exact TI-linked unformed STEP; unmodified package body and retained lead roots; custom bend and cut tails",
+  "magnetic_validation": false,
+  "forming_process_validation": false,
+  "components": [
+    {
+      "name": "AD-EC-HALL_TI_FORMED_SLOT1",
+      "evidence_class": "TI_BODY_WITH_PROJECT_FORMED_LEADS"
+    },
+    {
+      "name": "AD-EC-HALL_TI_FORMED_SLOT2",
+      "evidence_class": "TI_BODY_WITH_PROJECT_FORMED_LEADS"
+    },
+    {
+      "name": "AD-EC-HALL_TI_FORMED_SLOT3",
+      "evidence_class": "TI_BODY_WITH_PROJECT_FORMED_LEADS"
+    }
+  ],
+  "archive_export_ok": true,
+  "step_export_ok": true,
+  "cloud_save_requested": true
+}

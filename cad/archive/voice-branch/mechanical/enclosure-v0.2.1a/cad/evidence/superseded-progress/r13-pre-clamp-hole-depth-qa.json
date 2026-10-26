@@ -1,0 +1,2427 @@
+{
+  "revision": "R13",
+  "new_body_count": 57,
+  "other_body_count": 2226,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 222,
+    "interferences": [],
+    "errors": []
+  },
+  "cross_component_intersections": [
+    {
+      "a": "AD-R13_RIGHT_POST_S1:1/Right_support",
+      "b": "AD-R13_SCREW_CLAMP_133.5_S1:1/Wurth_source_1",
+      "volume_mm3": 0.1539537479891436,
+      "bounds_mm": {
+        "min": [
+          105.35999999999996,
+          132.51,
+          121.82928567016222
+        ],
+        "max": [
+          107.33999999999996,
+          134.49,
+          121.87928567016222
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_RIGHT_POST_S1:1/Right_support",
+      "b": "AD-R13_SCREW_CLAMP_138.5_S1:1/Wurth_source_1",
+      "volume_mm3": 0.1539537479891436,
+      "bounds_mm": {
+        "min": [
+          105.35999999999996,
+          137.51,
+          121.82928567016222
+        ],
+        "max": [
+          107.33999999999996,
+          139.49,
+          121.87928567016222
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_RIGHT_POST_S2:1/Right_support",
+      "b": "AD-R13_SCREW_CLAMP_133.5_S2:1/Wurth_source_1",
+      "volume_mm3": 0.1539537479891441,
+      "bounds_mm": {
+        "min": [
+          225.35999999999999,
+          132.51,
+          121.82928567016222
+        ],
+        "max": [
+          227.33999999999997,
+          134.49,
+          121.87928567016222
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_RIGHT_POST_S2:1/Right_support",
+      "b": "AD-R13_SCREW_CLAMP_138.5_S2:1/Wurth_source_1",
+      "volume_mm3": 0.1539537479891441,
+      "bounds_mm": {
+        "min": [
+          225.35999999999999,
+          137.51,
+          121.82928567016222
+        ],
+        "max": [
+          227.33999999999997,
+          139.49,
+          121.87928567016222
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_RIGHT_POST_S3:1/Right_support",
+      "b": "AD-R13_SCREW_CLAMP_133.5_S3:1/Wurth_source_1",
+      "volume_mm3": 0.1539537479891405,
+      "bounds_mm": {
+        "min": [
+          345.36000000000007,
+          132.51,
+          121.82928567016222
+        ],
+        "max": [
+          347.34000000000003,
+          134.49,
+          121.87928567016222
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_RIGHT_POST_S3:1/Right_support",
+      "b": "AD-R13_SCREW_CLAMP_138.5_S3:1/Wurth_source_1",
+      "volume_mm3": 0.1539537479891405,
+      "bounds_mm": {
+        "min": [
+          345.36000000000007,
+          137.51,
+          121.82928567016222
+        ],
+        "max": [
+          347.34000000000003,
+          139.49,
+          121.87928567016222
+        ]
+      }
+    }
+  ],
+  "same_component_intersections": [
+    {
+      "a": "AD-R13_SCREW_COVER_128.8_S1:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_COVER_128.8_S1:1/Wurth_source_1",
+      "volume_mm3": 1.5913671992307654,
+      "bounds_mm": {
+        "min": [
+          113.05999999999997,
+          128.2,
+          107.41014010758963
+        ],
+        "max": [
+          114.04999999999995,
+          129.8,
+          109.02928567016224
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_COVER_138.5_S1:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_COVER_138.5_S1:1/Wurth_source_1",
+      "volume_mm3": 1.591367199230765,
+      "bounds_mm": {
+        "min": [
+          113.05999999999997,
+          128.2,
+          117.11014010758961
+        ],
+        "max": [
+          114.04999999999995,
+          129.8,
+          118.72928567016223
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_CLAMP_133.5_S1:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_CLAMP_133.5_S1:1/Wurth_source_1",
+      "volume_mm3": 1.5913671992307783,
+      "bounds_mm": {
+        "min": [
+          105.54999999999995,
+          132.7,
+          119.63928567016222
+        ],
+        "max": [
+          107.16914556257258,
+          134.3,
+          120.62928567016222
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_CLAMP_138.5_S1:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_CLAMP_138.5_S1:1/Wurth_source_1",
+      "volume_mm3": 1.5913671992307823,
+      "bounds_mm": {
+        "min": [
+          105.54999999999995,
+          137.7,
+          119.63928567016222
+        ],
+        "max": [
+          107.16914556257257,
+          139.3,
+          120.62928567016222
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_COVER_128.8_S2:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_COVER_128.8_S2:1/Wurth_source_1",
+      "volume_mm3": 1.5913671992307503,
+      "bounds_mm": {
+        "min": [
+          233.05999999999997,
+          128.2,
+          107.41014010758963
+        ],
+        "max": [
+          234.04999999999998,
+          129.8,
+          109.02928567016224
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_COVER_138.5_S2:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_COVER_138.5_S2:1/Wurth_source_1",
+      "volume_mm3": 1.5913671992307454,
+      "bounds_mm": {
+        "min": [
+          233.05999999999997,
+          128.2,
+          117.11014010758961
+        ],
+        "max": [
+          234.04999999999998,
+          129.8,
+          118.72928567016223
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_CLAMP_133.5_S2:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_CLAMP_133.5_S2:1/Wurth_source_1",
+      "volume_mm3": 1.591367199230777,
+      "bounds_mm": {
+        "min": [
+          225.55,
+          132.7,
+          119.63928567016222
+        ],
+        "max": [
+          227.16914556257262,
+          134.3,
+          120.62928567016222
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_CLAMP_138.5_S2:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_CLAMP_138.5_S2:1/Wurth_source_1",
+      "volume_mm3": 1.5913671992307803,
+      "bounds_mm": {
+        "min": [
+          225.55,
+          137.7,
+          119.63928567016222
+        ],
+        "max": [
+          227.16914556257262,
+          139.3,
+          120.62928567016222
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_COVER_128.8_S3:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_COVER_128.8_S3:1/Wurth_source_1",
+      "volume_mm3": 1.5913671992307887,
+      "bounds_mm": {
+        "min": [
+          353.05999999999995,
+          128.2,
+          107.41014010758963
+        ],
+        "max": [
+          354.05,
+          129.8,
+          109.02928567016224
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_COVER_138.5_S3:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_COVER_138.5_S3:1/Wurth_source_1",
+      "volume_mm3": 1.5913671992307892,
+      "bounds_mm": {
+        "min": [
+          353.05999999999995,
+          128.2,
+          117.11014010758961
+        ],
+        "max": [
+          354.05,
+          129.8,
+          118.72928567016223
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_CLAMP_133.5_S3:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_CLAMP_133.5_S3:1/Wurth_source_1",
+      "volume_mm3": 1.5913671992307945,
+      "bounds_mm": {
+        "min": [
+          345.55000000000007,
+          132.7,
+          119.63928567016222
+        ],
+        "max": [
+          347.1691455625727,
+          134.3,
+          120.62928567016222
+        ]
+      }
+    },
+    {
+      "a": "AD-R13_SCREW_CLAMP_138.5_S3:1/Wurth_source_0",
+      "b": "AD-R13_SCREW_CLAMP_138.5_S3:1/Wurth_source_1",
+      "volume_mm3": 1.591367199230768,
+      "bounds_mm": {
+        "min": [
+          345.55000000000007,
+          137.7,
+          119.63928567016222
+        ],
+        "max": [
+          347.1691455625727,
+          139.3,
+          120.62928567016222
+        ]
+      }
+    }
+  ],
+  "new_pair_errors": [],
+  "physical_validation": false,
+  "whole_enclosure_removal_sequence_verified": false,
+  "printed_parts": [
+    {
+      "name": "AD-R13_CARRIAGE_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ],
+      "lump_bounds": [
+        [
+          {
+            "min": [
+              101.44999999999996,
+              124.5,
+              105.42928567016224
+            ],
+            "max": [
+              116.14999999999998,
+              151.5,
+              123.92928567016222
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "AD-R13_COVER_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ],
+      "lump_bounds": [
+        [
+          {
+            "min": [
+              111.76999999999995,
+              124.5,
+              105.42928567016224
+            ],
+            "max": [
+              117.45000000000002,
+              151.5,
+              120.92928567016224
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "AD-R13_RIGHT_POST_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ],
+      "lump_bounds": [
+        [
+          {
+            "min": [
+              97.54999795854117,
+              116.99999988079031,
+              78.43232378088588
+            ],
+            "max": [
+              109.04999999999995,
+              141.1,
+              146.00000011919994
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "AD-R13_CARRIAGE_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ],
+      "lump_bounds": [
+        [
+          {
+            "min": [
+              221.45,
+              124.5,
+              105.42928567016224
+            ],
+            "max": [
+              236.15000000000003,
+              151.5,
+              123.92928567016222
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "AD-R13_COVER_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ],
+      "lump_bounds": [
+        [
+          {
+            "min": [
+              231.76999999999998,
+              124.5,
+              105.42928567016224
+            ],
+            "max": [
+              237.45000000000002,
+              151.5,
+              120.92928567016224
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "AD-R13_RIGHT_POST_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ],
+      "lump_bounds": [
+        [
+          {
+            "min": [
+              217.54999795854118,
+              116.99999988079031,
+              78.43232378088588
+            ],
+            "max": [
+              229.04999999999998,
+              141.1,
+              146.00000011919994
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "AD-R13_CARRIAGE_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ],
+      "lump_bounds": [
+        [
+          {
+            "min": [
+              341.45000000000005,
+              124.5,
+              105.42928567016224
+            ],
+            "max": [
+              356.15000000000003,
+              151.5,
+              123.92928567016222
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "AD-R13_COVER_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ],
+      "lump_bounds": [
+        [
+          {
+            "min": [
+              351.77,
+              124.5,
+              105.42928567016224
+            ],
+            "max": [
+              357.45000000000005,
+              151.5,
+              120.92928567016224
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "name": "AD-R13_RIGHT_POST_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ],
+      "lump_bounds": [
+        [
+          {
+            "min": [
+              337.5499979585412,
+              116.99999988079031,
+              78.43232378088588
+            ],
+            "max": [
+              349.05,
+              141.1,
+              146.00000011919994
+            ]
+          }
+        ]
+      ]
+    }
+  ],
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_invariants_pass": true,
+  "connected_printed_parts_pass": true,
+  "screw_source_overlap_checks": [
+    {
+      "path": "AD-R13_SCREW_CLAMP_133.5_S1:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.5913671992307783
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_CLAMP_133.5_S2:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.591367199230777
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_CLAMP_133.5_S3:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.5913671992307945
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_CLAMP_138.5_S1:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.5913671992307823
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_CLAMP_138.5_S2:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.5913671992307803
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_CLAMP_138.5_S3:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.591367199230768
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_COVER_128.8_S1:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.5913671992307654
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_COVER_128.8_S2:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.5913671992307503
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_COVER_128.8_S3:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.5913671992307887
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_COVER_138.5_S1:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.591367199230765
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_COVER_138.5_S2:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.5913671992307454
+      ],
+      "pass": true
+    },
+    {
+      "path": "AD-R13_SCREW_COVER_138.5_S3:1",
+      "numerical_overlap_tolerance_mm3": 0.001,
+      "source_overlap_volumes_mm3": [
+        1.5910419934734696
+      ],
+      "placed_overlap_volumes_mm3": [
+        1.5913671992307892
+      ],
+      "pass": true
+    }
+  ],
+  "screw_source_overlap_pass": true,
+  "service_extraction": [
+    {
+      "slot": 1,
+      "method": "sampled +X extraction after removing two cover screws; cover then soldered probe subassembly",
+      "step_mm": 0.5,
+      "travel_mm": 8,
+      "moving_probe_paths": [
+        "AD-EC-HALL_TI_FORMED_SLOT1:1",
+        "AD-EC-HEADER_probe1_J1_WURTH_FACTORY:1",
+        "AD-MA-105_COMPACT_FLIP_SLOT1:1+C_0805_2012Metric (41):1",
+        "AD-MA-105_COMPACT_FLIP_SLOT1:1+hall_probe_PCB (4):1",
+        "AD-MA-105_COMPACT_FLIP_SLOT1:1+hall_probe_pad (4):1"
+      ],
+      "cover_samples": [
+        {
+          "travel_mm": 0.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "probe_samples": [
+        {
+          "travel_mm": 0.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "slot": 2,
+      "method": "sampled +X extraction after removing two cover screws; cover then soldered probe subassembly",
+      "step_mm": 0.5,
+      "travel_mm": 8,
+      "moving_probe_paths": [
+        "AD-EC-HALL_TI_FORMED_SLOT2:1",
+        "AD-EC-HEADER_probe2_J1_WURTH_FACTORY:1",
+        "AD-MA-105_COMPACT_FLIP_SLOT2:1+C_0805_2012Metric (42):1",
+        "AD-MA-105_COMPACT_FLIP_SLOT2:1+hall_probe_PCB (5):1",
+        "AD-MA-105_COMPACT_FLIP_SLOT2:1+hall_probe_pad (5):1"
+      ],
+      "cover_samples": [
+        {
+          "travel_mm": 0.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "probe_samples": [
+        {
+          "travel_mm": 0.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "slot": 3,
+      "method": "sampled +X extraction after removing two cover screws; cover then soldered probe subassembly",
+      "step_mm": 0.5,
+      "travel_mm": 8,
+      "moving_probe_paths": [
+        "AD-EC-HALL_TI_FORMED_SLOT3:1",
+        "AD-EC-HEADER_probe3_J1_WURTH_FACTORY:1",
+        "AD-MA-105_COMPACT_FLIP_SLOT3:1+C_0805_2012Metric (43):1",
+        "AD-MA-105_COMPACT_FLIP_SLOT3:1+hall_probe_PCB (6):1",
+        "AD-MA-105_COMPACT_FLIP_SLOT3:1+hall_probe_pad (6):1"
+      ],
+      "cover_samples": [
+        {
+          "travel_mm": 0.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "probe_samples": [
+        {
+          "travel_mm": 0.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 0.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 1.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 2.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 3.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 4.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 5.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 6.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.0,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 7.5,
+          "interferences": [],
+          "errors": []
+        },
+        {
+          "travel_mm": 8.0,
+          "interferences": [],
+          "errors": []
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "service_extraction_pass": true,
+  "tool_access": [
+    {
+      "slot": 1,
+      "axis": "x",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        119.05,
+        129.0,
+        108.22928567016223
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 0,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 11,
+        "interferences": [
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+axle_04 (5):1/axle_04/eje-pala",
+            "volume_mm3": 2.3248355833714753,
+            "bounds_mm": {
+              "min": [
+                135.7008450670258,
+                127.00000000000001,
+                107.43232348286269
+              ],
+              "max": [
+                139.05,
+                127.44999988824094,
+                109.33232348286269
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+axle_04 (5):1/axle_04/eje",
+            "volume_mm3": 8.012760789067517,
+            "bounds_mm": {
+              "min": [
+                130.5008450521246,
+                127.03990578746684,
+                106.32276288696696
+              ],
+              "max": [
+                139.05,
+                128.39999988079032,
+                107.83175494431332
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+axle_04 (5):1/axle_04/eje-muesca",
+            "volume_mm3": 0.04833034924065049,
+            "bounds_mm": {
+              "min": [
+                127.54999795854107,
+                128.12197557128772,
+                106.32276288696696
+              ],
+              "max": [
+                130.50084505212462,
+                128.3999998807903,
+                106.43232348286267
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flapholder_24_07 (5):1/Keyed_drum_16mm",
+            "volume_mm3": 16.173834060952803,
+            "bounds_mm": {
+              "min": [
+                136.04999795854107,
+                127.41445692507486,
+                106.22928567016224
+              ],
+              "max": [
+                137.54999795854107,
+                131.0,
+                110.22928567016223
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+bearing_33 (5):1/bearing_33/\u5b9e\u4f531",
+            "volume_mm3": 1.125958889291779,
+            "bounds_mm": {
+              "min": [
+                131.5499979585412,
+                129.52009234199284,
+                108.54046437045086
+              ],
+              "max": [
+                135.5499979585412,
+                130.9756436461282,
+                110.16047803649977
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+bearing_33 (5):1/bearing_33/\u5b9e\u4f532",
+            "volume_mm3": 5.848633017690672,
+            "bounds_mm": {
+              "min": [
+                131.5499979585412,
+                127.00000000000001,
+                106.22931234864764
+              ],
+              "max": [
+                135.5499979585412,
+                128.9999998807903,
+                108.43229712475222
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+bearing_33 (5):1/bearing_33/\u5b9e\u4f533",
+            "volume_mm3": 38.38806634316716,
+            "bounds_mm": {
+              "min": [
+                131.5499979585412,
+                127.01033009036544,
+                106.22928567016224
+              ],
+              "max": [
+                135.5499979585412,
+                131.0,
+                110.22928567016223
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-GEAR_R05_DRUM_60T (1):1/DRUM_60T",
+            "volume_mm3": 24.5008271828539,
+            "bounds_mm": {
+              "min": [
+                129.0248956233777,
+                127.00000000000001,
+                106.22928567016224
+              ],
+              "max": [
+                131.0248956233777,
+                131.0,
+                110.22928567016223
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 1,
+      "axis": "x",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        119.05,
+        129.0,
+        117.92928567016222
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 0,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 7,
+        "interferences": [
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+support L_00 (5):1/support L_00/sujeta L",
+            "volume_mm3": 1.362105600397973,
+            "bounds_mm": {
+              "min": [
+                131.5499979585412,
+                127.70207116077928,
+                115.92928567016223
+              ],
+              "max": [
+                134.54999803304702,
+                129.7078260942685,
+                116.40764815474697
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_31 (5):1/Tall_leaf_82x30_preserved_hinge",
+            "volume_mm3": 2.432619871888681,
+            "bounds_mm": {
+              "min": [
+                136.47902582333114,
+                127.72409317794379,
+                116.11540899345658
+              ],
+              "max": [
+                139.05,
+                130.81387667670563,
+                119.2051924922184
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-GEAR_R05_DRUM_60T (1):1/DRUM_60T",
+            "volume_mm3": 25.13274122871721,
+            "bounds_mm": {
+              "min": [
+                129.02489562337757,
+                127.00000000000001,
+                115.92928567016223
+              ],
+              "max": [
+                131.02489562337755,
+                131.0,
+                119.92928567016222
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 1,
+      "axis": "z",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        106.35,
+        133.5,
+        125.62928567016222
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 1,
+      "axis": "z",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        106.35,
+        138.5,
+        125.62928567016222
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 2,
+      "axis": "x",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        239.05,
+        129.0,
+        108.22928567016223
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 0,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 11,
+        "interferences": [
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+axle_04 (6):1/axle_04/eje-pala",
+            "volume_mm3": 2.3248355833714895,
+            "bounds_mm": {
+              "min": [
+                255.7008450670258,
+                127.00000000000001,
+                107.43232348286269
+              ],
+              "max": [
+                259.05,
+                127.44999988824094,
+                109.33232348286269
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+axle_04 (6):1/axle_04/eje",
+            "volume_mm3": 8.012760789067533,
+            "bounds_mm": {
+              "min": [
+                250.5008450521246,
+                127.03990578746684,
+                106.32276288696696
+              ],
+              "max": [
+                259.05,
+                128.39999988079032,
+                107.83175494431332
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+axle_04 (6):1/axle_04/eje-muesca",
+            "volume_mm3": 0.048330349240658085,
+            "bounds_mm": {
+              "min": [
+                247.5499979585411,
+                128.12197557128772,
+                106.32276288696696
+              ],
+              "max": [
+                250.5008450521246,
+                128.3999998807903,
+                106.43232348286267
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flapholder_24_07 (6):1/Keyed_drum_16mm",
+            "volume_mm3": 16.17383406095299,
+            "bounds_mm": {
+              "min": [
+                256.04999795854104,
+                127.41445692507486,
+                106.22928567016224
+              ],
+              "max": [
+                257.5499979585411,
+                131.0,
+                110.22928567016223
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+bearing_33 (6):1/bearing_33/\u5b9e\u4f531",
+            "volume_mm3": 1.1259588892917842,
+            "bounds_mm": {
+              "min": [
+                251.54999795854124,
+                129.52009234199284,
+                108.54046437045086
+              ],
+              "max": [
+                255.54999795854118,
+                130.9756436461282,
+                110.16047803649977
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+bearing_33 (6):1/bearing_33/\u5b9e\u4f532",
+            "volume_mm3": 5.848633017690697,
+            "bounds_mm": {
+              "min": [
+                251.5499979585412,
+                127.00000000000001,
+                106.22931234864764
+              ],
+              "max": [
+                255.5499979585412,
+                128.9999998807903,
+                108.43229712475222
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+bearing_33 (6):1/bearing_33/\u5b9e\u4f533",
+            "volume_mm3": 38.38806634316733,
+            "bounds_mm": {
+              "min": [
+                251.5499979585412,
+                127.01033009036544,
+                106.22928567016224
+              ],
+              "max": [
+                255.5499979585412,
+                131.0,
+                110.22928567016223
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-GEAR_R05_DRUM_60T (2):1/DRUM_60T",
+            "volume_mm3": 24.500827182853882,
+            "bounds_mm": {
+              "min": [
+                249.0248956233777,
+                127.00000000000001,
+                106.22928567016224
+              ],
+              "max": [
+                251.02489562337766,
+                131.0,
+                110.22928567016223
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 2,
+      "axis": "x",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        239.05,
+        129.0,
+        117.92928567016222
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 0,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 7,
+        "interferences": [
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+support L_00 (6):1/support L_00/sujeta L",
+            "volume_mm3": 1.3621056003979772,
+            "bounds_mm": {
+              "min": [
+                251.5499979585412,
+                127.70207116077928,
+                115.92928567016223
+              ],
+              "max": [
+                254.54999803304702,
+                129.7078260942685,
+                116.40764815474697
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_31 (6):1/Tall_leaf_82x30_preserved_hinge",
+            "volume_mm3": 2.432619871888726,
+            "bounds_mm": {
+              "min": [
+                256.47902582333114,
+                127.72409317794379,
+                116.11540899345658
+              ],
+              "max": [
+                259.05,
+                130.81387667670563,
+                119.2051924922184
+              ]
+            }
+          },
+          {
+            "a": "tool_d4_by20/",
+            "b": "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-GEAR_R05_DRUM_60T (2):1/DRUM_60T",
+            "volume_mm3": 25.13274122871721,
+            "bounds_mm": {
+              "min": [
+                249.02489562337757,
+                127.00000000000001,
+                115.92928567016223
+              ],
+              "max": [
+                251.02489562337755,
+                131.0,
+                119.92928567016222
+              ]
+            }
+          }
+        ],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 2,
+      "axis": "z",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        226.35000000000002,
+        133.5,
+        125.62928567016222
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 2,
+      "axis": "z",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        226.35000000000002,
+        138.5,
+        125.62928567016222
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 3,
+      "axis": "x",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        359.05,
+        129.0,
+        108.22928567016223
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 0,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 0,
+        "interferences": [],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 3,
+      "axis": "x",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        359.05,
+        129.0,
+        117.92928567016222
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 0,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 0,
+        "interferences": [],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 3,
+      "axis": "z",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        346.35,
+        133.5,
+        125.62928567016222
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "removed_module_pass": true
+    },
+    {
+      "slot": 3,
+      "axis": "z",
+      "diameter_mm": 4,
+      "length_mm": 20,
+      "start_mm": [
+        346.35,
+        138.5,
+        125.62928567016222
+      ],
+      "removed_module": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "whole_device": {
+        "threshold_mm3": 0.005,
+        "broad_phase_pairs": 1,
+        "interferences": [],
+        "errors": []
+      },
+      "removed_module_pass": true
+    }
+  ],
+  "removed_module_tool_access_pass": true,
+  "head_capture": [
+    {
+      "slot": 1,
+      "method": "head-only 0.5 mm displacement in six directions against closed enclosure; not force/fit validation",
+      "samples": [
+        {
+          "displacement_mm": [
+            -0.5,
+            0,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT1:1/",
+              "b": "AD-R13_CARRIAGE_S1:1/Carriage",
+              "volume_mm3": 0.6929999999999538,
+              "bounds_mm": {
+                "min": [
+                  109.75999999999993,
+                  125.42499999999998,
+                  111.17928567016223
+                ],
+                "max": [
+                  110.50999999999996,
+                  128.575,
+                  115.17928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0.5,
+            0,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT1:1/",
+              "b": "AD-R13_COVER_S1:1/Rear_cover",
+              "volume_mm3": 1.200000000000108,
+              "bounds_mm": {
+                "min": [
+                  111.76999999999995,
+                  126.0,
+                  112.17928567016223
+                ],
+                "max": [
+                  112.07,
+                  127.99999999999999,
+                  114.17928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            -0.5,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT1:1/",
+              "b": "AD-R13_CARRIAGE_S1:1/Carriage",
+              "volume_mm3": 0.9715730367684811,
+              "bounds_mm": {
+                "min": [
+                  110.04999999999997,
+                  124.92499999999998,
+                  111.17928567016223
+                ],
+                "max": [
+                  111.56999999999998,
+                  125.18874999999997,
+                  115.17928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            0.5,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT1:1/",
+              "b": "AD-R13_CARRIAGE_S1:1/Carriage",
+              "volume_mm3": 0.3368988750000137,
+              "bounds_mm": {
+                "min": [
+                  110.04999999999997,
+                  128.81125,
+                  111.33928567016224
+                ],
+                "max": [
+                  110.64999999999996,
+                  129.07500000000002,
+                  115.01928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            0,
+            -0.5
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT1:1/",
+              "b": "AD-R13_CARRIAGE_S1:1/Carriage",
+              "volume_mm3": 0.8739951658397841,
+              "bounds_mm": {
+                "min": [
+                  110.04999999999997,
+                  125.42499999999998,
+                  110.67928567016223
+                ],
+                "max": [
+                  111.5641934729198,
+                  128.575,
+                  111.63928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            0,
+            0.5
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT1:1/",
+              "b": "AD-R13_CARRIAGE_S1:1/Carriage",
+              "volume_mm3": 0.9646397798618873,
+              "bounds_mm": {
+                "min": [
+                  110.04999999999997,
+                  125.42500000000001,
+                  114.71928567016222
+                ],
+                "max": [
+                  111.56996850198398,
+                  128.575,
+                  115.67928567016223
+                ]
+              }
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "bounded_within_0_5mm": true
+    },
+    {
+      "slot": 2,
+      "method": "head-only 0.5 mm displacement in six directions against closed enclosure; not force/fit validation",
+      "samples": [
+        {
+          "displacement_mm": [
+            -0.5,
+            0,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT2:1/",
+              "b": "AD-R13_CARRIAGE_S2:1/Carriage",
+              "volume_mm3": 0.6930000000001302,
+              "bounds_mm": {
+                "min": [
+                  229.75999999999996,
+                  125.42499999999998,
+                  111.17928567016223
+                ],
+                "max": [
+                  230.51000000000002,
+                  128.575,
+                  115.17928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0.5,
+            0,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT2:1/",
+              "b": "AD-R13_COVER_S2:1/Rear_cover",
+              "volume_mm3": 1.200000000000037,
+              "bounds_mm": {
+                "min": [
+                  231.76999999999998,
+                  126.0,
+                  112.17928567016223
+                ],
+                "max": [
+                  232.07,
+                  127.99999999999999,
+                  114.17928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            -0.5,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT2:1/",
+              "b": "AD-R13_CARRIAGE_S2:1/Carriage",
+              "volume_mm3": 0.9715730367684882,
+              "bounds_mm": {
+                "min": [
+                  230.04999999999998,
+                  124.92499999999998,
+                  111.17928567016223
+                ],
+                "max": [
+                  231.57,
+                  125.18874999999997,
+                  115.17928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            0.5,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT2:1/",
+              "b": "AD-R13_CARRIAGE_S2:1/Carriage",
+              "volume_mm3": 0.3368988750000137,
+              "bounds_mm": {
+                "min": [
+                  230.04999999999998,
+                  128.81125,
+                  111.33928567016224
+                ],
+                "max": [
+                  230.64999999999998,
+                  129.07500000000002,
+                  115.01928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            0,
+            -0.5
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT2:1/",
+              "b": "AD-R13_CARRIAGE_S2:1/Carriage",
+              "volume_mm3": 0.8739951658398603,
+              "bounds_mm": {
+                "min": [
+                  230.04999999999998,
+                  125.42499999999998,
+                  110.67928567016223
+                ],
+                "max": [
+                  231.56419347291978,
+                  128.575,
+                  111.63928567016225
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            0,
+            0.5
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT2:1/",
+              "b": "AD-R13_CARRIAGE_S2:1/Carriage",
+              "volume_mm3": 0.9646397798619055,
+              "bounds_mm": {
+                "min": [
+                  230.04999999999998,
+                  125.42500000000001,
+                  114.71928567016221
+                ],
+                "max": [
+                  231.569968501984,
+                  128.575,
+                  115.67928567016223
+                ]
+              }
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "bounded_within_0_5mm": true
+    },
+    {
+      "slot": 3,
+      "method": "head-only 0.5 mm displacement in six directions against closed enclosure; not force/fit validation",
+      "samples": [
+        {
+          "displacement_mm": [
+            -0.5,
+            0,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT3:1/",
+              "b": "AD-R13_CARRIAGE_S3:1/Carriage",
+              "volume_mm3": 0.6929999999998873,
+              "bounds_mm": {
+                "min": [
+                  349.76,
+                  125.42499999999998,
+                  111.17928567016223
+                ],
+                "max": [
+                  350.51,
+                  128.575,
+                  115.17928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0.5,
+            0,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT3:1/",
+              "b": "AD-R13_COVER_S3:1/Rear_cover",
+              "volume_mm3": 1.200000000000037,
+              "bounds_mm": {
+                "min": [
+                  351.77,
+                  126.0,
+                  112.17928567016223
+                ],
+                "max": [
+                  352.07,
+                  127.99999999999999,
+                  114.17928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            -0.5,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT3:1/",
+              "b": "AD-R13_CARRIAGE_S3:1/Carriage",
+              "volume_mm3": 0.9715730367685279,
+              "bounds_mm": {
+                "min": [
+                  350.05,
+                  124.92499999999998,
+                  111.17928567016223
+                ],
+                "max": [
+                  351.57000000000005,
+                  125.18874999999997,
+                  115.17928567016222
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            0.5,
+            0
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT3:1/",
+              "b": "AD-R13_CARRIAGE_S3:1/Carriage",
+              "volume_mm3": 0.33689887500003857,
+              "bounds_mm": {
+                "min": [
+                  350.05,
+                  128.81125,
+                  111.33928567016213
+                ],
+                "max": [
+                  350.6500000000001,
+                  129.07500000000002,
+                  115.01928567016225
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            0,
+            -0.5
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT3:1/",
+              "b": "AD-R13_CARRIAGE_S3:1/Carriage",
+              "volume_mm3": 0.8739951658398741,
+              "bounds_mm": {
+                "min": [
+                  350.05,
+                  125.42499999999998,
+                  110.67928567016223
+                ],
+                "max": [
+                  351.5641934729199,
+                  128.575,
+                  111.63928567016221
+                ]
+              }
+            }
+          ],
+          "errors": []
+        },
+        {
+          "displacement_mm": [
+            0,
+            0,
+            0.5
+          ],
+          "contacts": [
+            {
+              "a": "AD-EC-HALL_TI_FORMED_SLOT3:1/",
+              "b": "AD-R13_CARRIAGE_S3:1/Carriage",
+              "volume_mm3": 0.9646397798618304,
+              "bounds_mm": {
+                "min": [
+                  350.05,
+                  125.42500000000001,
+                  114.71928567016224
+                ],
+                "max": [
+                  351.569968501984,
+                  128.575,
+                  115.67928567016223
+                ]
+              }
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "bounded_within_0_5mm": true
+    }
+  ],
+  "head_capture_pass": true
+}

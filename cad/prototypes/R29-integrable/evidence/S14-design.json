@@ -1,0 +1,32 @@
+{
+  "revision": "R29",
+  "compatible_with": "B3",
+  "beam_thickness_mm": 1.4,
+  "other_dimensions_unchanged": true,
+  "physical_tested": false,
+  "generator_sha256": "e67c4f18d3aad05aa181728e42c47cc7858e2d9322703dc5ef7857188fdbf95d",
+  "world_transform": "(cx-x,29+z,35+y)",
+  "parts": [
+    {
+      "name": "S14_return_spring",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "Interchangeable with B3_09; use only one return spring at a time.",
+      "turn": null,
+      "bounds_mm": {
+        "min": [
+          -18.0,
+          -0.9999999999999987,
+          -10.0
+        ],
+        "max": [
+          15.7,
+          32.0,
+          -0.5000000000000004
+        ]
+      },
+      "volume_mm3": 1950.8886307460932
+    }
+  ]
+}

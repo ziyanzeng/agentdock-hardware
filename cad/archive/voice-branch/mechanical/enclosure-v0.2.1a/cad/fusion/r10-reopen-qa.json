@@ -1,0 +1,469 @@
+{
+  "revision": "R10",
+  "scope": "86 manufacturer-linked resistor instances against visible assembly; source overlap classification; native placement and compact invariants",
+  "new_body_count": 774,
+  "other_body_count": 1415,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 614,
+    "interferences": [],
+    "errors": []
+  },
+  "new_cross_component_interferences": [],
+  "new_pair_check_errors": [],
+  "source_internal_intersections": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 6,
+    "interferences": [],
+    "errors": []
+  },
+  "placed_internal_intersection_count": 0,
+  "physical_validation": false,
+  "internal_overlaps_match_source": true,
+  "placements": [
+    {
+      "reference": "mainboard:R1",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R2",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R3",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R4",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R5",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R6",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R7",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R8",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R9",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R10",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R11",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R12",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R13",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R14",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R15",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R16",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R17",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R21",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R22",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R23",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R24",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R25",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R26",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R27",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R28",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R29",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R30",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R31",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R35",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R36",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R37",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R38",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R39",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R40",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R41",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R42",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R43",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R44",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R45",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R46",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R49",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R50",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R51",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R52",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R53",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R54",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R55",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R56",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R57",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R58",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R59",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:R60",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "voice-a:R1",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R2",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R3",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R4",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R5",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R6",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R7",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R8",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R9",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R10",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R11",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R12",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R13",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R14",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R15",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R16",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R17",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R18",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R19",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R20",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R21",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R22",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R23",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R24",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R25",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R26",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R27",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R28",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R29",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R30",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R31",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:R32",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "mic-a:R1",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mic-a:R2",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    }
+  ],
+  "placements_pass": true,
+  "source_instance_counts_pass": true,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_invariants_pass": true
+}

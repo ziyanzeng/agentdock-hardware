@@ -1,0 +1,483 @@
+{
+  "revision": "R29",
+  "cap_mm": [
+    24,
+    24,
+    6
+  ],
+  "stroke_mm": 8,
+  "stable_difference_mm": 5.5,
+  "lid_opening_mm": [
+    24.8,
+    24.8
+  ],
+  "cap_top_global_z_mm": {
+    "released": 76,
+    "latched": 70.5,
+    "full_press": 68
+  },
+  "guide_low_global_z_mm": 32,
+  "main_mechanism_width_mm": 34,
+  "depth_including_wire_reserve_mm": 47.3,
+  "nominal_NKK_travel_mm": {
+    "pretravel": 1.1,
+    "overtravel": 0.57,
+    "total": 1.67,
+    "design_depression": 1.3,
+    "mechanical_guard_limit": 1.4
+  },
+  "detector": "NKK FB15ANEP4 gold contact NO; existing J5/J6/J7 two-wire interface unchanged",
+  "path": [
+    [
+      -3,
+      19.77371993328519
+    ],
+    [
+      -5,
+      27.364916731037084
+    ],
+    [
+      0,
+      25.5
+    ],
+    [
+      5,
+      27.364916731037084
+    ],
+    [
+      6,
+      21.078784028338912
+    ],
+    [
+      -3,
+      19.77371993328519
+    ]
+  ],
+  "physical_tested": false,
+  "automatic_branch_choice_verified": false,
+  "fasteners_additional": "four M2.5x20 screws into trial 2.0 mm printed pilots; confirm pilot fit, do not force or strip",
+  "spring_free_shape_only": true,
+  "world_transform": "(cx-x,29+z,35+y)",
+  "parts": [
+    {
+      "name": "B3_01_guide",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -17.0,
+          -3.0000000000000004,
+          0.0
+        ],
+        "max": [
+          17.0,
+          32.800000000000004,
+          7.7
+        ]
+      },
+      "volume_mm3": 3374.725941978443
+    },
+    {
+      "name": "B3_02_slider_and_cap",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "24x24 cap; 8 mm downward travel; nominal latch difference 5.5 mm. Groove and force path are experimental.",
+      "bounds_mm": {
+        "min": [
+          -12.0,
+          10.0,
+          -3.0
+        ],
+        "max": [
+          12.0,
+          41.0,
+          28.0
+        ]
+      },
+      "volume_mm3": 7248.0046462331475
+    },
+    {
+      "name": "B3_03_keeper_L",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -17.0,
+          0.0,
+          5.6
+        ],
+        "max": [
+          -9.8,
+          32.8,
+          7.199999999999998
+        ]
+      },
+      "volume_mm3": 350.4864448019244
+    },
+    {
+      "name": "B3_03_keeper_R",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          9.8,
+          0.0,
+          5.6
+        ],
+        "max": [
+          17.0,
+          32.8,
+          7.199999999999998
+        ]
+      },
+      "volume_mm3": 350.4864448019244
+    },
+    {
+      "name": "B3_04_follower_arm",
+      "qty": 1,
+      "printed": true,
+      "flip": true,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -4.5,
+          -2.8,
+          7.7
+        ],
+        "max": [
+          2.8000000000000003,
+          21.273719933285193,
+          10.4
+        ]
+      },
+      "volume_mm3": 93.56943929775625
+    },
+    {
+      "name": "B3_05_follower_pin",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -5.5,
+          17.27371993328519,
+          4.200000000000001
+        ],
+        "max": [
+          -0.5000000000000004,
+          22.273719933285186,
+          11.200000000000001
+        ]
+      },
+      "volume_mm3": 36.83265185275757
+    },
+    {
+      "name": "B3_06_detector_spacer_L",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -15.999999999999998,
+          15.0,
+          7.600000000000001
+        ],
+        "max": [
+          -12.0,
+          25.0,
+          18.5
+        ]
+      },
+      "volume_mm3": 271.29390968762425
+    },
+    {
+      "name": "B3_06_detector_spacer_R",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          12.0,
+          15.0,
+          7.600000000000001
+        ],
+        "max": [
+          15.999999999999998,
+          25.0,
+          18.5
+        ]
+      },
+      "volume_mm3": 271.29390968762425
+    },
+    {
+      "name": "B3_07_detector_mount",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "2 mm panel; NKK M5x0.5 bushing and original nut; do not print a replacement electrical switch.",
+      "bounds_mm": {
+        "min": [
+          -16.0,
+          15.0,
+          18.5
+        ],
+        "max": [
+          16.0,
+          25.0,
+          20.5
+        ]
+      },
+      "volume_mm3": 520.0267771820571
+    },
+    {
+      "name": "B3_08_switch_overtravel_guard",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "Guard limits follower normal lift; set shim after real switch continuity measurement. Not a button hard stop.",
+      "bounds_mm": {
+        "min": [
+          -16.0,
+          16.5,
+          11.3
+        ],
+        "max": [
+          16.0,
+          23.5,
+          12.900000000000002
+        ]
+      },
+      "volume_mm3": 152.1200404697396
+    },
+    {
+      "name": "B3_09_printed_return_spring",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "Free shape, 2 mm initial preload target; 3x24 mm runs, 1.2x9.5 section. Actual deformed shape/force not simulated.",
+      "bounds_mm": {
+        "min": [
+          -18.0,
+          -0.9999999999999987,
+          -10.0
+        ],
+        "max": [
+          15.600000000000001,
+          32.0,
+          -0.5000000000000004
+        ]
+      },
+      "volume_mm3": 1763.0862998422258
+    },
+    {
+      "name": "EC_FB15ANEP4_body",
+      "qty": 1,
+      "printed": false,
+      "flip": false,
+      "note": "Official FB drawing derived geometry, not manufacturer STEP; exact purchased-part measurement required.",
+      "bounds_mm": {
+        "min": [
+          -3.5,
+          16.5,
+          16.5
+        ],
+        "max": [
+          3.5,
+          23.5,
+          29.6
+        ]
+      },
+      "volume_mm3": 395.0623447723701
+    },
+    {
+      "name": "EC_FB15ANEP4_plunger",
+      "qty": 1,
+      "printed": false,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -1.4,
+          18.6,
+          11.5
+        ],
+        "max": [
+          1.4,
+          21.400000000000002,
+          16.5
+        ]
+      },
+      "volume_mm3": 30.78760800517865
+    },
+    {
+      "name": "EC_FB15ANEP4_terminal_-1.27",
+      "qty": 1,
+      "printed": false,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -1.87,
+          19.4,
+          29.6
+        ],
+        "max": [
+          -0.67,
+          20.6,
+          32.300000000000004
+        ]
+      },
+      "volume_mm3": 3.053628059289153
+    },
+    {
+      "name": "EC_FB15ANEP4_terminal_1.27",
+      "qty": 1,
+      "printed": false,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          0.67,
+          19.4,
+          29.6
+        ],
+        "max": [
+          1.87,
+          20.6,
+          32.300000000000004
+        ]
+      },
+      "volume_mm3": 3.053628059289153
+    },
+    {
+      "name": "EC_NKK_mount_nut",
+      "qty": 1,
+      "printed": false,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -4.04,
+          16.501257368710867,
+          17.3
+        ],
+        "max": [
+          4.04,
+          23.498742631289133,
+          18.5
+        ]
+      },
+      "volume_mm3": 25.88884548301746
+    },
+    {
+      "name": "WIRE_pair_clearance_-1.27",
+      "qty": 1,
+      "printed": false,
+      "flip": false,
+      "note": "Two-wire solder/strain-relief envelope, not an exact cable model.",
+      "bounds_mm": {
+        "min": [
+          -2.02,
+          19.25,
+          32.3
+        ],
+        "max": [
+          -0.5199999999999999,
+          20.75,
+          37.3
+        ]
+      },
+      "volume_mm3": 8.835729338220917
+    },
+    {
+      "name": "WIRE_pair_clearance_1.27",
+      "qty": 1,
+      "printed": false,
+      "flip": false,
+      "note": "Two-wire solder/strain-relief envelope, not an exact cable model.",
+      "bounds_mm": {
+        "min": [
+          0.52,
+          19.25,
+          32.3
+        ],
+        "max": [
+          2.02,
+          20.75,
+          37.3
+        ]
+      },
+      "volume_mm3": 8.835729338220917
+    },
+    {
+      "name": "B3_10_keeper_pin",
+      "qty": 4,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -2.7,
+          -2.7,
+          0.0
+        ],
+        "max": [
+          2.7,
+          2.7,
+          7.0
+        ]
+      },
+      "volume_mm3": 69.21382666890425
+    },
+    {
+      "name": "B3_11_return_pin",
+      "qty": 2,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -2.7,
+          -2.7,
+          0.0
+        ],
+        "max": [
+          2.7,
+          2.7,
+          12.0
+        ]
+      },
+      "volume_mm3": 102.13357583938604
+    },
+    {
+      "name": "B3_12_pivot_pin",
+      "qty": 1,
+      "printed": true,
+      "flip": false,
+      "note": "",
+      "bounds_mm": {
+        "min": [
+          -2.2,
+          -2.2,
+          0.0
+        ],
+        "max": [
+          2.2,
+          2.2,
+          11.0
+        ]
+      },
+      "volume_mm3": 59.71391510710493
+    }
+  ]
+}

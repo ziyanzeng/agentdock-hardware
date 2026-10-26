@@ -1,0 +1,200 @@
+[
+  {
+    "id": "AD-MR-FLIP-04",
+    "group": "MOT",
+    "title": {
+      "en": "Maximize usable display width",
+      "zh": "优先扩大有效显示宽度"
+    },
+    "statement": {
+      "en": "Adapt the entire flip mechanism to maximize usable width while preserving pivot and bearing interfaces.",
+      "zh": "成套修改翻页机构以尽量扩大有效显示宽度，并保持铰接及轴承接口尺寸。"
+    },
+    "acceptance": {
+      "en": "Review width budget, exact interface geometry and full motion; validate physical fit before release.",
+      "zh": "审查宽度预算、准确接口和完整运动；制造发布前验证实物配合。"
+    },
+    "source": "User direction 2026-10-25; inputs/r03-wide-display-recessed-hall.md",
+    "verification": "I,A,D,T",
+    "issue": "",
+    "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+    "mdd": "AD-MDD-001/FLIP-HALL",
+    "drawing": "R05 native front/top/right views"
+  },
+  {
+    "id": "AD-MR-HALL-03",
+    "group": "MOT",
+    "title": {
+      "en": "Recessed vertical probe PCB",
+      "zh": "竖直内埋探头板"
+    },
+    "statement": {
+      "en": "Recess the probe PCB vertically beside the drum; expose only the sensing head and route its connector behind the flaps.",
+      "zh": "探头 PCB 在转鼓侧面竖直内埋，仅露出传感器头；连接器移到翻片后方。"
+    },
+    "acceptance": {
+      "en": "Review width budget, exact interface geometry and full motion; validate physical fit before release.",
+      "zh": "审查宽度预算、准确接口和完整运动；制造发布前验证实物配合。"
+    },
+    "source": "User direction 2026-10-25; inputs/r03-wide-display-recessed-hall.md",
+    "verification": "I,A,D,T",
+    "issue": "",
+    "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+    "mdd": "AD-MDD-001/FLIP-HALL",
+    "drawing": "R05 native front/top/right views"
+  },
+  {
+    "id": "AD-MR-HALL-04",
+    "group": "MOT",
+    "title": {
+      "en": "Controlled 90-degree lead forming",
+      "zh": "受控的 90 度引脚成形"
+    },
+    "statement": {
+      "en": "Preserve pad order and pitch, model radiused 90-degree leads, and support the PCB and sensor without loading the leads.",
+      "zh": "保持焊盘顺序与间距，建立带圆弧的 90 度引脚，并独立支撑 PCB 和传感器。"
+    },
+    "acceptance": {
+      "en": "Review width budget, exact interface geometry and full motion; validate physical fit before release.",
+      "zh": "审查宽度预算、准确接口和完整运动；制造发布前验证实物配合。"
+    },
+    "source": "User direction 2026-10-25; inputs/r03-wide-display-recessed-hall.md",
+    "verification": "I,A,D,T",
+    "issue": "",
+    "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+    "mdd": "AD-MDD-001/FLIP-HALL",
+    "drawing": "R05 native front/top/right views"
+  },
+  {
+    "id": "AD-MR-HALL-05",
+    "group": "MOT",
+    "title": {
+      "en": "Adjustable drum-side home sensor",
+      "zh": "转鼓侧面可调归零检测"
+    },
+    "statement": {
+      "en": "Retain the rotating magnet and adjust the complete probe carrier; verify home triggering and release over a full revolution.",
+      "zh": "固定并防脱旋转磁铁，整体调节探头载架；验证完整一圈的归零触发与释放。"
+    },
+    "acceptance": {
+      "en": "Review width budget, exact interface geometry and full motion; validate physical fit before release.",
+      "zh": "审查宽度预算、准确接口和完整运动；制造发布前验证实物配合。"
+    },
+    "source": "User direction 2026-10-25; inputs/r03-wide-display-recessed-hall.md",
+    "verification": "I,A,D,T",
+    "issue": "",
+    "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+    "mdd": "AD-MDD-001/FLIP-HALL",
+    "drawing": "R05 native front/top/right views"
+  },
+  {
+    "id": "AD-MR-FLIP-05",
+    "group": "MOT",
+    "title": {
+      "en": "Increase leaf height with coupled interfaces",
+      "zh": "增高翻片并同步调整接口"
+    },
+    "statement": {
+      "en": "Retain the accepted 82 mm width and 30 mm leaf height while compacting the complete mechanism. Reposition drum, bearings, bridge and Hall together; preserve hinge and thickness details. R05 supersedes R04 overall height.",
+      "zh": "保持已认可的 82 mm 宽和 30 mm 翻片高，同时压低完整机构；同步重排转鼓、轴承、横梁与 Hall，保持铰接和厚度细节。R05 替代 R04 整体高度。"
+    },
+    "acceptance": {
+      "en": "Record actual native dimensions, full-motion bounds and card clearance. Static checks and nominal budgets do not close release motion, stiffness or worst-case tolerances.",
+      "zh": "记录原生尺寸、全运动包络与卡片净空；静态检查及名义预算不替代释放动作、刚度与最坏公差验证。"
+    },
+    "source": "User correction 2026-10-25; inputs/r05-compact-display.md",
+    "verification": "I,A,D,T",
+    "issue": "OI-02 OI-05 OI-06",
+    "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+    "mdd": "AD-MDD-001/R05",
+    "drawing": "R05 native front/top/right views"
+  },
+  {
+    "id": "AD-MR-MOT-05",
+    "group": "MOT",
+    "title": {
+      "en": "Recalculate the compact transmission",
+      "zh": "重算紧凑布局传动"
+    },
+    "statement": {
+      "en": "Recalculate gear teeth, inclined center lines, axis heights, ratio and step mapping with the motor buried. R05 uses m1 20/24/60 teeth, 22/42 mm centers and 3:1 reduction with a rear-offset idler.",
+      "zh": "电机保持内埋，重算齿数、倾斜轴心连线、轴高、传动比和控制步数。R05 使用模数 1、20/24/60 齿、22/42 mm 轴距及 3:1 减速，中间轴后偏。"
+    },
+    "acceptance": {
+      "en": "Verify the generated teeth through a full mesh cycle, lid passages, shaft engagement and retention; qualify actual motor steps, torque, temperature and loaded flip behavior before release.",
+      "zh": "核查实际齿形完整啮合周期、上盖通道、轴配合及防脱；发布前验证实际电机步数、扭矩、温升和带载翻页。"
+    },
+    "source": "User correction 2026-10-25; inputs/r05-compact-display.md",
+    "verification": "I,A,D,T",
+    "issue": "OI-02 OI-05 OI-06",
+    "status": "DIRECTION ACCEPTED / R05 CAD REVIEW / PHYSICAL VERIFICATION OPEN",
+    "mdd": "AD-MDD-001/R05",
+    "drawing": "R05 native front/top/right views"
+  },
+  {
+    "id": "AD-MR-FLIP-06",
+    "group": "MOT",
+    "title": {
+      "en": "Compact structure and lid gap",
+      "zh": "紧凑机构及盖板间距"
+    },
+    "statement": {
+      "en": "Keep the exposed flip structure approximately comparable to the base height. The front reading-leaf lower edge shall be 3–5 mm above the lid; enlarge face-area fraction without raising the whole structure.",
+      "zh": "外露翻牌机构高度须与底座大致相当。正面阅读翻片下缘距上盖须为 3–5 mm；通过布局提高面积占比，不以抬高整体实现。"
+    },
+    "acceptance": {
+      "en": "Measure front reading edge separately from rear leaf sweep. R05 nominal gap is 4 mm and exposed height is 75 mm. Close tolerance and dynamic sag before physical acceptance.",
+      "zh": "分别测量正面阅读下缘和后排扫掠；R05 名义间距 4 mm、外露机构高 75 mm。实物验收前闭合公差及动态下垂。"
+    },
+    "source": "User correction 2026-10-25; inputs/r05-compact-display.md",
+    "verification": "I,A,D,T",
+    "issue": "OI-02 OI-08",
+    "status": "R05 NOMINAL GEOMETRY CHECKED / PHYSICAL VERIFICATION OPEN",
+    "mdd": "AD-MDD-001/R05",
+    "drawing": "R05 front/right views and reopened native archive"
+  },
+  {
+    "id": "AD-MR-NFC-05",
+    "group": "NFC",
+    "title": {
+      "en": "Lower exposed stationary card",
+      "zh": "降低静止卡片外露高度"
+    },
+    "statement": {
+      "en": "Reduce NFC-card exposure to limit display occlusion while preserving a deliberate grip, label recess, tag fit and independent latch. R05 trial exposure is 12 mm.",
+      "zh": "降低 NFC 卡片外露高度以减少翻牌遮挡，同时保留握持、标签凹位、贴片配合和独立锁止。R05 试用外露高度为 12 mm。"
+    },
+    "acceptance": {
+      "en": "Verify card geometry, tag/reader alignment, projected occlusion and insertion/removal sweep. Check 34×8 mm label legibility, grip and latch forces physically.",
+      "zh": "核查卡片几何、标签天线对准、正投影遮挡和插拔扫掠；实物验证 34×8 mm 标签可读性、握持及锁止力。"
+    },
+    "source": "User correction 2026-10-25; inputs/r05-compact-display.md",
+    "verification": "I,A,D,T",
+    "issue": "OI-02 OI-08",
+    "status": "R05 NOMINAL GEOMETRY CHECKED / PHYSICAL VERIFICATION OPEN",
+    "mdd": "AD-MDD-001/R05",
+    "drawing": "R05 front/right views and reopened native archive"
+  },
+  {
+    "id": "AD-MR-AUD-05",
+    "group": "AUD",
+    "title": {
+      "en": "Microphone stock and rapid procurement",
+      "zh": "麦克风现货与快速采购"
+    },
+    "statement": {
+      "en": "The microphone shall be procurable in the required prototype quantity from available stock with prompt dispatch. Prefer DigiKey direct stock and small-quantity cut tape. Retain the controlled BOM MPN unless electrical, footprint and acoustic compatibility of a substitution is reviewed.",
+      "zh": "麦克风必须有满足原型数量的可购现货并能快速发货，优先 DigiKey 自有现货及小量剪切带。保持受控 BOM 型号；替代前须核查电气、封装与声学兼容性。"
+    },
+    "acceptance": {
+      "en": "Before ordering, record exact MPN/SKU, seller, available quantity, MOQ, price, dispatch estimate and address-specific arrival date for the selected shipping service. Manufacturer standard lead time is separate from stock dispatch. DMM-4026-B-I2S-R currently has stock; arrival remains unconfirmed.",
+      "zh": "下单前记录准确型号/SKU、卖方、现货数量、起订量、价格、预计发货时间及所选运输服务对应收货地址的到货日期。厂家标准交期与现货发货时间分开。当前 DMM-4026-B-I2S-R 有现货，具体到货日期尚未确认。"
+    },
+    "source": "User instruction 2026-10-25; inputs/r09-microphone-procurement.md; cad/evidence/mic-digikey-availability-2026-10-25.json",
+    "verification": "I",
+    "issue": "ORDER-TIME AVAILABILITY CHECK",
+    "status": "STOCK CHECKED 2026-10-25 / ARRIVAL AND ORDER OPEN",
+    "mdd": "AD-MDD-001/R09",
+    "drawing": "R09 MIC-A model; procurement record"
+  }
+]

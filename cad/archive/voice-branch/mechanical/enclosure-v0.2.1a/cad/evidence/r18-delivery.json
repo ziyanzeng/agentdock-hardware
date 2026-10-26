@@ -1,0 +1,176 @@
+{
+  "revision": "R18",
+  "recorded_utc": "2026-10-26T03:24:51.479076+00:00",
+  "complete_model_goal_achieved": false,
+  "review_geometry_checks_pass": true,
+  "physical_validation": false,
+  "open_interfaces": [
+    "AD-ICD-FFC-001",
+    "AD-ICD-SW-001"
+  ],
+  "cloud": {
+    "document": "AgentDock_R18_Mechanism_Retention",
+    "saved": true,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:l7goZhZfSCy5_3qhuOp6Kg",
+    "version": 1,
+    "cloud_processing_complete": true
+  },
+  "retained_R17_model_hashes_verified": [
+    {
+      "file": "cad/fusion/AgentDock_R17_Frame_Base_Fastening.f3d",
+      "bytes": 23555117,
+      "sha256": "c969af952dc804c1ef595ee87300ff9b3f242d8e28be0b48299dea3d00a18601"
+    },
+    {
+      "file": "cad/fusion/AgentDock_R17_Frame_Base_Fastening.step",
+      "bytes": 92505988,
+      "sha256": "6ddb96663fc4521a75bb17c5ddc212102370790e63747bc5ca73572eb7d63b86"
+    }
+  ],
+  "original_html_sha256_verified": true,
+  "visually_reviewed": [
+    "R18_front.png",
+    "R18_top.png",
+    "R18_right.png",
+    "R18_single_module.png",
+    "R18_bridge_joint.png",
+    "R18_motor_side.png"
+  ],
+  "files": [
+    {
+      "file": "cad/fusion/R18_review.png",
+      "bytes": 139794,
+      "sha256": "cdef916a5544f74ecdb780af8ad7d6c14eb5b5f095c86357aa953810e0d963d5"
+    },
+    {
+      "file": "cad/fusion/R18_motor_side.png",
+      "bytes": 78814,
+      "sha256": "424b51132be03bf9a67927a29b3b1e5729476df6866ad7b32187b95fde69702d"
+    },
+    {
+      "file": "cad/fusion/R18_top.png",
+      "bytes": 225577,
+      "sha256": "fe15857260369c4a500c4f03bc5ba25f562fed0b379dce21d9cccabad11b85a5"
+    },
+    {
+      "file": "cad/fusion/r18-integration.json",
+      "bytes": 11253,
+      "sha256": "c3e746b964bb930fddd0df888822f97b1c11823820c80782a0b4a86ffc789b2e"
+    },
+    {
+      "file": "cad/fusion/R18_single_module.png",
+      "bytes": 465495,
+      "sha256": "d3108bf435ebc935656557fe5d416af694848ea13245e08d6a449692f452947c"
+    },
+    {
+      "file": "cad/fusion/r18-source-inspection.json",
+      "bytes": 2632,
+      "sha256": "c9d06848db3c6b284c24a18d85cec8396c1ec52d71d46d33aec8a33ead7ce8bb"
+    },
+    {
+      "file": "cad/fusion/R18_iso.png",
+      "bytes": 485346,
+      "sha256": "cdca837e4f09a6368315ddc665b4e9022fed4eae9186bce09318d769be40132c"
+    },
+    {
+      "file": "cad/fusion/r18-inspection.json",
+      "bytes": 382944,
+      "sha256": "0523a2a1638bb0b70cc0943457dbdda59a8dde14630cd957242e6b63f5b25dd3"
+    },
+    {
+      "file": "cad/fusion/AgentDock_R18_Mechanism_Retention.step",
+      "bytes": 96084675,
+      "sha256": "d1c472552c53b1d42122083f2e55ecf8743dbb29d5091802216e7ff91eb1deb1"
+    },
+    {
+      "file": "cad/fusion/r18-active-document.json",
+      "bytes": 195,
+      "sha256": "8fc3929f7ff20e81a54fd682eaa3c02ab94720fab60a932dac0dfe702c55dd74"
+    },
+    {
+      "file": "cad/fusion/AgentDock_R18_Mechanism_Retention.f3d",
+      "bytes": 24453476,
+      "sha256": "87b13079c544e5a21f1abd26217feb14812d25b53c083088902e47b19eec405a"
+    },
+    {
+      "file": "cad/fusion/R18_front.png",
+      "bytes": 139794,
+      "sha256": "8278f26b33918bbafd3ea2da2d57ca438718a3038b381229229ce527a01dea7d"
+    },
+    {
+      "file": "cad/fusion/R18_right.png",
+      "bytes": 78854,
+      "sha256": "2f1e0f9c9866923012e821a3972ccaeda26703b3d25d7ffc08726ff1f85cd008"
+    },
+    {
+      "file": "cad/fusion/r18-reopen-qa.json",
+      "bytes": 120951,
+      "sha256": "d4d7011d7393dcf30959d4e985b3011bf8a807fe0a2b0fb589ddbe53aebca2c2"
+    },
+    {
+      "file": "cad/fusion/R18_bridge_joint.png",
+      "bytes": 273451,
+      "sha256": "4976d8a1cda5d5bd9690fdb3e82dc196b35c78de7deea88109b6adfe22826e6e"
+    },
+    {
+      "file": "tools/AgentDockR01/r18_retention.py",
+      "bytes": 18979,
+      "sha256": "c0e426ae8ff00ead82457896936aed6c10fb3f702de8876930ae70b762d9fbc7"
+    },
+    {
+      "file": "tools/AgentDockR01/AgentDockR01.py",
+      "bytes": 68535,
+      "sha256": "1a67e3e09296ea7c1785895e7a93a7957d41f79c1bee7ef3f5eb85ef044989e4"
+    },
+    {
+      "file": "inputs/r18-mechanism-retention.md",
+      "bytes": 8171,
+      "sha256": "ea70575030c9266fd41395e6f11f9acb4a3f06e915cc17497e0eba1c98f60a29"
+    },
+    {
+      "file": "cad/README.md",
+      "bytes": 12497,
+      "sha256": "c662f383fcdbb63715d839dc6025fada4b73d6326d2e03b1515bfc192bed0e98"
+    },
+    {
+      "file": "cad/README.zh-CN.md",
+      "bytes": 11385,
+      "sha256": "05fac6be42c58d40dfa199976a480d7829766934a6d47c7e57237f92f2f88206"
+    },
+    {
+      "file": "inputs/content.json",
+      "bytes": 81762,
+      "sha256": "eeaa2380419ed923ebf55fd67fd01840c5c2550e1bce08a18e6904ae8aaf0964"
+    },
+    {
+      "file": "cad/bom-cad-register.json",
+      "bytes": 51393,
+      "sha256": "4ddb786949b661bc751c1ca95df46036c995931bfe35f5bd9655fbde29a860c6"
+    },
+    {
+      "file": "cad/evidence/r18-hardware-sources.json",
+      "bytes": 1787,
+      "sha256": "eba5fc325469a48372f014429510b6a3b12f5cb223511c28a0511572e52ac592"
+    },
+    {
+      "file": "cad/evidence/r18-completion-audit.json",
+      "bytes": 21702,
+      "sha256": "238b74cc580c8ddf79ab2635a8f87d746f6097774400fff53fc5b8191b1130ac"
+    },
+    {
+      "file": "cad/evidence/r18-repository-check.json",
+      "bytes": 340,
+      "sha256": "ee56f9ab559ebea0a7a4b08e28d8b467db30bc6f7837e430928d8feafc982109"
+    },
+    {
+      "file": "cad/vendor/r18-hardware/Wurth_00973_10_M3x10.stp",
+      "bytes": 207009,
+      "sha256": "e126a76246141d91102a55b5d55ec555e7465ebc28b9d5242036dc1da4b227b2"
+    },
+    {
+      "file": "cad/vendor/r18-hardware/Wurth_40243_8_M3x8.stp",
+      "bytes": 486766,
+      "sha256": "f6617ed67f4255127c04990ecd7fc9d4f9f81e2d43cff2b5684a491dc7427264"
+    }
+  ]
+}

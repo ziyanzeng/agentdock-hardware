@@ -1,0 +1,98 @@
+{
+  "revision": "R24",
+  "archive_reopened": true,
+  "new_body_count": 3,
+  "other_body_count": 2722,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 3,
+    "interferences": [],
+    "errors": []
+  },
+  "new_pairs": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 0,
+    "interferences": [],
+    "errors": []
+  },
+  "physical_validation": false,
+  "scope": "Three seller-size reserves against current visible geometry; not received module fit, plug envelope, mounting or RF acceptance",
+  "reader_bounds": [
+    {
+      "path": "AD-R24_RC522_1_PROVISIONAL:1",
+      "bounds_mm": {
+        "min": [
+          40.0,
+          90.0,
+          6.000000000000001
+        ],
+        "max": [
+          80.0,
+          93.99999999999999,
+          66.0
+        ]
+      },
+      "dimensions_mm": [
+        40.0,
+        3.999999999999986,
+        60.0
+      ],
+      "pass_dimensions": true
+    },
+    {
+      "path": "AD-R24_RC522_2_PROVISIONAL:1",
+      "bounds_mm": {
+        "min": [
+          160.0,
+          90.0,
+          6.000000000000001
+        ],
+        "max": [
+          200.0,
+          93.99999999999999,
+          66.0
+        ]
+      },
+      "dimensions_mm": [
+        40.0,
+        3.999999999999986,
+        60.0
+      ],
+      "pass_dimensions": true
+    },
+    {
+      "path": "AD-R24_RC522_3_PROVISIONAL:1",
+      "bounds_mm": {
+        "min": [
+          280.0,
+          90.0,
+          6.000000000000001
+        ],
+        "max": [
+          320.0,
+          93.99999999999999,
+          66.0
+        ]
+      },
+      "dimensions_mm": [
+        40.0,
+        3.999999999999986,
+        60.0
+      ],
+      "pass_dimensions": true
+    }
+  ],
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_pass": true,
+  "scoped_geometry_pass": true
+}

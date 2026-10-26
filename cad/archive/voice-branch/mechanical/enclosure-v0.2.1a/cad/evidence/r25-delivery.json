@@ -1,0 +1,114 @@
+{
+  "revision": "R25",
+  "recorded_utc": "2026-10-26T05:45:03.067261+00:00",
+  "goal_complete": false,
+  "scoped_review_pass": true,
+  "physical_validation": false,
+  "cloud": {
+    "document": "AgentDock_R25_Magnet_Source_Review",
+    "saved": true,
+    "is_modified": false,
+    "data_file_id": "urn:adsk.wipprod:dm.lineage:OBcuMP1qQLuAG1JWcrJq1w",
+    "version": 1,
+    "processing_complete": true
+  },
+  "prior_R24_model_hashes_unchanged": true,
+  "original_visualization_sha256": "14a33021cd38f9640c4ed3906098e44858f14a9c1226767ef6e80d16e3674203",
+  "files": [
+    {
+      "path": "cad/evidence/r25-completion-audit.json",
+      "bytes": 24408,
+      "sha256": "f88eea96a8ec2dd89af17f84922b8e60572790df0ecf2cf7f75965fa57347cb2"
+    },
+    {
+      "path": "cad/evidence/r25-magnet-settings.png",
+      "bytes": 63992,
+      "sha256": "74f9937f163a9ad7f99e72c7b95f4086e2f6e995f00b771ec766976757d972a7"
+    },
+    {
+      "path": "cad/evidence/r25-magnet-source.json",
+      "bytes": 1289,
+      "sha256": "b1e1b9405c0dbb0b61a1085728aea873f6a5c97059cdb27763ddbfc7012329dc"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R25_Magnet_Source_Review.f3d",
+      "bytes": 30742137,
+      "sha256": "e36a9f5160b9564845a37111a1411526899fc1c4359769a8eaed246e89de5a9a"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R25_Magnet_Source_Review.step",
+      "bytes": 105880392,
+      "sha256": "bba5caa60b750271aceeea689962ca46d2d7e17225213ce7455dfddadc1b3e13"
+    },
+    {
+      "path": "cad/fusion/R25_front.png",
+      "bytes": 158410,
+      "sha256": "fe667d0a5fc1b94a247549f964bd540bd3818aded9e0854c96dc4c8fb9a354d7"
+    },
+    {
+      "path": "cad/fusion/R25_iso.png",
+      "bytes": 489630,
+      "sha256": "87698c489914b6c188cd3f3656532a13d8db6034c7498b1f81faf14f9d05a903"
+    },
+    {
+      "path": "cad/fusion/R25_magnet_index_hub.png",
+      "bytes": 377604,
+      "sha256": "90a70ba2d8cfce7b02e8e11fed63ca0f1887059fe9cbb60ab2141613cba847f9"
+    },
+    {
+      "path": "cad/fusion/R25_review.png",
+      "bytes": 150911,
+      "sha256": "21945d07d1942953ca1e43a2426f5b3fadb76d6ebe7957c8aa9b2d6dc7e98e53"
+    },
+    {
+      "path": "cad/fusion/R25_right.png",
+      "bytes": 81496,
+      "sha256": "5637e0050129053907bbd57f1dc2c5e6c05aa5ce009e144b2140d2bbe4b1b6c2"
+    },
+    {
+      "path": "cad/fusion/R25_top.png",
+      "bytes": 237510,
+      "sha256": "80392938a045b2a60d4932ac3bf2971c9e1e0e2a8e8b7d26942e432ee6285980"
+    },
+    {
+      "path": "cad/fusion/r25-active-document.json",
+      "bytes": 214,
+      "sha256": "fb57108c9d7faa29674db349f7741eb06b01e02d7d94b55ae9809829d614f9a0"
+    },
+    {
+      "path": "cad/fusion/r25-inspection.json",
+      "bytes": 8536,
+      "sha256": "1d219eac22c9605fa8b356bd31296ab6903b70528e972cf52656e2e0dce8682a"
+    },
+    {
+      "path": "cad/fusion/r25-integration.json",
+      "bytes": 3741,
+      "sha256": "a39ffd298bdf630b9a7eedd988c361111f25bfa67af382f3e89a7e8d735ed5e8"
+    },
+    {
+      "path": "cad/fusion/r25-reopen-qa.json",
+      "bytes": 882,
+      "sha256": "f612a5a1d1c2af1ecb60442a9f8315c85388cf7ce903600b772688cac5503fbd"
+    },
+    {
+      "path": "cad/vendor/r25-magnet/RadialMagnets_9098_disc_3x2.5mm_N35_Diam.step",
+      "bytes": 4975,
+      "sha256": "167e836803a27d6054f1d24731a0714959e3b44cdd2ef813804bc9622c48f557"
+    },
+    {
+      "path": "cad/vendor/r25-magnet/RadialMagnets_9098_disc_3x2.5mm_N35_Diam_drawing.pdf",
+      "bytes": 229273,
+      "sha256": "5bd359dba6a8f268815b165e83aef4969c6ca56facedef727db66e1a9a55b888"
+    },
+    {
+      "path": "inputs/r25-magnet-source.md",
+      "bytes": 4552,
+      "sha256": "9acd6d736b343c715dc45a271a2c68d1a31a45b2ec2bcb1d91aa2a5f96440ee7"
+    },
+    {
+      "path": "tools/AgentDockR01/r25_magnet.py",
+      "bytes": 7819,
+      "sha256": "89da337d15eb0a499f52b6fc984d79076ef28dc095afcb08338d772fa0c4f43b"
+    }
+  ]
+}

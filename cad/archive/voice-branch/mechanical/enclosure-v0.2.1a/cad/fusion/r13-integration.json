@@ -1,0 +1,352 @@
+{
+  "revision": "R13",
+  "geometry_base": "R12",
+  "status": "draft_exported_pending_check",
+  "hidden_native_parts": [
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+support R_01 (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-MP-032_HALL_FIXED_SHELF (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-MP-033_HALL_RECESSED_CARRIAGE (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1+AD-MP-034_HALL_REAR_COVER (4):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+support R_01 (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-MP-032_HALL_FIXED_SHELF (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-MP-033_HALL_RECESSED_CARRIAGE (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1+AD-MP-034_HALL_REAR_COVER (5):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+support R_01 (6):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-MP-032_HALL_FIXED_SHELF (6):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-MP-033_HALL_RECESSED_CARRIAGE (6):1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1+AD-MP-034_HALL_REAR_COVER (6):1"
+  ],
+  "modules": [
+    {
+      "slot": 1,
+      "offset_xz_mm": [
+        56.54999999999997,
+        -20.57071432983777
+      ],
+      "printed_parts": [
+        {
+          "name": "AD-R13_CARRIAGE_S1",
+          "bodies": 1,
+          "lumps": [
+            1
+          ]
+        },
+        {
+          "name": "AD-R13_COVER_S1",
+          "bodies": 1,
+          "lumps": [
+            1
+          ]
+        },
+        {
+          "name": "AD-R13_RIGHT_POST_S1",
+          "bodies": 1,
+          "lumps": [
+            1
+          ]
+        }
+      ],
+      "clamp_screw_pitch_mm": 5,
+      "cover_screw_seat_x_mm": 117.04999999999997,
+      "cover_screw_tail_x_mm": 111.04999999999997,
+      "cover_nut_front_x_mm": 111.64999999999998,
+      "cover_tail_beyond_nut_mm": 0.6,
+      "clamp_tail_beyond_nut_mm": 0.4,
+      "head_backstop_clearance_target_mm": 0.2,
+      "PCB_front_back_float_target_mm": 0.4,
+      "new_fasteners": {
+        "M2x6_Wurth_00972_6": 4,
+        "M2_brass_nut_nominal": 4
+      },
+      "service": "Cover and sensor service on removed single-slot module; whole-device removal sequence remains open"
+    },
+    {
+      "slot": 2,
+      "offset_xz_mm": [
+        176.54999999999998,
+        -20.57071432983777
+      ],
+      "printed_parts": [
+        {
+          "name": "AD-R13_CARRIAGE_S2",
+          "bodies": 1,
+          "lumps": [
+            1
+          ]
+        },
+        {
+          "name": "AD-R13_COVER_S2",
+          "bodies": 1,
+          "lumps": [
+            1
+          ]
+        },
+        {
+          "name": "AD-R13_RIGHT_POST_S2",
+          "bodies": 1,
+          "lumps": [
+            1
+          ]
+        }
+      ],
+      "clamp_screw_pitch_mm": 5,
+      "cover_screw_seat_x_mm": 237.04999999999998,
+      "cover_screw_tail_x_mm": 231.04999999999998,
+      "cover_nut_front_x_mm": 231.64999999999998,
+      "cover_tail_beyond_nut_mm": 0.6,
+      "clamp_tail_beyond_nut_mm": 0.4,
+      "head_backstop_clearance_target_mm": 0.2,
+      "PCB_front_back_float_target_mm": 0.4,
+      "new_fasteners": {
+        "M2x6_Wurth_00972_6": 4,
+        "M2_brass_nut_nominal": 4
+      },
+      "service": "Cover and sensor service on removed single-slot module; whole-device removal sequence remains open"
+    },
+    {
+      "slot": 3,
+      "offset_xz_mm": [
+        296.55,
+        -20.57071432983777
+      ],
+      "printed_parts": [
+        {
+          "name": "AD-R13_CARRIAGE_S3",
+          "bodies": 1,
+          "lumps": [
+            1
+          ]
+        },
+        {
+          "name": "AD-R13_COVER_S3",
+          "bodies": 1,
+          "lumps": [
+            1
+          ]
+        },
+        {
+          "name": "AD-R13_RIGHT_POST_S3",
+          "bodies": 1,
+          "lumps": [
+            1
+          ]
+        }
+      ],
+      "clamp_screw_pitch_mm": 5,
+      "cover_screw_seat_x_mm": 357.05,
+      "cover_screw_tail_x_mm": 351.05,
+      "cover_nut_front_x_mm": 351.65000000000003,
+      "cover_tail_beyond_nut_mm": 0.6,
+      "clamp_tail_beyond_nut_mm": 0.4,
+      "head_backstop_clearance_target_mm": 0.2,
+      "PCB_front_back_float_target_mm": 0.4,
+      "new_fasteners": {
+        "M2x6_Wurth_00972_6": 4,
+        "M2_brass_nut_nominal": 4
+      },
+      "service": "Cover and sensor service on removed single-slot module; whole-device removal sequence remains open"
+    }
+  ],
+  "electrical_BOM_changed": false,
+  "mechanical_hardware_status": "proposed_not_purchased",
+  "nut_geometry": "dimension-derived ISO4032 brass; not supplier STEP; thread simplified",
+  "screw_geometry": "Wurth 00972 6 unmodified supplier STEP; source internal body overlaps retained",
+  "whole_enclosure_removal_sequence_verified": false,
+  "components": [
+    {
+      "name": "AD-R13_CARRIAGE_S1",
+      "evidence_class": "PRINTED_CAPTURE_AND_EDGE_SUPPORT_TARGET"
+    },
+    {
+      "name": "TEMP_HEAD_CLEARANCE",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R13_COVER_S1",
+      "evidence_class": "REMOVABLE_PRINTED_BACK_COVER"
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_128.8_S1",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_COVER_128.8_S1",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_138.5_S1",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_COVER_138.5_S1",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "AD-R13_RIGHT_POST_S1",
+      "evidence_class": "PRINTED_RIGHT_POST_WITH_INTEGRAL_HALL_SHELF"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_133.5_S1",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_133.5_S1",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_138.5_S1",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_138.5_S1",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "AD-R13_CARRIAGE_S2",
+      "evidence_class": "PRINTED_CAPTURE_AND_EDGE_SUPPORT_TARGET"
+    },
+    {
+      "name": "TEMP_HEAD_CLEARANCE",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R13_COVER_S2",
+      "evidence_class": "REMOVABLE_PRINTED_BACK_COVER"
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_128.8_S2",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_COVER_128.8_S2",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_138.5_S2",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_COVER_138.5_S2",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "AD-R13_RIGHT_POST_S2",
+      "evidence_class": "PRINTED_RIGHT_POST_WITH_INTEGRAL_HALL_SHELF"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_133.5_S2",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_133.5_S2",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_138.5_S2",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_138.5_S2",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "AD-R13_CARRIAGE_S3",
+      "evidence_class": "PRINTED_CAPTURE_AND_EDGE_SUPPORT_TARGET"
+    },
+    {
+      "name": "TEMP_HEAD_CLEARANCE",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R13_COVER_S3",
+      "evidence_class": "REMOVABLE_PRINTED_BACK_COVER"
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_128.8_S3",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_COVER_128.8_S3",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_138.5_S3",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_COVER_138.5_S3",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "AD-R13_RIGHT_POST_S3",
+      "evidence_class": "PRINTED_RIGHT_POST_WITH_INTEGRAL_HALL_SHELF"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_133.5_S3",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_133.5_S3",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    },
+    {
+      "name": "TEMP_HEX_CUT",
+      "evidence_class": "PROVISIONAL_DESIGN"
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_138.5_S3",
+      "evidence_class": "WURTH_00972_6_FACTORY_STEP_PROPOSED"
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_138.5_S3",
+      "evidence_class": "ISO4032_M2_BRASS_NOMINAL_NOT_VENDOR_CAD"
+    }
+  ],
+  "stage": "R13 Hall retention slot 3",
+  "archive_export_ok": true,
+  "step_export_ok": true
+}

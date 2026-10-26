@@ -1,0 +1,89 @@
+{
+  "revision": "R05",
+  "written_local": "2026-10-25T14:40:47.005135",
+  "height_correction": "completed in native review geometry",
+  "larger_initial_iteration": "unfinished: external lot geometry, controls, optics, acoustic seal, harnesses and mechanical validation remain open",
+  "physical_acceptance": false,
+  "checks": {
+    "front_gaps_mm": [
+      3.999999999999986,
+      3.999999999999986,
+      3.999999999999986
+    ],
+    "structure_above_lid_mm": 75,
+    "desk_to_top_mm": 148,
+    "card_exposed_mm": 12,
+    "leaf_count": 72,
+    "module_static_intersections": 0,
+    "gear_max_sample_overlap_mm3": 0.0,
+    "reopened_module_to_rest_intersections": 0,
+    "requirements_count": 52
+  },
+  "artifacts": [
+    {
+      "path": "cad/fusion/AgentDock_R05_CompactFlip_4mmGap.f3d",
+      "bytes": 27997937,
+      "sha256": "16176e8cefc6a51e7ee4a51dc4180b820675524b4964ec517e6599c38e82f11b"
+    },
+    {
+      "path": "cad/fusion/AgentDock_R05_CompactFlip_4mmGap.step",
+      "bytes": 59462060,
+      "sha256": "42138f2fdddfb7fc68164e557f29e330c9279c2ad05a6919ac20305c3d1132d3"
+    },
+    {
+      "path": "cad/fusion/R05_front.png",
+      "bytes": 134153,
+      "sha256": "758e9f6ccb7216f01b10042ec17a6f9997d723efa84f7d05284dac605eac08c9"
+    },
+    {
+      "path": "cad/fusion/R05_top.png",
+      "bytes": 220880,
+      "sha256": "7391acdb1d3a53b88c0b065a7bf1464cd883436163352cc731ab076bbc45bab0"
+    },
+    {
+      "path": "cad/fusion/R05_right.png",
+      "bytes": 75522,
+      "sha256": "c24cd81ebcda8db9efc871fc898b0fdebc64c8cc6c0d6bdfb230761652271efe"
+    },
+    {
+      "path": "cad/fusion/R05_iso.png",
+      "bytes": 479274,
+      "sha256": "2d3fb7a8fcc59a4a4eb693d5c0839ce4d06448ddcd94bd4beed35daea8f6b286"
+    },
+    {
+      "path": "cad/fusion/R05_internal.png",
+      "bytes": 609990,
+      "sha256": "981252c8cbbb7d4564970e3142b2a06d77b054c378f1174b84fd8116f18bfada"
+    },
+    {
+      "path": "cad/reference/iz2k-flip-clock/derived/module24_compact82x30_hall_r05.f3d",
+      "bytes": 1906160,
+      "sha256": "5fb85dd82b3d81a0ba735bda738cba06fd1a899d27dbbde7ae4fa52e4f35e112"
+    },
+    {
+      "path": "cad/reference/iz2k-flip-clock/derived/R05_gearset_parametric.f3d",
+      "bytes": 1270215,
+      "sha256": "7c947a00dfaec9be6756c04f1a8ccfa535def8261efbb46b05c7c193a0e744a3"
+    },
+    {
+      "path": "inputs/r05-compact-display.md",
+      "bytes": 9496,
+      "sha256": "39969de22827e0e31ed43290318d8164418e80ad617f3e5140409ce9ab9a68aa"
+    },
+    {
+      "path": "cad/fusion/r05-reopen-qa.json",
+      "bytes": 775,
+      "sha256": "f5e42a0cda132d7c9c560a72023cebec74b7d4e0143b2d917b6b752ae819c720"
+    },
+    {
+      "path": "cad/reference/iz2k-flip-clock/derived/r05-static-qa.json",
+      "bytes": 186,
+      "sha256": "9e6e1378abf626234b6a98ffcea70cc7ffbc4f69cffb1c3e8be579564b20170b"
+    },
+    {
+      "path": "cad/reference/iz2k-flip-clock/derived/r05-gear-cycle-qa.json",
+      "bytes": 3628,
+      "sha256": "2193dfcdf5adb449357d6529356a1baa7cb5f45647ba54d95a77e9faec2a8db8"
+    }
+  ]
+}

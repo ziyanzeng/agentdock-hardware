@@ -1,0 +1,98 @@
+[
+  {
+    "board": "mainboard",
+    "source": "pcb/prototype2/mainboard/mainboard.kicad_pcb",
+    "source_sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630",
+    "command": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "step",
+      "--no-dnp",
+      "--subst-models",
+      "--include-pads",
+      "--user-origin",
+      "50x50mm",
+      "--force",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice/mechanical/enclosure-v0.2.1a/cad/pcb/mainboard_current.step",
+      "pcb/prototype2/mainboard/mainboard.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "output": "mechanical/enclosure-v0.2.1a/cad/pcb/mainboard_current.step",
+    "bytes": 11940050,
+    "sha256": "37b7bda7f1688e1466c562077f9a7025d8639fbeaf33e2f05a7fa33b8290c635"
+  },
+  {
+    "board": "voice-a",
+    "source": "pcb/prototype2/voice-a/voice-a.kicad_pcb",
+    "source_sha256": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7",
+    "command": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "step",
+      "--no-dnp",
+      "--subst-models",
+      "--include-pads",
+      "--user-origin",
+      "50x50mm",
+      "--force",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice/mechanical/enclosure-v0.2.1a/cad/pcb/voice-a_current.step",
+      "pcb/prototype2/voice-a/voice-a.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "output": "mechanical/enclosure-v0.2.1a/cad/pcb/voice-a_current.step",
+    "bytes": 5798424,
+    "sha256": "d34222fa2dce21ad7779aa5f124e8c98a79304ee58b0b1a97751138e14f74ba0"
+  },
+  {
+    "board": "mic-a",
+    "source": "pcb/prototype2/mic-a/mic-a.kicad_pcb",
+    "source_sha256": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123",
+    "command": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "step",
+      "--no-dnp",
+      "--subst-models",
+      "--include-pads",
+      "--user-origin",
+      "50x50mm",
+      "--force",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice/mechanical/enclosure-v0.2.1a/cad/pcb/mic-a_current.step",
+      "pcb/prototype2/mic-a/mic-a.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "output": "mechanical/enclosure-v0.2.1a/cad/pcb/mic-a_current.step",
+    "bytes": 596035,
+    "sha256": "19eefec7bf91fc0652a5002a47f9f597b6e33e5cf857bcb31f69f6aedf58d93b"
+  },
+  {
+    "board": "hall-probe",
+    "source": "pcb/hall_probe.kicad_pcb",
+    "source_sha256": "80da01ccbcc087c1591602e9d0a9e4a22f882ff8100797c71a8b4b41b2331600",
+    "command": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "step",
+      "--no-dnp",
+      "--subst-models",
+      "--include-pads",
+      "--user-origin",
+      "100x100mm",
+      "--force",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice/mechanical/enclosure-v0.2.1a/cad/pcb/hall-probe_current.step",
+      "pcb/hall_probe.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "output": "mechanical/enclosure-v0.2.1a/cad/pcb/hall-probe_current.step",
+    "bytes": 336384,
+    "sha256": "fbe019187193d12ae1c59e4808ff8c6b72fb5c5e0ce0db63a16f753a2c1d92de"
+  }
+]

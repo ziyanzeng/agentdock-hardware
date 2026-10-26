@@ -1,0 +1,1632 @@
+{
+  "revision": "R11",
+  "scope": "Seven TI package placements and bottom 0.05 mm lead-section bounding projections; new-to-rest/cross-component intersections; compact invariants",
+  "new_body_count": 56,
+  "other_body_count": 2182,
+  "intersections": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 56,
+    "interferences": [],
+    "errors": []
+  },
+  "cross_component_intersections": [],
+  "pair_check_errors": [],
+  "source_overlaps": {
+    "SN74LVC125AD": {
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 0,
+      "interferences": [],
+      "errors": []
+    },
+    "TPS259630DDAR": {
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 1,
+      "interferences": [],
+      "errors": []
+    },
+    "TPS2553DBVR-1": {
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 0,
+      "interferences": [],
+      "errors": []
+    },
+    "TPD2E2U06DRLR": {
+      "threshold_mm3": 0.005,
+      "broad_phase_pairs": 5,
+      "interferences": [],
+      "errors": []
+    }
+  },
+  "physical_validation": false,
+  "pad_projection_check_is_not_solder_joint_acceptance": true,
+  "source_internal_overlaps_match": true,
+  "placements": [
+    {
+      "reference": "mainboard:U4",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U5",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U7",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U9",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U10",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "voice-a:U4",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:U5",
+      "xy_error_mm": 0.0,
+      "seat_error_mm": 1.7763568394002505e-15
+    }
+  ],
+  "pins": [
+    {
+      "reference": "mainboard:U4",
+      "pin": 1,
+      "foot_bounds_mm": {
+        "min": [
+          66.98499999999999,
+          22.99650365940281,
+          11.6
+        ],
+        "max": [
+          67.395,
+          23.601355317629626,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          66.88999999999999,
+          22.549999999999997
+        ],
+        "max": [
+          67.49,
+          24.5
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4100000000000108,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 2,
+      "foot_bounds_mm": {
+        "min": [
+          68.255,
+          22.99650365940281,
+          11.6
+        ],
+        "max": [
+          68.66499999999999,
+          23.601355317629626,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          68.16,
+          22.549999999999997
+        ],
+        "max": [
+          68.75999999999999,
+          24.5
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4099999999999966,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 3,
+      "foot_bounds_mm": {
+        "min": [
+          69.525,
+          22.99650365940281,
+          11.6
+        ],
+        "max": [
+          69.93499999999999,
+          23.601355317629626,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          69.42999999999999,
+          22.549999999999997
+        ],
+        "max": [
+          70.02999999999999,
+          24.5
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4099999999999824,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 4,
+      "foot_bounds_mm": {
+        "min": [
+          70.79499999999999,
+          22.99650365940281,
+          11.6
+        ],
+        "max": [
+          71.205,
+          23.601355317629626,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          70.69999999999999,
+          22.549999999999997
+        ],
+        "max": [
+          71.3,
+          24.5
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4100000000000108,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 5,
+      "foot_bounds_mm": {
+        "min": [
+          72.065,
+          22.99650365940281,
+          11.6
+        ],
+        "max": [
+          72.475,
+          23.601355317629626,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          71.97,
+          22.549999999999997
+        ],
+        "max": [
+          72.57,
+          24.5
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4099999999999966,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 6,
+      "foot_bounds_mm": {
+        "min": [
+          73.33500000000001,
+          22.99650365940281,
+          11.6
+        ],
+        "max": [
+          73.74499999999999,
+          23.601355317629626,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          73.24,
+          22.549999999999997
+        ],
+        "max": [
+          73.83999999999999,
+          24.5
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4099999999999824,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 7,
+      "foot_bounds_mm": {
+        "min": [
+          74.60499999999999,
+          22.99650365940281,
+          11.6
+        ],
+        "max": [
+          75.015,
+          23.601355317629622,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          74.50999999999999,
+          22.549999999999997
+        ],
+        "max": [
+          75.10999999999999,
+          24.5
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4100000000000108,
+        0.6048516582268135
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 8,
+      "foot_bounds_mm": {
+        "min": [
+          74.60499999999999,
+          28.398644682370374,
+          11.6
+        ],
+        "max": [
+          75.015,
+          29.00349634059719,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          74.50999999999999,
+          27.5
+        ],
+        "max": [
+          75.11,
+          29.450000000000003
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4100000000000108,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 9,
+      "foot_bounds_mm": {
+        "min": [
+          73.335,
+          28.398644682370374,
+          11.6
+        ],
+        "max": [
+          73.74499999999999,
+          29.00349634059719,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          73.24,
+          27.5
+        ],
+        "max": [
+          73.83999999999999,
+          29.450000000000003
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4099999999999966,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 10,
+      "foot_bounds_mm": {
+        "min": [
+          72.065,
+          28.398644682370374,
+          11.6
+        ],
+        "max": [
+          72.475,
+          29.00349634059719,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          71.97,
+          27.5
+        ],
+        "max": [
+          72.57,
+          29.450000000000003
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4099999999999966,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 11,
+      "foot_bounds_mm": {
+        "min": [
+          70.79499999999999,
+          28.398644682370374,
+          11.6
+        ],
+        "max": [
+          71.205,
+          29.00349634059719,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          70.69999999999999,
+          27.5
+        ],
+        "max": [
+          71.3,
+          29.450000000000003
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4100000000000108,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 12,
+      "foot_bounds_mm": {
+        "min": [
+          69.52499999999999,
+          28.398644682370374,
+          11.6
+        ],
+        "max": [
+          69.935,
+          29.00349634059719,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          69.42999999999999,
+          27.5
+        ],
+        "max": [
+          70.03,
+          29.450000000000003
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4100000000000108,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 13,
+      "foot_bounds_mm": {
+        "min": [
+          68.255,
+          28.398644682370374,
+          11.6
+        ],
+        "max": [
+          68.66499999999999,
+          29.00349634059719,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          68.16,
+          27.5
+        ],
+        "max": [
+          68.75999999999999,
+          29.450000000000003
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4099999999999966,
+        0.6048516582268171
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U4",
+      "pin": 14,
+      "foot_bounds_mm": {
+        "min": [
+          66.98499999999999,
+          28.39864468237038,
+          11.6
+        ],
+        "max": [
+          67.395,
+          29.00349634059719,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          66.89,
+          27.5
+        ],
+        "max": [
+          67.49,
+          29.450000000000003
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4100000000000108,
+        0.60485165822681
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U5",
+      "pin": 1,
+      "foot_bounds_mm": {
+        "min": [
+          20.889999999999993,
+          53.996503659402855,
+          11.6
+        ],
+        "max": [
+          21.299999999999997,
+          54.62684309419786,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          20.794999999999998,
+          53.525
+        ],
+        "max": [
+          21.395,
+          55.075
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4100000000000037,
+        0.6303394347950046
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U5",
+      "pin": 2,
+      "foot_bounds_mm": {
+        "min": [
+          22.159999999999993,
+          53.996503659402855,
+          11.6
+        ],
+        "max": [
+          22.569999999999997,
+          54.62684309419786,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          22.064999999999998,
+          53.525
+        ],
+        "max": [
+          22.665,
+          55.075
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4100000000000037,
+        0.6303394347950046
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U5",
+      "pin": 3,
+      "foot_bounds_mm": {
+        "min": [
+          23.43,
+          53.996503659402855,
+          11.6
+        ],
+        "max": [
+          23.84,
+          54.62684309419786,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          23.335,
+          53.525
+        ],
+        "max": [
+          23.935,
+          55.075
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.41000000000000014,
+        0.6303394347950046
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U5",
+      "pin": 4,
+      "foot_bounds_mm": {
+        "min": [
+          24.699999999999996,
+          53.996503659402855,
+          11.6
+        ],
+        "max": [
+          25.109999999999996,
+          54.62684309419786,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          24.604999999999997,
+          53.525
+        ],
+        "max": [
+          25.205,
+          55.075
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.41000000000000014,
+        0.6303394347950046
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U5",
+      "pin": 5,
+      "foot_bounds_mm": {
+        "min": [
+          24.699999999999996,
+          59.37315690580214,
+          11.6
+        ],
+        "max": [
+          25.109999999999996,
+          60.00349634059715,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          24.604999999999997,
+          58.925
+        ],
+        "max": [
+          25.205,
+          60.475
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.41000000000000014,
+        0.6303394347950118
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U5",
+      "pin": 6,
+      "foot_bounds_mm": {
+        "min": [
+          23.43,
+          59.37315690580214,
+          11.6
+        ],
+        "max": [
+          23.84,
+          60.00349634059715,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          23.335,
+          58.925
+        ],
+        "max": [
+          23.935,
+          60.475
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.41000000000000014,
+        0.6303394347950118
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U5",
+      "pin": 7,
+      "foot_bounds_mm": {
+        "min": [
+          22.159999999999997,
+          59.37315690580214,
+          11.6
+        ],
+        "max": [
+          22.569999999999997,
+          60.00349634059715,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          22.064999999999998,
+          58.925
+        ],
+        "max": [
+          22.665,
+          60.475
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.41000000000000014,
+        0.6303394347950118
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U5",
+      "pin": 8,
+      "foot_bounds_mm": {
+        "min": [
+          20.89,
+          59.37315690580214,
+          11.6
+        ],
+        "max": [
+          21.299999999999997,
+          60.00349634059715,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          20.794999999999998,
+          58.925
+        ],
+        "max": [
+          21.395,
+          60.475
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4099999999999966,
+        0.6303394347950118
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U7",
+      "pin": 1,
+      "foot_bounds_mm": {
+        "min": [
+          72.85,
+          56.60696713046445,
+          11.6
+        ],
+        "max": [
+          73.25,
+          56.93817888754648,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          72.75,
+          56.2
+        ],
+        "max": [
+          73.35,
+          57.52499999999999
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4000000000000057,
+        0.33121175708203054
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U7",
+      "pin": 2,
+      "foot_bounds_mm": {
+        "min": [
+          73.80000000000001,
+          56.60696713046445,
+          11.6
+        ],
+        "max": [
+          74.2,
+          56.93817888754648,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          73.7,
+          56.2
+        ],
+        "max": [
+          74.30000000000001,
+          57.52499999999999
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.3999999999999915,
+        0.33121175708203054
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U7",
+      "pin": 3,
+      "foot_bounds_mm": {
+        "min": [
+          74.75,
+          56.60696713046445,
+          11.6
+        ],
+        "max": [
+          75.15,
+          56.93817888754648,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          74.65,
+          56.2
+        ],
+        "max": [
+          75.25,
+          57.52499999999999
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4000000000000057,
+        0.33121175708203054
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U7",
+      "pin": 4,
+      "foot_bounds_mm": {
+        "min": [
+          74.75,
+          59.061821112453515,
+          11.6
+        ],
+        "max": [
+          75.15,
+          59.393032869535546,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          74.65,
+          58.475
+        ],
+        "max": [
+          75.25,
+          59.8
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4000000000000057,
+        0.33121175708203054
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U7",
+      "pin": 5,
+      "foot_bounds_mm": {
+        "min": [
+          73.80000000000001,
+          59.061821112453515,
+          11.6
+        ],
+        "max": [
+          74.2,
+          59.393032869535546,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          73.7,
+          58.475
+        ],
+        "max": [
+          74.30000000000001,
+          59.8
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.3999999999999915,
+        0.33121175708203054
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U7",
+      "pin": 6,
+      "foot_bounds_mm": {
+        "min": [
+          72.85,
+          59.061821112453515,
+          11.6
+        ],
+        "max": [
+          73.25,
+          59.393032869535546,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          72.75,
+          58.475
+        ],
+        "max": [
+          73.35000000000001,
+          59.8
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.4000000000000057,
+        0.33121175708203054
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U9",
+      "pin": 1,
+      "foot_bounds_mm": {
+        "min": [
+          17.1,
+          38.099999999999994,
+          11.6
+        ],
+        "max": [
+          17.3,
+          38.4,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          17.025,
+          37.849999999999994
+        ],
+        "max": [
+          17.375,
+          38.525
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.1999999999999993,
+        0.30000000000000426
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U9",
+      "pin": 2,
+      "foot_bounds_mm": {
+        "min": [
+          17.6,
+          38.099999999999994,
+          11.6
+        ],
+        "max": [
+          17.8,
+          38.4,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          17.525,
+          37.849999999999994
+        ],
+        "max": [
+          17.875,
+          38.525
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.1999999999999993,
+        0.30000000000000426
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U9",
+      "pin": 3,
+      "foot_bounds_mm": {
+        "min": [
+          18.1,
+          38.099999999999994,
+          11.6
+        ],
+        "max": [
+          18.3,
+          38.4,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          18.025,
+          37.849999999999994
+        ],
+        "max": [
+          18.375,
+          38.525
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.1999999999999993,
+        0.30000000000000426
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U9",
+      "pin": 4,
+      "foot_bounds_mm": {
+        "min": [
+          18.1,
+          39.39999999999999,
+          11.6
+        ],
+        "max": [
+          18.3,
+          39.699999999999996,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          18.025,
+          39.275
+        ],
+        "max": [
+          18.375,
+          39.949999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.1999999999999993,
+        0.30000000000000426
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U9",
+      "pin": 5,
+      "foot_bounds_mm": {
+        "min": [
+          17.1,
+          39.39999999999999,
+          11.6
+        ],
+        "max": [
+          17.3,
+          39.699999999999996,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          17.025000000000002,
+          39.275
+        ],
+        "max": [
+          17.375,
+          39.949999999999996
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.1999999999999993,
+        0.30000000000000426
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U10",
+      "pin": 1,
+      "foot_bounds_mm": {
+        "min": [
+          16.4,
+          45.199999999999996,
+          11.6
+        ],
+        "max": [
+          16.599999999999998,
+          45.5,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          16.325,
+          44.94999999999999
+        ],
+        "max": [
+          16.675,
+          45.625
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.1999999999999993,
+        0.30000000000000426
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U10",
+      "pin": 2,
+      "foot_bounds_mm": {
+        "min": [
+          16.9,
+          45.199999999999996,
+          11.6
+        ],
+        "max": [
+          17.1,
+          45.5,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          16.825,
+          44.94999999999999
+        ],
+        "max": [
+          17.175,
+          45.625
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.20000000000000284,
+        0.30000000000000426
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U10",
+      "pin": 3,
+      "foot_bounds_mm": {
+        "min": [
+          17.4,
+          45.199999999999996,
+          11.6
+        ],
+        "max": [
+          17.6,
+          45.5,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          17.325,
+          44.94999999999999
+        ],
+        "max": [
+          17.674999999999997,
+          45.625
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.20000000000000284,
+        0.30000000000000426
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U10",
+      "pin": 4,
+      "foot_bounds_mm": {
+        "min": [
+          17.4,
+          46.49999999999999,
+          11.6
+        ],
+        "max": [
+          17.6,
+          46.8,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          17.325,
+          46.37499999999999
+        ],
+        "max": [
+          17.675,
+          47.05
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.20000000000000284,
+        0.30000000000000426
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:U10",
+      "pin": 5,
+      "foot_bounds_mm": {
+        "min": [
+          16.4,
+          46.49999999999999,
+          11.6
+        ],
+        "max": [
+          16.599999999999998,
+          46.8,
+          11.65
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          16.325,
+          46.37499999999999
+        ],
+        "max": [
+          16.675,
+          47.05
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.1999999999999993,
+        0.30000000000000426
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 0.0
+    },
+    {
+      "reference": "voice-a:U4",
+      "pin": 1,
+      "foot_bounds_mm": {
+        "min": [
+          146.2,
+          39.4,
+          13.599999999999998
+        ],
+        "max": [
+          146.5,
+          39.6,
+          13.649999999999999
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          145.95,
+          39.325
+        ],
+        "max": [
+          146.625,
+          39.675
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000001137,
+        0.20000000000000284
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:U4",
+      "pin": 2,
+      "foot_bounds_mm": {
+        "min": [
+          146.2,
+          38.9,
+          13.599999999999998
+        ],
+        "max": [
+          146.5,
+          39.099999999999994,
+          13.649999999999999
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          145.95,
+          38.824999999999996
+        ],
+        "max": [
+          146.625,
+          39.175
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000001137,
+        0.19999999999999574
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:U4",
+      "pin": 3,
+      "foot_bounds_mm": {
+        "min": [
+          146.2,
+          38.4,
+          13.599999999999998
+        ],
+        "max": [
+          146.5,
+          38.6,
+          13.649999999999999
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          145.95,
+          38.325
+        ],
+        "max": [
+          146.625,
+          38.675
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000001137,
+        0.20000000000000284
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:U4",
+      "pin": 4,
+      "foot_bounds_mm": {
+        "min": [
+          147.5,
+          38.4,
+          13.599999999999998
+        ],
+        "max": [
+          147.79999999999998,
+          38.6,
+          13.649999999999999
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          147.375,
+          38.325
+        ],
+        "max": [
+          148.05,
+          38.675
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999998295,
+        0.20000000000000284
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:U4",
+      "pin": 5,
+      "foot_bounds_mm": {
+        "min": [
+          147.5,
+          39.4,
+          13.599999999999998
+        ],
+        "max": [
+          147.79999999999998,
+          39.6,
+          13.649999999999999
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          147.375,
+          39.325
+        ],
+        "max": [
+          148.05,
+          39.675
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999998295,
+        0.20000000000000284
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:U5",
+      "pin": 1,
+      "foot_bounds_mm": {
+        "min": [
+          146.2,
+          29.4,
+          13.599999999999998
+        ],
+        "max": [
+          146.5,
+          29.6,
+          13.649999999999999
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          145.95,
+          29.325000000000003
+        ],
+        "max": [
+          146.625,
+          29.674999999999997
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000001137,
+        0.20000000000000284
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:U5",
+      "pin": 2,
+      "foot_bounds_mm": {
+        "min": [
+          146.2,
+          28.900000000000002,
+          13.599999999999998
+        ],
+        "max": [
+          146.5,
+          29.099999999999998,
+          13.649999999999999
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          145.95,
+          28.825
+        ],
+        "max": [
+          146.625,
+          29.175
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000001137,
+        0.19999999999999574
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:U5",
+      "pin": 3,
+      "foot_bounds_mm": {
+        "min": [
+          146.2,
+          28.4,
+          13.599999999999998
+        ],
+        "max": [
+          146.5,
+          28.599999999999998,
+          13.649999999999999
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          145.95,
+          28.325
+        ],
+        "max": [
+          146.625,
+          28.674999999999997
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.30000000000001137,
+        0.1999999999999993
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:U5",
+      "pin": 4,
+      "foot_bounds_mm": {
+        "min": [
+          147.5,
+          28.4,
+          13.599999999999998
+        ],
+        "max": [
+          147.79999999999998,
+          28.599999999999998,
+          13.649999999999999
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          147.375,
+          28.325
+        ],
+        "max": [
+          148.05,
+          28.674999999999997
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999998295,
+        0.1999999999999993
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:U5",
+      "pin": 5,
+      "foot_bounds_mm": {
+        "min": [
+          147.5,
+          29.4,
+          13.599999999999998
+        ],
+        "max": [
+          147.79999999999998,
+          29.6,
+          13.649999999999999
+        ]
+      },
+      "pad_bounds_mm": {
+        "min": [
+          147.375,
+          29.325000000000003
+        ],
+        "max": [
+          148.05,
+          29.674999999999997
+        ]
+      },
+      "projected_overlap_xy_mm": [
+        0.29999999999998295,
+        0.20000000000000284
+      ],
+      "positive_overlap": true,
+      "seat_error_mm": 1.7763568394002505e-15
+    }
+  ],
+  "placements_pass": true,
+  "pin_projections_pass": true,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_invariants_pass": true
+}

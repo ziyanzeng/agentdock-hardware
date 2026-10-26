@@ -1,0 +1,72 @@
+{
+  "recorded_utc": "2026-10-26T04:24:27.658994+00:00",
+  "sources": [
+    {
+      "mpn": "009801310",
+      "file": "vendor/r20-hardware/Wurth_009801310_M3x10.stp",
+      "sha256": "efdabcd0804dad6ad3ed3c2ae3d1a9651ca192db905f1f2b392a7f51ffba9776",
+      "bytes": 370612,
+      "source_url": "https://cad.wuerth.com/?artnr=PR01_009801310&cul=en_GB&mandant=1401",
+      "source_class": "manufacturer STEP unmodified",
+      "dimensions_mm": {
+        "thread": "M3",
+        "length": 10,
+        "head_diameter": 5.7,
+        "head_height": 1.65,
+        "drive": "HS2"
+      },
+      "kind": "screw",
+      "procurement": "proposed; not purchased",
+      "agreement": "Public download; no new agreement presented"
+    },
+    {
+      "mpn": "464381603",
+      "file": "vendor/r20-hardware/Wurth_464381603_M3_washer.stp",
+      "sha256": "d213206ea68498082e38e28767e2cc403345a5f95097d4bd9a681fce8aa3078f",
+      "bytes": 19346,
+      "source_url": "https://cad.wuerth.com/?artnr=PR01_464381603&cul=en_GB&mandant=1401",
+      "source_class": "manufacturer STEP unmodified",
+      "dimensions_mm": {
+        "ID": 3.2,
+        "OD": 7,
+        "thickness": 0.5
+      },
+      "kind": "washer",
+      "procurement": "proposed; not purchased",
+      "agreement": "Public download; no new agreement presented"
+    },
+    {
+      "mpn": "032293",
+      "file": "vendor/r20-hardware/Wurth_032293_M3_nut.stp",
+      "sha256": "5631396af1da455d8bbfacb1945d1283585f6f712efa1346496b7e738bc20b24",
+      "bytes": 140703,
+      "source_url": "https://cad.wuerth.com/?artnr=PR01_032293&cul=en_GB&mandant=1401",
+      "source_class": "manufacturer STEP unmodified",
+      "dimensions_mm": {
+        "thread": "M3",
+        "AF": 5.5,
+        "height": 2.4
+      },
+      "kind": "nut",
+      "procurement": "proposed; not purchased",
+      "agreement": "Public download; no new agreement presented"
+    },
+    {
+      "mpn": "R30-6010302",
+      "file": "vendor/r20-hardware/Harwin_R30-601.pdf",
+      "sha256": "4d7dab6e215c5f8ea2dcafa0d470dc10fa97ef17f1224f550a531418fc6d64a9",
+      "bytes": 92089,
+      "source_url": "https://content.harwin.com/asset/4525b88e-5ad5-4a02-a1e5-b1fa817febaf/DRG-02004-Technical-Drawing-Datasheet-R30-601-pdf.pdf",
+      "source_class": "manufacturer drawing; Fusion body is project-derived, NOT factory CAD",
+      "dimensions_mm": {
+        "OD": 4.76,
+        "ID": 3.3,
+        "length": 3,
+        "length_tolerance_plus_minus": 0.1
+      },
+      "discrepancy": "Manufacturer product page says ID3.2; source drawing says3.30. Drawing used.",
+      "download_status": "Supplyframe preparing-file workflow did not deliver; TraceParts rejected email as unregistered. No account created.",
+      "procurement": "proposed; not purchased"
+    }
+  ]
+}

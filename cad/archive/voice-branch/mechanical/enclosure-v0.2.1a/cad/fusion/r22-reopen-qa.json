@@ -1,0 +1,5865 @@
+{
+  "revision": "R22",
+  "archive_reopened": true,
+  "new_body_count": 35,
+  "other_body_count": 2625,
+  "new_to_rest": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 2106,
+    "interferences": [],
+    "errors": []
+  },
+  "new_pairs": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 82,
+    "interferences": [
+      {
+        "a": "AD-R22_SCREW_S1_-1:1/Source_0",
+        "b": "AD-R22_SCREW_S1_-1:1/Source_1",
+        "volume_mm3": 0.17688900824020204,
+        "bounds_mm": {
+          "min": [
+            35.832434818222424,
+            80.8,
+            0.32248701284413206
+          ],
+          "max": [
+            38.167540401791065,
+            83.19999999999999,
+            0.8666167039034596
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_-1:1/Source_0",
+        "b": "AD-R22_SCREW_S1_-1:1/Source_2",
+        "volume_mm3": 1.065025580337617,
+        "bounds_mm": {
+          "min": [
+            36.07184006734007,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            37.92815993265994,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_-1:1/Source_0",
+        "b": "AD-R22_SCREW_S1_-1:1/Source_3",
+        "volume_mm3": 5.474009302803796,
+        "bounds_mm": {
+          "min": [
+            35.4942702437,
+            80.52483938667804,
+            0.322487012847286
+          ],
+          "max": [
+            38.505729756300006,
+            83.53137606736323,
+            1.7999999999999998
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_-1:1/Source_0",
+        "b": "AD-R22_NUT_S1_-1:1/Source_0",
+        "volume_mm3": 1.402940426089851,
+        "bounds_mm": {
+          "min": [
+            35.4942702437,
+            80.52483938667804,
+            6.013081817533096
+          ],
+          "max": [
+            38.505729756300006,
+            83.53137606736323,
+            8.334741037704523
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_-1:1/Source_1",
+        "b": "AD-R22_SCREW_S1_-1:1/Source_3",
+        "volume_mm3": 0.3698853272170127,
+        "bounds_mm": {
+          "min": [
+            35.52978448335573,
+            80.52978448335573,
+            0.1722892972418856
+          ],
+          "max": [
+            38.470215516644274,
+            83.47021551664426,
+            0.866616703903466
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_-1:1/Source_2",
+        "b": "AD-R22_SCREW_S1_-1:1/Source_3",
+        "volume_mm3": 1.0650255803376172,
+        "bounds_mm": {
+          "min": [
+            36.07184006734007,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            37.92815993265994,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_1:1/Source_0",
+        "b": "AD-R22_SCREW_S1_1:1/Source_1",
+        "volume_mm3": 0.17688900824021067,
+        "bounds_mm": {
+          "min": [
+            81.83243481822244,
+            80.8,
+            0.32248701284413206
+          ],
+          "max": [
+            84.16754040179107,
+            83.19999999999999,
+            0.8666167039034489
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_1:1/Source_0",
+        "b": "AD-R22_SCREW_S1_1:1/Source_2",
+        "volume_mm3": 1.065025580337617,
+        "bounds_mm": {
+          "min": [
+            82.07184006734008,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            83.92815993265995,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_1:1/Source_0",
+        "b": "AD-R22_SCREW_S1_1:1/Source_3",
+        "volume_mm3": 5.474009302803741,
+        "bounds_mm": {
+          "min": [
+            81.4942702437,
+            80.52483938667804,
+            0.322487012847286
+          ],
+          "max": [
+            84.50572975630001,
+            83.53137606736323,
+            1.7999999999999998
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_1:1/Source_0",
+        "b": "AD-R22_NUT_S1_1:1/Source_0",
+        "volume_mm3": 1.4029404260898362,
+        "bounds_mm": {
+          "min": [
+            81.4942702437,
+            80.52483938667804,
+            6.013081817533096
+          ],
+          "max": [
+            84.50572975630001,
+            83.53137606736323,
+            8.334741037704525
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_1:1/Source_1",
+        "b": "AD-R22_SCREW_S1_1:1/Source_3",
+        "volume_mm3": 0.3698853272170099,
+        "bounds_mm": {
+          "min": [
+            81.52978448335574,
+            80.52978448335573,
+            0.1722892972418856
+          ],
+          "max": [
+            84.47021551664427,
+            83.47021551664426,
+            0.8666167039034798
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S1_1:1/Source_2",
+        "b": "AD-R22_SCREW_S1_1:1/Source_3",
+        "volume_mm3": 1.0650255803376172,
+        "bounds_mm": {
+          "min": [
+            82.07184006734008,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            83.92815993265995,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_-1:1/Source_0",
+        "b": "AD-R22_SCREW_S2_-1:1/Source_1",
+        "volume_mm3": 0.17688900824020964,
+        "bounds_mm": {
+          "min": [
+            155.83243481822242,
+            80.8,
+            0.32248701284413206
+          ],
+          "max": [
+            158.16754040179106,
+            83.19999999999999,
+            0.8666167039034555
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_-1:1/Source_0",
+        "b": "AD-R22_SCREW_S2_-1:1/Source_2",
+        "volume_mm3": 1.065025580337617,
+        "bounds_mm": {
+          "min": [
+            156.07184006734005,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            157.92815993265992,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_-1:1/Source_0",
+        "b": "AD-R22_SCREW_S2_-1:1/Source_3",
+        "volume_mm3": 5.474009302803744,
+        "bounds_mm": {
+          "min": [
+            155.4942702437,
+            80.52483938667804,
+            0.322487012847286
+          ],
+          "max": [
+            158.50572975629998,
+            83.53137606736323,
+            1.7999999999999998
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_-1:1/Source_0",
+        "b": "AD-R22_NUT_S2_-1:1/Source_0",
+        "volume_mm3": 1.4029404260898342,
+        "bounds_mm": {
+          "min": [
+            155.4942702437,
+            80.52483938667804,
+            6.013081817533096
+          ],
+          "max": [
+            158.50572975629998,
+            83.53137606736323,
+            8.334741037704525
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_-1:1/Source_1",
+        "b": "AD-R22_SCREW_S2_-1:1/Source_3",
+        "volume_mm3": 0.3698853272170099,
+        "bounds_mm": {
+          "min": [
+            155.52978448335574,
+            80.52978448335573,
+            0.1722892972418856
+          ],
+          "max": [
+            158.47021551664426,
+            83.47021551664426,
+            0.8666167039034798
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_-1:1/Source_2",
+        "b": "AD-R22_SCREW_S2_-1:1/Source_3",
+        "volume_mm3": 1.0650255803376172,
+        "bounds_mm": {
+          "min": [
+            156.07184006734005,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            157.92815993265992,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_1:1/Source_0",
+        "b": "AD-R22_SCREW_S2_1:1/Source_1",
+        "volume_mm3": 0.17688900824020637,
+        "bounds_mm": {
+          "min": [
+            201.83243481822242,
+            80.8,
+            0.32248701284413206
+          ],
+          "max": [
+            204.1675404017911,
+            83.19999999999999,
+            0.8666167039034094
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_1:1/Source_0",
+        "b": "AD-R22_SCREW_S2_1:1/Source_2",
+        "volume_mm3": 1.065025580337617,
+        "bounds_mm": {
+          "min": [
+            202.07184006734008,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            203.92815993265995,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_1:1/Source_0",
+        "b": "AD-R22_SCREW_S2_1:1/Source_3",
+        "volume_mm3": 5.474009302803829,
+        "bounds_mm": {
+          "min": [
+            201.49427024370002,
+            80.52483938667804,
+            0.322487012847286
+          ],
+          "max": [
+            204.50572975629998,
+            83.53137606736323,
+            1.7999999999999998
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_1:1/Source_0",
+        "b": "AD-R22_NUT_S2_1:1/Source_0",
+        "volume_mm3": 1.4029403934412563,
+        "bounds_mm": {
+          "min": [
+            201.49427024370002,
+            80.52483938667804,
+            6.013081817533095
+          ],
+          "max": [
+            204.50572975629998,
+            83.53137606736323,
+            8.334741037704523
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_1:1/Source_1",
+        "b": "AD-R22_SCREW_S2_1:1/Source_3",
+        "volume_mm3": 0.3698853272170144,
+        "bounds_mm": {
+          "min": [
+            201.52978448335574,
+            80.52978448335573,
+            0.1722892972418856
+          ],
+          "max": [
+            204.47021551664426,
+            83.47021551664426,
+            0.8666167039034677
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S2_1:1/Source_2",
+        "b": "AD-R22_SCREW_S2_1:1/Source_3",
+        "volume_mm3": 1.0650255803376172,
+        "bounds_mm": {
+          "min": [
+            202.07184006734008,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            203.92815993265995,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_-1:1/Source_0",
+        "b": "AD-R22_SCREW_S3_-1:1/Source_1",
+        "volume_mm3": 0.1768890082402086,
+        "bounds_mm": {
+          "min": [
+            275.8324348182224,
+            80.8,
+            0.32248701284413206
+          ],
+          "max": [
+            278.16754040179103,
+            83.19999999999999,
+            0.866616703903446
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_-1:1/Source_0",
+        "b": "AD-R22_SCREW_S3_-1:1/Source_2",
+        "volume_mm3": 1.065025580337617,
+        "bounds_mm": {
+          "min": [
+            276.0718400673401,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            277.9281599326599,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_-1:1/Source_0",
+        "b": "AD-R22_SCREW_S3_-1:1/Source_3",
+        "volume_mm3": 5.474009302803829,
+        "bounds_mm": {
+          "min": [
+            275.4942702437,
+            80.52483938667804,
+            0.322487012847286
+          ],
+          "max": [
+            278.50572975629996,
+            83.53137606736323,
+            1.7999999999999998
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_-1:1/Source_0",
+        "b": "AD-R22_NUT_S3_-1:1/Source_0",
+        "volume_mm3": 1.402940393441261,
+        "bounds_mm": {
+          "min": [
+            275.4942702437,
+            80.52483938667804,
+            6.0130818175330925
+          ],
+          "max": [
+            278.50572975629996,
+            83.53137606736323,
+            8.334741037704523
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_-1:1/Source_1",
+        "b": "AD-R22_SCREW_S3_-1:1/Source_3",
+        "volume_mm3": 0.3698853272170144,
+        "bounds_mm": {
+          "min": [
+            275.52978448335574,
+            80.52978448335573,
+            0.1722892972418856
+          ],
+          "max": [
+            278.47021551664426,
+            83.47021551664426,
+            0.866616703903403
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_-1:1/Source_2",
+        "b": "AD-R22_SCREW_S3_-1:1/Source_3",
+        "volume_mm3": 1.0650255803376172,
+        "bounds_mm": {
+          "min": [
+            276.0718400673401,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            277.9281599326599,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_1:1/Source_0",
+        "b": "AD-R22_SCREW_S3_1:1/Source_1",
+        "volume_mm3": 0.17688900824016723,
+        "bounds_mm": {
+          "min": [
+            321.8324348182224,
+            80.8,
+            0.32248701284413206
+          ],
+          "max": [
+            324.16754040179103,
+            83.19999999999999,
+            0.8666167039034866
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_1:1/Source_0",
+        "b": "AD-R22_SCREW_S3_1:1/Source_2",
+        "volume_mm3": 1.065025580337617,
+        "bounds_mm": {
+          "min": [
+            322.07184006734,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            323.9281599326599,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_1:1/Source_0",
+        "b": "AD-R22_SCREW_S3_1:1/Source_3",
+        "volume_mm3": 5.474009302803636,
+        "bounds_mm": {
+          "min": [
+            321.4942702437,
+            80.52483938667804,
+            0.322487012847286
+          ],
+          "max": [
+            324.50572975629996,
+            83.53137606736323,
+            1.7999999999999998
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_1:1/Source_0",
+        "b": "AD-R22_NUT_S3_1:1/Source_0",
+        "volume_mm3": 1.4029404260894434,
+        "bounds_mm": {
+          "min": [
+            321.4942702437,
+            80.52483938667804,
+            6.013081817533097
+          ],
+          "max": [
+            324.50572975629996,
+            83.53137606736323,
+            8.334741037704525
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_1:1/Source_1",
+        "b": "AD-R22_SCREW_S3_1:1/Source_3",
+        "volume_mm3": 0.3698853272170117,
+        "bounds_mm": {
+          "min": [
+            321.5297844833557,
+            80.52978448335573,
+            0.1722892972418856
+          ],
+          "max": [
+            324.47021551664426,
+            83.47021551664426,
+            0.8666167039034716
+          ]
+        }
+      },
+      {
+        "a": "AD-R22_SCREW_S3_1:1/Source_2",
+        "b": "AD-R22_SCREW_S3_1:1/Source_3",
+        "volume_mm3": 1.0650255803376172,
+        "bounds_mm": {
+          "min": [
+            322.07184006734,
+            81.07184006734005,
+            0.9895
+          ],
+          "max": [
+            323.9281599326599,
+            82.92815993265992,
+            1.6350000000000002
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  "physical_validation": false,
+  "force_and_fatigue_validated": false,
+  "deformation_check": "prescribed geometry only",
+  "printed_parts": [
+    {
+      "component": "AD-R22_BASE_L",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "component": "AD-R22_BASE_R",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "component": "AD-R22_GUIDE_S1",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "component": "AD-R22_GUIDE_S2",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    },
+    {
+      "component": "AD-R22_GUIDE_S3",
+      "bodies": 1,
+      "lumps": [
+        1
+      ]
+    }
+  ],
+  "connected_parts_pass": true,
+  "compact": {
+    "leaves": 72,
+    "gaps_mm": [
+      3.999999999999986,
+      3.999999999999986,
+      3.999999999999986
+    ],
+    "card_exposure_mm": [
+      12.0,
+      12.0,
+      12.0
+    ]
+  },
+  "compact_pass": true,
+  "source_fidelity": [
+    {
+      "component": "AD-R22_SCREW_S1_-1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S1_-1",
+      "body": 1,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S1_-1",
+      "body": 2,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S1_-1",
+      "body": 3,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_NUT_S1_-1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S1_1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S1_1",
+      "body": 1,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S1_1",
+      "body": 2,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S1_1",
+      "body": 3,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_NUT_S1_1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S2_-1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S2_-1",
+      "body": 1,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S2_-1",
+      "body": 2,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S2_-1",
+      "body": 3,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_NUT_S2_-1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S2_1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S2_1",
+      "body": 1,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S2_1",
+      "body": 2,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S2_1",
+      "body": 3,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_NUT_S2_1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S3_-1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S3_-1",
+      "body": 1,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S3_-1",
+      "body": 2,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S3_-1",
+      "body": 3,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_NUT_S3_-1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S3_1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S3_1",
+      "body": 1,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S3_1",
+      "body": 2,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_SCREW_S3_1",
+      "body": 3,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "component": "AD-R22_NUT_S3_1",
+      "body": 0,
+      "residual_mm3": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "joint_source_overlap": [
+    {
+      "a": "AD-R22_SCREW_S1_-1:1/Source_0",
+      "b": "AD-R22_SCREW_S1_-1:1/Source_1",
+      "volume_mm3": 0.17688900824020204
+    },
+    {
+      "a": "AD-R22_SCREW_S1_-1:1/Source_0",
+      "b": "AD-R22_SCREW_S1_-1:1/Source_2",
+      "volume_mm3": 1.065025580337617
+    },
+    {
+      "a": "AD-R22_SCREW_S1_-1:1/Source_0",
+      "b": "AD-R22_SCREW_S1_-1:1/Source_3",
+      "volume_mm3": 5.474009302803796
+    },
+    {
+      "a": "AD-R22_SCREW_S1_-1:1/Source_0",
+      "b": "AD-R22_NUT_S1_-1:1/Source_0",
+      "volume_mm3": 1.402940426089851
+    },
+    {
+      "a": "AD-R22_SCREW_S1_-1:1/Source_1",
+      "b": "AD-R22_SCREW_S1_-1:1/Source_3",
+      "volume_mm3": 0.3698853272170127
+    },
+    {
+      "a": "AD-R22_SCREW_S1_-1:1/Source_2",
+      "b": "AD-R22_SCREW_S1_-1:1/Source_3",
+      "volume_mm3": 1.0650255803376172
+    },
+    {
+      "a": "AD-R22_SCREW_S1_1:1/Source_0",
+      "b": "AD-R22_SCREW_S1_1:1/Source_1",
+      "volume_mm3": 0.17688900824021067
+    },
+    {
+      "a": "AD-R22_SCREW_S1_1:1/Source_0",
+      "b": "AD-R22_SCREW_S1_1:1/Source_2",
+      "volume_mm3": 1.065025580337617
+    },
+    {
+      "a": "AD-R22_SCREW_S1_1:1/Source_0",
+      "b": "AD-R22_SCREW_S1_1:1/Source_3",
+      "volume_mm3": 5.474009302803741
+    },
+    {
+      "a": "AD-R22_SCREW_S1_1:1/Source_0",
+      "b": "AD-R22_NUT_S1_1:1/Source_0",
+      "volume_mm3": 1.4029404260898362
+    },
+    {
+      "a": "AD-R22_SCREW_S1_1:1/Source_1",
+      "b": "AD-R22_SCREW_S1_1:1/Source_3",
+      "volume_mm3": 0.3698853272170099
+    },
+    {
+      "a": "AD-R22_SCREW_S1_1:1/Source_2",
+      "b": "AD-R22_SCREW_S1_1:1/Source_3",
+      "volume_mm3": 1.0650255803376172
+    },
+    {
+      "a": "AD-R22_SCREW_S2_-1:1/Source_0",
+      "b": "AD-R22_SCREW_S2_-1:1/Source_1",
+      "volume_mm3": 0.17688900824020964
+    },
+    {
+      "a": "AD-R22_SCREW_S2_-1:1/Source_0",
+      "b": "AD-R22_SCREW_S2_-1:1/Source_2",
+      "volume_mm3": 1.065025580337617
+    },
+    {
+      "a": "AD-R22_SCREW_S2_-1:1/Source_0",
+      "b": "AD-R22_SCREW_S2_-1:1/Source_3",
+      "volume_mm3": 5.474009302803744
+    },
+    {
+      "a": "AD-R22_SCREW_S2_-1:1/Source_0",
+      "b": "AD-R22_NUT_S2_-1:1/Source_0",
+      "volume_mm3": 1.4029404260898342
+    },
+    {
+      "a": "AD-R22_SCREW_S2_-1:1/Source_1",
+      "b": "AD-R22_SCREW_S2_-1:1/Source_3",
+      "volume_mm3": 0.3698853272170099
+    },
+    {
+      "a": "AD-R22_SCREW_S2_-1:1/Source_2",
+      "b": "AD-R22_SCREW_S2_-1:1/Source_3",
+      "volume_mm3": 1.0650255803376172
+    },
+    {
+      "a": "AD-R22_SCREW_S2_1:1/Source_0",
+      "b": "AD-R22_SCREW_S2_1:1/Source_1",
+      "volume_mm3": 0.17688900824020637
+    },
+    {
+      "a": "AD-R22_SCREW_S2_1:1/Source_0",
+      "b": "AD-R22_SCREW_S2_1:1/Source_2",
+      "volume_mm3": 1.065025580337617
+    },
+    {
+      "a": "AD-R22_SCREW_S2_1:1/Source_0",
+      "b": "AD-R22_SCREW_S2_1:1/Source_3",
+      "volume_mm3": 5.474009302803829
+    },
+    {
+      "a": "AD-R22_SCREW_S2_1:1/Source_0",
+      "b": "AD-R22_NUT_S2_1:1/Source_0",
+      "volume_mm3": 1.4029403934412563
+    },
+    {
+      "a": "AD-R22_SCREW_S2_1:1/Source_1",
+      "b": "AD-R22_SCREW_S2_1:1/Source_3",
+      "volume_mm3": 0.3698853272170144
+    },
+    {
+      "a": "AD-R22_SCREW_S2_1:1/Source_2",
+      "b": "AD-R22_SCREW_S2_1:1/Source_3",
+      "volume_mm3": 1.0650255803376172
+    },
+    {
+      "a": "AD-R22_SCREW_S3_-1:1/Source_0",
+      "b": "AD-R22_SCREW_S3_-1:1/Source_1",
+      "volume_mm3": 0.1768890082402086
+    },
+    {
+      "a": "AD-R22_SCREW_S3_-1:1/Source_0",
+      "b": "AD-R22_SCREW_S3_-1:1/Source_2",
+      "volume_mm3": 1.065025580337617
+    },
+    {
+      "a": "AD-R22_SCREW_S3_-1:1/Source_0",
+      "b": "AD-R22_SCREW_S3_-1:1/Source_3",
+      "volume_mm3": 5.474009302803829
+    },
+    {
+      "a": "AD-R22_SCREW_S3_-1:1/Source_0",
+      "b": "AD-R22_NUT_S3_-1:1/Source_0",
+      "volume_mm3": 1.402940393441261
+    },
+    {
+      "a": "AD-R22_SCREW_S3_-1:1/Source_1",
+      "b": "AD-R22_SCREW_S3_-1:1/Source_3",
+      "volume_mm3": 0.3698853272170144
+    },
+    {
+      "a": "AD-R22_SCREW_S3_-1:1/Source_2",
+      "b": "AD-R22_SCREW_S3_-1:1/Source_3",
+      "volume_mm3": 1.0650255803376172
+    },
+    {
+      "a": "AD-R22_SCREW_S3_1:1/Source_0",
+      "b": "AD-R22_SCREW_S3_1:1/Source_1",
+      "volume_mm3": 0.17688900824016723
+    },
+    {
+      "a": "AD-R22_SCREW_S3_1:1/Source_0",
+      "b": "AD-R22_SCREW_S3_1:1/Source_2",
+      "volume_mm3": 1.065025580337617
+    },
+    {
+      "a": "AD-R22_SCREW_S3_1:1/Source_0",
+      "b": "AD-R22_SCREW_S3_1:1/Source_3",
+      "volume_mm3": 5.474009302803636
+    },
+    {
+      "a": "AD-R22_SCREW_S3_1:1/Source_0",
+      "b": "AD-R22_NUT_S3_1:1/Source_0",
+      "volume_mm3": 1.4029404260894434
+    },
+    {
+      "a": "AD-R22_SCREW_S3_1:1/Source_1",
+      "b": "AD-R22_SCREW_S3_1:1/Source_3",
+      "volume_mm3": 0.3698853272170117
+    },
+    {
+      "a": "AD-R22_SCREW_S3_1:1/Source_2",
+      "b": "AD-R22_SCREW_S3_1:1/Source_3",
+      "volume_mm3": 1.0650255803376172
+    }
+  ],
+  "unexplained_new_pairs": [],
+  "source_fidelity_pass": true,
+  "card_poses": [
+    {
+      "slot": 1,
+      "lift_mm": 0.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 0.5,
+      "prescribed_nose_deflections_mm": [
+        0.249609375,
+        0.249609375
+      ],
+      "tip_overlap_mm3": [
+        6.103510473554071e-07,
+        6.103515624804897e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 1.0,
+      "prescribed_nose_deflections_mm": [
+        0.499609375,
+        0.499609375
+      ],
+      "tip_overlap_mm3": [
+        6.103515624988905e-07,
+        6.103526992359743e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 1.5,
+      "prescribed_nose_deflections_mm": [
+        0.749609375,
+        0.749609375
+      ],
+      "tip_overlap_mm3": [
+        6.10351562526646e-07,
+        6.103515624838778e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 2.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 2.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 3.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 3.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 4.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 4.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 5.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 5.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 6.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 6.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 7.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 7.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 8.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 8.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 9.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 9.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 10.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 10.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 11.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 11.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 12.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 12.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 13.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 13.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 14.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 14.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 15.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 15.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 16.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 16.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 17.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 17.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 18.0,
+      "prescribed_nose_deflections_mm": [
+        0.6996093750000001,
+        0.6996093750000001
+      ],
+      "tip_overlap_mm3": [
+        6.103515625127687e-07,
+        6.10351562482237e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 18.5,
+      "prescribed_nose_deflections_mm": [
+        0.449609375,
+        0.449609375
+      ],
+      "tip_overlap_mm3": [
+        6.103523618455909e-07,
+        6.103515624544812e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 19.0,
+      "prescribed_nose_deflections_mm": [
+        0.199609375,
+        0.199609375
+      ],
+      "tip_overlap_mm3": [
+        6.103515625127687e-07,
+        6.103515625821569e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 19.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 20.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 20.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 21.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 21.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 22.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 22.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 23.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 23.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 24.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 24.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 25.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 25.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 26.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 26.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 27.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 27.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 28.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 28.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 29.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 29.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 30.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 30.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 31.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 31.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 32.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 32.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 33.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 33.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 34.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 34.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 35.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 35.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 36.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 36.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 37.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 37.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 38.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 38.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 39.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 39.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 40.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 40.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 41.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 41.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 42.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 42.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 43.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 43.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 44.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 44.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "lift_mm": 45.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 0.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 0.5,
+      "prescribed_nose_deflections_mm": [
+        0.249609375,
+        0.249609375
+      ],
+      "tip_overlap_mm3": [
+        6.103495018860991e-07,
+        6.103515624958419e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 1.0,
+      "prescribed_nose_deflections_mm": [
+        0.499609375,
+        0.499609375
+      ],
+      "tip_overlap_mm3": [
+        6.103515624156236e-07,
+        6.103515625300106e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 1.5,
+      "prescribed_nose_deflections_mm": [
+        0.749609375,
+        0.749609375
+      ],
+      "tip_overlap_mm3": [
+        6.103536231061308e-07,
+        6.103515626050483e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 2.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 2.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 3.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 3.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 4.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 4.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 5.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 5.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 6.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 6.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 7.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 7.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 8.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 8.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 9.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 9.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 10.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 10.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 11.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 11.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 12.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 12.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 13.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 13.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 14.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 14.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 15.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 15.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 16.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 16.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 17.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 17.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 18.0,
+      "prescribed_nose_deflections_mm": [
+        0.6996093750000001,
+        0.6996093750000001
+      ],
+      "tip_overlap_mm3": [
+        6.103483650898866e-07,
+        6.103515626154634e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 18.5,
+      "prescribed_nose_deflections_mm": [
+        0.449609375,
+        0.449609375
+      ],
+      "tip_overlap_mm3": [
+        6.103483650343756e-07,
+        6.10351562543299e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 19.0,
+      "prescribed_nose_deflections_mm": [
+        0.199609375,
+        0.199609375
+      ],
+      "tip_overlap_mm3": [
+        6.103515624711352e-07,
+        6.103515626376681e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 19.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 20.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 20.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 21.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 21.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 22.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 22.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 23.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 23.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 24.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 24.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 25.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 25.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 26.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 26.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 27.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 27.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 28.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 28.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 29.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 29.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 30.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 30.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 31.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 31.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 32.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 32.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 33.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 33.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 34.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 34.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 35.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 35.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 36.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 36.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 37.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 37.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 38.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 38.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 39.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 39.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 40.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 40.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 41.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 41.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 42.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 42.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 43.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 43.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 44.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 44.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "lift_mm": 45.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 0.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 0.5,
+      "prescribed_nose_deflections_mm": [
+        0.249609375,
+        0.249609375
+      ],
+      "tip_overlap_mm3": [
+        6.103515625377484e-07,
+        6.103470155591814e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 1.0,
+      "prescribed_nose_deflections_mm": [
+        0.499609375,
+        0.499609375
+      ],
+      "tip_overlap_mm3": [
+        6.10351562626566e-07,
+        6.103470154283451e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 1.5,
+      "prescribed_nose_deflections_mm": [
+        0.749609375,
+        0.749609375
+      ],
+      "tip_overlap_mm3": [
+        6.103515626432194e-07,
+        6.103515625047813e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 2.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 2.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 3.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 3.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 4.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 4.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 5.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 5.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 6.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 6.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 7.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 7.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 8.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 8.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 9.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 9.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 10.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 10.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 11.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 11.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 12.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 12.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 13.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 13.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 14.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 14.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 15.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 15.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 16.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 16.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 17.0,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 17.5,
+      "prescribed_nose_deflections_mm": [
+        0.75,
+        0.75
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 18.0,
+      "prescribed_nose_deflections_mm": [
+        0.6996093750000001,
+        0.6996093750000001
+      ],
+      "tip_overlap_mm3": [
+        6.103515625377488e-07,
+        6.103515625821569e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 18.5,
+      "prescribed_nose_deflections_mm": [
+        0.449609375,
+        0.449609375
+      ],
+      "tip_overlap_mm3": [
+        6.103515625155442e-07,
+        6.103515629873882e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 19.0,
+      "prescribed_nose_deflections_mm": [
+        0.199609375,
+        0.199609375
+      ],
+      "tip_overlap_mm3": [
+        6.103515625432997e-07,
+        6.103515625266457e-07
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 19.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 20.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 20.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 21.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 21.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 22.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 22.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 23.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 23.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 24.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 24.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 25.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 25.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 26.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 26.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 27.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 27.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 28.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 28.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 29.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 29.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 30.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 30.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 31.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 31.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 32.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 32.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 33.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 33.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 34.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 34.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 35.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 35.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 36.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 36.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 37.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 37.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 38.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 38.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 39.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 39.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 40.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 40.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 41.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 41.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 42.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 42.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 43.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 43.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 44.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 44.5,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "lift_mm": 45.0,
+      "prescribed_nose_deflections_mm": [
+        0,
+        0
+      ],
+      "tip_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "static_hits": [],
+      "errors": []
+    }
+  ],
+  "nut_loading": [
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 0.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 0.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 1.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 1.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 2.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 2.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 3.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 3.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 4.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 4.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 5.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 5.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 6.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 6.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 7.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 7.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 8.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 8.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 9.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 9.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": -1,
+      "offset_mm": 10.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 0.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 0.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 1.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 1.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 2.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 2.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 3.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 3.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 4.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 4.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 5.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 5.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 6.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 6.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 7.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 7.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 8.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 8.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 9.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 9.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "offset_mm": 10.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 0.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 0.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 1.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 1.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 2.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 2.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 3.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 3.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 4.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 4.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 5.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 5.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 6.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 6.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 7.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 7.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 8.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 8.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 9.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 9.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "offset_mm": 10.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 0.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 0.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 1.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 1.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 2.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 2.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 3.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 3.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 4.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 4.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 5.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 5.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 6.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 6.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 7.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 7.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 8.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 8.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 9.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 9.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "offset_mm": 10.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 0.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 0.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 1.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 1.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 2.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 2.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 3.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 3.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 4.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 4.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 5.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 5.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 6.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 6.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 7.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 7.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 8.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 8.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 9.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 9.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "offset_mm": 10.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 0.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 0.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 1.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 1.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 2.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 2.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 3.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 3.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 4.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 4.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 5.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 5.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 6.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 6.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 7.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 7.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 8.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 8.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 9.0,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 9.5,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "offset_mm": 10.0,
+      "hits": [],
+      "errors": []
+    }
+  ],
+  "tool_access": [
+    {
+      "slot": 1,
+      "side": -1,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "side": 1,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": -1,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "side": 1,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": -1,
+      "hits": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "side": 1,
+      "hits": [],
+      "errors": []
+    }
+  ],
+  "card_motion_limits": "Nose translation is prescribed. Beam stress, changing nose angle, friction and contact forces are not simulated.",
+  "max_required_deflection_mm": 0.75,
+  "engagement_present_pass": true,
+  "card_clearance_pass": true,
+  "nut_loading_pass": true,
+  "tool_pass": true,
+  "review_check_pass": true
+}

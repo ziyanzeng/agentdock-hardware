@@ -1,0 +1,472 @@
+{
+  "revision": "R08",
+  "scope": "manufacturer headers and capacitor vs remaining visible assembly; own PCB holes included; compact invariants",
+  "new_body_count": 91,
+  "other_body_count": 1402,
+  "intersections": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 375,
+    "interferences": [],
+    "errors": []
+  },
+  "new_parts_intersections": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 76,
+    "interferences": [
+      {
+        "a": "AD-EC-CAP_MAIN_C24_PANASONIC_E_FACTORY:1/Can",
+        "b": "AD-EC-CAP_MAIN_C24_PANASONIC_E_FACTORY:1/Terminal_A",
+        "volume_mm3": 0.11309733552923802,
+        "bounds_mm": {
+          "min": [
+            85.7,
+            57.099999999999994,
+            12.2
+          ],
+          "max": [
+            86.29999999999998,
+            57.699999999999996,
+            12.6
+          ]
+        }
+      },
+      {
+        "a": "AD-EC-CAP_MAIN_C24_PANASONIC_E_FACTORY:1/Can",
+        "b": "AD-EC-CAP_MAIN_C24_PANASONIC_E_FACTORY:1/Terminal_B",
+        "volume_mm3": 0.11309733552923802,
+        "bounds_mm": {
+          "min": [
+            85.7,
+            59.3,
+            12.2
+          ],
+          "max": [
+            86.29999999999998,
+            59.900000000000006,
+            12.6
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  "physical_validation": false,
+  "mating_harnesses_complete": false,
+  "pin_alignment": [
+    {
+      "reference": "mainboard:J1",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J1",
+      "pin": 2,
+      "lateral_error_mm": 7.105427357601002e-15
+    },
+    {
+      "reference": "mainboard:J1",
+      "pin": 3,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J1",
+      "pin": 4,
+      "lateral_error_mm": 7.105427357601002e-15
+    },
+    {
+      "reference": "mainboard:J1",
+      "pin": 5,
+      "lateral_error_mm": 7.105427357601002e-15
+    },
+    {
+      "reference": "mainboard:J3",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J3",
+      "pin": 2,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J3",
+      "pin": 3,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J3",
+      "pin": 4,
+      "lateral_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "reference": "mainboard:J3",
+      "pin": 5,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J3",
+      "pin": 6,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J4",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J4",
+      "pin": 2,
+      "lateral_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "reference": "mainboard:J4",
+      "pin": 3,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J4",
+      "pin": 4,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J4",
+      "pin": 5,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J4",
+      "pin": 6,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J5",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J5",
+      "pin": 2,
+      "lateral_error_mm": 2.842170943040401e-14
+    },
+    {
+      "reference": "mainboard:J5",
+      "pin": 3,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J5",
+      "pin": 4,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J5",
+      "pin": 5,
+      "lateral_error_mm": 2.842170943040401e-14
+    },
+    {
+      "reference": "mainboard:J5",
+      "pin": 6,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J6",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J6",
+      "pin": 2,
+      "lateral_error_mm": 7.105427357601002e-15
+    },
+    {
+      "reference": "mainboard:J6",
+      "pin": 3,
+      "lateral_error_mm": 3.552713678800501e-15
+    },
+    {
+      "reference": "mainboard:J6",
+      "pin": 4,
+      "lateral_error_mm": 7.105427357601002e-15
+    },
+    {
+      "reference": "mainboard:J6",
+      "pin": 5,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J6",
+      "pin": 6,
+      "lateral_error_mm": 7.105427357601002e-15
+    },
+    {
+      "reference": "mainboard:J6",
+      "pin": 7,
+      "lateral_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "mainboard:J6",
+      "pin": 8,
+      "lateral_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "mainboard:J7",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J7",
+      "pin": 2,
+      "lateral_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "reference": "mainboard:J7",
+      "pin": 3,
+      "lateral_error_mm": 3.552713678800501e-15
+    },
+    {
+      "reference": "mainboard:J7",
+      "pin": 4,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J7",
+      "pin": 5,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J7",
+      "pin": 6,
+      "lateral_error_mm": 1.4210854715202004e-14
+    },
+    {
+      "reference": "mainboard:J7",
+      "pin": 7,
+      "lateral_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "mainboard:J7",
+      "pin": 8,
+      "lateral_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "mainboard:J8",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J8",
+      "pin": 2,
+      "lateral_error_mm": 2.842170943040401e-14
+    },
+    {
+      "reference": "mainboard:J8",
+      "pin": 3,
+      "lateral_error_mm": 3.552713678800501e-15
+    },
+    {
+      "reference": "mainboard:J8",
+      "pin": 4,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J8",
+      "pin": 5,
+      "lateral_error_mm": 2.842170943040401e-14
+    },
+    {
+      "reference": "mainboard:J8",
+      "pin": 6,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "mainboard:J8",
+      "pin": 7,
+      "lateral_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "mainboard:J8",
+      "pin": 8,
+      "lateral_error_mm": 1.7763568394002505e-15
+    },
+    {
+      "reference": "voice-a:J2",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "voice-a:J2",
+      "pin": 2,
+      "lateral_error_mm": 7.105427357601002e-15
+    },
+    {
+      "reference": "voice-a:J2",
+      "pin": 3,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "voice-a:J3",
+      "pin": 1,
+      "lateral_error_mm": 7.105427357601002e-15
+    },
+    {
+      "reference": "voice-a:J3",
+      "pin": 2,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "voice-a:J3",
+      "pin": 3,
+      "lateral_error_mm": 7.105427357601002e-15
+    },
+    {
+      "reference": "voice-a:J4",
+      "pin": 1,
+      "lateral_error_mm": 7.105427357601002e-15
+    },
+    {
+      "reference": "voice-a:J4",
+      "pin": 2,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "voice-a:J4",
+      "pin": 3,
+      "lateral_error_mm": 3.552713678800501e-15
+    },
+    {
+      "reference": "voice-a:J5",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "voice-a:J5",
+      "pin": 2,
+      "lateral_error_mm": 2.842170943040401e-14
+    },
+    {
+      "reference": "voice-a:J6",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "voice-a:J6",
+      "pin": 2,
+      "lateral_error_mm": 5.684341886080802e-14
+    },
+    {
+      "reference": "voice-a:J7",
+      "pin": 1,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "voice-a:J7",
+      "pin": 2,
+      "lateral_error_mm": 5.684341886080802e-14
+    },
+    {
+      "reference": "probe1:J1",
+      "pin": 1,
+      "lateral_error_mm": 2.842170943040401e-14
+    },
+    {
+      "reference": "probe1:J1",
+      "pin": 2,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "probe1:J1",
+      "pin": 3,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "probe2:J1",
+      "pin": 1,
+      "lateral_error_mm": 2.842170943040401e-14
+    },
+    {
+      "reference": "probe2:J1",
+      "pin": 2,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "probe2:J1",
+      "pin": 3,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "probe3:J1",
+      "pin": 1,
+      "lateral_error_mm": 2.842170943040401e-14
+    },
+    {
+      "reference": "probe3:J1",
+      "pin": 2,
+      "lateral_error_mm": 0.0
+    },
+    {
+      "reference": "probe3:J1",
+      "pin": 3,
+      "lateral_error_mm": 0.0
+    }
+  ],
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_invariants_pass": true,
+  "vendor_instance_counts_pass": true,
+  "pin_alignment_pass": true,
+  "unaltered_capacitor_source_intersections": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 5,
+    "interferences": [
+      {
+        "a": "Panasonic_source_0/",
+        "b": "Panasonic_source_2/",
+        "volume_mm3": 0.11309733552923719,
+        "bounds_mm": {
+          "min": [
+            -1.4,
+            0.6000000000000002,
+            -0.3000000000000003
+          ],
+          "max": [
+            -0.799999999999999,
+            1.0,
+            0.30000000000000027
+          ]
+        }
+      },
+      {
+        "a": "Panasonic_source_0/",
+        "b": "Panasonic_source_3/",
+        "volume_mm3": 0.11309733552923763,
+        "bounds_mm": {
+          "min": [
+            0.8000000000000005,
+            0.6000000000000001,
+            -0.30000000000000054
+          ],
+          "max": [
+            1.4000000000000012,
+            1.0,
+            0.30000000000000004
+          ]
+        }
+      }
+    ],
+    "errors": []
+  },
+  "new_overlap_classification": {
+    "all_within_same_capacitor": true,
+    "matches_unscaled_source": true,
+    "source_preserved_unchanged": true
+  }
+}

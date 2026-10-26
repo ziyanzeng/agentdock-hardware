@@ -1,0 +1,92 @@
+[
+  {
+    "board": "mainboard",
+    "file": "01_Mainboard_v0.2.0_60x100mm_4Layer_QTY1_Gerbers_Drill.zip",
+    "quantity": 1,
+    "dimensions_mm": "60 x 100",
+    "layers": 4,
+    "source_commit": "33118fbda4cfce5037b248f7f66ac6c35e5dac17",
+    "source_pcb_sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630",
+    "sha256": "716ed64140a2dbe5f9cc62f20e7b57481620fbd892c13d58ad878f297619aaf3",
+    "files": [
+      "mainboard-B_Cu.gbl",
+      "mainboard-B_Mask.gbs",
+      "mainboard-B_Silkscreen.gbo",
+      "mainboard-Edge_Cuts.gm1",
+      "mainboard-F_Cu.gtl",
+      "mainboard-F_Mask.gts",
+      "mainboard-F_Silkscreen.gto",
+      "mainboard-GND.g1",
+      "mainboard-NPTH.drl",
+      "mainboard-PTH.drl",
+      "mainboard-Power_Signals.g2"
+    ]
+  },
+  {
+    "board": "voice-a",
+    "file": "02_VoiceA_v0.2.1a_60x60mm_4Layer_QTY1_Gerbers_Drill.zip",
+    "quantity": 1,
+    "dimensions_mm": "60 x 60",
+    "layers": 4,
+    "source_commit": "33118fbda4cfce5037b248f7f66ac6c35e5dac17",
+    "source_pcb_sha256": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7",
+    "sha256": "5d11509e47f173d2c4534ee36f46aef0ac1c0187263c5d2f2843dea669fe43d9",
+    "files": [
+      "voice-a-B_Cu.gbl",
+      "voice-a-B_Mask.gbs",
+      "voice-a-B_Silkscreen.gbo",
+      "voice-a-Edge_Cuts.gm1",
+      "voice-a-F_Cu.gtl",
+      "voice-a-F_Mask.gts",
+      "voice-a-F_Silkscreen.gto",
+      "voice-a-GND.g1",
+      "voice-a-NPTH.drl",
+      "voice-a-PTH.drl",
+      "voice-a-Power_Signals.g2"
+    ]
+  },
+  {
+    "board": "voice-c",
+    "file": "03_VoiceC_v0.2.1b_60x100mm_4Layer_QTY1_Gerbers_Drill.zip",
+    "quantity": 1,
+    "dimensions_mm": "60 x 100",
+    "layers": 4,
+    "source_commit": "33118fbda4cfce5037b248f7f66ac6c35e5dac17",
+    "source_pcb_sha256": "b4a9e70e48efab6c2460074182f37d72ef941715ff9f995dfc2ea2ee5a5a328a",
+    "sha256": "b489c8010f446833be74089e44f8c1036aa39b21d4e25962a90e19ecdb872291",
+    "files": [
+      "voice-c-B_Cu.gbl",
+      "voice-c-B_Mask.gbs",
+      "voice-c-B_Silkscreen.gbo",
+      "voice-c-Edge_Cuts.gm1",
+      "voice-c-F_Cu.gtl",
+      "voice-c-F_Mask.gts",
+      "voice-c-F_Silkscreen.gto",
+      "voice-c-GND.g1",
+      "voice-c-NPTH.drl",
+      "voice-c-PTH.drl",
+      "voice-c-Power_Signals.g2"
+    ]
+  },
+  {
+    "board": "mic-a",
+    "file": "04_MicA_Carrier_15x20mm_2Layer_QTY1_Gerbers_Drill.zip",
+    "quantity": 1,
+    "dimensions_mm": "15 x 20",
+    "layers": 2,
+    "source_commit": "33118fbda4cfce5037b248f7f66ac6c35e5dac17",
+    "source_pcb_sha256": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123",
+    "sha256": "dc0dd8e17d98c2e7cac4df57c4aa9dce0273f6dc6f6a6e6ee53e543d882ddfca",
+    "files": [
+      "mic-a-B_Cu.gbl",
+      "mic-a-B_Mask.gbs",
+      "mic-a-B_Silkscreen.gbo",
+      "mic-a-Edge_Cuts.gm1",
+      "mic-a-F_Cu.gtl",
+      "mic-a-F_Mask.gts",
+      "mic-a-F_Silkscreen.gto",
+      "mic-a-NPTH.drl",
+      "mic-a-PTH.drl"
+    ]
+  }
+]

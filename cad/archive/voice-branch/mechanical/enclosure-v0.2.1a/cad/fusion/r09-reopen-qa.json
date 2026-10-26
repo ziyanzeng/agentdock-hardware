@@ -1,0 +1,118 @@
+{
+  "revision": "R09",
+  "scope": "Exact microphone vs visible assembly; source topology, pad and acoustic-axis alignment; compact invariants",
+  "microphone_body_count": 9,
+  "other_body_count": 1492,
+  "intersections": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 9,
+    "interferences": [],
+    "errors": []
+  },
+  "physical_validation": false,
+  "full_acoustic_route_complete": false,
+  "pads": [
+    {
+      "pin": 3,
+      "source_center_mm": [
+        207.43,
+        50.269999999999996,
+        18.605
+      ],
+      "footprint_center_xy_mm": [
+        207.425,
+        50.275
+      ],
+      "max_axis_error_mm": 0.005000000000002558
+    },
+    {
+      "pin": 5,
+      "source_center_mm": [
+        209.58,
+        50.269999999999996,
+        18.605
+      ],
+      "footprint_center_xy_mm": [
+        209.575,
+        50.275
+      ],
+      "max_axis_error_mm": 0.005000000000023874
+    },
+    {
+      "pin": 2,
+      "source_center_mm": [
+        207.43,
+        50.92,
+        18.605
+      ],
+      "footprint_center_xy_mm": [
+        207.425,
+        50.925
+      ],
+      "max_axis_error_mm": 0.0049999999999954525
+    },
+    {
+      "pin": 6,
+      "source_center_mm": [
+        209.58,
+        50.92,
+        18.605
+      ],
+      "footprint_center_xy_mm": [
+        209.575,
+        50.925
+      ],
+      "max_axis_error_mm": 0.005000000000023874
+    },
+    {
+      "pin": 1,
+      "source_center_mm": [
+        207.43,
+        51.57,
+        18.605
+      ],
+      "footprint_center_xy_mm": [
+        207.425,
+        51.575
+      ],
+      "max_axis_error_mm": 0.005000000000002558
+    },
+    {
+      "pin": 7,
+      "source_center_mm": [
+        209.58,
+        51.57,
+        18.605
+      ],
+      "footprint_center_xy_mm": [
+        209.575,
+        51.575
+      ],
+      "max_axis_error_mm": 0.005000000000023874
+    }
+  ],
+  "ground_ring_center_mm": [
+    208.5,
+    49.0,
+    18.605
+  ],
+  "port_axis_error_mm": 0.0,
+  "pad_alignment_pass": true,
+  "port_alignment_pass": true,
+  "pcb_0_48mm_port_probe_overlap_mm3": 0.0,
+  "pcb_port_open_pass": true,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ],
+  "visible_flap_count": 72,
+  "nfc_exposure_mm": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "compact_invariants_pass": true,
+  "old_envelope_hidden": true,
+  "archive_reopened": true
+}

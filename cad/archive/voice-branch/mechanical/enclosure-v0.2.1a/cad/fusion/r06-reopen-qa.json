@@ -1,0 +1,441 @@
+{
+  "revision": "R06",
+  "scope": "new external modules and mounts against existing assembly; separate imported-board/mount and selector displacement checks",
+  "interfaces": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 90,
+    "interferences": [],
+    "errors": []
+  },
+  "new_body_count": 69,
+  "other_body_count": 1359,
+  "physical_validation": false,
+  "driver_carriers": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 39,
+    "interferences": [],
+    "errors": []
+  },
+  "detector_brackets": {
+    "threshold_mm3": 0.005,
+    "broad_phase_pairs": 9,
+    "interferences": [],
+    "errors": []
+  },
+  "selector_poses": [
+    {
+      "slot": 1,
+      "stroke_mm": 0.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 0.5,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 1.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 1.5,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 2.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 2.5,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 3.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 3.5,
+      "switch_depression_mm": 0.5799999999999983,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 4.0,
+      "switch_depression_mm": 1.1799999999999982,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 4.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 5.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 5.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 6.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 6.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 7.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 7.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 1,
+      "stroke_mm": 8.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 0.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 0.5,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 1.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 1.5,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 2.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 2.5,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 3.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 3.5,
+      "switch_depression_mm": 0.5799999999999983,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 4.0,
+      "switch_depression_mm": 1.1799999999999982,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 4.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 5.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 5.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 6.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 6.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 7.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 7.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 2,
+      "stroke_mm": 8.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 0.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 0.5,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 1.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 1.5,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 2.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 2.5,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 3.0,
+      "switch_depression_mm": 0,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 3.5,
+      "switch_depression_mm": 0.5799999999999983,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 4.0,
+      "switch_depression_mm": 1.1799999999999982,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 4.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 5.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 5.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 6.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 6.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 7.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 7.5,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    },
+    {
+      "slot": 3,
+      "stroke_mm": 8.0,
+      "switch_depression_mm": 1.3,
+      "fixed_intersections": [],
+      "moving_intersections": [],
+      "errors": []
+    }
+  ],
+  "visible_flap_count": 72,
+  "front_gaps_mm": [
+    3.999999999999986,
+    3.999999999999986,
+    3.999999999999986
+  ]
+}
