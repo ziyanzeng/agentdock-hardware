@@ -6,12 +6,16 @@ import json
 
 CAD = Path(__file__).resolve().parents[1]
 OUT = CAD / 'assemblies/R30-serviceable'
-source = OUT / 'evidence/output-inventory.json'
+current = json.loads((CAD/'registry/current-design.json').read_text())
+source = CAD / current['inventory']
 raw = json.loads(source.read_text())
 
 # IDs point to the bilingual installation audit. None implies a physical test pass.
 def family(row):
     name = row['path']
+    if name.startswith(('AD-R30A08_FRONT_', 'AD-R30A08_REAR_')): return 'M30-F01'
+    if name.startswith('AD-R30A08_BASE_'): return 'M30-F02'
+    if name.startswith('AD-R30A05_MIC_'): return 'M30-F09'
     if 'AD-R30_FRONT_' in name or 'AD-R30_REAR_' in name: return 'M30-F01'
     if 'AD-R30_BASE_' in name: return 'M30-F02'
     if 'AD-R30_BUTTON_BRIDGE_' in name: return 'M30-F03'
@@ -57,5 +61,5 @@ summary = {
     ],
     'claim_limit': 'Complete body coverage is an inventory result only. M30-F99 and the audit table keep unresolved mounting work visible.'
 }
-(OUT/'evidence/mounting-inventory.json').write_text(json.dumps({'summary':summary, 'bodies':records},indent=2,ensure_ascii=False)+'\n')
+(source.parent/'mounting-inventory.json').write_text(json.dumps({'summary':summary, 'bodies':records},indent=2,ensure_ascii=False)+'\n')
 print(json.dumps(summary,indent=2,ensure_ascii=False))

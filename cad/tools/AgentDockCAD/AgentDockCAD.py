@@ -23,6 +23,12 @@ def run_mode(mode):
   mod=load('cloud_sync');mod.run(globals(),mode);return
  if mode=='r29_r30_verify':
   mod=load('r30_verify');mod.run(globals(),mode);return
+ if mode in ('r29_r30_shell_check','r29_r30_shell_control_check'):
+  mod=load('r30_shell_check');mod.run(globals(),mode);return
+ if mode.startswith('r29_r30_shell_'):
+  mod=load('r30_shell');mod.run(globals(),mode);return
+ if mode.startswith('r29_r30_mic_'):
+  mod=load('r30_mic');mod.run(globals(),mode);return
  if mode.startswith('r29_r30_'):
   mod=load('r30_service');mod.run(globals(),mode);return
  if mode=='r29_save_close':save_and_close_session()

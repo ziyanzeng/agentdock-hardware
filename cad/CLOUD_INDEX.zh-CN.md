@@ -4,7 +4,7 @@
 
 项目：**AgentDock → CAD Review**。Git 长期分支：`cad/mechanical-design`。以下链接需使用有项目权限的 Autodesk 账号打开；没有启用公开分享。模型状态见对应设计 README，上传不等于物理验收。
 
-已同步 71 份有名称的原生模型，其中 3 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
+已同步 75 份有名称的原生模型，其中 4 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
 
 [完整路径、哈希与云端 ID](registry/fusion-cloud-map.json) · [同步流程](SYNC_POLICY.zh-CN.md)
 
@@ -81,3 +81,7 @@
 | N1_print_layout | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uOXAzcHRDaFFTdHU0UFdqaVptRXRTQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOml4NS1nUVBzUVVDMUhkSlNqUGpWN2c) | [native](archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N1_print_layout.f3d) | 上传/云端处理完成 |
 | N2_assembly | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uOXAzcHRDaFFTdHU0UFdqaVptRXRTQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOkVBRmdVbHFZUXJHWTFCVXJxbGlNTUE) | [native](archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N2_assembly.f3d) | 上传/云端处理完成 |
 | N2_print_layout | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uOXAzcHRDaFFTdHU0UFdqaVptRXRTQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOm1sMnJDeEY2UmotQmlQaXplejluM1E) | [native](archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/native/N2_print_layout.f3d) | 上传/云端处理完成 |
+| AgentDock_R30_A05_MicMount | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uMFY3blVpTVZSOGVCN3RpcWhNdUFkUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnlCc3hBUEtVVHE2UzRzREtLQTY5WEE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A05_MicMount.f3d) | 上传/云端处理完成 |
+| AgentDock_R30_A06_InterlockedShell | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uMFY3blVpTVZSOGVCN3RpcWhNdUFkUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnF5aVJxWEFUVFRtVnQ5X3Y4ZVBFLXc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A06_InterlockedShell.f3d) | 上传/云端处理完成 |
+| AgentDock_R30_A07_InterlockedShell | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uMFY3blVpTVZSOGVCN3RpcWhNdUFkUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOkRxOXllMEdwUmxHV0JmSTJYSGFXNXc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A07_InterlockedShell.f3d) | 上传/云端处理完成 |
+| AgentDock_R30_A08_InterlockedShell | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlV0YUxsWDE4U1MyR3hxVmRTbFh6UFE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A08_InterlockedShell.f3d) | 云端重开摘要一致 |

@@ -1,0 +1,124 @@
+{
+  "scope": "Conservative full-stroke bounding box versus changed shell parts only; internal latch mechanics excluded",
+  "samples": [
+    {
+      "control": "AD-R30_B3_S1_B3_02_slider_and_cap:1/B3_S1_B3_02_slider_and_cap",
+      "motion_z_mm": -8,
+      "conservative_swept_aabb_mm": {
+        "min": [
+          48.0,
+          26.0,
+          37.0
+        ],
+        "max": [
+          72.0,
+          56.99999999999999,
+          76.0
+        ]
+      },
+      "hits": [
+        {
+          "part": "AD-R30A08_FRONT_L:1/FRONT_L",
+          "mm3": 633.6000000000022
+        }
+      ]
+    },
+    {
+      "control": "AD-R30_B3_S2_B3_02_slider_and_cap:1/B3_S2_B3_02_slider_and_cap",
+      "motion_z_mm": -8,
+      "conservative_swept_aabb_mm": {
+        "min": [
+          168.0,
+          26.0,
+          37.0
+        ],
+        "max": [
+          192.0,
+          56.99999999999999,
+          76.0
+        ]
+      },
+      "hits": [
+        {
+          "part": "AD-R30A08_FRONT_R:1/FRONT_R",
+          "mm3": 633.6000000000023
+        }
+      ]
+    },
+    {
+      "control": "AD-R30_B3_S3_B3_02_slider_and_cap:1/B3_S3_B3_02_slider_and_cap",
+      "motion_z_mm": -8,
+      "conservative_swept_aabb_mm": {
+        "min": [
+          288.0,
+          26.0,
+          37.0
+        ],
+        "max": [
+          312.0,
+          56.99999999999999,
+          76.0
+        ]
+      },
+      "hits": [
+        {
+          "part": "AD-R30A08_FRONT_R:1/FRONT_R",
+          "mm3": 633.6000000000022
+        }
+      ]
+    },
+    {
+      "control": "AD-R30_N3_S1_N3_02_card:1/N3_S1_N3_02_card",
+      "motion_z_mm": 50,
+      "conservative_swept_aabb_mm": {
+        "min": [
+          39.0,
+          79.99999999999999,
+          38.0
+        ],
+        "max": [
+          81.0,
+          83.99999999999999,
+          133.0
+        ]
+      },
+      "hits": []
+    },
+    {
+      "control": "AD-R30_N3_S2_N3_02_card:1/N3_S2_N3_02_card",
+      "motion_z_mm": 50,
+      "conservative_swept_aabb_mm": {
+        "min": [
+          159.0,
+          79.99999999999999,
+          38.0
+        ],
+        "max": [
+          201.0,
+          83.99999999999999,
+          133.0
+        ]
+      },
+      "hits": []
+    },
+    {
+      "control": "AD-R30_N3_S3_N3_02_card:1/N3_S3_N3_02_card",
+      "motion_z_mm": 50,
+      "conservative_swept_aabb_mm": {
+        "min": [
+          279.0,
+          79.99999999999999,
+          38.0
+        ],
+        "max": [
+          321.0,
+          83.99999999999999,
+          133.0
+        ]
+      },
+      "hits": []
+    }
+  ],
+  "clear": false,
+  "physical_validation": false
+}

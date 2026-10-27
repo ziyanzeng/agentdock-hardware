@@ -1,0 +1,21 @@
+{
+  "raw_no_suppression": true,
+  "scope": "All changed shell parts versus every visible body",
+  "intersections": [
+    {
+      "a": "AD-R30A06_BASE_L:1/BASE_L",
+      "b": "AD-R30A06_REAR_L:1/REAR_L",
+      "mm3": 76.7999999999987
+    },
+    {
+      "a": "AD-R30A06_BASE_R:1/BASE_R",
+      "b": "AD-R30A06_REAR_R:1/REAR_R",
+      "mm3": 76.79999999999804
+    },
+    {
+      "a": "AD-R30A06_REAR_R:1/REAR_R",
+      "b": "AD-R30A06_REAR_JOINT_PIN_169:1/REAR_JOINT_PIN_169",
+      "mm3": 2.090781054331267
+    }
+  ]
+}

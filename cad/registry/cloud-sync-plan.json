@@ -427,6 +427,31 @@
       "sha256": "9239874ade3b6e24ff11a050a456eee130a7559f6909065ff7442cfc692fc651",
       "bytes": 171945,
       "folder": "90_History/R28"
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A05_MicMount.f3d",
+      "sha256": "4ade76dec683ef800f403c6937bf802fb01b5e63e1d835e2e0e3d194297dc37f",
+      "folder": "90_History/R30-development",
+      "role": "Intermediate MIC carrier; service and flat printing issues remain open",
+      "bytes": 32049299
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A06_InterlockedShell.f3d",
+      "sha256": "445882c35ea5362ce1355a64ea7920469998e226e53276672ec57543ffdc1349",
+      "bytes": 32322236,
+      "folder": "90_History/R30-development"
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A07_InterlockedShell.f3d",
+      "sha256": "f2c02a326a11ad2420d62853234e6dd85a08abfe5091ddeb8f1069a2be149534",
+      "bytes": 32314520,
+      "folder": "90_History/R30-development"
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A08_InterlockedShell.f3d",
+      "sha256": "844b18eb6a494641e4c4499dbe62ed89609c5f7fa4102dd267d5df1f9256eb25",
+      "bytes": 32312366,
+      "folder": "01_Current_Assembly"
     }
   ],
   "recovery_snapshots": "Preserved in Git recovery registries; excluded from review navigation. This plan covers version-named native designs, not automatic-cache/session duplicates."

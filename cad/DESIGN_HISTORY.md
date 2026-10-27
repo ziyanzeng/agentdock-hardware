@@ -77,4 +77,18 @@ On 2026-10-27, A01 exposed rear-leaf/base collisions (34/132 samples). A02 added
 
 The user required ordinary iterations to remain on one branch, with commits tracking versions. The CAD branch was renamed to `cad/mechanical-design`; only major design divergence should create another branch. Its first successful remote push retained the existing history through `926cc69`. The interrupted old-name push created no remote version-named branch.
 
-The user also required native models in both Git and Fusion cloud. The [dual-save policy](SYNC_POLICY.md), [cloud index](CLOUD_INDEX.md) and source-hash/cloud-ID map make this explicit. The existing AgentDock project is reused; older root-level designs are preserved. No assembly geometry or physical acceptance changed as a result of storage synchronization. [REC/MIC input research](assemblies/R30-serviceable/CONTROL_INTERFACE_STUDY.md) records the next mechanical work; A04 remains the latest native candidate.
+The user also required native models in both Git and Fusion cloud. The [dual-save policy](SYNC_POLICY.md), [cloud index](CLOUD_INDEX.md) and source-hash/cloud-ID map make this explicit. The existing AgentDock project is reused; older root-level designs are preserved. No assembly geometry or physical acceptance changed as a result of storage synchronization. [REC/MIC input research](assemblies/R30-serviceable/CONTROL_INTERFACE_STUDY.md) records the next mechanical work; A04 was the latest native candidate at that storage checkpoint; A05–A08 follow below.
+
+## 2026-10-27 — A05–A08 microphone and shell review
+
+A05 lowers the digital microphone and models a short floor sound channel. The axial probe is clear; left-keeper tool access, underside print orientation, acoustics and FFC issues remain open. The owner then requested rear coverage below the flips, interlocking shell seams independent of adhesive thickness, thicker walls/covers, front-cover side catches and rounding. M30-U01–U05 supersede conflicting A04 shell decisions.
+
+A06 introduced the stepped rear cover and mechanical seams, but had three static interference pairs and 23/132 colliding removal positions. A07 cleared static checks; the long rear catch still swept into the idler screw at 8/132 positions. A08 uses folded rear catches behind the transmission, fills historical base adhesive voids and restores two affected mounting bores. Changed-shell static checks and 132 prescribed removal poses are clear, as are 183 left/right joint insertion poses. Every native candidate, executed source, raw collision result and screenshot is preserved.
+
+The [current A08 record](assemblies/R30-serviceable/README.md) states final interface checks and fabrication limits. R29/S01 remains unchanged; whole-device mounting, slicing and physical acceptance are incomplete. Ordinary revisions continue on `cad/mechanical-design` and in the existing private Fusion project.
+
+## Latest owner correction: accessible pinless joints and simpler flip frames
+
+M30-U06 supersedes the A08 joint implementation: no separate round locking pins, drilled locking bosses, or long enclosed grooves. Use two short end mating segments with an open middle, generous entry relief, exposed surfaces for hand filing/sanding, and optional glue access. Dovetail/tongue-and-groove or integral elastic retention are acceptable directions; dimensions and assembly paths must be verified. A08 remains a saved, geometrically checked historical candidate, not an accepted joint design.
+
+M30-U07 records the owner's TA review: simplify the flip mechanism's top retainer, stacked side brackets and slotted adjustment plates; reduce unusual printed shapes, separate structural pieces, fasteners and assembly interfaces. Preserve required moving parts, display area/height, embedded side Hall sensing, transmission function and independent cover removal. Any merged frame must still admit drum/leaf assembly and allow hand finishing of bearing and mating surfaces.

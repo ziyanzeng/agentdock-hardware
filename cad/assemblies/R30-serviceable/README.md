@@ -1,60 +1,72 @@
 # R30 — serviceable assembly iteration
 
-[中文](README.zh-CN.md) · [Mounting audit](MOUNTING_AUDIT.md) · [Current native candidate](native/AgentDock_R30_A04_CoverStudy.f3d)
+[中文](README.zh-CN.md) · [Latest native: A08](native/AgentDock_R30_A08_InterlockedShell.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Mounting audit](MOUNTING_AUDIT.md)
 
-**A04 is a partial engineering candidate, not a whole-product release or a print selection.** The whole assembly simplification objective remains open. R26 is preserved as the prior review baseline. For isolated latch printing use the unchanged [R29/S01 conditional package](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip).
+**A08 implements the latest shell review. It is an engineering candidate, not a print or whole-product release.** The independently printable latch handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The [2026-10-27 review](REVIEW_2026-10-27.md) supersedes the earlier narrow rear cover, glue-dependent shell joints and front-facing catches.
 
-## What changed
+## Shell and service changes
 
-The front and rear covers are now separate removable assemblies. Each consists of two printed pieces permanently joined with a locating lap and adhesive: four main cover pieces total. Ten former lid screw-boss positions are removed; four printed release catches replace the proposed lid fastening. The front joint remains at X121 mm; the rear joint moves to X128 mm so it does not split a narrow structural rib. Nominal glue clearance is 0.3 mm; the lap overlaps 13 mm. Adhesive selection and bond strength remain unqualified.
+The rear cover now extends beneath the flip mechanisms. Its main tray occupies Z62–66; a raised rear band reaches Z72 outside the hanging-leaf envelope. Narrow, open-front slots clear the frame posts and transmission. The three existing frame-supported display ledges remain at Z71 with the nominal 4 mm front-leaf gap. The rear base wall is lowered locally to allow the tray to slide out. This is a stepped cover, not an extension of a flat Z72 plate through the hanging leaves.
 
-Rear hanging leaves reach below the visible front leaf. A01 consequently collided during removal. A02 opens the mechanism wells and adds three **fixed, frame-supported display ledges**, each 84 × 17 × 3 mm with top Z71. Their front-display gap remains nominally 4 mm. These ledges stay with the mechanisms when a cover is removed. Each rests over two 6 × 17 mm overlap regions with a 0.2 mm proposed adhesive layer. A04 adds 3 mm wide, 7.2 mm deep rear-cover ribs and moves the rear glue seam away from the rib. Ledge bonding, root loads and print orientation of the modified frames need validation.
+The base and both covers now join by horizontal tenons in closed mortises. Four printed split cross-pins lock the base joint, and two lock each cover joint. Pin heads sit underneath; the split tip/barb seats in a counterbore. The pins' orange appearance identifies them in review views; it is not a required print color. Shell left/right seams do not require adhesive for height registration. Ordinary maintenance separates the front/rear covers from the base; each left/right pair stays joined.
 
-A03 integrates the enclosure-sized R29 N3 card latches and B3 push-push selectors at the original three slot locations. Six new rigid button side bridges reach the base floor; the removable front cover carries no selector attachment. A04 changes only each B3 guide's mounting holes to D2.7 clearance plus a nominal D5 countersink. Two proposed M2.5 × 8 flat-head screws per selector fix it to the bridge's D2 trial pilots, with heads below Z68. Exact screw-head dimensions and pilot fit are open. Each bridge has two keyed glue feet, a 0.2 mm bond gap and 1 mm deep floor pockets leaving 2 mm of the floor. Internal B3 cam, spring and detector interfaces remain R29 trial geometry.
+Nominal tenon clearance is 0.20 mm per lateral side and 0.15 mm per vertical side; wall fingers use 0.25 mm vertical clearance. These fits allow some play and **do not promise a zero-height seam**. Assemble on a flat reference surface, measure flushness and loading behavior in print coupons, then tune the parameters. Pin deflection, insertion force, retention and fatigue are unqualified. Local reinforcement supports the closed sockets. The former base glue-lap cavities are filled; the two affected flip-module bores are restored to the prior countersink geometry.
 
-The shell remains 360 × 180 mm, base top Z68, cover top Z71. Three slot centers remain X60/180/300. Cards remain 42 × 45 × 4 mm, 12 mm exposed. Button cap 24 × 24 mm, total stroke 8 mm and stable height change 5.5 mm are retained. No electrical source or BOM meaning was changed.
+Front cover: four 10 × 2 × 4 mm downward locating tongues enter open-top grooves in the front base wall. They locate the front edge without requiring a fore-aft slide through the installed button caps. Press the left/right side catches to release the cover. The rear cover uses two folded return-beam side catches at the rear, clear of the transmission; A06/A07's long side catch swept into an idler screw and was rejected.
 
-## Nominal removal sequence
+Perimeter walls increase from 2.4 to 3.2 mm **outward**, preserving internal assembly datums. Overall shell XY becomes 361.6 × 181.6 mm; the floor remains 3 mm. Covers are 4 mm thick, with local reinforcement. The front cover and high rear band finish at Z72; mechanism total height is unchanged. Outer plan corners use R4, and 25 selected exposed edges across the six shell parts have native R0.8 fillets. Functional mating faces and latch shoulders retain their dimensions. The inherited USB wall aperture is preserved.
 
-1. Disconnect power. Do not support or carry the product by a cover or flip leaf.
-2. Release both catches of the chosen cover approximately 1.6 mm inward. Each cover has two catches, one per printed half.
-3. Front cover: lift 9.5 mm vertically, then translate forward (negative Y) until clear. Cards and selectors stay installed in the sampled check.
-4. Rear cover: lift 8 mm vertically to clear the downstands/ribs, then translate rearward (positive Y) until clear. The other cover, all flip mechanisms and display ledges remain installed.
-5. Reverse the sequence while manually holding the catches released; confirm full seating before release. Do not use a tool to force a catch past its nominal travel.
+## Assembly and removal
 
-This is a prescribed nominal path, not an actual hand-access or flexure-force test. The numerical path uses a released catch shape; it does not prove the transition from the rest shape, force, fatigue or accidental-release resistance.
+1. Join each empty shell pair along X before installing internal components. Seat the tenons, align the faces on a flat fixture, then install the printed cross-pins. Base/front seam X121; rear seam X115. Do not split these joints during routine cover service.
+2. Install and test base-mounted components. Keep all cover wiring absent or independently disconnectable; harness design remains open.
+3. Front cover: lower the front tongues into their grooves, hold the side catches released and seat the cover; release the catches after seating.
+4. Front removal: disconnect power, press both side catches inward approximately 1.4 mm, lift 9.5 mm, then slide forward to clear the installed selectors/cards.
+5. Rear removal: press both rear side catches inward approximately 1.4 mm, lift 1.2 mm, then slide rearward. Flip mechanisms, ledges and the other cover stay installed in the checked configuration.
 
-## Evidence and revision history
+These are nominal CAD assembly paths. Warpage, loaded deflection, actual hand access, dirt, connector routing and material behavior are not included. Do not force an unqualified printed latch or lift the device by a cover/flip leaf.
 
-| Revision | Change and observed result |
+## Evidence and iteration history
+
+| Revision | Change and result |
 |---|---|
-| A01 | First four-piece front/rear cover. 34 of 132 sampled removal poses intersected rear hanging leaves or the rear base wall. Rejected; native and raw results retained. |
-| A02 | Open mechanism wells, separate fixed display ledges, 4 mm rear lift. 132 removal poses clear with the other cover present. |
-| A03 | Integrate N3/B3; add base-supported button bridges. 132 removal poses clear. Three inherited 9 mm³ free-spring/hook overlaps remain explicitly recorded. |
-| A04 | Strengthen rear comb fingers; move rear seam to X128; rear lift 8 mm; guide clearance/countersink; finer checks. 524 cover poses and 546 control-versus-surroundings poses clear. |
+| A01 | First front/rear cover: 34/132 removal poses collided. Rejected. |
+| A02–A03 | Open mechanism wells and fixed display ledges; integrate R29 N3/B3 on six base-supported bridges. |
+| A04 | Reinforced rear ribs and selector clearance/countersink holes. 524 cover and 546 control-surroundings poses clear. Narrow rear cover/glue joints/front catches later superseded by owner review. |
+| A05 | Lower MIC-A by 12 mm; add carrier, retainers and direct bottom sound path. Axial probe clear; keeper tool access and flat printing remain open. |
+| A06 | Wider stepped cover, mechanical seams, thicker walls/covers and rounding. Three static interference pairs and 23/132 colliding removal poses. Rejected. |
+| A07 | Remove static conflicts. Rear long side catch still hits the idler screw in 8/132 removal poses. Rejected. |
+| A08 | Rear catches moved to folded beams behind the transmission; former base adhesive voids filled. Changed-shell static check has zero intersections; 132 prescribed removal poses clear. Additional joint/release/reopen evidence is stored below. |
 
-A04 checks include 81 button positions per slot (0–8 mm in 0.1 mm increments) and 101 card withdrawal positions per slot (0–50 mm in 0.5 mm increments). Same-mechanism internals are excluded from the surroundings check; R29's separate internal tests and physical branch-routing test still apply. The raw static report retains one 9 mm³ **undeformed spring/preload representation** overlap per selector. It is not a simulated assembled spring and is not silently classified as a clear assembly.
+- [A08 design parameters](evidence/A08/design.json), [native body inventory](evidence/A08/output-inventory.json), [executed generator](evidence/A08/generator.py).
+- [Raw changed-shell intersections](evidence/A08/static-intersections.json), [132 removal poses](evidence/A08/cover-removal.json). Each pose checks both cover halves and their pins against all other visible bodies; the other cover remains installed. These are discrete prescribed poses, not a continuous deformation/dynamics proof.
+- [Joint insertion](evidence/A08/joint-insertion.json), [latch release](evidence/A08/latch-release.json), [control swept envelopes](evidence/A08/control-sweeps.json), [verification status](evidence/A08/verification-status.json).
+- [Local reopen](evidence/A08/reopen.json), [cloud reopen](evidence/A08/cloud-reopen.json), [cloud/source map](../../registry/fusion-cloud-map.json). Native direct B-Rep files are editable; they are not a fully constrained feature timeline.
 
-- [Saved-input inventory](evidence/input-inventory.json) records 2,740 visible baseline bodies and the R26 SHA-256.
-- [Output inventory](evidence/output-inventory.json) and [mounting inventory](evidence/mounting-inventory.json) cover 2,778 visible A04 bodies in 22 review families. Inventory coverage does not close the mounting audit.
-- [Cover motion](evidence/cover-removal-qa.json), [control surroundings](evidence/control-surroundings-qa.json), [raw intersections](evidence/static-intersections.json) and [reopen check](evidence/reopen-qa.json) preserve actual results.
-- [A01](evidence/A01/), [A02](evidence/A02/) and [A03](evidence/A03/) retain the earlier executed generators and evidence. [A04 generator](evidence/A04/generator.py) is the exact build-source snapshot.
-- [Session preservation](evidence/session-preservation.json) records the one previously open modified R26 document exported before closure. Its 2,740 visible-body bounds matched the archived baseline; this is not proof that all internal topology was identical.
+The final [verification summary](evidence/A08/verification-summary.json) records 183 clear joint insertion poses and 60 clear prescribed latch-release shapes. The conservative button swept boxes hit the covers; refined [actual-solid checks](evidence/A08/control-motion.json) resolve that finding: 546 button/card positions are clear against current surroundings. Both raw reports remain. Local/cloud reopen summaries match all 2,793 visible bodies.
 
-![A04 assembly](images/R30_A04_cover_study.png)
+The inherited R29 free spring/hook overlaps remain a preload representation, not a solved deformed state. Zero changed-shell interference is not a claim that every inherited assembly or electrical interface has passed.
 
-[Top](images/R30_A04_top.png) · [Front](images/R30_A04_front.png) · [Side](images/R30_A04_side.png) · [Internal supports](images/R30_A04_internal_mounts.png). These are native Fusion review views, not dimensioned manufacturing drawings.
+![A08 assembly](images/R30_A08_assembly.png)
 
-## Manufacturing and acceptance limits
+[Top](images/R30_A08_top.png) · [Shell only](images/R30_A08_shell.png) · [Widened rear cover](images/R30_A08_rear_cover.png). These are native Fusion review views, not manufacturing drawings.
 
-The catch beam is 26 × 1.2 × 3 mm. The elementary small-deflection cantilever estimate at 1.6 mm release is `1.5 × 1.2 × 1.6 / 26² = 0.00426` outer-fiber strain. This is an analytical screening value, **not** a PLA allowable, FDM anisotropic analysis, force prediction or fatigue result. Actual resin, layer direction, root geometry, temperature and dwell remain test variables.
+## Remaining work and fabrication boundary
 
-The largest front-cover half is 238.7 mm wide. That fits within the nominal P1S dimension, but skirt/support/keep-out occupancy must still be sliced and checked. Cover orientation is upper face toward the bed; underside laps and latch shoulders may need removable support. Bridge candidates can lie on their outer X face; ledges can lie flat. Modified flip frames still need an orientation/support review. No R30 sliced file is supplied while these and the mounting issues remain open.
+A05's MIC-A underside is nominally Z5; its 2 mm carrier/floor channel aligns with the 0.5 mm PCB hole. The 0.4 mm axial probe is clear. The locating underside is not yet flat for printing, and the left keeper's vertical screwdriver path is obstructed by the middle selector bridge. The 30 mm FFC routing/reach and AD-ICD-FFC-001 contact mapping remain unresolved. No electrical baseline was altered.
 
-First close the [mounting audit](MOUNTING_AUDIT.md): microphone support/acoustic route, recording-button linkage, five complete optical channels, driver/reader retention, actual harness routes, hardware access and remaining fastener reduction. Then repeat checks with all final mounts, add catch/glue coupons and slice a separate R30 trial revision. Whole-product, continuous flip kinematics, thermal, NFC, acoustics and physical fit remain unaccepted.
+REC-to-SW4 linkage, five complete optical paths, reader/driver retention, real harnesses, remaining hardware/tool access and further fastener reduction remain in the mounting audit. Modified frames/support bonds still need manufacturing and strength checks. Keep the true supplier/lot/PCB uncertainties visible.
 
-## Reproduction and session policy
+The largest main shell piece is 245.5 mm wide before orientation, brim and supports. Nominal P1S dimensions alone do not qualify a print. The stepped rear cover, enclosed mortises, split pins and flexures require a deliberate orientation/support review and fit coupons. Wall thickness alone does not make every overhang printable. No A08 STL/G-code or whole-shell slicing release is issued. R29/S01 remains the conditional PLA/0.4 isolated trial package.
 
-Run the canonical Fusion script inside Fusion. `r29_r30_capture` preserves and closes open design documents; `r29_r30_build` builds the current candidate; `r29_r30_verify` reopens the saved A04 and renders review views. The current script registration bridges these operations from the voice worktree. Archive an iteration before rerunning a changed generator. `python3 cad/tools/audit_r30.py` regenerates the body-to-audit-family mapping. `python3 cad/tools/catalog.py --write` records deliberate updates; `--check` verifies the manifest.
+## Reproduction and storage
 
-Native files are direct B-Rep designs, not a fully constrained feature timeline. Export locally, verify, then close every design used; reopen only when needed. Local Git/LFS history is not a remote upload. No push or printer run was performed.
+`r29_r30_shell_build` builds A08 from the cloud-version-guarded A05 archive; it refuses to overwrite an existing A08 native. Exact earlier generators remain in their evidence directories. `r29_r30_shell_check` reopens A08, checks interfaces, compares local/cloud summaries and closes its documents. `r29_cloud_sync` synchronizes the maintained named revisions to the existing private project.
+
+Use the long-lived `cad/mechanical-design` branch. Save, verify and close temporary designs; preserve a user-open review document. Update the paired records and catalog, then commit/push only the CAD scope under the user's standing normal-push authorization. Git/LFS and Fusion cloud have separate recorded verification; neither establishes physical acceptance.
+
+## Latest owner correction: accessible pinless joints and simpler flip frames
+
+M30-U06 supersedes the A08 joint implementation: no separate round locking pins, drilled locking bosses, or long enclosed grooves. Use two short end mating segments with an open middle, generous entry relief, exposed surfaces for hand filing/sanding, and optional glue access. Dovetail/tongue-and-groove or integral elastic retention are acceptable directions; dimensions and assembly paths must be verified. A08 remains a saved, geometrically checked historical candidate, not an accepted joint design.
+
+M30-U07 records the owner's TA review: simplify the flip mechanism's top retainer, stacked side brackets and slotted adjustment plates; reduce unusual printed shapes, separate structural pieces, fasteners and assembly interfaces. Preserve required moving parts, display area/height, embedded side Hall sensing, transmission function and independent cover removal. Any merged frame must still admit drum/leaf assembly and allow hand finishing of bearing and mating surfaces.

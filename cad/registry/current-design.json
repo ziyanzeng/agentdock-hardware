@@ -1,0 +1,14 @@
+{
+  "revision": "R30-A08",
+  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A08_InterlockedShell.f3d",
+  "assembly_sha256": "844b18eb6a494641e4c4499dbe62ed89609c5f7fa4102dd267d5df1f9256eb25",
+  "assembly_status": "historical_candidate_joint_direction_rejected",
+  "inventory": "assemblies/R30-serviceable/evidence/A08/output-inventory.json",
+  "conditional_print_package": "deliverables/AgentDock_R29_S01_P1S_PLA_04.zip",
+  "whole_objective_complete": false,
+  "physical_validation": false,
+  "pending_owner_requirements": [
+    "M30-U06: pinless short accessible joints",
+    "M30-U07: simpler flip structural assembly"
+  ]
+}

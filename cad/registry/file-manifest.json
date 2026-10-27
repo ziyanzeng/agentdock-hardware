@@ -1,5 +1,5 @@
 {
-  "revision": "R30-A04",
+  "revision": "R30-A08",
   "files": {
     ".gitattributes": {
       "bytes": 441,
@@ -18,36 +18,36 @@
       "sha256": "5c6d8dd55cdc1c40fc339cc317572030590d8c0c594d72d1bd55b20876b5ca13"
     },
     "CLOUD_INDEX.md": {
-      "bytes": 28720,
-      "sha256": "071f442c5181986590ed8a33386af522426fc01d2925ddeef1ff0ca82e81f915"
+      "bytes": 30216,
+      "sha256": "6eb05ee0929cd2a46b89534828c7f0ebb6512b860b7ced9f06d3f94d8d404a8b"
     },
     "CLOUD_INDEX.zh-CN.md": {
-      "bytes": 28215,
-      "sha256": "f51c79129c6329f56681f3866034a5b3f1d55ca4f1c9807cecc93844d165ca90"
+      "bytes": 29686,
+      "sha256": "dc555dd0553cb7c576bd78123fa60d877b7aaad4e8d2440b03ac6b8e76ddcb67"
     },
     "DESIGN_HISTORY.md": {
-      "bytes": 14344,
-      "sha256": "7952f254e2153a2cbba24fe0ab440d636ac4155b71ed81d8c1334dd22755903f"
+      "bytes": 16831,
+      "sha256": "c96ddbae9a077168d211a21c9d628a3a6d037671865bced5f6acca94fef38bc4"
     },
     "DESIGN_HISTORY.zh-CN.md": {
-      "bytes": 12482,
-      "sha256": "4edc1279f812afd9a339ed346adb1fe9be1418ae9946fa41e003673574accdcd"
+      "bytes": 14574,
+      "sha256": "304d32d5321099c82e0d6d751e3799e71b50e6d30fd502b792f6c97ef3f08557"
     },
     "DESIGN_MAP.md": {
-      "bytes": 5332,
-      "sha256": "e5f2e788398d8395f245347aafb50d0bcba596a74d3e00c236ce3679b033e0ea"
+      "bytes": 5161,
+      "sha256": "a8caa5c738a1803b757ab8a17d57f4906676743f3d96fd4a3e94613008a435ea"
     },
     "DESIGN_MAP.zh-CN.md": {
-      "bytes": 4517,
-      "sha256": "5ca0e71e3f70003b8dd738528bf571ce14cf3f6c34db2c0a4c68967adcc0ee9e"
+      "bytes": 4473,
+      "sha256": "dff60fe5da108ace37950cdb8dedf58cb4e69b6b5d7775041977cc552933d180"
     },
     "README.md": {
-      "bytes": 5450,
-      "sha256": "ffc310152339c61a3560454f64b1123defd720d1d01251135e4eeafaa5db6a9e"
+      "bytes": 5545,
+      "sha256": "421b72ce92069d9b20397868f347e0d163274143c6c48a112c8ba3261f5d78a0"
     },
     "README.zh-CN.md": {
-      "bytes": 4387,
-      "sha256": "e72316b9103d42cec42075f10fa2f89c00c49794980bc808635c992ee1eae18b"
+      "bytes": 4448,
+      "sha256": "d45cb24cccb65d05d5f67a5882e3840837c17976005dd3b82ae5c1e4435aca83"
     },
     "SYNC_POLICY.md": {
       "bytes": 4223,
@@ -5622,20 +5622,28 @@
       "sha256": "4eff800cff1d04fad4ad7b8d95f356470905ded02258319438a6f3b14b2425ed"
     },
     "assemblies/R30-serviceable/MOUNTING_AUDIT.md": {
-      "bytes": 10641,
-      "sha256": "7172fdbd4e8258c2b243654ce16e4bc5609223cff3bb3da65a66b3210354c808"
+      "bytes": 10692,
+      "sha256": "4bcea8e541d08950e52433ab08a858362e4c16fe248a8b4884759fe9180e2f2e"
     },
     "assemblies/R30-serviceable/MOUNTING_AUDIT.zh-CN.md": {
-      "bytes": 9078,
-      "sha256": "f296c0e45119e72f01c498c502d976a6ee63c4c38074df6c129948f233498f94"
+      "bytes": 9147,
+      "sha256": "67ddcdb6a3242e53cf3c5b516a68ea4a7995b5576214edc4157a8cb3ba52114b"
     },
     "assemblies/R30-serviceable/README.md": {
-      "bytes": 8362,
-      "sha256": "7e63241558ca8d186501a4929c99d8350d7e35c2a15e7a899a9e524c7ffb15e8"
+      "bytes": 10377,
+      "sha256": "a5ad6ee27d06233d6d54f7c72c86d9384ae04c7c2a04c2cbab3e322d6b0e2237"
     },
     "assemblies/R30-serviceable/README.zh-CN.md": {
-      "bytes": 7328,
-      "sha256": "7ae0d9bdcaef339645de4c0a7f45f01e3d9f69b1ebfdefe975f3d2aa18b7b9d1"
+      "bytes": 9011,
+      "sha256": "3c12a256854a358290abcf6e18f1a4a50fd8b7a4d944b85ea7adee0ddd2ce126"
+    },
+    "assemblies/R30-serviceable/REVIEW_2026-10-27.md": {
+      "bytes": 4720,
+      "sha256": "82166ae80fbea5e28c361e1e0b6274fdb3f5feb72ca492ca744fd897fb36a701"
+    },
+    "assemblies/R30-serviceable/REVIEW_2026-10-27.zh-CN.md": {
+      "bytes": 3944,
+      "sha256": "93712444f1a981e86908419e1921d3787f81fe3e86729190b428f9cfc5cec999"
     },
     "assemblies/R30-serviceable/evidence/A01/cover-removal-qa.json": {
       "bytes": 51859,
@@ -5712,6 +5720,170 @@
     "assemblies/R30-serviceable/evidence/A04/generator.py": {
       "bytes": 17339,
       "sha256": "9ebc04f7fe88b862363b23cf866e2d82c9697584b9d08fecde58271db1affbba"
+    },
+    "assemblies/R30-serviceable/evidence/A05/acoustic-clearance.json": {
+      "bytes": 161,
+      "sha256": "e0cfb6a1163f5c8313b01d9384fdfcf19ee1a00eb06f00dc6baddc157ca5b104"
+    },
+    "assemblies/R30-serviceable/evidence/A05/design.json": {
+      "bytes": 1827,
+      "sha256": "a204bd885447b77309881667bdfd3b535b724c9a92a941f007262f2cb57fbaa6"
+    },
+    "assemblies/R30-serviceable/evidence/A05/generator.py": {
+      "bytes": 9626,
+      "sha256": "3e2b6cc5815062f4264d6c40fb4679850fe4fa9c35191861ccc04b7a49d257e1"
+    },
+    "assemblies/R30-serviceable/evidence/A05/output-inventory.json": {
+      "bytes": 1121728,
+      "sha256": "b078a6e50718b42907c77861f3f1a1130a29832e736091e8afd01c73cf2be413"
+    },
+    "assemblies/R30-serviceable/evidence/A05/run-status.json": {
+      "bytes": 112,
+      "sha256": "05f49c3c1e4ce14b50990b4e6e346b4b8fb7aaf0079fe743cdc40cd9ae1a0f82"
+    },
+    "assemblies/R30-serviceable/evidence/A05/session-after-build.json": {
+      "bytes": 150,
+      "sha256": "c3cd943802cb74a21a3de054b7412603dc0a2a4fef60f4655abad0ddcf3df456"
+    },
+    "assemblies/R30-serviceable/evidence/A05/static-intersections.json": {
+      "bytes": 486,
+      "sha256": "b283f79ac53356f902469d0688393f3dc8aa95227d881c63a57fa30a60cc68a1"
+    },
+    "assemblies/R30-serviceable/evidence/A06/attempt-01-error.json": {
+      "bytes": 1599,
+      "sha256": "f90c7bfeb13826203d3aab7ee2f7e0ef29eb324eb70fafd0efc2f43eb6f6625a"
+    },
+    "assemblies/R30-serviceable/evidence/A06/cover-removal.json": {
+      "bytes": 24768,
+      "sha256": "af12fd6c790b2e05645d2acb855e68e5176d6afdb616b35e9889c154175e8ce9"
+    },
+    "assemblies/R30-serviceable/evidence/A06/design.json": {
+      "bytes": 1236,
+      "sha256": "327879b570c17448fc96685ab7c1f2dc109d7ce429c4992f220983ef0e8d2de0"
+    },
+    "assemblies/R30-serviceable/evidence/A06/generator.py": {
+      "bytes": 15855,
+      "sha256": "2c639ce60520878e6fd27c53a9503a194ee3d7c51226ea28e56fc6964f1e7861"
+    },
+    "assemblies/R30-serviceable/evidence/A06/interrupted-210518.f3d": {
+      "bytes": 32164582,
+      "sha256": "2920d289e0945d9cbde65eb4df7cdd3b9891c7b43e96053e94578456c7f0cde2"
+    },
+    "assemblies/R30-serviceable/evidence/A06/output-inventory.json": {
+      "bytes": 1124941,
+      "sha256": "6287f12ad48254d9587bb97ccc863dbdce2b80a2cdb260474f7c0f68522c3bfb"
+    },
+    "assemblies/R30-serviceable/evidence/A06/rear-section-probe.json": {
+      "bytes": 16076,
+      "sha256": "97ff109e696f69a3c278085353e1d00cbb2977ca052e485e3df1a01adf45c469"
+    },
+    "assemblies/R30-serviceable/evidence/A06/run-status.json": {
+      "bytes": 104,
+      "sha256": "9b024591c3d860daede38309b393f864b420af415f4b6465fa3fbdd674d94847"
+    },
+    "assemblies/R30-serviceable/evidence/A06/session.json": {
+      "bytes": 92,
+      "sha256": "f91350ce76d57c85abe5bca2e08ef7702742490739d32660bc7409b474ccad6d"
+    },
+    "assemblies/R30-serviceable/evidence/A06/static-intersections.json": {
+      "bytes": 517,
+      "sha256": "daaaec525ca19b28f9f0e8d2b7cb93fd6d72fc20b7ea3786ba450e92c9d668e5"
+    },
+    "assemblies/R30-serviceable/evidence/A07/cover-removal.json": {
+      "bytes": 17726,
+      "sha256": "9b27dac45053ee1c789965be523a039345ab12b9f12afa6c024c7ec9a7082717"
+    },
+    "assemblies/R30-serviceable/evidence/A07/design.json": {
+      "bytes": 1236,
+      "sha256": "0f094e7673fff841c495ade604ea2b2b62384d6b66defc17db0758cfab7735c7"
+    },
+    "assemblies/R30-serviceable/evidence/A07/generator.py": {
+      "bytes": 15968,
+      "sha256": "8b247fa40dd7d66570af98ebd105c22e2e31a85ee98ac3d17d163d267de2b601"
+    },
+    "assemblies/R30-serviceable/evidence/A07/output-inventory.json": {
+      "bytes": 1124940,
+      "sha256": "f3e90d1fcf7b1098350498be2a65cfc36d24b4b5c9ef7a358b7624c7a9d1db2c"
+    },
+    "assemblies/R30-serviceable/evidence/A07/run-status.json": {
+      "bytes": 104,
+      "sha256": "2e2eb637ba5e1056d2c8e2fb11446751aa55ebe8a783bd11aa60a445c0e890b9"
+    },
+    "assemblies/R30-serviceable/evidence/A07/session.json": {
+      "bytes": 92,
+      "sha256": "f91350ce76d57c85abe5bca2e08ef7702742490739d32660bc7409b474ccad6d"
+    },
+    "assemblies/R30-serviceable/evidence/A07/static-intersections.json": {
+      "bytes": 120,
+      "sha256": "feaba81f02ad228e4c9ec2768c69e1ef15272179c0f8912fbbb8c82fc680b665"
+    },
+    "assemblies/R30-serviceable/evidence/A08/cloud-reopen.json": {
+      "bytes": 270,
+      "sha256": "83cbcfdf7f4fa43e14161bad21421672989264ebd57024f8f4dc838b3d8acb2a"
+    },
+    "assemblies/R30-serviceable/evidence/A08/control-motion.json": {
+      "bytes": 73025,
+      "sha256": "3335269691131e54be2b933e72898ca77777ee23855e473c9a205455bb7663ae"
+    },
+    "assemblies/R30-serviceable/evidence/A08/control-sweeps.json": {
+      "bytes": 2596,
+      "sha256": "d2da4992bf1b0a11d519f34dbc9aedd8120ca0fadb5b9de41c2fc1d346a07f88"
+    },
+    "assemblies/R30-serviceable/evidence/A08/cover-removal.json": {
+      "bytes": 16542,
+      "sha256": "d3492bc6a3babd86c468b2ea9fb30877e4da22677951bbf5b7a3425e5444a6de"
+    },
+    "assemblies/R30-serviceable/evidence/A08/design.json": {
+      "bytes": 1236,
+      "sha256": "6bd1f63ab36a17a52437ae07fae557b83797d897d799ed416d88142779dfe0e7"
+    },
+    "assemblies/R30-serviceable/evidence/A08/generator.py": {
+      "bytes": 17342,
+      "sha256": "162c971f058ffb289ec6564a5440d21ce4bc529f7238e41afdf94d173db486b1"
+    },
+    "assemblies/R30-serviceable/evidence/A08/joint-insertion.json": {
+      "bytes": 19187,
+      "sha256": "a5854a8829679ed123d2e7ca682187e3e3bdf2f2f7be7cd1b950df32e79e6289"
+    },
+    "assemblies/R30-serviceable/evidence/A08/latch-release.json": {
+      "bytes": 7116,
+      "sha256": "f77def30d99a8a508a6f243495e0df8a7dceccc690f2dd669ef1ad32472d0cfa"
+    },
+    "assemblies/R30-serviceable/evidence/A08/mounting-inventory.json": {
+      "bytes": 1212195,
+      "sha256": "504b1c844bd29f0466f3674733bcc753adae328c4231a8be5ee48d2af562e908"
+    },
+    "assemblies/R30-serviceable/evidence/A08/output-inventory.json": {
+      "bytes": 1124942,
+      "sha256": "a0388e7b7812f3a118f70076bb3fc036b146f90225053843cd8dec758a714732"
+    },
+    "assemblies/R30-serviceable/evidence/A08/reopen.json": {
+      "bytes": 154,
+      "sha256": "bfe551c8554316242ff220f4273d2aad7ad6a6699833ed5c68aac63c42c31ffe"
+    },
+    "assemblies/R30-serviceable/evidence/A08/run-status.json": {
+      "bytes": 104,
+      "sha256": "24e8dbaab48def54a661f44da30c6fae0bf0758d2652ef69e84a667618ffd25f"
+    },
+    "assemblies/R30-serviceable/evidence/A08/session.json": {
+      "bytes": 92,
+      "sha256": "f91350ce76d57c85abe5bca2e08ef7702742490739d32660bc7409b474ccad6d"
+    },
+    "assemblies/R30-serviceable/evidence/A08/static-intersections.json": {
+      "bytes": 120,
+      "sha256": "feaba81f02ad228e4c9ec2768c69e1ef15272179c0f8912fbbb8c82fc680b665"
+    },
+    "assemblies/R30-serviceable/evidence/A08/verification-source.py": {
+      "bytes": 9695,
+      "sha256": "36c7d8c32702f60af4832a3b56daea13a7744817898d1368914ad1a5d8b25eb3"
+    },
+    "assemblies/R30-serviceable/evidence/A08/verification-status.json": {
+      "bytes": 192,
+      "sha256": "ff366b046a02350a027d2a6a5b86c1418f8f6849f9ac4855651abeb4b707ff85"
+    },
+    "assemblies/R30-serviceable/evidence/A08/verification-summary.json": {
+      "bytes": 814,
+      "sha256": "fab1a5537a5e1f8508e671613560da8cf93b37efd92b160c121a6467dcbe0c5f"
     },
     "assemblies/R30-serviceable/evidence/archive-integrity.json": {
       "bytes": 432,
@@ -5817,6 +5989,66 @@
       "bytes": 179363,
       "sha256": "bcc77c7717908815d5c2dee446fa8d16c36456fb0a57bb5fe2db768b163ef873"
     },
+    "assemblies/R30-serviceable/images/R30_A05_assembly.png": {
+      "bytes": 444070,
+      "sha256": "272a85d2c82a38cc8deece783f6da619af12b37fb47260aab162e6197b920119"
+    },
+    "assemblies/R30-serviceable/images/R30_A05_mic_detail.png": {
+      "bytes": 141261,
+      "sha256": "df4987b22c0857883bc21f64b7aefff8e08b01d97a00d19eecd5f66570c1d9af"
+    },
+    "assemblies/R30-serviceable/images/R30_A05_mic_top.png": {
+      "bytes": 19610,
+      "sha256": "f0b60fb3c33cd93dde41cc301b1cac926b740ca020a0a02c8381348ba6a87b27"
+    },
+    "assemblies/R30-serviceable/images/R30_A06_assembly.png": {
+      "bytes": 449072,
+      "sha256": "944a3ba9cab1f50acb27e3d8b4adc44e5edfb0f419a9770e94888734e5fee744"
+    },
+    "assemblies/R30-serviceable/images/R30_A06_rear_cover.png": {
+      "bytes": 252777,
+      "sha256": "78993a1f9c72901a23587e3a07a81c0b7030203104d0830865bcfe8e28ba5df5"
+    },
+    "assemblies/R30-serviceable/images/R30_A06_shell.png": {
+      "bytes": 316448,
+      "sha256": "ac5ccb17cbf18edadcf569a0cb5ed608ca5a8bced928b2339afce8712c7ff603"
+    },
+    "assemblies/R30-serviceable/images/R30_A06_top.png": {
+      "bytes": 144320,
+      "sha256": "0ecaa2b08bff2058f325b4c5f0adf5a7fb347af60e70c417a8250ffb252e68df"
+    },
+    "assemblies/R30-serviceable/images/R30_A07_assembly.png": {
+      "bytes": 448699,
+      "sha256": "b9e4584733844b2c62cc66834641adf8d367b03e96b4b054ed7f695f9f491feb"
+    },
+    "assemblies/R30-serviceable/images/R30_A07_rear_cover.png": {
+      "bytes": 253580,
+      "sha256": "daa59fcadfc2a71eb8ccb98311ce6c4c4a8f2568559a8b73d59d20be696369f4"
+    },
+    "assemblies/R30-serviceable/images/R30_A07_shell.png": {
+      "bytes": 316693,
+      "sha256": "6b82736aa24c50cf228034a226d75ec15663208c11ed2652063665958a28d28d"
+    },
+    "assemblies/R30-serviceable/images/R30_A07_top.png": {
+      "bytes": 144044,
+      "sha256": "b1181e3ef245860607c8782c6f0da80221da2ccfe9ff7f55dab745825b77b26f"
+    },
+    "assemblies/R30-serviceable/images/R30_A08_assembly.png": {
+      "bytes": 447762,
+      "sha256": "7d27c2d36b871bbd43f0ab29fbb27e7611fbf4d8b1d4c517f107569026fa0624"
+    },
+    "assemblies/R30-serviceable/images/R30_A08_rear_cover.png": {
+      "bytes": 261998,
+      "sha256": "8f117a3ac8a3583805c2ccf2aecf7f6d4303b1e5aaecddb9ee704a3b2dbfe5ab"
+    },
+    "assemblies/R30-serviceable/images/R30_A08_shell.png": {
+      "bytes": 314371,
+      "sha256": "e5d633678e948ff43f986b9ab302c416bff4c53efac3625bfae20b8640aeb18a"
+    },
+    "assemblies/R30-serviceable/images/R30_A08_top.png": {
+      "bytes": 144348,
+      "sha256": "287fb419cb7d3a4f40ef3ed862b5a3bc038e5c1d5e11ac40c660bdcb00e95817"
+    },
     "assemblies/R30-serviceable/native/AgentDock_R30_A01_CoverStudy.f3d": {
       "bytes": 31141080,
       "sha256": "6556980d362bddbe2a0a8a2a4e1cb97ecc3f160b25c5b15c529dc301f8fe97d1"
@@ -5832,6 +6064,22 @@
     "assemblies/R30-serviceable/native/AgentDock_R30_A04_CoverStudy.f3d": {
       "bytes": 31936263,
       "sha256": "9febb1a430447b6cd43821553457957a84b4cafb378911246df3c5b0e17e85c5"
+    },
+    "assemblies/R30-serviceable/native/AgentDock_R30_A05_MicMount.f3d": {
+      "bytes": 32049299,
+      "sha256": "4ade76dec683ef800f403c6937bf802fb01b5e63e1d835e2e0e3d194297dc37f"
+    },
+    "assemblies/R30-serviceable/native/AgentDock_R30_A06_InterlockedShell.f3d": {
+      "bytes": 32322236,
+      "sha256": "445882c35ea5362ce1355a64ea7920469998e226e53276672ec57543ffdc1349"
+    },
+    "assemblies/R30-serviceable/native/AgentDock_R30_A07_InterlockedShell.f3d": {
+      "bytes": 32314520,
+      "sha256": "f2c02a326a11ad2420d62853234e6dd85a08abfe5091ddeb8f1069a2be149534"
+    },
+    "assemblies/R30-serviceable/native/AgentDock_R30_A08_InterlockedShell.f3d": {
+      "bytes": 32312366,
+      "sha256": "844b18eb6a494641e4c4499dbe62ed89609c5f7fa4102dd267d5df1f9256eb25"
     },
     "assemblies/R30-serviceable/session-backup/20261027T193735Z_00_AgentDock_R26_Magnet_Retention_Review.f3d": {
       "bytes": 30878654,
@@ -6550,20 +6798,24 @@
       "sha256": "ecbe483534fb5e91310cfa76a93495f5e4bba705181d255527a801503c0182af"
     },
     "registry/cloud-operation.json": {
-      "bytes": 61,
-      "sha256": "d23aa0b9e1d94653098f1575b84abf96e90431c9e59f49e4842dad68c20414d0"
+      "bytes": 59,
+      "sha256": "6bbf077b78c54b16d54320f250509394f08ddcc5258faa477257beb1f6268462"
     },
     "registry/cloud-reference-name-conflict.json": {
       "bytes": 862,
       "sha256": "9ef34488a9bd7a53e737b7dd2f88f3fac503e55b1e88e28c1f0f835303e334ae"
     },
     "registry/cloud-reopen-qa.json": {
-      "bytes": 1240,
-      "sha256": "aecd29d0e1bfaecfaaff98e861e4016d604734f31faf8b08f77efc778a8da6a2"
+      "bytes": 1540,
+      "sha256": "a29a4ff6f8b2c230da2cef6565da4629c540b452d57bae744a2e596f9d667604"
     },
     "registry/cloud-sync-plan.json": {
-      "bytes": 19643,
-      "sha256": "ec03297ef1be85f2371ee749fcaa8622815f14904215e6cb95595b289e84905a"
+      "bytes": 20744,
+      "sha256": "c608d2c2f1009eef97c50dbf6d6e1948b8c7d0cb8a8ab50372c49befec3759a9"
+    },
+    "registry/current-design.json": {
+      "bytes": 648,
+      "sha256": "6b9cf321a2645c74dcf597390aa6a45c2009ed227ad7385c70f70d36482ce65a"
     },
     "registry/dispatcher-before-r29.py.txt": {
       "bytes": 74197,
@@ -6574,8 +6826,8 @@
       "sha256": "06f0ea5cb9a38f5d144741761bd2c12dc370ca33adebb1e501eb81355132fd34"
     },
     "registry/fusion-cloud-map.json": {
-      "bytes": 72728,
-      "sha256": "ba3f99cacf41c5832852004ba4fa03a7db4c645afae76eea12e46985a2cd0480"
+      "bytes": 76692,
+      "sha256": "f6770d0fc2b1775b533cb525ef8e90d87d813b67cf8555c6a27075ffdccc6d86"
     },
     "registry/fusion-open-documents.json": {
       "bytes": 16862,
@@ -6610,8 +6862,8 @@
       "sha256": "dbf072075a014e3f5ff0f4d7f962bff7b90ae1c376017128dfc10db83c526736"
     },
     "tools/AgentDockCAD/AgentDockCAD.py": {
-      "bytes": 29576,
-      "sha256": "4462a661a8212be6722243079f64b14547393a64bf179f01fe94822979361370"
+      "bytes": 29888,
+      "sha256": "4f0eea5096a69e25ddc384c816a62e878a94369740e246690250c759f81346bd"
     },
     "tools/AgentDockCAD/lib/AgentDockR01.py": {
       "bytes": 74833,
@@ -6629,17 +6881,29 @@
       "bytes": 19579,
       "sha256": "16f8fa94970d4e44adb593a26471e20342a0e7e2eb7dec71dd19064a7a4d3d4e"
     },
+    "tools/AgentDockCAD/lib/r30_mic.py": {
+      "bytes": 9626,
+      "sha256": "3e2b6cc5815062f4264d6c40fb4679850fe4fa9c35191861ccc04b7a49d257e1"
+    },
     "tools/AgentDockCAD/lib/r30_service.py": {
       "bytes": 17339,
       "sha256": "9ebc04f7fe88b862363b23cf866e2d82c9697584b9d08fecde58271db1affbba"
+    },
+    "tools/AgentDockCAD/lib/r30_shell.py": {
+      "bytes": 17342,
+      "sha256": "162c971f058ffb289ec6564a5440d21ce4bc529f7238e41afdf94d173db486b1"
+    },
+    "tools/AgentDockCAD/lib/r30_shell_check.py": {
+      "bytes": 9695,
+      "sha256": "36c7d8c32702f60af4832a3b56daea13a7744817898d1368914ad1a5d8b25eb3"
     },
     "tools/AgentDockCAD/lib/r30_verify.py": {
       "bytes": 3853,
       "sha256": "4795957389e2a1ccdefcd7ace838dd25977d910473d028a2eff7a4eddeb539d8"
     },
     "tools/audit_r30.py": {
-      "bytes": 3342,
-      "sha256": "6e85c20d407ca5cb8cf8425decb89165123b96cf3954bd3e6c1c8f09750170e0"
+      "bytes": 3603,
+      "sha256": "e3c948308f014f694e60090cfed5802eb0290e8ca5fa165de296560e7817758c"
     },
     "tools/build_r29_review.py": {
       "bytes": 7259,
@@ -6650,8 +6914,8 @@
       "sha256": "bf148dea18bb76c564e54bfe50102836944d1bc6a4d680b2e31a94a51dc68eb6"
     },
     "tools/catalog.py": {
-      "bytes": 1237,
-      "sha256": "a797f380fcc494d2e0ae5db27e1d56614bb2a1d45dc781d69909fff2549b8dfc"
+      "bytes": 1298,
+      "sha256": "7147510d22a0bb2e93a144204229bf893219ef86c3c5d2ec13d7b3859e036bf3"
     },
     "tools/check_s01_toolpaths.py": {
       "bytes": 8289,

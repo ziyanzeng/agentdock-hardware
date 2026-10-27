@@ -1,0 +1,41 @@
+{
+  "revision": "R30-A05",
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A04_CoverStudy.f3d",
+  "parent_sha256": "9febb1a430447b6cd43821553457957a84b4cafb378911246df3c5b0e17e85c5",
+  "parent_cloud_version": 1,
+  "moved_electronics": [
+    "AD-PCB-MIC_A_v021a",
+    "AD-PCB-MIC_R04_ACTUAL",
+    "AD-EC-FFC_MIC_J1_HIROSE_FACTORY",
+    "AD-EC-MIC_MIC1_DMM4026_SNAPMAGIC",
+    "AD-EC-RES_mic-a_R1_YAGEO",
+    "AD-EC-RES_mic-a_R2_YAGEO",
+    "AD-EC-KEMET_mic-a_C1"
+  ],
+  "mic_translation_mm": [
+    0,
+    0,
+    -12
+  ],
+  "mic_nominal_pcb_underside_z_mm": 5,
+  "nominal_sound_path_to_bottom_mm": 5,
+  "channel_diameter_mm": 2,
+  "pcb_aperture_mm": 0.5,
+  "table_clearance_assumed_mm": 2,
+  "carrier_floor_glue_gap_mm": 0.2,
+  "locating_key_clearance_per_side_mm": 0.2,
+  "acoustic_seal": "Continuous annular adhesive joint at floor and separate D6/D2, 0.3 mm compressed upper gasket. Gasket material, free thickness/compression and adhesive process unqualified.",
+  "keeper_hardware": "Two nominal M2 x 4 screws, 1.2 mm keeper, D2.2 clearance, D1.6 pilot, 2.8 mm nominal thread engagement. Exact screw and printed pilot fit unqualified.",
+  "keeper_pad": "1 x 3 x 0.3 mm compressed reference per side, nominal PCB top Z6.6; substrate-only CAD top Z6.51 is not a pressure/contact proof.",
+  "electrical_pin_mapping": "AD-ICD-FFC-001 remains open; same-side Type A is not electrically accepted. No routed cable or verified reach is claimed.",
+  "remaining_open_documents_before": [
+    {
+      "name": "AgentDock_R30_A04_CoverStudy",
+      "modified": false
+    }
+  ],
+  "physical_validation": false,
+  "whole_objective_complete": false,
+  "native_sha256": "4ade76dec683ef800f403c6937bf802fb01b5e63e1d835e2e0e3d194297dc37f",
+  "generator_sha256": "3e2b6cc5815062f4264d6c40fb4679850fe4fa9c35191861ccc04b7a49d257e1"
+}

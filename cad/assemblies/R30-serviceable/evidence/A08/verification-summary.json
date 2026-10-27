@@ -1,0 +1,19 @@
+{
+  "revision": "R30-A08",
+  "native_sha256": "844b18eb6a494641e4c4499dbe62ed89609c5f7fa4102dd267d5df1f9256eb25",
+  "changed_shell_static_intersections": 0,
+  "cover_removal_poses": 132,
+  "cover_removal_collision_poses": 0,
+  "joint_insertion_poses": 183,
+  "joint_insertion_clear": true,
+  "prescribed_release_shapes": 60,
+  "release_shapes_clear": true,
+  "actual_control_motion_poses": 546,
+  "actual_control_motion_collision_poses": 0,
+  "conservative_aabb_note": "Three button swept AABBs overlap covers; refined checks of the actual solids at 81 button positions per slot are clear. The coarse report is retained without relabeling.",
+  "local_cloud_geometry_summary_equal": true,
+  "visible_body_count": 2793,
+  "physical_validation": false,
+  "whole_objective_complete": false,
+  "print_release": false
+}

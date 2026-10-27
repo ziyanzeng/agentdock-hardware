@@ -1,5 +1,5 @@
 {
-  "scope": "Reopen three primary review models from cloud and compare visible native solid summaries with local archives",
+  "scope": "Reopen selected review models from cloud and compare visible geometry summaries with saved local archives",
   "exact_topological_equivalence_proven": false,
   "physical_validation": false,
   "files": [
@@ -26,12 +26,20 @@
       "local_body_count": 2778,
       "cloud_body_count": 2778,
       "visible_geometry_summary_equal": true
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A08_InterlockedShell.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:UtaLlX18SS2GxqVdSlXzPQ",
+      "version": 1,
+      "local_body_count": 2793,
+      "cloud_body_count": 2793,
+      "visible_geometry_summary_equal": true
     }
   ],
   "preserved_user_documents": [
     "AgentDock_R30_A04_CoverStudy"
   ],
   "remaining_documents": 1,
-  "checked_utc": "2026-10-27T20:39:21.472174+00:00",
+  "checked_utc": "2026-10-27T21:23:40.378078+00:00",
   "passed": true
 }

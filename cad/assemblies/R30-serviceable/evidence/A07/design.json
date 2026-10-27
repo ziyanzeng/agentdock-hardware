@@ -1,0 +1,53 @@
+{
+  "revision": "R30-A07",
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A05_MicMount.f3d",
+  "native_sha256": "f2c02a326a11ad2420d62853234e6dd85a08abfe5091ddeb8f1069a2be149534",
+  "wall_mm": 3.2,
+  "cover_mm": 4,
+  "overall_xy_mm": [
+    361.6,
+    181.6
+  ],
+  "floor_mm": 3,
+  "base_top_mm": 68,
+  "cover_top_mm": 72,
+  "rear_lower_tray_z_mm": [
+    62,
+    66
+  ],
+  "rear_lift_mm": 1.2,
+  "front_lift_mm": 9.5,
+  "outer_corner_radius_mm": 4,
+  "edge_radius_mm": 0.8,
+  "joints": "X-inserted tenons in closed mortises, 0.2 mm lateral and 0.15 mm vertical clearance; split printed cross-pins prevent withdrawal. No glue determines level.",
+  "front_location": "Four downward tongues enter open-top grooves in front base wall; release both side catches then lift straight up.",
+  "fillets": [
+    {
+      "part": "BASE_L",
+      "edges": 6
+    },
+    {
+      "part": "BASE_R",
+      "edges": 5
+    },
+    {
+      "part": "FRONT_L",
+      "edges": 5
+    },
+    {
+      "part": "FRONT_R",
+      "edges": 5
+    },
+    {
+      "part": "REAR_L",
+      "edges": 4
+    },
+    {
+      "part": "REAR_R",
+      "edges": 4
+    }
+  ],
+  "physical_validation": false,
+  "print_release": false,
+  "whole_objective_complete": false
+}
