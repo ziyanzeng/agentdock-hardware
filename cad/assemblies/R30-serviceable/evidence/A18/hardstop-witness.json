@@ -1,0 +1,18 @@
+{
+  "beyond_nominal_travel_mm": 0.3,
+  "stop_hits": [
+    {
+      "a": "AD-R30A18_REC_CAP:1/REC_CAP",
+      "b": "AD-R30A18_REC_STOP_M3x12_28:1/REC_STOP_M3x12_28",
+      "mm3": 0.5848629253821039
+    },
+    {
+      "a": "AD-R30A18_REC_CAP:1/REC_CAP",
+      "b": "AD-R30A18_REC_STOP_M3x12_42:1/REC_STOP_M3x12_42",
+      "mm3": 0.584862925382106
+    }
+  ],
+  "two_stops_block": true,
+  "switch_allowable_overload_not_known": true,
+  "not_an_actuator_force_simulation": true
+}

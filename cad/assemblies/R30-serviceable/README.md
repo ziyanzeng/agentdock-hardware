@@ -1,8 +1,14 @@
-# R30 — serviceable assembly, A16
+# R30 — serviceable assembly, A19
 
-[中文](README.zh-CN.md) · [A16 native](native/AgentDock_R30_A16_HallService.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A19 native](native/AgentDock_R30_A19_RemoteREC.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A16 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A19 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+
+## A19 REC module
+
+Existing J8 accepts a momentary contact parallel to onboard SW4. A19 adds the same TL1105AF100Q below the original cap, integrates its support into an existing B3 bridge, and adds a removable guide plus two independent adjustable stops. The long-travel latched B3 remains unchanged. A17's inward nut removal collided; A18's outward slots allowed service but not anti-rotation; A19 corrects them with 5.9 mm short channels and hex nuts rotated 30°.
+
+Static checks, 205 service positions, 546 B3/N3 positions, 132 cover positions, two tool corridors and the MIC spare-loop volume are clear. Stops and nut restraint have nominal geometric evidence only. 2,749 inherited bodies, including the entire front-wall MIC, are unchanged; local reopen matches 2,757 body summaries. Harness/disconnect/strain relief, travel/locking/return calibration and printed tests remain open. No circuit or purchase changed; no whole-device print release. See [control interfaces and assembly sequence](CONTROL_INTERFACE_STUDY.md) and [A19 raw evidence](evidence/A19/).
 
 ## A16 Hall service correction
 
@@ -12,7 +18,7 @@ Changed-part static checks, 369 sampled screw/keeper/nut extraction poses, six d
 
 [Closed keeper](images/R30_A16_Hall_captive_nut.png) · [Open nut channel](images/R30_A16_Hall_slot_open.png).
 
-The REC linkage is still an open design item. A native space study found clear 3 mm-thick diagonal bands starting at Z24/26/28, but the first support crossbar intersects J6/J7 pins. These are feasibility envelopes, not an implemented or accepted button. See [updated control interface study](CONTROL_INTERFACE_STUDY.md).
+A16 diagonal-linkage envelopes remain historical; A19 selects the J8 remote-switch candidate above.
 
 
 ## Current mechanical arrangement
@@ -67,9 +73,13 @@ The short sealed route follows the direction of [PUI's application guide, pp. 3�
 | A13 | Move base/rear joints, enlarge beam underside access and simplify flip supports; three real conflict types per slot found. |
 | A14 | Correct bridge-seat relief, Hall nut height and countersink. Cross-part static, seam/release and cover checks clear. |
 | A15 | Front-wall MIC, sealed floor hole, open keeper, separate service and FFC space study. First disconnected keeper construction and coarse service/probe failures retained; connected native and refined staged checks saved. |
+| A16 | Short captive Hall nut slot and keeper fence correct tool/nut service; front-wall MIC retained. |
+| A17 | Introduce J8 remote REC; static clear but inward nut extraction hits supports. |
+| A18 | Outward nut withdrawal clears service; channel too wide for anti-rotation. |
+| A19 | Narrow channel to 5.9, rotate hex 30°, add tool/restraint checks; selected review candidate. |
 
 ## Open work and storage
 
-The whole mounting/manufacturing objective remains open: REC-to-SW4 linkage; five complete optical paths; reader/driver retention; actual harnesses/contact mapping; Hall tooling and magnetic-gap tests; complete flip dynamics; orientation/support removal; joint stiffness/fit/fatigue; thermal, RF and acoustic tests. The largest right rear panel extends about 248 mm along X before brim/support/orientation allowances, so it is not automatically qualified for a nominal 256 mm bed. No R30 slicing or print release is claimed. R29/S01 is unchanged.
+The whole mounting/manufacturing objective remains open: REC harness/calibration; five complete optical paths; reader/driver retention; actual harnesses/contact mapping; Hall tooling and magnetic-gap tests; complete flip dynamics; orientation/support removal; joint stiffness/fit/fatigue; thermal, RF and acoustic tests. The largest right rear panel extends about 248 mm along X before brim/support/orientation allowances, so it is not automatically qualified for a nominal 256 mm bed. No R30 slicing or print release is claimed. R29/S01 is unchanged.
 
 `r29_r30_shell_build/check` maintain A14 and refuse native overwrite. `r29_r30_frontmic_build/check` maintain A15 from the hash/cloud-version-guarded A14 parent. Exact executed sources, failed attempts and raw checks are retained by revision. Models are native direct B-Rep, not a fully constrained parametric timeline. Save/verify/close each temporary document. Maintain Git/LFS on `cad/mechanical-design` and completed private Fusion records in `AgentDock/CAD Review`; ordinary pushes have standing user authorization. Neither synchronization nor CAD checks establish physical acceptance.

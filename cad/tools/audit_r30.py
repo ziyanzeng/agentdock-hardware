@@ -16,6 +16,8 @@ def family(row):
     if name.startswith(('AD-R30A14_FRONT_', 'AD-R30A14_REAR_')): return 'M30-F01'
     if name.startswith(('AD-R30A14_BASE_', 'AD-R30A15_BASE_')): return 'M30-F02'
     if name.startswith('AD-R30A15_MIC_'): return 'M30-F09'
+    if name.startswith('AD-R30A19_REC_SUPPORT_BRIDGE:'): return 'M30-F03'
+    if name.startswith('AD-R30A19_REC_'): return 'M30-F10'
     if 'AD-R30_FRONT_' in name or 'AD-R30_REAR_' in name: return 'M30-F01'
     if 'AD-R30_BASE_' in name: return 'M30-F02'
     if 'AD-R30_BUTTON_BRIDGE_' in name: return 'M30-F03'

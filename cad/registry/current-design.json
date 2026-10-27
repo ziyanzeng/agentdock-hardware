@@ -1,9 +1,9 @@
 {
-  "revision": "R30-A16",
-  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A16_HallService.f3d",
-  "assembly_sha256": "9ed291cfe0af2523d256bcab90704462c359e2017da4b65b224fd9d8b1d1cacb",
+  "revision": "R30-A19",
+  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A19_RemoteREC.f3d",
+  "assembly_sha256": "aeaec47ff4596c032199563df885f262ba1386639bff5f4683085b6c93c75319",
   "assembly_status": "review_candidate_not_print_release",
-  "inventory": "assemblies/R30-serviceable/evidence/A16/output-inventory.json",
+  "inventory": "assemblies/R30-serviceable/evidence/A19/output-inventory.json",
   "conditional_print_package": "deliverables/AgentDock_R29_S01_P1S_PLA_04.zip",
   "whole_objective_complete": false,
   "physical_validation": false,
@@ -11,6 +11,7 @@
     "M30-U06: printed dovetail fit and finishing validation",
     "M30-U07: full flip service, printing and magnetic-gap qualification",
     "M30-U08: loaded support/flushness validation",
-    "M30-U09: final FFC contact map, seal/preload and acoustic tests"
+    "M30-U09: final FFC contact map, seal/preload and acoustic tests",
+    "M30-I01: REC harness, stop calibration/locking, return and printed clip tests"
   ]
 }

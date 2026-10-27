@@ -1,0 +1,28 @@
+{
+  "revision": "R30-A19",
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A16_HallService.f3d",
+  "remote_switch": "additional TL1105AF100Q same model as board SW4; no part bought",
+  "SW4_on_board_retained": true,
+  "electrical_interface": "existing Voice A J8 pad1 KEY4_CONTACT, pad2 GND; parallel to board SW4; use dry contact only",
+  "switch_support_z_mm": 59.05,
+  "switch_top_z_mm": 64.05,
+  "actuator_axis_xy_mm": [
+    229,
+    35
+  ],
+  "cap_top_z_mm": 75,
+  "nominal_adjustable_stop_gap_mm": 0.25,
+  "switch_nominal_travel_mm": 0.25,
+  "switch_travel_tolerance_mm": 0.1,
+  "stop_calibration_required": true,
+  "stop_screws": "2 M3x12, M3 nuts, dimensions-derived unthreaded references; threads not modeled",
+  "M3_pitch_mm": 0.5,
+  "keeper_release_envelope_mm": 2.3,
+  "switch_clip_release_envelope_mm": 0.7,
+  "switch_body_source_volume_delta_mm3": 0.0,
+  "physical_validation": false,
+  "print_release": false,
+  "whole_objective_complete": false,
+  "return": "switch internal dome; printed cup mass/friction and return are test items",
+  "harness": "two insulated soldered wires at J8 DNP through-hole pads; service disconnect type and detailed wire geometry pending"
+}

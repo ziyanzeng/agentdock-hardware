@@ -31,6 +31,10 @@ def run_mode(mode):
   mod=load('r30_frontmic_check');mod.run(globals(),mode);return
  if mode=='r29_r30_frontmic_build':
   mod=load('r30_frontmic');mod.run(globals(),mode);return
+ if mode=='r29_r30_remote_rec_check':
+  mod=load('r30_remote_rec_check');mod.run(globals(),mode);return
+ if mode=='r29_r30_remote_rec_build':
+  mod=load('r30_remote_rec');mod.run(globals(),mode);return
  if mode=='r29_r30_hall_check':
   mod=load('r30_hall_check');mod.run(globals(),mode);return
  if mode=='r29_r30_hall_service':

@@ -1,0 +1,27 @@
+{
+  "samples": [
+    {
+      "nut_y_mm": 28,
+      "angle_deg": -9,
+      "intersection_mm3": 0.0034075655436230467
+    },
+    {
+      "nut_y_mm": 28,
+      "angle_deg": 9,
+      "intersection_mm3": 0.0034075655436177988
+    },
+    {
+      "nut_y_mm": 42,
+      "angle_deg": -9,
+      "intersection_mm3": 0.0034075655436120135
+    },
+    {
+      "nut_y_mm": 42,
+      "angle_deg": 9,
+      "intersection_mm3": 0.003407565543605742
+    }
+  ],
+  "pass_nominal_fixed_axis_restraint": true,
+  "fixed_axis_assumption": "screw engaged in nut",
+  "not_strength_or_torque_validation": true
+}

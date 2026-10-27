@@ -45,7 +45,8 @@ def run(ns,mode):
  EV=CAD/'assemblies/R30-serviceable/evidence/A16';EV.mkdir(parents=True,exist_ok=True)
  try:
   put('run-status.json',{'state':'running','mode':mode})
-  ns['load']('cloud_sync').close_launcher(A.APP)
+  ns['load']('cloud_sync').close_launcher(A.APP,require_empty=False)
+  previous=A.APP.activeDocument
   rec=json.loads((CAD/'registry/fusion-cloud-map.json').read_text())['files'][PARENT]
   assert hashlib.sha256((CAD/PARENT).read_bytes()).hexdigest()==rec['sha256']
   df=A.APP.data.findFileById(rec['file_id']);assert df and df.isComplete and df.latestVersion.versionNumber==rec['version']
@@ -54,8 +55,17 @@ def run(ns,mode):
   S=ns['load']('r30_shell');S.A=A;S.C=C;S.H=H;S.M=M
   G=ns['load']('r30_service');G.H=H;G.M=M
   if mode=='r29_r30_rec_probe':probe()
+  elif mode=='r29_r30_rec_interface_probe':
+   rows=[]
+   n,b,bb=next(r for r in S.visible() if r[0].startswith('AD-EC-ESWITCH_voice-a_SW4:'))
+   for i,f in enumerate(b.faces):
+    plane=core.Plane.cast(f.geometry)
+    if plane and abs(plane.normal.z)>.9:
+     rows.append({'face':i,'z_mm':plane.origin.z*10,'normal':[plane.normal.x,plane.normal.y,plane.normal.z],'bounds':H.bounds(f),'area_mm2':f.area*100})
+   put('SW4-horizontal-faces.json',rows)
   else:raise ValueError(mode)
   assert A.APP.activeDocument.close(False)
+  if previous and previous.isValid:previous.activate()
   put('run-status.json',{'state':'complete','mode':mode,'remaining_documents':A.APP.documents.count})
   A.APP.userInterface.messageBox('REC native study complete; A15 closed without modification.')
  except Exception:

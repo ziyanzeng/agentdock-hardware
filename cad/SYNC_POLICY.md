@@ -17,11 +17,11 @@ Git records native archives, generators, exports, assumptions, check evidence an
 
 ## Folder and evidence conventions
 
-- `01_Current_Assembly`: whole-device review candidates, currently R30 A04. A candidate is not a manufacturing release.
+- `01_Current_Assembly`: whole-device review candidates. The selected design is recorded in `registry/current-design.json`; existing older cloud candidates are preserved. A candidate is not a manufacturing release.
 - `02_R29_Prototypes`: N3 card-slot and B3 selector assemblies, internal views, print layouts and spring alternatives.
 - `90_History`: prior named R01–R28 designs, rejected variants, and prior R30 candidates. Existing root-level cloud designs remain intact.
 - Recovery/cache/session duplicates remain in Git's preservation registries. They are excluded from routine cloud review navigation; the initial synchronization plan covers 71 named native archives, not all recovery snapshots.
 
-`r29_cloud_probe` inventories the existing project; `r29_cloud_sync` performs sequential native uploads without keeping designs open; `r29_cloud_verify` checks the three primary A04/N3/B3 review files. These are explicit operations, not a background synchronization service. `DataFolder.uploadFile` imports the native archive into Fusion cloud storage; the map records the exact input hash. A cloud re-export can have different container bytes, so reopened geometry checks compare visible body names, bounds, volume and solid/lump summaries, not byte identity or full topology.
+`r29_cloud_probe` inventories the existing project; `r29_cloud_sync` performs sequential native uploads without keeping designs open; `r29_cloud_verify` checks the historical A04/N3/B3 files; `r29_cloud_verify_current` selects the whole assembly from the current registry. These are explicit operations, not a background synchronization service. `DataFolder.uploadFile` imports the native archive into Fusion cloud storage; the map records the exact input hash. A cloud re-export can have different container bytes, so reopened geometry checks compare visible body names, bounds, volume and solid/lump summaries, not byte identity or full topology.
 
 Cloud links retain project access control. This workflow does not enable anonymous/public sharing. Review and printed-fit acceptance remain separate.
