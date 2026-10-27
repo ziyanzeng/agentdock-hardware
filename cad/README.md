@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-This is the canonical Git-managed directory for native Fusion designs and subsequent mechanical prototypes. The hardware checkout's branch is `cad/r29-integrable-prototypes`; the digital voice circuit remains based on `hw/v0.2.0-voice@03ce694` plus the recorded local mechanical work. This CAD branch does not merge or release electrical changes.
+This is the canonical Git-managed directory for native Fusion designs and subsequent mechanical prototypes. The hardware checkout's branch is `cad/mechanical-design`; the digital voice circuit remains based on `hw/v0.2.0-voice@03ce694` plus the recorded local mechanical work. This CAD branch does not merge or release electrical changes.
 
 | Purpose | Path |
 |---|---|
@@ -35,3 +35,5 @@ Open only the design needed for the current operation. Save a native archive int
 Native/STEP/mesh archives use repository-local Git LFS (installed locally, no remote upload). After cloning, install Git LFS and run `git lfs pull` to obtain binary objects; Git pointer text is not a usable CAD file. Check `git lfs fsck` before handoff. The manifest hashes actual working files, not LFS pointer blobs. Explicit authorization is still required before a push.
 
 Current assembly iteration: [R30 A04](assemblies/R30-serviceable/README.md) adds independently removable front/rear covers and base-supported R29 controls. This is an incomplete engineering candidate; its mounting audit remains open. R29/S01 remains the conditional isolated print handoff.
+
+Dual-save workflow: [Git + Fusion policy](SYNC_POLICY.md) · [Cloud review index](CLOUD_INDEX.md). Use the same long-lived CAD branch for ordinary iterations.

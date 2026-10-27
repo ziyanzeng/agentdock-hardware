@@ -72,3 +72,9 @@ Use a new `Rxx` directory for changed mechanism geometry; use a new `Sxx` under 
 ## R30 A01–A04 — independent covers and base-supported controls
 
 On 2026-10-27, A01 exposed rear-leaf/base collisions (34/132 samples). A02 added open wells and fixed display ledges; A03 integrated R29 controls and base bridges. A04 moved the rear seam off a thin fragment, added ribs, increased rear lift and changed selector mount clearances. 524 cover and 546 control-surroundings positions were clear; the inherited free-spring/preload overlaps remain explicit. The saved native was reopened and its 2,778-body summary matched. The [revision record](assemblies/R30-serviceable/README.md) preserves failed versions and source snapshots. Whole-assembly simplification, remaining floating controls, harnesses and manufacturing checks are still open. No R30 print release.
+
+## 2026-10-27 — persistent CAD branch and dual storage
+
+The user required ordinary iterations to remain on one branch, with commits tracking versions. The CAD branch was renamed to `cad/mechanical-design`; only major design divergence should create another branch. Its first successful remote push retained the existing history through `926cc69`. The interrupted old-name push created no remote version-named branch.
+
+The user also required native models in both Git and Fusion cloud. The [dual-save policy](SYNC_POLICY.md), [cloud index](CLOUD_INDEX.md) and source-hash/cloud-ID map make this explicit. The existing AgentDock project is reused; older root-level designs are preserved. No assembly geometry or physical acceptance changed as a result of storage synchronization. [REC/MIC input research](assemblies/R30-serviceable/CONTROL_INTERFACE_STUDY.md) records the next mechanical work; A04 remains the latest native candidate.

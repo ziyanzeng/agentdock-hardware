@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-此目录统一管理 Fusion 原生设计及后续机械试件，位于本地分支 `cad/r29-integrable-prototypes`。数字语音电路基于 `hw/v0.2.0-voice@03ce694` 及有记录的本地机械工作；本 CAD 分支不合并或放行电路改动。
+此目录统一管理 Fusion 原生设计及后续机械试件，位于本地分支 `cad/mechanical-design`。数字语音电路基于 `hw/v0.2.0-voice@03ce694` 及有记录的本地机械工作；本 CAD 分支不合并或放行电路改动。
 
 | 用途 | 入口 |
 |---|---|
@@ -35,3 +35,5 @@ R26 仍为总装基线。R28 保留为历史试验，其中大尺寸按钮不再
 原生、STEP、网格和压缩档案使用本仓库的Git LFS，目前仅本地保存，未上传。克隆后需安装Git LFS并执行git lfs pull取得实际二进制，Git指针文本不是可打开的CAD。交付前运行git lfs fsck；文件清单记录实际工作区文件哈希，不是LFS指针哈希。推送仍须明确授权。
 
 当前整机迭代：[R30 A04](assemblies/R30-serviceable/README.zh-CN.md) 加入前后独立可拆盖板和底座承托的 R29 控制件。它是尚未完成的工程候选，装配审查仍开放；独立原型条件试印继续使用 R29/S01。
+
+双端保存规则：[Git + Fusion 同步流程](SYNC_POLICY.zh-CN.md) · [云端审阅索引](CLOUD_INDEX.zh-CN.md)。常规迭代始终使用同一个长期 CAD 分支。

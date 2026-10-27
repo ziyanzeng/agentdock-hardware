@@ -1,0 +1,5 @@
+{
+  "operation": "r29_cloud_sync",
+  "state": "failed",
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/cloud_sync.py\", line 106, in run\n    output['files'].append(result);put(registry/'cloud-reopen-qa.json',output)\n        ^^^^^^^^^^^^^^^\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/cloud_sync.py\", line 61, in sync\n    assert not any(f.name in (src.stem,src.name) for f in dest.dataFiles), 'Unmapped duplicate name in target folder: '+key\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Unmapped duplicate name in target folder: archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/reference/iz2k-flip-clock/derived/module24_tall82x30_hall_r04.f3d\n"
+}

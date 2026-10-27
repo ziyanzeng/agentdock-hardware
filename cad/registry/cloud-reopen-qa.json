@@ -1,0 +1,37 @@
+{
+  "scope": "Reopen three primary review models from cloud and compare visible native solid summaries with local archives",
+  "exact_topological_equivalence_proven": false,
+  "physical_validation": false,
+  "files": [
+    {
+      "path": "prototypes/R29-integrable/native/B3_assembly.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:vx1TG8eWS_KYxnxqNapRyw",
+      "version": 1,
+      "local_body_count": 18,
+      "cloud_body_count": 18,
+      "visible_geometry_summary_equal": true
+    },
+    {
+      "path": "prototypes/R29-integrable/native/N3_assembly.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:NLX4re30Sf2a4kHNf9WleA",
+      "version": 1,
+      "local_body_count": 3,
+      "cloud_body_count": 3,
+      "visible_geometry_summary_equal": true
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A04_CoverStudy.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:7sYuzwk_QTKQIlM9SoCi2g",
+      "version": 1,
+      "local_body_count": 2778,
+      "cloud_body_count": 2778,
+      "visible_geometry_summary_equal": true
+    }
+  ],
+  "preserved_user_documents": [
+    "AgentDock_R30_A04_CoverStudy"
+  ],
+  "remaining_documents": 1,
+  "checked_utc": "2026-10-27T20:39:21.472174+00:00",
+  "passed": true
+}

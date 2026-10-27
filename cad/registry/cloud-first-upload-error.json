@@ -1,0 +1,5 @@
+{
+  "operation": "r29_cloud_sync",
+  "state": "failed",
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/cloud_sync.py\", line 105, in run\n    sync(ns,status)\n    ~~~~^^^^^^^^^^^\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/cloud_sync.py\", line 77, in sync\n    datafile.description='Git CAD mirror; source cad/'+key+'; SHA256 '+entry['sha256']+'. Engineering status follows local README; not physical acceptance.'\n    ^^^^^^^^^^^^^^^^^^^^\nAttributeError: property '_get_description' of 'DataFile' object has no setter\n"
+}

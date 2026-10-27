@@ -9,13 +9,29 @@
       "bytes": 67,
       "sha256": "08dc81567cda99c14ddc72597b3662b46a6da1288767cf4855ffb32f0b87306f"
     },
+    "AGENTS.md": {
+      "bytes": 1498,
+      "sha256": "13ac04d6ce1906f3bec7fc85f80b0e45cd55d527312d4b6ed81263900df522a9"
+    },
+    "AGENTS.zh-CN.md": {
+      "bytes": 1332,
+      "sha256": "5c6d8dd55cdc1c40fc339cc317572030590d8c0c594d72d1bd55b20876b5ca13"
+    },
+    "CLOUD_INDEX.md": {
+      "bytes": 28720,
+      "sha256": "071f442c5181986590ed8a33386af522426fc01d2925ddeef1ff0ca82e81f915"
+    },
+    "CLOUD_INDEX.zh-CN.md": {
+      "bytes": 28215,
+      "sha256": "f51c79129c6329f56681f3866034a5b3f1d55ca4f1c9807cecc93844d165ca90"
+    },
     "DESIGN_HISTORY.md": {
-      "bytes": 13408,
-      "sha256": "ff1d8686bb594fad5b7346294f2ab767d8834e375a1a49bbff4bb96b135f1476"
+      "bytes": 14344,
+      "sha256": "7952f254e2153a2cbba24fe0ab440d636ac4155b71ed81d8c1334dd22755903f"
     },
     "DESIGN_HISTORY.zh-CN.md": {
-      "bytes": 11669,
-      "sha256": "692ef52b81754f820f67660bd2a35c7b42a3e223c16f4140e90796bdb2999e31"
+      "bytes": 12482,
+      "sha256": "4edc1279f812afd9a339ed346adb1fe9be1418ae9946fa41e003673574accdcd"
     },
     "DESIGN_MAP.md": {
       "bytes": 5332,
@@ -26,12 +42,20 @@
       "sha256": "5ca0e71e3f70003b8dd738528bf571ce14cf3f6c34db2c0a4c68967adcc0ee9e"
     },
     "README.md": {
-      "bytes": 5298,
-      "sha256": "1339347eeb0133950a348fb9c8acd9b2bd163ddd54de81af8d7131056cde5607"
+      "bytes": 5450,
+      "sha256": "ffc310152339c61a3560454f64b1123defd720d1d01251135e4eeafaa5db6a9e"
     },
     "README.zh-CN.md": {
-      "bytes": 4221,
-      "sha256": "528bd18d8c9b9c8de487dbed5cb1a0e20970517f85036837222f6e5a84b69b58"
+      "bytes": 4387,
+      "sha256": "e72316b9103d42cec42075f10fa2f89c00c49794980bc808635c992ee1eae18b"
+    },
+    "SYNC_POLICY.md": {
+      "bytes": 4223,
+      "sha256": "1563d58628503fe301b68e716fcd5aaa6b0c92609d0b42e59a3d30e3717e3a91"
+    },
+    "SYNC_POLICY.zh-CN.md": {
+      "bytes": 3703,
+      "sha256": "b146e76351c7473eeb4207abad85cc4b93ac2ac40f9c82ee720ad745dde249ac"
     },
     "archive/2026-10-26-fusion-recovery/AutoSavedFileList.xml": {
       "bytes": 213738,
@@ -5589,6 +5613,14 @@
       "bytes": 9771,
       "sha256": "0e0f821e1154d6d4c75eed21d5bc3e1ddad5f8c6a8360eff502f2e5007785b8a"
     },
+    "assemblies/R30-serviceable/CONTROL_INTERFACE_STUDY.md": {
+      "bytes": 4320,
+      "sha256": "8ef877e373959721504d12ca050a54b885033b389193e5a551443386e8111aa0"
+    },
+    "assemblies/R30-serviceable/CONTROL_INTERFACE_STUDY.zh-CN.md": {
+      "bytes": 3706,
+      "sha256": "4eff800cff1d04fad4ad7b8d95f356470905ded02258319438a6f3b14b2425ed"
+    },
     "assemblies/R30-serviceable/MOUNTING_AUDIT.md": {
       "bytes": 10641,
       "sha256": "7172fdbd4e8258c2b243654ce16e4bc5609223cff3bb3da65a66b3210354c808"
@@ -6513,13 +6545,45 @@
       "bytes": 92667,
       "sha256": "bfb941c96f5b63cc1233d1a7e4ca8e7b62ecdda203dd72430591a01bc21552c9"
     },
+    "registry/cloud-first-upload-error.json": {
+      "bytes": 684,
+      "sha256": "ecbe483534fb5e91310cfa76a93495f5e4bba705181d255527a801503c0182af"
+    },
+    "registry/cloud-operation.json": {
+      "bytes": 61,
+      "sha256": "d23aa0b9e1d94653098f1575b84abf96e90431c9e59f49e4842dad68c20414d0"
+    },
+    "registry/cloud-reference-name-conflict.json": {
+      "bytes": 862,
+      "sha256": "9ef34488a9bd7a53e737b7dd2f88f3fac503e55b1e88e28c1f0f835303e334ae"
+    },
+    "registry/cloud-reopen-qa.json": {
+      "bytes": 1240,
+      "sha256": "aecd29d0e1bfaecfaaff98e861e4016d604734f31faf8b08f77efc778a8da6a2"
+    },
+    "registry/cloud-sync-plan.json": {
+      "bytes": 19643,
+      "sha256": "ec03297ef1be85f2371ee749fcaa8622815f14904215e6cb95595b289e84905a"
+    },
     "registry/dispatcher-before-r29.py.txt": {
       "bytes": 74197,
       "sha256": "90ac6f893851e5170e6b4a7482c30dc6826409ba8b967889e22d5334bc84ae94"
     },
+    "registry/fusion-cloud-discovery.json": {
+      "bytes": 6686,
+      "sha256": "06f0ea5cb9a38f5d144741761bd2c12dc370ca33adebb1e501eb81355132fd34"
+    },
+    "registry/fusion-cloud-map.json": {
+      "bytes": 72728,
+      "sha256": "ba3f99cacf41c5832852004ba4fa03a7db4c645afae76eea12e46985a2cd0480"
+    },
     "registry/fusion-open-documents.json": {
       "bytes": 16862,
       "sha256": "5d828dcc8420e62bb88d5a9105aab5ac37428f498d6ea050a726a865d51d0127"
+    },
+    "registry/git-first-remote-sync.json": {
+      "bytes": 616,
+      "sha256": "2f843a54ac65a1ea7c05188909964fb3af9f46e6c069190df2f7d9c264bb0a61"
     },
     "registry/legacy-native-files.json": {
       "bytes": 31413,
@@ -6546,12 +6610,16 @@
       "sha256": "dbf072075a014e3f5ff0f4d7f962bff7b90ae1c376017128dfc10db83c526736"
     },
     "tools/AgentDockCAD/AgentDockCAD.py": {
-      "bytes": 29485,
-      "sha256": "94e08ddfd074b6cb8501a614b12e182df09c77ccd203ef5fef4fefa9c25abe64"
+      "bytes": 29576,
+      "sha256": "4462a661a8212be6722243079f64b14547393a64bf179f01fe94822979361370"
     },
     "tools/AgentDockCAD/lib/AgentDockR01.py": {
       "bytes": 74833,
       "sha256": "82f91ddcc4b30d2ecc95d39213d475424c65b55a04314363ea4e49adffb4cdba"
+    },
+    "tools/AgentDockCAD/lib/cloud_sync.py": {
+      "bytes": 9201,
+      "sha256": "4fcc76ea4a5733b7b70b0e413a9799279e062a9bbf14ee2c10ee65a2d67d83d8"
     },
     "tools/AgentDockCAD/lib/r06_components.py": {
       "bytes": 15483,
@@ -6588,6 +6656,10 @@
     "tools/check_s01_toolpaths.py": {
       "bytes": 8289,
       "sha256": "ceb7afa20e223a12ea55ad74df531abf0b11fe9a4f03c2451ed9bfa7c813e804"
+    },
+    "tools/cloud_index.py": {
+      "bytes": 3288,
+      "sha256": "0e8fa930734016f8a833fe136cc665dbe1deb9fa1f783aac1cc8ee6fd7b3dfbe"
     },
     "tools/import_cad_dependencies.py": {
       "bytes": 1999,

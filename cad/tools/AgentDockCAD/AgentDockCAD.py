@@ -19,6 +19,8 @@ def run_mode(mode):
  setup()
  if mode=='r29_status':
   A.APP.userInterface.messageBox('AgentDock CAD: '+str(CAD)+'\nOpen documents: '+str(A.APP.documents.count)+'\nChoose an explicit operation in cad/operation.txt. No design changed.');return
+ if mode.startswith('r29_cloud_'):
+  mod=load('cloud_sync');mod.run(globals(),mode);return
  if mode=='r29_r30_verify':
   mod=load('r30_verify');mod.run(globals(),mode);return
  if mode.startswith('r29_r30_'):
