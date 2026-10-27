@@ -2,20 +2,36 @@
   "revision": "R29",
   "files": {
     ".gitattributes": {
-      "bytes": 355,
-      "sha256": "8f7f73ab3e7af2af854c2dfff0bdf7ac62274aad340e9bf2f809be1db6a6625c"
+      "bytes": 441,
+      "sha256": "d5f013b159d30d49d80e3ac600bb21c69e47e8c51e34e15c4ebe94478ebe1ace"
     },
     ".gitignore": {
       "bytes": 67,
       "sha256": "08dc81567cda99c14ddc72597b3662b46a6da1288767cf4855ffb32f0b87306f"
     },
+    "DESIGN_HISTORY.md": {
+      "bytes": 12630,
+      "sha256": "76e2532c6c011dada7644f304337d6cf46630822ddc51629fd45efb77c73b530"
+    },
+    "DESIGN_HISTORY.zh-CN.md": {
+      "bytes": 10997,
+      "sha256": "209c56894a30b277f7e208ce4c4e7ce1f17b03e0aebac38e9724ad285311989a"
+    },
+    "DESIGN_MAP.md": {
+      "bytes": 4778,
+      "sha256": "3e3d882537ae4a7af85e7a3f80bb582b8fb407c405b74b0ede20d5fa86c321d1"
+    },
+    "DESIGN_MAP.zh-CN.md": {
+      "bytes": 4048,
+      "sha256": "a04ddb684fe70a4d5027f5e5f83dac3fa35421a52adb57fc510b8cee8b38de2f"
+    },
     "README.md": {
-      "bytes": 4558,
-      "sha256": "94ec32745d639976237d912b82f251cf9464d83bdf1ce34d5b00b28774dc606a"
+      "bytes": 5007,
+      "sha256": "3ddc65402eab78384d896363531a6a8f62081c67ebe3516f4f10f0fc152ff334"
     },
     "README.zh-CN.md": {
-      "bytes": 3562,
-      "sha256": "fa4b6b5e24054fecb8ecc3af3d3f42e8a692f8804a11b4e1f50fe9b8b5eeb120"
+      "bytes": 3972,
+      "sha256": "95e52872a0bcb7fe6169f3996e4539fd7568fa46fc59109f92876a08447e0577"
     },
     "archive/2026-10-26-fusion-recovery/AutoSavedFileList.xml": {
       "bytes": 213738,
@@ -5573,21 +5589,37 @@
       "bytes": 9771,
       "sha256": "0e0f821e1154d6d4c75eed21d5bc3e1ddad5f8c6a8360eff502f2e5007785b8a"
     },
+    "deliverables/AgentDock_R29_S01_P1S_PLA_04.json": {
+      "bytes": 429,
+      "sha256": "15aa3979948c87545585361b21cedbdb2d1577f5b70b22b54ab03b41629c7f42"
+    },
+    "deliverables/AgentDock_R29_S01_P1S_PLA_04.zip": {
+      "bytes": 11703329,
+      "sha256": "6f3c3c31e7185fe3805a73f4fba4634f46f747b154fcbb98b82956f0cfbe211b"
+    },
     "operation.example.txt": {
       "bytes": 11,
       "sha256": "285e54ae6e31bdeff246995a2b0285dec68da8e6f7e7c0bf522d2a5f12c37603"
     },
     "prototypes/R29-integrable/README.md": {
-      "bytes": 11423,
-      "sha256": "73aeb0364a5b26124af36e0df4f17072bcfa0cf9298f64b03402139f1b012419"
+      "bytes": 11409,
+      "sha256": "406928333c0a17e448060b2bc261d46bcb5f862a81efe46efb0554d6d11749b8"
     },
     "prototypes/R29-integrable/README.zh-CN.md": {
-      "bytes": 7947,
-      "sha256": "3ae31c9b77ef01cc2029a773a2fa44559f1efce1ca103b30093bf4db7569cd79"
+      "bytes": 7989,
+      "sha256": "68976ef7484b26a7e0d9130bfc9d507795f13be90e079c25fe75afbb12e3f3d9"
+    },
+    "prototypes/R29-integrable/SOURCE_NOTICES.md": {
+      "bytes": 1818,
+      "sha256": "5a2082bd97816d48d7124265a74740d29f119ae4cbe35d117693eec2df96db21"
     },
     "prototypes/R29-integrable/STATUS.md": {
-      "bytes": 2695,
-      "sha256": "16422abca2db885829b7e81020799d75642e96857e25e47b1cbc2bc3261301b1"
+      "bytes": 3783,
+      "sha256": "92ec7ee48307480ba1055ff51cb36aa4afeb07eb9e50ee88307a6dc02ff9b9b2"
+    },
+    "prototypes/R29-integrable/TEST_RECORD.md": {
+      "bytes": 2816,
+      "sha256": "2782f5f5345c2e475d84c4dedb40416ce909c63ae4635abaad772a0c05c32cc9"
     },
     "prototypes/R29-integrable/evidence/B3-design.json": {
       "bytes": 11195,
@@ -5822,8 +5854,336 @@
       "sha256": "85fb8064e8e2139aa93e905e939f7a604a80482e38f3565c4f53196e901e3723"
     },
     "prototypes/R29-integrable/review.html": {
-      "bytes": 8254,
-      "sha256": "0ea22621220aa888c0cab38b6c794503883d4687d3c23beee17a01b1c41dfe3a"
+      "bytes": 8512,
+      "sha256": "40e64e957ead9f340984b4972c96067e29589fc44d1256474f18c6d3dad6b5a3"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/README.md": {
+      "bytes": 6373,
+      "sha256": "c3874026b0967898a8d26c1eaa922123f87a124c9e93c3558ea8555c31987c01"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/README.zh-CN.md": {
+      "bytes": 5369,
+      "sha256": "296295635421d676dcf3274d1eace42a1444b39fdcecc20f3494f40d01653d27"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-first-layer.svg": {
+      "bytes": 1812302,
+      "sha256": "3305107c52df1dcf9cd8835c0dace8f61b47cff39762b94b25aa9bcb76361f2a"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-first-slice.3mf": {
+      "bytes": 2069508,
+      "sha256": "45a0e7b050b9ebee47a8e9d05b5a1626192201146df7c038dae6925364e97b85"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-first-slice.log": {
+      "bytes": 1802,
+      "sha256": "76e29d434e74f9fe68ed05c5c7f5d41f6de198816692684acb5d864d115d581b"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-plate_1.png": {
+      "bytes": 12014,
+      "sha256": "ea81486f77d5a66d4211dff0830fbd872259914eab2dc38ad6a8f33158c9ba2c"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-print.log": {
+      "bytes": 202,
+      "sha256": "725b48002b8d87b0b8b8cab282ea0a1191da2d7fb6948bf5bd5a59066e47f536"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-projects.log": {
+      "bytes": 202,
+      "sha256": "84e0ce53fa54d043354b36b9d343e6bebb4343481a18812e4a6a3e3518b60744"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-slicer-preview.png": {
+      "bytes": 536321,
+      "sha256": "b1ca3ff42e793ffb8910efaf09c6df2fbe1abdfbc75e55c4dbad00947f4f707c"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-spring-detail.png": {
+      "bytes": 35937,
+      "sha256": "fd17784b3c0e684e2e91372671f740759214c711cf8c8724a1eff25ac862674b"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-spring-detail.svg": {
+      "bytes": 49536,
+      "sha256": "8151703197e9f22477aafafabf335a99c40370c132ce86c88aa2544dd331e6a6"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-thin-layer.svg": {
+      "bytes": 884967,
+      "sha256": "b23aa9e11264e305f14bf3bb749ca81e68e942a9dcc2df23dd8dac2793aa89f7"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3-top_1.png": {
+      "bytes": 4018,
+      "sha256": "750bb15b6e357d0e29c108e7bd7c0f51fbb7a389337d040cf9bf88377093c20a"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/B3_P1S_PLA_04.gcode.png": {
+      "bytes": 12014,
+      "sha256": "ea81486f77d5a66d4211dff0830fbd872259914eab2dc38ad6a8f33158c9ba2c"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-first-layer.svg": {
+      "bytes": 403660,
+      "sha256": "00dbf46a4163fe27a109267f96245cd46d6ad2bd2da88b55ed924fcd13bdf6d4"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-first-slice.3mf": {
+      "bytes": 530300,
+      "sha256": "0e9fcad76592e2602a08c90b765f85105dddc1a9372833267f426ed87181eed0"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-first-slice.png": {
+      "bytes": 7122,
+      "sha256": "38d4e5f6a32c80f509b1f0353ffff9efcb27214f43fd65bfea01784ff3d53918"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-latch-detail.png": {
+      "bytes": 14480,
+      "sha256": "918b23dfe3e08e1f5c900c907cba6b43fce93a0c6c48b5ccce87bf13ba13dd77"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-latch-detail.svg": {
+      "bytes": 28649,
+      "sha256": "914dcb0ff1a676e181657f4d5a4456fe96e493df0d3c55d8c5c1369c325f5b56"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-plate_1.png": {
+      "bytes": 7169,
+      "sha256": "164042bf9f8a06f6722c92103dbeadadc423a800bca94e9b57df73b197aa041b"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-print.log": {
+      "bytes": 202,
+      "sha256": "edf8ed4afd589dab7e3a6831a3db64001a3a0bd7a59839f49b49b0550de6a75f"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-projects.log": {
+      "bytes": 202,
+      "sha256": "0b00ae680fb1b9b4293e236d2d8fc0ce88d78f67c486a16e7b02a06761514527"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-resolved-settings.json": {
+      "bytes": 43157,
+      "sha256": "e5da5d5227a51408963ee02c5b24d27778b3e1cb3523666acfab0ed0df4e350e"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-slice.log": {
+      "bytes": 1060,
+      "sha256": "7b22702261f301c3dc797f3814b2dc8b69571f0486b3f6b6ef38b044e1f17508"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-slicer-preview.png": {
+      "bytes": 494191,
+      "sha256": "74f6d9fec262c9dc83f7e7377255c7792d89c25558737c2363615095641ba9e8"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-thin-layer.svg": {
+      "bytes": 236622,
+      "sha256": "82317546cab514848c21c5adcee5e57a105c548dc66c75a16a3ec33da31f836e"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3-top_1.png": {
+      "bytes": 2349,
+      "sha256": "5f7010e166d73e9e8295692d20673137bd651aa870d4b3e3fb7cbb91e36f7690"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/N3_P1S_PLA_04.gcode.png": {
+      "bytes": 7169,
+      "sha256": "164042bf9f8a06f6722c92103dbeadadc423a800bca94e9b57df73b197aa041b"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S10-first-layer.svg": {
+      "bytes": 210768,
+      "sha256": "c116828b334b8b9145287d545fbdf1cb9bbc67863d902d35e75f21c9c8021088"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S10-plate_1.png": {
+      "bytes": 7006,
+      "sha256": "8f11f5538087d6068c04b82bdbbd37e9edd058f95d9969004f464d698f7af4bf"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S10-print.log": {
+      "bytes": 202,
+      "sha256": "95dc75f38940d36a6263c4202cceb197299f21ad2ec495910cf9248e72126516"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S10-projects.log": {
+      "bytes": 202,
+      "sha256": "43efa92be4d0eb12c4f43844432f042019d3e0cfe3fb02677a5bfa68d7c8d5cd"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S10-thin-layer.png": {
+      "bytes": 35048,
+      "sha256": "3376c8a8c687dcf6e40473b1eeab9896a2d3e4cd0fcbe50d49dee0639f6287e0"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S10-thin-layer.svg": {
+      "bytes": 46349,
+      "sha256": "21575d49fa7978d303938cf2a9415f2ee416f31260d86bbad3791631e97ef339"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S10-top_1.png": {
+      "bytes": 1589,
+      "sha256": "79788a4460b155e1a623f818c9f95c44f311d90eea0893c03cc3e7738503b3c9"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S10_P1S_PLA_04.gcode.png": {
+      "bytes": 7006,
+      "sha256": "8f11f5538087d6068c04b82bdbbd37e9edd058f95d9969004f464d698f7af4bf"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14-first-layer.svg": {
+      "bytes": 204783,
+      "sha256": "4c18034826d9b3fe8dd37eaf143aec1d43b6f45f7b177887ab6bd6129c6f2d44"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14-plate_1.png": {
+      "bytes": 6896,
+      "sha256": "dc378ae368c948059d8602776e5a2f86f157cfe086be10bd579c08096495603d"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14-print.log": {
+      "bytes": 202,
+      "sha256": "1f20688024647876872bf0ad3dbad34aca068bd9c69daffbd8ce03bca3af865f"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14-prior-print-plate_1.gcode": {
+      "bytes": 1072469,
+      "sha256": "38d04af764c13e6d91f1af6915f6ec0fd13d308a7d2ff3db170a53d2130bf8fa"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14-prior-print-result.json": {
+      "bytes": 1489,
+      "sha256": "6971a5af75b51f8b8607d3bc8a7f62c60d025716b03943739906bd49881d458e"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14-prior-projects-result.json": {
+      "bytes": 206,
+      "sha256": "72e173ed42af5e0eab82215c3e07521a18395038374f6968e7a9c6d3b67e37a5"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14-projects.log": {
+      "bytes": 202,
+      "sha256": "d67233536d3ad0e4f48407791efb7ae66303e9bb3f6738692ab628f39e292d3d"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14-thin-layer.png": {
+      "bytes": 36068,
+      "sha256": "a0b5e5aa9def37b01c89a896959063e085bb5bdeab68cf901904c1d7030283f5"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14-thin-layer.svg": {
+      "bytes": 51004,
+      "sha256": "c5834b62391c5463a260f1c381b8d279ff58971aac26ba33adc42d8d06732799"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14-top_1.png": {
+      "bytes": 1592,
+      "sha256": "bd935ed004f230ab63a0473aab834c7a0c33a7837e22c587642e0d4bdfff3be1"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/S14_P1S_PLA_04.gcode.png": {
+      "bytes": 6896,
+      "sha256": "dc378ae368c948059d8602776e5a2f86f157cfe086be10bd579c08096495603d"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/B3/print/plate_1.gcode": {
+      "bytes": 8198210,
+      "sha256": "f97fec02436607a58ba07bce49f54179a23414fdca5b4ae982bec0376773d4b6"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/B3/print/result.json": {
+      "bytes": 1921,
+      "sha256": "bf8dbbfdea6839165cf509f158f4339e0394faffd47ce41521a6d3ffd7d9a50e"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/B3/projects/result.json": {
+      "bytes": 207,
+      "sha256": "0cf70cadbcbc267d38962390704e632e4bffb419021e4f4c5eaf9ae8f18ae132"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/N3/print/plate_1.gcode": {
+      "bytes": 2380635,
+      "sha256": "cffaab4af3017dded9be3d987f2f1670d9f3d474719e14bfa4039a76306b5404"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/N3/print/result.json": {
+      "bytes": 1906,
+      "sha256": "94d8b555f89996ebdf1bda2abf67602b36377bffdf767012fd0513b853be25e2"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/N3/projects/result.json": {
+      "bytes": 206,
+      "sha256": "b3ad12af37ae2b83209b2ddfde8a22b6561f8fb4dd63c1757e969d10eb6081f4"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/S10/print/plate_1.gcode": {
+      "bytes": 1041252,
+      "sha256": "e7c42acc08aa19f4405ab209b50a699b068c99d4d4d0399e66b4116cf851b294"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/S10/print/result.json": {
+      "bytes": 1490,
+      "sha256": "f7276493be7bbaee69a46d8736a774e93b567176a5ab883d749eb562ce7ac6a5"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/S10/projects/result.json": {
+      "bytes": 206,
+      "sha256": "549172cb5ef827f42223dfce5c61f0c539e402510e0c90aeac690238833b6eb8"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/S14/print/plate_1.gcode": {
+      "bytes": 1072469,
+      "sha256": "38d04af764c13e6d91f1af6915f6ec0fd13d308a7d2ff3db170a53d2130bf8fa"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/S14/print/result.json": {
+      "bytes": 1490,
+      "sha256": "3652b09a1aa25d07f796d502c9361aea8e3ccb639d49f2bbffb05a61e4076112"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/cli-output/S14/projects/result.json": {
+      "bytes": 206,
+      "sha256": "4cacfa742b5f8f41681b40e2eb6d8a32898ad79cb452f0a2e48b638a3fb2f118"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/delivery-review.json": {
+      "bytes": 286,
+      "sha256": "cc6ca03785aa9b94d42604640a57762fae67c1a0ca50ea513316473d32558b34"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/plate_1.gcode": {
+      "bytes": 7988551,
+      "sha256": "b9b8b4970a6504b1bc769f8778393861e85060de7168e3e031b4f6a69b3dbef4"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/print-orientation-changes.json": {
+      "bytes": 254,
+      "sha256": "ad6be7d77fb62d8a399ea0aceaf616b4d69125d1cf0cd7d79819e6b90d0abc94"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/profile-provenance.json": {
+      "bytes": 4166,
+      "sha256": "03ffafb6691ed50a4e80bf8bba9bcb025bb168b18563a4ec349656263eeb3505"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/result.json": {
+      "bytes": 1752,
+      "sha256": "6fa41c6fa4bc4240e671d8960c1af1cd7f108b5d4081660caab54e3eca6af4ec"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/slice-commands.json": {
+      "bytes": 10523,
+      "sha256": "8d92a084cb4f8a2e5c7ea6e386b7dd4c7e28b5f250ed127862d7bab67c5f2789"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/evidence/toolpath-qa.json": {
+      "bytes": 8808,
+      "sha256": "f67830e172551e6a0b6708213bb53460744b69900f1f75198a38f8f3b4565ee4"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/inputs/B3.3mf": {
+      "bytes": 261626,
+      "sha256": "58c482654da8ac839af2bd57c00b3f4b2b6b86d4469575e74086ef25b0bde3af"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/inputs/N3.3mf": {
+      "bytes": 34364,
+      "sha256": "9da06544a80035ded24aaf54acbb025cb834d51ef56bdc5c1f2bacb26df3cdd1"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/inputs/S10.3mf": {
+      "bytes": 22171,
+      "sha256": "7bdbac049459823f7a33bbe08eea2811f5372c2007b4e83df58f65471c585ba5"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/inputs/S14.3mf": {
+      "bytes": 23592,
+      "sha256": "3781be922de086500e6887ee66e020d39d211b3a6b6f37305faa806035cafce2"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/print/B3_P1S_PLA_04.gcode.3mf": {
+      "bytes": 2102064,
+      "sha256": "7bc7620ee38dcdf2d3ec267ecdb8e4adec9b290731bb103c9a35206833d46b9c"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/print/N3_P1S_PLA_04.gcode.3mf": {
+      "bytes": 545587,
+      "sha256": "64724c176c34ff8c79d08c56a255c39050c6e3ddd3750aef44d463d10b5033ca"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/print/S10_P1S_PLA_04.gcode.3mf": {
+      "bytes": 206402,
+      "sha256": "7340a9e97422a8c410c4c37482533690d99d8dce32671161a12ce4ed8a2aeda0"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/print/S14_P1S_PLA_04.gcode.3mf": {
+      "bytes": 220467,
+      "sha256": "c23e461a70c51dd638b4e4494c5ea7cf29d9a964b2657d6d4de97d57ea310be7"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/profiles/filament.json": {
+      "bytes": 7742,
+      "sha256": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/profiles/machine.json": {
+      "bytes": 20273,
+      "sha256": "5a750d99fc7208a817fe046d63554a08d9f4a043fba78e3d771f96a99232446b"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/profiles/process-supported.json": {
+      "bytes": 7929,
+      "sha256": "c8c6019300640ea87e583d4bc8da403d796596429f71ddf3d17e87e915f80a10"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/profiles/process.json": {
+      "bytes": 7929,
+      "sha256": "2a141d6fe4423055d99cf4b2b304cb29a3f630f8811cbf6e829d2bb9b0373663"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/projects/B3_P1S_PLA_04.3mf": {
+      "bytes": 322857,
+      "sha256": "d59eb8d721178e8ea2d4f17b5ffd8e56ae586253c5b9bec8b993ff57c1ca56b7"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/projects/N3_P1S_PLA_04.3mf": {
+      "bytes": 68862,
+      "sha256": "8a7ded3347a62b3fef5c1f9f02624542bafaa3267726ce81a58ba30db39cc04a"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/projects/S10_P1S_PLA_04.3mf": {
+      "bytes": 51819,
+      "sha256": "70af452e8692fa940471544c1f5139c0bc948d8b2489016a45ddaef8b227a421"
+    },
+    "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/projects/S14_P1S_PLA_04.3mf": {
+      "bytes": 53186,
+      "sha256": "6e340af8a98dfacbfc8b8b560327ab2168518c87d9dc80492f436f2221705c06"
     },
     "prototypes/R29-integrable/stl/B3_01_guide.stl": {
       "bytes": 170684,
@@ -5986,8 +6346,8 @@
       "sha256": "16f8fa94970d4e44adb593a26471e20342a0e7e2eb7dec71dd19064a7a4d3d4e"
     },
     "tools/build_r29_review.py": {
-      "bytes": 7001,
-      "sha256": "550e60327f967901e71d075b6cde7aa41c65af5d54d27f783976009b1239db18"
+      "bytes": 7259,
+      "sha256": "03990a74d18970ba0a218595d1edc6fd089522383935ad81a65351ad95869c92"
     },
     "tools/build_session_index.py": {
       "bytes": 3248,
@@ -5996,6 +6356,10 @@
     "tools/catalog.py": {
       "bytes": 1233,
       "sha256": "8466c23dd44edc4acb98fcbf40890269c28b8aad4da3b6053f867d6a8814bfad"
+    },
+    "tools/check_s01_toolpaths.py": {
+      "bytes": 8289,
+      "sha256": "ceb7afa20e223a12ea55ad74df531abf0b11fe9a4f03c2451ed9bfa7c813e804"
     },
     "tools/import_cad_dependencies.py": {
       "bytes": 1999,
@@ -6013,9 +6377,29 @@
       "bytes": 5744,
       "sha256": "8bf003da778ad8db69c29bf46c30e405b82286581417e71bf5e40db3525c8baf"
     },
+    "tools/package_s01.py": {
+      "bytes": 7066,
+      "sha256": "a17117ff34a84b6a36bab1a2561fb68158d600798ca97fe2001dfd2701ceee6e"
+    },
+    "tools/prepare_s01_plates.py": {
+      "bytes": 1865,
+      "sha256": "44144fd96ff6b96f82f9c0ce0fa61dc47dbc25066bd32a465356659abb0217a3"
+    },
+    "tools/prepare_s01_profiles.py": {
+      "bytes": 4014,
+      "sha256": "b5490e4dd5d4d7c988f9746be136e86d186d7d4df2af338dd858452c46dc6ba2"
+    },
     "tools/preserve_fusion_recovery.py": {
       "bytes": 4030,
       "sha256": "a36830a2d21610e808f2139746f6d1f4c2eda93e2e0eb38ddb4962dbbe40c974"
+    },
+    "tools/render_toolpath_svg.swift": {
+      "bytes": 1649,
+      "sha256": "1cc27ce779b96dc367dd7c8af9f893a62889916136170fe68cdc56dbe7645707"
+    },
+    "tools/slice_s01.py": {
+      "bytes": 2195,
+      "sha256": "53265b253c1e1f6332b22455d39483e20c7ad2e308fc5235a724c64911abcc85"
     },
     "tools/verify_session_archives.py": {
       "bytes": 960,

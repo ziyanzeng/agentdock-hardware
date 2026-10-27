@@ -6,6 +6,9 @@ This is the canonical Git-managed directory for native Fusion designs and subseq
 
 | Purpose | Path |
 |---|---|
+| Design details / current constraints | [Design map](DESIGN_MAP.md) |
+| Revision reasons / rejected directions | [Design history](DESIGN_HISTORY.md) |
+| Current conditional print package | [S01](prototypes/R29-integrable/slicing/S01-P1S-PLA-04/README.md) |
 | Current whole-device review | [R26 native archive](archive/voice-branch/mechanical/enclosure-v0.2.1a/cad/fusion/AgentDock_R26_Magnet_Retention_Review.f3d) |
 | Current isolated prototype work | [R29](prototypes/R29-integrable/) |
 | Imported native file provenance | [Legacy registry](registry/legacy-native-files.json) |
@@ -13,9 +16,11 @@ This is the canonical Git-managed directory for native Fusion designs and subseq
 | Canonical Fusion script | [AgentDockCAD](tools/AgentDockCAD/AgentDockCAD.py) |
 | Detector manufacturer drawing | [NKK FB](references/NKK_FB.pdf) |
 
+[Download print ZIP / 下载试印包](deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)
+
 R26 remains the whole-device baseline. R28 is retained as a historical experiment; its oversized button fixtures are not an installation candidate. R29 native files and print derivatives are experimental until their explicit checks and physical trials pass. A filename/revision alone is not an approval.
 
-Native archives are preserved as `.f3d`/`.f3z`, byte-for-byte with source paths and SHA-256. The [live-session index](archive/live-session-2026-10-26/index.html) preserves all 153 documents that were open at cleanup, each exported separately before closing. No geometric deduplication was applied. The [disk-recovery registry](archive/2026-10-26-fusion-recovery/registry.json) additionally preserves 210 automatic-recovery files and 36 cloud-cache native files. These are history/recovery snapshots, not accepted revisions. Current R26 and R28 STEP exports are additionally stored as lossless `.step.gz`; decompress before importing. Earlier STEP outputs are reproducible from the corresponding native archive and are not all duplicated here. Manufacturer/reference geometry remains subject to its original provenance and license; do not represent nominal or public reference shapes as purchased-lot measurements.
+Native archives are preserved as `.f3d`/`.f3z`, byte-for-byte with source paths and SHA-256. The [live-session index](archive/live-session-2026-10-26/index.html) preserves all 153 documents that were open at cleanup, each exported separately before closing. Five later work documents were also preserved and closed, making 158 live-session exports in the index. No geometric deduplication was applied. The [disk-recovery registry](archive/2026-10-26-fusion-recovery/registry.json) additionally preserves 210 automatic-recovery files and 36 cloud-cache native files. These are history/recovery snapshots, not accepted revisions. Current R26 and R28 STEP exports are additionally stored as lossless `.step.gz`; decompress before importing. Earlier STEP outputs are reproducible from the corresponding native archive and are not all duplicated here. Manufacturer/reference geometry remains subject to its original provenance and license; do not represent nominal or public reference shapes as purchased-lot measurements.
 
 For a new revision, create `prototypes/Rxx-name/` or `assemblies/Rxx-name/` with `native/`, `stl/`, `plates/`, `images/`, `evidence/`, and a bilingual README. Save the Fusion design locally into `native/`, preserve the prior revision, and export each physical print part separately. Record units, material assumptions, assembly instructions, actual purchase parts, constraints, checks and remaining physical tests. Keep electrical reference bodies out of print plates. Do not store G-code as a generic interchangeable output.
 

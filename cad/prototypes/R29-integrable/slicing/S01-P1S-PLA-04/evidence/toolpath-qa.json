@@ -1,0 +1,376 @@
+{
+  "plates": [
+    {
+      "code": "N3",
+      "file": "print/N3_P1S_PLA_04.gcode.3mf",
+      "sha256": "64724c176c34ff8c79d08c56a255c39050c6e3ddd3750aef44d463d10b5033ca",
+      "gcode_sha256": "cffaab4af3017dded9be3d987f2f1670d9f3d474719e14bfa4039a76306b5404",
+      "gcode_md5_verified": true,
+      "expected_instances": 4,
+      "actual_instances": 4,
+      "settings": {
+        "printer_model": "Bambu Lab P1S",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16"
+      },
+      "estimated_total_seconds": 5734,
+      "estimated_grams": 16.68,
+      "support_used": "true",
+      "extrusion_centerline_min_mm": [
+        17.336,
+        27.336,
+        0.2
+      ],
+      "extrusion_centerline_max_mm": [
+        148.86,
+        105.956,
+        9.96
+      ],
+      "exclude_region_clear": true,
+      "slicing_warning_count": 0,
+      "role_path_counts": {
+        "Brim": 1479,
+        "Inner wall": 18904,
+        "Outer wall": 8974,
+        "Bottom surface": 518,
+        "Support": 1182,
+        "Internal solid infill": 8558,
+        "Bridge": 715,
+        "Sparse infill": 10440,
+        "Top surface": 902,
+        "Gap infill": 149,
+        "Floating vertical shell": 248,
+        "Support interface": 348,
+        "Support transition": 98,
+        "Overhang wall": 80
+      },
+      "thin_feature_crossings": {
+        "first_layer_arm": [
+          [
+            131.371,
+            0.50173,
+            "Outer wall"
+          ],
+          [
+            131.829,
+            0.5,
+            "Outer wall"
+          ]
+        ],
+        "arm_at_0.84": [
+          [
+            131.21,
+            0.419996,
+            "Outer wall"
+          ],
+          [
+            131.6,
+            0.428696,
+            "Inner wall"
+          ],
+          [
+            131.99,
+            0.419996,
+            "Outer wall"
+          ]
+        ]
+      },
+      "physically_printed": false
+    },
+    {
+      "code": "B3",
+      "file": "print/B3_P1S_PLA_04.gcode.3mf",
+      "sha256": "7bc7620ee38dcdf2d3ec267ecdb8e4adec9b290731bb103c9a35206833d46b9c",
+      "gcode_sha256": "f97fec02436607a58ba07bce49f54179a23414fdca5b4ae982bec0376773d4b6",
+      "gcode_md5_verified": true,
+      "expected_instances": 21,
+      "actual_instances": 21,
+      "settings": {
+        "printer_model": "Bambu Lab P1S",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16"
+      },
+      "estimated_total_seconds": 9326,
+      "estimated_grams": 23.86,
+      "support_used": "true",
+      "extrusion_centerline_min_mm": [
+        17.336,
+        26.243,
+        0.2
+      ],
+      "extrusion_centerline_max_mm": [
+        222.964,
+        121.664,
+        30.92
+      ],
+      "exclude_region_clear": true,
+      "slicing_warning_count": 0,
+      "role_path_counts": {
+        "Support": 2128,
+        "Brim": 7062,
+        "Inner wall": 68831,
+        "Outer wall": 62396,
+        "Bottom surface": 1032,
+        "Internal solid infill": 15950,
+        "Top surface": 1446,
+        "Gap infill": 385,
+        "Sparse infill": 11471,
+        "Support transition": 192,
+        "Support interface": 756,
+        "Floating vertical shell": 117,
+        "Bridge": 665,
+        "Overhang wall": 248
+      },
+      "thin_feature_crossings": {
+        "three_runs_at_0.84": [
+          [
+            [
+              85.61,
+              0.419996,
+              "Outer wall"
+            ],
+            [
+              86.0,
+              0.428676,
+              "Inner wall"
+            ],
+            [
+              86.39,
+              0.419996,
+              "Outer wall"
+            ]
+          ],
+          [
+            [
+              91.61,
+              0.419996,
+              "Outer wall"
+            ],
+            [
+              92.0,
+              0.428696,
+              "Inner wall"
+            ],
+            [
+              92.39,
+              0.419996,
+              "Outer wall"
+            ]
+          ],
+          [
+            [
+              97.61,
+              0.419996,
+              "Outer wall"
+            ],
+            [
+              98.0,
+              0.428656,
+              "Inner wall"
+            ],
+            [
+              98.39,
+              0.419996,
+              "Outer wall"
+            ]
+          ]
+        ]
+      },
+      "physically_printed": false
+    },
+    {
+      "code": "S10",
+      "file": "print/S10_P1S_PLA_04.gcode.3mf",
+      "sha256": "7340a9e97422a8c410c4c37482533690d99d8dce32671161a12ce4ed8a2aeda0",
+      "gcode_sha256": "e7c42acc08aa19f4405ab209b50a699b068c99d4d4d0399e66b4116cf851b294",
+      "gcode_md5_verified": true,
+      "expected_instances": 1,
+      "actual_instances": 1,
+      "settings": {
+        "printer_model": "Bambu Lab P1S",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16"
+      },
+      "estimated_total_seconds": 1255,
+      "estimated_grams": 2.15,
+      "support_used": "false",
+      "extrusion_centerline_min_mm": [
+        17.336,
+        27.336,
+        0.2
+      ],
+      "extrusion_centerline_max_mm": [
+        56.161,
+        65.664,
+        9.48
+      ],
+      "exclude_region_clear": true,
+      "slicing_warning_count": 0,
+      "role_path_counts": {
+        "Brim": 1151,
+        "Inner wall": 5208,
+        "Outer wall": 12225,
+        "Top surface": 27,
+        "Gap infill": 11
+      },
+      "thin_feature_crossings": {
+        "three_runs_at_0.84": [
+          [
+            [
+              44.759,
+              0.517166,
+              "Outer wall"
+            ],
+            [
+              45.241,
+              0.517166,
+              "Outer wall"
+            ]
+          ],
+          [
+            [
+              50.761,
+              0.517166,
+              "Outer wall"
+            ],
+            [
+              51.241,
+              0.517166,
+              "Outer wall"
+            ]
+          ],
+          [
+            [
+              56.759,
+              0.517166,
+              "Outer wall"
+            ],
+            [
+              57.241,
+              0.517156,
+              "Outer wall"
+            ]
+          ]
+        ]
+      },
+      "physically_printed": false
+    },
+    {
+      "code": "S14",
+      "file": "print/S14_P1S_PLA_04.gcode.3mf",
+      "sha256": "c23e461a70c51dd638b4e4494c5ea7cf29d9a964b2657d6d4de97d57ea310be7",
+      "gcode_sha256": "38d04af764c13e6d91f1af6915f6ec0fd13d308a7d2ff3db170a53d2130bf8fa",
+      "gcode_md5_verified": true,
+      "expected_instances": 1,
+      "actual_instances": 1,
+      "settings": {
+        "printer_model": "Bambu Lab P1S",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16"
+      },
+      "estimated_total_seconds": 1386,
+      "estimated_grams": 2.56,
+      "support_used": "false",
+      "extrusion_centerline_min_mm": [
+        17.336,
+        27.336,
+        0.2
+      ],
+      "extrusion_centerline_max_mm": [
+        56.362,
+        65.664,
+        9.48
+      ],
+      "exclude_region_clear": true,
+      "slicing_warning_count": 0,
+      "role_path_counts": {
+        "Brim": 1109,
+        "Inner wall": 7876,
+        "Outer wall": 10066,
+        "Top surface": 189,
+        "Gap infill": 40
+      },
+      "thin_feature_crossings": {
+        "three_runs_at_0.84": [
+          [
+            [
+              44.51,
+              0.419996,
+              "Outer wall"
+            ],
+            [
+              45.0,
+              0.628676,
+              "Inner wall"
+            ],
+            [
+              45.491,
+              0.419996,
+              "Outer wall"
+            ]
+          ],
+          [
+            [
+              50.51,
+              0.419996,
+              "Outer wall"
+            ],
+            [
+              51.0,
+              0.628696,
+              "Inner wall"
+            ],
+            [
+              51.49,
+              0.419996,
+              "Outer wall"
+            ]
+          ],
+          [
+            [
+              56.51,
+              0.419996,
+              "Outer wall"
+            ],
+            [
+              57.0,
+              0.628656,
+              "Inner wall"
+            ],
+            [
+              57.49,
+              0.419996,
+              "Outer wall"
+            ]
+          ]
+        ]
+      },
+      "physically_printed": false
+    }
+  ],
+  "gates": "conditional sliced trial; physical acceptance pending"
+}

@@ -23,3 +23,9 @@ Git LFS installed and configured **only for this repository** for native/STEP/me
 N3保持卡片与安装尺寸、正面开放、顶端拨片释放；B3保持24×24操作面、8 mm总行程及5.5 mm稳定高差，纳入打印弹簧、凸轮随动结构、真实NKK检测接口和独立止挡。三种厚度弹簧共用接口。候选上盖局部修改只出现在评审派生文件中，R26基线不变。
 
 数字检查已完成：81个按钮位置、91个解锁抽卡位置、105个指定随动位置及三槽总装配合；22种STL和4套3MF通过相关网格与单位检查。自由弹簧与挂钩的预压示意交叠单独说明。材料/喷嘴、自动选路、力、蠕变、寿命、开关通断和贴片尺寸仍待实物验证。仓库完整性检查不等于硬件验收。Git LFS仅配置本仓库，未推送；最终Fusion返回主页，无设计标签页。
+
+## S01 follow-up / 条件切片与整理
+
+The user authorized PLA / 0.4 mm preparation while the actual spool/nozzle remain unknown. Four P1S / PLA / 0.4 / Textured PEI conditional plates were sliced with official Bambu Studio 2.8.2.61; N3 print orientation and necessary supports were corrected. No printer was connected or started. Current instructions, full revision history, source map, test form and slice evidence are under [cad](../../cad/README.md), especially [S01](../../cad/prototypes/R29-integrable/slicing/S01-P1S-PLA-04/README.md). Digital output verification does not establish mechanical function. No electrical geometry or remote Git change.
+
+用户授权先准备PLA／0.4条件版；真实料卷/喷嘴尚未知，另假设纹理PEI。用官方Bambu Studio完成四盘，修正N3打印方向并加必要支撑；未连接或启动打印机。完整历史、设计定位、测试表与切片证据统一存放cad，详见上述链接。数字核验不代表锁止实物成功；无电路或远程Git改动。

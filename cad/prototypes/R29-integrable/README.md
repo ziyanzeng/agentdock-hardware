@@ -46,9 +46,9 @@ The nominal NKK drawing gives 1.1 mm pretravel and 0.57 mm overtravel. The trial
 
 ## Print assumptions and checks
 
-The printer is the school Bambu P1S; available colors are blue/orange. Polymer and nozzle are not yet identified. “Ordinary printing material” is not enough to label the material PLA or PETG. Record the spool label, nozzle and slicer profile first. Geometry is millimetres. Generic 3MF files contain geometry and placements only: **no verified printer profile or G-code**.
+The school printer is Bambu P1S; available colors are blue/orange. The actual polymer/nozzle remain unconfirmed. The user authorized a **conditional PLA / 0.4 mm** trial; [S01](slicing/S01-P1S-PLA-04/README.md) now supplies four sliced outputs and editable projects, additionally assuming Textured PEI Plate. Match the actual spool, nozzle and bed or re-slice. Earlier generic `plates/` files contain geometry only.
 
-The native print-layout archives preserve the supplied orientations. Flat latch and spring parts put bending in the print plane. The button slider is placed cap-down. Use slicer preview to inspect cam floor/side-column overhangs, the small follower, pin splits and card recess bridge; any supports must not scar functional cam/contact surfaces. Do not scale the model to fix fit. Trial planning targets: 0.16–0.20 mm layers, at least three continuous wall paths in thin flexures, no sparse infill replacing the spring section; verify actual sliced lines against the installed nozzle. These settings remain print trials, not a released manufacturing recipe.
+Use S01's print orientations and supported profiles. Its N3 latch is flipped from the generic layout to put the long arm on the bed. The button slider is cap-down; flexures bend in the print plane. Inspect/remove supports at guides and overhangs without scarring functional surfaces. Do not scale to fix fit. At 0.16 mm layers with Arachne, the actual 1.0 mm spring has two widened paths and the 1.2/1.4 mm springs have three; requested wall count is not actual path count. These are conditional trial settings, not physical manufacturing acceptance.
 
 All free-body pins appear separately in the print layout; assembly preview hides unplaced spare pins. Display colors denote function and do not require yellow/gray filament. Use the available blue/orange material and label the samples. The 1.0/1.2/1.4 spring comparison is valid only when polymer, orientation and slicing are otherwise identical.
 
@@ -77,3 +77,5 @@ The prescribed CAD follower path does not prove automatic routing, return force,
 `native/` contains assembly/print-layout F3D and assembly STEP; `stl/` contains individual printable parts; `plates/` contains generic 3MF; `images/` contains Fusion renders; `evidence/` contains dimensions, placement and measured digital checks. R29_R26_fit_review.f3d, when present, is a candidate derivative with the explicit lid edits, not a replacement baseline.
 
 Use the canonical Fusion entrypoint. Commands: `r29_nfc`, `r29_button`, `r29_build`, `r29_check`, `r29_finish` (generate both, check, card sweep, spring variants, views). Re-running overwrites this working revision; archive/revise before modifying an accepted prototype. Afterwards run `python3 cad/tools/package_r29.py` and the catalog checks. Keep rejected results with a status note, and do not infer current acceptance from a stale QA file.
+
+[Source notices / 来源及许可](SOURCE_NOTICES.md)

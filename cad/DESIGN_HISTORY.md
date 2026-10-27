@@ -1,0 +1,70 @@
+# Mechanical design history
+
+[完整中文版](DESIGN_HISTORY.zh-CN.md) · Reconstructed from preserved files on **2026-10-26**. Revision order is established by the named archives and addenda; this is not a fabricated cloud-version or timestamp history.
+
+## Current branch of the design
+
+**R26 is the whole-device review baseline. R29 is the isolated integration-sized latch trial. S01 is R29's conditional P1S / PLA / 0.4 mm slicing revision.** S01 changes print orientation and settings, not assembly geometry. No physical prototype has been accepted. R27/R28 are research branches, not later approved whole-device assemblies.
+
+The initial AD-MRS-001 / AD-MDD-001 Rev 0.1 Word/PDF files and original hosted HTML are historical concept inputs. Later native models and their dated addenda changed their geometry. Do not use the original visualization as the latest fabrication drawing. Start at the [design map](DESIGN_MAP.md), [R29 assembly guide](prototypes/R29-integrable/README.md) and [S01 printing instructions](prototypes/R29-integrable/slicing/S01-P1S-PLA-04/README.md).
+
+## Why the main directions changed
+
+1. **Real mechanism instead of display envelopes.** The user rejected the original two-leaf placeholder. The unavailable MakerWorld source was explicitly replaced by the preserved iz2k/flip-clock source, with drum, leaves, axles, motor and transmission. This is a derivative, not a claim to reproduce MakerWorld 908946.
+2. **Display area within a compact height.** R03 widened leaves; R04 increased leaf and drum height together, producing an unacceptable tall structure. R05 retained 82 × 30 mm leaves, restored a compact drum and moved the idler rearward. The front reading leaf now targets a 4 mm lid gap; the card exposes 12 mm.
+3. **Hall position follows the drum.** The sensor belongs at each drum's side. A vertical PCB, 90° formed leads and recessed carrier preserve display width. Package acquisition, physical retention and service access were treated separately.
+4. **A latched electrical state needs latch-aware sensing.** R27 found that the earlier slider-only ramp could signal selection while the first press was merely held down. B3 drives the NKK detector from the cam's latch branch. Automatic routing and contacts still need real tests.
+5. **A useful trial must fit the product.** The R28 112 × 86 mm button fixtures were too large for adoption. R29 returns to the real 24 mm cap, 8 mm stroke, real card size and product mounting interfaces. The NFC trial now has a deliberate top release rather than pull-through retention.
+
+## Revision index
+
+All links in the table lead to the original detailed addendum or retained experiment. Each addendum links its native models, source provenance and scoped checks. Package substitutions below refer to mechanical representations, not electrical BOM substitutions.
+
+| Revision | Change and reason | Status / remaining limitation |
+|---|---|---|
+| [R01](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r01-review-corrections-2026-10-25.md) | Initial enclosure review; user required complete drum, buried motor, transmission and drum-side Hall geometry. | Placeholder mechanism rejected. Two timestamped R01 natives retained. |
+| R02 | No independently named R02 release found in the imported native registry. | Do not infer a missing approval or create a fabricated revision. |
+| [R03](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r03-wide-display-recessed-hall.md) | Widen 24 source leaves to 82 mm; recess vertical Hall PCB and form its leads 90°. | Width target and nominal 1.7 mm magnetic gap; physical forming/sensing open. |
+| [R04](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r04-tall-display-transmission.md) | 30 mm leaves, larger drum, 20/60/60 gears and 3:1 reduction. | Excessive height rejected; height/transmission superseded by R05. |
+| [R05](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r05-compact-display.md) | 4 mm front-leaf gap, 75 mm exposed mechanism; 42×45×4 card with 12 mm exposure; rear-offset 20/24/60 gears. | Current compact geometry direction; complete flip dynamics remain unverified. |
+| [R06](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r06-external-boards-controls.md) | Public ULN2003 board geometry and NKK detector/bracket; 24 mm selector cap and 8 mm travel. | External-board lot and detector geometry are references; slider-only sensing later found insufficient. |
+| [R07](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r07-exact-connectors.md) | Exact Hirose 30/10-way FFC connector geometry replaces generic bodies. | Connector source does not close FFC mapping, bend or service access. |
+| [R08](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r08-vendor-pcb-parts.md) | Manufacturer headers and Panasonic bulk-capacitor package. | Rigid native-PCB placement; not received-part measurement. |
+| [R09](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r09-microphone-procurement.md) | Exact PUI digital microphone representation; record prompt DigiKey procurement requirement. | Stock observation is historical, not current availability or receipt. |
+| [R10](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r10-vendor-resistors.md) | Manufacturer-linked RC0805 geometry at 86 fitted references. | Shared package source, not 86 unique measured parts. |
+| [R11](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r11-ti-packages.md) | First four TI-linked package sources at seven placements. | Exact MPN and family-package evidence distinguished. |
+| [R12](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r12-ti-hall.md) | Exact DRV5023 package; retain package/lead roots and model custom bent lead tails. | Custom forming is not factory qualification. |
+| [R13](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r13-hall-retention.md) | Connected recessed carriage, rear cover, shelf, screws/nuts and extraction channel. | Proposed hardware and magnetic/print fits remain open. |
+| [R14](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r14-ti-completion.md) | Complete eleven-part TI download batch with six more sources. | Carrier-equivalent and family-package references remain explicitly classified. |
+| [R15](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r15-kemet-capacitors.md) | Seven KEMET maximum-size models at 31 placements. | Height differs by exact MPN; not one universal 0805 height. |
+| [R16](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r16-tactile-switches.md) | E-Switch recording/reset switch geometry and insertion review. | Lead-to-board fit finding remains open; fused STEP cannot simulate travel. |
+| [R17](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r17-frame-fastening.md) | Join each frame into a connected printed body; add bottom-access M3 base fastening. | Nominal geometry; complete frame orientation/strength unqualified. |
+| [R18](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r18-mechanism-retention.md) | Motor-ear supports/bolts and top bridge fastening. | Purchased motor-lot fit and assembly process remain open. |
+| [R19](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r19-shaft-bearing-retention.md) | D-shaft target, bearing shoulders/caps and axial retention. | Shaft manufacture, bearing source and worst-case fit remain open. |
+| [R20](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r20-idler-support.md) | Replace shoulder placeholder with screw, washers, sleeve and nut stack. | Sleeve/bore fit, friction and locking still need trials. |
+| [R21](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r21-usb-source-review.md) | USB public-source comparison; retain complete KiCad body, use source pin tails only. | Hybrid body overlap rejected; public shell remains reference-only. |
+| [R22](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r22-card-retention.md) | Anchored card guides, cantilever detents, bottom stop and M3 feet. | Pull-through retention superseded for the trial by R29 positive top-release latch. |
+| [R23](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r23-st-package-review.md) | ST-linked MCU package integration with dimensional/pad comparison. | Source height/lead-width deviations retained as unresolved; not silently accepted. |
+| [R24](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r24-reader-envelope.md) | Correct reader reserve from 40×47 to 40×60 mm. | 4 mm depth, actual antenna, holes and mated connector remain unmeasured. |
+| [R25](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r25-magnet-source.md) | Manufacturer-generated 9098 magnet model, Ø3×2.5, diametric magnetization. | Pole fixation and N35/N35SH source discrepancy remain open. |
+| [R26](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r26-magnet-retention.md) | Curved removable magnet cap, captive nut and keyed adhesive well; service pose checks. | Current whole-device review baseline; glue/material/field/complete motion unqualified. |
+| [R27](archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r27-selector-source-study.md) | Study JoelG cardioid source; identify first-held-press false-selection problem. | Research only; source is too large, scaling alone destroys printable features. |
+| [R28](archive/voice-branch/mechanical/enclosure-v0.2.1a/prototypes/R28-spring-free/START-HERE.html) | Two card retainers and two printed-return button bench trials. | Oversized 112×86 button fixtures; historical, not product-fit candidates. |
+| [R29](prototypes/R29-integrable/README.md) | N3 open-front top-release card guide; B3 35 mm core, 24 mm cap, 8 mm stroke and latch-branch NKK linkage; 1.0/1.2/1.4 mm springs. | Digital checks passed; automatic mechanism, electrical thresholds and lifetime await physical tests. |
+| [R29/S01](prototypes/R29-integrable/slicing/S01-P1S-PLA-04/README.md) | Official Bambu Studio conditional P1S/PLA/0.4 slicing; reverse N3 latch to put its long arm on bed; add necessary supports, slow small-feature process. | Sliced candidate, not physical acceptance. Actual spool, nozzle and Textured PEI bed must match. |
+
+## R29 rejected iterations and corrections
+
+The [first review](archive/r29-first-review/), [second review](archive/r29-second-review/STATUS.md), [third review](archive/r29-third-review/STATUS.md) and [mesh review](archive/r29-mesh-review/STATUS.md) remain intact. They are not print selections.
+
+- Early integration reviews found fastening/clearance problems. The second review exposed foot cavities refilled by a later Boolean union and a button flange/keeper overlap.
+- The next review found nut corners and screw tips interfering. Nut pockets were rotated 30° and clearance depth increased; mounting datums stayed fixed.
+- The 1.0 mm spring had a tangent root/boss contact producing a non-manifold edge. A solid fixed-root web corrected all three variants without changing free beam runs.
+- The final R29 native checks sampled 81 slider, 105 prescribed follower and 91 card positions. The documented 9 mm³ free-spring/hook overlap is preload representation, not a deformed-spring simulation.
+- S01's first slicing pass then exposed the N3 arm's 0.3 mm underside offset. Rotating that part 180° about X in the print input eliminated the suspended arm without changing its CAD shape. The guide's undercuts require removable support. Slicer evidence is kept separately from native geometry evidence.
+
+## Preservation and future revision rules
+
+The 2026-10-26 recovery preserved 210 automatic-recovery files and 36 native cache files. The subsequent responsive Fusion session exported and closed all 153 then-open documents; five later work documents were also archived/closed. The [live index](archive/live-session-2026-10-26/index.html) contains 158 exports, while the separate [recovery registry](archive/2026-10-26-fusion-recovery/registry.json) contains 246 files. These counts are different collections, not 404 accepted designs. SHA/ZIP checks establish file integrity, not geometry acceptance.
+
+Use a new `Rxx` directory for changed mechanism geometry; use a new `Sxx` under its `slicing/` for changed orientation/material/nozzle/process. Record parent revision, reason, changed interfaces, source hashes, checks and unresolved physical tests. Keep failed trials with a rejection note. Never overwrite an accepted trial or promote a numerically later filename automatically. Preserve native Fusion files and close documents immediately after verified save/export. Git LFS tracks binary history; local commit does not imply a remote backup or push.

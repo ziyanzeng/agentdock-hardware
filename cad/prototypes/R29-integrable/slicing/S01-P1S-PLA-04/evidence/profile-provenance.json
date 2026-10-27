@@ -1,0 +1,124 @@
+{
+  "slicer": "Bambu Studio 2.8.2.61",
+  "official_release": "https://github.com/bambulab/BambuStudio/releases/tag/v02.08.02.61",
+  "dmg_sha256": "cf648a95858fb630e1353c4987038df60d6caab693f18411fb95fb809f2d6926",
+  "source_preset_hashes": {
+    "machine/Bambu Lab P1S 0.4 nozzle.json": "ce54a60c2b4677f6f64286e26967f133e2b54a91e2375cb5923940071ddee526",
+    "machine/fdm_bbl_3dp_001_common.json": "2ca207f457c1f9b3eb25a1801adb2eaa8ddc5620f5a8945abb51a3fcddab5e47",
+    "machine/fdm_machine_common.json": "26ef8ee697849323e67d8e1a9026c175cebe3397e38c5091dddb5cd3fc52e94c",
+    "machine/Bambu Lab P1S 0.4 nozzle template machine_start_gcode.json": "ecfedd58ee4775dec2dafe0a14c1adbcd1fe3c83d2f85e9a252cceec05d2730e",
+    "machine/Bambu Lab P1S 0.4 nozzle template machine_end_gcode.json": "766999ac6456c7ddd82aa47a3dbd9ef71d1e9333483305999b3530befe22ab7d",
+    "machine/Bambu Lab P1S 0.4 nozzle template time_lapse_gcode.json": "af84ee5b92597644c2a27ee45a0c811b748bcc8230b7c378a16d1fd405b46f44",
+    "machine/Bambu Lab P1S 0.4 nozzle template change_filament_gcode.json": "3194e4322c3b8953a187e11a0ccc198949244065fb5caf62a67443f8acc54dde",
+    "machine/Bambu Lab P1S 0.4 nozzle template layer_change_gcode.json": "f0ca694af70aec99a72501da294b8c73b8d655e8adab004325b27d2df83b98f1",
+    "process/0.16mm Optimal @BBL X1C.json": "de9dde8a4cc014fbb3e44aeb246cfcb6bf1e0dd6d90f55a585a7e5ab63d09def",
+    "process/fdm_process_single_0.16.json": "0be309703e190740a7be60ae3ad934903ed7e18299c96a177054664bbc45ac8b",
+    "process/fdm_process_single_common.json": "05b38ac1318e465e817978b36da51754f928da0172738a20bb3a8d4a69eb4769",
+    "process/fdm_process_common.json": "d7981c4b92854f251b8697e1bb621c63fe393f263fb8024ab63c401525d543d7",
+    "filament/Generic PLA.json": "d8acf4b90c1a31d89386c6553f7b01c327250d03c0735cfbfd55e65b00ab75aa",
+    "filament/Generic PLA @base.json": "530b745e2062c4c577d7acce3601ac7586fc65de394726252354bec0ade3e4c5",
+    "filament/fdm_filament_pla.json": "670d21ea6bdf1cd4b0a2bfddc743612ffd896cd6e5dbe767c25d2c4165c49a30",
+    "filament/fdm_filament_common.json": "8c7105b7d59a28f600c43a946f067b8b4d707b9711c0bf6b88e9166e48878548"
+  },
+  "process_overrides": {
+    "name": "AgentDock S01 0.16 PLA trial",
+    "print_settings_id": "AgentDock S01 0.16 PLA trial",
+    "wall_generator": "arachne",
+    "wall_loops": "4",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "5",
+    "sparse_infill_density": "25%",
+    "sparse_infill_pattern": "gyroid",
+    "outer_wall_speed": [
+      "40",
+      "40"
+    ],
+    "inner_wall_speed": [
+      "60",
+      "60"
+    ],
+    "small_perimeter_speed": [
+      "50%",
+      "50%"
+    ],
+    "sparse_infill_speed": [
+      "80",
+      "80"
+    ],
+    "internal_solid_infill_speed": [
+      "60",
+      "60"
+    ],
+    "top_surface_speed": [
+      "35",
+      "35"
+    ],
+    "gap_infill_speed": [
+      "35",
+      "35"
+    ],
+    "initial_layer_speed": [
+      "20",
+      "20"
+    ],
+    "initial_layer_infill_speed": [
+      "30",
+      "30"
+    ],
+    "bridge_speed": [
+      "25",
+      "25"
+    ],
+    "default_acceleration": [
+      "2000",
+      "2000"
+    ],
+    "outer_wall_acceleration": [
+      "1000",
+      "1000"
+    ],
+    "travel_speed": [
+      "300",
+      "300"
+    ],
+    "travel_acceleration": [
+      "5000",
+      "5000"
+    ],
+    "enable_support": "0",
+    "support_type": "normal(auto)",
+    "support_style": "default",
+    "support_speed": [
+      "50",
+      "50"
+    ],
+    "support_interface_speed": [
+      "30",
+      "30"
+    ],
+    "bridge_no_support": "1",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "brim_object_gap": "0.15",
+    "elefant_foot_compensation": "0.15",
+    "enable_prime_tower": "0",
+    "timelapse_type": "0"
+  },
+  "filament_overrides": {
+    "filament_max_volumetric_speed": [
+      "8"
+    ],
+    "filament_colour": [
+      "#ED7B24"
+    ],
+    "additional_cooling_fan_speed": [
+      "0"
+    ]
+  },
+  "supported_process_override": {
+    "enable_support": "1"
+  },
+  "user_authorized_conditional_profile": "PLA / 0.4 mm; actual school spool and nozzle unknown",
+  "bed_assumption": "Textured PEI Plate",
+  "machine_gcode_modified": false
+}
