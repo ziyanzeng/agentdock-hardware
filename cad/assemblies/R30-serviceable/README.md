@@ -1,8 +1,19 @@
-# R30 — serviceable assembly, A15
+# R30 — serviceable assembly, A16
 
-[中文](README.zh-CN.md) · [A15 native](native/AgentDock_R30_A15_FrontMic.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A16 native](native/AgentDock_R30_A16_HallService.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A15 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A16 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+
+## A16 Hall service correction
+
+A conservative wrench check exposed an A14/A15 access collision despite clear static nut placement. A16 adds a short rear-open anti-rotation nut slot to each existing frame and a rear fence to its existing keeper; no parts or fasteners are added. The M3 nut is rigidly rotated 30° so its two flats face the 5.9 mm channel walls. The channel is 3.1 mm thick and open toward +Y. Loosen the one screw from +X, remove the keeper toward +X, then withdraw the nut toward +Y. Lateral service requires the single-slot module to be removed; this does not claim in-place access between neighboring modules.
+
+Changed-part static checks, 369 sampled screw/keeper/nut extraction poses, six driver envelopes and 132 cover positions are clear. 183 whole-Hall payload positions are also clear; 2,742 inherited bodies remain unchanged. Nut rotation meets a wall at sampled ±9°. See [A16 detailed checks](evidence/A16/) for anti-rotation, Hall payload extraction and inherited-geometry comparison. Printed tolerance, torque/creep strength, actual tools and full module removal remain unqualified. Front-wall MIC geometry is inherited unchanged.
+
+[Closed keeper](images/R30_A16_Hall_captive_nut.png) · [Open nut channel](images/R30_A16_Hall_slot_open.png).
+
+The REC linkage is still an open design item. A native space study found clear 3 mm-thick diagonal bands starting at Z24/26/28, but the first support crossbar intersects J6/J7 pins. These are feasibility envelopes, not an implemented or accepted button. See [updated control interface study](CONTROL_INTERFACE_STUDY.md).
+
 
 ## Current mechanical arrangement
 

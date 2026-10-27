@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "slot": 1,
+      "scope": "conservative 9 mm wrench head, +Y open jaw, not an exact purchased wrench",
+      "hits": [
+        {
+          "fixed": "AD-R30A14_FRAME_S1:1/FRAME_S1",
+          "mm3": 81.46174999999856
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "scope": "conservative 9 mm wrench head, +Y open jaw, not an exact purchased wrench",
+      "hits": [
+        {
+          "fixed": "AD-R30A14_FRAME_S2:1/FRAME_S2",
+          "mm3": 81.46174999999805
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "scope": "conservative 9 mm wrench head, +Y open jaw, not an exact purchased wrench",
+      "hits": [
+        {
+          "fixed": "AD-R30A14_FRAME_S3:1/FRAME_S3",
+          "mm3": 81.46174999999968
+        }
+      ]
+    }
+  ],
+  "pass": false
+}

@@ -1,0 +1,120 @@
+{
+  "revision": "R30-A16",
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A15_FrontMic.f3d",
+  "modules": [
+    {
+      "slot": 1,
+      "nut_bounds_mm": {
+        "min": [
+          111.69999999999999,
+          152.32457351945703,
+          113.24999999999997
+        ],
+        "max": [
+          114.09999999999998,
+          158.67542648054294,
+          118.74999999999999
+        ]
+      },
+      "nut_volume_delta_mm3": -1.249000902703301e-13,
+      "slot_bounds_mm": {
+        "min": [
+          111,
+          151.8,
+          113.05
+        ],
+        "max": [
+          114.1,
+          160.1,
+          118.95
+        ]
+      },
+      "channel_open_direction": "+Y",
+      "keeper_rear_fence_y_mm": [
+        160.4,
+        162
+      ],
+      "extra_printed_parts": 0,
+      "extra_fasteners": 0
+    },
+    {
+      "slot": 2,
+      "nut_bounds_mm": {
+        "min": [
+          231.70000000000002,
+          152.32457351945703,
+          113.24999999999997
+        ],
+        "max": [
+          234.1,
+          158.67542648054294,
+          118.74999999999999
+        ]
+      },
+      "nut_volume_delta_mm3": -1.1102230246251565e-13,
+      "slot_bounds_mm": {
+        "min": [
+          231,
+          151.8,
+          113.05
+        ],
+        "max": [
+          234.1,
+          160.1,
+          118.95
+        ]
+      },
+      "channel_open_direction": "+Y",
+      "keeper_rear_fence_y_mm": [
+        160.4,
+        162
+      ],
+      "extra_printed_parts": 0,
+      "extra_fasteners": 0
+    },
+    {
+      "slot": 3,
+      "nut_bounds_mm": {
+        "min": [
+          351.70000000000005,
+          152.32457351945703,
+          113.24999999999997
+        ],
+        "max": [
+          354.09999999999997,
+          158.67542648054294,
+          118.74999999999999
+        ]
+      },
+      "nut_volume_delta_mm3": -1.1102230246251565e-13,
+      "slot_bounds_mm": {
+        "min": [
+          351,
+          151.8,
+          113.05
+        ],
+        "max": [
+          354.1,
+          160.1,
+          118.95
+        ]
+      },
+      "channel_open_direction": "+Y",
+      "keeper_rear_fence_y_mm": [
+        160.4,
+        162
+      ],
+      "extra_printed_parts": 0,
+      "extra_fasteners": 0
+    }
+  ],
+  "nut_reference_AF_mm": 5.5,
+  "nut_reference_thickness_mm": 2.4,
+  "slot_clear_height_mm": 5.9,
+  "slot_clear_thickness_mm": 3.1,
+  "module_removal_needed_for_lateral_screw_access": true,
+  "sensor_or_magnet_position_changed": false,
+  "physical_validation": false,
+  "print_release": false,
+  "whole_objective_complete": false
+}

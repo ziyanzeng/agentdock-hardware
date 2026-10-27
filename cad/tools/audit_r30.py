@@ -22,7 +22,7 @@ def family(row):
     if 'AD-R30_B3_' in name: return 'M30-F04'
     if 'AD-R30_N3_' in name: return 'M30-F05'
     if 'AD-R30_DISPLAY_LEDGE_' in name: return 'M30-F06'
-    if name.startswith('AD-R30A14_FRAME_'): return 'M30-F07'
+    if name.startswith(('AD-R30A14_FRAME_', 'AD-R30A16_FRAME_')): return 'M30-F07'
     if name.startswith('AD-R30A14_FLAT_BRIDGE_'): return 'M30-F16'
     if 'AD-R30_FRAME_' in name or name.startswith('AD-R17_'): return 'M30-F07'
     if 'LIGHT_GUIDE' in name: return 'M30-F08'

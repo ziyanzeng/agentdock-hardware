@@ -1,8 +1,19 @@
-# R30 可维护总成 — A15
+# R30 可维护总成 — A16
 
-[English](README.md) · [A15 原生模型](native/AgentDock_R30_A15_FrontMic.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
+[English](README.md) · [A16 原生模型](native/AgentDock_R30_A16_HallService.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
 
-**A15 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+**A16 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+
+## A16 Hall 维护修正
+
+保守扳手包络检查发现：A14/A15 的螺母静态放得下，但工具会碰框架。A16 在现有框架增加一段朝后敞口的防转螺母槽，在现有压板增加后挡边，没有增加打印件或紧固件。M3 螺母刚体旋转 30°，两平面朝向净高 5.9 mm 的槽壁；槽厚 3.1 mm，朝 +Y 敞开。先从 +X 松开一颗螺丝，向 +X 移走压板，再向 +Y 抽出螺母。侧向维护仍要求先拆下单槽模块，不表示邻槽之间可以原位维修。
+
+改动件静态、369 个螺丝/压板/螺母抽出位置、六个螺丝刀包络和 132 个拆盖位置通过。另有 183 个 Hall 整组抽出位置通过；2,742 个继承实体未变，螺母在采样 ±9° 碰到槽壁。防转、Hall 组件抽出及继承几何对比见 [A16 详细检查](evidence/A16/)。打印公差、扭矩/蠕变强度、实际工具和完整模块拆卸仍待验证。前壁麦克风几何原样继承。
+
+[压板闭合](images/R30_A16_Hall_captive_nut.png) · [螺母槽敞开](images/R30_A16_Hall_slot_open.png)。
+
+REC 联动仍开放。原生空间检查找到 Z24/26/28 起始、厚 3 mm 的斜向通道，但首个支架横梁包络碰到 J6/J7 排针。这只是可行性包络，不是已实现或验收的按钮，见 [更新的控制接口研究](CONTROL_INTERFACE_STUDY.zh-CN.md)。
+
 
 ## 当前结构
 

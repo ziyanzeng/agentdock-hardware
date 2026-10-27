@@ -1,23 +1,35 @@
-# REC and microphone interface study — next iteration inputs
+# REC and microphone interfaces — current design study
 
-[中文](CONTROL_INTERFACE_STUDY.zh-CN.md) · [A04 mounting audit](MOUNTING_AUDIT.md)
+[中文](CONTROL_INTERFACE_STUDY.zh-CN.md) · [Mounting audit](MOUNTING_AUDIT.md)
 
-Recorded 2026-10-27. This is an engineering study before the next native build. It does not modify or qualify A04 geometry. Work was redirected to the user's Git/Fusion synchronization and persistent-branch requirement; no A05 model is claimed.
+Updated 2026-10-27 against A15/A16. This supersedes the earlier A04-era microphone directions in this document. REC remains unimplemented; A15 front-wall microphone is implemented and inherited unchanged by A16. Neither is a manufacturing acceptance.
 
-## Native and manufacturer inputs
+## REC inputs and feasibility
 
-- REC cap: center X229/Y35, D12, Z70–75. Actual Voice A SW4 is E-Switch **TL1105AF100Q**; the supplier-body envelope is X180.302748–188.197252, Y47.75–53.75, Z10.05–18.60. The actuator axis is X184.25/Y50.75. A straight rod from the visible cap misses SW4; moving the cap above SW4 conflicts with the central selector layout.
-- The archived [exact switch record](../../archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r16-tactile-switches.md) gives nominal travel 0.25 ± 0.10 mm and support-to-actuator height 5 mm. The unmodified supplier STEP has bowed free-state leads; `AD-ICD-SW-001` installed seating remains unresolved. Do not trim supplier pins or enlarge the PCB holes to make a CAD check pass. Actual seated height and operating stroke require measurement before a fixed stop is finalized.
-- MIC-A's actual visible PCB-body envelope in A04 is X201–216, **Y35–55**, Z17–18.51. The circuit's nominal board specification is 1.6 mm; the 1.51 mm substrate-body envelope excludes separate copper/source layers and is not a new PCB thickness requirement. The earlier verbal Y34–54 estimate is superseded by this native-body observation.
-- PUI DMM-4026-B-I2S-R acoustic axis is X208.5/Y49 at the board underside Z17. Its 0.5 mm PCB aperture is separate from the external opening. The factory FFC connector occupies X203.95–213.05, Y36.10–42.50, Z18.60–20.70. The existing cradle occupies X199.5–217.5, Y33.5–56.5, Z13.5–17 and has no base attachment. The lid aperture at X209/Y48 is not connected to the bottom port.
-- Preserve the 30 mm, 10-way Type-A Voice A → MIC-A cable. An endpoint straight-line distance is not a developed route, insertion allowance or bend-radius proof.
+The existing cap is centered X229/Y35, D12, Z70–75. Actual Voice A SW4 is **E-Switch TL1105AF100Q**, actuator axis X184.25/Y50.75; supplier-body envelope X180.302748–188.197252, Y47.75–53.75, Z10.05–18.60. A direct vertical stem misses SW4. Moving the cap above SW4 conflicts with the central selector layout.
 
-## Mechanical directions to evaluate
+The [exact manufacturer drawing record](../../archive/voice-branch/mechanical/enclosure-v0.2.1a/inputs/r16-tactile-switches.md), J100019 rev B, gives travel 0.25±0.10 mm and support-to-actuator height 5 mm. Its 100±50 gf operating-force specification does not define allowable overload. The shared supplier STEP is a fused free-state reference with bowed leads. **AD-ICD-SW-001 installed seating remains open**; do not trim leads or enlarge PCB holes to conceal its recorded intersection. Measure installed height, operating stroke and continuity before setting final contact height or stops.
 
-**REC:** evaluate a vertically guided translating bridge below the selector, with input at the current cap and output at SW4. The Z26–30 region is a starting search band, not a checked clearance. It requires an actual base-supported guide, return element, adjustable initial gap and independent hard stop. Include switch-height/travel tolerances; pressing the visible cap must not bottom the switch housing. Compare the complete stroke against Voice components, MIC/FFC, B3 movement, service tools and the cover-removal path. A free-floating bar alone is not a solution.
+The [A16 native feasibility study](evidence/A16/clearance-study.json) uses temporary B-Reps, discarded after measurement, against all visible A15 parts:
 
-**MIC:** replace the floating cradle with a base-supported carrier, removable edge keepers and a gasket land under the acoustic port. Keep clamps outside mounted components and the FFC latch/withdrawal envelope. Prefer locating keys and simple printed supports; small PCB keeper screws remain acceptable if they improve serviceability. Check actual board outline and solder/copper keep-outs before fixing edge-contact locations.
+| Envelope, mm | Result | Meaning |
+|---|---|---|
+| 8-wide diagonal band from (173.0625,54.6875) to (229,35), thickness 3, starting Z24 / 26 / 28 | All three clear | Candidate rocker routing only; no pivot or force verification |
+| Output post D3.2, X184.25/Y50.75, Z18.65–27 | Clear | Nominal 0.05 gap above source actuator, not a tolerance-qualified setting |
+| Input stem D5, X229/Y35, Z29–70 | Clear | Does not yet include guide, return or stop |
+| Support bar X166–240/Y58–64/Z22–27 | Hits J6/J7 source pins (three pairs, each 0.010565 mm³) | Reject this support envelope; preserve mated-plug/withdrawal access in its replacement |
+| Support columns X232–240 and X208–216, Y56–64/Z3–29 | Clear | No floor retention or stiffness established |
+| Fulcrum search cylinder D18 at X173.0625/Y54.6875/Z23–29 | Clear | Search space only |
+| Alternative FFC spare-loop box X208–221/Y25–48/Z24–44 | Clear | Candidate reserve if a REC stem occupies A15's larger loop box; not selected or wired |
 
-**Sound route:** compare a short underside route at the existing PCB position with a board-placement change that permits a short side/top route while still satisfying the 30 mm cable. An underside route must account for desk clearance, dust, vibration and response; it is not selected or cut into A04 yet. A long thin tube to the present cosmetic lid hole must not be adopted without acoustic evaluation. PUI recommends a short direct path with a sealed gasket and a channel at least as large as a bottom-port PCB aperture: [manufacturer application guide, pp. 3–4](https://puiaudio.com/wp-content/uploads/2022/08/Wide-BandMEMSMicrophonesApplicationGuide.pdf). This guidance is not a frequency-response qualification for either proposed route.
+A geometrically collinear ideal pivot at X173.0625/Y54.6875 would produce a 0.2 output/input ratio: 2.0 mm input gives 0.4 mm output before gaps/compliance. **This is not a safe stroke specification** for a 0.25±0.10 mm switch. A practical design still needs a real base-supported pivot/guide, return, contact-height adjustment, independent overtravel protection, tolerances and load analysis. Printed flexure motion cannot be equated to an ideal hinge without characterization.
 
-Next native iteration must demonstrate connected load paths, insertion/removal of the board and keeper hardware, true actuator interaction/overtravel, connector access and clear cover/control motion. Reopen and compare the resulting local and cloud revision before committing/pushing it. Force, fatigue, seal quality, sound response and switch continuity remain physical tests.
+Do not install a free-floating bar or claim that these envelopes are a latched-button prototype. The separate B3 selector performs long-travel latching and NKK detection; REC is a momentary control. The next build must demonstrate both complete moving geometry and service paths, including B3 motion, actual connectors and the MIC FFC reservation. Require printed force/travel and continuity tests before acceptance.
+
+## Selected microphone direction
+
+The owner withdrew top-panel mounting and selected **base front-wall mounting**. A15 implements MIC-A in the XZ plane, original bottom port facing −Y; sound axis X241.8/Z21.5, external aperture D2.5, 0.6 mm compressed gasket, PCB bare acoustic face Y3. The wall-to-board route is 3.8 mm. One removable keeper, four soft edge pads and two M3 screw/nut pairs retain the board. Covers remove without unplugging MIC. A16's retained-body comparison verifies these 2,742 unchanged bodies, including the entire MIC assembly.
+
+The original 30 mm FFC does not reach. A15 proposes a 76±3 mm, 10-way, 0.5 mm-pitch FFC and records a 51.43 mm route, provisional 8 mm insertion allowance and spare-loop space. **AD-ICD-FFC-001 contact mapping, connector insertion, bend/twist, strain relief and I²S behavior remain unqualified.** Type A/B or opposite-side cable naming must not replace actual contact-side and pin-to-pin verification. BOM/electrical meaning is unchanged.
+
+See [A15 implementation and evidence](README.md) and [FFC route study](evidence/A15/ffc-route-study.json). The manufacturer's [MEMS application guide](https://puiaudio.com/wp-content/uploads/2022/08/Wide-BandMEMSMicrophonesApplicationGuide.pdf) supports a short sealed sound path; geometric clearance does not prove acoustic response, dust protection or vibration isolation. No underside or top-panel alternative is currently selected.

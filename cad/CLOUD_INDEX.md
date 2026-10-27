@@ -4,7 +4,7 @@
 
 Project: **AgentDock → CAD Review**. Long-lived Git branch: `cad/mechanical-design`. Links require an Autodesk account with project access; public sharing is not enabled. Engineering status follows each design README; upload is not physical acceptance.
 
-82 named native models are synchronized; 7 primary review models were reopened from cloud and compared with local geometry summaries. Recovery/cache/session duplicates remain in Git and are outside this routine review index.
+83 named native models are synchronized; 8 primary review models were reopened from cloud and compared with local geometry summaries. Recovery/cache/session duplicates remain in Git and are outside this routine review index.
 
 [Full paths, hashes and cloud IDs](registry/fusion-cloud-map.json) · [Synchronization workflow](SYNC_POLICY.md)
 
@@ -92,3 +92,4 @@ Project: **AgentDock → CAD Review**. Long-lived Git branch: `cad/mechanical-de
 | AgentDock_R30_A13_PinlessShell | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uMFY3blVpTVZSOGVCN3RpcWhNdUFkUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOll3bTdKYnp3U0Z1R3pwUmdZdE9fVnc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A13_PinlessShell.f3d) | Upload/cloud processing complete |
 | AgentDock_R30_A14_PinlessShell | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uMFY3blVpTVZSOGVCN3RpcWhNdUFkUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlpUX1Z0dXcwVEsycjN6T1lzbDBra3c) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A14_PinlessShell.f3d) | Cloud reopen summary matched |
 | AgentDock_R30_A15_FrontMic | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmtEZnl3T25UUV9Tek1ZbGF1NVJyanc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A15_FrontMic.f3d) | Cloud reopen summary matched |
+| AgentDock_R30_A16_HallService | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOkdNX0NtZmdRU1JpRDNQeEZrSUUzcFE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A16_HallService.f3d) | Cloud reopen summary matched |

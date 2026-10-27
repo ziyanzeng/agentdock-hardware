@@ -1,0 +1,179 @@
+{
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A15_FrontMic.f3d",
+  "tests": [
+    {
+      "candidate": "rocker_band_z24",
+      "bounds": {
+        "min": [
+          169.0625,
+          31.0,
+          24.000000000000004
+        ],
+        "max": [
+          232.99999999999997,
+          58.6875,
+          27.0
+        ]
+      },
+      "hits": []
+    },
+    {
+      "candidate": "rocker_band_z26",
+      "bounds": {
+        "min": [
+          169.0625,
+          31.0,
+          26.0
+        ],
+        "max": [
+          232.99999999999997,
+          58.6875,
+          29.000000000000004
+        ]
+      },
+      "hits": []
+    },
+    {
+      "candidate": "rocker_band_z28",
+      "bounds": {
+        "min": [
+          169.0625,
+          31.0,
+          28.000000000000004
+        ],
+        "max": [
+          232.99999999999997,
+          58.6875,
+          31.000000000000007
+        ]
+      },
+      "hits": []
+    },
+    {
+      "candidate": "output_post",
+      "bounds": {
+        "min": [
+          182.65,
+          49.15,
+          18.649999999999995
+        ],
+        "max": [
+          185.85000000000002,
+          52.35,
+          27.0
+        ]
+      },
+      "hits": []
+    },
+    {
+      "candidate": "input_rod",
+      "bounds": {
+        "min": [
+          226.5,
+          32.5,
+          29.000000000000004
+        ],
+        "max": [
+          231.5,
+          37.5,
+          70.0
+        ]
+      },
+      "hits": []
+    },
+    {
+      "candidate": "support_crossbar",
+      "bounds": {
+        "min": [
+          166.0,
+          58.0,
+          22.0
+        ],
+        "max": [
+          240.0,
+          63.99999999999999,
+          27.0
+        ]
+      },
+      "hits": [
+        {
+          "fixed": "AD-EC-HEADER_voice-a_J6_WURTH_FACTORY:1/Pin_2",
+          "mm3": 0.010565333333332004
+        },
+        {
+          "fixed": "AD-EC-HEADER_voice-a_J7_WURTH_FACTORY:1/Pin_1",
+          "mm3": 0.01056533333333207
+        },
+        {
+          "fixed": "AD-EC-HEADER_voice-a_J7_WURTH_FACTORY:1/Pin_2",
+          "mm3": 0.010565333333331957
+        }
+      ]
+    },
+    {
+      "candidate": "support_column",
+      "bounds": {
+        "min": [
+          232.00000000000003,
+          56.0,
+          3.0000000000000004
+        ],
+        "max": [
+          240.0,
+          64.0,
+          29.000000000000004
+        ]
+      },
+      "hits": []
+    },
+    {
+      "candidate": "support_second_column",
+      "bounds": {
+        "min": [
+          208.0,
+          56.0,
+          3.0000000000000004
+        ],
+        "max": [
+          215.99999999999997,
+          64.0,
+          29.000000000000004
+        ]
+      },
+      "hits": []
+    },
+    {
+      "candidate": "fulcrum_region",
+      "bounds": {
+        "min": [
+          164.0625,
+          45.6875,
+          23.0
+        ],
+        "max": [
+          182.06249999999997,
+          63.6875,
+          28.999999999999993
+        ]
+      },
+      "hits": []
+    },
+    {
+      "candidate": "FFC_spare_alternative",
+      "bounds": {
+        "min": [
+          208.0,
+          25.0,
+          24.0
+        ],
+        "max": [
+          220.99999999999997,
+          48.0,
+          44.0
+        ]
+      },
+      "hits": []
+    }
+  ],
+  "physical_validation": false
+}
