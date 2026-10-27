@@ -33,3 +33,5 @@ The new entrypoint is `tools/AgentDockCAD/AgentDockCAD.py`. Register its contain
 Open only the design needed for the current operation. Save a native archive into this directory, verify it, then close the document; reopen it later when needed. The R29 generator closes its own print-layout and read-only check documents immediately. Full session salvage is `r29_save_close`: it exports each complete design before closure and leaves failed/linked exports open for review.
 
 Native/STEP/mesh archives use repository-local Git LFS (installed locally, no remote upload). After cloning, install Git LFS and run `git lfs pull` to obtain binary objects; Git pointer text is not a usable CAD file. Check `git lfs fsck` before handoff. The manifest hashes actual working files, not LFS pointer blobs. Explicit authorization is still required before a push.
+
+Current assembly iteration: [R30 A04](assemblies/R30-serviceable/README.md) adds independently removable front/rear covers and base-supported R29 controls. This is an incomplete engineering candidate; its mounting audit remains open. R29/S01 remains the conditional isolated print handoff.

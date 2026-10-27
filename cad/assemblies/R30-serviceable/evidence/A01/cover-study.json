@@ -1,0 +1,48 @@
+{
+  "revision": "R30-A01",
+  "scope": "cover and base receiver study; other mounting dependencies still under audit",
+  "whole_objective_complete": false,
+  "physical_validation": false,
+  "cover_parts": [
+    {
+      "name": "FRONT_L",
+      "bounds_mm": {
+        "min": [0.0, 0.0, 64.2],
+        "max": [134.0, 95.0, 71.0]
+      },
+      "lumps": 1
+    },
+    {
+      "name": "FRONT_R",
+      "bounds_mm": {
+        "min": [121.29999999999998, 0.0, 64.2],
+        "max": [360.0, 95.0, 71.0]
+      },
+      "lumps": 1
+    },
+    {
+      "name": "REAR_L",
+      "bounds_mm": {
+        "min": [0.0, 95.5, 64.2],
+        "max": [134.0, 180.0, 71.0]
+      },
+      "lumps": 1
+    },
+    {
+      "name": "REAR_R",
+      "bounds_mm": {
+        "min": [121.29999999999998, 95.5, 64.2],
+        "max": [360.0, 180.0, 71.0]
+      },
+      "lumps": 1
+    }
+  ],
+  "old_lid_screw_bosses_removed": 10,
+  "proposed_lid_screws": 0,
+  "cover_joint": "0.3 mm seam; 13 mm lap with 0.3 mm glue-layer clearance",
+  "clip_release_mm": 1.6,
+  "clip_beam_mm": [26, 1.2, 3],
+  "clip_estimated_small_deflection_outer_strain": 0.004260355029585799,
+  "strain_is_not_material_allowable_or_fatigue_validation": true,
+  "native_sha256": "6556980d362bddbe2a0a8a2a4e1cb97ecc3f160b25c5b15c529dc301f8fe97d1"
+}

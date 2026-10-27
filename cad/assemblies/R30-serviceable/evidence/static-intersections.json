@@ -1,0 +1,22 @@
+{
+  "scope": "every new R30 body versus every visible body",
+  "intersections": [
+    {
+      "a": "AD-R30_B3_S1_B3_02_slider_and_cap:1/B3_S1_B3_02_slider_and_cap",
+      "b": "AD-R30_B3_S1_B3_09_printed_return_spring:1/B3_S1_B3_09_printed_return_spring",
+      "mm3": 9.000000000000014
+    },
+    {
+      "a": "AD-R30_B3_S2_B3_02_slider_and_cap:1/B3_S2_B3_02_slider_and_cap",
+      "b": "AD-R30_B3_S2_B3_09_printed_return_spring:1/B3_S2_B3_09_printed_return_spring",
+      "mm3": 8.999999999999899
+    },
+    {
+      "a": "AD-R30_B3_S3_B3_02_slider_and_cap:1/B3_S3_B3_02_slider_and_cap",
+      "b": "AD-R30_B3_S3_B3_09_printed_return_spring:1/B3_S3_B3_09_printed_return_spring",
+      "mm3": 8.999999999999899
+    }
+  ],
+  "raw_no_suppression": true,
+  "physical_validation": false
+}

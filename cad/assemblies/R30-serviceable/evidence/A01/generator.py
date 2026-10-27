@@ -1,0 +1,223 @@
+"""R30 serviceable enclosure iteration; preserve inputs and inspect real solids."""
+from pathlib import Path
+from datetime import datetime, timezone
+import hashlib
+import json
+import re
+import traceback
+import adsk
+import adsk.core as core
+import adsk.fusion as fusion
+
+
+def write(name, data):
+    (OUT/'evidence'/name).write_text(json.dumps(data, indent=2, ensure_ascii=False)+'\n')
+
+
+def rows(root):
+    result=[]
+    for o in root.allOccurrences:
+        if not o.isVisible:
+            continue
+        for b in o.bRepBodies:
+            if b.isVisible:
+                result.append({'path':o.fullPathName,'name':b.name,
+                               'bounds':H.bounds(b),'volume_mm3':b.volume*1000,
+                               'solid':b.isSolid,'lumps':b.lumps.count})
+    return result
+
+
+def capture():
+    docs=[A.APP.documents.item(i) for i in range(A.APP.documents.count)]
+    stamp=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+    records=[]
+    for index,doc in enumerate(docs):
+        d=fusion.Design.cast(doc.products.itemByProductType('DesignProductType'))
+        if not d:
+            raise RuntimeError('Non-design document left open: '+doc.name)
+        name=re.sub('[^A-Za-z0-9_-]','_',doc.name)[:65]
+        dst=OUT/'session-backup'/f'{stamp}_{index:02}_{name}.f3d'
+        record={'name':doc.name,'was_modified':doc.isModified,'was_saved':doc.isSaved,
+                'references':doc.allDocumentReferences.count,'closed':False}
+        assert d.exportManager.execute(d.exportManager.createFusionArchiveExportOptions(str(dst)))
+        assert dst.exists() and dst.stat().st_size>100
+        record.update({'path':str(dst.relative_to(CAD)),'sha256':hashlib.sha256(dst.read_bytes()).hexdigest(),
+                       'bytes':dst.stat().st_size,'visible_bodies':rows(d.rootComponent)})
+        records.append(record)
+        write('session-preservation.json',records)
+        if record['references']:
+            raise RuntimeError('Preserved linked document; dependencies need review before close')
+        assert doc.close(False)
+        record['closed']=True
+        write('session-preservation.json',records)
+    write('session-status.json',{'captured_utc':datetime.now(timezone.utc).isoformat(),
+                                'remaining_documents':A.APP.documents.count,'saved_count':len(records)})
+
+
+def clip(start, rear=False, deflection=0):
+    length=26.0
+    def shift(x):
+        u=max(0,min(1,(x-start)/length))
+        return deflection*u*u*(3-u)/2
+    xx=[start-.5]+[start+i*length/26 for i in range(27)]
+    profile=[(x,3.2+shift(x)) for x in xx]+[(x,4.4+shift(x)) for x in reversed(xx)]
+    body=H.polygon(profile,68,3)
+    H.union(body,H.box(start+24,3.2+deflection,64.2,4,1.2,6.8))
+    H.union(body,H.box(start+22,4.2+deflection,68,8,5.3,3))
+    # Positive retaining shoulder; deliberately record its small print overhang for review.
+    H.union(body,H.box(start+24,1.3+deflection,65.4,4,3.1,1.1))
+    if rear:
+        # Mirror in Y without changing Z using the CAD kernel reflection matrix.
+        m=core.Matrix3D.create();m.setCell(1,1,-1);m.setCell(1,3,18)
+        assert M.transform(body,m)
+    return body
+
+
+def panel(side,rear=False,released=False):
+    x,w=(0,121) if side=='L' else (121.3,238.7)
+    y,d=(95.5,84.5) if rear else (0,95)
+    body=H.box(x,y,68,w,d,3)
+    if side=='L':H.union(body,H.box(113,y+4,68,21,d-8,1.2))
+    else:H.cut(body,H.box(120,y+3.7,67.9,14.3,d-7.4,1.6))
+    if rear:
+        for i,cx in enumerate((60,180,300)):
+            dx=cx-3.45
+            left=0 if i==0 else dx-54.8
+            right=360 if i==2 else dx+58.5
+            H.cut(body,H.box(left,95.4,67.8,dx-38.2-left,64.5,3.5))
+            H.cut(body,H.box(dx+39,95.4,67.8,right-dx-39,57.5,3.5))
+    else:
+        for cx in (60,180,300):
+            H.cut(body,H.box(cx-12.4,32.6,67.8,24.8,24.8,3.5))
+            H.cut(body,H.box(cx-21.4,79.6,67.8,49.7,15.6,3.5))
+        for xx in (139,153,167,188,214):H.cut(body,H.cyl(xx,15,67.8,1.6,3.5))
+        H.cut(body,H.cyl(229,35,67.8,6.3,3.5))
+        H.cut(body,H.cyl(209,48,67.8,1,3.5))
+    start=26 if side=='L' else 274
+    H.cut(body,H.box(start,169 if rear else -.2,63.8,33,11.2,7.5))
+    H.union(body,clip(start,rear,1.6 if released else 0))
+    # Small outside-corner chamfers are straight printable edges; mating datums are retained.
+    corners=[(0,180 if rear else 0)] if side=='L' else [(360,180 if rear else 0)]
+    for xx,yy in corners:
+        sx=1 if xx==0 else -1;sy=-1 if rear else 1
+        H.cut(body,H.polygon([(xx,yy),(xx+2*sx,yy),(xx,yy+2*sy)],67.8,3.5))
+    assert body.isSolid and body.lumps.count==1,(side,rear,body.lumps.count)
+    return body
+
+
+def add(name,body,color='blue'):
+    _,comp=A.component('AD-R30_'+name,'R30_A01_COVER_STUDY_NOT_RELEASE')
+    return C.writebody(comp,name,body,color)
+
+
+def overlaps(a,b):
+    aa=H.bounds(a);bb=H.bounds(b)
+    return all(aa['min'][i]<bb['max'][i]-1e-6 and bb['min'][i]<aa['max'][i]-1e-6 for i in range(3))
+
+
+def intersection(a,b):
+    if not overlaps(a,b):return 0.0
+    temp=M.copy(a)
+    assert M.booleanOperation(temp,M.copy(b),fusion.BooleanTypes.IntersectionBooleanType)
+    return abs(temp.volume*1000)
+
+
+def build():
+    # Home has no script shortcut; close only an untouched empty launcher document.
+    if A.APP.documents.count==1:
+        launch=A.APP.documents.item(0)
+        ld=fusion.Design.cast(launch.products.itemByProductType('DesignProductType'))
+        if ld and not launch.isModified and not launch.isSaved and ld.rootComponent.occurrences.count==0 and ld.rootComponent.bRepBodies.count==0 and ld.rootComponent.sketches.count==0:
+            launch.close(False)
+    if A.APP.documents.count:
+        raise RuntimeError('Preserve/close open designs with r29_r30_capture before building')
+    src=R['LEGACY']/'cad/fusion/AgentDock_R26_Magnet_Retention_Review.f3d'
+    assert A.APP.importManager.importToNewDocument(A.APP.importManager.createFusionArchiveImportOptions(str(src)))
+    C.activate();A.DESIGN.designType=fusion.DesignTypes.DirectDesignType;A.colors()
+    _,work=A.component('_R30_construction');H.WORK=work
+    write('input-inventory.json',{'source':str(src.relative_to(CAD)),
+                                'sha256':hashlib.sha256(src.read_bytes()).hexdigest(),'bodies':rows(A.ROOT)})
+    bases=[]
+    for o in list(A.ROOT.occurrences):
+        if not o.isVisible:continue
+        n=o.component.name
+        if n.startswith('AD-R19_LID_'):o.isLightBulbOn=False
+        if n.startswith('AD-R22_BASE_'):
+            body=M.copy(o.bRepBodies.item(0));side=n[-1]
+            for xx in ((8,108) if side=='L' else (144,248,352)):
+                for yy in (5,172):
+                    H.cut(body,H.cyl(xx,yy,3,4.6,65.1))
+                    H.union(body,H.box(xx-4.6,0 if yy==5 else 177.6,3,9.2,2.4,65))
+            for start in (26,274):
+                for yy in (-.1,175.5):
+                    H.cut(body,H.box(start+23.6,yy,64,4.8,4.6,2.8))
+            assert body.isSolid and body.lumps.count==1
+            bases.append(add('BASE_'+side,body));o.isLightBulbOn=False
+    covers=[];report={'revision':'R30-A01','scope':'cover and base receiver study; other mounting dependencies still under audit',
+                     'whole_objective_complete':False,'physical_validation':False,'cover_parts':[],
+                     'old_lid_screw_bosses_removed':10,'proposed_lid_screws':0,
+                     'cover_joint':'0.3 mm seam; 13 mm lap with 0.3 mm glue-layer clearance',
+                     'clip_release_mm':1.6,'clip_beam_mm':[26,1.2,3],
+                     'clip_estimated_small_deflection_outer_strain':1.5*1.2*1.6/26**2,
+                     'strain_is_not_material_allowable_or_fatigue_validation':True}
+    for rear in (False,True):
+        for side in ('L','R'):
+            label=('REAR_' if rear else 'FRONT_')+side
+            body=add(label,panel(side,rear));covers.append((label,body))
+            report['cover_parts'].append({'name':label,'bounds_mm':H.bounds(body),'lumps':body.lumps.count})
+    for comp in A.DESIGN.allComponents:
+        for sketch in comp.sketches:sketch.isVisible=False
+    H.photograph(OUT/'images/R30_A01_cover_study.png',core.ViewOrientations.IsoTopRightViewOrientation)
+    exp=A.DESIGN.exportManager
+    target=OUT/'native/AgentDock_R30_A01_CoverStudy.f3d'
+    assert exp.execute(exp.createFusionArchiveExportOptions(str(target)))
+    report['native_sha256']=hashlib.sha256(target.read_bytes()).hexdigest()
+    write('cover-study.json',report)
+    # Check the prescribed released shape and removal poses against every visible fixed solid.
+    fixed=[]
+    for o in A.ROOT.allOccurrences:
+        if o.isVisible:
+            for b in o.bRepBodies:
+                if b.isVisible:fixed.append((o.fullPathName+'/'+b.name,M.copy(b),H.bounds(b)))
+    qa={'status':'running','scope':'prescribed clip deflection and sampled cover removal; installed R26 mechanisms retained',
+        'physical_tests':False,'continuous_path_proven':False,'other_cover_installed':True,'samples':[]}
+    for rear in (False,True):
+        for side in ('L','R'):
+            label=('REAR_' if rear else 'FRONT_')+side
+            released=panel(side,rear,True)
+            lift=.8 if rear else 9.5
+            poses=[(0,0,i*lift/10) for i in range(11)]
+            poses += [(0,(1 if rear else -1)*i*5,lift) for i in range(1,23)]
+            for j,xyz in enumerate(poses):
+                moving=H.moved(M.copy(released),*xyz);hits=[];mb=H.bounds(moving)
+                for name,b,bb in fixed:
+                    if name.startswith('AD-R30_'+('REAR_' if rear else 'FRONT_')):continue
+                    if not all(mb['min'][k]<bb['max'][k]-1e-6 and bb['min'][k]<mb['max'][k]-1e-6 for k in range(3)):continue
+                    v=intersection(moving,b)
+                    if v>1e-4:hits.append({'part':name,'mm3':v})
+                qa['samples'].append({'cover':label,'translation_mm':xyz,'hits':hits})
+            write('cover-removal-qa.json',qa);adsk.doEvents()
+    qa['status']='complete';qa['sample_count']=len(qa['samples'])
+    qa['collision_sample_count']=sum(bool(r['hits']) for r in qa['samples'])
+    qa['pass']=qa['collision_sample_count']==0
+    write('cover-removal-qa.json',qa)
+    A.APP.activeDocument.close(False)
+
+
+def run(namespace,mode):
+    global A,C,H,M,R,CAD,OUT
+    R=namespace;A=R['A'];C=R['C'];H=R['H'];M=R['M'];CAD=R['CAD']
+    OUT=CAD/'assemblies/R30-serviceable'
+    A.OUTPUT=OUT/'evidence';A.REPORT={}
+    for sub in ['evidence','native','images','stl','session-backup']:
+        (OUT/sub).mkdir(parents=True,exist_ok=True)
+    try:
+        write('run-status.json',{'operation':mode,'state':'running','started_utc':datetime.now(timezone.utc).isoformat()})
+        if mode=='r29_r30_capture':capture()
+        elif mode=='r29_r30_build':build()
+        else:raise ValueError(mode)
+        write('run-status.json',{'operation':mode,'state':'complete','completed_utc':datetime.now(timezone.utc).isoformat()})
+        A.APP.userInterface.messageBox(mode+' completed; saved under cad/assemblies/R30-serviceable.')
+    except Exception:
+        write('run-status.json',{'operation':mode,'state':'failed','error':traceback.format_exc()})
+        A.APP.userInterface.messageBox(traceback.format_exc())

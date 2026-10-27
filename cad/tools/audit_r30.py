@@ -1,0 +1,61 @@
+"""Inventory coverage is not mounting acceptance; retain unresolved families explicitly."""
+from pathlib import Path
+import collections
+import hashlib
+import json
+
+CAD = Path(__file__).resolve().parents[1]
+OUT = CAD / 'assemblies/R30-serviceable'
+source = OUT / 'evidence/output-inventory.json'
+raw = json.loads(source.read_text())
+
+# IDs point to the bilingual installation audit. None implies a physical test pass.
+def family(row):
+    name = row['path']
+    if 'AD-R30_FRONT_' in name or 'AD-R30_REAR_' in name: return 'M30-F01'
+    if 'AD-R30_BASE_' in name: return 'M30-F02'
+    if 'AD-R30_BUTTON_BRIDGE_' in name: return 'M30-F03'
+    if 'AD-R30_B3_' in name: return 'M30-F04'
+    if 'AD-R30_N3_' in name: return 'M30-F05'
+    if 'AD-R30_DISPLAY_LEDGE_' in name: return 'M30-F06'
+    if 'AD-R30_FRAME_' in name or name.startswith('AD-R17_'): return 'M30-F07'
+    if 'LIGHT_GUIDE' in name: return 'M30-F08'
+    if 'MIC_SUPPORT' in name or name.startswith('AD-PCB-MIC_'): return 'M30-F09'
+    if 'REC_CAP' in name: return 'M30-F10'
+    if 'DRIVER_CARRIER' in name or 'ULN2003' in name: return 'M30-F11'
+    if 'RC522' in name: return 'M30-F12'
+    if 'FOOT_' in name: return 'M30-F13'
+    if name.startswith(('AD-PCB-MAIN_', 'AD-PCB-VOICE_')): return 'M30-F14'
+    if name.startswith('AD-R13_') or 'HALL' in name or 'probe' in name: return 'M30-F15'
+    if name.startswith('AD-R18_BRIDGE'): return 'M30-F16'
+    if name.startswith('AD-R18_MOTOR') or '28BYJ-48' in name: return 'M30-F17'
+    if name.startswith(('AD-R19_CAP_', 'AD-R19_BEARING_')): return 'M30-F18'
+    if name.startswith(('AD-R19_D_SHAFT', 'AD-R19_DRUM', 'AD-R19_GEAR', 'AD-R19_INDEX_CLAMP', 'AD-R20_')): return 'M30-F19'
+    if name.startswith(('AD-R25_', 'AD-R26_')): return 'M30-F20'
+    if 'COMPACT_FLIP_SLOT' in name and 'flap_' in name: return 'M30-F21'
+    if name.startswith(('AD-EC-', 'AD-R21_USB')): return 'M30-F22'
+    if name.startswith(('AD-R22_SCREW', 'AD-R22_NUT')): return 'M30-F05'
+    return 'M30-F99'
+
+records = [dict(row, audit_family=family(row)) for row in raw['bodies']]
+counts = collections.Counter(r['audit_family'] for r in records)
+summary = {
+    'revision': raw['revision'],
+    'inventory_sha256': hashlib.sha256(source.read_bytes()).hexdigest(),
+    'visible_body_count': len(records),
+    'all_bodies_assigned_to_a_review_bucket': True,
+    'mounting_audit_closed': False,
+    'physical_validation': False,
+    'family_body_counts': dict(sorted(counts.items())),
+    'unresolved_instance_paths': sorted({r['path'] for r in records if r['audit_family']=='M30-F99'}),
+    'unmodeled_interfaces_to_audit': [
+        '30-way 127 mm main/Voice FFC bend and service path',
+        '10-way 30 mm Voice/MIC FFC bend and service path',
+        'NFC, ULN2003, motor, Hall, selector, USB and SWD mated leads and strain relief',
+        'Actual PCB, detector and printed-pin fasteners not completely positioned in native candidate',
+        'Adhesive type, bond preparation, clamp path and cure qualification',
+    ],
+    'claim_limit': 'Complete body coverage is an inventory result only. M30-F99 and the audit table keep unresolved mounting work visible.'
+}
+(OUT/'evidence/mounting-inventory.json').write_text(json.dumps({'summary':summary, 'bodies':records},indent=2,ensure_ascii=False)+'\n')
+print(json.dumps(summary,indent=2,ensure_ascii=False))

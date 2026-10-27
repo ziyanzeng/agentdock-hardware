@@ -66,3 +66,5 @@
 ## 10月续录
 
 [2026-10-01 — repository cleanup / 仓库整理](2026-10-01-repository-cleanup-and-notebook-reconstruction.zh-CN.md)
+
+[2026-10-27 — R30 维护与装配迭代](2026-10-27-r30-serviceable-iteration.zh-CN.md)

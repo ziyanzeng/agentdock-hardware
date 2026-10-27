@@ -37,3 +37,7 @@ Status: R26 whole-product review baseline + R29 isolated trial geometry + S01 co
 R29 changes the candidate lid locally: card release clearance X=cx+21.1…28.3, Y79.6…84.5; button holes Ø2.7 at X=cx±20, Y32. The R29 fit-review derivative contains these edits. It does not silently replace R26 or claim compatibility with its unchanged lid.
 
 Next evidence needed is a printed N3/B3 trial with the real NKK detector. Record a failure before changing geometry; create R30 for mechanism changes or S02 for slicing-only changes. Keep one necessary Fusion document open, export/verify/close it, and reopen when needed. Commit native files, source, derivatives and evidence together. Remote push needs separate authorization.
+
+## R30 service iteration (2026-10-27, incomplete)
+
+[R30 A04](assemblies/R30-serviceable/README.md) retains the R26 dimensions and R29 controls while adding four front/rear cover pieces, release catches, fixed display ledges and base-mounted button bridges. Front/rear glue seams are X121/X128; front/rear removal lifts are 9.5/8 mm. The [mounting audit](assemblies/R30-serviceable/MOUNTING_AUDIT.md) keeps REC, MIC, optical, reader/driver and harness dependencies open. It has not replaced the print handoff or established complete assembly acceptance.

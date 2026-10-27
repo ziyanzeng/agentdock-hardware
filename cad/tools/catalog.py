@@ -11,6 +11,6 @@ def sha(p):
   for block in iter(lambda:f.read(1048576),b''):h.update(block)
  return h.hexdigest()
 rows={str(p.relative_to(P)):{'bytes':p.stat().st_size,'sha256':sha(p)} for p in sorted(P.rglob('*')) if eligible(p)}
-if args.write:manifest.write_text(json.dumps({'revision':'R29','files':rows},indent=2)+'\n');print('Recorded',len(rows),'files')
+if args.write:manifest.write_text(json.dumps({'revision':'R30-A04','files':rows},indent=2)+'\n');print('Recorded',len(rows),'files')
 else:
  old=json.loads(manifest.read_text())['files'];errors=[k for k in old.keys()|rows.keys() if old.get(k)!=rows.get(k)];print(json.dumps({'passed':not errors,'file_count':len(rows),'changed_missing_or_unrecorded':errors},indent=2));sys.exit(bool(errors))
