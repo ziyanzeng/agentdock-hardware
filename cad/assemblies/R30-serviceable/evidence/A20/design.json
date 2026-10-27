@@ -1,0 +1,35 @@
+{
+  "revision": "R30-A20",
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A19_RemoteREC.f3d",
+  "driver_reference": "mgesteiro public ULN2003; not authenticated ELEGOO lot",
+  "PCB_mm": [
+    31.7,
+    34.5,
+    1.6
+  ],
+  "source_module_rigid_shift_mm": [
+    0,
+    -2,
+    0
+  ],
+  "support_z_mm": 12.4,
+  "board_top_z_mm": 14.0001,
+  "rear_lip_underside_z_mm": 14.3,
+  "base_snap_release_mm": 2,
+  "board_snap_release_mm": 1.8,
+  "base_beam_mm": [
+    26,
+    1.2,
+    3.5
+  ],
+  "board_beam_length_mm": 16,
+  "board_beam_bending_thickness_mm": 1.2,
+  "carrier_floor_guide_gap_mm": 0.4,
+  "front_board_removal": "release then tilt front upward about rear edge, pull forward, lift",
+  "removed_proposed_screw_positions": 24,
+  "removed_actual_screw_bodies": 0,
+  "no_new_separate_fasteners": true,
+  "physical_validation": false,
+  "print_release": false,
+  "whole_objective_complete": false
+}

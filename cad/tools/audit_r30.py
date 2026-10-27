@@ -15,6 +15,8 @@ def family(row):
     name = row['path']
     if name.startswith(('AD-R30A14_FRONT_', 'AD-R30A14_REAR_')): return 'M30-F01'
     if name.startswith(('AD-R30A14_BASE_', 'AD-R30A15_BASE_')): return 'M30-F02'
+    if name.startswith('AD-R30A21_BASE_'): return 'M30-F02'
+    if name.startswith('AD-R30A21_DRIVER_'): return 'M30-F11'
     if name.startswith('AD-R30A15_MIC_'): return 'M30-F09'
     if name.startswith('AD-R30A19_REC_SUPPORT_BRIDGE:'): return 'M30-F03'
     if name.startswith('AD-R30A19_REC_'): return 'M30-F10'

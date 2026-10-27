@@ -4,7 +4,7 @@
 
 项目：**AgentDock → CAD Review**。Git 长期分支：`cad/mechanical-design`。以下链接需使用有项目权限的 Autodesk 账号打开；没有启用公开分享。模型状态见对应设计 README，上传不等于物理验收。
 
-已同步 86 份有名称的原生模型，其中 9 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
+已同步 88 份有名称的原生模型，其中 10 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
 
 [完整路径、哈希与云端 ID](registry/fusion-cloud-map.json) · [同步流程](SYNC_POLICY.zh-CN.md)
 
@@ -96,3 +96,5 @@
 | AgentDock_R30_A17_RemoteREC | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTk41ZU5rUVBRNHVPT0IzRDktWHBZdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOjliY0ZTRTNaU09XLVdqZDN4bi1iNVE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A17_RemoteREC.f3d) | 上传/云端处理完成 |
 | AgentDock_R30_A18_RemoteREC | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTk41ZU5rUVBRNHVPT0IzRDktWHBZdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlN5VVdLUHVsVFZpbWRmU2N6MllCV1E) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A18_RemoteREC.f3d) | 上传/云端处理完成 |
 | AgentDock_R30_A19_RemoteREC | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmdrMXVfLVF4VFdxMFAwdU9SYm0wemc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A19_RemoteREC.f3d) | 云端重开摘要一致 |
+| AgentDock_R30_A20_DriverMounts_Rejected | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTk41ZU5rUVBRNHVPT0IzRDktWHBZdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnlUOC02Z2pwUjV5b2RRbW1EZ0x3X0E) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A20_DriverMounts_Rejected.f3d) | 上传/云端处理完成 |
+| AgentDock_R30_A21_DriverMounts | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmlOTHVZTDdsUmpPUHNzd3dLbVlieHc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A21_DriverMounts.f3d) | 云端重开摘要一致 |

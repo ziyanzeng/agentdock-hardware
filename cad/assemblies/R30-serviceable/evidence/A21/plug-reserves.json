@@ -1,0 +1,160 @@
+{
+  "samples": [
+    {
+      "slot": 1,
+      "interface": "control",
+      "bounds": {
+        "min": [
+          47.9,
+          144.2,
+          22.6
+        ],
+        "max": [
+          60.4,
+          149.2,
+          37.6
+        ]
+      },
+      "hits": []
+    },
+    {
+      "slot": 1,
+      "interface": "power",
+      "bounds": {
+        "min": [
+          68.8,
+          147.5,
+          22.6
+        ],
+        "max": [
+          73.8,
+          161.0,
+          37.6
+        ]
+      },
+      "hits": []
+    },
+    {
+      "slot": 1,
+      "interface": "motor",
+      "bounds": {
+        "min": [
+          43.8,
+          158.2,
+          21.1
+        ],
+        "max": [
+          60.79999999999999,
+          167.2,
+          36.1
+        ]
+      },
+      "hits": []
+    },
+    {
+      "slot": 2,
+      "interface": "control",
+      "bounds": {
+        "min": [
+          167.89999999999998,
+          144.2,
+          22.6
+        ],
+        "max": [
+          180.39999999999998,
+          149.2,
+          37.6
+        ]
+      },
+      "hits": []
+    },
+    {
+      "slot": 2,
+      "interface": "power",
+      "bounds": {
+        "min": [
+          188.8,
+          147.5,
+          22.6
+        ],
+        "max": [
+          193.8,
+          161.0,
+          37.6
+        ]
+      },
+      "hits": []
+    },
+    {
+      "slot": 2,
+      "interface": "motor",
+      "bounds": {
+        "min": [
+          163.79999999999998,
+          158.2,
+          21.1
+        ],
+        "max": [
+          180.8,
+          167.2,
+          36.1
+        ]
+      },
+      "hits": []
+    },
+    {
+      "slot": 3,
+      "interface": "control",
+      "bounds": {
+        "min": [
+          287.9,
+          144.2,
+          22.6
+        ],
+        "max": [
+          300.4,
+          149.2,
+          37.6
+        ]
+      },
+      "hits": []
+    },
+    {
+      "slot": 3,
+      "interface": "power",
+      "bounds": {
+        "min": [
+          308.8,
+          147.5,
+          22.6
+        ],
+        "max": [
+          313.8,
+          161.0,
+          37.6
+        ]
+      },
+      "hits": []
+    },
+    {
+      "slot": 3,
+      "interface": "motor",
+      "bounds": {
+        "min": [
+          283.8,
+          158.2,
+          21.1
+        ],
+        "max": [
+          300.8,
+          167.2,
+          36.1
+        ]
+      },
+      "hits": []
+    }
+  ],
+  "pass_nominal_space": true,
+  "actual_connectors_not_qualified": true,
+  "wires_and_bend_space_not_modeled": true
+}

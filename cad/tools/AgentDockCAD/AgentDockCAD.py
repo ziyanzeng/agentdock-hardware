@@ -31,6 +31,12 @@ def run_mode(mode):
   mod=load('r30_frontmic_check');mod.run(globals(),mode);return
  if mode=='r29_r30_frontmic_build':
   mod=load('r30_frontmic');mod.run(globals(),mode);return
+ if mode=='r29_r30_drivers_detail':
+  mod=load('r30_drivers_detail');mod.run(globals(),mode);return
+ if mode=='r29_r30_drivers_build':
+  mod=load('r30_drivers');mod.run(globals(),mode);return
+ if mode in ('r29_r30_drivers_check','r29_r30_drivers_probe'):
+  mod=load('r30_drivers_check');mod.run(globals(),mode);return
  if mode=='r29_r30_remote_rec_check':
   mod=load('r30_remote_rec_check');mod.run(globals(),mode);return
  if mode=='r29_r30_remote_rec_build':

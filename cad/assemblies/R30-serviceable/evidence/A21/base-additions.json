@@ -1,0 +1,42 @@
+{
+  "bases": [
+    {
+      "side": "L",
+      "added_bounds": {
+        "min": [
+          33.5,
+          147.4,
+          0.8000000000000002
+        ],
+        "max": [
+          86.5,
+          177.2,
+          10.499999999999998
+        ]
+      },
+      "added_mm3": 588.2608989868656,
+      "removed_mm3": 0.0,
+      "front_geometry_retained": true
+    },
+    {
+      "side": "R",
+      "added_bounds": {
+        "min": [
+          153.5,
+          147.4,
+          0.8000000000000002
+        ],
+        "max": [
+          326.50000000000006,
+          177.2,
+          10.499999999999998
+        ]
+      },
+      "added_mm3": 1176.5217979737442,
+      "removed_mm3": 0.0,
+      "front_geometry_retained": true
+    }
+  ],
+  "pass": true,
+  "scope": "Original base material retained; added solids confined behind Y135, including filled historical driver pilots."
+}

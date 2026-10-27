@@ -2,14 +2,14 @@
 
 [中文](DESIGN_MAP.zh-CN.md) · [Change history](DESIGN_HISTORY.md) · [CAD management](README.md)
 
-Status: R30 A19 whole-product review candidate + R29 isolated trial geometry + S01 conditional sliced trial. None is a physical manufacturing release. The older formal Rev0.1 requirements remain preserved; later decisions below supplement them and must be reconciled before a new formal release.
+Status: R30 A21 whole-product review candidate + R29 isolated trial geometry + S01 conditional sliced trial. None is a physical manufacturing release. The older formal Rev0.1 requirements remain preserved; later decisions below supplement them and must be reconciled before a new formal release.
 
 ## Find the current answer
 
 | Topic | Authoritative working record |
 |---|---|
 | Original controlled requirements | [AD-MRS-001 English Rev0.1](archive/voice-branch/mechanical/enclosure-v0.2.1a/documents/AD-MRS-001_Enclosure_Requirements_EN_Rev0.1.pdf), preserved historical draft |
-| Whole-device solid model | [R30 A19 Fusion](assemblies/R30-serviceable/native/AgentDock_R30_A19_RemoteREC.f3d) |
+| Whole-device solid model | [R30 A21 Fusion](assemblies/R30-serviceable/native/AgentDock_R30_A21_DriverMounts.f3d) |
 | Mechanism / vendor decisions | [R01–R29 history and original addenda](DESIGN_HISTORY.md) |
 | N3 card latch, B3 button, electrical linkage and assembly | [R29 bilingual instructions](prototypes/R29-integrable/README.md), [illustrated views](prototypes/R29-integrable/review.html) |
 | Digital checks and remaining physical gates | [R29 status](prototypes/R29-integrable/STATUS.md), [native geometry checks](prototypes/R29-integrable/evidence/geometry-qa.json), [mesh checks](prototypes/R29-integrable/evidence/mesh-qa.json) |
@@ -42,4 +42,4 @@ Next evidence needed is a printed N3/B3 trial with the real NKK detector. Record
 
 ## R30 current iteration
 
-[R30 A19](assemblies/R30-serviceable/README.md) implements the [latest owner review](assemblies/R30-serviceable/REVIEW_2026-10-27.md). Base/front seam X121; rear seam X112.5; prescribed front/rear lifts 9.5/1.2 mm. Changed-shell static checks and 132 removal poses are clear. The mounting audit, print process and physical acceptance remain open. R29/S01 remains the print handoff.
+[R30 A21](assemblies/R30-serviceable/README.md) implements the [latest owner review](assemblies/R30-serviceable/REVIEW_2026-10-27.md). Base/front seam X121; rear seam X112.5; prescribed front/rear lifts 9.5/1.2 mm. Changed-shell static checks and 132 removal poses are clear. The mounting audit, print process and physical acceptance remain open. R29/S01 remains the print handoff.

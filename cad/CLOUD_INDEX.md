@@ -4,7 +4,7 @@
 
 Project: **AgentDock → CAD Review**. Long-lived Git branch: `cad/mechanical-design`. Links require an Autodesk account with project access; public sharing is not enabled. Engineering status follows each design README; upload is not physical acceptance.
 
-86 named native models are synchronized; 9 primary review models were reopened from cloud and compared with local geometry summaries. Recovery/cache/session duplicates remain in Git and are outside this routine review index.
+88 named native models are synchronized; 10 primary review models were reopened from cloud and compared with local geometry summaries. Recovery/cache/session duplicates remain in Git and are outside this routine review index.
 
 [Full paths, hashes and cloud IDs](registry/fusion-cloud-map.json) · [Synchronization workflow](SYNC_POLICY.md)
 
@@ -96,3 +96,5 @@ Project: **AgentDock → CAD Review**. Long-lived Git branch: `cad/mechanical-de
 | AgentDock_R30_A17_RemoteREC | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTk41ZU5rUVBRNHVPT0IzRDktWHBZdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOjliY0ZTRTNaU09XLVdqZDN4bi1iNVE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A17_RemoteREC.f3d) | Upload/cloud processing complete |
 | AgentDock_R30_A18_RemoteREC | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTk41ZU5rUVBRNHVPT0IzRDktWHBZdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlN5VVdLUHVsVFZpbWRmU2N6MllCV1E) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A18_RemoteREC.f3d) | Upload/cloud processing complete |
 | AgentDock_R30_A19_RemoteREC | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmdrMXVfLVF4VFdxMFAwdU9SYm0wemc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A19_RemoteREC.f3d) | Cloud reopen summary matched |
+| AgentDock_R30_A20_DriverMounts_Rejected | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTk41ZU5rUVBRNHVPT0IzRDktWHBZdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnlUOC02Z2pwUjV5b2RRbW1EZ0x3X0E) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A20_DriverMounts_Rejected.f3d) | Upload/cloud processing complete |
+| AgentDock_R30_A21_DriverMounts | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmlOTHVZTDdsUmpPUHNzd3dLbVlieHc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A21_DriverMounts.f3d) | Cloud reopen summary matched |

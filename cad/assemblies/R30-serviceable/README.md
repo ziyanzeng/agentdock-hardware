@@ -1,8 +1,14 @@
-# R30 — serviceable assembly, A19
+# R30 — serviceable assembly, A21
 
-[中文](README.zh-CN.md) · [A19 native](native/AgentDock_R30_A19_RemoteREC.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A21 native](native/AgentDock_R30_A21_DriverMounts.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A19 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A21 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+
+## A21 driver retention
+
+Three driver carriers now locate against open base L stops and two printed release arms; rear lips and front flexures retain each PCB. This removes dependence on 24 previously proposed screw positions without adding separate locking pins. The reference electronic modules shift rigidly 2 mm forward; correspondence to the actual ELEGOO lot remains open. A20's roots/locators hit flip feet and remain rejected history; A21 moves the roots rearward and restores the foot stations.
+
+699 service positions, 41 prescribed release states, 132 cover positions and nine plug reserves are clear. With the rear cover removed and leads disconnected, the front cover and flips can stay installed during carrier or PCB removal. Native Boolean differences show additions only at Y147.4–177.2, with no original front-wall material removed; 2,704 other inherited body summaries are unchanged. See [driver assembly/printing requirements](DRIVER_MOUNTS.md), [installed view](images/R30_A21_driver_installed.png) and [A21 raw checks](evidence/A21/). Actual plug/hand access, print orientation/supports and clip life remain unaccepted.
 
 ## A19 REC module
 
@@ -77,9 +83,11 @@ The short sealed route follows the direction of [PUI's application guide, pp. 3�
 | A17 | Introduce J8 remote REC; static clear but inward nut extraction hits supports. |
 | A18 | Outward nut withdrawal clears service; channel too wide for anti-rotation. |
 | A19 | Narrow channel to 5.9, rotate hex 30°, add tool/restraint checks; selected review candidate. |
+| A20 | Clip roots/front stops intersect flip feet by 108 mm³ per slot; rejected native retained. |
+| A21 | Restore Y152/169 feet, move roots rearward and PCB supports forward; open driver retainers without separate fasteners. |
 
 ## Open work and storage
 
-The whole mounting/manufacturing objective remains open: REC harness/calibration; five complete optical paths; reader/driver retention; actual harnesses/contact mapping; Hall tooling and magnetic-gap tests; complete flip dynamics; orientation/support removal; joint stiffness/fit/fatigue; thermal, RF and acoustic tests. The largest right rear panel extends about 248 mm along X before brim/support/orientation allowances, so it is not automatically qualified for a nominal 256 mm bed. No R30 slicing or print release is claimed. R29/S01 is unchanged.
+The whole mounting/manufacturing objective remains open: REC harness/calibration; five complete optical paths; reader retention and driver lot/print qualification; actual harnesses/contact mapping; Hall tooling and magnetic-gap tests; complete flip dynamics; orientation/support removal; joint stiffness/fit/fatigue; thermal, RF and acoustic tests. The largest right rear panel extends about 248 mm along X before brim/support/orientation allowances, so it is not automatically qualified for a nominal 256 mm bed. No R30 slicing or print release is claimed. R29/S01 is unchanged.
 
 `r29_r30_shell_build/check` maintain A14 and refuse native overwrite. `r29_r30_frontmic_build/check` maintain A15 from the hash/cloud-version-guarded A14 parent. Exact executed sources, failed attempts and raw checks are retained by revision. Models are native direct B-Rep, not a fully constrained parametric timeline. Save/verify/close each temporary document. Maintain Git/LFS on `cad/mechanical-design` and completed private Fusion records in `AgentDock/CAD Review`; ordinary pushes have standing user authorization. Neither synchronization nor CAD checks establish physical acceptance.
