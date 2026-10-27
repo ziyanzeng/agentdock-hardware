@@ -1,72 +1,64 @@
-# R30 — serviceable assembly iteration
+# R30 — serviceable assembly, A15
 
-[中文](README.zh-CN.md) · [Latest native: A08](native/AgentDock_R30_A08_InterlockedShell.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A15 native](native/AgentDock_R30_A15_FrontMic.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A08 implements the latest shell review. It is an engineering candidate, not a print or whole-product release.** The independently printable latch handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The [2026-10-27 review](REVIEW_2026-10-27.md) supersedes the earlier narrow rear cover, glue-dependent shell joints and front-facing catches.
+**A15 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
 
-## Shell and service changes
+## Current mechanical arrangement
 
-The rear cover now extends beneath the flip mechanisms. Its main tray occupies Z62–66; a raised rear band reaches Z72 outside the hanging-leaf envelope. Narrow, open-front slots clear the frame posts and transmission. The three existing frame-supported display ledges remain at Z71 with the nominal 4 mm front-leaf gap. The rear base wall is lowered locally to allow the tray to slide out. This is a stepped cover, not an extension of a flat Z72 plate through the hanging leaves.
+- Six main shell prints form three service assemblies: joined base, joined front cover and joined rear cover. Each seam has two short open-ended dovetail stations; the middle remains open for finishing and optional glue. Five integral snap shoulders retain the three joints. There are no separate shell locking pins. Base/front seams are X121; rear seam is X112.5. Nominal seam gap is 0.3 mm; receiver length is 8.7 mm, bottom gap 0.45 mm and sloped-face normal clearance about 0.318 mm. These targets need printed coupons, not an assumption of zero seam step.
+- Walls are 3.2 mm, covers 4 mm, floor 3 mm; outer XY is 361.6×181.6 mm. R4 outer plan corners and selected R0.8 exposed edges remain. The front cover, rear raised band and both exposed side rims finish at Z72. The side-rim undersides bear on the left/right wall tops at Z68; the rear skirt bears on the rear wall at Z61.7. Only the functional interior tray remains lower, Z62–66, to clear hanging leaves.
+- Front locating tongues enter top-open front-wall grooves; retention is at the left/right catches. Prescribed removal is catch release 1.4 mm, lift 9.5 mm, then forward withdrawal. Rear removal is release 1.4 mm, lift 1.2 mm, then rearward withdrawal. The other cover and flip modules stay installed in the checked poses. Left/right seams stay joined during service.
+- Each flip frame now incorporates its Hall carrier. The separate Hall keeper uses one M3 screw/nut instead of four screw/nut pairs. Across three slots this removes three independent structural prints and eighteen Hall fasteners. The top bridge is a flat bar retaining the original leaf-contact tongue; the oval pull ring and grooved rails are removed. Drum, leaves, motor, transmission, sensing position and overall mechanism height are retained. Magnetic-gap adjustment slots were removed, so actual gap qualification is still required; module removal is required for lateral Hall service.
 
-The base and both covers now join by horizontal tenons in closed mortises. Four printed split cross-pins lock the base joint, and two lock each cover joint. Pin heads sit underneath; the split tip/barb seats in a counterbore. The pins' orange appearance identifies them in review views; it is not a required print color. Shell left/right seams do not require adhesive for height registration. Ordinary maintenance separates the front/rear covers from the base; each left/right pair stays joined.
+## Front-wall microphone — latest owner direction
 
-Nominal tenon clearance is 0.20 mm per lateral side and 0.15 mm per vertical side; wall fingers use 0.25 mm vertical clearance. These fits allow some play and **do not promise a zero-height seam**. Assemble on a flat reference surface, measure flushness and loading behavior in print coupons, then tune the parameters. Pin deflection, insertion force, retention and fatigue are unqualified. Local reinforcement supports the closed sockets. The former base glue-lap cavities are filled; the two affected flip-module bores are restored to the prior countersink geometry.
+The owner first proposed top-panel mounting, then replaced that instruction with **front-wall mounting to keep cover service independent**. No top-mounted revision was built. A15 rotates all MIC-A native electronics rigidly into the XZ plane, with the original bottom port facing forward. It does not mirror or scale the PCB or microphone.
 
-Front cover: four 10 × 2 × 4 mm downward locating tongues enter open-top grooves in the front base wall. They locate the front edge without requiring a fore-aft slide through the installed button caps. Press the left/right side catches to release the cover. The rear cover uses two folded return-beam side catches at the rear, clear of the transmission; A06/A07's long side catch swept into an idler screw and was rejected.
+The microphone board occupies X227.8–247.8, Z14–29; its bare acoustic face is Y3. The sound axis is X241.8/Z21.5. A Ø2.5 mm front-wall opening with an exterior lead-in aligns with the Ø0.5 mm PCB aperture. The wall/gasket route to the PCB is 3.8 mm. A nominal Ø6/Ø2.5, 0.6 mm compressed gasket seals the short path. Four 0.3 mm compressed edge pads and one open, flat-print keeper retain the PCB; two M3×8 screws and openly accessible M3 nuts fasten it to wall-integrated bosses. These hardware bodies are dimension-derived references. The source PCB substrate is 1.51 mm versus the nominal 1.6 mm board; actual gasket/pad preload and PCB tolerance must be measured.
 
-Perimeter walls increase from 2.4 to 3.2 mm **outward**, preserving internal assembly datums. Overall shell XY becomes 361.6 × 181.6 mm; the floor remains 3 mm. Covers are 4 mm thick, with local reinforcement. The front cover and high rear band finish at Z72; mechanism total height is unchanged. Outer plan corners use R4, and 25 selected exposed edges across the six shell parts have native R0.8 fillets. Functional mating faces and latch shoulders retain their dimensions. The inherited USB wall aperture is preserved.
+The floor port and old MIC carrier/pockets are removed from the active design. The top panel has no microphone opening. Both covers can be removed without unplugging the microphone. To service the MIC itself: remove the front cover, remove the two screws, withdraw the keeper/pads, disconnect its FFC, then withdraw the board inward. Nuts can slide to the right through the open channels. The keeper's rear Y10 face is the proposed print-bed face; posts face upward.
 
-## Assembly and removal
+The baseline 30 mm FFC does **not** reach this layout. A 10-way, 0.5 mm pitch, 76±3 mm cable is proposed, with a 51.43 mm sampled routing corridor, 8 mm provisional combined insertion budget and about 13.57 mm remaining at minimum cable length. A 35×30×20 mm free volume is reserved for slack. [Molex drawing](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/152/15266/152660029_sd.pdf?inline=) lists 152660099 Type A and 152660100 opposite-side Type D at this length. **Neither contact arrangement is electrically accepted:** AD-ICD-FFC-001 remains open. The hidden orange corridor is a nonprintable space reservation, not a qualified flexible cable. Contact mapping, engagement, twist/bend limits, strain relief and longer-cable I²S behavior require validation. BOM and PCB net meaning are unchanged.
 
-1. Join each empty shell pair along X before installing internal components. Seat the tenons, align the faces on a flat fixture, then install the printed cross-pins. Base/front seam X121; rear seam X115. Do not split these joints during routine cover service.
-2. Install and test base-mounted components. Keep all cover wiring absent or independently disconnectable; harness design remains open.
-3. Front cover: lower the front tongues into their grooves, hold the side catches released and seat the cover; release the catches after seating.
-4. Front removal: disconnect power, press both side catches inward approximately 1.4 mm, lift 9.5 mm, then slide forward to clear the installed selectors/cards.
-5. Rear removal: press both rear side catches inward approximately 1.4 mm, lift 1.2 mm, then slide rearward. Flip mechanisms, ledges and the other cover stay installed in the checked configuration.
+The short sealed route follows the direction of [PUI's application guide, pp. 3–4](https://puiaudio.com/wp-content/uploads/2022/08/Wide-BandMEMSMicrophonesApplicationGuide.pdf). Its performance is not established by CAD. Dust protection, sealing, button/motor noise and acoustic response remain physical tests.
 
-These are nominal CAD assembly paths. Warpage, loaded deflection, actual hand access, dirt, connector routing and material behavior are not included. Do not force an unqualified printed latch or lift the device by a cover/flip leaf.
+## Verified evidence and limits
 
-## Evidence and iteration history
-
-| Revision | Change and result |
+| Check | Result and scope |
 |---|---|
-| A01 | First front/rear cover: 34/132 removal poses collided. Rejected. |
-| A02–A03 | Open mechanism wells and fixed display ledges; integrate R29 N3/B3 on six base-supported bridges. |
-| A04 | Reinforced rear ribs and selector clearance/countersink holes. 524 cover and 546 control-surroundings poses clear. Narrow rear cover/glue joints/front catches later superseded by owner review. |
-| A05 | Lower MIC-A by 12 mm; add carrier, retainers and direct bottom sound path. Axial probe clear; keeper tool access and flat printing remain open. |
-| A06 | Wider stepped cover, mechanical seams, thicker walls/covers and rounding. Three static interference pairs and 23/132 colliding removal poses. Rejected. |
-| A07 | Remove static conflicts. Rear long side catch still hits the idler screw in 8/132 removal poses. Rejected. |
-| A08 | Rear catches moved to folded beams behind the transmission; former base adhesive voids filled. Changed-shell static check has zero intersections; 132 prescribed removal poses clear. Additional joint/release/reopen evidence is stored below. |
+| A14 shell/flip static | No cross-component intersections involving changed parts. Raw report retains 15 overlaps internal to the three copied, four-body vendor screw groups. |
+| A14 seams/catches/covers | 183 released-joint insertion poses, 60 prescribed side-catch release shapes and 132 cover-removal poses clear. Prescribed deformation is not FEA or fatigue testing. |
+| A14 reopen | Build/local/cloud visible geometry summaries match. The four-extra-body visibility discrepancy belongs to A12 and remains preserved in that revision’s reconciliation record. |
+| A15 static | Zero changed-part intersections, including relocated MIC electronics. |
+| A15 acoustic | Ø0.4 probe clears wall/gasket/PCB; Ø0.2 probe clears the native MEMS port. Native circular edges measure that port as Ø0.25. The original Ø0.4 full-depth probe correctly hit the smaller package aperture and is retained as a diagnostic, not suppressed. |
+| A15 service | Four stages ×41 positions clear, including screw withdrawal, keeper/pads, PCB extraction and lateral nut removal. Two Ø6×55 mm driver corridors clear with front cover removed. |
+| A15 covers/controls | 132 cover poses and 546 actual N3/B3 control poses clear against A15 changed parts. Covers do not carry the microphone. |
+| A15 FFC space | Sampled 6×1 mm corridor and spare-loop box do not intersect installed mechanical bodies. Connector engagement/contact identity are excluded and remain unqualified. |
+| A15 native reopen | Visible body name/bounds/volume/solid/lump summary matches the saved build; cloud comparison is recorded separately in the registry. |
 
-- [A08 design parameters](evidence/A08/design.json), [native body inventory](evidence/A08/output-inventory.json), [executed generator](evidence/A08/generator.py).
-- [Raw changed-shell intersections](evidence/A08/static-intersections.json), [132 removal poses](evidence/A08/cover-removal.json). Each pose checks both cover halves and their pins against all other visible bodies; the other cover remains installed. These are discrete prescribed poses, not a continuous deformation/dynamics proof.
-- [Joint insertion](evidence/A08/joint-insertion.json), [latch release](evidence/A08/latch-release.json), [control swept envelopes](evidence/A08/control-sweeps.json), [verification status](evidence/A08/verification-status.json).
-- [Local reopen](evidence/A08/reopen.json), [cloud reopen](evidence/A08/cloud-reopen.json), [cloud/source map](../../registry/fusion-cloud-map.json). Native direct B-Rep files are editable; they are not a fully constrained feature timeline.
+[A14 evidence](evidence/A14/) · [A15 design](evidence/A15/design.json) · [A15 raw static](evidence/A15/static-intersections.json) · [Staged acoustic check](evidence/A15/acoustic-staged-check.json) · [Staged service](evidence/A15/service-staged-check.json) · [FFC study](evidence/A15/ffc-route-study.json) · [Verification status](evidence/A15/verification-status.json).
 
-The final [verification summary](evidence/A08/verification-summary.json) records 183 clear joint insertion poses and 60 clear prescribed latch-release shapes. The conservative button swept boxes hit the covers; refined [actual-solid checks](evidence/A08/control-motion.json) resolve that finding: 546 button/card positions are clear against current surroundings. Both raw reports remain. Local/cloud reopen summaries match all 2,793 visible bodies.
+![Front-wall mount, inside](images/R30_A15_frontwall_inside.png)
 
-The inherited R29 free spring/hook overlaps remain a preload representation, not a solved deformed state. Zero changed-shell interference is not a claim that every inherited assembly or electrical interface has passed.
+[Outside sound hole](images/R30_A15_frontwall_outside.png) · [Whole assembly](images/R30_A15_assembly.png) · [Simplified flip module](images/R30_A14_flip_module.png) · [Rear cover and side rims](images/R30_A14_rear_cover.png). Native review views are not manufacturing drawings.
 
-![A08 assembly](images/R30_A08_assembly.png)
+## Preserved iteration record
 
-[Top](images/R30_A08_top.png) · [Shell only](images/R30_A08_shell.png) · [Widened rear cover](images/R30_A08_rear_cover.png). These are native Fusion review views, not manufacturing drawings.
+| Revision | Reason/result |
+|---|---|
+| A01–A04 | Independent front/rear covers and base-supported R29 controls; early collisions corrected. Later narrow tray/glue seams/front catches superseded. |
+| A05 | Bottom-mounted microphone trial; now superseded by front-wall mounting. |
+| A06–A08 | Wider rear tray, thicker shell, rounding and side catches. A08's separate locking pins were rejected by owner. |
+| A09 | First short pinless joints and side rims; base joint and rear withdrawal conflicts. |
+| A10–A11 | Rear joints repositioned; rear web or idler conflicts remain. |
+| A12 | Static/covers clear; released base/rear seam insertion still collides. Four extra inherited bodies observed on reopen; raw reconciliation retained. |
+| A13 | Move base/rear joints, enlarge beam underside access and simplify flip supports; three real conflict types per slot found. |
+| A14 | Correct bridge-seat relief, Hall nut height and countersink. Cross-part static, seam/release and cover checks clear. |
+| A15 | Front-wall MIC, sealed floor hole, open keeper, separate service and FFC space study. First disconnected keeper construction and coarse service/probe failures retained; connected native and refined staged checks saved. |
 
-## Remaining work and fabrication boundary
+## Open work and storage
 
-A05's MIC-A underside is nominally Z5; its 2 mm carrier/floor channel aligns with the 0.5 mm PCB hole. The 0.4 mm axial probe is clear. The locating underside is not yet flat for printing, and the left keeper's vertical screwdriver path is obstructed by the middle selector bridge. The 30 mm FFC routing/reach and AD-ICD-FFC-001 contact mapping remain unresolved. No electrical baseline was altered.
+The whole mounting/manufacturing objective remains open: REC-to-SW4 linkage; five complete optical paths; reader/driver retention; actual harnesses/contact mapping; Hall tooling and magnetic-gap tests; complete flip dynamics; orientation/support removal; joint stiffness/fit/fatigue; thermal, RF and acoustic tests. The largest right rear panel extends about 248 mm along X before brim/support/orientation allowances, so it is not automatically qualified for a nominal 256 mm bed. No R30 slicing or print release is claimed. R29/S01 is unchanged.
 
-REC-to-SW4 linkage, five complete optical paths, reader/driver retention, real harnesses, remaining hardware/tool access and further fastener reduction remain in the mounting audit. Modified frames/support bonds still need manufacturing and strength checks. Keep the true supplier/lot/PCB uncertainties visible.
-
-The largest main shell piece is 245.5 mm wide before orientation, brim and supports. Nominal P1S dimensions alone do not qualify a print. The stepped rear cover, enclosed mortises, split pins and flexures require a deliberate orientation/support review and fit coupons. Wall thickness alone does not make every overhang printable. No A08 STL/G-code or whole-shell slicing release is issued. R29/S01 remains the conditional PLA/0.4 isolated trial package.
-
-## Reproduction and storage
-
-`r29_r30_shell_build` builds A08 from the cloud-version-guarded A05 archive; it refuses to overwrite an existing A08 native. Exact earlier generators remain in their evidence directories. `r29_r30_shell_check` reopens A08, checks interfaces, compares local/cloud summaries and closes its documents. `r29_cloud_sync` synchronizes the maintained named revisions to the existing private project.
-
-Use the long-lived `cad/mechanical-design` branch. Save, verify and close temporary designs; preserve a user-open review document. Update the paired records and catalog, then commit/push only the CAD scope under the user's standing normal-push authorization. Git/LFS and Fusion cloud have separate recorded verification; neither establishes physical acceptance.
-
-## Latest owner correction: accessible pinless joints and simpler flip frames
-
-M30-U06 supersedes the A08 joint implementation: no separate round locking pins, drilled locking bosses, or long enclosed grooves. Use two short end mating segments with an open middle, generous entry relief, exposed surfaces for hand filing/sanding, and optional glue access. Dovetail/tongue-and-groove or integral elastic retention are acceptable directions; dimensions and assembly paths must be verified. A08 remains a saved, geometrically checked historical candidate, not an accepted joint design.
-
-M30-U07 records the owner's TA review: simplify the flip mechanism's top retainer, stacked side brackets and slotted adjustment plates; reduce unusual printed shapes, separate structural pieces, fasteners and assembly interfaces. Preserve required moving parts, display area/height, embedded side Hall sensing, transmission function and independent cover removal. Any merged frame must still admit drum/leaf assembly and allow hand finishing of bearing and mating surfaces.
+`r29_r30_shell_build/check` maintain A14 and refuse native overwrite. `r29_r30_frontmic_build/check` maintain A15 from the hash/cloud-version-guarded A14 parent. Exact executed sources, failed attempts and raw checks are retained by revision. Models are native direct B-Rep, not a fully constrained parametric timeline. Save/verify/close each temporary document. Maintain Git/LFS on `cad/mechanical-design` and completed private Fusion records in `AgentDock/CAD Review`; ordinary pushes have standing user authorization. Neither synchronization nor CAD checks establish physical acceptance.

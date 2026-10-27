@@ -1,0 +1,5 @@
+{
+  "state": "failed",
+  "mode": "r29_r30_frontmic_build",
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_frontmic.py\", line 196, in run\n    put('run-status.json',{'state':'running','mode':mode});build()\n                                                           ~~~~~^^\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_frontmic.py\", line 166, in build\n    electronics();mount();checks()\n                  ~~~~~^^\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_frontmic.py\", line 73, in mount\n    add('MIC_KEEPER',keeper)\n    ~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_frontmic.py\", line 18, in add\n    assert b.isSolid and b.lumps.count==1,(n,b.lumps.count)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('MIC_KEEPER', 5)\n"
+}

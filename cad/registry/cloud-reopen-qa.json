@@ -1,5 +1,5 @@
 {
-  "scope": "Reopen selected review models from cloud and compare visible geometry summaries with saved local archives",
+  "scope": "Reopen selected review models from cloud and compare visible native solid summaries with local archives",
   "exact_topological_equivalence_proven": false,
   "physical_validation": false,
   "files": [
@@ -34,12 +34,34 @@
       "local_body_count": 2793,
       "cloud_body_count": 2793,
       "visible_geometry_summary_equal": true
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A12_PinlessShell.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:y3D7PSi_RY-aCYRvnmNk0g",
+      "version": 1,
+      "local_body_count": 2785,
+      "cloud_body_count": 2785,
+      "visible_geometry_summary_equal": true
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A14_PinlessShell.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:ZT_Vtuw0TK2r3zOYsl0kkw",
+      "version": 1,
+      "local_body_count": 2749,
+      "cloud_body_count": 2749,
+      "visible_geometry_summary_equal": true
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A15_FrontMic.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:kDfywOnTQ_SzMYlau5Rrjw",
+      "version": 1,
+      "local_body_count": 2751,
+      "cloud_body_count": 2751,
+      "visible_geometry_summary_equal": true
     }
   ],
-  "preserved_user_documents": [
-    "AgentDock_R30_A04_CoverStudy"
-  ],
-  "remaining_documents": 1,
-  "checked_utc": "2026-10-27T21:23:40.378078+00:00",
+  "preserved_user_documents": [],
+  "remaining_documents": 0,
+  "checked_utc": "2026-10-27T22:31:08.047961+00:00",
   "passed": true
 }

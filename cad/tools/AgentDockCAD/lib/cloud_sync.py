@@ -87,18 +87,19 @@ def sync(ns, status):
     put(destination,mapping)
 
 
-def verify(ns, status):
+def verify(ns, status, keys=None):
     app=ns['A'].APP;cad=ns['CAD'];registry=cad/'registry'
     close_launcher(app,require_empty=False)
     original_docs=[app.documents.item(i) for i in range(app.documents.count)]
     original_active=app.activeDocument
     mapping=json.loads((registry/'fusion-cloud-map.json').read_text())
     helper=ns['load']('r30_service');helper.H=ns['H']
-    output={'scope':'Reopen three primary review models from cloud and compare visible native solid summaries with local archives',
-            'exact_topological_equivalence_proven':False,'physical_validation':False,'files':[]}
+    previous=json.loads((registry/'cloud-reopen-qa.json').read_text()) if (registry/'cloud-reopen-qa.json').exists() else {'files':[]}
+    output={'scope':'Reopen selected review models from cloud and compare visible native solid summaries with local archives',
+            'exact_topological_equivalence_proven':False,'physical_validation':False,'files':previous['files']}
     def signature(rows):
         return sorted((r['path'],r['name'],tuple(round(x,5) for x in r['bounds']['min']+r['bounds']['max']),round(r['volume_mm3'],4),r['solid'],r['lumps']) for r in rows)
-    for key in ['prototypes/R29-integrable/native/B3_assembly.f3d','prototypes/R29-integrable/native/N3_assembly.f3d','assemblies/R30-serviceable/native/AgentDock_R30_A04_CoverStudy.f3d']:
+    for key in (keys or ['prototypes/R29-integrable/native/B3_assembly.f3d','prototypes/R29-integrable/native/N3_assembly.f3d','assemblies/R30-serviceable/native/AgentDock_R30_A04_CoverStudy.f3d']):
         put(status,{'operation':'r29_cloud_verify','state':'checking','file':key})
         assert app.importManager.importToNewDocument(app.importManager.createFusionArchiveImportOptions(str(cad/key)))
         ns['C'].activate();local=helper.rows(ns['A'].ROOT)
@@ -110,7 +111,7 @@ def verify(ns, status):
         doc.activate()
         ns['C'].activate();cloud=helper.rows(ns['A'].ROOT)
         result={'path':key,'file_id':df.id,'version':df.versionNumber,'local_body_count':len(local),'cloud_body_count':len(cloud),'visible_geometry_summary_equal':signature(local)==signature(cloud)}
-        output['files'].append(result);put(registry/'cloud-reopen-qa.json',output)
+        output['files']=[r for r in output['files'] if r['path']!=key]+[result];put(registry/'cloud-reopen-qa.json',output)
         assert result['visible_geometry_summary_equal'], 'Cloud geometry summary differs: '+key
         if not existing:assert doc.close(False)
     if original_active and original_active.isValid:original_active.activate()
@@ -142,6 +143,8 @@ def run(ns, mode):
             sync(ns,status)
         elif mode == 'r29_cloud_verify':
             verify(ns,status)
+        elif mode == 'r29_cloud_verify_current':
+            verify(ns,status,[json.loads((registry/'current-design.json').read_text())['assembly_native']])
         else:
             raise ValueError(mode)
         status.write_text(json.dumps({'operation':mode,'state':'complete'},indent=2)+'\n')

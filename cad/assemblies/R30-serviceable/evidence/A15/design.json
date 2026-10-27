@@ -1,0 +1,24 @@
+{
+  "revision": "R30-A15",
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A14_PinlessShell.f3d",
+  "native_sha256": "95c1e9055fe588f94779b8c55bc4051b57e809a8380c544e1eaf107a10222b00",
+  "user_requirement": "M30-U09 revised: base front-wall port and mount; no top-panel mounting",
+  "sound_axis_xz_mm": [
+    241.8,
+    21.5
+  ],
+  "PCB_front_surface_y_mm": 3,
+  "PCB_nominal_thickness_mm": 1.6,
+  "wall_inner_y_mm": 2.4,
+  "gasket_compressed_mm": 0.6,
+  "gasket_OD_ID_mm": [
+    6,
+    2.5
+  ],
+  "bracket_print_flat_face": "rear Y10 face on bed; edge posts upward",
+  "fasteners": "2 x M3x8 dimension-derived references, 2 x M3 nuts AF5.5 x 2.4; no printed pins; accessible open nut channels",
+  "soft_parts": "0.6 mm compressed annular gasket, four 0.3 mm edge pads; material and preload unqualified",
+  "print_release": false,
+  "physical_validation": false,
+  "whole_objective_complete": false
+}

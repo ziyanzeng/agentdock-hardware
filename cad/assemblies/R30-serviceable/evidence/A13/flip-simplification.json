@@ -1,0 +1,160 @@
+{
+  "scope": "fixed Hall support and top bridge only",
+  "physical_validation": false,
+  "hall_gap_adjustment": "Nominal sensor position retained; former continuous adjustment slots removed. Qualify actual magnetic gap before manufacturing selection.",
+  "modules": [
+    {
+      "slot": 1,
+      "removed_components": [
+        "AD-R13_CARRIAGE_S1",
+        "AD-R13_COVER_S1",
+        "AD-R13_SCREW_COVER_128.8_S1",
+        "AD-R13_NUT_COVER_128.8_S1",
+        "AD-R13_SCREW_COVER_138.5_S1",
+        "AD-R13_NUT_COVER_138.5_S1",
+        "AD-R13_SCREW_CLAMP_133.5_S1",
+        "AD-R13_NUT_CLAMP_133.5_S1",
+        "AD-R13_SCREW_CLAMP_138.5_S1",
+        "AD-R13_NUT_CLAMP_138.5_S1",
+        "AD-R18_BRIDGE_S1",
+        "AD-R30_FRAME_S1"
+      ],
+      "old_fixed_frame_carriage_keeper_prints": 3,
+      "new_fixed_frame_keeper_prints": 2,
+      "old_Hall_screws_and_nuts": 8,
+      "new_Hall_screws_and_nuts": 2,
+      "new_M3_clearance_mm": 3.6,
+      "nut_trap": false,
+      "Hall_service_scope": "remove the single-slot module for lateral tool access",
+      "bridge_contact_tongue": "original native solid cropped and retained; compliance and full leaf release remain physical tests",
+      "new_bridge_faces": 29,
+      "old_bridge_faces": 99,
+      "frame_bounds": {
+        "min": [
+          2.54999999999999,
+          98.0,
+          3.0000000000000004
+        ],
+        "max": [
+          116.44999999999999,
+          160.0,
+          145.99999999999991
+        ]
+      },
+      "keeper_bounds": {
+        "min": [
+          111.77,
+          124.50000000000001,
+          105.42928567016199
+        ],
+        "max": [
+          118.45,
+          160.0,
+          122.0
+        ]
+      }
+    },
+    {
+      "slot": 2,
+      "removed_components": [
+        "AD-R13_CARRIAGE_S2",
+        "AD-R13_COVER_S2",
+        "AD-R13_SCREW_COVER_128.8_S2",
+        "AD-R13_NUT_COVER_128.8_S2",
+        "AD-R13_SCREW_COVER_138.5_S2",
+        "AD-R13_NUT_COVER_138.5_S2",
+        "AD-R13_SCREW_CLAMP_133.5_S2",
+        "AD-R13_NUT_CLAMP_133.5_S2",
+        "AD-R13_SCREW_CLAMP_138.5_S2",
+        "AD-R13_NUT_CLAMP_138.5_S2",
+        "AD-R18_BRIDGE_S2",
+        "AD-R30_FRAME_S2"
+      ],
+      "old_fixed_frame_carriage_keeper_prints": 3,
+      "new_fixed_frame_keeper_prints": 2,
+      "old_Hall_screws_and_nuts": 8,
+      "new_Hall_screws_and_nuts": 2,
+      "new_M3_clearance_mm": 3.6,
+      "nut_trap": false,
+      "Hall_service_scope": "remove the single-slot module for lateral tool access",
+      "bridge_contact_tongue": "original native solid cropped and retained; compliance and full leaf release remain physical tests",
+      "new_bridge_faces": 29,
+      "old_bridge_faces": 99,
+      "frame_bounds": {
+        "min": [
+          122.55000000000001,
+          98.0,
+          3.0000000000000004
+        ],
+        "max": [
+          236.45,
+          160.0,
+          145.99999999999991
+        ]
+      },
+      "keeper_bounds": {
+        "min": [
+          231.76999999999998,
+          124.50000000000001,
+          105.42928567016199
+        ],
+        "max": [
+          238.45,
+          160.0,
+          122.0
+        ]
+      }
+    },
+    {
+      "slot": 3,
+      "removed_components": [
+        "AD-R13_CARRIAGE_S3",
+        "AD-R13_COVER_S3",
+        "AD-R13_SCREW_COVER_128.8_S3",
+        "AD-R13_NUT_COVER_128.8_S3",
+        "AD-R13_SCREW_COVER_138.5_S3",
+        "AD-R13_NUT_COVER_138.5_S3",
+        "AD-R13_SCREW_CLAMP_133.5_S3",
+        "AD-R13_NUT_CLAMP_133.5_S3",
+        "AD-R13_SCREW_CLAMP_138.5_S3",
+        "AD-R13_NUT_CLAMP_138.5_S3",
+        "AD-R18_BRIDGE_S3",
+        "AD-R30_FRAME_S3"
+      ],
+      "old_fixed_frame_carriage_keeper_prints": 3,
+      "new_fixed_frame_keeper_prints": 2,
+      "old_Hall_screws_and_nuts": 8,
+      "new_Hall_screws_and_nuts": 2,
+      "new_M3_clearance_mm": 3.6,
+      "nut_trap": false,
+      "Hall_service_scope": "remove the single-slot module for lateral tool access",
+      "bridge_contact_tongue": "original native solid cropped and retained; compliance and full leaf release remain physical tests",
+      "new_bridge_faces": 29,
+      "old_bridge_faces": 99,
+      "frame_bounds": {
+        "min": [
+          242.55,
+          98.0,
+          3.0000000000000004
+        ],
+        "max": [
+          356.45000000000005,
+          160.0,
+          145.99999999999991
+        ]
+      },
+      "keeper_bounds": {
+        "min": [
+          351.7699999999999,
+          124.50000000000001,
+          105.42928567016199
+        ],
+        "max": [
+          358.45,
+          160.0,
+          122.0
+        ]
+      }
+    }
+  ]
+}

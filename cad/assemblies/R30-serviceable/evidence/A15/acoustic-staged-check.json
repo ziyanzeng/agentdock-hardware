@@ -1,0 +1,25 @@
+{
+  "gauges": [
+    {
+      "scope": "external_wall_gasket_and_PCB",
+      "diameter_mm": 0.4,
+      "y_span_mm": [
+        -0.9,
+        4.598999999999999
+      ],
+      "hits": []
+    },
+    {
+      "scope": "MEMS_package_port",
+      "diameter_mm": 0.2,
+      "y_span_mm": [
+        4.599,
+        4.851
+      ],
+      "hits": []
+    }
+  ],
+  "pass": true,
+  "reason_for_separate_gauges": "PCB aperture is 0.5 mm; the copied MEMS substrate has its own smaller port, measured independently from native circular edges. Original over-wide full-depth probe failure is retained.",
+  "physical_acoustic_performance": false
+}

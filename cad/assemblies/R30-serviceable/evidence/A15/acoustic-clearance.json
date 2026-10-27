@@ -1,0 +1,19 @@
+{
+  "probe_diameter_mm": 0.4,
+  "y_span_mm": [
+    -0.9,
+    4.8
+  ],
+  "external_aperture_mm": 2.5,
+  "PCB_aperture_mm": 0.5,
+  "wall_to_PCB_sound_path_mm": 3.8,
+  "hits": [
+    {
+      "moving": "sound_probe",
+      "fixed": "AD-R30A15_MIC_ELECTRONICS:1/030_Substrate",
+      "mm3": 0.015315264186251029
+    }
+  ],
+  "axial_path_clear": false,
+  "frequency_response_verified": false
+}

@@ -27,6 +27,10 @@ def run_mode(mode):
   mod=load('r30_shell_check');mod.run(globals(),mode);return
  if mode.startswith('r29_r30_shell_'):
   mod=load('r30_shell');mod.run(globals(),mode);return
+ if mode=='r29_r30_frontmic_check':
+  mod=load('r30_frontmic_check');mod.run(globals(),mode);return
+ if mode=='r29_r30_frontmic_build':
+  mod=load('r30_frontmic');mod.run(globals(),mode);return
  if mode.startswith('r29_r30_mic_'):
   mod=load('r30_mic');mod.run(globals(),mode);return
  if mode.startswith('r29_r30_'):

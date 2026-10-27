@@ -30,7 +30,7 @@ def parent_open():
     old=A.APP.activeDocument
     assert A.APP.importManager.importToNewDocument(A.APP.importManager.createFusionArchiveImportOptions(str(CAD/PARENT)))
     C.activate();A.DESIGN.designType=fusion.DesignTypes.DirectDesignType;A.colors()
-    _,work=A.component('_R30A08_construction');H.WORK=work
+    _,work=A.component('_R30A14_construction');H.WORK=work
     return old
 
 def finish(old):
@@ -59,7 +59,7 @@ def probe():
 def run(namespace,mode):
     global ns,A,C,H,M,CAD,OUT,EV
     ns=namespace;A=ns['A'];C=ns['C'];H=ns['H'];M=ns['M'];CAD=ns['CAD']
-    OUT=CAD/'assemblies/R30-serviceable';EV=OUT/'evidence/A08';EV.mkdir(parents=True,exist_ok=True)
+    OUT=CAD/'assemblies/R30-serviceable';EV=OUT/'evidence/A14';EV.mkdir(parents=True,exist_ok=True)
     A.REPORT={};A.OUTPUT=EV
     try:
         put('run-status.json',{'state':'running','mode':mode})
@@ -75,7 +75,7 @@ def run(namespace,mode):
 
 def add(name,b,color='blue'):
     assert b.isSolid and b.lumps.count==1,(name,b.lumps.count)
-    _,c=A.component('AD-R30A08_'+name,'R30_A08_REVIEW_NOT_PRINT_RELEASE')
+    _,c=A.component('AD-R30A14_'+name,'R30_A14_REVIEW_NOT_PRINT_RELEASE')
     return C.writebody(c,name,b,color)
 
 
@@ -158,6 +158,10 @@ def shell_panel(rear=False,release=0):
         H.union(b,H.box(2.7,163,62,354.6,4,10))
         H.union(b,H.box(-.8,163,68,361.6,17.8,4))
         H.union(b,H.box(-.8,177.6,61.7,361.6,3.2,10.3))
+        # Side rims bear on both walls and align visually with the front/rear bands.
+        for xx in (-.8,357.0):H.union(b,H.box(xx,95.5,68,3.8,67.6,4))
+        for xx in (2.7,354.0):H.union(b,H.box(xx,158.5,62,3.3,4.5,10))
+        for xx in (-.8,354.0):H.union(b,H.box(xx,158.5,68,6.8,4.5,4))
         for dx in (0,120,240):
             H.cut(b,H.box(dx+(2.6 if dx==0 else 3.5),95.4,61.9,18.75 if dx==0 else 17.85,63.1,4.3))
             H.cut(b,H.box(dx+91.75,95.4,61.9,11.6,42.6,4.3))
@@ -169,51 +173,64 @@ def shell_panel(rear=False,release=0):
     return b
 
 
-def join_halves(b,split,kind):
-    # Horizontal insertion; closed mortises establish height without adhesive thickness.
+def joint_transform(b,split,y,z,up=True):
+    q=M.copy(b);mat=core.Matrix3D.create()
+    mat.setCell(0,3,split/10);mat.setCell(1,3,y/10)
+    mat.setCell(2,2,1 if up else -1);mat.setCell(2,3,z/10)
+    assert M.transform(q,mat);return q
+
+
+def yz_prism(profile,x,length):
+    b=H.polygon(profile,0,length);mat=core.Matrix3D.create()
+    mat.setWithCoordinateSystem(A.point(x,0,0),core.Vector3D.create(0,1,0),core.Vector3D.create(0,0,1),core.Vector3D.create(1,0,0))
+    assert M.transform(b,mat);return b
+
+
+def short_joint(release=0,mirror=False,latch=True):
+    # An 8.7 mm open-ended dovetail channel; no pin, bore or blind nut pocket.
+    male=H.box(-6,-10,0,6,20,5)
+    H.union(male,yz_prism([(-7,.6),(7,.6),(4,3.6),(4,5),(-4,5),(-4,3.6)],-.2,8.6))
+    female=H.box(.3,-10,0,8.7,20,5.4)
+    profile=[(-7.9,.15),(7.9,.15),(4.9,3.15),(4.9,5.6),(-4.9,5.6),(-4.9,3.15)]
+    H.cut(female,yz_prism(profile,.2,8.9))
+    # Wider first millimetre is an exposed lead-in, accessible from either end.
+    H.cut(female,yz_prism([(-8.5,.1),(8.5,.1),(5.5,3.1),(5.5,5.6),(-5.5,5.6),(-5.5,3.1)],.2,1.0))
+    if not latch:return male,female
+    # A long free beam and open outside shoulder prevent X withdrawal.
+    # The beam is separated from the parent panel by a 2.6 mm open vertical gap for support removal and a flat file.
+    H.union(male,H.box(-18,-15,0,3,15,5))
+    points=[]
+    for i in range(33):
+        u=i/32;points.append((-16+25.3*u,-15-release*u*u*(3-2*u)))
+    beam=H.polygon(points+[(x,y+1.6) for x,y in reversed(points)],2.6,3)
+    hook=H.polygon([(9.2,-15-release),(13.7,-13.4-release),(9.3,-9-release),(9.2,-9-release)],2.6,3)
+    H.union(beam,hook)
+    if mirror:
+        for q in (beam,):
+            mat=core.Matrix3D.create();mat.setCell(1,1,-1);assert M.transform(q,mat)
+        # Mirror the root support together with the latch, while preserving the dovetail.
+        root=H.box(-18,0,0,3,15,5)
+        H.cut(male,H.box(-18.1,-15.1,-.1,3.2,5.2,5.2));H.union(male,root)
+    H.union(male,beam)
+    return male,female
+
+
+def join_halves(b,split,kind,release=0):
     left=M.copy(b);right=M.copy(b)
     H.cut(left,H.box(split,-3,-2,400,190,180))
     H.cut(right,H.box(-3,-3,-2,split+3.3,190,180))
-    pins=[]
+    stations={'BASE':[(23,3,False),(166,3,False)],'FRONT':[(18,68,False),(68,68,True)],'REAR':[(110,66,False),(145,66,True)]}[kind]
+    for y,z,mirror in stations:
+        male,female=short_joint(release,mirror,not (kind=='REAR' and y==110))
+        H.union(left,joint_transform(male,split,y,z,kind in ('BASE','REAR')))
+        H.union(right,joint_transform(female,split,y,z,kind in ('BASE','REAR')))
     if kind=='BASE':
-        ys=(18,46,70,170);bottom=0;top=8;tz=3;th=2
-        for y in ys:
-            H.union(left,H.box(split-8,y-7,0,8.1,14,8))
-            H.union(right,H.box(split+.3,y-7,0,12.7,14,8))
-        # Wall fingers resist shear while the pinned floor tenons resist separation.
+        # Broad through-cut wall fingers can be filed from both wall faces.
         for y in (-.8,177.6):
             for z in (14,40):
                 H.union(left,H.box(split-.1,y,z,8.1,3.2,12))
-                H.cut(right,H.box(split-.1,y-.1,z-.25,8.35,3.4,12.5))
-    elif kind=='FRONT':
-        ys=(18,68);bottom=64;top=72;tz=66;th=4
-        for y in ys:
-            H.union(left,H.box(split-8,y-9,64,8.1,18,4.1))
-            H.union(right,H.box(split+.3,y-9,64,12.7,18,4.1))
-    else:
-        # Seam is between mechanisms, so the two mortises remain outside their notches.
-        ys=(110,171);bottom=62;top=66;tz=63.25;th=1.5
-        # At Y171 the raised rear band needs a separate, stronger same-height joint.
-    for y in ys:
-        bz,tz1,th1,top1=(bottom,tz,th,top)
-        if kind=='REAR' and y==171:bz,tz1,th1,top1=64,66,4,72
-        if kind=='REAR' and y==171:
-            H.union(left,H.box(split-8,y-5,64,8.1,10,4.1))
-            H.union(right,H.box(split+.3,y-5,64,12.7,10,4.1))
-        H.union(left,H.box(split-.1,y-5,tz1,8.1,10,th1))
-        H.cut(right,H.box(split-.1,y-5.2,tz1-.15,8.35,10.4,th1+.3))
-        x=split+5
-        for p in (left,right):
-            H.cut(p,H.cyl(x,y,bz-.1,1.6,top1-bz+.2))
-            H.cut(p,H.cyl(x,y,top1-.9,2.1,1.0))
-        # Split end barb sits in a counterbore; seated shape has no interference.
-        pin=H.cyl(x,y,bz-1.2,2.7,1.2)
-        H.union(pin,H.cyl(x,y,bz-.1,1.5,top1-bz-.1))
-        H.union(pin,H.cyl(x,y,top1-.8,1.9,.35))
-        taper=M.createCylinderOrCone(A.point(x,y,top1-.45),.19,A.point(x,y,top1-.05),.14);H.union(pin,taper)
-        H.cut(pin,H.box(x-.45,y-2.2,max(bz+.8,top1-4),.9,4.4,4.2))
-        pins.append((kind+'_JOINT_PIN_'+str(y),pin))
-    return left,right,pins
+                H.cut(right,H.box(split-.1,y-.35,z-.35,8.5,3.9,12.7))
+    return left,right,[]
 
 
 def bases():
@@ -260,13 +277,13 @@ def photo(name,orient):
 
 
 def build():
-    target=OUT/'native/AgentDock_R30_A08_InterlockedShell.f3d'
+    target=OUT/'native/AgentDock_R30_A14_PinlessShell.f3d'
     assert not target.exists(),'Preserve previous candidate; assign next revision before rerunning'
     # Preserve only this generator's interrupted temporary document before retry.
     if A.APP.activeDocument:
         current=A.APP.activeDocument
         d=fusion.Design.cast(current.products.itemByProductType('DesignProductType'))
-        if d and any(o.component.name=='AD-R30A08_BASE_L' for o in d.rootComponent.occurrences):
+        if d and any(o.component.name=='AD-R30A14_BASE_L' for o in d.rootComponent.occurrences):
             backup=EV/('interrupted-'+datetime.now(timezone.utc).strftime('%H%M%S')+'.f3d')
             assert d.exportManager.execute(d.exportManager.createFusionArchiveExportOptions(str(backup)))
             assert current.close(False)
@@ -276,24 +293,26 @@ def build():
     l,r,ps=bases();pins+=ps
     for side,b in [('L',l),('R',r)]:
         body=add('BASE_'+side,b);added.append(body);fillets.append({'part':body.name,'edges':rounding(body)})
-    for rear,split in ((False,121),(True,115)):
+    for rear,split in ((False,121),(True,112.5)):
         label='REAR' if rear else 'FRONT'
         l,r,ps=join_halves(shell_panel(rear),split,label);pins+=ps
         for side,b in [('L',l),('R',r)]:
             body=add(label+'_'+side,b);added.append(body);fillets.append({'part':body.name,'edges':rounding(body)})
     for name,b in pins:added.append(add(name,b,'orange'))
+    from types import SimpleNamespace
+    ns['load']('r30_flip').modify(SimpleNamespace(A=A,C=C,H=H,M=M,add=add,put=put,EV=EV))
     for comp in A.DESIGN.allComponents:
         for sk in comp.sketches:sk.isVisible=False
     fixed=visible();raw=[]
     for i,(name,b,bb) in enumerate(fixed):
-        if not name.startswith('AD-R30A08_'):continue
+        if not name.startswith('AD-R30A14_'):continue
         for j,(nn,other,ob) in enumerate(fixed):
-            if i==j or (j<i and nn.startswith('AD-R30A08_')) or not overlaps(bb,ob):continue
+            if i==j or (j<i and nn.startswith('AD-R30A14_')) or not overlaps(bb,ob):continue
             v=vol(b,other)
             if v>1e-4:raw.append({'a':name,'b':nn,'mm3':v})
     put('static-intersections.json',{'raw_no_suppression':True,'scope':'All changed shell parts versus every visible body','intersections':raw})
     qa={'prescribed_release_mm':1.4,'other_cover_installed':True,'continuous_motion_proven':False,'samples':[]}
-    for rear,split in ((False,121),(True,115)):
+    for rear,split in ((False,121),(True,112.5)):
         label='REAR' if rear else 'FRONT';lift=1.2 if rear else 9.5
         l,r,ps=join_halves(shell_panel(rear,1.4),split,label)
         movers=[(label+'_L',l),(label+'_R',r)]+ps
@@ -303,28 +322,31 @@ def build():
             for part,b in movers:
                 q=H.moved(M.copy(b),*xyz);qb=H.bounds(q)
                 for nn,other,ob in fixed:
-                    if nn.startswith('AD-R30A08_'+label+'_') or not overlaps(qb,ob):continue
+                    if nn.startswith('AD-R30A14_'+label+'_') or not overlaps(qb,ob):continue
                     v=vol(q,other)
                     if v>1e-4:hits.append({'moving':part,'fixed':nn,'mm3':v})
             qa['samples'].append({'cover':label,'translation_mm':xyz,'hits':hits})
             if ix%10==0:put('cover-removal.json',qa);adsk.doEvents()
     qa['collision_samples']=sum(bool(x['hits']) for x in qa['samples']);qa['pass']=not qa['collision_samples'];put('cover-removal.json',qa)
     G=ns['load']('r30_service');G.H=H
-    put('output-inventory.json',{'revision':'R30-A08','bodies':G.rows(A.ROOT)})
+    put('output-inventory.json',{'revision':'R30-A14','bodies':G.rows(A.ROOT)})
     assert A.DESIGN.exportManager.execute(A.DESIGN.exportManager.createFusionArchiveExportOptions(str(target)))
-    put('design.json',{'revision':'R30-A08','parent':PARENT,'native_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
+    put('design.json',{'revision':'R30-A14','parent':PARENT,'native_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
          'wall_mm':3.2,'cover_mm':4,'overall_xy_mm':[361.6,181.6],'floor_mm':3,'base_top_mm':68,'cover_top_mm':72,
          'rear_lower_tray_z_mm':[62,66],'rear_lift_mm':1.2,'front_lift_mm':9.5,'outer_corner_radius_mm':4,'edge_radius_mm':.8,
-         'joints':'X-inserted tenons in closed mortises, 0.2 mm lateral and 0.15 mm vertical clearance; split printed cross-pins prevent withdrawal. No glue determines level.',
+         'joints':'Two short open-ended dovetail stations per seam, 8.7 mm receiver length, 0.45 mm vertical gap and 0.45 mm horizontal offset on sloped faces (0.318 mm normal gap), entry relief, integral external snap shoulder, no independent pins. Middle seam has no continuous groove. Trial fit unverified.',
+         'rear_support':'Side rim underside Z68 bears on both side walls; top Z72 matches front and rear band. Low interior tray retained for hanging leaf clearance.',
          'front_location':'Four downward tongues enter open-top grooves in front base wall; release both side catches then lift straight up.',
          'fillets':fillets,'physical_validation':False,'print_release':False,'whole_objective_complete':False})
     (EV/'generator.py').write_bytes(Path(__file__).read_bytes())
-    photo('R30_A08_assembly.png',core.ViewOrientations.IsoTopRightViewOrientation)
-    photo('R30_A08_top.png',core.ViewOrientations.TopViewOrientation)
+    photo('R30_A14_assembly.png',core.ViewOrientations.IsoTopRightViewOrientation)
+    photo('R30_A14_top.png',core.ViewOrientations.TopViewOrientation)
     states=[(o,o.isLightBulbOn) for o in A.ROOT.occurrences]
-    for o,on in states:o.isLightBulbOn=on and o.component.name.startswith('AD-R30A08_')
-    photo('R30_A08_shell.png',core.ViewOrientations.IsoTopRightViewOrientation)
-    for o,on in states:o.isLightBulbOn=on and o.component.name.startswith('AD-R30A08_REAR_')
-    photo('R30_A08_rear_cover.png',core.ViewOrientations.IsoTopRightViewOrientation)
+    for o,on in states:o.isLightBulbOn=on and o.component.name.startswith(('AD-R30A14_BASE_','AD-R30A14_FRONT_','AD-R30A14_REAR_'))
+    photo('R30_A14_shell.png',core.ViewOrientations.IsoTopRightViewOrientation)
+    for o,on in states:o.isLightBulbOn=on and o.component.name.startswith('AD-R30A14_REAR_')
+    photo('R30_A14_rear_cover.png',core.ViewOrientations.IsoTopRightViewOrientation)
+    for o,on in states:o.isLightBulbOn=on and (o.component.name in ('AD-R30A14_FRAME_S1','AD-R30A14_HALL_KEEPER_S1','AD-R30A14_FLAT_BRIDGE_S1','AD-R30A14_HALL_SCREW_S1','AD-R30A14_HALL_NUT_S1') or o.component.name=='AD-MA-105_COMPACT_FLIP_SLOT1' or o.component.name.startswith(('AD-EC-HALL_TI_FORMED_SLOT1','AD-EC-HEADER_probe1')) or ('_S1' in o.component.name and o.component.name.startswith(('AD-R19_','AD-R20_','AD-R25_','AD-R26_'))))
+    photo('R30_A14_flip_module.png',core.ViewOrientations.IsoTopRightViewOrientation)
     for o,on in states:o.isLightBulbOn=on
     finish(old)

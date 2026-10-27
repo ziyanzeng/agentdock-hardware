@@ -1,0 +1,5 @@
+{
+  "state": "failed",
+  "mode": "r29_r30_shell_build",
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_shell.py\", line 67, in run\n    elif mode=='r29_r30_shell_build':build()\n                                     ~~~~~^^\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_shell.py\", line 297, in build\n    body=add(label+'_'+side,b);added.append(body);fillets.append({'part':body.name,'edges':rounding(body)})\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_shell.py\", line 77, in add\n    assert b.isSolid and b.lumps.count==1,(name,b.lumps.count)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('REAR_L', 3)\n"
+}

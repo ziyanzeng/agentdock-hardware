@@ -1,14 +1,16 @@
 {
-  "revision": "R30-A08",
-  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A08_InterlockedShell.f3d",
-  "assembly_sha256": "844b18eb6a494641e4c4499dbe62ed89609c5f7fa4102dd267d5df1f9256eb25",
-  "assembly_status": "historical_candidate_joint_direction_rejected",
-  "inventory": "assemblies/R30-serviceable/evidence/A08/output-inventory.json",
+  "revision": "R30-A15",
+  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A15_FrontMic.f3d",
+  "assembly_sha256": "95c1e9055fe588f94779b8c55bc4051b57e809a8380c544e1eaf107a10222b00",
+  "assembly_status": "review_candidate_not_print_release",
+  "inventory": "assemblies/R30-serviceable/evidence/A15/output-inventory.json",
   "conditional_print_package": "deliverables/AgentDock_R29_S01_P1S_PLA_04.zip",
   "whole_objective_complete": false,
   "physical_validation": false,
   "pending_owner_requirements": [
-    "M30-U06: pinless short accessible joints",
-    "M30-U07: simpler flip structural assembly"
+    "M30-U06: printed dovetail fit and finishing validation",
+    "M30-U07: full flip service, printing and magnetic-gap qualification",
+    "M30-U08: loaded support/flushness validation",
+    "M30-U09: final FFC contact map, seal/preload and acoustic tests"
   ]
 }
