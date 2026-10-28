@@ -1,0 +1,53 @@
+{
+  "source": "assemblies/R30-serviceable/native/AgentDock_R30_A37_JoinedGuideCorners.f3d",
+  "source_sha256": "cf4996e5e32e04dafb5debbd699be209bb610625e944798b87d55486c082607f",
+  "source_modified": false,
+  "scale": 1,
+  "physical_validation": false,
+  "generator_sha256": "8dda7c544b5cdd3eeb458c3f74c0861281ee7327f4173fa766abc28ca3107198",
+  "orientations": [
+    {
+      "name": "REAR_R_Z_up_R45",
+      "part": "REAR_R",
+      "component": "AD-R30A14_REAR_R",
+      "rotation_x_deg": 0,
+      "rotation_z_deg": 45,
+      "translation_after_rotation_mm": [
+        48.083261120685236,
+        -147.29034252115784,
+        -61.70000000000001
+      ],
+      "source_bounds_mm": {
+        "min": [
+          112.80000000000001,
+          95.5,
+          61.70000000000001
+        ],
+        "max": [
+          360.79999999999995,
+          180.8,
+          72.0
+        ]
+      },
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          235.67869016947628,
+          234.0218359199839,
+          10.299999999999994
+        ]
+      },
+      "source_volume_mm3": 82779.30703128592,
+      "estimated_volume_delta_mm3": -1.1368683772161603e-10,
+      "inverse_transform_difference_mm3": [
+        0.0,
+        0.0
+      ],
+      "stl_sha256": "fddc655287842985eca34c4b4b378c5c870c636e957663c7e83852e03c56fa33"
+    }
+  ]
+}

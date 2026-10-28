@@ -57,3 +57,7 @@ The expected assembly order is: join the base → fit mainboard nuts/PCB → ass
 A36 full flip-base interface and remaining fabrication limits: [FLIP_MOUNTS](FLIP_MOUNTS.md). The mounting audit remains open.
 
 A37 joins exterior corners of the F02/F03/F11 base guides, repairing 24 edge-only contacts without changing inner mating dimensions. Both base mesh checks and 921 flip/408 selector positions pass; global triangle self-intersection and physical acceptance remain untested. See [PRINTABILITY](PRINTABILITY.md) for P02 and the six-orientation study. F07 still requires actual four-key fit, locking and support-cleanup records.
+
+## P03 shell print process
+
+[Six-part process plan](SHELL_PRINT_PLAN.md) selects Z-up parts and a 45° XY rear-right layout. Rear-right bed margin grows from 1.086 to 7.248 mm; front face-up printing avoids support inside the five optical bores. Eleven conditional slices pass digital checks. Six selected parts estimate 711.79 g / about 55 h. A37 geometry/native/cloud remain unchanged; adhesion, support cleanup, shell joints and physical assembly remain unqualified.

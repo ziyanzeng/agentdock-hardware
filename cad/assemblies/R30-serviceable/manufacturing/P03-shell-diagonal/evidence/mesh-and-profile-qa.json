@@ -1,0 +1,40 @@
+{
+  "slicer_version": "02.08.02.61",
+  "slicer_build": "",
+  "slicer_path": "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+  "profiles_from": "prototypes/R29-integrable/slicing/S01-P1S-PLA-04",
+  "profiles_sha256": {
+    "filament.json": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381",
+    "process-supported.json": "c8c6019300640ea87e583d4bc8da403d796596429f71ddf3d17e87e915f80a10",
+    "machine.json": "5a750d99fc7208a817fe046d63554a08d9f4a043fba78e3d771f96a99232446b"
+  },
+  "conditions": "P1S / Generic PLA / 0.4 mm / textured PEI assumed; 0.16 mm layers; actual school configuration unconfirmed",
+  "physical_print": false,
+  "print_release": false,
+  "meshes": [
+    {
+      "file": "REAR_R_Z_up_R45.stl",
+      "sha256": "fddc655287842985eca34c4b4b378c5c870c636e957663c7e83852e03c56fa33",
+      "triangles": 2314,
+      "vertices": 1159,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 82778.14608410277,
+      "min_mm": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        235.6787,
+        234.01891,
+        10.3
+      ],
+      "orientation": "REAR_R_Z_up_R45",
+      "plate_translation_xy_mm": [
+        10.160650000000004,
+        10.990544999999997
+      ]
+    }
+  ]
+}

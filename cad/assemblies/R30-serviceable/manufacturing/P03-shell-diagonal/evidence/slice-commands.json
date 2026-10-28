@@ -1,0 +1,31 @@
+[
+  {
+    "orientation": "REAR_R_Z_up_R45",
+    "command": [
+      "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+      "--datadir",
+      "/tmp/agentdock-shell-study-config",
+      "--debug",
+      "2",
+      "--load-settings",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R30-serviceable/manufacturing/P03-shell-diagonal/profiles/machine.json;/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R30-serviceable/manufacturing/P03-shell-diagonal/profiles/process-supported.json",
+      "--load-filaments",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R30-serviceable/manufacturing/P03-shell-diagonal/profiles/filament.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--arrange",
+      "0",
+      "--orient",
+      "0",
+      "--slice",
+      "0",
+      "--outputdir",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R30-serviceable/manufacturing/P03-shell-diagonal/evidence/cli-output/REAR_R_Z_up_R45",
+      "--export-3mf",
+      "REAR_R_Z_up_R45_study.gcode.3mf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R30-serviceable/manufacturing/P03-shell-diagonal/inputs/REAR_R_Z_up_R45.3mf"
+    ],
+    "returncode": 0,
+    "log": "evidence/REAR_R_Z_up_R45-slice.log"
+  }
+]

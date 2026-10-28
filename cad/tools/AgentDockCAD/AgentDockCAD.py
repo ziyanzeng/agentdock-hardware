@@ -29,6 +29,10 @@ def run_mode(mode):
   A.APP.userInterface.messageBox('AgentDock CAD: '+str(CAD)+'\nOpen documents: '+str(A.APP.documents.count)+'\nChoose an explicit operation in cad/operation.txt. No design changed.');return
  if mode.startswith('r29_cloud_'):
   mod=load('cloud_sync');mod.run(globals(),mode);return
+ if mode=='r29_r30_shell_print_diagonal':
+  mod=load('r30_shell_print_study');mod.run(globals(),diagonal=True);return
+ if mode=='r29_r30_shell_print_study':
+  mod=load('r30_shell_print_study');mod.run(globals());return
  if mode=='r29_r30_frame_print_study':
   mod=load('r30_frame_print_study');mod.run(globals());return
  if mode=='r29_r30_mount_coupon':

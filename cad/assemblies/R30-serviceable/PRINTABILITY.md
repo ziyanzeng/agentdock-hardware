@@ -22,3 +22,7 @@ Development evidence retains the Unicode inventory-read failure and a service-ch
 The unchanged whole frame is still a complex one-piece part with bearing bores, overhangs and local supports. Do not call it support-free or fully printable merely because slicing succeeded. Whole-frame support access, dimensions, feet/warping, harnesses and final exterior details remain open. [P02 fit trial](../../prototypes/P02-flip-mount/README.md) checks the actual four-key pattern before committing to the whole shell. Its 56.75 g / 4 h 51 min plate is a cropped-interface screening trial, not the full flip mechanism.
 
 Evidence: `evidence/A37/mesh-repair-qa.json`, `static-and-inheritance.json`, `selector-service.json`, `service.json`, `reopen.json`; six-orientation meshes/profiles/logs/toolpaths under `manufacturing/P02-frame-study/`. Bambu GUI preview timed out in the file picker and was normally closed; resolved toolpaths and exported pictures were inspected separately. No claim of a completed native support-preview review.
+
+## P03 shell print process
+
+[Six-part process plan](SHELL_PRINT_PLAN.md) selects Z-up parts and a 45° XY rear-right layout. Rear-right bed margin grows from 1.086 to 7.248 mm; front face-up printing avoids support inside the five optical bores. Eleven conditional slices pass digital checks. Six selected parts estimate 711.79 g / about 55 h. A37 geometry/native/cloud remain unchanged; adhesion, support cleanup, shell joints and physical assembly remain unqualified.

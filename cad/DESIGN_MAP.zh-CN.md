@@ -47,3 +47,5 @@ R29候选上盖增加卡槽释放缺口X=cx+21.1…28.3、Y79.6…84.5，以及�
 [R30 A37](assemblies/R30-serviceable/README.zh-CN.md) 落实中的 [最新评审要求](assemblies/R30-serviceable/REVIEW_2026-10-27.zh-CN.md)。底座/前盖接缝 X121，后盖 X112.5；前/后盖规定抬升 9.5/1.2 mm。新增外壳静态及 132 个拆盖位置通过；安装审查、打印工艺和实物验收仍开放。当前打印交付仍为 R29/S01。
 
 独立新增 [P02 翻页底座接口试件](prototypes/P02-flip-mount/README.zh-CN.md)及[条件试印包](deliverables/AgentDock_P02_A37_P1S_PLA_04.zip)。P02 不替代 N3/B3；全框架朝向与 A37 导向角修复见[可打印性记录](assemblies/R30-serviceable/PRINTABILITY.zh-CN.md)。
+
+当前六主件工艺候选：[P03](assemblies/R30-serviceable/SHELL_PRINT_PLAN.zh-CN.md)。几何仍为 A37，实物制造尚未验收。

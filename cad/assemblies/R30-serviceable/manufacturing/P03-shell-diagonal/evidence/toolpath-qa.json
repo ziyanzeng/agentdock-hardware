@@ -1,0 +1,74 @@
+{
+  "pass": true,
+  "orientations": [
+    {
+      "part": "REAR_R",
+      "orientation": "REAR_R_Z_up_R45",
+      "pass": true,
+      "file": "assemblies/R30-serviceable/manufacturing/P03-shell-diagonal/sliced-study/REAR_R_Z_up_R45_study.gcode.3mf",
+      "sha256": "8f287cbdffb703420f4fa267091305dc2d03028f55716d97a83567ac3c17d04f",
+      "gcode_sha256": "4e53f17bd4d068613ca54874672f1ce07b3f72700977b28059bc1128453a84d8",
+      "md5_verified": true,
+      "profile_expected": {
+        "printer_model": "Bambu Lab P1S",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1",
+        "brim_width": "3",
+        "wall_loops": "4",
+        "sparse_infill_density": "25%"
+      },
+      "profile_mismatch": {},
+      "object_count": 1,
+      "outside": "false",
+      "warnings": "",
+      "print_seconds": 21380,
+      "grams": 74.58,
+      "support_used": "true",
+      "support_feature_seconds": 800.3582000732422,
+      "extrusion_width_bounds_mm": [
+        [
+          7.248,
+          7.304,
+          0.2
+        ],
+        [
+          248.505,
+          245.92,
+          10.28
+        ]
+      ],
+      "xy_bed_margin_mm": 7.248,
+      "excluded_region_segment_boxes": 0,
+      "role_path_lengths_mm": {
+        "Support interface": 10935.361931195037,
+        "Support": 7450.075684883947,
+        "Brim": 2948.8958654067255,
+        "Inner wall": 200512.67621508148,
+        "Outer wall": 72550.56919813421,
+        "Overhang wall": 4910.918831876615,
+        "Bridge": 76797.4434191508,
+        "Internal solid infill": 368623.7935728708,
+        "Sparse infill": 129533.51688937328,
+        "Floating vertical shell": 1600.2402343611855,
+        "Top surface": 44472.63814570367,
+        "Gap infill": 452.5069812176342,
+        "Support transition": 892.1863918233206
+      },
+      "extrusion_z_plane_count": 81,
+      "physical_validation": false,
+      "support_removal_validated": false
+    }
+  ],
+  "lowest_material_candidates": [
+    "REAR_R_Z_up_R45"
+  ],
+  "selection_is_physical_release": false,
+  "scope": "Six shell parts; main part/support/brim extrusion after CHANGE_LAYER. Startup purge, adhesion, removal forces, anisotropy, warping and physical fit are not validated."
+}

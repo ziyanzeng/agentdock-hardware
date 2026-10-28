@@ -1,0 +1,256 @@
+{
+  "slicer_version": "02.08.02.61",
+  "slicer_build": "",
+  "slicer_path": "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+  "profiles_from": "prototypes/R29-integrable/slicing/S01-P1S-PLA-04",
+  "profiles_sha256": {
+    "filament.json": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381",
+    "process-supported.json": "c8c6019300640ea87e583d4bc8da403d796596429f71ddf3d17e87e915f80a10",
+    "machine.json": "5a750d99fc7208a817fe046d63554a08d9f4a043fba78e3d771f96a99232446b"
+  },
+  "conditions": "P1S / Generic PLA / 0.4 mm / textured PEI assumed; 0.16 mm layers; actual school configuration unconfirmed",
+  "physical_print": false,
+  "print_release": false,
+  "meshes": [
+    {
+      "file": "BASE_L_Z_up.stl",
+      "sha256": "ce2bf02a35052e1d13f00ab3ce54db70e2214e3c956d8dd901f6f77d37a0e8f1",
+      "triangles": 7398,
+      "vertices": 3679,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 159137.96952637593,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        135.5,
+        181.60001,
+        68.0
+      ],
+      "orientation": "BASE_L_Z_up",
+      "plate_translation_xy_mm": [
+        60.25,
+        37.199995
+      ]
+    },
+    {
+      "file": "BASE_R_Z_up.stl",
+      "sha256": "19b71ea8a0ae88a8a53989ff6ff4ffb34572c2dc92e2e4e7e45d5c257c64f220",
+      "triangles": 11838,
+      "vertices": 5881,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 270644.29312158277,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        239.5,
+        181.60001,
+        68.0
+      ],
+      "orientation": "BASE_R_Z_up",
+      "plate_translation_xy_mm": [
+        8.25,
+        37.199995
+      ]
+    },
+    {
+      "file": "FRONT_L_Z_up.stl",
+      "sha256": "2adcde5958f30b94a15868170286265791591904f7224ee833219b1813c95fbd",
+      "triangles": 1604,
+      "vertices": 802,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 42804.38571739396,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        135.5,
+        95.8,
+        9.8
+      ],
+      "orientation": "FRONT_L_Z_up",
+      "plate_translation_xy_mm": [
+        60.25,
+        80.1
+      ]
+    },
+    {
+      "file": "FRONT_L_Z_down.stl",
+      "sha256": "990bdb2dae26659e408045a0e43d29a219a2c723d62040683bbf66dff84ebfbf",
+      "triangles": 1604,
+      "vertices": 802,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 42804.385730481124,
+      "min_mm": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "max_mm": [
+        135.5,
+        95.8,
+        9.8
+      ],
+      "orientation": "FRONT_L_Z_down",
+      "plate_translation_xy_mm": [
+        60.25,
+        80.1
+      ]
+    },
+    {
+      "file": "FRONT_R_Z_up.stl",
+      "sha256": "d2a46999dd0b6bf7d6d7c7b15e881d40635174aa6736dcef5a88f394e6539cb4",
+      "triangles": 3808,
+      "vertices": 1890,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 79623.71343451302,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        239.5,
+        95.8,
+        9.8
+      ],
+      "orientation": "FRONT_R_Z_up",
+      "plate_translation_xy_mm": [
+        8.25,
+        80.1
+      ]
+    },
+    {
+      "file": "FRONT_R_Z_down.stl",
+      "sha256": "62b8b4cb2a49b4cbbc3c693268374fc8a2a823fb8488a75b0c789c8f06d2ddfd",
+      "triangles": 3808,
+      "vertices": 1890,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 79623.71364373322,
+      "min_mm": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "max_mm": [
+        239.5,
+        95.8,
+        9.8
+      ],
+      "orientation": "FRONT_R_Z_down",
+      "plate_translation_xy_mm": [
+        8.25,
+        80.1
+      ]
+    },
+    {
+      "file": "REAR_L_Z_up.stl",
+      "sha256": "91ca866de8c3d96d76ab83f049f48e5f4862a702e12962cbc085fe0d6586bcfc",
+      "triangles": 1598,
+      "vertices": 801,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 38817.04792756435,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        127.0,
+        85.3,
+        10.3
+      ],
+      "orientation": "REAR_L_Z_up",
+      "plate_translation_xy_mm": [
+        64.5,
+        85.35
+      ]
+    },
+    {
+      "file": "REAR_L_Z_down.stl",
+      "sha256": "4c670944e860931d7b1465ac8fe83fbb5802152d6b9c7e6342672bf5f19df299",
+      "triangles": 1598,
+      "vertices": 801,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 38817.04786746127,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        127.0,
+        85.3,
+        10.3
+      ],
+      "orientation": "REAR_L_Z_down",
+      "plate_translation_xy_mm": [
+        64.5,
+        85.35
+      ]
+    },
+    {
+      "file": "REAR_R_Z_up.stl",
+      "sha256": "8e609920e98e255322fd5ee1a7457747d72e692e7ba1686b40c3d57797db5e18",
+      "triangles": 2318,
+      "vertices": 1161,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 82778.22892240973,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        248.0,
+        85.3,
+        10.3
+      ],
+      "orientation": "REAR_R_Z_up",
+      "plate_translation_xy_mm": [
+        4.0,
+        85.35
+      ]
+    },
+    {
+      "file": "REAR_R_Z_down.stl",
+      "sha256": "f9dc7c2a79bbb80ecfdac63d486764917765ceabadcfab042650f3e7c69eada5",
+      "triangles": 2318,
+      "vertices": 1161,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 82778.22900548304,
+      "min_mm": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "max_mm": [
+        248.0,
+        85.3,
+        10.3
+      ],
+      "orientation": "REAR_R_Z_down",
+      "plate_translation_xy_mm": [
+        4.0,
+        85.35
+      ]
+    }
+  ]
+}

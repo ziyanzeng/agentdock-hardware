@@ -47,3 +47,5 @@ Next evidence needed is a printed N3/B3 trial with the real NKK detector. Record
 [R30 A37](assemblies/R30-serviceable/README.md) implements the [latest owner review](assemblies/R30-serviceable/REVIEW_2026-10-27.md). Base/front seam X121; rear seam X112.5; prescribed front/rear lifts 9.5/1.2 mm. Changed-shell static checks and 132 removal poses are clear. The mounting audit, print process and physical acceptance remain open. R29/S01 remains the print handoff.
 
 Separate new [P02 flip-base joint coupon](prototypes/P02-flip-mount/README.md) and [conditional print package](deliverables/AgentDock_P02_A37_P1S_PLA_04.zip). P02 does not replace N3/B3; see [printability evidence](assemblies/R30-serviceable/PRINTABILITY.md) for the frame orientation study and A37 guide-corner repair.
+
+Current six-shell process candidate: [P03](assemblies/R30-serviceable/SHELL_PRINT_PLAN.md). Geometry remains A37; physical manufacturing is unaccepted.
