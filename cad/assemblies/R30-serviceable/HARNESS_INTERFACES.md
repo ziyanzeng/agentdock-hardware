@@ -50,7 +50,7 @@ Consequently the old “13.57 mm minimum spare length” arithmetic does **not**
 
 `evidence/H01/harness-register.json` covers all 20 links and every PCB connector: two FFCs; three each of NFC, driver logic/power, original motor leads, Hall and selector; REC J8; external USB; temporary SWD. It adds the previously missing REC harness. Source PCB fields retain several mainboard header MPNs as TBC; archived suggested header parts are not silently promoted to verified mating assemblies.
 
-1. Resolve both real FFC shapes and form a service loop without pulling the FH12 actuators. Check the complete S2 extraction against those shapes and recheck front cover, selector and optical service.
+1. Resolve both real FFC shapes and form a service loop without pulling the FH12 actuators. Check the complete S2 extraction against those shapes and recheck front cover and selector service. A40 has no optical service task.
 2. Select actual female housings/contacts/wire for the headers; map RC522 by printed signal labels and split the driver six-wire input correctly. Do not assume kit pin order.
 3. Place removable, open-sided strain relief on the base or removable modules, away from gears/flaps, sound inlet and NFC antenna keepouts. No wire may depend on a removable cover for retention.
 4. Establish cut lengths from routed paths, terminal engagement and service slack. Record every unplug location in the module sequence; never pull a module free by its wires.
@@ -59,3 +59,20 @@ Consequently the old “13.57 mm minimum spare length” arithmetic does **not**
 Evidence: `evidence/H01/{pcb-connectors,ffc-pin-map,ffc-access,corridor-metric,harness-register}.json`; `evidence/A38/{geometry-check,selector-service,mesh-qa,reopen,export}.json`. A38 native/exports and the historical rejected attempt are saved independently. S01/P02 packages and P03 shell study remain unchanged; the A38 support STL is an engineering export, not a new sliced handoff.
 
 Storage verification: A38 and the separate rejected attempt completed private Fusion upload/processing, bringing the index to 117 natives. Reopened A38 cloud v1 matches all 2,751 local visible summaries. No working documents remain open; Git synchronization is checked after the scoped commit.
+
+## H03 continuation — orientation study, 2026-10-28
+
+With the optical subsystem removed, the square 52×52 mm Voice mounting pattern allows quarter-turn placement without moving its four bosses. A read-only Fusion probe rotates the complete PCB/electronics payload: **51 top-level components, 679 B-Rep bodies**. The fixed mounting screws, nuts and other assembly bodies remain in place. The A39 MIC routing mesh is explicitly excluded because moving J9 would invalidate it; this study does not claim a connected assembly.
+
+| Voice angle about X167/Y41 | Static PCB/electronics collisions | J1 tail / finger reserve | J9 tail / finger reserve |
+|---|---:|---|---|
+| 0°, current | 0 | Tail clear; finger hits S2 left support, 110.700 mm³ | Both clear |
+| −90°, clockwise in XY | 0 | Both clear | Tail clear; finger hits S2 left support, 2.700 mm³ |
+| +90° | 0 | Tail clear; finger hits S2 guide, 3.762 mm³ | Both clear |
+| 180° | 0 | Tail hits S2 left support, 1.575 mm³; finger hit 287.550 mm³ | Both clear |
+
+Finger reservations are the same nominal boxes as H01 with covers removed. Their intersections are dependency warnings, not measurements of fingers or actuator motion. The current J1 dependency remains removal of S2 before actuation. Quarter turns are alternative installation orientations, not a proposed rotation of a populated board inside the product.
+
+The clockwise hypothesis places J1 at (137.6,41,14.7), facing main J13 at (107.4,40,12.7), but J9 moves to (164,11.6,14.7). The 30-way cable still must satisfy its contact-side and conductor-order constraints. A finite search of one to four cylindrical bends, radius ≥4 mm, 16 mm width reserve and 8 mm straight ends found **no candidate up to 131 mm** for either current or clockwise placement in the stated bounds. Current placement has sampled-family solutions at 168.758 mm and above; clockwise placement has none below the search cap of 180 mm. This is not a proof that a real 127 mm cable cannot fit: the operation family and basic feasible solutions are restricted, and unmodeled routes remain possible. Neither cable length nor electrical BOM is changed from this search.
+
+**Decision:** do not promote a rotated assembly or another cable merely from static board clearance. Retain A40 and its existing MIC reference until both complete routes, contact mapping and accessible retention are established together. No A41 native was created; A40's SHA-256 is unchanged. The probe ended with zero open Fusion documents. Evidence: [native orientation results](evidence/H03/voice-orientations.json), [payload index](evidence/H03/voice-payload-index.json), [finite search and limits](evidence/H03/search.json), and the executed source snapshots alongside them.

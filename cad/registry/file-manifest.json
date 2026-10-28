@@ -26,12 +26,12 @@
       "sha256": "076736257993a70cfedbc67b6b576e96712fd796c94aa5aaf59c65cda9d08d6a"
     },
     "DESIGN_HISTORY.md": {
-      "bytes": 42038,
-      "sha256": "2197ec6b61a7cdb64edec5cb92b63791477ebfe67ac561e8c39186fe8278c8d7"
+      "bytes": 42502,
+      "sha256": "b0bb9d968ea732fc078b849562cb6e29da8773bf4a8d26518c36df22e3bf6e98"
     },
     "DESIGN_HISTORY.zh-CN.md": {
-      "bytes": 35783,
-      "sha256": "72fd329685f624e87d721593c3c315f9c4c7a22fc937153e001f0cdb4be461f7"
+      "bytes": 36241,
+      "sha256": "5ea8dc7f872a74175ec1624d93f16cf830bd4267ac0deb1427ac1d2539f157e2"
     },
     "DESIGN_MAP.md": {
       "bytes": 6760,
@@ -5662,12 +5662,12 @@
       "sha256": "a6f035bb51319d287092f9cca3365b4941c71ec5aa8e1a988c565c89e4cbf463"
     },
     "assemblies/R30-serviceable/HARNESS_INTERFACES.md": {
-      "bytes": 9214,
-      "sha256": "3abbc0e3ebb3b0e7f0ae230e9b93c4b0b1e05283395668fd015f88fda6f8227c"
+      "bytes": 11982,
+      "sha256": "65d48339eccc38338d483ccfb54961b643e7b00713166be7b86ac60bd2e76d6e"
     },
     "assemblies/R30-serviceable/HARNESS_INTERFACES.zh-CN.md": {
-      "bytes": 7740,
-      "sha256": "7cf11b9e77e59fb891e3e450d3b41416c5e4ca9898b48e899d04b3e28609d2d8"
+      "bytes": 10200,
+      "sha256": "4403ede58c5b7c72aeca047f901ba6b6b3ece0657cc0718dc5e5366395990d07"
     },
     "assemblies/R30-serviceable/INDICATOR_DECISION.md": {
       "bytes": 4945,
@@ -5686,12 +5686,12 @@
       "sha256": "614d60f2426f2896f0f809f90569e4b664d046a26350f7133d37a7e3d16ed7da"
     },
     "assemblies/R30-serviceable/MOUNTING_AUDIT.md": {
-      "bytes": 13614,
-      "sha256": "5f72b262c3a2f442132b86b5002c144f3aac2143f02204312a84cadefea88576"
+      "bytes": 13646,
+      "sha256": "f116171a4a1ec5fe9efc055134b2db509ddb94c54a2405118860d557de06b1c4"
     },
     "assemblies/R30-serviceable/MOUNTING_AUDIT.zh-CN.md": {
-      "bytes": 11765,
-      "sha256": "785c4681c593a55a18e67abe109fc3afa66d57b13cd0b25f388ab4ad0dfce5d5"
+      "bytes": 11809,
+      "sha256": "ce3182c6d21bea41d159a88336cc198747108935200e9173f98562849d440def"
     },
     "assemblies/R30-serviceable/OPTICAL_MOUNTS.md": {
       "bytes": 7875,
@@ -8116,6 +8116,34 @@
     "assemblies/R30-serviceable/evidence/H02/tight-return-self-and-mesh-qa.json": {
       "bytes": 4395,
       "sha256": "bdeef367957665d37d556fc06d1c63285cfe35816093b4b3862735cbaffea9b0"
+    },
+    "assemblies/R30-serviceable/evidence/H03/executed-orientation-probe.py": {
+      "bytes": 5648,
+      "sha256": "1517dd5a47af964996cdfbbcbd1b07b5bdf23ba391bf1bcc1501fe1bd477e7b8"
+    },
+    "assemblies/R30-serviceable/evidence/H03/executed-route-search.py": {
+      "bytes": 1781,
+      "sha256": "c8ecdc8548cfd0d6a5f2af82ebd4c028760266dc4cd33ac677b05380ef15044c"
+    },
+    "assemblies/R30-serviceable/evidence/H03/orientation-status.json": {
+      "bytes": 82,
+      "sha256": "dc89de48cfc7a5c6c9595423abd036a24db0f1f3ebc5d9e77089cabb177d0804"
+    },
+    "assemblies/R30-serviceable/evidence/H03/qa.json": {
+      "bytes": 652,
+      "sha256": "b17cc9b310686724c307c8ed016703b1f6b9e2dae516f5882c326ac90bbd3d41"
+    },
+    "assemblies/R30-serviceable/evidence/H03/search.json": {
+      "bytes": 2146,
+      "sha256": "6cd049363b49439d69b513d8a4f0e1f237588835852a37eda337f8a796836927"
+    },
+    "assemblies/R30-serviceable/evidence/H03/voice-orientations.json": {
+      "bytes": 6309,
+      "sha256": "0f552582cee11a1578057b5b53d4ccb70486f53b3dada396c7bd235632558561"
+    },
+    "assemblies/R30-serviceable/evidence/H03/voice-payload-index.json": {
+      "bytes": 183346,
+      "sha256": "779031ebc19ec446fb97f0e9fd1e2482fbc3640678975fd9cd7e0f255e1cf492"
     },
     "assemblies/R30-serviceable/evidence/archive-integrity.json": {
       "bytes": 432,
@@ -10630,8 +10658,8 @@
       "sha256": "dbf072075a014e3f5ff0f4d7f962bff7b90ae1c376017128dfc10db83c526736"
     },
     "tools/AgentDockCAD/AgentDockCAD.py": {
-      "bytes": 33968,
-      "sha256": "6817592a711040d5d3b67d18fb4cf26f3321df053125116851216ab3e0d51dad"
+      "bytes": 34081,
+      "sha256": "e3d946a6413be2abdf5266fca08e69f80d06f64c33e41fda35c8604cc1f59a34"
     },
     "tools/AgentDockCAD/lib/AgentDockR01.py": {
       "bytes": 74833,
@@ -10792,6 +10820,10 @@
     "tools/AgentDockCAD/lib/r30_verify.py": {
       "bytes": 3853,
       "sha256": "4795957389e2a1ccdefcd7ace838dd25977d910473d028a2eff7a4eddeb539d8"
+    },
+    "tools/AgentDockCAD/lib/r30_voice_orientation_probe.py": {
+      "bytes": 5753,
+      "sha256": "9883aaac09a7ae4a5537743b7abbd88e2484f2f6418620075823fa0ffc5313aa"
     },
     "tools/AgentDockCAD/lib/revision_copy.py": {
       "bytes": 5068,

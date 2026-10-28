@@ -1,0 +1,85 @@
+{
+  "source": "R30-A40",
+  "main_mouth_mm": [
+    107.4,
+    40.0,
+    12.7
+  ],
+  "width_reserve_mm": 16,
+  "minimum_radius_mm": 4,
+  "maximum_length_screen_mm": 131,
+  "required_bounds": {
+    "xmin": 98,
+    "ymin": 2,
+    "zmin": 4,
+    "zmax": 67
+  },
+  "method": "Finite discrete developable-cylinder family and basic feasible solutions; bounds sampled at 121 stations and 3 across-width positions. Not a global feasibility proof or collision acceptance.",
+  "stats": [
+    {
+      "orientation": "original",
+      "folds": 1,
+      "frame_sequences": 2,
+      "solutions_up_to_180mm": 0,
+      "minimum_length_mm": null,
+      "bounded_solutions_up_to_131mm": 0
+    },
+    {
+      "orientation": "original",
+      "folds": 2,
+      "frame_sequences": 0,
+      "solutions_up_to_180mm": 0,
+      "minimum_length_mm": null,
+      "bounded_solutions_up_to_131mm": 0
+    },
+    {
+      "orientation": "original",
+      "folds": 3,
+      "frame_sequences": 64,
+      "solutions_up_to_180mm": 6,
+      "minimum_length_mm": 174.32905094212117,
+      "bounded_solutions_up_to_131mm": 0
+    },
+    {
+      "orientation": "original",
+      "folds": 4,
+      "frame_sequences": 64,
+      "solutions_up_to_180mm": 24,
+      "minimum_length_mm": 168.75825461532625,
+      "bounded_solutions_up_to_131mm": 0
+    },
+    {
+      "orientation": "clockwise90",
+      "folds": 1,
+      "frame_sequences": 0,
+      "solutions_up_to_180mm": 0,
+      "minimum_length_mm": null,
+      "bounded_solutions_up_to_131mm": 0
+    },
+    {
+      "orientation": "clockwise90",
+      "folds": 2,
+      "frame_sequences": 0,
+      "solutions_up_to_180mm": 0,
+      "minimum_length_mm": null,
+      "bounded_solutions_up_to_131mm": 0
+    },
+    {
+      "orientation": "clockwise90",
+      "folds": 3,
+      "frame_sequences": 48,
+      "solutions_up_to_180mm": 0,
+      "minimum_length_mm": null,
+      "bounded_solutions_up_to_131mm": 0
+    },
+    {
+      "orientation": "clockwise90",
+      "folds": 4,
+      "frame_sequences": 64,
+      "solutions_up_to_180mm": 0,
+      "minimum_length_mm": null,
+      "bounded_solutions_up_to_131mm": 0
+    }
+  ],
+  "candidates": []
+}

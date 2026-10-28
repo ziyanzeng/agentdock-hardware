@@ -1,0 +1,286 @@
+{
+  "source": "assemblies/R30-serviceable/native/AgentDock_R30_A40_NoLightGuides.f3d",
+  "source_sha256": "518c4b5323ce7ed1b2d39a97799e69ef4d4d5db63756cf290df816ce101dc0de",
+  "cloud_version": 1,
+  "payload_bodies": 679,
+  "orientations": [
+    {
+      "angle_deg": 0,
+      "static_hits": [],
+      "connectors": [
+        {
+          "connector": "VOICE_J1",
+          "mouth_mm": [
+            167.0,
+            11.6,
+            14.7
+          ],
+          "outward": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "width_vector": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "tail_hits": [],
+          "finger_hits_covers_removed": [
+            {
+              "a": "reserve",
+              "b": "AD-R30A34_BRIDGE_L_S2:1/BRIDGE_L_S2",
+              "mm3": 110.69999999999895,
+              "bounds": {
+                "min": [
+                  156.45,
+                  5.500000000000003,
+                  15.8
+                ],
+                "max": [
+                  158.49999999999997,
+                  8.5,
+                  33.8
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "connector": "VOICE_J9",
+          "mouth_mm": [
+            196.4,
+            38.0,
+            14.7
+          ],
+          "outward": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "width_vector": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "tail_hits": [],
+          "finger_hits_covers_removed": []
+        }
+      ]
+    },
+    {
+      "angle_deg": -90,
+      "static_hits": [],
+      "connectors": [
+        {
+          "connector": "VOICE_J1",
+          "mouth_mm": [
+            137.6,
+            41.0,
+            14.7
+          ],
+          "outward": [
+            -1.0,
+            -0.0,
+            0.0
+          ],
+          "width_vector": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "tail_hits": [],
+          "finger_hits_covers_removed": []
+        },
+        {
+          "connector": "VOICE_J9",
+          "mouth_mm": [
+            164.0,
+            11.6,
+            14.7
+          ],
+          "outward": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "width_vector": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "tail_hits": [],
+          "finger_hits_covers_removed": [
+            {
+              "a": "reserve",
+              "b": "AD-R30A34_BRIDGE_L_S2:1/BRIDGE_L_S2",
+              "mm3": 2.6999999999994597,
+              "bounds": {
+                "min": [
+                  158.45000000000002,
+                  5.500000000000003,
+                  15.8
+                ],
+                "max": [
+                  158.49999999999997,
+                  8.5,
+                  33.8
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "angle_deg": 90,
+      "static_hits": [],
+      "connectors": [
+        {
+          "connector": "VOICE_J1",
+          "mouth_mm": [
+            196.4,
+            41.0,
+            14.7
+          ],
+          "outward": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "width_vector": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "tail_hits": [],
+          "finger_hits_covers_removed": [
+            {
+              "a": "reserve",
+              "b": "AD-R30A34_GUIDE_S2:1/GUIDE_S2",
+              "mm3": 3.7620000000001004,
+              "bounds": {
+                "min": [
+                  193.2,
+                  30.45,
+                  32.0
+                ],
+                "max": [
+                  197.0,
+                  31.0,
+                  33.8
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "connector": "VOICE_J9",
+          "mouth_mm": [
+            170.0,
+            70.4,
+            14.7
+          ],
+          "outward": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "width_vector": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "tail_hits": [],
+          "finger_hits_covers_removed": []
+        }
+      ]
+    },
+    {
+      "angle_deg": 180,
+      "static_hits": [],
+      "connectors": [
+        {
+          "connector": "VOICE_J1",
+          "mouth_mm": [
+            167.0,
+            70.4,
+            14.7
+          ],
+          "outward": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "width_vector": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "tail_hits": [
+            {
+              "a": "reserve",
+              "b": "AD-R30A34_BRIDGE_L_S2:1/BRIDGE_L_S2",
+              "mm3": 1.5750000000000262,
+              "bounds": {
+                "min": [
+                  159.0,
+                  71.5,
+                  14.524999999999999
+                ],
+                "max": [
+                  160.0,
+                  76.0,
+                  14.875
+                ]
+              }
+            }
+          ],
+          "finger_hits_covers_removed": [
+            {
+              "a": "reserve",
+              "b": "AD-R30A34_BRIDGE_L_S2:1/BRIDGE_L_S2",
+              "mm3": 287.54999999999995,
+              "bounds": {
+                "min": [
+                  156.45,
+                  71.5,
+                  15.8
+                ],
+                "max": [
+                  160.0,
+                  76.0,
+                  33.8
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "connector": "VOICE_J9",
+          "mouth_mm": [
+            137.6,
+            44.0,
+            14.7
+          ],
+          "outward": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "width_vector": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "tail_hits": [],
+          "finger_hits_covers_removed": []
+        }
+      ]
+    }
+  ],
+  "superseded_mic_ribbon_excluded": true,
+  "source_modified": false,
+  "physical_validation": false,
+  "scope": "Static BRep intersections and nominal tail/finger reservations only. No harness, actuator sweep, rotation-in-place or printed-fit acceptance."
+}

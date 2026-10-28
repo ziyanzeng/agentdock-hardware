@@ -32,6 +32,8 @@ def run_mode(mode):
   load('cloud_sync').close_launcher(A.APP,require_empty=False)
   if A.APP.documents.count:save_and_close_session()
   mod=load('r30_remove_optics');mod.run(globals());return
+ if mode=='r29_r30_voice_orientation_probe':
+  mod=load('r30_voice_orientation_probe');mod.run(globals());return
  if mode=='r29_r30_ffc_motion_check':
   mod=load('r30_ffc_motion_check');mod.run(globals());return
  if mode=='r29_r30_ffc_route_review':

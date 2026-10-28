@@ -54,7 +54,7 @@ The inventory uses IDs with the `M30-` prefix, e.g. `M30-F08`. Reading each row 
 5. **M30-I05 / hardware and harnesses:** place remaining pins/fasteners; test driver/tool and finger access. Route both FFCs and all NFC/motor/Hall/selector/USB/service leads, with strain relief. Re-run cover and control checks.
 6. **M30-I06 / manufacture:** review every changed part's orientation, support removal, fastener reduction and load path. Print catch/glue/fit coupons before whole-shell slicing; record measured failures. Finish modest base/button chamfers after functional edges are fixed.
 
-The expected assembly order is: join the base → fit mainboard nuts/PCB → assemble controls and flip modules separately → seat removable B3 modules → complete optics/readers/drivers and harnesses → calibrate/test → fit independent covers → feet. A34 makes mainboard service explicit; unresolved physical and harness interfaces still prevent installation acceptance.
+The expected assembly order is: join the base → fit mainboard nuts/PCB → assemble controls and flip modules separately → seat removable B3 modules → fit Voice PCB/readers/drivers and harnesses → calibrate/test → fit independent covers → feet. A40 has no optical assembly step. A34 makes mainboard service explicit; unresolved physical and harness interfaces still prevent installation acceptance.
 
 A36 full flip-base interface and remaining fabrication limits: [FLIP_MOUNTS](FLIP_MOUNTS.md). The mounting audit remains open.
 

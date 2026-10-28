@@ -24,3 +24,7 @@ Tom subsequently rejects light pipes and permits external status lamps only wher
 ## Remaining work
 
 Qualify real FFC engagement/radius/pin mapping/retention and the rest of the harnesses; measure actual printed joints, switches, hardware and acoustics. Regenerate the right-front-cover slice before printing A40. R29/S01 and P02 packages are unchanged. No whole-device printing, physical acceptance or electrical release occurred. Continue on the one authorized CAD branch with independently named current-only native files.
+
+## Continuation: H03 orientation investigation
+
+After A40, tested 0/−90/+90/180° Voice placement using temporary copies of all 679 PCB/electronics bodies (51 roots). Static bodies clear in all four placements, but connector operation dependencies differ; the 180° J1 tail intersects a support. A restricted one-to-four-bend search found no ≤131 mm main ribbon route for either original or clockwise placement. This negative search is not a global feasibility proof. Retained A40 rather than publishing an unverified rotated revision. See the [H03 addendum](../../cad/assemblies/R30-serviceable/HARNESS_INTERFACES.md#h03-continuation--orientation-study-2026-10-28). Source archive unchanged, no new native, no remaining open Fusion document. Corrected the current assembly sequence to omit retired optical work. Harness routing/retention remains open.
