@@ -1,0 +1,156 @@
+{
+  "revision": "R30-A29",
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A25_ReaderMounts.f3d",
+  "rods": [
+    {
+      "ref": "D1",
+      "signal": "SLOT1",
+      "start_mm": [
+        151,
+        69,
+        16
+      ],
+      "window_center_mm": [
+        151,
+        69,
+        68.8
+      ],
+      "rod_end_center_z_mm": 66.5,
+      "rod_length_mm": 50.5,
+      "nominal_diameter_mm": 3.175,
+      "supplier_diameter_tolerance_mm": 0.254,
+      "max_diameter_mm": 3.429,
+      "axis_unit_vector": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "D2",
+      "signal": "SLOT2",
+      "start_mm": [
+        166,
+        69,
+        16
+      ],
+      "window_center_mm": [
+        166,
+        69,
+        68.8
+      ],
+      "rod_end_center_z_mm": 66.5,
+      "rod_length_mm": 50.5,
+      "nominal_diameter_mm": 3.175,
+      "supplier_diameter_tolerance_mm": 0.254,
+      "max_diameter_mm": 3.429,
+      "axis_unit_vector": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "D3",
+      "signal": "SLOT3",
+      "start_mm": [
+        181,
+        69,
+        16
+      ],
+      "window_center_mm": [
+        181,
+        69,
+        68.8
+      ],
+      "rod_end_center_z_mm": 66.5,
+      "rod_length_mm": 50.5,
+      "nominal_diameter_mm": 3.175,
+      "supplier_diameter_tolerance_mm": 0.254,
+      "max_diameter_mm": 3.429,
+      "axis_unit_vector": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "ref": "D4",
+      "signal": "REC",
+      "start_mm": [
+        186,
+        59,
+        16
+      ],
+      "window_center_mm": [
+        196,
+        69,
+        68.8
+      ],
+      "rod_end_center_z_mm": 66.5,
+      "rod_length_mm": 52.28006563553484,
+      "nominal_diameter_mm": 3.175,
+      "supplier_diameter_tolerance_mm": 0.254,
+      "max_diameter_mm": 3.429,
+      "axis_unit_vector": [
+        0.18294533151643572,
+        0.18294533151643572,
+        0.9659513504067806
+      ]
+    },
+    {
+      "ref": "D7",
+      "signal": "VALID",
+      "start_mm": [
+        152,
+        28,
+        16
+      ],
+      "window_center_mm": [
+        140,
+        69,
+        68.8
+      ],
+      "rod_end_center_z_mm": 66.5,
+      "rod_length_mm": 64.95934708384513,
+      "nominal_diameter_mm": 3.175,
+      "supplier_diameter_tolerance_mm": 0.254,
+      "max_diameter_mm": 3.429,
+      "axis_unit_vector": [
+        -0.17668392991171297,
+        0.6036700938650192,
+        0.7774092916115369
+      ]
+    }
+  ],
+  "source_LED_map": {
+    "D1": "SLOT1_LED",
+    "D2": "SLOT2_LED",
+    "D3": "SLOT3_LED",
+    "D4": "REC_LED",
+    "D7": "VALID"
+  },
+  "concealed": [
+    "D5 QUAL",
+    "D6 HEARTBEAT",
+    "mainboard diagnostic/power LEDs"
+  ],
+  "receiver_count": 3,
+  "receiver_fasteners": "share Voice A original four mounting holes; rear two M2.5x12, front-left M2.5x16, front-right M2.5x10",
+  "nut": "M2.5 AF5 x 2; open-ended 5.4 x 2.4 pockets",
+  "source_CAD_PCB_top_z_mm": 13.51,
+  "nominal_PCB_thickness_mm": 1.6,
+  "CAD_substrate_thickness_mm": 1.51,
+  "original_five_front_holes_filled": true,
+  "cover_window_seat_z_mm": 68.8,
+  "window_length_mm": 3.2,
+  "window_counterbore_mm": 3.8,
+  "through_aperture_mm": 2.8,
+  "rod_retention": "annular bottom seats; neutral-cure electronics-compatible opaque adhesive only in upper cup recess; exact adhesive not yet selected",
+  "window_retention": "bottom annular seats and small perimeter adhesive bead; cover carries only five short windows",
+  "optical_break": "rods remain base/PCB mounted; air gap to cover windows; no optical cable crosses cover",
+  "physical_validation": false,
+  "optical_efficiency_or_crosstalk_validated": false,
+  "print_release": false,
+  "whole_objective_complete": false
+}

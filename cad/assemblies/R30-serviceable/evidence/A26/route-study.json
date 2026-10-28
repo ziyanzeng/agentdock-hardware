@@ -1,0 +1,184 @@
+{
+  "source": "assemblies/R30-serviceable/native/AgentDock_R30_A25_ReaderMounts.f3d",
+  "routes": [
+    {
+      "ref": "D1",
+      "signal": "SLOT1",
+      "source_native": "AD-PCB-VOICE_R04_ACTUAL:1+LED_0805_2012Metric (4):1/\u5b9e\u4f531",
+      "source_bounds": {
+        "min": [
+          150.0,
+          68.375,
+          13.594999999999999
+        ],
+        "max": [
+          152.0,
+          69.625,
+          14.695
+        ]
+      },
+      "rod_start_mm": [
+        151,
+        69,
+        16
+      ],
+      "rod_end_mm": [
+        151,
+        66,
+        71.8
+      ],
+      "rod_plus_sleeve_diameter_mm": 3.4,
+      "length_mm": 55.88058696900024,
+      "rod_hits_except_reworked_cover": [],
+      "pickup_outer_reserve_hits": []
+    },
+    {
+      "ref": "D2",
+      "signal": "SLOT2",
+      "source_native": "AD-PCB-VOICE_R04_ACTUAL:1+LED_0805_2012Metric (2):1/\u5b9e\u4f531",
+      "source_bounds": {
+        "min": [
+          165.0,
+          68.375,
+          13.594999999999999
+        ],
+        "max": [
+          167.0,
+          69.625,
+          14.695
+        ]
+      },
+      "rod_start_mm": [
+        166,
+        69,
+        16
+      ],
+      "rod_end_mm": [
+        166,
+        66,
+        71.8
+      ],
+      "rod_plus_sleeve_diameter_mm": 3.4,
+      "length_mm": 55.88058696900024,
+      "rod_hits_except_reworked_cover": [],
+      "pickup_outer_reserve_hits": []
+    },
+    {
+      "ref": "D3",
+      "signal": "SLOT3",
+      "source_native": "AD-PCB-VOICE_R04_ACTUAL:1+LED_0805_2012Metric (6):1/\u5b9e\u4f531",
+      "source_bounds": {
+        "min": [
+          180.0,
+          68.375,
+          13.594999999999999
+        ],
+        "max": [
+          182.0,
+          69.625,
+          14.695
+        ]
+      },
+      "rod_start_mm": [
+        181,
+        69,
+        16
+      ],
+      "rod_end_mm": [
+        181,
+        66,
+        71.8
+      ],
+      "rod_plus_sleeve_diameter_mm": 3.4,
+      "length_mm": 55.88058696900024,
+      "rod_hits_except_reworked_cover": [
+        {
+          "a": "D3",
+          "b": "AD-R30_B3_S2_WIRE_pair_clearance_-1.27:1/B3_S2_WIRE_pair_clearance_-1.27",
+          "mm3": 1.825761600766808
+        },
+        {
+          "a": "D3",
+          "b": "AD-R30_B3_S2_WIRE_pair_clearance_1.27:1/B3_S2_WIRE_pair_clearance_1.27",
+          "mm3": 0.0020208395214274403
+        }
+      ],
+      "pickup_outer_reserve_hits": []
+    },
+    {
+      "ref": "D4",
+      "signal": "REC",
+      "source_native": "AD-PCB-VOICE_R04_ACTUAL:1+LED_0805_2012Metric (7):1/\u5b9e\u4f531",
+      "source_bounds": {
+        "min": [
+          185.0,
+          58.37499999999999,
+          13.594999999999999
+        ],
+        "max": [
+          187.0,
+          59.62499999999999,
+          14.695
+        ]
+      },
+      "rod_start_mm": [
+        186,
+        59,
+        16
+      ],
+      "rod_end_mm": [
+        196,
+        66,
+        71.8
+      ],
+      "rod_plus_sleeve_diameter_mm": 3.4,
+      "length_mm": 57.11952380753887,
+      "rod_hits_except_reworked_cover": [],
+      "pickup_outer_reserve_hits": []
+    },
+    {
+      "ref": "D7",
+      "signal": "VALID",
+      "source_native": "AD-PCB-VOICE_R04_ACTUAL:1+LED_0805_2012Metric (5):1/\u5b9e\u4f531",
+      "source_bounds": {
+        "min": [
+          151.0,
+          27.375,
+          13.594999999999999
+        ],
+        "max": [
+          153.0,
+          28.625,
+          14.695
+        ]
+      },
+      "rod_start_mm": [
+        152,
+        28,
+        16
+      ],
+      "rod_end_mm": [
+        140,
+        66,
+        71.8
+      ],
+      "rod_plus_sleeve_diameter_mm": 3.4,
+      "length_mm": 68.56850589009505,
+      "rod_hits_except_reworked_cover": [],
+      "pickup_outer_reserve_hits": []
+    }
+  ],
+  "output_rail_reserve_hits": [
+    {
+      "a": "output_rail_reserve",
+      "b": "AD-R30_BUTTON_BRIDGE_L_S2:1/BUTTON_BRIDGE_L_S2",
+      "mm3": 80.0000000000005
+    },
+    {
+      "a": "output_rail_reserve",
+      "b": "AD-R30A19_REC_SUPPORT_BRIDGE:1/REC_SUPPORT_BRIDGE",
+      "mm3": 47.99999999999985
+    }
+  ],
+  "note": "Read-only coarse fit probes; no printed mounting, optical efficiency or actual rod material/diameter qualified."
+}

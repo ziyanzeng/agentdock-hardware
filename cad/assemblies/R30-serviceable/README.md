@@ -1,8 +1,12 @@
-# R30 — serviceable assembly, A25
+# R30 — serviceable assembly, A29
 
-[中文](README.zh-CN.md) · [A25 native](native/AgentDock_R30_A25_ReaderMounts.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A29 native](native/AgentDock_R30_A29_LightGuides.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A25 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A29 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+
+## A29 optics and Voice A retention
+
+Five floating stubs are replaced by straight clear rods, three short receivers sharing PCB mounting holes and five short front-cover windows. Air gaps separate the cover from long rods. All four board fixations are modeled. 519 service poses, 132 cover poses and 396 control poses pass; front-wall MIC and cable reserve remain intact. Optical/printed performance and actual plugs remain unqualified. See [optical assembly notes](OPTICAL_MOUNTS.md) and [A29 evidence](evidence/A29/).
 
 ## A25 reader docks
 
@@ -94,6 +98,6 @@ The short sealed route follows the direction of [PUI's application guide, pp. 3�
 
 ## Open work and storage
 
-The whole mounting/manufacturing objective remains open: REC harness/calibration; five complete optical paths; reader retention and driver lot/print qualification; actual harnesses/contact mapping; Hall tooling and magnetic-gap tests; complete flip dynamics; orientation/support removal; joint stiffness/fit/fatigue; thermal, RF and acoustic tests. The largest right rear panel extends about 248 mm along X before brim/support/orientation allowances, so it is not automatically qualified for a nominal 256 mm bed. No R30 slicing or print release is claimed. R29/S01 is unchanged.
+The whole mounting/manufacturing objective remains open: REC harness/calibration; optical material/adhesive/brightness and printed qualification; reader retention and driver lot/print qualification; actual harnesses/contact mapping; Hall tooling and magnetic-gap tests; complete flip dynamics; orientation/support removal; joint stiffness/fit/fatigue; thermal, RF and acoustic tests. The largest right rear panel extends about 248 mm along X before brim/support/orientation allowances, so it is not automatically qualified for a nominal 256 mm bed. No R30 slicing or print release is claimed. R29/S01 is unchanged.
 
 `r29_r30_shell_build/check` maintain A14 and refuse native overwrite. `r29_r30_frontmic_build/check` maintain A15 from the hash/cloud-version-guarded A14 parent. Exact executed sources, failed attempts and raw checks are retained by revision. Models are native direct B-Rep, not a fully constrained parametric timeline. Save/verify/close each temporary document. Maintain Git/LFS on `cad/mechanical-design` and completed private Fusion records in `AgentDock/CAD Review`; ordinary pushes have standing user authorization. Neither synchronization nor CAD checks establish physical acceptance.

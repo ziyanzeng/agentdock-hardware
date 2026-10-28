@@ -1,0 +1,50 @@
+{
+  "samples": [
+    {
+      "axis": [
+        141,
+        15
+      ],
+      "driver": "H2 nominal 2.4 mm circular envelope; 7.5 mm short/25 mm long arm toward front",
+      "hits": [
+        {
+          "a": "L_key",
+          "b": "AD-R30A29_BASE_R:1/BASE_R",
+          "mm3": 14.476458947742422
+        }
+      ]
+    },
+    {
+      "axis": [
+        141,
+        67
+      ],
+      "driver": "H2 nominal 2.4 mm circular envelope; 7.5 mm short/25 mm long arm toward front",
+      "hits": []
+    },
+    {
+      "axis": [
+        193,
+        67
+      ],
+      "driver": "H2 nominal 2.4 mm circular envelope; 7.5 mm short/25 mm long arm toward front",
+      "hits": []
+    },
+    {
+      "axis": [
+        193,
+        15
+      ],
+      "driver": "H2 nominal 2.4 mm circular envelope; 7.5 mm short/25 mm long arm toward front",
+      "hits": [
+        {
+          "a": "L_key",
+          "b": "AD-R30A29_BASE_R:1/BASE_R",
+          "mm3": 14.476458947742424
+        }
+      ]
+    }
+  ],
+  "pass": false,
+  "actual_key_and_rotation_arc_not_qualified": true
+}

@@ -4,7 +4,7 @@
 
 项目：**AgentDock → CAD Review**。Git 长期分支：`cad/mechanical-design`。以下链接需使用有项目权限的 Autodesk 账号打开；没有启用公开分享。模型状态见对应设计 README，上传不等于物理验收。
 
-已同步 92 份有名称的原生模型，其中 11 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
+已同步 96 份有名称的原生模型，其中 12 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
 
 [完整路径、哈希与云端 ID](registry/fusion-cloud-map.json) · [同步流程](SYNC_POLICY.zh-CN.md)
 
@@ -102,3 +102,7 @@
 | AgentDock_R30_A23_ReaderMounts | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTk41ZU5rUVBRNHVPT0IzRDktWHBZdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOk5OOEFFdHJvUkstZTdmbF9TWUxDSHc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A23_ReaderMounts.f3d) | 上传/云端处理完成 |
 | AgentDock_R30_A24_ReaderMounts | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTk41ZU5rUVBRNHVPT0IzRDktWHBZdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmxkNTJOaXRSUVptZkx4a0FoeWFheEE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A24_ReaderMounts.f3d) | 上传/云端处理完成 |
 | AgentDock_R30_A25_ReaderMounts | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOkpta3ZKdkFhVHktMkZ3N0dhUXRTa2c) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A25_ReaderMounts.f3d) | 云端重开摘要一致 |
+| rejected-003156 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uNTFmb1hwc3JTZVM3ZVl3MzZ5ZE40QQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnB6NDBzT0Z6U1I2OGU4NGFlTXdpbFE) | [native](assemblies/R30-serviceable/evidence/A26/rejected-003156.f3d) | 上传/云端处理完成 |
+| rejected-003329 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uWU1CQkQtOVdTU20wOFA2TDQ5R1JGdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOk5EZ20wSTJ3VGppYkJPZ2NtZl85d2c) | [native](assemblies/R30-serviceable/evidence/A27/rejected-003329.f3d) | 上传/云端处理完成 |
+| AgentDock_R30_A28_LightGuides | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTk41ZU5rUVBRNHVPT0IzRDktWHBZdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlp6Tm1EcWFoU0JpZDhpWElBTC1pT2c) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A28_LightGuides.f3d) | 上传/云端处理完成 |
+| AgentDock_R30_A29_LightGuides | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlRjRF9hcm5NU3NXaWVzSkk3VGlmcnc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A29_LightGuides.f3d) | 云端重开摘要一致 |

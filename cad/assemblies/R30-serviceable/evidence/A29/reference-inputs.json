@@ -1,0 +1,61 @@
+{
+  "checked_utc": "2026-10-28T00:41:12.447144+00:00",
+  "source_worktree": "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware-worktrees/prototype2-modular-voice",
+  "files": [
+    {
+      "path": "pcb/prototype2/voice-a/voice-a.kicad_pcb",
+      "sha256": "50aaa762d045544cd79012d9f1cd24494dfefd61781234fb911ae1817ffebde7"
+    },
+    {
+      "path": "pcb/prototype2/voice-a/voice-a.kicad_sch",
+      "sha256": "842984eb92dd6d1133272cb83874e397700e7feac49ec6d8ad0b6514783e2815"
+    },
+    {
+      "path": "bom/prototype2/voice-a.json",
+      "sha256": "acbfa3899e80508bc56d083bb6e7ef1dd6d3ef611ac90486315d9da05c9b3b70"
+    },
+    {
+      "path": "tools/prototype2/initialize.py",
+      "sha256": "4d2924e8c8aec03bbadda602862f54d267ad70d18943bbe9a649bbd109c67073"
+    }
+  ],
+  "LED_map": {
+    "D1": "SLOT1_LED",
+    "D2": "SLOT2_LED",
+    "D3": "SLOT3_LED",
+    "D4": "REC_LED",
+    "D7": "VALID"
+  },
+  "concealed": [
+    "D5 QUAL",
+    "D6 HEARTBEAT",
+    "mainboard LEDs"
+  ],
+  "LED_MPN": "LTST-C170KGKT",
+  "native_LED_geometry": "generic KiCad LED_0805 reference, not authenticated exact supplier model",
+  "supplier_inputs": [
+    {
+      "url": "https://www.usplastic.com/catalog/item.aspx?itemid=37949",
+      "item": "44651 / 5502",
+      "nominal_diameter_mm": 3.175,
+      "diameter_tolerance_mm": 0.254,
+      "material": "clear extruded acrylic",
+      "optical_performance": "not characterized for this assembly",
+      "purchase": false
+    },
+    {
+      "url": "https://www.westfieldfasteners.co.uk/Datasheets/ScrewBolt_SHCap_M.pdf",
+      "input": "DIN912 M2.5: pitch .45, head D4.5 x2.5, H2 socket"
+    },
+    {
+      "url": "https://www.westfieldfasteners.co.uk/Datasheets/Nut_Hex_M.pdf",
+      "input": "DIN934 M2.5: AF5; minimum thickness1.75; modeled envelope thickness2 must be checked against selected lot"
+    },
+    {
+      "url": "https://optoelectronics.liteon.com/upload/download/DS22-2000-073/LTST-C170KGKT.PDF",
+      "retrieval": "direct request timed out; no intensity claim accepted"
+    }
+  ],
+  "adhesive": "exact opaque electronics-compatible neutral-cure product, PMMA/printed-polymer compatibility and cure not yet selected",
+  "print_release": false
+}

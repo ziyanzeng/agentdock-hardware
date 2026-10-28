@@ -1,9 +1,9 @@
 {
-  "revision": "R30-A25",
-  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A25_ReaderMounts.f3d",
-  "assembly_sha256": "10d2b16eafcb2c66d4856197f27d91a3ce3f5594df28184808a4137350acca79",
+  "revision": "R30-A29",
+  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A29_LightGuides.f3d",
+  "assembly_sha256": "f2bfcf37345721ef4ba9bfe8ffad4cac19a13b44037aeecac4a7c395342ec55d",
   "assembly_status": "review_candidate_not_print_release",
-  "inventory": "assemblies/R30-serviceable/evidence/A25/output-inventory.json",
+  "inventory": "assemblies/R30-serviceable/evidence/A29/output-inventory.json",
   "conditional_print_package": "deliverables/AgentDock_R29_S01_P1S_PLA_04.zip",
   "whole_objective_complete": false,
   "physical_validation": false,
@@ -13,6 +13,7 @@
     "M30-U08: loaded support/flushness validation",
     "M30-U09: final FFC contact map, seal/preload and acoustic tests",
     "M30-I01: REC harness, stop calibration/locking, return and printed clip tests",
-    "M30-I04: reader actual-lot/antenna/edge/connector fit; driver actual-lot, plug/hand access and printed retention qualification"
+    "M30-I04: reader actual-lot/antenna/edge/connector fit; driver actual-lot, plug/hand access and printed retention qualification",
+    "M30-I03: optical material/end finishing/adhesive, actual connector and tool fit, brightness/crosstalk and printed mounting qualification"
   ]
 }

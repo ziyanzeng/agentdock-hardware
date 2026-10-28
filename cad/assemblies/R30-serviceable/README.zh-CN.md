@@ -1,8 +1,12 @@
-# R30 可维护总成 — A25
+# R30 可维护总成 — A29
 
-[English](README.md) · [A25 原生模型](native/AgentDock_R30_A25_ReaderMounts.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
+[English](README.md) · [A29 原生模型](native/AgentDock_R30_A29_LightGuides.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
 
-**A25 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+**A29 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+
+## A29 光路与 Voice A 固定
+
+五个悬空柱已改为五条透明直杆、三个共用 PCB 安装孔的短接收座和五个前盖短窗口；盖板与长杆通过空气间隙分离。四孔板固定已显式表示。519 个维护位置、132 个拆盖位置及 396 个控件位置通过；前壁麦克风及排线预留保持。光学/打印性能和真实接头仍待验证。见[光路装配说明](OPTICAL_MOUNTS.zh-CN.md)与 [A29 证据](evidence/A29/)。
 
 ## A25 读卡板背框
 

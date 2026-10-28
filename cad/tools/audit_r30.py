@@ -13,6 +13,10 @@ raw = json.loads(source.read_text())
 # IDs point to the bilingual installation audit. None implies a physical test pass.
 def family(row):
     name = row['path']
+    if name.startswith('AD-R30A29_BASE_'): return 'M30-F02'
+    if name.startswith('AD-R30A29_FRONT_'): return 'M30-F01'
+    if name.startswith('AD-R30A29_VOICE_'): return 'M30-F14'
+    if name.startswith('AD-R30A29_'): return 'M30-F08'
     if name.startswith(('AD-R30A14_FRONT_', 'AD-R30A14_REAR_')): return 'M30-F01'
     if name.startswith(('AD-R30A14_BASE_', 'AD-R30A15_BASE_')): return 'M30-F02'
     if name.startswith('AD-R30A25_N3_SLOT_'): return 'M30-F05'
