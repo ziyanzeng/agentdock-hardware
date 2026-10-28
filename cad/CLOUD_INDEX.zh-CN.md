@@ -4,7 +4,7 @@
 
 项目：**AgentDock → CAD Review**。Git 长期分支：`cad/mechanical-design`。以下链接需使用有项目权限的 Autodesk 账号打开；没有启用公开分享。模型状态见对应设计 README，上传不等于物理验收。
 
-已同步 108 份有名称的原生模型，其中 15 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
+已同步 115 份有名称的原生模型，其中 18 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
 
 [完整路径、哈希与云端 ID](registry/fusion-cloud-map.json) · [同步流程](SYNC_POLICY.zh-CN.md)
 
@@ -118,3 +118,10 @@
 | rejected-024332 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28ubzlOQmFsRkdUZW1BMWVGZ2wtNjAxZw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlNwaENGbzN0VEctWHA4TmpyNzNHS3c) | [native](assemblies/R30-serviceable/evidence/A36/rejected-024332.f3d) | 上传/云端处理完成 |
 | rejected-024942 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28ubzlOQmFsRkdUZW1BMWVGZ2wtNjAxZw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnZyMDNtakoyUWp1cFA5aDl5S005dUE) | [native](assemblies/R30-serviceable/evidence/A36/rejected-024942.f3d) | 上传/云端处理完成 |
 | rejected-025418 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28ubzlOQmFsRkdUZW1BMWVGZ2wtNjAxZw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOkF3dVByaHlYUVlDTHF5VmUwYmRrR0E) | [native](assemblies/R30-serviceable/evidence/A36/rejected-025418.f3d) | 上传/云端处理完成 |
+| AgentDock_R30_A37_JoinedGuideCorners | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOk9TLU5nMHozU1IyeXBTY0FEXzdUaUE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A37_JoinedGuideCorners.f3d) | 云端重开摘要一致 |
+| rejected01 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uQWhLc0ZGOFNRZEd3Q2xjSFZmVS1Xdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOjFDLVE5ZHNQUmE2dXIxUmx2U0NkREE) | [native](assemblies/R30-serviceable/evidence/A37/rejected01.f3d) | 上传/云端处理完成 |
+| rejected-033312 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uQWhLc0ZGOFNRZEd3Q2xjSFZmVS1Xdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnNvUmZXRXpSUW9XclFjUGNfSzh1cGc) | [native](assemblies/R30-serviceable/evidence/A37/rejected-033312.f3d) | 上传/云端处理完成 |
+| AgentDock_P02_A37_mount_coupon | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28ublcyTElOU09RMHVxb0d2aDNWRlEtdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnZWVmRSUlVNU1dPMUdiTDN0TjcxMmc) | [native](prototypes/P02-flip-mount/native/AgentDock_P02_A37_mount_coupon.f3d) | 云端重开摘要一致 |
+| AgentDock_P02_A37_print_layout | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28ublcyTElOU09RMHVxb0d2aDNWRlEtdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOkJrUU1GeFhyUUhXYldMTU0zUGJNaGc) | [native](prototypes/P02-flip-mount/native/AgentDock_P02_A37_print_layout.f3d) | 云端重开摘要一致 |
+| AgentDock_P02_A36_mount_coupon | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTHpZalcyNXlSMnFrWXVYZnQ4eWdsZw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOkQwdTZtZ2hOU3ZLeWlqdGJOMldLZ3c) | [native](prototypes/P02-flip-mount/rejected-A36/native/AgentDock_P02_A36_mount_coupon.f3d) | 上传/云端处理完成 |
+| AgentDock_P02_A36_print_layout | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTHpZalcyNXlSMnFrWXVYZnQ4eWdsZw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnJxRkxnaXdGVGRLbkJocXZ6RFhTR0E) | [native](prototypes/P02-flip-mount/rejected-A36/native/AgentDock_P02_A36_print_layout.f3d) | 上传/云端处理完成 |

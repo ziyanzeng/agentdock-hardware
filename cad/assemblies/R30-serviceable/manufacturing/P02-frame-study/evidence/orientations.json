@@ -1,0 +1,174 @@
+{
+  "source": "assemblies/R30-serviceable/native/AgentDock_R30_A36_FlipMount.f3d",
+  "source_sha256": "6a70a741a3356295d45dab9595b96a0b564542b21ac11c4781e778f726112c6e",
+  "source_component": "AD-R30A16_FRAME_S1",
+  "source_volume_mm3": 38722.76810457389,
+  "source_modified": false,
+  "scale": 1,
+  "physical_validation": false,
+  "generator_sha256": "b51dcedb0f49814cbdb2ef8cf27a07f4e42b02107861444da1dbba6bdcf8fe64",
+  "orientations": [
+    {
+      "name": "Z_up",
+      "rotation_deg": 0,
+      "rotation_axis": [
+        1,
+        0,
+        0
+      ],
+      "translation_after_rotation_mm": [
+        -2.54999999999999,
+        -98.0,
+        -3.0000000000000004
+      ],
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          113.9,
+          71.49999999999999,
+          142.9500001192096
+        ]
+      },
+      "stl_sha256": "3bdb9cfd0c7b21947616767499272a3a5b4b85271f259776d2f77f3f9d82d0d6"
+    },
+    {
+      "name": "Z_down",
+      "rotation_deg": 180,
+      "rotation_axis": [
+        1,
+        0,
+        0
+      ],
+      "translation_after_rotation_mm": [
+        -2.54999999999999,
+        169.5,
+        145.9500001192096
+      ],
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          113.9,
+          71.49999999999999,
+          142.9500001192096
+        ]
+      },
+      "stl_sha256": "c32d3c147205bebab10f7dd2ccb937c2655b926563d23b38337749953dcb57b7"
+    },
+    {
+      "name": "Y_up",
+      "rotation_deg": 90,
+      "rotation_axis": [
+        1,
+        0,
+        0
+      ],
+      "translation_after_rotation_mm": [
+        -2.54999999999999,
+        145.9500001192096,
+        -98.0
+      ],
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          113.9,
+          142.95000011920962,
+          71.49999999999999
+        ]
+      },
+      "stl_sha256": "53164c879d7e110dfd5a493065504af11717fecb4d81c13c808dee097b2f0546"
+    },
+    {
+      "name": "Y_down",
+      "rotation_deg": -90,
+      "rotation_axis": [
+        1,
+        0,
+        0
+      ],
+      "translation_after_rotation_mm": [
+        -2.54999999999999,
+        -3.000000000000031,
+        169.5
+      ],
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          113.9,
+          142.9500001192096,
+          71.49999999999999
+        ]
+      },
+      "stl_sha256": "4ff065695d8d2f906f9bd8e2837f4cf36bf5d746702090b34f0992c030cb7a0b"
+    },
+    {
+      "name": "X_up",
+      "rotation_deg": -90,
+      "rotation_axis": [
+        0,
+        1,
+        0
+      ],
+      "translation_after_rotation_mm": [
+        145.95000011920962,
+        -98.0,
+        -2.549999999999991
+      ],
+      "bounds_mm": {
+        "min": [
+          1.7763568394002505e-14,
+          0.0,
+          0.0
+        ],
+        "max": [
+          142.95000011920965,
+          71.49999999999999,
+          113.90000000000002
+        ]
+      },
+      "stl_sha256": "71cbf25aa966dd99a39af221c73e04305783836a0ff7d2fb841f3761c3d29564"
+    },
+    {
+      "name": "X_down",
+      "rotation_deg": 90,
+      "rotation_axis": [
+        0,
+        1,
+        0
+      ],
+      "translation_after_rotation_mm": [
+        -3.000000000000006,
+        -98.0,
+        116.44999999999997
+      ],
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          142.9500001192096,
+          71.49999999999999,
+          113.89999999999999
+        ]
+      },
+      "stl_sha256": "ce53ae2271e97229ff57d7016b6b334529b814a56bf05f57e49a751bbf42267c"
+    }
+  ]
+}

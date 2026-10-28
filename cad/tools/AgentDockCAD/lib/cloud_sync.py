@@ -145,6 +145,10 @@ def run(ns, mode):
             verify(ns,status)
         elif mode == 'r29_cloud_verify_current':
             verify(ns,status,[json.loads((registry/'current-design.json').read_text())['assembly_native']])
+        elif mode == 'r29_cloud_verify_p02':
+            current=json.loads((registry/'current-design.json').read_text())['assembly_native']
+            coupon=json.loads((ns['CAD']/'prototypes/P02-flip-mount/evidence/design.json').read_text())
+            verify(ns,status,[current]+[r['path'] for r in coupon['natives']])
         else:
             raise ValueError(mode)
         status.write_text(json.dumps({'operation':mode,'state':'complete'},indent=2)+'\n')

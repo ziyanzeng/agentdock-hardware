@@ -1,0 +1,46 @@
+{
+  "pass": true,
+  "parts": [
+    {
+      "file": "P02_frame_foot.stl",
+      "sha256": "3e04eacd0671a76218e88291dd7696dc5a5938ba446192e1e764558a182b5041",
+      "triangles": 758,
+      "vertices": 379,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 16434.77379469066,
+      "min_mm": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "max_mm": [
+        113.4,
+        10.0,
+        71.5
+      ]
+    },
+    {
+      "file": "P02_base.stl",
+      "sha256": "82f6794994847f0a7632bd213e13f74e7660f955002edb0c5f5792620120bc47",
+      "triangles": 1286,
+      "vertices": 643,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 33846.63722898127,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        120.5,
+        81.0,
+        13.0
+      ]
+    }
+  ],
+  "units": "mm",
+  "scale": 1,
+  "physical_validation": false
+}

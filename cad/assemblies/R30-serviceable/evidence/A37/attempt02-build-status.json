@@ -1,0 +1,4 @@
+{
+  "state": "failed",
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_base_manifold.py\", line 62, in run\n    assert F.checks(ns,current,put)\n           ~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_flip_mount.py\", line 228, in checks\n    sample(f'S{i}_rear7_up80_rear120',payload,rest,poses)\n    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_flip_mount.py\", line 221, in sample\n    raise AssertionError('Service path collision: '+label)\nAssertionError: Service path collision: S1_rear7_up80_rear120\n"
+}

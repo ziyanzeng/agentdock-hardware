@@ -1,0 +1,31 @@
+[
+  {
+    "orientation": "X_down",
+    "command": [
+      "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+      "--datadir",
+      "/tmp/agentdock-frame-study-config",
+      "--debug",
+      "2",
+      "--load-settings",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R30-serviceable/manufacturing/P02-frame-study/profiles/machine.json;/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R30-serviceable/manufacturing/P02-frame-study/profiles/process-supported.json",
+      "--load-filaments",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R30-serviceable/manufacturing/P02-frame-study/profiles/filament.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--arrange",
+      "0",
+      "--orient",
+      "0",
+      "--slice",
+      "0",
+      "--outputdir",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/X_down",
+      "--export-3mf",
+      "X_down_study.gcode.3mf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R30-serviceable/manufacturing/P02-frame-study/inputs/X_down.3mf"
+    ],
+    "returncode": -6,
+    "log": "evidence/X_down-slice.log"
+  }
+]

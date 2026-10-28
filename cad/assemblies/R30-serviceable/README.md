@@ -1,8 +1,14 @@
-# R30 — serviceable assembly, A36
+# R30 — serviceable assembly, A37
 
-[中文](README.zh-CN.md) · [A36 native](native/AgentDock_R30_A36_FlipMount.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A37 native](native/AgentDock_R30_A37_JoinedGuideCorners.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A36 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A37 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+
+## A37 joined guide corners and P02 trial
+
+A separately renamed A36 copy repairs 24 edge-only contacts in the base guides in place. The 1.2×1.2 mm exterior corner fills preserve inner mating clearances. Both complete base meshes pass closed-edge, winding and single-connectivity checks; 2,749 untouched summaries match and the reopened model contains 2,751 visible bodies. This run checks 921 flip-service positions and 408 selector positions. The A37 archive is 18,374,600 bytes; historical designs remain separate files.
+
+[P02](../../prototypes/P02-flip-mount/README.md) retains actual four-key spacing and the locking point, with two parts on one plate. Conditional PLA/0.4 mm slicing estimates 56.75 g and 4 h 51 min. Y-up uses the least material/time of six full-frame orientations, but support removal and frame strength remain unproven. See [printability study and limits](PRINTABILITY.md). This is not a whole-device print release.
 
 ## A36 flip base interface
 

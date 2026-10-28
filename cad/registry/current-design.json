@@ -1,9 +1,9 @@
 {
-  "revision": "R30-A36",
-  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A36_FlipMount.f3d",
-  "assembly_sha256": "6a70a741a3356295d45dab9595b96a0b564542b21ac11c4781e778f726112c6e",
+  "revision": "R30-A37",
+  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A37_JoinedGuideCorners.f3d",
+  "assembly_sha256": "cf4996e5e32e04dafb5debbd699be209bb610625e944798b87d55486c082607f",
   "assembly_status": "review_candidate_not_print_release",
-  "inventory": "assemblies/R30-serviceable/evidence/A36/output-inventory.json",
+  "inventory": "assemblies/R30-serviceable/evidence/A37/output-inventory.json",
   "conditional_print_package": "deliverables/AgentDock_R29_S01_P1S_PLA_04.zip",
   "whole_objective_complete": false,
   "physical_validation": false,
@@ -16,11 +16,13 @@
     "M30-I04: reader actual-lot/antenna/edge/connector fit; driver actual-lot, plug/hand access and printed retention qualification",
     "M30-I03: optical material/end finishing/adhesive, actual connector and tool fit, brightness/crosstalk and printed mounting qualification",
     "M30-I05: A34 floor-stop/cover retention tolerance, actual hardware and nut torque, full harness disconnect and print qualification",
-    "M30-I07: A36 dovetail fit/rocking, clamp preload/torque, frame print orientation and complete wired-module trials"
+    "M30-I07: A36 dovetail fit/rocking, clamp preload/torque, frame print orientation and complete wired-module trials",
+    "M30-I08: P02 mount coupon physical fit/support cleanup; complete frame and shell print orientation qualification"
   ],
-  "geometry_baseline": "R30-A36",
+  "geometry_baseline": "R30-A37",
   "history_policy": "current_geometry_only_external_revision_archives",
   "allowed_hidden_references": [
     "AD-R30A15_FFC_CORRIDOR_REFERENCE"
-  ]
+  ],
+  "conditional_mount_trial_package": "deliverables/AgentDock_P02_A37_P1S_PLA_04.zip"
 }

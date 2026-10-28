@@ -1,0 +1,54 @@
+{
+  "file": "prototypes/P02-flip-mount/print/P02_P1S_PLA_04.gcode.3mf",
+  "sha256": "4641e0448ed36e54a8c19d1df9f351d758ed14ee6f901629e49b5bd796fa93d3",
+  "gcode_sha256": "a2afcf0ba6b7e57f2670f7f34c7c3daa759db671426de06251e92e7bcc62ca65",
+  "md5_verified": true,
+  "profiles": {
+    "printer_model": "Bambu Lab P1S",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "filament_type": [
+      "PLA"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.16",
+    "enable_support": "1"
+  },
+  "object_count": 2,
+  "print_seconds": 17450,
+  "grams": 56.75,
+  "support_used": "true",
+  "extrusion_width_bounds_mm": [
+    [
+      32.086,
+      30.086,
+      0.2
+    ],
+    [
+      158.414,
+      145.964,
+      71.56
+    ]
+  ],
+  "exclude_region_clear": true,
+  "role_path_counts": {
+    "Support": 6408,
+    "Brim": 402,
+    "Inner wall": 55655,
+    "Outer wall": 18061,
+    "Bottom surface": 593,
+    "Internal solid infill": 14491,
+    "Top surface": 1439,
+    "Gap infill": 152,
+    "Sparse infill": 36321,
+    "Support transition": 427,
+    "Bridge": 1232,
+    "Support interface": 1559,
+    "Floating vertical shell": 597,
+    "Overhang wall": 349
+  },
+  "extrusion_z_plane_count": 685,
+  "physical_validation": false,
+  "pass": true
+}

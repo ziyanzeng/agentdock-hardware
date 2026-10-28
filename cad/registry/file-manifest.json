@@ -1,5 +1,5 @@
 {
-  "revision": "R30-A36",
+  "revision": "R30-A37",
   "files": {
     ".gitattributes": {
       "bytes": 441,
@@ -18,36 +18,36 @@
       "sha256": "aea03e1c6e42d122ec1a51a748093c66d7a858daf459a169db25d8584ab4a783"
     },
     "CLOUD_INDEX.md": {
-      "bytes": 42191,
-      "sha256": "ee47120f64592cd49624c620483faf004c0ea2317dfe0ac7e16b29ea8fba23cc"
+      "bytes": 44752,
+      "sha256": "bed3e448c4ae100a5f036cf6e3c165fb9b9e1b3387e5f678034e89968ed9dfda"
     },
     "CLOUD_INDEX.zh-CN.md": {
-      "bytes": 41463,
-      "sha256": "476fd1cbd1e1e3888fdbf1b35425c11c1541cfd74fd59de96ccea7eabcd14719"
+      "bytes": 43984,
+      "sha256": "92fa9c6762966a3be96cdbfe8068b274a53700a1455cb594ad5e33b18dc92ff4"
     },
     "DESIGN_HISTORY.md": {
-      "bytes": 34282,
-      "sha256": "ebaa5f4d7cc1c5d429ef1b639d534526f1ea84057b643d68a57cfc9ede5ee296"
+      "bytes": 36635,
+      "sha256": "3fa7793f1cc71c3f3f509c5eab8e38ba6a74c84244e46f720818d7e1b03b4e98"
     },
     "DESIGN_HISTORY.zh-CN.md": {
-      "bytes": 29179,
-      "sha256": "4bd05ee387f6e2ff240f52eef9a077839604531c7ec6febe5e7f20a94d427acb"
+      "bytes": 31172,
+      "sha256": "1c59c733e15da5b0de8bbb0ce4734dc0f8733b0536079ff36a49b1a5af2ec030"
     },
     "DESIGN_MAP.md": {
-      "bytes": 6254,
-      "sha256": "db3f6f9abc6c38b46548acc2247a219f4037ee79fb72de23f42aca751096778f"
+      "bytes": 6584,
+      "sha256": "d02dd0c53bc1db9f4fd7f8b25383615376d5c00be5271c44b13910dd038cc5df"
     },
     "DESIGN_MAP.zh-CN.md": {
-      "bytes": 5435,
-      "sha256": "d7d3896b5759b2531bd923baf0393b55defab717592df5b7ec8ae72714bb45d6"
+      "bytes": 5738,
+      "sha256": "b2584e0a674c145ea3c3eb4555f630e04034020092192337567d44f65abfa8f2"
     },
     "README.md": {
-      "bytes": 5530,
-      "sha256": "fa855d59a00e7cd36d33a86785e1f8df8c8770a1d441d4679466724342513ee4"
+      "bytes": 5860,
+      "sha256": "245dc4392461c89b8cee0de5a89c7238f060a45f15eb7cf27a346cbfe2469905"
     },
     "README.zh-CN.md": {
-      "bytes": 4452,
-      "sha256": "25be2620620d5cd9196352ee5ad4483d5ecc5df1f96a40c44b969ba4ce7c7fa7"
+      "bytes": 4755,
+      "sha256": "0d3a2d5c325b0cdc48e6c88eb83b23ffdaabf93d36f3c7a20ff9528e417cbf9a"
     },
     "SYNC_POLICY.md": {
       "bytes": 4723,
@@ -5654,12 +5654,12 @@
       "sha256": "a6f035bb51319d287092f9cca3365b4941c71ec5aa8e1a988c565c89e4cbf463"
     },
     "assemblies/R30-serviceable/MOUNTING_AUDIT.md": {
-      "bytes": 12324,
-      "sha256": "00c3696131c1dcff4742385934a11249c4c6b9812b6700cc65fd6053bb19d40a"
+      "bytes": 12749,
+      "sha256": "34c768de9150b2781e0e3d94aff94e2643eb4d161a34c35045b07e32c08476ab"
     },
     "assemblies/R30-serviceable/MOUNTING_AUDIT.zh-CN.md": {
-      "bytes": 10618,
-      "sha256": "2e5a4c370eff77d3713df2a661ddee5b8867e4dc97d250ee2cfe3f04d64206bd"
+      "bytes": 10979,
+      "sha256": "3b0bed4c2ae5fa1d3cf2763b0fc8277c1b3a78558f70c043a5f6ca2c59efe6b4"
     },
     "assemblies/R30-serviceable/OPTICAL_MOUNTS.md": {
       "bytes": 7565,
@@ -5668,6 +5668,14 @@
     "assemblies/R30-serviceable/OPTICAL_MOUNTS.zh-CN.md": {
       "bytes": 6236,
       "sha256": "3b4ea90e227b66c625fb12b11de1d9a944fbf2835c610607fb35835b7d474edb"
+    },
+    "assemblies/R30-serviceable/PRINTABILITY.md": {
+      "bytes": 2829,
+      "sha256": "090b0ce90858931f814252d490223743424e2f6da366ff65c1b966d9e77ef132"
+    },
+    "assemblies/R30-serviceable/PRINTABILITY.zh-CN.md": {
+      "bytes": 2473,
+      "sha256": "26659c6bbcad9541e37c53ea6b3cd3fa7cf65a86d70c581e20b42b29d2b2e782"
     },
     "assemblies/R30-serviceable/READER_MOUNTS.md": {
       "bytes": 7640,
@@ -5678,12 +5686,12 @@
       "sha256": "d50062d7ab13265237506d597d4be49f35b1645236d8e4c1d896f07184a48a9d"
     },
     "assemblies/R30-serviceable/README.md": {
-      "bytes": 17401,
-      "sha256": "8226f074bd68c7bc38e033524770369b197f81d3a5d3253e7adb20f6613b715f"
+      "bytes": 18352,
+      "sha256": "ff7c6238ea194576d619b8bee89c54a26749981c8849dcdbfa6134623679bb6a"
     },
     "assemblies/R30-serviceable/README.zh-CN.md": {
-      "bytes": 14675,
-      "sha256": "47fc64cd6b2f62d63bd7363dfd063c0c1ea16e3f2f3d5fe598dc3097f1a5fa8f"
+      "bytes": 15513,
+      "sha256": "e9cd78fb9b85f335a3cb0b8d3b7107a1248f7926404478dcb9e9e4366db81aa4"
     },
     "assemblies/R30-serviceable/REVIEW_2026-10-27.md": {
       "bytes": 5297,
@@ -7677,6 +7685,134 @@
       "bytes": 8753,
       "sha256": "d7750665e79a9a1c2ad35f3a89ca9bb10106d12286186d4bbdd94b42ff048a20"
     },
+    "assemblies/R30-serviceable/evidence/A37/after_base_L.stl": {
+      "bytes": 369984,
+      "sha256": "cfc3c339e688ae7ffbc6b12692b8270f6a87823cdf04c29af7ff09950f8f76b0"
+    },
+    "assemblies/R30-serviceable/evidence/A37/after_base_R.stl": {
+      "bytes": 591984,
+      "sha256": "38d5c0fb4287781cf8c75ab478b7883460792ab4708d3af871249baad36edfaa"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt01-after_base_L.stl": {
+      "bytes": 369984,
+      "sha256": "0429132f9598aa424df03c4dcd79badee00205fbc921f40398c83bb49d9fc1ab"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt01-after_base_R.stl": {
+      "bytes": 591984,
+      "sha256": "27940e3dbbc45c518291c4c0269ed71f1ca137c88226ffd74bd432dc1f0a1ee8"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt01-before_base_L.stl": {
+      "bytes": 366384,
+      "sha256": "82280ce04bfe678804b73cb60c6c38fa37b602e467d94c0072437283599e1080"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt01-before_base_R.stl": {
+      "bytes": 584784,
+      "sha256": "c5f38016fb3a5b5a240023191c78216547c6785a66c3a4dbd97f6703755c19ed"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt01-build-status.json": {
+      "bytes": 1477,
+      "sha256": "27088dcca8bdb3aa3500064dac87c4f9a98e7ed06405e00881c9c0094fff496d"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt01-builder.py": {
+      "bytes": 4319,
+      "sha256": "f6cbb75b7b6a181755cf06d1005c2b191db1a129673d982bfbfd47b87158d7d7"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt01-local-differences.json": {
+      "bytes": 658,
+      "sha256": "051c7e84f60c2f7e289f9912cbec5a9a0fdc4e3d747290b59b1e851b1b3b65b0"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt01-mesh-findings.json": {
+      "bytes": 8505,
+      "sha256": "e2afcf26de5db86108780f63b85194a8ccbf74091cbd0da12c67f9630c38ca59"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt01-static-and-inheritance.json": {
+      "bytes": 2161,
+      "sha256": "7f559d5a83f27a1b155c08267ba284498b3209a6a8458c9dab9a0655ebcb3c20"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt02-build-status.json": {
+      "bytes": 815,
+      "sha256": "553c0ae08b5a4156a01f3ec21b59bfadd9be052ec7cd7931f6fc9d5bbc940674"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt02-builder.py": {
+      "bytes": 5503,
+      "sha256": "fb044a06d08459d4c31b19298df1d0ad5964f3d684d2da8ad2909899bb935a72"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt02-local-differences.json": {
+      "bytes": 653,
+      "sha256": "855a1522bb4c34b51c62b1a20035b2b7ce25866110741bde2d23a51ad963ad4a"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt02-service.json": {
+      "bytes": 43281,
+      "sha256": "a014d6336437afb29b16ebdb863975bd60d0f92e84eba715404e9023d80589f6"
+    },
+    "assemblies/R30-serviceable/evidence/A37/attempt02-static-and-inheritance.json": {
+      "bytes": 5523,
+      "sha256": "2f99b6419221224dfb9d5c3c5ff29e1f6781bc9a4a5a03824a0283e89711d1df"
+    },
+    "assemblies/R30-serviceable/evidence/A37/before_base_L.stl": {
+      "bytes": 366384,
+      "sha256": "82280ce04bfe678804b73cb60c6c38fa37b602e467d94c0072437283599e1080"
+    },
+    "assemblies/R30-serviceable/evidence/A37/before_base_R.stl": {
+      "bytes": 584784,
+      "sha256": "c5f38016fb3a5b5a240023191c78216547c6785a66c3a4dbd97f6703755c19ed"
+    },
+    "assemblies/R30-serviceable/evidence/A37/executed-builder.py": {
+      "bytes": 6479,
+      "sha256": "4014926a65de5fbafcb046d7409c2bcc79ad94da8b51b9ffc25f8cd2587d20a0"
+    },
+    "assemblies/R30-serviceable/evidence/A37/executed-service-helper.py": {
+      "bytes": 17953,
+      "sha256": "265efb30caf45f7cbfa259f0f5c394a5c65bf791a96e151396bdc44b441cfe71"
+    },
+    "assemblies/R30-serviceable/evidence/A37/export.json": {
+      "bytes": 453,
+      "sha256": "1fbc70dbd179c3f1ce8e8976ffce10e89e9ff82225c10f24249b916318f283fe"
+    },
+    "assemblies/R30-serviceable/evidence/A37/local-differences.json": {
+      "bytes": 653,
+      "sha256": "855a1522bb4c34b51c62b1a20035b2b7ce25866110741bde2d23a51ad963ad4a"
+    },
+    "assemblies/R30-serviceable/evidence/A37/mesh-repair-qa.json": {
+      "bytes": 8139,
+      "sha256": "6eaad9ffaacd2450bde06e8a9743e2bd6c3fd683fd8f681c3ba6d753d24cbf97"
+    },
+    "assemblies/R30-serviceable/evidence/A37/mounting-inventory.json": {
+      "bytes": 1192118,
+      "sha256": "9de637972fbe5381118a64b8774b03cd3e0551c398fd928eac403b40e41b7249"
+    },
+    "assemblies/R30-serviceable/evidence/A37/output-inventory.json": {
+      "bytes": 1106206,
+      "sha256": "cdaf10ec65f83e7a0e059485b4b1524e8c3fa8b877bd052f5b0707361d650b63"
+    },
+    "assemblies/R30-serviceable/evidence/A37/rejected-033312.f3d": {
+      "bytes": 18539963,
+      "sha256": "1c89406b43b591fa0ab778566ca38abec5258ad8c31c108a21e47edccc3644e2"
+    },
+    "assemblies/R30-serviceable/evidence/A37/rejected01.f3d": {
+      "bytes": 18371329,
+      "sha256": "ec0687e8fb6eb4604f8f5e7c36820c92bc20016ec513ea30b157806c6d84ff22"
+    },
+    "assemblies/R30-serviceable/evidence/A37/reopen.json": {
+      "bytes": 77,
+      "sha256": "bd2769942df56058deeb3a6225c98c0f6f0dbc4a0e6eaf2f182069c29d9a6297"
+    },
+    "assemblies/R30-serviceable/evidence/A37/selector-service.json": {
+      "bytes": 53724,
+      "sha256": "0b4bd102eb82d157fa24e7667ed8a1b5d452d6b7d9005bdf875d34ca4ccaf321"
+    },
+    "assemblies/R30-serviceable/evidence/A37/service.json": {
+      "bytes": 122065,
+      "sha256": "ca9633261466d936431f153dd2cd1c62eb6904453084d6942fdfe547c0a80090"
+    },
+    "assemblies/R30-serviceable/evidence/A37/static-and-inheritance.json": {
+      "bytes": 5523,
+      "sha256": "cf97f753d78558b3d99e15d5a2f05a8babf664cc9245c46850cfb23530321f83"
+    },
+    "assemblies/R30-serviceable/evidence/A37/tool-and-retention.json": {
+      "bytes": 8631,
+      "sha256": "cfd24e608a1c93f5ebf2ee49f3b9e606c30a7d7ef1e8cbeebafecb9d9321fd93"
+    },
     "assemblies/R30-serviceable/evidence/archive-integrity.json": {
       "bytes": 432,
       "sha256": "48091ffff8b5ecb3e8d52aab9f52df61150e75d9c027d952ceb0cc3299106545"
@@ -8065,6 +8201,334 @@
       "bytes": 328752,
       "sha256": "5d57283934c82880b8daa7ec28809ae3ddbcd976528e15f7b05a20fb2480747e"
     },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/X_down-layer-0.20.svg": {
+      "bytes": 208804,
+      "sha256": "c73de7bbb065779810ddc8684ada9b9902ee06fd0b870a7ea0ba9215060d3af2"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/X_down-layer-1.00.svg": {
+      "bytes": 69112,
+      "sha256": "204fc5e032eaa48b3bfe205aa331aabbd117cb8402f48186abb4012ec6d4737e"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/X_down-layer-6.50.svg": {
+      "bytes": 23114,
+      "sha256": "0f94037d8c5e387007dd94b1637b518bc95934262f402b8bbdd6bfc0a2db89af"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/X_down-slice.log": {
+      "bytes": 202,
+      "sha256": "b9aaafb8e011407116c1445c399499774069bea1e431ac90094c8b69c59a29e1"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/X_up-layer-0.20.svg": {
+      "bytes": 172058,
+      "sha256": "b6ca03711ae279ec1c63f0ac6bd5534602171475265269fecbee9724acb0f9ae"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/X_up-layer-1.00.svg": {
+      "bytes": 2785,
+      "sha256": "3c911784e657a4f66862753f51a596aedcd557e0697c0d83f3236db9310559ea"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/X_up-layer-6.44.svg": {
+      "bytes": 33483,
+      "sha256": "481f961317930d2ee173a61c2a82de3ec98006362e3817dfa1b5f4a4bd56edd2"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/X_up-slice.log": {
+      "bytes": 202,
+      "sha256": "e290061b0d08b0ba01ebb4a148eb29bbcd7471b86f5db480c9193f5db8a8332b"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Y_down-layer-0.20.svg": {
+      "bytes": 96533,
+      "sha256": "9c41b3f3397bdf07d9db862f9663470389cfdd6b8570362beb949a266d4cd7a5"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Y_down-layer-1.00.svg": {
+      "bytes": 3306,
+      "sha256": "6d681ba909877445b73d3adb0ccd30b7785a33fb94fedf833342722fa8ff9270"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Y_down-layer-6.44.svg": {
+      "bytes": 53635,
+      "sha256": "c7b52b61ef281cc5562206a347cf08080bdaba5dfe55f027f74535904e7cb82e"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Y_down-slice.log": {
+      "bytes": 202,
+      "sha256": "457b60560b438b71fba5ef79e9907c1282fde123aef957909d46bdbdaf83f40e"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Y_up-layer-0.20.svg": {
+      "bytes": 112315,
+      "sha256": "c7591f5d4b53f093d3fe32383022a8531d83bb25e360c880eb28f4c1ff476daa"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Y_up-layer-1.00.svg": {
+      "bytes": 50163,
+      "sha256": "dd335be6b84feba38fa3a5522614e0ed924acd7810a45da0e5bb583991e6b54c"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Y_up-layer-6.44.svg": {
+      "bytes": 53770,
+      "sha256": "15c63f390d62ad7f6f66bc78156bee7844e4ede477644bfb963864342ee8028e"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Y_up-slice.log": {
+      "bytes": 202,
+      "sha256": "56bb9682795a8ba6541c573f5e44cedde1422ead3ae5c6fe095376025ab3075e"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Z_down-layer-0.20.svg": {
+      "bytes": 109501,
+      "sha256": "ddc4f41031046fbd1ceddcba9c701aab3c2cbe89238035ce5c91e6a165e7fcc9"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Z_down-layer-1.00.svg": {
+      "bytes": 6402,
+      "sha256": "37094b2060259d876b52c1b23df409f5775de7d682822fcd7433d090f3e29903"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Z_down-layer-6.46.svg": {
+      "bytes": 35668,
+      "sha256": "9097670a0ec5a2595e17b5ab65f233d55fa14f130317e13d859159ba31caddcb"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Z_down-slice.log": {
+      "bytes": 202,
+      "sha256": "ea77d186e77af5cdf234d8ee2e97ffb28d7a56cbea96b282d5e65cf549d09e4c"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Z_up-layer-0.20.svg": {
+      "bytes": 410595,
+      "sha256": "f455fe47a0b59b371a217dd1b844e25d043e59016cb153b26f0c71a16173f39f"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Z_up-layer-1.00.svg": {
+      "bytes": 503810,
+      "sha256": "4ecaa76dfbaae38777b1eb83aa2428e4fac35c65f2eff742cf7bfea32f73780b"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Z_up-layer-6.55.svg": {
+      "bytes": 22412,
+      "sha256": "9ef936e0ebd53e188d0a7fae052fcaeb8ab06824c138b9b88740bb96e886bc81"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/Z_up-slice.log": {
+      "bytes": 202,
+      "sha256": "e4c73d9ec08a709a9ad04b1bacfa8cae7be944038dfaaccbe1b8d6ce086594e9"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/X_down/plate_1.gcode": {
+      "bytes": 11085302,
+      "sha256": "7d0813ee7db2f36c433311680deff0eb30a8cacb9ef5b4ef06e1db1961fbe649"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/X_down/result.json": {
+      "bytes": 1902,
+      "sha256": "74055bd49ed48ee31f8c9d695c4f72ee6204c614b34b985fd6f9f70df81f0c5f"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/X_up/plate_1.gcode": {
+      "bytes": 10276852,
+      "sha256": "d5719edd0a2a678400ef78e8d5d5a151ffb68f1ee783c485c17c5457801274f6"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/X_up/result.json": {
+      "bytes": 1844,
+      "sha256": "f1fee504de9df1ebd300334156a6639b890f33a0da8bd42f8be1c4ab9f3b0e8e"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/Y_down/plate_1.gcode": {
+      "bytes": 11796444,
+      "sha256": "abbdaf84c8f78d1267e9d3a78970bb096c111eebf98bab3bfd04c5b73fda6582"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/Y_down/result.json": {
+      "bytes": 1854,
+      "sha256": "21db9c9683f6f6e5b5713bc558b57e9f8a14c5dfffe25aa34ff6ac0e5dd29c34"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/Y_up/plate_1.gcode": {
+      "bytes": 10635686,
+      "sha256": "1ffc0732a153e69dca7b568eb8c2d3f53588402dcc0df5b023b5d399548caff3"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/Y_up/result.json": {
+      "bytes": 1859,
+      "sha256": "f5882be60ea646cc1a2ba4c178f59ec8b5180a254260e48d6aa25c3e53221800"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/Z_down/plate_1.gcode": {
+      "bytes": 14623966,
+      "sha256": "e3df5a010870a65d9a940207273e834ea968cdfd66e10bae5aaac1233d3290fc"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/Z_down/result.json": {
+      "bytes": 1805,
+      "sha256": "e1663d9e04deac4be9a218ccb72d3e9cbb92f4aac5e71efa56290e98dbab9f6d"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/Z_up/plate_1.gcode": {
+      "bytes": 12231038,
+      "sha256": "b6bfd2fcb174750e90aba94c3fa6c08b62fe9a6f0e45373b3ac29a3ac8961ab1"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/cli-output/Z_up/result.json": {
+      "bytes": 1910,
+      "sha256": "3cd03de23d574461fe7a80ed2549653b83815b3de9a55fa11ffaa9cbef6b063b"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/export-status.json": {
+      "bytes": 103,
+      "sha256": "87e7092def5ebd0d6c744f5437d7512c9caadb48730a0ef70e5a460ec1486620"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/mesh-and-profile-qa.json": {
+      "bytes": 3830,
+      "sha256": "35cbfa4fb7c2fee14096ddf9e9115f72b597c4602c85d6aab5bdad3f5d153d98"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/orientations.json": {
+      "bytes": 3717,
+      "sha256": "2f0551b0e91452f8b2f677b7679231aeab43e8a26ff6941ec82ef80ed6cb2b3b"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/sandbox-attempt-X_down-slice.log": {
+      "bytes": 202,
+      "sha256": "09b6028e049020f635d8c787f12489c33241948f42953c1231499f5c537c3012"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/sandbox-attempt-slice-commands.json": {
+      "bytes": 1330,
+      "sha256": "49787a2c6ec329de34a51762f306ae191f5f3aad57f9af77f782f7e6104f8a0d"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/slice-commands.json": {
+      "bytes": 7929,
+      "sha256": "c8deb01b565467562a61987fc02f8f1407d383a3c26f943f5bed23cbf2a12c37"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/evidence/toolpath-qa.json": {
+      "bytes": 9411,
+      "sha256": "26c5cc6ff5cbaf45cec7ffda8a1f4afd3864034e2af644c9bec44b56a7a9557f"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/X_down-plate_1.png": {
+      "bytes": 10525,
+      "sha256": "6a6e9fa09103d705d23459e43ec121fc53a09bf03c22c35542147c8142ed8de6"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/X_down-top_1.png": {
+      "bytes": 2784,
+      "sha256": "5229811e1990df55c49925c33e08c696ab09be59a266af677dc9265356bb3ce0"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/X_down.png": {
+      "bytes": 272062,
+      "sha256": "9477b8a53c0fba432fa4fbcb6c47e9ab683081da1679f185aed903d59d5781ed"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/X_up-plate_1.png": {
+      "bytes": 11344,
+      "sha256": "4400176d35fdfae65694587c5d0abd34a401a7bc4b9870d79b0c1df0f84077c5"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/X_up-top_1.png": {
+      "bytes": 2682,
+      "sha256": "088a81f510c7ed1cebf1e34bb84c2798d7cbb8607acb1717e1e270c6a318506d"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/X_up.png": {
+      "bytes": 276448,
+      "sha256": "9e481ce82658180a6a902bbfe3e104eee9e12937c212cd914f80eb308d292d1c"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Y_down-plate_1.png": {
+      "bytes": 12025,
+      "sha256": "6160f4ca5d3df3b0f8a6984fded1e130bc95de8db2af451d7fdeda89d8d3d25b"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Y_down-top_1.png": {
+      "bytes": 5136,
+      "sha256": "d3b5e70c0f97caf0e8d3b727d3b956fb2457d38de40f576db94bab2bff234a8b"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Y_down.png": {
+      "bytes": 287886,
+      "sha256": "4654d6e69b739b6888972e6d592477a342691606a1a796b9999e1f039d3124df"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Y_up-plate_1.png": {
+      "bytes": 13102,
+      "sha256": "331ef42fe8354691fb0be699b96d6f8ddbd81de07ef2c22addd3807931fdf488"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Y_up-top_1.png": {
+      "bytes": 5352,
+      "sha256": "bac96c99e12e6c217dbd16b147930b7a686c0297634e9309fb9142e66ed3c8a8"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Y_up.png": {
+      "bytes": 295513,
+      "sha256": "333a813f1bfbe26872e05d898e4b724007709a66f3f2bde490868c404a81d54d"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Z_down-plate_1.png": {
+      "bytes": 11005,
+      "sha256": "e5cedf12ecae72bbdb704d0956c0e8cd36c22618f48556348e80c565362c020c"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Z_down-top_1.png": {
+      "bytes": 3072,
+      "sha256": "688e9d7441a08eff2a9e5a20117bac4094694941839d62fab14f7ca9485a9ce0"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Z_down.png": {
+      "bytes": 272750,
+      "sha256": "c02bb70c26073c2fd6d8d1c7a7f9d123d12b52d504ce328a2830631defc3591d"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Z_up-plate_1.png": {
+      "bytes": 10980,
+      "sha256": "2c250ae7538452dc8a93c77770f1f7e74039dc1150fd52aff23af749e4920fad"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Z_up-top_1.png": {
+      "bytes": 3609,
+      "sha256": "02817fed8e73ea518dec49f0856019561902bc7c602f7b19b467429b67a1db92"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/images/Z_up.png": {
+      "bytes": 267058,
+      "sha256": "6817c3287b94f87bf35caef22abf5a76a0d679a7abf9d93858f7e7169267b54f"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/inputs/X_down.3mf": {
+      "bytes": 105879,
+      "sha256": "9d7549c1ea7e4cb33226641f43f6124e5c700a7833c1bbf96561355827251d7f"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/inputs/X_up.3mf": {
+      "bytes": 105690,
+      "sha256": "80ee97df12626c30b83c66d507f1977e14d1b7a5068edef1ca2f76ae7db0a8e4"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/inputs/Y_down.3mf": {
+      "bytes": 106907,
+      "sha256": "27d00286676167b49a5c9f113cf9cef0195b4498b972a48a55674ded4028cea3"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/inputs/Y_up.3mf": {
+      "bytes": 106887,
+      "sha256": "c3f34f4a6962684e514847bbc3e6da29a89d727b47a157ea2109d96794ab1776"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/inputs/Z_down.3mf": {
+      "bytes": 106528,
+      "sha256": "00e7392df49b52a8842d892d6602a115bb1cc6a63b4dedbd7cd2309bcd9c114f"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/inputs/Z_up.3mf": {
+      "bytes": 106599,
+      "sha256": "fb59d7b7437fddc4b73b1995bb784b9f1a690ab27f5fefcd82d71dcb6ecfeeef"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/profiles/filament.json": {
+      "bytes": 7742,
+      "sha256": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/profiles/machine.json": {
+      "bytes": 20273,
+      "sha256": "5a750d99fc7208a817fe046d63554a08d9f4a043fba78e3d771f96a99232446b"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/profiles/process-supported.json": {
+      "bytes": 7929,
+      "sha256": "c8c6019300640ea87e583d4bc8da403d796596429f71ddf3d17e87e915f80a10"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/sliced-study/X_down_study.gcode.3mf": {
+      "bytes": 1834654,
+      "sha256": "6e638fbff307e15a1d2ed7f1c0e8609a1164abaf162b5d4ea16fe16234c8d1af"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/sliced-study/X_up_study.gcode.3mf": {
+      "bytes": 1773980,
+      "sha256": "5c93fbafee1e10a68ece22921923fc77e0bddcdaae16384b34164931679bd769"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/sliced-study/Y_down_study.gcode.3mf": {
+      "bytes": 2092585,
+      "sha256": "c89c81388acf6c03148ac284d46c1d09d751395928076eb453e3c7894385ca7d"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/sliced-study/Y_up_study.gcode.3mf": {
+      "bytes": 1818006,
+      "sha256": "b844ebf0f5359f66a74e9d3c0c7c375e5b62f44b4e41117ecc781aded5a76243"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/sliced-study/Z_down_study.gcode.3mf": {
+      "bytes": 1999185,
+      "sha256": "b98f9eb21e178538cf58e66590d49a11baeae0077b9cfbcca99dbc1d38700949"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/sliced-study/Z_up_study.gcode.3mf": {
+      "bytes": 1742967,
+      "sha256": "358c833bd92b91328f74350130f4d0c64917524cbcddbb2b3cd020bfac7b100f"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/stl/X_down.stl": {
+      "bytes": 581584,
+      "sha256": "ce53ae2271e97229ff57d7016b6b334529b814a56bf05f57e49a751bbf42267c"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/stl/X_up.stl": {
+      "bytes": 581584,
+      "sha256": "71cbf25aa966dd99a39af221c73e04305783836a0ff7d2fb841f3761c3d29564"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/stl/Y_down.stl": {
+      "bytes": 581584,
+      "sha256": "4ff065695d8d2f906f9bd8e2837f4cf36bf5d746702090b34f0992c030cb7a0b"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/stl/Y_up.stl": {
+      "bytes": 581584,
+      "sha256": "53164c879d7e110dfd5a493065504af11717fecb4d81c13c808dee097b2f0546"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/stl/Z_down.stl": {
+      "bytes": 581584,
+      "sha256": "c32d3c147205bebab10f7dd2ccb937c2655b926563d23b38337749953dcb57b7"
+    },
+    "assemblies/R30-serviceable/manufacturing/P02-frame-study/stl/Z_up.stl": {
+      "bytes": 581584,
+      "sha256": "3bdb9cfd0c7b21947616767499272a3a5b4b85271f259776d2f77f3f9d82d0d6"
+    },
     "assemblies/R30-serviceable/native/AgentDock_R30_A01_CoverStudy.f3d": {
       "bytes": 31141080,
       "sha256": "6556980d362bddbe2a0a8a2a4e1cb97ecc3f160b25c5b15c529dc301f8fe97d1"
@@ -8193,9 +8657,17 @@
       "bytes": 18508174,
       "sha256": "6a70a741a3356295d45dab9595b96a0b564542b21ac11c4781e778f726112c6e"
     },
+    "assemblies/R30-serviceable/native/AgentDock_R30_A37_JoinedGuideCorners.f3d": {
+      "bytes": 18374600,
+      "sha256": "cf4996e5e32e04dafb5debbd699be209bb610625e944798b87d55486c082607f"
+    },
     "assemblies/R30-serviceable/session-backup/20261027T193735Z_00_AgentDock_R26_Magnet_Retention_Review.f3d": {
       "bytes": 30878654,
       "sha256": "4e102f5040df910227a6fe2b64a49a35d87aa024860647594054097af62159ef"
+    },
+    "deliverables/AgentDock_P02_A37_P1S_PLA_04.zip": {
+      "bytes": 2206662,
+      "sha256": "a4a1265e57789c5afd036a4f1968f70c3e4f696bf5c574abae60708078507e92"
     },
     "deliverables/AgentDock_R29_S01_P1S_PLA_04.json": {
       "bytes": 429,
@@ -8208,6 +8680,166 @@
     "operation.example.txt": {
       "bytes": 11,
       "sha256": "285e54ae6e31bdeff246995a2b0285dec68da8e6f7e7c0bf522d2a5f12c37603"
+    },
+    "prototypes/P02-flip-mount/README.md": {
+      "bytes": 4170,
+      "sha256": "fd43198a8064e97acf7c9641feeb224edd4f8c3f36fc167a3b80b0967aca1c24"
+    },
+    "prototypes/P02-flip-mount/README.zh-CN.md": {
+      "bytes": 3470,
+      "sha256": "e43c265ccb58bf3d3195b38c2e9764f73fd1ff96babb45423df735bf1d32e4c3"
+    },
+    "prototypes/P02-flip-mount/TEST_RECORD.md": {
+      "bytes": 883,
+      "sha256": "f621d20893d45edd28d24dbbb1006eca6314d406eb62a1b92dc223e73aacbf91"
+    },
+    "prototypes/P02-flip-mount/TEST_RECORD.zh-CN.md": {
+      "bytes": 803,
+      "sha256": "1ed6fe5d187c0092727f4ea8b840837aebe83ae5b955bed1df13f3b27ebb1a64"
+    },
+    "prototypes/P02-flip-mount/evidence/P02-layer-0.20.svg": {
+      "bytes": 205567,
+      "sha256": "36bac980d7e593bdf25bb5f90ddbb21b4284227d603b2d0529bf2986767f5239"
+    },
+    "prototypes/P02-flip-mount/evidence/P02-layer-1.00.svg": {
+      "bytes": 1204191,
+      "sha256": "5305d53c7775f219976b8235e64997802cc5e637e68084e3981110ab076f2352"
+    },
+    "prototypes/P02-flip-mount/evidence/P02-layer-6.44.svg": {
+      "bytes": 117953,
+      "sha256": "50a5898023ecbc6d16941b4e45f39b271b5ba8c15e64c73045ea11d2bd633929"
+    },
+    "prototypes/P02-flip-mount/evidence/cli-output/print/plate_1.gcode": {
+      "bytes": 6659527,
+      "sha256": "a2afcf0ba6b7e57f2670f7f34c7c3daa759db671426de06251e92e7bcc62ca65"
+    },
+    "prototypes/P02-flip-mount/evidence/cli-output/print/result.json": {
+      "bytes": 1903,
+      "sha256": "ff345853058b97f3ba7d4ce90f3a51646be1ba74d896b8f92fc8affd33f16552"
+    },
+    "prototypes/P02-flip-mount/evidence/cli-output/projects/result.json": {
+      "bytes": 207,
+      "sha256": "c8a95dc895382b455fc54a72e72cd1b403614129735e6b8c1d9f923ecfbc450a"
+    },
+    "prototypes/P02-flip-mount/evidence/design.json": {
+      "bytes": 2829,
+      "sha256": "32ea830944b48d1e365f4cd15bedb621a774597c76e9f3356c2ff827e4f8947a"
+    },
+    "prototypes/P02-flip-mount/evidence/mesh-qa.json": {
+      "bytes": 919,
+      "sha256": "e7ff095f7c911b7babbaba2213f4a38958ecb3246126e9c8061b1cd7f946079f"
+    },
+    "prototypes/P02-flip-mount/evidence/package-qa.json": {
+      "bytes": 354,
+      "sha256": "b82b0b45c246a91e07351f4bf29cc09b65c8326e825aca7a51940638411b9308"
+    },
+    "prototypes/P02-flip-mount/evidence/print.log": {
+      "bytes": 202,
+      "sha256": "e2c1cb1ba4345f36f4f47aa1e0464bc13a7315cf3997effd889d25e884cba83e"
+    },
+    "prototypes/P02-flip-mount/evidence/projects.log": {
+      "bytes": 202,
+      "sha256": "c8cdc615fb833cf7d20aa04523e327f95d4a737806b403e3da9d543797427951"
+    },
+    "prototypes/P02-flip-mount/evidence/slice-commands.json": {
+      "bytes": 2213,
+      "sha256": "d41f5200737dc015cd717a78c2e3ed59ec909cb1157387e341aca0fe8541a968"
+    },
+    "prototypes/P02-flip-mount/evidence/toolpath-qa.json": {
+      "bytes": 1252,
+      "sha256": "288a64a33eaf4adf329df7cbe8e5042091351316fb327e99d75687ef20b25a63"
+    },
+    "prototypes/P02-flip-mount/evidence/visual-review.json": {
+      "bytes": 358,
+      "sha256": "6c44bfa913374ae528c83344703638a7170744234e12e2f8e5abcd1a920f43c9"
+    },
+    "prototypes/P02-flip-mount/images/P02-plate_1.png": {
+      "bytes": 8834,
+      "sha256": "2aaa77eb35370d3f0d8dbc7eb0eeedabf16c6aad2d9af98f621d6c7d72e2c69e"
+    },
+    "prototypes/P02-flip-mount/images/P02-top_1.png": {
+      "bytes": 2154,
+      "sha256": "7d938d5e89bf75483f006b81833d5b831e5c862f2dffd566a31cfb1637cb0a62"
+    },
+    "prototypes/P02-flip-mount/images/P02_assembled.png": {
+      "bytes": 236147,
+      "sha256": "bdaf3ec55e0170a6c71ba3c134fbf65263a18dfe97b675516473ee2f40b21561"
+    },
+    "prototypes/P02-flip-mount/images/P02_print_layout.png": {
+      "bytes": 305408,
+      "sha256": "fef66ea19665f6e271c48d5627632837147352ada9887c58041811c71e0cd9d5"
+    },
+    "prototypes/P02-flip-mount/inputs/P02.3mf": {
+      "bytes": 18403,
+      "sha256": "cd7c61b9550e782b484f05a537f9de834843bd9c3911a8ad810a150c2ec01877"
+    },
+    "prototypes/P02-flip-mount/native/AgentDock_P02_A37_mount_coupon.f3d": {
+      "bytes": 210510,
+      "sha256": "152c261f1ff569df011d8995eb3067548f4d0e2d855edaac15729918b2aff763"
+    },
+    "prototypes/P02-flip-mount/native/AgentDock_P02_A37_print_layout.f3d": {
+      "bytes": 222314,
+      "sha256": "9ccaa2728931ee8210962148dd29033ad7f306cbabeb755423eb26309c608d81"
+    },
+    "prototypes/P02-flip-mount/print/P02_P1S_PLA_04.gcode.3mf": {
+      "bytes": 916709,
+      "sha256": "4641e0448ed36e54a8c19d1df9f351d758ed14ee6f901629e49b5bd796fa93d3"
+    },
+    "prototypes/P02-flip-mount/profiles/filament.json": {
+      "bytes": 7742,
+      "sha256": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381"
+    },
+    "prototypes/P02-flip-mount/profiles/machine.json": {
+      "bytes": 20273,
+      "sha256": "5a750d99fc7208a817fe046d63554a08d9f4a043fba78e3d771f96a99232446b"
+    },
+    "prototypes/P02-flip-mount/profiles/process-supported.json": {
+      "bytes": 7929,
+      "sha256": "c8c6019300640ea87e583d4bc8da403d796596429f71ddf3d17e87e915f80a10"
+    },
+    "prototypes/P02-flip-mount/projects/P02_P1S_PLA_04.3mf": {
+      "bytes": 53012,
+      "sha256": "6d3dc890329d9ba8053cb6ae46b88a50fb3ef3cd3e98e54cc5a828764f39ecf6"
+    },
+    "prototypes/P02-flip-mount/rejected-A36/evidence/design.json": {
+      "bytes": 2819,
+      "sha256": "3b954a5421e9782a11b0ff7526f5217b813d08970af77909b46531bd03dc1f89"
+    },
+    "prototypes/P02-flip-mount/rejected-A36/generator.py": {
+      "bytes": 6434,
+      "sha256": "9acec1d0755905684e8a6c4dbda13e01f3922132f6dec7f58c1108781fda3f38"
+    },
+    "prototypes/P02-flip-mount/rejected-A36/images/P02_assembled.png": {
+      "bytes": 236070,
+      "sha256": "7a0e0bfd122051f05892f7f0ff46a3edada43d6c8259dfd3809f5433e0ac5c8a"
+    },
+    "prototypes/P02-flip-mount/rejected-A36/images/P02_print_layout.png": {
+      "bytes": 305692,
+      "sha256": "d5388b17cf228b2f84563814e612e2032c3ff2719ede6b7c2b7ff583730e34a2"
+    },
+    "prototypes/P02-flip-mount/rejected-A36/native/AgentDock_P02_A36_mount_coupon.f3d": {
+      "bytes": 206644,
+      "sha256": "b1473a506bed893805f5250360f59836584644043e8446b968324c869ecc42a1"
+    },
+    "prototypes/P02-flip-mount/rejected-A36/native/AgentDock_P02_A36_print_layout.f3d": {
+      "bytes": 218670,
+      "sha256": "864f3b89d260be8ec9c45c752bb15d8a46c23d05bafd69a8ca4ae46a6e598690"
+    },
+    "prototypes/P02-flip-mount/rejected-A36/stl/P02_base.stl": {
+      "bytes": 62784,
+      "sha256": "b693bfebf72d203b69d30ede3fa22883e99e7865704862f0949d2f296b1b9563"
+    },
+    "prototypes/P02-flip-mount/rejected-A36/stl/P02_frame_foot.stl": {
+      "bytes": 37984,
+      "sha256": "3e04eacd0671a76218e88291dd7696dc5a5938ba446192e1e764558a182b5041"
+    },
+    "prototypes/P02-flip-mount/stl/P02_base.stl": {
+      "bytes": 64384,
+      "sha256": "82f6794994847f0a7632bd213e13f74e7660f955002edb0c5f5792620120bc47"
+    },
+    "prototypes/P02-flip-mount/stl/P02_frame_foot.stl": {
+      "bytes": 37984,
+      "sha256": "3e04eacd0671a76218e88291dd7696dc5a5938ba446192e1e764558a182b5041"
     },
     "prototypes/R29-integrable/README.md": {
       "bytes": 11409,
@@ -8910,24 +9542,24 @@
       "sha256": "ecbe483534fb5e91310cfa76a93495f5e4bba705181d255527a801503c0182af"
     },
     "registry/cloud-operation.json": {
-      "bytes": 69,
-      "sha256": "819c0f50c14018539d85a6152c6baf1ed92117c33ef739e93997a26a262fd75a"
+      "bytes": 65,
+      "sha256": "bdfd11c35b8a8234ea66fad441895a7dd253613fdbb6317901879fd80da47485"
     },
     "registry/cloud-reference-name-conflict.json": {
       "bytes": 862,
       "sha256": "9ef34488a9bd7a53e737b7dd2f88f3fac503e55b1e88e28c1f0f835303e334ae"
     },
     "registry/cloud-reopen-qa.json": {
-      "bytes": 4770,
-      "sha256": "88b186c3255022980f3b59d8d75dca7110b2686ad6537d9900dff1d3a23ede80"
+      "bytes": 5659,
+      "sha256": "5df72246e3f91c30c25cfe4d8ece3ab0659f575cdd5315aa0fca88589ea8ce2a"
     },
     "registry/cloud-sync-plan.json": {
-      "bytes": 28900,
-      "sha256": "11327e06ee051f2042f4e7423ebbe47f3cf0f0dd4d9b95d6f3bde489e5a027fe"
+      "bytes": 30679,
+      "sha256": "2ef68e46b97ec8f31b3d459f8971a04d0cdfdf542679928304e8b177b71002d7"
     },
     "registry/current-design.json": {
-      "bytes": 1598,
-      "sha256": "9ba9db6235550c3a56cf35c9324c2bbe618c0915973fca9f8585c1d91de2a3f7"
+      "bytes": 1813,
+      "sha256": "d8fa5c3970e12ddb50f4b46d4ab35e3203f345c724884670bff562b0f583959d"
     },
     "registry/dispatcher-before-r29.py.txt": {
       "bytes": 74197,
@@ -8938,8 +9570,8 @@
       "sha256": "06f0ea5cb9a38f5d144741761bd2c12dc370ca33adebb1e501eb81355132fd34"
     },
     "registry/fusion-cloud-map.json": {
-      "bytes": 108520,
-      "sha256": "d716f6a28ace82d5e872be93d9cf1c8e739a60dd72d106e5834c561c6a400119"
+      "bytes": 115344,
+      "sha256": "35fedcd3dcc60df1bfa5ed119bee94248b35d7263ab9cb9aabdf9e6e54384dde"
     },
     "registry/fusion-open-documents.json": {
       "bytes": 3,
@@ -8974,16 +9606,16 @@
       "sha256": "dbf072075a014e3f5ff0f4d7f962bff7b90ae1c376017128dfc10db83c526736"
     },
     "tools/AgentDockCAD/AgentDockCAD.py": {
-      "bytes": 32556,
-      "sha256": "b6cba08a7022f82640ea01153366bfb466fc35520be1d6a96c3fb3400e86db79"
+      "bytes": 32841,
+      "sha256": "ba71ba172fbf9bd55d7f69271a62104726207cc9ba372da3ef51dca8fcee2f96"
     },
     "tools/AgentDockCAD/lib/AgentDockR01.py": {
       "bytes": 74833,
       "sha256": "82f91ddcc4b30d2ecc95d39213d475424c65b55a04314363ea4e49adffb4cdba"
     },
     "tools/AgentDockCAD/lib/cloud_sync.py": {
-      "bytes": 9565,
-      "sha256": "d1b5cdf72d9dce90205a8150df29fd5fb6a43034ebe753e3a391f52993eb3fac"
+      "bytes": 9889,
+      "sha256": "fef87bb9578bd1cc6e28ce8ac91e44470d40e43b1f115c9867a114ca07a5d7ef"
     },
     "tools/AgentDockCAD/lib/r06_components.py": {
       "bytes": 15483,
@@ -8992,6 +9624,10 @@
     "tools/AgentDockCAD/lib/r28_trials.py": {
       "bytes": 19579,
       "sha256": "16f8fa94970d4e44adb593a26471e20342a0e7e2eb7dec71dd19064a7a4d3d4e"
+    },
+    "tools/AgentDockCAD/lib/r30_base_manifold.py": {
+      "bytes": 6479,
+      "sha256": "4014926a65de5fbafcb046d7409c2bcc79ad94da8b51b9ffc25f8cd2587d20a0"
     },
     "tools/AgentDockCAD/lib/r30_board_service.py": {
       "bytes": 7696,
@@ -9018,12 +9654,16 @@
       "sha256": "c50401124dcd207bd6d2cb8cbc467fdfb726a8c030a3ce7dd2a436d57aa341c1"
     },
     "tools/AgentDockCAD/lib/r30_flip_mount.py": {
-      "bytes": 17741,
-      "sha256": "fb503b5a16132f86806b80e2e4fcc9fb3f2a5263a28fdee01022d66853021965"
+      "bytes": 17953,
+      "sha256": "265efb30caf45f7cbfa259f0f5c394a5c65bf791a96e151396bdc44b441cfe71"
     },
     "tools/AgentDockCAD/lib/r30_flip_mount_review.py": {
       "bytes": 5385,
       "sha256": "3558046c26045569ebfe49ce5204a0fba5a1eb3ff076b3b0f8e08fa96246387e"
+    },
+    "tools/AgentDockCAD/lib/r30_frame_print_study.py": {
+      "bytes": 4766,
+      "sha256": "b51dcedb0f49814cbdb2ef8cf27a07f4e42b02107861444da1dbba6bdcf8fe64"
     },
     "tools/AgentDockCAD/lib/r30_frontmic.py": {
       "bytes": 15194,
@@ -9044,6 +9684,10 @@
     "tools/AgentDockCAD/lib/r30_mic.py": {
       "bytes": 9626,
       "sha256": "3e2b6cc5815062f4264d6c40fb4679850fe4fa9c35191861ccc04b7a49d257e1"
+    },
+    "tools/AgentDockCAD/lib/r30_mount_coupon.py": {
+      "bytes": 6964,
+      "sha256": "db6daf615615c973c8baba4be8c496748e32bf7d161d5c63f2a87169b8d43302"
     },
     "tools/AgentDockCAD/lib/r30_optics.py": {
       "bytes": 8264,
@@ -9117,6 +9761,14 @@
       "bytes": 1298,
       "sha256": "7147510d22a0bb2e93a144204229bf893219ef86c3c5d2ec13d7b3859e036bf3"
     },
+    "tools/check_p02_print.py": {
+      "bytes": 3965,
+      "sha256": "49b399d104362846f1fcada596377c2e0dd7b95c2032611d454389e8c38b7e7a"
+    },
+    "tools/check_r30_base_mesh.py": {
+      "bytes": 1660,
+      "sha256": "f9f4a38b968ed279ba355e184da21ec7a85be9c5c0a24b81a835a584f30629c1"
+    },
     "tools/check_s01_toolpaths.py": {
       "bytes": 8289,
       "sha256": "ceb7afa20e223a12ea55ad74df531abf0b11fe9a4f03c2451ed9bfa7c813e804"
@@ -9136,6 +9788,10 @@
     "tools/native_zip.py": {
       "bytes": 1118,
       "sha256": "5389285fe16ee776355ba6f30d363907130827743f81cede4347e65daa0c90ed"
+    },
+    "tools/package_p02.py": {
+      "bytes": 3711,
+      "sha256": "ecdfa45f4e83bffb415adda5b5847dff9b5aea664a04de7b66b2a859123b858b"
     },
     "tools/package_r29.py": {
       "bytes": 5744,
@@ -9161,9 +9817,17 @@
       "bytes": 1649,
       "sha256": "1cc27ce779b96dc367dd7c8af9f893a62889916136170fe68cdc56dbe7645707"
     },
+    "tools/slice_p02.py": {
+      "bytes": 3191,
+      "sha256": "eea88bd5527e029ef34c074cef341f278e1ff552fc067033077c4cf41da1aeea"
+    },
     "tools/slice_s01.py": {
       "bytes": 2195,
       "sha256": "53265b253c1e1f6332b22455d39483e20c7ad2e308fc5235a724c64911abcc85"
+    },
+    "tools/study_r30_frame_print.py": {
+      "bytes": 4684,
+      "sha256": "1f608311563daabdf719bf3f8cb5495f2dca6308c69fa88c1cbb2bcebe1bd968"
     },
     "tools/verify_session_archives.py": {
       "bytes": 960,

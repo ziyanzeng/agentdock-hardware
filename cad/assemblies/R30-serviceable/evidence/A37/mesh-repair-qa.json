@@ -1,0 +1,423 @@
+{
+  "pass": true,
+  "meshes": [
+    {
+      "file": "before_base_L.stl",
+      "sha256": "82280ce04bfe678804b73cb60c6c38fa37b602e467d94c0072437283599e1080",
+      "pass": false,
+      "error": "('before_base_L.stl', 'non-manifold edge')",
+      "non_manifold_edges": [
+        {
+          "vertices_mm": [
+            [
+              86.8,
+              9.3,
+              3.0
+            ],
+            [
+              86.8,
+              9.3,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              86.8,
+              4.7,
+              3.0
+            ],
+            [
+              86.8,
+              4.7,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              33.2,
+              4.7,
+              3.0
+            ],
+            [
+              33.2,
+              4.7,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              33.2,
+              9.3,
+              3.0
+            ],
+            [
+              33.2,
+              9.3,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              84.4,
+              172.39999,
+              3.0
+            ],
+            [
+              84.4,
+              172.39999,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              84.4,
+              148.60001,
+              3.0
+            ],
+            [
+              84.4,
+              148.60001,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              35.6,
+              172.39999,
+              3.0
+            ],
+            [
+              35.6,
+              172.39999,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              35.6,
+              148.60001,
+              3.0
+            ],
+            [
+              35.6,
+              148.60001,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        }
+      ]
+    },
+    {
+      "file": "before_base_R.stl",
+      "sha256": "c5f38016fb3a5b5a240023191c78216547c6785a66c3a4dbd97f6703755c19ed",
+      "pass": false,
+      "error": "('before_base_R.stl', 'non-manifold edge')",
+      "non_manifold_edges": [
+        {
+          "vertices_mm": [
+            [
+              326.79999,
+              9.3,
+              3.0
+            ],
+            [
+              326.79999,
+              9.3,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              326.79999,
+              4.7,
+              3.0
+            ],
+            [
+              326.79999,
+              4.7,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              273.20001,
+              4.7,
+              3.0
+            ],
+            [
+              273.20001,
+              4.7,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              273.20001,
+              9.3,
+              3.0
+            ],
+            [
+              273.20001,
+              9.3,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              206.8,
+              9.3,
+              3.0
+            ],
+            [
+              206.8,
+              9.3,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              206.8,
+              4.7,
+              3.0
+            ],
+            [
+              206.8,
+              4.7,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              153.2,
+              4.7,
+              3.0
+            ],
+            [
+              153.2,
+              4.7,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              153.2,
+              9.3,
+              3.0
+            ],
+            [
+              153.2,
+              9.3,
+              6.2
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              324.39999,
+              172.39999,
+              3.0
+            ],
+            [
+              324.39999,
+              172.39999,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              324.39999,
+              148.60001,
+              3.0
+            ],
+            [
+              324.39999,
+              148.60001,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              275.60001,
+              172.39999,
+              3.0
+            ],
+            [
+              275.60001,
+              172.39999,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              275.60001,
+              148.60001,
+              3.0
+            ],
+            [
+              275.60001,
+              148.60001,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              204.39999,
+              172.39999,
+              3.0
+            ],
+            [
+              204.39999,
+              172.39999,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              204.39999,
+              148.60001,
+              3.0
+            ],
+            [
+              204.39999,
+              148.60001,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              155.60001,
+              172.39999,
+              3.0
+            ],
+            [
+              155.60001,
+              172.39999,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        },
+        {
+          "vertices_mm": [
+            [
+              155.60001,
+              148.60001,
+              3.0
+            ],
+            [
+              155.60001,
+              148.60001,
+              5.7
+            ]
+          ],
+          "incident_triangles": 4
+        }
+      ]
+    },
+    {
+      "file": "after_base_L.stl",
+      "sha256": "cfc3c339e688ae7ffbc6b12692b8270f6a87823cdf04c29af7ff09950f8f76b0",
+      "triangles": 7398,
+      "vertices": 3679,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 159137.76718309004,
+      "min_mm": [
+        -0.8,
+        -0.8,
+        0.0
+      ],
+      "max_mm": [
+        134.7,
+        180.8,
+        68.0
+      ],
+      "pass": true
+    },
+    {
+      "file": "after_base_R.stl",
+      "sha256": "38d5c0fb4287781cf8c75ab478b7883460792ab4708d3af871249baad36edfaa",
+      "triangles": 11838,
+      "vertices": 5881,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 270643.6681826237,
+      "min_mm": [
+        121.3,
+        -0.8,
+        0.0
+      ],
+      "max_mm": [
+        360.79999,
+        180.8,
+        68.0
+      ],
+      "pass": true
+    }
+  ],
+  "self_intersection_scan": false,
+  "physical_validation": false
+}

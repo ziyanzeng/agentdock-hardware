@@ -1,6 +1,6 @@
 # R30 installation and manufacturing audit — open
 
-[中文](MOUNTING_AUDIT.zh-CN.md) · [Candidate and evidence](README.md) · [Every visible body](evidence/A36/mounting-inventory.json)
+[中文](MOUNTING_AUDIT.zh-CN.md) · [Candidate and evidence](README.md) · [Every visible body](evidence/A37/mounting-inventory.json)
 
 Scope: R26 whole-device geometry plus R29 controls and R30 A14 pinless/simplified shell and A15 front-wall microphone, plus A16 captive Hall nuts, A19 remote REC and A21 driver snap retention and A25 nominal reader docks plus A29 optical/Voice retention, A34 removable B3/mainboard retention and A36 top-service flip-module base joints. All 2,751 visible bodies are assigned to the 22 families below; this includes soldered package bodies and modeled fastener pieces, not 2,751 independent purchased parts. Unmodeled wires, glue and some fasteners are additional work. **The complete mounting audit has not passed.** Digital checks mean only the stated nominal geometry was checked.
 
@@ -55,3 +55,5 @@ The inventory uses IDs with the `M30-` prefix, e.g. `M30-F08`. Reading each row 
 The expected assembly order is: join the base → fit mainboard nuts/PCB → assemble controls and flip modules separately → seat removable B3 modules → complete optics/readers/drivers and harnesses → calibrate/test → fit independent covers → feet. A34 makes mainboard service explicit; unresolved physical and harness interfaces still prevent installation acceptance.
 
 A36 full flip-base interface and remaining fabrication limits: [FLIP_MOUNTS](FLIP_MOUNTS.md). The mounting audit remains open.
+
+A37 joins exterior corners of the F02/F03/F11 base guides, repairing 24 edge-only contacts without changing inner mating dimensions. Both base mesh checks and 921 flip/408 selector positions pass; global triangle self-intersection and physical acceptance remain untested. See [PRINTABILITY](PRINTABILITY.md) for P02 and the six-orientation study. F07 still requires actual four-key fit, locking and support-cleanup records.

@@ -16,15 +16,15 @@ def run(ns,mode):
   assert mode=='r29_r30_flip_mount_probe'
   put('probe-status.json',{'state':'running'})
   ns['load']('cloud_sync').close_launcher(A.APP)
-  current=json.loads((CAD/'registry/current-design.json').read_text());p=CAD/current['assembly_native']
+  current=json.loads((CAD/'registry/current-design.json').read_text(encoding='utf-8'));p=CAD/current['assembly_native']
   assert hashlib.sha256(p.read_bytes()).hexdigest()==current['assembly_sha256']
-  mapped=json.loads((CAD/'registry/fusion-cloud-map.json').read_text())['files'][current['assembly_native']]
+  mapped=json.loads((CAD/'registry/fusion-cloud-map.json').read_text(encoding='utf-8'))['files'][current['assembly_native']]
   df=A.APP.data.findFileById(mapped['file_id']);assert df.isComplete and df.latestVersion.versionNumber==mapped['version']
   assert A.APP.importManager.importToNewDocument(A.APP.importManager.createFusionArchiveImportOptions(str(p)));C.activate()
   S=ns['load']('r30_shell');S.A=A;S.C=C;S.H=H;S.M=M
   G=ns['load']('r30_service');G.H=H
-  assert ns['load']('r30_shell_check').signature(G.rows(A.ROOT))==ns['load']('r30_shell_check').signature(json.loads((CAD/current['inventory']).read_text())['bodies'])
-  fixed=S.visible();family=json.loads((CAD/current['inventory']).parent.joinpath('mounting-inventory.json').read_text())['bodies']
+  assert ns['load']('r30_shell_check').signature(G.rows(A.ROOT))==ns['load']('r30_shell_check').signature(json.loads((CAD/current['inventory']).read_text(encoding='utf-8'))['bodies'])
+  fixed=S.visible();family=json.loads((CAD/current['inventory']).parent.joinpath('mounting-inventory.json').read_text(encoding='utf-8'))['bodies']
   fam={r['path']+'/'+r['name']:r['audit_family'] for r in family}
   flip_families={'M30-F06','M30-F07',*[f'M30-F{i:02}' for i in range(15,22)]}
   def slot(r):return min(3,max(1,int(((r[2]['min'][0]+r[2]['max'][0])/2)/120)+1))
@@ -206,11 +206,12 @@ def build(ns):
 
 def checks(ns,fixed,put):
  def cover(n):return n.startswith(('AD-R30A14_FRONT_','AD-R30A29_FRONT_','AD-R30A29_WINDOW_','AD-R30A14_REAR_'))
- prior=json.loads((CAD/'registry/current-design.json').read_text())
- family=json.loads((CAD/prior['inventory']).parent.joinpath('mounting-inventory.json').read_text())['bodies'];fam={r['path']+'/'+r['name']:r['audit_family'] for r in family}
+ prior=json.loads((CAD/'registry/current-design.json').read_text(encoding='utf-8'))
+ family=json.loads((CAD/prior['inventory']).parent.joinpath('mounting-inventory.json').read_text(encoding='utf-8'))['bodies'];fam={r['path']+'/'+r['name']:r['audit_family'] for r in family}
  flip_families={'M30-F06','M30-F07',*[f'M30-F{i:02}' for i in range(15,22)]}
  def module(r,i):
-  return fam.get(r[0]) in flip_families and min(3,max(1,int(((r[2]['min'][0]+r[2]['max'][0])/2)/120)+1))==i
+  # The locking screw is removed first; the captive nut stays in the base.
+  return not r[0].startswith('AD-FLIP_LOCK_') and fam.get(r[0]) in flip_families and min(3,max(1,int(((r[2]['min'][0]+r[2]['max'][0])/2)/120)+1))==i
  stages=[]
  def sample(label,payload,rest,poses):
   result=[]

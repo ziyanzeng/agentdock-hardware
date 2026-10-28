@@ -1,8 +1,14 @@
-# R30 可维护总成 — A36
+# R30 可维护总成 — A37
 
-[English](README.md) · [A36 原生模型](native/AgentDock_R30_A36_FlipMount.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
+[English](README.md) · [A37 原生模型](native/AgentDock_R30_A37_JoinedGuideCorners.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
 
-**A36 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+**A37 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+
+## A37 导向角实体修复与 P02 试印
+
+在独立 A36 副本中原处修复底座导向件的 24 处仅共边接触；1.2×1.2 mm 外侧角填充不减小内侧配合空间。两块完整底座导出的网格均通过闭合边、绕向和单连通检查；2,749 个未改实体摘要一致，重开后共 2,751 个可见实体。921 个翻页维护位置和 408 个选择键位置通过本轮检查。A37 原生文件为 18,374,600 字节，历史设计单独保留。
+
+[P02](../../prototypes/P02-flip-mount/README.zh-CN.md)保留实际四键间距和锁定点，一盘两件；PLA／0.4 mm 条件切片约 56.75 g、4 小时 51 分。六种完整框架朝向中 Y-up 用料/时间最低，但实际支撑拆除及框架强度尚未验证。见[打印研究及限制](PRINTABILITY.zh-CN.md)。这不是整机打印放行。
 
 ## A36 翻页模块底座接口
 

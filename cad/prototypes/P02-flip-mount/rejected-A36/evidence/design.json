@@ -1,0 +1,129 @@
+{
+  "source_native": "assemblies/R30-serviceable/native/AgentDock_R30_A36_FlipMount.f3d",
+  "source_sha256": "6a70a741a3356295d45dab9595b96a0b564542b21ac11c4781e778f726112c6e",
+  "source_unchanged": true,
+  "scale": 1,
+  "parts": [
+    {
+      "name": "P02_base",
+      "component": "AD-R30A34_BASE_L",
+      "crop_box_xyz_whd_mm": [
+        0,
+        94,
+        0,
+        120.5,
+        81,
+        13
+      ],
+      "rotate_y_up": false,
+      "assembly_bounds_mm": {
+        "min": [
+          0.0,
+          93.99999999999999,
+          0.0
+        ],
+        "max": [
+          120.5,
+          175.0,
+          13.0
+        ]
+      },
+      "volume_mm3": 33831.64746605765
+    },
+    {
+      "name": "P02_frame_foot",
+      "component": "AD-R30A16_FRAME_S1",
+      "crop_box_xyz_whd_mm": [
+        0,
+        94,
+        0,
+        120.5,
+        81,
+        13
+      ],
+      "rotate_y_up": true,
+      "assembly_bounds_mm": {
+        "min": [
+          2.54999999999999,
+          98.0,
+          3.0000000000000004
+        ],
+        "max": [
+          115.95,
+          169.5,
+          13.0
+        ]
+      },
+      "volume_mm3": 16434.60961323292
+    }
+  ],
+  "placements": [
+    {
+      "name": "P02_base",
+      "xy_mm": [
+        35,
+        35
+      ],
+      "rotation_x_deg": 0,
+      "origin_shift_after_rotation_mm": [
+        -0.0,
+        -93.99999999999999,
+        -0.0
+      ],
+      "print_bounds_mm": {
+        "min": [
+          35.0,
+          35.0,
+          0.0
+        ],
+        "max": [
+          155.5,
+          116.00000000000001,
+          13.0
+        ]
+      }
+    },
+    {
+      "name": "P02_frame_foot",
+      "xy_mm": [
+        35,
+        135
+      ],
+      "rotation_x_deg": 90,
+      "origin_shift_after_rotation_mm": [
+        -2.54999999999999,
+        12.999999999999979,
+        -98.0
+      ],
+      "print_bounds_mm": {
+        "min": [
+          35.0,
+          135.0,
+          0.0
+        ],
+        "max": [
+          148.4,
+          145.0,
+          71.49999999999999
+        ]
+      }
+    }
+  ],
+  "natives": [
+    {
+      "path": "prototypes/P02-flip-mount/native/AgentDock_P02_A36_mount_coupon.f3d",
+      "sha256": "b1473a506bed893805f5250360f59836584644043e8446b968324c869ecc42a1",
+      "bytes": 206644
+    },
+    {
+      "path": "prototypes/P02-flip-mount/native/AgentDock_P02_A36_print_layout.f3d",
+      "sha256": "864f3b89d260be8ec9c45c752bb15d8a46c23d05bafd69a8ca4ae46a6e598690",
+      "bytes": 218670
+    }
+  ],
+  "reopen_pass": true,
+  "physical_validation": false,
+  "tests": "four-key insertion/release, seating/rocking and M3 lock/nut fit; cropped foot does not qualify full-frame strength or upper-feature support cleanup",
+  "remaining_documents": 0,
+  "generator_sha256": "9acec1d0755905684e8a6c4dbda13e01f3922132f6dec7f58c1108781fda3f38"
+}
