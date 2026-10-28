@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-10-28T01:35:20.520310+00:00",
+  "voice_worktree_head": "03ce694616a7f1f797079bf53010b97a1a297e06",
+  "inputs": [
+    {
+      "path": "pcb/prototype2/mainboard/mainboard.kicad_pcb",
+      "sha256": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630"
+    },
+    {
+      "path": "bom/v0.2.0/BOM.json",
+      "sha256": "74bd6ad0f84c5011590f13a05307b6d9e6ff7c0bd159299363da94a2a46a3f25"
+    }
+  ],
+  "factory_sources": [
+    {
+      "url": "https://www.westfieldfasteners.co.uk/Datasheets/ScrewBolt_SHCsk_M.pdf",
+      "applicability": "M2.5 head max D5.08/k1.69; dimensional reference, no exact purchased part"
+    },
+    {
+      "url": "https://www.westfieldfasteners.co.uk/Datasheets/ScrewBolt_SHCap_M.pdf",
+      "applicability": "M3 head D5.5/k3/H2.5"
+    },
+    {
+      "url": "https://www.westfieldfasteners.co.uk/Datasheets/Nut_Hex_M.pdf",
+      "applicability": "M2.5 AF5 min thickness1.75 / M3 AF5.5 min2.15; modeled thickness2/2.4 are design selections"
+    }
+  ],
+  "electrical_source_modified": false,
+  "stock_checked": false
+}

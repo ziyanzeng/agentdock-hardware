@@ -1,0 +1,49 @@
+{
+  "samples": [
+    {
+      "slot": 1,
+      "free_lift_mm": 0.3,
+      "tested_lift_mm": 0.31,
+      "cover_contact_hits": [
+        {
+          "a": "lifted_guide",
+          "b": "AD-R30A14_FRONT_L:1/FRONT_L",
+          "mm3": 11.61050435238374
+        }
+      ],
+      "blocked_before_floor_stop_disengagement": true,
+      "remaining_floor_stop_engagement_at_stop_mm": 2.9
+    },
+    {
+      "slot": 2,
+      "free_lift_mm": 0.3,
+      "tested_lift_mm": 0.31,
+      "cover_contact_hits": [
+        {
+          "a": "lifted_guide",
+          "b": "AD-R30A29_FRONT_R:1/FRONT_R",
+          "mm3": 11.610504352383726
+        }
+      ],
+      "blocked_before_floor_stop_disengagement": true,
+      "remaining_floor_stop_engagement_at_stop_mm": 2.9
+    },
+    {
+      "slot": 3,
+      "free_lift_mm": 0.3,
+      "tested_lift_mm": 0.31,
+      "cover_contact_hits": [
+        {
+          "a": "lifted_guide",
+          "b": "AD-R30A29_FRONT_R:1/FRONT_R",
+          "mm3": 11.61050435238373
+        }
+      ],
+      "blocked_before_floor_stop_disengagement": true,
+      "remaining_floor_stop_engagement_at_stop_mm": 2.9
+    }
+  ],
+  "pass": true,
+  "cover_must_be_installed_for_positive_upward_retention": true,
+  "not_load_or_print_tolerance_validation": true
+}

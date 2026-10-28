@@ -1,0 +1,53 @@
+{
+  "revision": "R30-A33",
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A29_LightGuides.f3d",
+  "replaced_components": [
+    "AD-R30A21_BASE_L",
+    "AD-R30A29_BASE_R",
+    "AD-R30_B3_S1_B3_01_guide",
+    "AD-R30_BUTTON_BRIDGE_L_S1",
+    "AD-R30_BUTTON_BRIDGE_R_S1",
+    "AD-R30_B3_S2_B3_01_guide",
+    "AD-R30_BUTTON_BRIDGE_L_S2",
+    "AD-R30A19_REC_SUPPORT_BRIDGE",
+    "AD-R30_B3_S3_B3_01_guide",
+    "AD-R30_BUTTON_BRIDGE_L_S3",
+    "AD-R30_BUTTON_BRIDGE_R_S3"
+  ],
+  "mainboard_holes_world_mm": [
+    [
+      13,
+      15
+    ],
+    [
+      13,
+      65
+    ],
+    [
+      103,
+      15
+    ],
+    [
+      103,
+      65
+    ]
+  ],
+  "mainboard_fasteners": "four M3x8 socket heads; AF5.5x2.4 nuts in rear-open 5.9x2.8 channels",
+  "mainboard_model_top_z_mm": 11.51,
+  "PCB_nominal_thickness_mm": 1.6,
+  "source_model_thickness_mm": 1.51,
+  "selector_support": "broad open floor stops and four dry floor-bearing feet per module; NO permanent glue; guide and bridges stay together via two M2.5x10 flat-head/nut pairs; front cover captures guide flanges",
+  "floor_stop_engagement_mm": 3.2,
+  "floor_side_clearance_mm": 0.3,
+  "cover_retention_gap_mm": 0.3,
+  "selector_guide_flange_top_z_mm": 67.7,
+  "cap_and_latch_travel_unchanged": true,
+  "guide_screw_axis_y_mm": 14,
+  "old_guide_mount_holes_y32_filled": true,
+  "glue_retired": "six bridge-to-floor adhesive joints; original narrow floor pockets filled; bridge keys removed",
+  "added_print_count": 0,
+  "selector_fasteners": "six previously proposed M2.5 guide screws now represented plus open-captive nuts; head D5.08 max/h1.69 dimension-derived reference",
+  "physical_validation": false,
+  "print_release": false,
+  "whole_objective_complete": false
+}

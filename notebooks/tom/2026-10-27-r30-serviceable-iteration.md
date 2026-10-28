@@ -100,3 +100,15 @@ A26 collided with components/support/heads; A27 with headers. A28 was static-cle
 A29 passes static checks, 519 service positions, 132 covers, 396 control positions, four tool reserves and five maximum-rod envelopes. The 2,753 inherited summaries match; local reopen has 2,776 equal summaries. Base Boolean changes are confined to Voice mounting bosses; front-wall MIC geometry and FFC spare space remain unchanged. This does not validate whole-board harness service, actual keys/rotation, nut insertion/restraint, adhesive, optical efficiency, printed fit or structural life.
 
 Native files, paired optical assembly notes and evidence are retained under cad/, with Git/LFS and private Fusion dual storage. Our documents close after use while the user's modified A15 review is preserved. No R30 slicing/print release was made; R29/S01 is unchanged. The whole mounting/manufacturability goal remains open.
+
+## 2026-10-27 — A30–A34 mainboard service and removable selector supports
+
+A34 replaces six planned glued bridges with removable modules using 3.2-high open floor stops, 0.3 side clearance and front-cover capture. Old shallow keys/narrow pockets are retired; feet bear directly on the floor. Six M2.5×10 flat-head/nut guide fixations move to Y14. Four M3×8 mainboard pairs use open nut channels: (103,15) leftward, three rearward. No print count increase; NKK/latch travel and front-wall MIC stay unchanged.
+
+A30 collided with keepers/spacers/guides, A31 with springs. A32 passed static/module extraction but failed two front nut paths. A33 introduced broad stops and rearward nuts; one path still crossed the base dovetail. A34 moves that nut left, retaining the seam. Failed natives, sources and checks remain preserved.
+
+A34 passes static, 870 service positions, ten tool envelopes, ten fixed-axis nut-restraint checks, three cover captures, 132 cover poses, 396 control poses and 519 inherited optical-service compatibility positions. 2,765 retained body summaries are unchanged; local reopen matches 2,796. Base differences remain in low mounts/stops and outside the MIC region. Helical thread withdrawal, worst-case retention/tolerances, print strength, real plugs/hands, continuous sweeps and physical acceptance are not proven.
+
+Natives, paired BOARD_SERVICE notes, source hashes and rejected/passing evidence are under cad/. A34 is selected; R29/S01 remains the unchanged conditional isolated trial package. No R30 slice or electrical/procurement change. Our Fusion work documents close after use while the modified user A15 review remains. The whole objective stays open.
+
+Storage verification: all five new A30–A34 natives completed private Fusion upload/processing, bringing the index to 101. A34 cloud v1 matches 2,796 local visible geometry summaries. Only the user A15 document remains after checks. Actual acoustics, harness and print qualification remain unaccepted.

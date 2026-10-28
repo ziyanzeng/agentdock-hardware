@@ -1,0 +1,43 @@
+{
+  "superseded": [
+    {
+      "revision": "A30",
+      "native": "assemblies/R30-serviceable/evidence/A30/rejected-005451.f3d",
+      "sha256": "a974f50ebca87a9b09ac0c4302f9a645446c8ca12b43779d1a986c2cbecc06fb",
+      "build": "rejected",
+      "check": "not_run_after_static_rejection"
+    },
+    {
+      "revision": "A31",
+      "native": "assemblies/R30-serviceable/evidence/A31/rejected-005649.f3d",
+      "sha256": "64bc9c4449b9477be32a7beb6bd683e6842fdc86325120307031b995cdf8115b",
+      "build": "rejected",
+      "check": "not_run_after_static_rejection"
+    },
+    {
+      "revision": "A32",
+      "native": "assemblies/R30-serviceable/native/AgentDock_R30_A32_BoardService.f3d",
+      "sha256": "f6b53d75cb95e77827605c09752bc4e9a5d687131ab8ea854823c1da506e8749",
+      "build": "complete",
+      "check": {
+        "state": "complete",
+        "pass": false,
+        "remaining_documents": 1,
+        "physical_validation": false
+      }
+    },
+    {
+      "revision": "A33",
+      "native": "assemblies/R30-serviceable/native/AgentDock_R30_A33_BoardService.f3d",
+      "sha256": "c8f40388eb79144f7b8cae09b20f5da653aab4cc33faae3f9c4d5b347038cb95",
+      "build": "complete",
+      "check": {
+        "state": "complete",
+        "pass": false,
+        "remaining_documents": 1,
+        "physical_validation": false
+      }
+    }
+  ],
+  "selected_only_after_passed_checks": true
+}

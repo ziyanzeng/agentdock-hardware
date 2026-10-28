@@ -1,8 +1,12 @@
-# R30 可维护总成 — A29
+# R30 可维护总成 — A34
 
-[English](README.md) · [A29 原生模型](native/AgentDock_R30_A29_LightGuides.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
+[English](README.md) · [A34 原生模型](native/AgentDock_R30_A34_BoardService.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
 
-**A29 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+**A34 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+
+## A34 可拆选择键支架与主板维护
+
+六个桥架改为开放挡边定位，前盖限制上移；取消桥架与底板胶接。四颗主板 M3 和六颗导向 M2.5 螺钉均有显式标称包络及开放螺母槽。870 个维护位置、132 个拆盖位置、396 个控件位置、十个工具包络、十颗螺母防转和 519 个导光维护兼容位置通过标称检查。前壁 MIC 接口保持。详见[装配与制造说明](BOARD_SERVICE.zh-CN.md)及 [A34 证据](evidence/A34/)。实际保持、线束与打印仍待验证。
 
 ## A29 光路与 Voice A 固定
 

@@ -1,8 +1,12 @@
-# R30 — serviceable assembly, A29
+# R30 — serviceable assembly, A34
 
-[中文](README.zh-CN.md) · [A29 native](native/AgentDock_R30_A29_LightGuides.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A34 native](native/AgentDock_R30_A34_BoardService.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A29 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A34 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+
+## A34 removable selectors and mainboard service
+
+Six bridges now locate in open floor stops and are captured by the front cover; bridge-to-floor glue is retired. Four main M3 and six guide M2.5 screws have explicit envelopes and open nut channels. 870 service poses, 132 cover poses, 396 control poses, ten tool envelopes, ten nut-restraint checks and 519 optical-service compatibility poses pass nominal checks. Front-wall MIC interfaces remain. See [assembly/manufacturing notes](BOARD_SERVICE.md) and [A34 evidence](evidence/A34/); actual retention, harnesses and printing remain unqualified.
 
 ## A29 optics and Voice A retention
 

@@ -31,6 +31,10 @@ def run_mode(mode):
   mod=load('r30_frontmic_check');mod.run(globals(),mode);return
  if mode=='r29_r30_frontmic_build':
   mod=load('r30_frontmic');mod.run(globals(),mode);return
+ if mode=='r29_r30_board_service_check':
+  mod=load('r30_board_service_check');mod.run(globals(),mode);return
+ if mode=='r29_r30_board_service_build':
+  mod=load('r30_board_service');mod.run(globals(),mode);return
  if mode=='r29_r30_optics_check':
   mod=load('r30_optics_check');mod.run(globals(),mode);return
  if mode=='r29_r30_optics_build':

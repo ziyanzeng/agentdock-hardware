@@ -1,0 +1,78 @@
+{
+  "diff": [
+    {
+      "side": "L",
+      "kind": "added",
+      "bounds": {
+        "min": [
+          8.8,
+          2.4,
+          2.0
+        ],
+        "max": [
+          107.2,
+          75.95,
+          8.499999999999998
+        ]
+      },
+      "volume_mm3": 959.0563961570834,
+      "MIC_region_overlap_mm3": 0.0
+    },
+    {
+      "side": "L",
+      "kind": "removed",
+      "bounds": {
+        "min": [
+          10.049999999999999,
+          11.7,
+          3.0000000000000004
+        ],
+        "max": [
+          106.29999999999998,
+          68.5,
+          10.0
+        ]
+      },
+      "volume_mm3": 426.450826907902,
+      "MIC_region_overlap_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "kind": "added",
+      "bounds": {
+        "min": [
+          151.2,
+          2.4,
+          2.0
+        ],
+        "max": [
+          328.8,
+          75.95,
+          6.199999999999999
+        ]
+      },
+      "volume_mm3": 771.5840000000023,
+      "MIC_region_overlap_mm3": 0.0
+    },
+    {
+      "side": "R",
+      "kind": "removed",
+      "bounds": {
+        "min": [
+          5.0,
+          5.0,
+          5.0
+        ],
+        "max": [
+          5.0,
+          5.0,
+          5.0
+        ]
+      },
+      "volume_mm3": 0.0,
+      "MIC_region_overlap_mm3": 0.0
+    }
+  ],
+  "confined_to_low_mounts_and_stops": true,
+  "MIC_region_unchanged": true
+}

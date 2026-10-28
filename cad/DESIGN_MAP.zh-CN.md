@@ -2,14 +2,14 @@
 
 [English](DESIGN_MAP.md) · [迭代历史](DESIGN_HISTORY.zh-CN.md) · [CAD 管理](README.zh-CN.md)
 
-当前由 R30 A29 整机审阅候选、R29 独立试件几何、S01 条件切片组成，均不是实物制造放行。早期正式 Rev0.1 需求文件保留为历史草案；下面的后续决定是补充，下一次正式发布前需要统一修订。
+当前由 R30 A34 整机审阅候选、R29 独立试件几何、S01 条件切片组成，均不是实物制造放行。早期正式 Rev0.1 需求文件保留为历史草案；下面的后续决定是补充，下一次正式发布前需要统一修订。
 
 ## 从哪里查设计细节
 
 | 问题 | 当前记录 |
 |---|---|
 | 原始受控需求 | [AD-MRS-001 中文 Rev0.1](archive/voice-branch/mechanical/enclosure-v0.2.1a/documents/AD-MRS-001_Enclosure_Requirements_ZH_Rev0.1.pdf)，历史草案 |
-| 整机实体 | [R30 A29 Fusion](assemblies/R30-serviceable/native/AgentDock_R30_A29_LightGuides.f3d) |
+| 整机实体 | [R30 A34 Fusion](assemblies/R30-serviceable/native/AgentDock_R30_A34_BoardService.f3d) |
 | 机构和原厂模型的变动原因 | [R01–R29 历史及原始补充记录](DESIGN_HISTORY.zh-CN.md) |
 | N3 卡槽、B3 按钮、开关联动与装配 | [R29 中文说明](prototypes/R29-integrable/README.zh-CN.md)、[图示](prototypes/R29-integrable/review.html) |
 | 数字检查与实物缺口 | [当前状态](prototypes/R29-integrable/STATUS.md)、[原生几何核验](prototypes/R29-integrable/evidence/geometry-qa.json)、[网格核验](prototypes/R29-integrable/evidence/mesh-qa.json) |
@@ -32,7 +32,8 @@
 | 指示 | A29：D1/D2/D3/D4/D7，经五条直杆、三个 PCB 安装座及独立盖板短窗口外显；诊断灯隐藏 | 杆材/胶种、标识/坐姿可见性、端面加工、串光/亮度及打印验证 |
 | NFC | 42×45×4卡，插入33，模块宽56，脚孔距46；正向锁钩＋顶部释放 | 圆坑D25.4×0.4仍是试验目标；真实贴片、RF、打印释放力 |
 | 读卡板 | A25 独立打印背框、侧向短榫、顶部弹片；1.6 mm 板厚为假设 | 实际板边/天线/接头；打印配合和读卡测试 |
-| 按钮 | 24×24×6帽，8总行程，5.5稳定高差；主体宽35／翼宽49／含线端深47.3 | 自动选路、力度/蠕变、真实NKK阈值 |
+| 选择键支撑/主板 | A34 可拆桥架模块，3.2 高开放挡边和盖板限位；四颗主板 M3 已建模 | 打印/保持公差、真实五金和线束可达；[维护说明](assemblies/R30-serviceable/BOARD_SERVICE.zh-CN.md) |
+| 按钮 | 24×24×6帽，8总行程，5.5稳定高差；R29核心主体宽35／翼宽49／含线端深47.3；A34支撑包络见BOARD_SERVICE | 自动选路、力度/蠕变、真实NKK阈值 |
 | 检测开关 | NKK FB15ANEP4图纸外形；锁止分支随动检测；目标压入1.3，独立挡架1.4 | 最坏公差链与已购实物 |
 | 排线 | 30 芯 127 mm 基线；前壁麦克风需以候选 10 芯 76±3 mm 代替原 30 mm | AD-ICD-FFC-001 触点映射未关闭，实际走线/弯折/维护长度未验证 |
 | 打印 | P1S已确认，蓝/橙可选；S01暂按PLA／0.4／纹理PEI | 真实料卷、喷嘴、热床；配合与耐久 |
@@ -43,4 +44,4 @@ R29候选上盖增加卡槽释放缺口X=cx+21.1…28.3、Y79.6…84.5，以及�
 
 ## R30 当前迭代
 
-[R30 A29](assemblies/R30-serviceable/README.zh-CN.md) 落实中的 [最新评审要求](assemblies/R30-serviceable/REVIEW_2026-10-27.zh-CN.md)。底座/前盖接缝 X121，后盖 X112.5；前/后盖规定抬升 9.5/1.2 mm。新增外壳静态及 132 个拆盖位置通过；安装审查、打印工艺和实物验收仍开放。当前打印交付仍为 R29/S01。
+[R30 A34](assemblies/R30-serviceable/README.zh-CN.md) 落实中的 [最新评审要求](assemblies/R30-serviceable/REVIEW_2026-10-27.zh-CN.md)。底座/前盖接缝 X121，后盖 X112.5；前/后盖规定抬升 9.5/1.2 mm。新增外壳静态及 132 个拆盖位置通过；安装审查、打印工艺和实物验收仍开放。当前打印交付仍为 R29/S01。
