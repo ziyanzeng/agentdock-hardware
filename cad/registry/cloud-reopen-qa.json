@@ -153,11 +153,31 @@
       "version": 1,
       "local_body_count": 2751,
       "cloud_body_count": 2751,
-      "visible_geometry_summary_equal": true
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "af87b13f8e027d786f6d9712fd8b354d0b7eb1ef1c5ad9fe0fb2d459092b6cfb",
+      "local_bytes": 18260051,
+      "revision_hygiene": {
+        "local": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 480,
+          "all_occurrences": 1447,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        },
+        "cloud": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 480,
+          "all_occurrences": 1447,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        }
+      }
     }
   ],
   "preserved_user_documents": [],
   "remaining_documents": 0,
-  "checked_utc": "2026-10-28T04:39:07.662229+00:00",
+  "checked_utc": "2026-10-28T04:46:40.607693+00:00",
   "passed": true
 }

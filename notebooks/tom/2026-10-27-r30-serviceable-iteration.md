@@ -158,3 +158,9 @@ Fusion probes found the Voice J1 tail intersecting the S2 front-left support. A3
 Current native is 18,260,051 bytes; work documents close after use. Complete cable shape, engagement/bending/strain relief, real support/interfaces and acoustics remain unqualified; the whole objective stays open with no new print release. See cad/assemblies/R30-serviceable/HARNESS_INTERFACES.md.
 
 Storage verification: A38 and the separate rejected attempt completed private Fusion upload/processing, bringing the index to 117 natives. Reopened A38 cloud v1 matches all 2,751 local visible summaries. No working documents remain open; Git synchronization is checked after the scoped commit.
+
+## 2026-10-27 — current-only revision workflow recheck
+
+Rechecked the owner's concern about embedded historical versions. A35 already removed superseded geometry from a separate copy; A36–A38 use copy/rename/in-place replacement. Extended cloud reopen verification to enforce the current hidden-reference allowlist on both local and cloud models and verify the local archive hash. A38 remains unchanged at 18,260,051 bytes / SHA af87b13f8e027d786f6d9712fd8b354d0b7eb1ef1c5ad9fe0fb2d459092b6cfb. Both reopened copies have 480 root / 1,447 total occurrences, 2,751 visible bodies and no hidden occurrences or bodies. Their visible summaries match. No performance benchmark, design revision or physical acceptance is claimed.
+
+Updated both REVISION_HYGIENE guides to distinguish the historical A35 routing reserve from the empty A38 allowlist and point reviewers to the current file. All verification documents closed; Fusion Home shows no open design. Operation selectors are back at r29_status. Historical archives and unrelated work are preserved; only CAD workflow/evidence/notes are included in this commit.

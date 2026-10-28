@@ -93,6 +93,19 @@ def verify(ns, status, keys=None):
     original_docs=[app.documents.item(i) for i in range(app.documents.count)]
     original_active=app.activeDocument
     mapping=json.loads((registry/'fusion-cloud-map.json').read_text())
+    current=json.loads((registry/'current-design.json').read_text())
+    revision=ns['load']('revision_copy')
+    def current_inventory(key):
+        if key!=current['assembly_native']:
+            return None
+        root=ns['A'].ROOT
+        result=revision.check_current_only(root,current.get('allowed_hidden_references',[]))
+        result.update(root_occurrences=root.occurrences.count,
+                      all_occurrences=root.allOccurrences.count,
+                      hidden_occurrences=[o.fullPathName for o in root.allOccurrences if not o.isVisible],
+                      hidden_bodies=[o.fullPathName+'/'+b.name for o in root.allOccurrences for b in o.bRepBodies if not b.isVisible]
+                                    +[b.name for b in root.bRepBodies if not b.isVisible])
+        return result
     helper=ns['load']('r30_service');helper.H=ns['H']
     previous=json.loads((registry/'cloud-reopen-qa.json').read_text()) if (registry/'cloud-reopen-qa.json').exists() else {'files':[]}
     output={'scope':'Reopen selected review models from cloud and compare visible native solid summaries with local archives',
@@ -101,8 +114,13 @@ def verify(ns, status, keys=None):
         return sorted((r['path'],r['name'],tuple(round(x,5) for x in r['bounds']['min']+r['bounds']['max']),round(r['volume_mm3'],4),r['solid'],r['lumps']) for r in rows)
     for key in (keys or ['prototypes/R29-integrable/native/B3_assembly.f3d','prototypes/R29-integrable/native/N3_assembly.f3d','assemblies/R30-serviceable/native/AgentDock_R30_A04_CoverStudy.f3d']):
         put(status,{'operation':'r29_cloud_verify','state':'checking','file':key})
+        digest=hashlib.sha256((cad/key).read_bytes()).hexdigest()
+        assert digest==mapping['files'][key]['sha256'], 'Local archive differs from cloud mapping: '+key
+        if key==current['assembly_native']:
+            assert digest==current['assembly_sha256'], 'Current archive hash mismatch'
         assert app.importManager.importToNewDocument(app.importManager.createFusionArchiveImportOptions(str(cad/key)))
         ns['C'].activate();local=helper.rows(ns['A'].ROOT)
+        local_hygiene=current_inventory(key)
         assert app.activeDocument.close(False)
         row=mapping['files'][key];df=app.data.findFileById(row['file_id'])
         assert df and df.isComplete and df.latestVersion.versionNumber==row['version']
@@ -111,6 +129,9 @@ def verify(ns, status, keys=None):
         doc.activate()
         ns['C'].activate();cloud=helper.rows(ns['A'].ROOT)
         result={'path':key,'file_id':df.id,'version':df.versionNumber,'local_body_count':len(local),'cloud_body_count':len(cloud),'visible_geometry_summary_equal':signature(local)==signature(cloud)}
+        result.update(local_sha256=digest,local_bytes=(cad/key).stat().st_size)
+        if local_hygiene is not None:
+            result['revision_hygiene']={'local':local_hygiene,'cloud':current_inventory(key)}
         output['files']=[r for r in output['files'] if r['path']!=key]+[result];put(registry/'cloud-reopen-qa.json',output)
         assert result['visible_geometry_summary_equal'], 'Cloud geometry summary differs: '+key
         if not existing:assert doc.close(False)
