@@ -1,0 +1,309 @@
+{
+  "routes": [
+    {
+      "id": "MIC-EXT-115",
+      "nonlocal_pairs_tested": 24752,
+      "overlapping_nonlocal_boxes": [
+        [
+          32,
+          147
+        ],
+        [
+          36,
+          139
+        ],
+        [
+          36,
+          142
+        ],
+        [
+          36,
+          143
+        ],
+        [
+          36,
+          146
+        ],
+        [
+          36,
+          147
+        ],
+        [
+          37,
+          139
+        ],
+        [
+          37,
+          143
+        ],
+        [
+          40,
+          139
+        ],
+        [
+          40,
+          143
+        ],
+        [
+          40,
+          147
+        ],
+        [
+          41,
+          139
+        ],
+        [
+          41,
+          143
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "id": "MIC-EXT-119",
+      "nonlocal_pairs_tested": 26564,
+      "overlapping_nonlocal_boxes": [
+        [
+          32,
+          155
+        ],
+        [
+          36,
+          147
+        ],
+        [
+          36,
+          150
+        ],
+        [
+          36,
+          151
+        ],
+        [
+          36,
+          154
+        ],
+        [
+          36,
+          155
+        ],
+        [
+          37,
+          147
+        ],
+        [
+          37,
+          151
+        ],
+        [
+          40,
+          147
+        ],
+        [
+          40,
+          151
+        ],
+        [
+          40,
+          155
+        ],
+        [
+          41,
+          147
+        ],
+        [
+          41,
+          151
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "id": "MIC-EXT-123",
+      "nonlocal_pairs_tested": 28440,
+      "overlapping_nonlocal_boxes": [
+        [
+          32,
+          163
+        ],
+        [
+          36,
+          155
+        ],
+        [
+          36,
+          158
+        ],
+        [
+          36,
+          159
+        ],
+        [
+          36,
+          162
+        ],
+        [
+          36,
+          163
+        ],
+        [
+          37,
+          155
+        ],
+        [
+          37,
+          159
+        ],
+        [
+          40,
+          155
+        ],
+        [
+          40,
+          159
+        ],
+        [
+          40,
+          163
+        ],
+        [
+          41,
+          155
+        ],
+        [
+          41,
+          159
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "id": "MIC-EXT-127",
+      "nonlocal_pairs_tested": 30380,
+      "overlapping_nonlocal_boxes": [
+        [
+          32,
+          171
+        ],
+        [
+          36,
+          163
+        ],
+        [
+          36,
+          166
+        ],
+        [
+          36,
+          167
+        ],
+        [
+          36,
+          170
+        ],
+        [
+          36,
+          171
+        ],
+        [
+          37,
+          163
+        ],
+        [
+          37,
+          167
+        ],
+        [
+          40,
+          163
+        ],
+        [
+          40,
+          167
+        ],
+        [
+          40,
+          171
+        ],
+        [
+          41,
+          163
+        ],
+        [
+          41,
+          167
+        ]
+      ],
+      "pass": false
+    },
+    {
+      "id": "MIC-EXT-131",
+      "nonlocal_pairs_tested": 32384,
+      "overlapping_nonlocal_boxes": [
+        [
+          32,
+          179
+        ],
+        [
+          36,
+          171
+        ],
+        [
+          36,
+          174
+        ],
+        [
+          36,
+          175
+        ],
+        [
+          36,
+          178
+        ],
+        [
+          36,
+          179
+        ],
+        [
+          37,
+          171
+        ],
+        [
+          37,
+          175
+        ],
+        [
+          40,
+          171
+        ],
+        [
+          40,
+          175
+        ],
+        [
+          40,
+          179
+        ],
+        [
+          41,
+          171
+        ],
+        [
+          41,
+          175
+        ]
+      ],
+      "pass": false
+    }
+  ],
+  "self_check_scope": "SAT of conservative strip patch boxes for material-domain separation >3 mm. Neighboring material excluded; local radius >=4 mm and half-thickness .175 mm. This is not a general mesh triangle self-intersection test.",
+  "mesh": {
+    "vertices": 2880,
+    "triangles": 5756,
+    "edge_count": 8634,
+    "closed_oriented_edges": true,
+    "volume_mm3": 192.3213319351149,
+    "analytical_strip_volume_mm3": 192.78,
+    "printable_part": false
+  }
+}

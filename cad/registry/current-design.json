@@ -1,9 +1,9 @@
 {
-  "revision": "R30-A38",
-  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A38_FFCAccess.f3d",
-  "assembly_sha256": "af87b13f8e027d786f6d9712fd8b354d0b7eb1ef1c5ad9fe0fb2d459092b6cfb",
+  "revision": "R30-A40",
+  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A40_NoLightGuides.f3d",
+  "assembly_sha256": "518c4b5323ce7ed1b2d39a97799e69ef4d4d5db63756cf290df816ce101dc0de",
   "assembly_status": "review_candidate_not_print_release",
-  "inventory": "assemblies/R30-serviceable/evidence/A38/output-inventory.json",
+  "inventory": "assemblies/R30-serviceable/evidence/A40/output-inventory.json",
   "conditional_print_package": "deliverables/AgentDock_R29_S01_P1S_PLA_04.zip",
   "whole_objective_complete": false,
   "physical_validation": false,
@@ -14,16 +14,20 @@
     "M30-U09: final FFC contact map, seal/preload and acoustic tests",
     "M30-I01: REC harness, stop calibration/locking, return and printed clip tests",
     "M30-I04: reader actual-lot/antenna/edge/connector fit; driver actual-lot, plug/hand access and printed retention qualification",
-    "M30-I03: optical material/end finishing/adhesive, actual connector and tool fit, brightness/crosstalk and printed mounting qualification",
     "M30-I05: A34 floor-stop/cover retention tolerance, actual hardware and nut torque, full harness disconnect and print qualification",
     "M30-I07: A36 dovetail fit/rocking, clamp preload/torque, frame print orientation and complete wired-module trials",
     "M30-I08: P02 mount coupon physical fit/support cleanup; complete frame and shell print orientation qualification",
-    "M30-I09: H01 FFC contact/real ribbon routing and full harness assembly; A38 support/foot and connected-cable service trials"
+    "M30-I09: H01 FFC contact/real ribbon routing and full harness assembly; A38 support/foot and connected-cable service trials",
+    "M30-I10: A39 MIC ribbon candidate engagement, radius, retention, actual assembly and electrical qualification; complete main/Voice FFC and other harnesses",
+    "M30-I11: A40 Voice PCB screw/clamp fit and updated sealed-cover manufacturing qualification; optical requirement retired by owner"
   ],
-  "geometry_baseline": "R30-A38",
+  "geometry_baseline": "R30-A40",
   "history_policy": "current_geometry_only_external_revision_archives",
   "allowed_hidden_references": [],
   "conditional_mount_trial_package": "deliverables/AgentDock_P02_A37_P1S_PLA_04.zip",
   "shell_process_study": "assemblies/R30-serviceable/SHELL_PRINT_PLAN.md",
-  "harness_study": "assemblies/R30-serviceable/HARNESS_INTERFACES.md"
+  "harness_study": "assemblies/R30-serviceable/MIC_FFC_ROUTING.md",
+  "external_status_led_count": 0,
+  "indicator_policy": "board_leds_internal_debug_no_light_guides",
+  "indicator_decision": "assemblies/R30-serviceable/INDICATOR_DECISION.md"
 }

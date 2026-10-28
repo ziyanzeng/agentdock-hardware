@@ -4,13 +4,15 @@
 
 The owner reported that successive designs contained all prior iterations and Fusion was slowing down. Earlier generators exported distinct revision files but also retained superseded components by hiding them inside each successor. Those are separate problems: separate filenames did not prevent embedded geometry from accumulating. The workflow is corrected here.
 
-## Current verification — A38
+## Current verification — A40
 
-The current file is [AgentDock_R30_A38_FFCAccess.f3d](native/AgentDock_R30_A38_FFCAccess.f3d), 18,260,051 bytes. Fresh native reopen checks on 2026-10-27 verified both the local archive and private Fusion v1: 480 top-level / 1,447 total occurrences, 2,751 visible bodies, **zero hidden occurrences and zero hidden bodies**. Visible geometry summaries match; the archive SHA-256 is unchanged. The 64-body routing reference kept during A35 cleanup was subsequently removed in A38 after the ribbon study rejected it. The current hidden-reference allowlist is empty.
+The current file is [AgentDock_R30_A40_NoLightGuides.f3d](native/AgentDock_R30_A40_NoLightGuides.f3d), **18,251,705 bytes**. Native local/private-cloud v1 reopen on 2026-10-28 verifies 468 top-level / 1,435 total occurrences, 2,738 visible B-Rep bodies and one visible MIC routing reference mesh. Hidden occurrences and bodies are zero; the allowed-hidden list is empty. B-Rep summaries and rounded mesh coordinates/indices match across both copies. This is not an exact topology or performance benchmark.
 
-Cloud reopen verification now checks the local hash and the current-only geometry policy on both copies, as well as visible geometry summaries. The current model was not edited or re-exported for this check. All verification documents were closed; Fusion returned to Home with zero open designs. See `../../registry/cloud-reopen-qa.json`.
+A38 removed the invalid 64-body hidden S ribbon. A39 added one lightweight developed route reference in an independent copy; A40 removes 13 rejected optical components and modifies the cover and three screws in place. Earlier models are separate native archives, not nested assemblies. Names such as A14/A29 identify the origin of still-used components, not a retained whole-design revision.
 
-Use the current file above for review. Earlier revision files intentionally preserve their historical state; they are not the starting point for further iteration. Component names may still carry the revision where a currently used part originated. The measured file-size reduction is not a measured frame-rate improvement.
+The modified A38 and A39 review sessions seen on 2026-10-28 were each exported, ZIP-checked, hashed and closed before operations. Separate archives `../../archive/live-session-2026-10-28/256_AgentDock_R30_A38_FFCAccess.f3d` and `257_AgentDock_R30_A39_MicRibbon.f3d` are synchronized privately as review history. Their changes are preserved, not silently merged into the engineering baseline or overwritten in their original cloud documents.
+
+Cloud reopen checks local SHA-256, current-only B-Rep/mesh visibility and geometry summaries. Verification documents close after use; the completed check reports zero open designs. See `../../registry/cloud-reopen-qa.json`. Older original files retain their historical state. The measured archive shrink does not prove a particular frame-rate improvement.
 
 ## A35 preservation and cleanup
 

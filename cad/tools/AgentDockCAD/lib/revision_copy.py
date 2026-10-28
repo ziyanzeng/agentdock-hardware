@@ -15,8 +15,8 @@ def check_current_only(root, allowed_hidden):
             bad.append(occurrence.fullPathName)
         else:
             bad.extend(occurrence.fullPathName + '/' + body.name
-                       for body in occurrence.bRepBodies if not body.isVisible)
-    bad.extend(body.name for body in root.bRepBodies if not body.isVisible)
+                       for body in list(occurrence.bRepBodies)+list(occurrence.meshBodies) if not body.isVisible)
+    bad.extend(body.name for body in list(root.bRepBodies)+list(root.meshBodies) if not body.isVisible)
     assert not bad, 'Unregistered hidden geometry: ' + repr(bad[:20])
     return {'pass': True, 'allowed_hidden': sorted(allowed_hidden)}
 
@@ -79,3 +79,22 @@ def finish_revision(ns, transaction):
     assert export.execute(export.createFusionArchiveExportOptions(str(target)))
     return dict(transaction, sha256=hashlib.sha256(target.read_bytes()).hexdigest(),
                 bytes=target.stat().st_size)
+
+
+def mesh_inventory(root):
+    """Compare imported reference meshes as geometry, not only their object count."""
+    result=[]
+    pairs=[(o.fullPathName,b) for o in root.allOccurrences for b in o.meshBodies]
+    pairs += [('',b) for b in root.meshBodies]
+    for path,body in pairs:
+        data=body.mesh
+        payload={'coordinates_cm':[round(v,7) for v in data.nodeCoordinatesAsDouble],
+                 'triangles':list(data.triangleNodeIndices),
+                 'quads':list(data.quadNodeIndices) if data.quadCount else [],
+                 'polygons':list(data.polygonNodeIndices) if data.polygonCount else [],
+                 'polygon_sizes':list(data.nodeCountPerPolygon) if data.polygonCount else []}
+        result.append({'path':path,'name':body.name,'visible':body.isVisible,
+                       'closed':body.isClosed,'oriented':body.isOriented,
+                       'nodes':data.nodeCount,'triangles':data.triangleCount,
+                       'geometry_sha256':hashlib.sha256(json.dumps(payload,sort_keys=True).encode()).hexdigest()})
+    return sorted(result,key=lambda x:(x['path'],x['name']))

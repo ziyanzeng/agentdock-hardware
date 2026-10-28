@@ -1,8 +1,10 @@
-# R30 可维护总成 — A38
+# R30 可维护总成 — A40
 
-[English](README.md) · [A38 原生模型](native/AgentDock_R30_A38_FFCAccess.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
+[English](README.md) · [A40 原生模型](native/AgentDock_R30_A40_NoLightGuides.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
 
-**A38 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+**A40 删除全部 13 个光学组件，封闭五个盖板孔。板载 LED 只作内部调试；当前电路没有专用外接灯泡接口。Voice A 由四颗 M2.5×10 螺钉直接固定。**见[用户决定与电路核验](INDICATOR_DECISION.zh-CN.md)。A39 的[麦克风排线研究](MIC_FFC_ROUTING.zh-CN.md)以一个可见网格参考保留，实际插入量、弯曲与固定仍待验证。
+
+**A40 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
 
 ## A38 排线直出让位
 
@@ -74,7 +76,7 @@ A16 的斜杆空间研究保留；A19 改用 J8 远程开关方案，见上。
 
 旧底部声孔已封回，旧支架和定位坑退出当前方案，顶板不设麦克风孔。拆两块盖板均不需拔麦克风线。维护麦克风本身时：拆前盖、取两颗螺钉、向内取压框及软垫、断开 FFC，再向内取 PCB。螺母可向右滑出开放槽。压框建议 Y10 后平面贴打印床、短支柱向上。
 
-原 30 mm FFC 不适用。H01 已否定旧 S 形带作为真实排线的几何假设，因此撤回 51.43 mm 路径和 13.57 mm 余量能证明可达的结论。A38 删除旧隐藏预留；76 mm 镀金异面触点排线仅保留为候选，真实走线、针序导通、插入、弯折及应力释放仍开放。见[线束接口修正](HARNESS_INTERFACES.zh-CN.md)。
+原 30 mm FFC 不适用。H01 已否定旧 S 形带作为真实排线的几何假设，因此撤回 51.43 mm 路径和 13.57 mm 余量能证明可达的结论。A38 删除旧隐藏预留；A39 推进总长 127±4 mm 的镀金异面排线候选，外部可展开路径为 115–127 mm；实际针序导通、插入、弯折及应力释放仍开放。见[路径证据](MIC_FFC_ROUTING.zh-CN.md)。
 
 短而密封的路径方向参考 [PUI 应用指南第 3–4 页](https://puiaudio.com/wp-content/uploads/2022/08/Wide-BandMEMSMicrophonesApplicationGuide.pdf)，CAD 不证明收音性能。防尘、密封、按钮/电机噪声及声学响应仍需实测。
 

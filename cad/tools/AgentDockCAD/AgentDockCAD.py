@@ -27,6 +27,19 @@ def run_mode(mode):
   raise RuntimeError('Historical generator disabled: copy the current registry design with revision_copy.begin_revision, then replace bodies in place. Do not append hidden revisions.')
  if mode=='r29_status':
   A.APP.userInterface.messageBox('AgentDock CAD: '+str(CAD)+'\nOpen documents: '+str(A.APP.documents.count)+'\nChoose an explicit operation in cad/operation.txt. No design changed.');return
+ if mode=='r29_r30_remove_optics':
+  # Preserve any open review state before starting the separate editing copy.
+  load('cloud_sync').close_launcher(A.APP,require_empty=False)
+  if A.APP.documents.count:save_and_close_session()
+  mod=load('r30_remove_optics');mod.run(globals());return
+ if mode=='r29_r30_ffc_motion_check':
+  mod=load('r30_ffc_motion_check');mod.run(globals());return
+ if mode=='r29_r30_ffc_route_review':
+  mod=load('r30_ffc_route_review');mod.run(globals());return
+ if mode=='r29_r30_ffc_routes_selected':
+  mod=load('r30_ffc_routes');mod.run(globals(),selected=True);return
+ if mode=='r29_r30_ffc_routes':
+  mod=load('r30_ffc_routes');mod.run(globals());return
  if mode=='r29_r30_harness_probe':
   mod=load('r30_harness_probe');mod.run(globals());return
  if mode=='r29_r30_ffc_clearance':
@@ -512,7 +525,7 @@ def spring_variants():
 def save_and_close_session():
  import hashlib,re,zipfile
  from datetime import datetime,timezone
- folder=CAD/'archive/live-session-2026-10-26';folder.mkdir(parents=True,exist_ok=True)
+ folder=CAD/('archive/live-session-'+datetime.now().astimezone().strftime('%Y-%m-%d'));folder.mkdir(parents=True,exist_ok=True)
  registry=CAD/'registry/session-snapshots.json'
  results=json.loads(registry.read_text()).get('files',[]) if registry.exists() else []
  docs=[A.APP.documents.item(i) for i in range(A.APP.documents.count)]

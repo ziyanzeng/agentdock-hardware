@@ -2,6 +2,8 @@
 
 [中文](SHELL_PRINT_PLAN.zh-CN.md) · [Current assembly](README.md) · [Printability](PRINTABILITY.md)
 
+**A40 update:** the front-right cover now has no optical bores. Its P03 mesh/toolpath below is obsolete for that part; regenerate it from A40 before printing. The following process results describe A37 geometry only. [Change record](INDICATOR_DECISION.md).
+
 **This is a process candidate for nominal A37 geometry, not a whole-device manufacturing release.** All six parts export as closed connected meshes. Ten flat orientations and a further 45-degree rear-right placement were sliced. Geometry is unchanged and unscaled; the A37 local/private Fusion archive remains unchanged. Scratch export documents are closed; process derivatives are tracked in Git.
 
 Conditions remain P1S, Generic PLA, 0.4 mm nozzle, textured PEI, 0.16 mm layers, four walls, 25% gyroid, normal automatic support and 3 mm outer brim. Actual school spool/nozzle/bed remain unconfirmed. No printer was contacted or started.

@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-10-28",
+  "method": "Primary web product and indexed PDF text reviewed; no local PDF bytes or page-image verification claimed",
+  "sources": [
+    {
+      "url": "https://www.molex.com/en-us/products/part-detail/150200104",
+      "facts": "10 ways, 0.5 mm pitch, gold, opposite-face Type D, 127 mm; limited catalog information; no live stock or ETA"
+    },
+    {
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/150/15020/150200175_sd.pdf",
+      "document": "SD-15020-001 PSD001 F",
+      "facts": "127\u00b14 mm row for 150200104; 0.3\u00b10.05 mm end thickness, 4\u00b10.8 mm contact exposure, 6\u00b12 mm stiffener"
+    }
+  ],
+  "radius_mm_min": 4,
+  "radius_status": "design assumption, not manufacturer acceptance",
+  "procurement_changed": false,
+  "physical_validation": false,
+  "closeout_output_hashes": {
+    "mic-candidates.json": "58f9a240555c5afa01af647d1fe666e3c9b073f4226252aee82af2600bb96984",
+    "mic-selected-family.json": "70da4fe8f0fc6c55eab0227dfac6cd684f91b573d5eed6518874ebd297f883a4",
+    "mic-selected-mesh.json": "cd506e22c2529ce819d0b2bb2fbc2cc29d8b770d9cac63cb9d266db1765716eb",
+    "mic-tight-return-family.json": "26e111f5b2b26a6c296de5c975de6bffbc0e6265dd6f2fa91f7d3ab0d7757d41",
+    "native-clearance.json": "33567bed7277a25dbf2a2735d74fd51f86fcc272fd14248c8a12ee7ba2e8278e",
+    "native-status.json": "f6465bab28b1a4ca01de36be0b8b3ff5fa1c6ca790a9e6a25d34c0c07201bdfd",
+    "route-search.json": "17368f24645a29cb6699652e904c3294ec9eb368f558de9991a7a29cd9dae538",
+    "selected-native-clearance.json": "ddd8b5408039085ca3f3497d2913f85c3b842e8a91d6abd19be431fc724e10af",
+    "selected-native-status.json": "f6465bab28b1a4ca01de36be0b8b3ff5fa1c6ca790a9e6a25d34c0c07201bdfd",
+    "self-and-mesh-qa.json": "79757fc137ecb51229b410e53419d1b49747e8bb35f237a97aab4860b6f0765b",
+    "tight-return-self-and-mesh-qa.json": "bdeef367957665d37d556fc06d1c63285cfe35816093b4b3862735cbaffea9b0"
+  }
+}

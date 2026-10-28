@@ -1,0 +1,44 @@
+{
+  "routes": [
+    {
+      "id": "MIC-EXT-115",
+      "nonlocal_pairs_tested": 24752,
+      "overlapping_nonlocal_boxes": [],
+      "pass": true
+    },
+    {
+      "id": "MIC-EXT-119",
+      "nonlocal_pairs_tested": 26564,
+      "overlapping_nonlocal_boxes": [],
+      "pass": true
+    },
+    {
+      "id": "MIC-EXT-123",
+      "nonlocal_pairs_tested": 28440,
+      "overlapping_nonlocal_boxes": [],
+      "pass": true
+    },
+    {
+      "id": "MIC-EXT-127",
+      "nonlocal_pairs_tested": 30380,
+      "overlapping_nonlocal_boxes": [],
+      "pass": true
+    },
+    {
+      "id": "MIC-EXT-131",
+      "nonlocal_pairs_tested": 32384,
+      "overlapping_nonlocal_boxes": [],
+      "pass": true
+    }
+  ],
+  "self_check_scope": "SAT of conservative strip patch boxes for material-domain separation >3 mm. Neighboring material excluded; local radius >=4 mm and half-thickness .175 mm. This is not a general mesh triangle self-intersection test.",
+  "mesh": {
+    "vertices": 2880,
+    "triangles": 5756,
+    "edge_count": 8634,
+    "closed_oriented_edges": true,
+    "volume_mm3": 192.35052775422514,
+    "analytical_strip_volume_mm3": 192.78,
+    "printable_part": false
+  }
+}

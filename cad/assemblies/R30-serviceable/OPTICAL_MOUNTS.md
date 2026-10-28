@@ -2,6 +2,8 @@
 
 [完整中文版](OPTICAL_MOUNTS.zh-CN.md) · [Native](native/AgentDock_R30_A29_LightGuides.f3d) · [Evidence](evidence/A29/) · [Native view](images/R30_A29_optics.png)
 
+**Retired by the owner on 2026-10-28. A40 removes this complete optical subsystem and closes its holes. Board LEDs remain for internal debug, with zero external status LEDs. This page is historical evidence; do not procure or build its rods, receivers or windows. [Current decision](INDICATOR_DECISION.md).**
+
 A29 replaces the five floating panel stubs with five straight clear-rod paths, three printed PCB-supported receivers and five short cover windows. The long rods stay with the base; only the short windows move with the front cover. The air gaps permit independent cover removal. The front-wall microphone, its keeper/seal and its proposed FFC space are retained. This is a nominal mechanical candidate, not an optical or print release.
 
 ## Electrical identity and layout

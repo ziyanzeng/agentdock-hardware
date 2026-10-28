@@ -1,0 +1,52 @@
+{
+  "source": "assemblies/R30-serviceable/native/AgentDock_R30_A38_FFCAccess.f3d",
+  "sha256": "af87b13f8e027d786f6d9712fd8b354d0b7eb1ef1c5ad9fe0fb2d459092b6cfb",
+  "routes": [
+    {
+      "id": "MIC-EXT-115",
+      "developed_external_length_mm": 115.0,
+      "box_count": 232,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-EXT-119",
+      "developed_external_length_mm": 119.0,
+      "box_count": 240,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-EXT-123",
+      "developed_external_length_mm": 123.0,
+      "box_count": 248,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-EXT-127",
+      "developed_external_length_mm": 127.0,
+      "box_count": 256,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-EXT-131",
+      "developed_external_length_mm": 131.0,
+      "box_count": 264,
+      "clear": false,
+      "hits": [
+        {
+          "body": "AD-R30A34_BRIDGE_R_S2:1/BRIDGE_R_S2",
+          "box_intersections": 8,
+          "sum_overlap_mm3_not_union_volume": 1.4324350467733935,
+          "s_min": 51.60606060606061,
+          "s_max": 55.57575757575758
+        }
+      ]
+    }
+  ],
+  "complete": true,
+  "physical_validation": false,
+  "claim": "Inflated patch-box/native-solid intersections. A hit can be a conservative envelope hit, not necessarily sheet contact. No hit establishes nominal reserve clearance only."
+}

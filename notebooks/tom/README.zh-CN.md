@@ -68,3 +68,5 @@
 [2026-10-01 — repository cleanup / 仓库整理](2026-10-01-repository-cleanup-and-notebook-reconstruction.zh-CN.md)
 
 [2026-10-27 — R30 维护与装配迭代](2026-10-27-r30-serviceable-iteration.zh-CN.md)
+
+[2026-10-28 — A39 MIC 路径与 A40 指示灯删除](2026-10-28-cad-routing-indicators.zh-CN.md)

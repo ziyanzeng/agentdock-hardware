@@ -1,0 +1,1464 @@
+{
+  "pass": true,
+  "removed_optical_components": [
+    {
+      "path": "AD-R30A29_RECEIVER_SLOT1:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_RECEIVER_REAR:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_RECEIVER_VALID:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_ROD_SLOT1:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_WINDOW_SLOT1:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_ROD_SLOT2:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_WINDOW_SLOT2:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_ROD_SLOT3:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_WINDOW_SLOT3:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_ROD_REC:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_WINDOW_REC:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_ROD_VALID:1",
+      "body_count": 1
+    },
+    {
+      "path": "AD-R30A29_WINDOW_VALID:1",
+      "body_count": 1
+    }
+  ],
+  "modified_body_paths": [
+    "AD-R30A29_FRONT_R:1",
+    "AD-R30A29_VOICE_SCREW_141_15:1",
+    "AD-R30A29_VOICE_SCREW_141_67:1",
+    "AD-R30A29_VOICE_SCREW_193_67:1"
+  ],
+  "unchanged_brep_summaries": 2734,
+  "visible_brep_bodies": 2738,
+  "mesh_unchanged": true,
+  "cover_fill": [
+    {
+      "xy_mm": [
+        140,
+        69
+      ],
+      "full_thickness_fill": true
+    },
+    {
+      "xy_mm": [
+        151,
+        69
+      ],
+      "full_thickness_fill": true
+    },
+    {
+      "xy_mm": [
+        166,
+        69
+      ],
+      "full_thickness_fill": true
+    },
+    {
+      "xy_mm": [
+        181,
+        69
+      ],
+      "full_thickness_fill": true
+    },
+    {
+      "xy_mm": [
+        196,
+        69
+      ],
+      "full_thickness_fill": true
+    }
+  ],
+  "static_hits": [],
+  "front_cover_added_material_travel": [
+    {
+      "translation_mm": [
+        0,
+        0,
+        0.0
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        0,
+        0.95
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        0,
+        1.9
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        0,
+        2.85
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        0,
+        3.8
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        0,
+        4.75
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        0,
+        5.7
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        0,
+        6.65
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        0,
+        7.6
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        0,
+        8.55
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        0,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -2,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -4,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -6,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -8,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -10,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -12,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -14,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -16,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -18,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -20,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -22,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -24,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -26,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -28,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -30,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -32,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -34,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -36,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -38,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -40,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -42,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -44,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -46,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -48,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -50,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -52,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -54,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -56,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -58,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -60,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -62,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -64,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -66,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -68,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -70,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -72,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -74,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -76,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -78,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -80,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -82,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -84,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -86,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -88,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -90,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -92,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -94,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -96,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -98,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -100,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -102,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -104,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -106,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -108,
+        9.5
+      ],
+      "hits": []
+    },
+    {
+      "translation_mm": [
+        0,
+        -110,
+        9.5
+      ],
+      "hits": []
+    }
+  ],
+  "screw_extraction": [
+    {
+      "body": "AD-R30A29_VOICE_SCREW_141_15:1/VOICE_SCREW_141_15",
+      "samples": [
+        {
+          "translation_mm": [
+            0,
+            0,
+            0.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            0.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            1.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            1.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            2.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            2.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            3.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            3.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            4.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            4.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            5.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            5.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            6.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            6.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            7.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            7.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            8.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            8.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            9.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            9.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            10.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            10.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            11.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            11.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            12.0
+          ],
+          "hits": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "body": "AD-R30A29_VOICE_SCREW_141_67:1/VOICE_SCREW_141_67",
+      "samples": [
+        {
+          "translation_mm": [
+            0,
+            0,
+            0.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            0.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            1.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            1.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            2.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            2.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            3.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            3.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            4.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            4.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            5.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            5.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            6.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            6.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            7.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            7.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            8.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            8.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            9.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            9.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            10.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            10.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            11.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            11.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            12.0
+          ],
+          "hits": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "body": "AD-R30A29_VOICE_SCREW_193_15:1/VOICE_SCREW_193_15",
+      "samples": [
+        {
+          "translation_mm": [
+            0,
+            0,
+            0.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            0.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            1.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            1.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            2.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            2.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            3.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            3.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            4.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            4.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            5.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            5.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            6.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            6.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            7.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            7.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            8.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            8.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            9.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            9.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            10.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            10.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            11.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            11.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            12.0
+          ],
+          "hits": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "body": "AD-R30A29_VOICE_SCREW_193_67:1/VOICE_SCREW_193_67",
+      "samples": [
+        {
+          "translation_mm": [
+            0,
+            0,
+            0.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            0.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            1.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            1.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            2.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            2.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            3.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            3.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            4.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            4.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            5.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            5.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            6.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            6.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            7.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            7.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            8.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            8.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            9.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            9.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            10.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            10.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            11.0
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            11.5
+          ],
+          "hits": []
+        },
+        {
+          "translation_mm": [
+            0,
+            0,
+            12.0
+          ],
+          "hits": []
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "all_voice_screws": "Four M2.5 x 10 at PCB CAD top Z13.51; nuts retained, actual PCB/clamp tolerance unqualified",
+  "physical_validation": false,
+  "external_status_led_count": 0,
+  "board_leds_retained": true
+}

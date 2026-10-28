@@ -2,6 +2,8 @@
 
 [中文](HARNESS_INTERFACES.zh-CN.md) · [Current design](README.md)
 
+Current supersession (2026-10-28): H02/A39 selects a developed 115–127 mm external MIC route with 0150200104 (127±4 mm total) as the new unqualified cable candidate. See [route evidence and limits](MIC_FFC_ROUTING.md). H01/A38 findings below remain historical; the old 76 mm candidate is not the selected route. A40 retires all exposed lights and optical hardware; [indicator decision](INDICATOR_DECISION.md).
+
 A38 is a separately renamed A37 copy. It changes one S2 left support in place, retains all 2,750 other visible body summaries, and removes the disproved hidden A15 ribbon reserve. All 2,751 current visible bodies remain; no historical assembly is embedded. It is a review candidate, not a manufacturing or electrical release.
 
 ## Physical interface correction

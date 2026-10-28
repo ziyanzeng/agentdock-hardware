@@ -1,0 +1,102 @@
+{
+  "source": "assemblies/R30-serviceable/native/AgentDock_R30_A38_FFCAccess.f3d",
+  "sha256": "af87b13f8e027d786f6d9712fd8b354d0b7eb1ef1c5ad9fe0fb2d459092b6cfb",
+  "routes": [
+    {
+      "id": "MIC-01",
+      "developed_external_length_mm": 102.95604175910842,
+      "box_count": 208,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-02",
+      "developed_external_length_mm": 102.95604175910843,
+      "box_count": 208,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-03",
+      "developed_external_length_mm": 102.95604175910843,
+      "box_count": 208,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-04",
+      "developed_external_length_mm": 102.95604175910843,
+      "box_count": 208,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-05",
+      "developed_external_length_mm": 106.6042729813518,
+      "box_count": 216,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-06",
+      "developed_external_length_mm": 106.60427298135181,
+      "box_count": 216,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-07",
+      "developed_external_length_mm": 106.60427298135181,
+      "box_count": 216,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-08",
+      "developed_external_length_mm": 106.60427298135181,
+      "box_count": 216,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-14",
+      "developed_external_length_mm": 115.94550670850299,
+      "box_count": 232,
+      "clear": true,
+      "hits": []
+    },
+    {
+      "id": "MIC-22",
+      "developed_external_length_mm": 118.40685355048896,
+      "box_count": 240,
+      "clear": false,
+      "hits": [
+        {
+          "body": "AD-R30A34_BRIDGE_R_S2:1/BRIDGE_R_S2",
+          "box_intersections": 16,
+          "sum_overlap_mm3_not_union_volume": 63.65349744638934,
+          "s_min": 88.80514016286672,
+          "s_max": 96.69893039956598
+        }
+      ]
+    },
+    {
+      "id": "MIC-25",
+      "developed_external_length_mm": 125.93995560677973,
+      "box_count": 252,
+      "clear": false,
+      "hits": [
+        {
+          "body": "AD-R30A34_BRIDGE_R_S2:1/BRIDGE_R_S2",
+          "box_intersections": 20,
+          "sum_overlap_mm3_not_union_volume": 67.56233547387092,
+          "s_min": 93.95520497648647,
+          "s_max": 103.95043954845312
+        }
+      ]
+    }
+  ],
+  "complete": true,
+  "physical_validation": false,
+  "claim": "Inflated patch-box/native-solid intersections. A hit can be a conservative envelope hit, not necessarily sheet contact. No hit establishes nominal reserve clearance only."
+}

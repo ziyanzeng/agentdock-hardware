@@ -1,0 +1,425 @@
+{
+  "checked_utc": "2026-10-28T05:22:39.980527+00:00",
+  "boards": [
+    {
+      "board": "mainboard",
+      "source": "pcb/prototype2/mainboard/mainboard.kicad_sch",
+      "source_sha256": "9a7b6488ddc342cd7e164ee7c0eed70efb35330203b9b544f3a53d2477a9d189",
+      "netlist": "mainboard.xml",
+      "netlist_sha256": "4184c5988c07840c8f3d37c0c3c99affec93ed496e3e47d192f1f44a02757b64",
+      "indicators": [
+        {
+          "ref": "D1",
+          "value": "LED_0805_TBD",
+          "footprint": "LED_SMD:LED_0805_2012Metric"
+        },
+        {
+          "ref": "D2",
+          "value": "LED_0805_TBD",
+          "footprint": "LED_SMD:LED_0805_2012Metric"
+        }
+      ],
+      "indicator_nets": [
+        {
+          "name": "/LED1_A",
+          "nodes": [
+            {
+              "ref": "D1",
+              "pin": "2",
+              "pinfunction": "A_2",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R30",
+              "pin": "2",
+              "pintype": "passive"
+            }
+          ]
+        },
+        {
+          "name": "/LED2_A",
+          "nodes": [
+            {
+              "ref": "D2",
+              "pin": "2",
+              "pinfunction": "A_2",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R31",
+              "pin": "2",
+              "pintype": "passive"
+            }
+          ]
+        },
+        {
+          "name": "/REC_LED",
+          "nodes": [
+            {
+              "ref": "J13",
+              "pin": "22",
+              "pinfunction": "22_22",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R55",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "U1",
+              "pin": "17",
+              "pinfunction": "PA3_17",
+              "pintype": "bidirectional"
+            }
+          ]
+        }
+      ],
+      "connectors": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7",
+        "J8",
+        "J13"
+      ]
+    },
+    {
+      "board": "voice-a",
+      "source": "pcb/prototype2/voice-a/voice-a.kicad_sch",
+      "source_sha256": "842984eb92dd6d1133272cb83874e397700e7feac49ec6d8ad0b6514783e2815",
+      "netlist": "voice-a.xml",
+      "netlist_sha256": "aa672a9b46a5f188f6b13fab5451b47b815ccb8a800c004525d1b254850607fc",
+      "indicators": [
+        {
+          "ref": "D1",
+          "value": "GREEN",
+          "footprint": "LED_SMD:LED_0805_2012Metric"
+        },
+        {
+          "ref": "D2",
+          "value": "GREEN",
+          "footprint": "LED_SMD:LED_0805_2012Metric"
+        },
+        {
+          "ref": "D3",
+          "value": "GREEN",
+          "footprint": "LED_SMD:LED_0805_2012Metric"
+        },
+        {
+          "ref": "D4",
+          "value": "GREEN",
+          "footprint": "LED_SMD:LED_0805_2012Metric"
+        },
+        {
+          "ref": "D5",
+          "value": "GREEN",
+          "footprint": "LED_SMD:LED_0805_2012Metric"
+        },
+        {
+          "ref": "D6",
+          "value": "GREEN",
+          "footprint": "LED_SMD:LED_0805_2012Metric"
+        },
+        {
+          "ref": "D7",
+          "value": "GREEN",
+          "footprint": "LED_SMD:LED_0805_2012Metric"
+        }
+      ],
+      "indicator_nets": [
+        {
+          "name": "/HEARTBEAT",
+          "nodes": [
+            {
+              "ref": "R14",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R21",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "U1",
+              "pin": "9",
+              "pinfunction": "P05_9",
+              "pintype": "bidirectional"
+            }
+          ]
+        },
+        {
+          "name": "/LED1_A",
+          "nodes": [
+            {
+              "ref": "D1",
+              "pin": "2",
+              "pinfunction": "A_2",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R9",
+              "pin": "2",
+              "pintype": "passive"
+            }
+          ]
+        },
+        {
+          "name": "/LED2_A",
+          "nodes": [
+            {
+              "ref": "D2",
+              "pin": "2",
+              "pinfunction": "A_2",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R10",
+              "pin": "2",
+              "pintype": "passive"
+            }
+          ]
+        },
+        {
+          "name": "/LED3_A",
+          "nodes": [
+            {
+              "ref": "D3",
+              "pin": "2",
+              "pinfunction": "A_2",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R11",
+              "pin": "2",
+              "pintype": "passive"
+            }
+          ]
+        },
+        {
+          "name": "/LED4_A",
+          "nodes": [
+            {
+              "ref": "D4",
+              "pin": "2",
+              "pinfunction": "A_2",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R12",
+              "pin": "2",
+              "pintype": "passive"
+            }
+          ]
+        },
+        {
+          "name": "/LED5_A",
+          "nodes": [
+            {
+              "ref": "D5",
+              "pin": "2",
+              "pinfunction": "A_2",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R13",
+              "pin": "2",
+              "pintype": "passive"
+            }
+          ]
+        },
+        {
+          "name": "/LED6_A",
+          "nodes": [
+            {
+              "ref": "D6",
+              "pin": "2",
+              "pinfunction": "A_2",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R14",
+              "pin": "2",
+              "pintype": "passive"
+            }
+          ]
+        },
+        {
+          "name": "/LED7_A",
+          "nodes": [
+            {
+              "ref": "D7",
+              "pin": "2",
+              "pinfunction": "A_2",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R15",
+              "pin": "2",
+              "pintype": "passive"
+            }
+          ]
+        },
+        {
+          "name": "/QUAL",
+          "nodes": [
+            {
+              "ref": "R13",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R20",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "U1",
+              "pin": "8",
+              "pinfunction": "P04_8",
+              "pintype": "bidirectional"
+            }
+          ]
+        },
+        {
+          "name": "/REC_LED",
+          "nodes": [
+            {
+              "ref": "J1",
+              "pin": "22",
+              "pinfunction": "22_22",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R12",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R19",
+              "pin": "1",
+              "pintype": "passive"
+            }
+          ]
+        },
+        {
+          "name": "/SLOT1_LED",
+          "nodes": [
+            {
+              "ref": "R16",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R9",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "U1",
+              "pin": "11",
+              "pinfunction": "P07_11",
+              "pintype": "bidirectional"
+            }
+          ]
+        },
+        {
+          "name": "/SLOT2_LED",
+          "nodes": [
+            {
+              "ref": "R10",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R17",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "U1",
+              "pin": "13",
+              "pinfunction": "P10_13",
+              "pintype": "bidirectional"
+            }
+          ]
+        },
+        {
+          "name": "/SLOT3_LED",
+          "nodes": [
+            {
+              "ref": "R11",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R18",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "U1",
+              "pin": "14",
+              "pinfunction": "P11_14",
+              "pintype": "bidirectional"
+            }
+          ]
+        },
+        {
+          "name": "/VALID",
+          "nodes": [
+            {
+              "ref": "R15",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "R22",
+              "pin": "1",
+              "pintype": "passive"
+            },
+            {
+              "ref": "U1",
+              "pin": "10",
+              "pinfunction": "P06_10",
+              "pintype": "bidirectional"
+            }
+          ]
+        }
+      ],
+      "connectors": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7",
+        "J8",
+        "J9"
+      ]
+    },
+    {
+      "board": "mic-a",
+      "source": "pcb/prototype2/mic-a/mic-a.kicad_sch",
+      "source_sha256": "bf27fa566bf48b0e21540b53f92dbc15dec74188dc2eb374915c2f9110e2349c",
+      "netlist": "mic-a.xml",
+      "netlist_sha256": "5cc6b7ace83caa3ce23d07eed4ae5c65de8fe32415c6d37410d53487baf35b77",
+      "indicators": [],
+      "indicator_nets": [],
+      "connectors": [
+        "J1"
+      ]
+    }
+  ],
+  "pcb_connector_register": "pcb-connectors.json",
+  "pcb_connector_count": 19,
+  "finding": "No dedicated external LED connectors or through-hole panel LEDs in the selected digital-MIC baseline. REC_LED only crosses the board-to-board FFC. Legacy v0.1 main J12 VALID is not populated in the current modular source.",
+  "owner_disposition": "Remove all light guides, receivers and cover windows; close their holes. All board LEDs remain internal debug indicators. No external status lights in this enclosure revision.",
+  "electrical_source_changed": false,
+  "procurement_changed": false
+}

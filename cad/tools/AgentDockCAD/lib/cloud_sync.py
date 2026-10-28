@@ -103,8 +103,8 @@ def verify(ns, status, keys=None):
         result.update(root_occurrences=root.occurrences.count,
                       all_occurrences=root.allOccurrences.count,
                       hidden_occurrences=[o.fullPathName for o in root.allOccurrences if not o.isVisible],
-                      hidden_bodies=[o.fullPathName+'/'+b.name for o in root.allOccurrences for b in o.bRepBodies if not b.isVisible]
-                                    +[b.name for b in root.bRepBodies if not b.isVisible])
+                      hidden_bodies=[o.fullPathName+'/'+b.name for o in root.allOccurrences for b in list(o.bRepBodies)+list(o.meshBodies) if not b.isVisible]
+                                    +[b.name for b in list(root.bRepBodies)+list(root.meshBodies) if not b.isVisible])
         return result
     helper=ns['load']('r30_service');helper.H=ns['H']
     previous=json.loads((registry/'cloud-reopen-qa.json').read_text()) if (registry/'cloud-reopen-qa.json').exists() else {'files':[]}
@@ -120,6 +120,7 @@ def verify(ns, status, keys=None):
             assert digest==current['assembly_sha256'], 'Current archive hash mismatch'
         assert app.importManager.importToNewDocument(app.importManager.createFusionArchiveImportOptions(str(cad/key)))
         ns['C'].activate();local=helper.rows(ns['A'].ROOT)
+        local_meshes=revision.mesh_inventory(ns['A'].ROOT)
         local_hygiene=current_inventory(key)
         assert app.activeDocument.close(False)
         row=mapping['files'][key];df=app.data.findFileById(row['file_id'])
@@ -130,6 +131,9 @@ def verify(ns, status, keys=None):
         ns['C'].activate();cloud=helper.rows(ns['A'].ROOT)
         result={'path':key,'file_id':df.id,'version':df.versionNumber,'local_body_count':len(local),'cloud_body_count':len(cloud),'visible_geometry_summary_equal':signature(local)==signature(cloud)}
         result.update(local_sha256=digest,local_bytes=(cad/key).stat().st_size)
+        cloud_meshes=revision.mesh_inventory(ns['A'].ROOT)
+        result.update(mesh_geometry_equal=local_meshes==cloud_meshes,local_meshes=local_meshes,cloud_meshes=cloud_meshes)
+        assert result['mesh_geometry_equal'], 'Cloud mesh geometry differs: '+key
         if local_hygiene is not None:
             result['revision_hygiene']={'local':local_hygiene,'cloud':current_inventory(key)}
         output['files']=[r for r in output['files'] if r['path']!=key]+[result];put(registry/'cloud-reopen-qa.json',output)
@@ -138,7 +142,7 @@ def verify(ns, status, keys=None):
     if original_active and original_active.isValid:original_active.activate()
     output['preserved_user_documents']=[d.name for d in original_docs]
     output['remaining_documents']=app.documents.count;output['checked_utc']=datetime.now(timezone.utc).isoformat()
-    output['passed']=all(x['visible_geometry_summary_equal'] for x in output['files'])
+    output['passed']=all(x['visible_geometry_summary_equal'] and x.get('mesh_geometry_equal',True) for x in output['files'])
     put(registry/'cloud-reopen-qa.json',output)
 
 
@@ -162,6 +166,9 @@ def run(ns, mode):
             (registry/'fusion-cloud-discovery.json').write_text(json.dumps(result,indent=2)+'\n')
         elif mode == 'r29_cloud_sync':
             sync(ns,status)
+        elif mode == 'r29_cloud_sync_verify_current':
+            sync(ns,status)
+            verify(ns,status,[json.loads((registry/'current-design.json').read_text())['assembly_native']])
         elif mode == 'r29_cloud_verify':
             verify(ns,status)
         elif mode == 'r29_cloud_verify_current':

@@ -66,3 +66,5 @@ Superseded Buck/duplicate LDO projects are recovered through fixed commits and t
 [2026-10-01 — repository cleanup / 仓库整理](2026-10-01-repository-cleanup-and-notebook-reconstruction.md)
 
 [2026-10-27 — R30 serviceable assembly iteration](2026-10-27-r30-serviceable-iteration.md)
+
+[2026-10-28 — A39 MIC route and A40 indicator removal](2026-10-28-cad-routing-indicators.md)

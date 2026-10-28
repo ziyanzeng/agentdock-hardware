@@ -8,7 +8,8 @@ plan = json.loads((cad/'registry/cloud-sync-plan.json').read_text())
 mapping = json.loads((cad/'registry/fusion-cloud-map.json').read_text())
 qa_path = cad/'registry/cloud-reopen-qa.json'
 qa = json.loads(qa_path.read_text()) if qa_path.exists() else {'files':[]}
-checked = {r['path'] for r in qa['files'] if r.get('visible_geometry_summary_equal')}
+checked = {r['path'] for r in qa['files'] if r.get('visible_geometry_summary_equal') and r.get('mesh_geometry_equal',True)}
+current = json.loads((cad/'registry/current-design.json').read_text())['assembly_native']
 assert len({r['path'] for r in plan['files']}) == len(plan['files'])
 for entry in plan['files']:
     p=cad/entry['path'];r=mapping['files'][entry['path']]
@@ -27,7 +28,8 @@ for zh in (False, True):
     rows=[heading,'',other,'',intro,'',note,'',
           '[完整路径、哈希与云端 ID](registry/fusion-cloud-map.json) · [同步流程](SYNC_POLICY.zh-CN.md)' if zh else '[Full paths, hashes and cloud IDs](registry/fusion-cloud-map.json) · [Synchronization workflow](SYNC_POLICY.md)', '',
           '| 模型 | 云端打开 | 本地文件 | 检查状态 |' if zh else '| Model | Open cloud | Local file | Verification |', '|---|---|---|---|']
-    for entry in plan['files']:
+    # The latest review file comes first; preserved history keeps its prior order.
+    for entry in sorted(plan['files'],key=lambda r:r['path']!=current):
         r=mapping['files'][entry['path']];name=Path(entry['path']).stem
         state=('云端重开摘要一致' if zh else 'Cloud reopen summary matched') if entry['path'] in checked else ('上传/云端处理完成' if zh else 'Upload/cloud processing complete')
         rows.append(f'| {name} | [v{r["version"]}]({r["url"]}) | [native]({entry["path"]}) | {state} |')

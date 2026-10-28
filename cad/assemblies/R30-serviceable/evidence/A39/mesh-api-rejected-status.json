@@ -1,0 +1,4 @@
+{
+  "state": "failed",
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_ffc_route_review.py\", line 52, in run\n    mi=R.mesh_inventory(A.ROOT);assert len(mi)==1\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/revision_copy.py\", line 93, in mesh_inventory\n    'quads':list(data.quadNodeIndices),\n                 ^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/tomzeng/Library/Application Support/Autodesk/webdeploy/production/b9041698fad88cba44b05d94f431a86999b9c5ba/Autodesk Fusion.app/Contents/Api/Python/packages/adsk/fusion.py\", line 64922, in _get_quadNodeIndices\n    return _fusion.PolygonMesh__get_quadNodeIndices(self)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\nRuntimeError: 2 : InternalValidationError : return_size > 0\n"
+}

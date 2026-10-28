@@ -13,6 +13,7 @@ raw = json.loads(source.read_text())
 # IDs point to the bilingual installation audit. None implies a physical test pass.
 def family(row):
     name = row['path']
+    if name.startswith('AD-R30A39_MIC_FFC_ROUTE_REFERENCE'): return 'M30-F23'
     if name.startswith('AD-FLIP_LOCK_'): return 'M30-F07'
     if name.startswith('AD-R30A34_BASE_'): return 'M30-F02'
     if name.startswith('AD-R30A34_BRIDGE_'): return 'M30-F03'
@@ -59,11 +60,14 @@ def family(row):
     return 'M30-F99'
 
 records = [dict(row, audit_family=family(row)) for row in raw['bodies']]
+meshes = [dict(row, audit_family=family(row)) for row in raw.get('meshes', [])]
 counts = collections.Counter(r['audit_family'] for r in records)
 summary = {
     'revision': raw['revision'],
     'inventory_sha256': hashlib.sha256(source.read_bytes()).hexdigest(),
     'visible_body_count': len(records),
+    'reference_mesh_count': len(meshes),
+    'mesh_family_counts': dict(collections.Counter(r['audit_family'] for r in meshes)),
     'all_bodies_assigned_to_a_review_bucket': True,
     'mounting_audit_closed': False,
     'physical_validation': False,
@@ -71,12 +75,12 @@ summary = {
     'unresolved_instance_paths': sorted({r['path'] for r in records if r['audit_family']=='M30-F99'}),
     'unmodeled_interfaces_to_audit': [
         '30-way 127 mm main/Voice FFC bend and service path',
-        '10-way proposed 76 mm Voice/MIC FFC contact mapping, engagement, twist and slack qualification',
+        '10-way A39 127 mm candidate: engagement/radius/retention and physical/electrical qualification',
         'NFC, ULN2003, motor, Hall, selector, USB and SWD mated leads and strain relief',
         'Actual PCB, detector and remaining fasteners not completely positioned in native candidate',
         'Adhesive type, bond preparation, clamp path and cure qualification',
     ],
     'claim_limit': 'Complete body coverage is an inventory result only. M30-F99 and the audit table keep unresolved mounting work visible.'
 }
-(source.parent/'mounting-inventory.json').write_text(json.dumps({'summary':summary, 'bodies':records},indent=2,ensure_ascii=False)+'\n')
+(source.parent/'mounting-inventory.json').write_text(json.dumps({'summary':summary, 'bodies':records,'meshes':meshes},indent=2,ensure_ascii=False)+'\n')
 print(json.dumps(summary,indent=2,ensure_ascii=False))

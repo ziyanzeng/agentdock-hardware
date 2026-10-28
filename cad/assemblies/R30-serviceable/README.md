@@ -1,8 +1,10 @@
-# R30 — serviceable assembly, A38
+# R30 — serviceable assembly, A40
 
-[中文](README.zh-CN.md) · [A38 native](native/AgentDock_R30_A38_FFCAccess.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A40 native](native/AgentDock_R30_A40_NoLightGuides.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A38 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A40 removes all 13 optical components and seals the five cover holes. Board LEDs remain internal debug indicators; the selected circuit has no dedicated external lamp interface. Four M2.5×10 screws retain Voice A directly.** See [owner decision and circuit audit](INDICATOR_DECISION.md). The preserved A39 [MIC ribbon study](MIC_FFC_ROUTING.md) remains a single visible reference mesh, with actual engagement, bends and retention unqualified.
+
+**A40 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
 
 ## A38 FFC entry clearance
 
@@ -74,7 +76,7 @@ The microphone board occupies X227.8–247.8, Z14–29; its bare acoustic face i
 
 The floor port and old MIC carrier/pockets are removed from the active design. The top panel has no microphone opening. Both covers can be removed without unplugging the microphone. To service the MIC itself: remove the front cover, remove the two screws, withdraw the keeper/pads, disconnect its FFC, then withdraw the board inward. Nuts can slide to the right through the open channels. The keeper's rear Y10 face is the proposed print-bed face; posts face upward.
 
-The 30 mm baseline FFC is unsuitable. H01 rejects the old S ribbon as a realizable flat-cable shape; the 51.43 mm centerline and 13.57 mm spare calculation do not prove reach. A38 removes that hidden reserve. A 76 mm gold/opposite-face cable remains a candidate only; routing, continuity, engagement, bending and strain relief remain open. See [harness correction](HARNESS_INTERFACES.md).
+The 30 mm baseline FFC is unsuitable. H01 rejects the old S ribbon as a realizable flat-cable shape; the 51.43 mm centerline and 13.57 mm spare calculation do not prove reach. A38 removes that hidden reserve. A39 advances a 127±4 mm gold/opposite-face cable candidate with a developed 115–127 mm external route. Actual continuity, engagement, bending and strain relief remain open. See [route evidence](MIC_FFC_ROUTING.md).
 
 The short sealed route follows the direction of [PUI's application guide, pp. 3–4](https://puiaudio.com/wp-content/uploads/2022/08/Wide-BandMEMSMicrophonesApplicationGuide.pdf). Its performance is not established by CAD. Dust protection, sealing, button/motor noise and acoustic response remain physical tests.
 
