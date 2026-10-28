@@ -1,10 +1,12 @@
-# R30 可维护总成 — A40
+# R30 可维护总成 — A43
 
-[English](README.md) · [A40 原生模型](native/AgentDock_R30_A40_NoLightGuides.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
+**当前A43，已完成限定精简，停止设计等试印。** 删除专用FFC／扎带结构；导向与双桥、检测板与垫块、承台与翻页框架分别合并。相对A41减少17件打印件和6组螺钉／螺母，填平6个废孔。2711实体＋1参考网格，不含隐藏旧版。[完整复盘](../../DESIGN_RESET_REVIEW_2026-10-28.zh-CN.md) · [两盘试印](../../prototypes/P05-cleanup/README.zh-CN.md)。以下A40及以前各节为历史证据。
+
+[English](README.md) · [A43 原生模型](native/AgentDock_R30_A43_PrintCleanSupports.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
 
 **A40 删除全部 13 个光学组件，封闭五个盖板孔。板载 LED 只作内部调试；当前电路没有专用外接灯泡接口。Voice A 由四颗 M2.5×10 螺钉直接固定。**见[用户决定与电路核验](INDICATOR_DECISION.zh-CN.md)。A39 的[麦克风排线研究](MIC_FFC_ROUTING.zh-CN.md)以一个可见网格参考保留，实际插入量、弯曲与固定仍待验证。
 
-**A40 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+**A40历史基线：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 当前独立试件使用[P05 X1 Carbon](../../prototypes/P05-cleanup/README.zh-CN.md)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
 
 ## A38 排线直出让位
 

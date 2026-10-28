@@ -1,0 +1,21 @@
+{
+  "machine": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "source_hashes": {
+    "machine/Bambu Lab X1 Carbon 0.4 nozzle.json": "e2b26b1e94216c8c1d823b9a327bf746c0aeeb1fa0e61489846cfc15b96b3b53",
+    "machine/fdm_bbl_3dp_001_common.json": "2ca207f457c1f9b3eb25a1801adb2eaa8ddc5620f5a8945abb51a3fcddab5e47",
+    "machine/fdm_machine_common.json": "26ef8ee697849323e67d8e1a9026c175cebe3397e38c5091dddb5cd3fc52e94c",
+    "machine/Bambu Lab X1 Carbon 0.4 nozzle template machine_start_gcode.json": "cc890a986c3f073e4691908d4bd3256222da9afc52fa9520261318bea9757505",
+    "machine/Bambu Lab X1 Carbon 0.4 nozzle template machine_end_gcode.json": "e90eb249dceb719ff8511b59275793a85ab84e1d5b5d4981e1fe6256fb6ffe54",
+    "machine/Bambu Lab X1 Carbon 0.4 nozzle template time_lapse_gcode.json": "bd394064ba847dc7a75ab80c61c6a0824ac3d6876438b7c8bafd5646cf51b5c4",
+    "machine/Bambu Lab X1 Carbon 0.4 nozzle template change_filament_gcode.json": "cdde6fbb5e4f6ec353aeb61e41862dd04743c2bfe21369d31145170aa932d4ae",
+    "machine/Bambu Lab X1 Carbon 0.4 nozzle template layer_change_gcode.json": "595fa7ed12c23068b658ca4b006d4970bfd217a1503bed36b602cba93b2dc81a"
+  },
+  "process_source": "prototypes/R29-integrable/slicing/S01-P1S-PLA-04/profiles/process-supported.json",
+  "process_source_sha256": "c8c6019300640ea87e583d4bc8da403d796596429f71ddf3d17e87e915f80a10",
+  "conditional_material": "Generic PLA",
+  "conditional_bed": "Textured PEI Plate",
+  "machine_start_end_gcode_unmodified": true,
+  "printer_identification": "Owner IMG_7671.HEIC; school guide specifies X1 Carbon 0.4 nozzle",
+  "photo_sha256": "e5522b57def85b63eaead8f5feabb89ae2881c170823d9ac82b51649f78f84b0",
+  "physical_validation": false
+}

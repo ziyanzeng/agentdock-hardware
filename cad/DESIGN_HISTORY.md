@@ -4,7 +4,7 @@
 
 ## Current branch of the design
 
-**R30 A40 is the current whole-device review candidate; R26 is its preserved historical baseline. R29 is the isolated integration-sized latch trial. S01 is R29's conditional P1S / PLA / 0.4 mm slicing revision.** S01 changes print orientation and settings, not assembly geometry. No physical prototype has been accepted. R27/R28 are research branches, not later approved whole-device assemblies.
+**R30 A43 is the current assembly; P05 is the two-plate X1 Carbon conditional trial. A41/P04 are withdrawn; A42 consolidates fixed parts and A43 only fills retired cavities. Stop additive design pending printing.**
 
 The initial AD-MRS-001 / AD-MDD-001 Rev 0.1 Word/PDF files and original hosted HTML are historical concept inputs. Later native models and their dated addenda changed their geometry. Do not use the original visualization as the latest fabrication drawing. Start at the [design map](DESIGN_MAP.md), [R29 assembly guide](prototypes/R29-integrable/README.md) and [S01 printing instructions](prototypes/R29-integrable/slicing/S01-P1S-PLA-04/README.md).
 
@@ -217,3 +217,7 @@ A40 is 18,251,705 bytes: 2,738 B-Rep bodies plus one reference mesh, no hidden h
 ## H03 — placement study without a new assembly, 2026-10-28
 
 [Recorded orientation and route results](assemblies/R30-serviceable/HARNESS_INTERFACES.md#h03-continuation--orientation-study-2026-10-28): complete Voice PCB quarter turns clear static solids but do not resolve the two FFC routes. A40 remains current; no rotated native or longer cable was promoted. The current assembly sequence also removes its stale optical step. All probe documents were closed.
+
+## 2026-10-28 — bounded cleanup after review
+
+[Review](DESIGN_RESET_REVIEW_2026-10-28.md) compares original requirements and actual construction and acknowledges excessive fixed parts/fixtures. Withdraw A41 cable clips. A42 merges per-slot supports, detector bridges and display ledges, saving 17 printed pieces and six screw/nut pairs. A43 only fills six retired internal cavities. P05 selects NFC and button on two X1 Carbon plates (74.82 g / 7 h 03 min 54 s), excluding full-frame studies, P1S and P04. Native revisions remain separate, with no hidden historical assemblies in the current file. Physical acceptance remains open.

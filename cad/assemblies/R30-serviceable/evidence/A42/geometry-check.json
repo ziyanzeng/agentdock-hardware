@@ -1,0 +1,117 @@
+{
+  "pass": true,
+  "deleted_components": [
+    "AD-R30A41_CAP_A",
+    "AD-R30A41_CAP_B",
+    "AD-R30A41_TIE_A_RESERVE",
+    "AD-R30A41_TIE_B_RESERVE",
+    "AD-R30A34_BRIDGE_L_S1",
+    "AD-R30A34_BRIDGE_R_S1",
+    "AD-R30A34_GUIDE_SCREW_L_S1",
+    "AD-R30A34_GUIDE_NUT_L_S1",
+    "AD-R30A34_GUIDE_SCREW_R_S1",
+    "AD-R30A34_GUIDE_NUT_R_S1",
+    "AD-R30_B3_S1_B3_06_detector_spacer_L",
+    "AD-R30_B3_S1_B3_06_detector_spacer_R",
+    "AD-R30_DISPLAY_LEDGE_S1",
+    "AD-R30A34_BRIDGE_L_S2",
+    "AD-R30A34_BRIDGE_R_S2",
+    "AD-R30A34_GUIDE_SCREW_L_S2",
+    "AD-R30A34_GUIDE_NUT_L_S2",
+    "AD-R30A34_GUIDE_SCREW_R_S2",
+    "AD-R30A34_GUIDE_NUT_R_S2",
+    "AD-R30_B3_S2_B3_06_detector_spacer_L",
+    "AD-R30_B3_S2_B3_06_detector_spacer_R",
+    "AD-R30_DISPLAY_LEDGE_S2",
+    "AD-R30A34_BRIDGE_L_S3",
+    "AD-R30A34_BRIDGE_R_S3",
+    "AD-R30A34_GUIDE_SCREW_L_S3",
+    "AD-R30A34_GUIDE_NUT_L_S3",
+    "AD-R30A34_GUIDE_SCREW_R_S3",
+    "AD-R30A34_GUIDE_NUT_R_S3",
+    "AD-R30_B3_S3_B3_06_detector_spacer_L",
+    "AD-R30_B3_S3_B3_06_detector_spacer_R",
+    "AD-R30_DISPLAY_LEDGE_S3"
+  ],
+  "merged_groups": [
+    {
+      "kept": "AD-R30A34_GUIDE_S1",
+      "merged": [
+        "AD-R30A34_BRIDGE_L_S1",
+        "AD-R30A34_BRIDGE_R_S1"
+      ],
+      "function": "one-piece removable selector support"
+    },
+    {
+      "kept": "AD-R30_B3_S1_B3_07_detector_mount",
+      "merged": [
+        "AD-R30_B3_S1_B3_06_detector_spacer_L",
+        "AD-R30_B3_S1_B3_06_detector_spacer_R"
+      ],
+      "function": "one-piece removable detector bridge"
+    },
+    {
+      "kept": "AD-R30A16_FRAME_S1",
+      "merged": [
+        "AD-R30_DISPLAY_LEDGE_S1"
+      ],
+      "function": "frame with integral display ledge"
+    },
+    {
+      "kept": "AD-R30A34_GUIDE_S2",
+      "merged": [
+        "AD-R30A34_BRIDGE_L_S2",
+        "AD-R30A34_BRIDGE_R_S2"
+      ],
+      "function": "one-piece removable selector support"
+    },
+    {
+      "kept": "AD-R30_B3_S2_B3_07_detector_mount",
+      "merged": [
+        "AD-R30_B3_S2_B3_06_detector_spacer_L",
+        "AD-R30_B3_S2_B3_06_detector_spacer_R"
+      ],
+      "function": "one-piece removable detector bridge"
+    },
+    {
+      "kept": "AD-R30A16_FRAME_S2",
+      "merged": [
+        "AD-R30_DISPLAY_LEDGE_S2"
+      ],
+      "function": "frame with integral display ledge"
+    },
+    {
+      "kept": "AD-R30A34_GUIDE_S3",
+      "merged": [
+        "AD-R30A34_BRIDGE_L_S3",
+        "AD-R30A34_BRIDGE_R_S3"
+      ],
+      "function": "one-piece removable selector support"
+    },
+    {
+      "kept": "AD-R30_B3_S3_B3_07_detector_mount",
+      "merged": [
+        "AD-R30_B3_S3_B3_06_detector_spacer_L",
+        "AD-R30_B3_S3_B3_06_detector_spacer_R"
+      ],
+      "function": "one-piece removable detector bridge"
+    },
+    {
+      "kept": "AD-R30A16_FRAME_S3",
+      "merged": [
+        "AD-R30_DISPLAY_LEDGE_S3"
+      ],
+      "function": "frame with integral display ledge"
+    }
+  ],
+  "unchanged_brep_summaries": 2701,
+  "before_brep": 2742,
+  "after_brep": 2711,
+  "mesh_unchanged": true,
+  "dedicated_cable_hardware": 0,
+  "external_status_lamps": 0,
+  "removed_separate_prints": 17,
+  "removed_structural_screws": 6,
+  "removed_structural_nuts": 6,
+  "physical_validation": false
+}

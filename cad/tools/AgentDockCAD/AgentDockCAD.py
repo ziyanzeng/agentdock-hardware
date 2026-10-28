@@ -27,11 +27,21 @@ def run_mode(mode):
   raise RuntimeError('Historical generator disabled: copy the current registry design with revision_copy.begin_revision, then replace bodies in place. Do not append hidden revisions.')
  if mode=='r29_status':
   A.APP.userInterface.messageBox('AgentDock CAD: '+str(CAD)+'\nOpen documents: '+str(A.APP.documents.count)+'\nChoose an explicit operation in cad/operation.txt. No design changed.');return
+ if mode=='r29_r30_fill_retired_pockets':
+  load('r30_fill_retired_pockets').run(globals());return
+ if mode=='r29_r30_cleanup_trials':
+  load('r30_cleanup_trials').run(globals());return
+ if mode=='r29_r30_cleanup':
+  load('r30_cleanup').run(globals());return
  if mode=='r29_r30_remove_optics':
   # Preserve any open review state before starting the separate editing copy.
   load('cloud_sync').close_launcher(A.APP,require_empty=False)
   if A.APP.documents.count:save_and_close_session()
   mod=load('r30_remove_optics');mod.run(globals());return
+ if mode=='r29_r30_guide_coupon':
+  mod=load('r30_guide_coupon');mod.run(globals());return
+ if mode=='r29_r30_ffc_guides':
+  mod=load('r30_ffc_guides');mod.run(globals());return
  if mode=='r29_r30_voice_orientation_probe':
   mod=load('r30_voice_orientation_probe');mod.run(globals());return
  if mode=='r29_r30_ffc_motion_check':

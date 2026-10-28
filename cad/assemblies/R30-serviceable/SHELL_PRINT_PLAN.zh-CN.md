@@ -1,5 +1,7 @@
 # 六个外壳主件的打印工艺研究 — P03
 
+**历史研究，不在本次打印清单。**学校现确认X1 Carbon；以下A37／P1S切片不要直接拿去打印。A43为当前模型，明日仅选[P05两盘试件](../../prototypes/P05-cleanup/README.zh-CN.md)，未承诺整机两三盘。
+
 [English](SHELL_PRINT_PLAN.md) · [当前总成](README.zh-CN.md) · [打印研究](PRINTABILITY.zh-CN.md)
 
 **A40 更新：**右前盖已经取消导光孔；以下 P03 该件网格/路径不适用于 A40，打印前需从 A40 重新生成。以下工艺结果只描述 A37 几何。[变更记录](INDICATOR_DECISION.zh-CN.md)。

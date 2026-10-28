@@ -1,0 +1,4 @@
+{
+  "state": "failed",
+  "error": "Traceback (most recent call last):\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_cleanup.py\", line 64, in run\n    replace(keep,union);remove(other);merges.append({'kept':keep,'merged':[other],'function':'frame with integral display ledge'})\n    ~~~~~~~^^^^^^^^^^^^\n  File \"/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/tools/AgentDockCAD/lib/r30_cleanup.py\", line 36, in replace\n    assert b.isSolid and b.lumps.count==1,(n,b.lumps.count)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('AD-R30A16_FRAME_S1', 2)\n"
+}

@@ -1,0 +1,58 @@
+{
+  "pass": true,
+  "closed_retired_pockets_filled": 6,
+  "new_components": 0,
+  "external_bounds_unchanged": true,
+  "fills": [
+    {
+      "slot": 1,
+      "added_volume_mm3": 37.69911184307597,
+      "bounds": {
+        "min": [
+          39.0,
+          31.0,
+          58.0
+        ],
+        "max": [
+          81.0,
+          33.0,
+          64.0
+        ]
+      }
+    },
+    {
+      "slot": 2,
+      "added_volume_mm3": 37.699111843076025,
+      "bounds": {
+        "min": [
+          159.0,
+          31.0,
+          58.0
+        ],
+        "max": [
+          201.0,
+          33.0,
+          64.0
+        ]
+      }
+    },
+    {
+      "slot": 3,
+      "added_volume_mm3": 37.69911184307607,
+      "bounds": {
+        "min": [
+          279.0,
+          31.0,
+          58.0
+        ],
+        "max": [
+          321.0,
+          33.0,
+          64.0
+        ]
+      }
+    }
+  ],
+  "physical_validation": false,
+  "reason": "A42 export had two enclosed legacy pilot cavities per support; fill material instead of retaining unused internal features."
+}

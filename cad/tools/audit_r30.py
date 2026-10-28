@@ -13,6 +13,7 @@ raw = json.loads(source.read_text())
 # IDs point to the bilingual installation audit. None implies a physical test pass.
 def family(row):
     name = row['path']
+    if name.startswith('AD-R30A41_'): return 'M30-F24'
     if name.startswith('AD-R30A39_MIC_FFC_ROUTE_REFERENCE'): return 'M30-F23'
     if name.startswith('AD-FLIP_LOCK_'): return 'M30-F07'
     if name.startswith('AD-R30A34_BASE_'): return 'M30-F02'
@@ -75,7 +76,7 @@ summary = {
     'unresolved_instance_paths': sorted({r['path'] for r in records if r['audit_family']=='M30-F99'}),
     'unmodeled_interfaces_to_audit': [
         '30-way 127 mm main/Voice FFC bend and service path',
-        '10-way A39 127 mm candidate: engagement/radius/retention and physical/electrical qualification',
+        '10-way A39 127 mm candidate: engagement/radius and physical/electrical qualification; dedicated A41 guides withdrawn',
         'NFC, ULN2003, motor, Hall, selector, USB and SWD mated leads and strain relief',
         'Actual PCB, detector and remaining fasteners not completely positioned in native candidate',
         'Adhesive type, bond preparation, clamp path and cure qualification',

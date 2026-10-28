@@ -9,7 +9,7 @@ CAD=Path(__file__).resolve().parents[1]
 STUDY=CAD/'assemblies/R30-serviceable/manufacturing/P02-frame-study'
 
 
-def inspect(folder,path,count,code):
+def inspect(folder,path,count,code,printer_model='Bambu Lab P1S'):
     helper=load_helper('check_s01_toolpaths');helper.OUT=folder
     with zipfile.ZipFile(path) as z:
         assert z.testzip() is None
@@ -20,7 +20,7 @@ def inspect(folder,path,count,code):
         xml=ET.fromstring(z.read('Metadata/slice_info.config'))
         meta={r.attrib['key']:r.attrib['value'] for r in xml.find('plate').findall('metadata')}
         for n in ('plate_1.png','top_1.png'):(folder/'images'/(code+'-'+n)).write_bytes(z.read('Metadata/'+n))
-    expected={'printer_model':'Bambu Lab P1S','nozzle_diameter':['0.4'],'filament_type':['PLA'],
+    expected={'printer_model':printer_model,'nozzle_diameter':['0.4'],'filament_type':['PLA'],
               'curr_bed_type':'Textured PEI Plate','layer_height':'0.16','enable_support':'1'}
     for k,v in expected.items():assert settings[k]==v,(code,k,settings[k])
     assert meta['outside']=='false' and len(bbox['bbox_objects'])==count

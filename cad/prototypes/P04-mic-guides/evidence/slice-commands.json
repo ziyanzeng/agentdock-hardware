@@ -1,0 +1,56 @@
+[
+  {
+    "sliced": false,
+    "returncode": 0,
+    "command": [
+      "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+      "--datadir",
+      "/tmp/agentdock-p04-config",
+      "--debug",
+      "2",
+      "--load-settings",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P04-mic-guides/profiles/machine.json;/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P04-mic-guides/profiles/process-supported.json",
+      "--load-filaments",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P04-mic-guides/profiles/filament.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--arrange",
+      "0",
+      "--orient",
+      "0",
+      "--outputdir",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P04-mic-guides/evidence/cli-output/projects",
+      "--export-3mf",
+      "P04_P1S_PLA_04.3mf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P04-mic-guides/inputs/P04.3mf"
+    ]
+  },
+  {
+    "sliced": true,
+    "returncode": 0,
+    "command": [
+      "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+      "--datadir",
+      "/tmp/agentdock-p04-config",
+      "--debug",
+      "2",
+      "--load-settings",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P04-mic-guides/profiles/machine.json;/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P04-mic-guides/profiles/process-supported.json",
+      "--load-filaments",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P04-mic-guides/profiles/filament.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--arrange",
+      "0",
+      "--orient",
+      "0",
+      "--slice",
+      "0",
+      "--outputdir",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P04-mic-guides/evidence/cli-output/print",
+      "--export-3mf",
+      "P04_P1S_PLA_04.gcode.3mf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P04-mic-guides/inputs/P04.3mf"
+    ]
+  }
+]

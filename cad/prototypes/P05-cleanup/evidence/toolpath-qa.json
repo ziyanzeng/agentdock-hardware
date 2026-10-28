@@ -1,0 +1,246 @@
+{
+  "digital_checks_pass": true,
+  "plates": [
+    {
+      "file": "prototypes/P05-cleanup/print/NFC_X1C_PLA_04.gcode.3mf",
+      "sha256": "7aac6fef92035e4c2a3be87e3be5679c348ee52b9616c22ebf1f818e2e31dc51",
+      "gcode_sha256": "ba1dc30f432b28e7b1d78569f8541324e36155c7cee401fded5f852008702869",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 6,
+      "print_seconds": 7746,
+      "grams": 21.46,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          22.086,
+          30.086,
+          0.2
+        ],
+        [
+          232.909,
+          122.312,
+          9.96
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 3938,
+        "Inner wall": 31988,
+        "Outer wall": 31266,
+        "Support": 1183,
+        "Bottom surface": 518,
+        "Internal solid infill": 8558,
+        "Bridge": 715,
+        "Sparse infill": 10440,
+        "Top surface": 1118,
+        "Gap infill": 200,
+        "Floating vertical shell": 248,
+        "Support interface": 348,
+        "Support transition": 97,
+        "Overhang wall": 80
+      },
+      "extrusion_z_plane_count": 80,
+      "physical_validation": false,
+      "warnings": "",
+      "support_feature_seconds": 252.33221817016602,
+      "code": "NFC"
+    },
+    {
+      "file": "prototypes/P05-cleanup/print/B4_X_X1C_PLA_04.gcode.3mf",
+      "sha256": "b74d25b72d9974dd79b461755380f7e7737292a9f8b2aef38317d575cb4208e9",
+      "gcode_sha256": "64d48afccfa329f6632db9d32484c4f7403ad54c87b0eda524e1affefd06ca36",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 19,
+      "print_seconds": 17688,
+      "grams": 53.36,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          20.579,
+          28.794,
+          0.2
+        ],
+        [
+          236.614,
+          157.513,
+          53.0
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 5974,
+        "Inner wall": 72819,
+        "Outer wall": 60768,
+        "Support": 18750,
+        "Bottom surface": 730,
+        "Internal solid infill": 16416,
+        "Support transition": 1334,
+        "Top surface": 2028,
+        "Gap infill": 323,
+        "Sparse infill": 30148,
+        "Support interface": 4355,
+        "Overhang wall": 859,
+        "Bridge": 2173,
+        "Floating vertical shell": 1883
+      },
+      "extrusion_z_plane_count": 551,
+      "physical_validation": false,
+      "warnings": "",
+      "support_feature_seconds": 4210.113708496094,
+      "code": "B4_X"
+    },
+    {
+      "file": "prototypes/P05-cleanup/print/B4_Y_X1C_PLA_04.gcode.3mf",
+      "sha256": "5cb2ad64aa0211f9bb692b1e1f3bb17d7497750146ad9391d0ed86251263189c",
+      "gcode_sha256": "02cc481a47233089d5e14330ef54d64ca74cd67166e851ce2d3d80eefaa7af44",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 19,
+      "print_seconds": 18821,
+      "grams": 57.2,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          20.451,
+          28.579,
+          0.2
+        ],
+        [
+          236.614,
+          151.313,
+          71.08
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 5970,
+        "Inner wall": 92611,
+        "Outer wall": 68756,
+        "Support": 29130,
+        "Bottom surface": 730,
+        "Support interface": 1820,
+        "Internal solid infill": 22204,
+        "Overhang wall": 1028,
+        "Bridge": 1253,
+        "Top surface": 1950,
+        "Gap infill": 344,
+        "Sparse infill": 28308,
+        "Support transition": 613,
+        "Floating vertical shell": 1041
+      },
+      "extrusion_z_plane_count": 766,
+      "physical_validation": false,
+      "warnings": "",
+      "support_feature_seconds": 4400.037826538086,
+      "code": "B4_Y"
+    },
+    {
+      "file": "prototypes/P05-cleanup/print/FLIP_STUDY_X1C_PLA_04.gcode.3mf",
+      "sha256": "842f156d8c80e368660aeab598beb6ab1efbe84e91cbcb6b22eea984cd4f77af",
+      "gcode_sha256": "779cbb4b0c5c41e8e867a583858d9d7624e7c4f47d59ab31eb2b0542971260f3",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 1,
+      "print_seconds": 21597,
+      "grams": 64.51,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          22.086,
+          30.141,
+          0.2
+        ],
+        [
+          141.856,
+          178.864,
+          71.56
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Support": 32652,
+        "Brim": 179,
+        "Inner wall": 108139,
+        "Outer wall": 66664,
+        "Support transition": 1142,
+        "Support interface": 3294,
+        "Overhang wall": 1127,
+        "Bridge": 438,
+        "Internal solid infill": 10149,
+        "Top surface": 963,
+        "Gap infill": 98,
+        "Sparse infill": 10562,
+        "Floating vertical shell": 620
+      },
+      "extrusion_z_plane_count": 598,
+      "physical_validation": false,
+      "warnings": "",
+      "support_feature_seconds": 3930.6854400634766,
+      "code": "FLIP_STUDY"
+    }
+  ],
+  "physical_validation": false,
+  "selection_pending_visual_review": false,
+  "visual_review": {
+    "date": "2026-10-28",
+    "method": "Viewed slicer plate renders and extracted actual extrusion-layer images; not an interactive Bambu Studio preview",
+    "viewed": [
+      "images/NFC-plate_1.png",
+      "images/B4_X-plate_1.png",
+      "images/B4_Y-plate_1.png",
+      "evidence/NFC-inspect-0.84.png",
+      "evidence/B4_X-inspect-20.png",
+      "evidence/B4_X-inspect-40.png",
+      "evidence/FLIP_STUDY-inspect-15.png",
+      "images/P05_button_assembly.png",
+      "images/P05_fixed_parts.png"
+    ],
+    "limit": "Open-side support accessibility is nominal only; support cleanup, small-pin fit and assembly remain physical trials."
+  }
+}

@@ -1,5 +1,7 @@
 # R29 — enclosure-sized latch trials
 
+**2026-10-28: historical R29 instructions.** NFC motion interfaces are retained. Current integral button support, detector bridge, 4 mm lid gauge and X1 Carbon instructions are in [P05](../P05-cleanup/README.md). Do not use this page’s old P1S slicing, 3 mm gauge or retired guide attachment instructions.
+
 [中文说明](README.zh-CN.md) · [Illustrated review](review.html) · [Verification state](STATUS.md)
 
 **Experimental prototypes. Read STATUS.md before printing.** Geometry export, mesh checks, prescribed motion and physical function are separate gates. The untouched R26 assembly remains the whole-product baseline. These are editable Fusion direct B-Rep solids, with the generating dimensions retained in [the canonical script](../../tools/AgentDockCAD/AgentDockCAD.py), not a fully constrained feature timeline.

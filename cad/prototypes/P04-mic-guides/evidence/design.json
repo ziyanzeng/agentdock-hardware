@@ -1,0 +1,91 @@
+{
+  "source_native": "assemblies/R30-serviceable/native/AgentDock_R30_A41_MicCableGuides.f3d",
+  "source_sha256": "20f1cd1691d2f6a4cee4afbafd897ef21b38671d41fbbfd21a70e27d2865c14a",
+  "source_unchanged": true,
+  "crop_box_xyz_whd_mm": [
+    198,
+    16,
+    0,
+    22,
+    30,
+    30
+  ],
+  "scale": 1,
+  "identical_caps_bidirectional_boolean_verified": true,
+  "cap_quantity": 2,
+  "placements": [
+    {
+      "name": "P04_base",
+      "xy_mm": [
+        100,
+        105
+      ],
+      "print_bounds_mm": {
+        "min": [
+          -3.552713678800501e-14,
+          0.0,
+          0.0
+        ],
+        "max": [
+          21.999999999999993,
+          29.999999999999996,
+          29.000000000000004
+        ]
+      }
+    },
+    {
+      "name": "P04_cap",
+      "xy_mm": [
+        135,
+        105
+      ],
+      "print_bounds_mm": {
+        "min": [
+          0.0,
+          4.440892098500626e-15,
+          0.0
+        ],
+        "max": [
+          3.3999999999999986,
+          11.799999999999997,
+          6.000000000000001
+        ]
+      }
+    },
+    {
+      "name": "P04_cap",
+      "xy_mm": [
+        145,
+        105
+      ],
+      "print_bounds_mm": {
+        "min": [
+          0.0,
+          4.440892098500626e-15,
+          0.0
+        ],
+        "max": [
+          3.3999999999999986,
+          11.799999999999997,
+          6.000000000000001
+        ]
+      }
+    }
+  ],
+  "natives": [
+    {
+      "path": "prototypes/P04-mic-guides/native/AgentDock_P04_A41_GuideInterfaces.f3d",
+      "sha256": "e1da57350b4adea8347cb45cf0a40f97901c13fd0022a320bee0c2db25d949b0",
+      "bytes": 325071
+    },
+    {
+      "path": "prototypes/P04-mic-guides/native/AgentDock_P04_A41_PrintLayout.f3d",
+      "sha256": "27460af1c0e2cc5ebf1644f3976196c32463be564e8477e1db5c434ad2580b7d",
+      "bytes": 114046
+    }
+  ],
+  "reopen_pass": true,
+  "remaining_documents": 0,
+  "physical_validation": false,
+  "purpose": "Hard-stop guide fit, tie routing, cable handling and cap service only; not full-base strength or electrical/acoustic qualification."
+}

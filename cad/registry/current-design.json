@@ -1,10 +1,10 @@
 {
-  "revision": "R30-A40",
-  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A40_NoLightGuides.f3d",
-  "assembly_sha256": "518c4b5323ce7ed1b2d39a97799e69ef4d4d5db63756cf290df816ce101dc0de",
-  "assembly_status": "review_candidate_not_print_release",
-  "inventory": "assemblies/R30-serviceable/evidence/A40/output-inventory.json",
-  "conditional_print_package": "deliverables/AgentDock_R29_S01_P1S_PLA_04.zip",
+  "revision": "R30-A43",
+  "assembly_native": "assemblies/R30-serviceable/native/AgentDock_R30_A43_PrintCleanSupports.f3d",
+  "assembly_sha256": "7ddc3544b120c4a576a6a4c83fec9ce3f24f25734b120b42f54debccdcf7a6c2",
+  "assembly_status": "cleanup_candidate_awaiting_physical_trial",
+  "inventory": "assemblies/R30-serviceable/evidence/A43/output-inventory.json",
+  "conditional_print_package": "deliverables/AgentDock_P05_A43_X1C_PLA_04.zip",
   "whole_objective_complete": false,
   "physical_validation": false,
   "pending_owner_requirements": [
@@ -14,14 +14,15 @@
     "M30-U09: final FFC contact map, seal/preload and acoustic tests",
     "M30-I01: REC harness, stop calibration/locking, return and printed clip tests",
     "M30-I04: reader actual-lot/antenna/edge/connector fit; driver actual-lot, plug/hand access and printed retention qualification",
-    "M30-I05: A34 floor-stop/cover retention tolerance, actual hardware and nut torque, full harness disconnect and print qualification",
+    "M30-I05: A43 integral support floor-stop/cover retention tolerance and remaining hardware, full harness disconnect and print qualification",
     "M30-I07: A36 dovetail fit/rocking, clamp preload/torque, frame print orientation and complete wired-module trials",
     "M30-I08: P02 mount coupon physical fit/support cleanup; complete frame and shell print orientation qualification",
     "M30-I09: H01 FFC contact/real ribbon routing and full harness assembly; A38 support/foot and connected-cable service trials",
     "M30-I10: A39 MIC ribbon candidate engagement, radius, retention, actual assembly and electrical qualification; complete main/Voice FFC and other harnesses",
-    "M30-I11: A40 Voice PCB screw/clamp fit and updated sealed-cover manufacturing qualification; optical requirement retired by owner"
+    "M30-I11: A40 Voice PCB screw/clamp fit and updated sealed-cover manufacturing qualification; optical requirement retired by owner",
+    "M30-U11: cleanup complete; awaiting P05 print/assembly feedback; no further design work"
   ],
-  "geometry_baseline": "R30-A40",
+  "geometry_baseline": "R30-A43",
   "history_policy": "current_geometry_only_external_revision_archives",
   "allowed_hidden_references": [],
   "conditional_mount_trial_package": "deliverables/AgentDock_P02_A37_P1S_PLA_04.zip",
@@ -29,5 +30,20 @@
   "harness_study": "assemblies/R30-serviceable/MIC_FFC_ROUTING.md",
   "external_status_led_count": 0,
   "indicator_policy": "board_leds_internal_debug_no_light_guides",
-  "indicator_decision": "assemblies/R30-serviceable/INDICATOR_DECISION.md"
+  "indicator_decision": "assemblies/R30-serviceable/INDICATOR_DECISION.md",
+  "cable_holder_policy": "none_per_owner_2026-10-28",
+  "design_work_policy": "cleanup_complete_stop_pending_physical_feedback",
+  "review": "DESIGN_RESET_REVIEW_2026-10-28.md",
+  "school_printer": "Bambu Lab X1 Carbon",
+  "print_selection": "prototypes/P05-cleanup/README.md",
+  "conditional_mount_trial_package_status": "historical_P1S_not_selected",
+  "selected_print_summary": {
+    "plates": 2,
+    "printed_instances": 25,
+    "grams": 74.82,
+    "seconds": 25434,
+    "nozzle_mm": 0.4,
+    "material": "PLA_conditional",
+    "bed": "Textured_PEI_conditional"
+  }
 }

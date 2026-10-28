@@ -1,10 +1,12 @@
-# R30 — serviceable assembly, A40
+# R30 — serviceable assembly, A43
 
-[中文](README.zh-CN.md) · [A40 native](native/AgentDock_R30_A40_NoLightGuides.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+**Current A43: bounded cleanup finished; stop design pending print feedback.** Dedicated FFC/tie hardware is removed. Merge guide/bridges, detector/spacers and ledge/flip frame; 17 fewer printed pieces and six fewer screw/nut pairs versus A41, with six retired cavities filled. 2,711 bodies + one reference mesh, no hidden old revisions. [Review](../../DESIGN_RESET_REVIEW_2026-10-28.md) · [Two-plate trial](../../prototypes/P05-cleanup/README.md). A40 and earlier sections below are historical evidence.
+
+[中文](README.zh-CN.md) · [A43 native](native/AgentDock_R30_A43_PrintCleanSupports.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
 **A40 removes all 13 optical components and seals the five cover holes. Board LEDs remain internal debug indicators; the selected circuit has no dedicated external lamp interface. Four M2.5×10 screws retain Voice A directly.** See [owner decision and circuit audit](INDICATOR_DECISION.md). The preserved A39 [MIC ribbon study](MIC_FFC_ROUTING.md) remains a single visible reference mesh, with actual engagement, bends and retention unqualified.
 
-**A40 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A40 historical baseline: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The current isolated print handoff is [P05 X1 Carbon](../../prototypes/P05-cleanup/README.md). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
 
 ## A38 FFC entry clearance
 

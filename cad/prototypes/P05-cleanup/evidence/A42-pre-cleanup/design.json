@@ -1,0 +1,112 @@
+{
+  "source_native": "assemblies/R30-serviceable/native/AgentDock_R30_A42_SimplifiedSupports.f3d",
+  "source_sha256": "58ea8a546bd1125335e4addc8f6157134a3815d7a0aa4890b42c3892f462909e",
+  "natives": [
+    {
+      "path": "prototypes/P05-cleanup/native/AgentDock_P05_A42_ButtonAssembly.f3d",
+      "sha256": "3c2880b4818b1d07145a649f6a21b100f2a02bd4c9114e7388acc054d964fd80",
+      "bytes": 414543
+    },
+    {
+      "path": "prototypes/P05-cleanup/native/AgentDock_P05_A42_PrintParts.f3d",
+      "sha256": "09e11061dcdba6d9c3b56e86dc9eaaf6c4706bbccbbfed2d1cb5c74e4df29e59",
+      "bytes": 654092
+    }
+  ],
+  "variants": [
+    {
+      "name": "B4_01_support_X",
+      "rotation_deg": -90,
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "bounds_mm": {
+        "min": [
+          8.881784197001252e-15,
+          5.551115123125783e-16,
+          0.0
+        ],
+        "max": [
+          64.80000000000001,
+          71.0,
+          53.00000000000001
+        ]
+      },
+      "scale": 1
+    },
+    {
+      "name": "B4_01_support_Y",
+      "rotation_deg": 90,
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          53.00000000000001,
+          64.80000000000001,
+          71.0
+        ]
+      },
+      "scale": 1
+    },
+    {
+      "name": "B4_07_detector_bridge",
+      "rotation_deg": -90,
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          31.999999999999993,
+          10.0,
+          12.899999999999995
+        ]
+      },
+      "scale": 1
+    },
+    {
+      "name": "F42_integral_flip_frame_Y",
+      "rotation_deg": 90,
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          113.9,
+          142.95000011920962,
+          71.49999999999999
+        ]
+      },
+      "scale": 1
+    }
+  ],
+  "reopen_pass": true,
+  "remaining_documents": 0,
+  "physical_validation": false,
+  "original_button_printed_instances": 21,
+  "new_button_printed_instances": 19,
+  "scope": "Original R29 button kit except integral A42 support, integral detector bridge and 4 mm lid aperture gauge. Select only one support orientation. Flip frame is manufacturing study, not next-day print selection. Assembly view omits unplaced print pins; the print kit retains them."
+}

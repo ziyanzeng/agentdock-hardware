@@ -280,10 +280,243 @@
           "hidden_bodies": []
         }
       }
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A41_MicCableGuides.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:wUOCCj_xROCT9ewYsn1FVQ",
+      "version": 1,
+      "local_body_count": 2742,
+      "cloud_body_count": 2742,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "20f1cd1691d2f6a4cee4afbafd897ef21b38671d41fbbfd21a70e27d2865c14a",
+      "local_bytes": 18272891,
+      "mesh_geometry_equal": true,
+      "local_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "cloud_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "revision_hygiene": {
+        "local": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 472,
+          "all_occurrences": 1439,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        },
+        "cloud": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 472,
+          "all_occurrences": 1439,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        }
+      }
+    },
+    {
+      "path": "prototypes/P04-mic-guides/native/AgentDock_P04_A41_GuideInterfaces.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:KGJJnLz2RLqaWRjhs0m53Q",
+      "version": 1,
+      "local_body_count": 5,
+      "cloud_body_count": 5,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "e1da57350b4adea8347cb45cf0a40f97901c13fd0022a320bee0c2db25d949b0",
+      "local_bytes": 325071,
+      "mesh_geometry_equal": true,
+      "local_meshes": [
+        {
+          "path": "MIC_RIBBON_REFERENCE_NOT_PRINTABLE:1",
+          "name": "MIC_RIBBON_REFERENCE_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "cloud_meshes": [
+        {
+          "path": "MIC_RIBBON_REFERENCE_NOT_PRINTABLE:1",
+          "name": "MIC_RIBBON_REFERENCE_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ]
+    },
+    {
+      "path": "prototypes/P04-mic-guides/native/AgentDock_P04_A41_PrintLayout.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:Ys3bpFsFQd6yMmYnR2WsNw",
+      "version": 1,
+      "local_body_count": 3,
+      "cloud_body_count": 3,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "27460af1c0e2cc5ebf1644f3976196c32463be564e8477e1db5c434ad2580b7d",
+      "local_bytes": 114046,
+      "mesh_geometry_equal": true,
+      "local_meshes": [],
+      "cloud_meshes": []
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A42_SimplifiedSupports.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:B63JjBHYSrSNX8AQoz7euw",
+      "version": 1,
+      "local_body_count": 2711,
+      "cloud_body_count": 2711,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "58ea8a546bd1125335e4addc8f6157134a3815d7a0aa4890b42c3892f462909e",
+      "local_bytes": 18152763,
+      "mesh_geometry_equal": true,
+      "local_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "cloud_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "revision_hygiene": {
+        "local": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 441,
+          "all_occurrences": 1408,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        },
+        "cloud": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 441,
+          "all_occurrences": 1408,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        }
+      }
+    },
+    {
+      "path": "assemblies/R30-serviceable/native/AgentDock_R30_A43_PrintCleanSupports.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:aDAHvxLsTVi-vO0YJrFtFg",
+      "version": 1,
+      "local_body_count": 2711,
+      "cloud_body_count": 2711,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "7ddc3544b120c4a576a6a4c83fec9ce3f24f25734b120b42f54debccdcf7a6c2",
+      "local_bytes": 18143682,
+      "mesh_geometry_equal": true,
+      "local_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "cloud_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "revision_hygiene": {
+        "local": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 441,
+          "all_occurrences": 1408,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        },
+        "cloud": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 441,
+          "all_occurrences": 1408,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        }
+      }
+    },
+    {
+      "path": "prototypes/P05-cleanup/native/AgentDock_P05_A43_ButtonAssembly.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:WKvUW6T0QXG4bV3t8WFeJw",
+      "version": 1,
+      "local_body_count": 15,
+      "cloud_body_count": 15,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "083d18f63d6a9eb2258aa93cc1ca538a5066f29cc53e11101d45fff17d9c97d0",
+      "local_bytes": 411582,
+      "mesh_geometry_equal": true,
+      "local_meshes": [],
+      "cloud_meshes": []
+    },
+    {
+      "path": "prototypes/P05-cleanup/native/AgentDock_P05_A43_PrintParts.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:hR1YJQM7QJyKvK6kDLRC5A",
+      "version": 1,
+      "local_body_count": 5,
+      "cloud_body_count": 5,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "0a89fb9ae12c58572645e57ad2ada996a02d618a72ab28f4aa621d6fc2f7c3ad",
+      "local_bytes": 649880,
+      "mesh_geometry_equal": true,
+      "local_meshes": [],
+      "cloud_meshes": []
     }
   ],
   "preserved_user_documents": [],
   "remaining_documents": 0,
-  "checked_utc": "2026-10-28T05:28:05.326094+00:00",
+  "checked_utc": "2026-10-28T07:04:53.377782+00:00",
   "passed": true
 }

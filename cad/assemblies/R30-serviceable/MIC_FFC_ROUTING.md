@@ -1,5 +1,7 @@
 # H02 / A39 — developed microphone ribbon candidate
 
+**A43 current decision:** no dedicated tie/ribbon fixtures. A41 caps/posts are withdrawn and the right base restored to A40. The A39 route below remains a reference; contact mapping, actual length, bend and service behavior await real assembly, without new holders.
+
 [中文](MIC_FFC_ROUTING.zh-CN.md) · [Interface audit](HARNESS_INTERFACES.md) · [Native](native/AgentDock_R30_A39_MicRibbon.f3d)
 
 A39 adds one lightweight, nonprintable MIC cable reference to a separately named A38 copy. All 2,751 B-Rep body summaries remain unchanged. The 18,317,649-byte archive reopens locally and from private Fusion v1 with matching body summaries and mesh geometry, zero hidden geometry and no embedded prior assemblies. This is a routing candidate; it does not qualify a cable, bend radius, connector engagement or retaining arrangement.

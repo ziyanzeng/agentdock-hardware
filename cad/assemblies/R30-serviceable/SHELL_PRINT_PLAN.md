@@ -1,5 +1,7 @@
 # Six shell parts — P03 process study
 
+**Historical study, excluded from this handoff.** School machine is now confirmed X1 Carbon; do not directly print these A37/P1S toolpaths. A43 is current, and only [P05 two-plate trials](../../prototypes/P05-cleanup/README.md) are selected. No whole-device two/three-plate claim.
+
 [中文](SHELL_PRINT_PLAN.zh-CN.md) · [Current assembly](README.md) · [Printability](PRINTABILITY.md)
 
 **A40 update:** the front-right cover now has no optical bores. Its P03 mesh/toolpath below is obsolete for that part; regenerate it from A40 before printing. The following process results describe A37 geometry only. [Change record](INDICATOR_DECISION.md).

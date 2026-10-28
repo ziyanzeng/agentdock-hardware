@@ -1,5 +1,7 @@
 # 可拆选择键支架与主板——A34
 
+**2026-10-28适用性更新：**当前为A43。[设计复盘](../../DESIGN_RESET_REVIEW_2026-10-28.zh-CN.md)和[P05试印](../../prototypes/P05-cleanup/README.zh-CN.md)优先。每槽导向与左右支承合一、检测板与垫块合一、展示承台与翻页框架合一；删除六组导向连接螺钉／螺母及废弃孔腔。原相应分件／胶接／盖板检具说明已失效。没有专用扎带或FFC固定件。以下为标明版本的既有研究，未修改处继续作为参考，不能当作本次打印清单。
+
 [English](BOARD_SERVICE.md) · [当前方案](README.zh-CN.md) · [原生模型](native/AgentDock_R30_A34_BoardService.f3d) · [证据](evidence/A34/)
 
 ## 问题与装配变化

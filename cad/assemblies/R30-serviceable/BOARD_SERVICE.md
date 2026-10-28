@@ -1,5 +1,7 @@
 # Removable selector supports and mainboard — A34
 
+**2026-10-28 applicability update:** current revision is A43. [Review](../../DESIGN_RESET_REVIEW_2026-10-28.md) and [P05 trial](../../prototypes/P05-cleanup/README.md) control. Each guide/bridge set, detector/spacer set and ledge/frame set is consolidated. Six guide screw/nut pairs and retired cavities are removed. Their former separate-part/glue/lid-coupon instructions are superseded. No dedicated tie or FFC fixture remains. The versioned studies below remain references where unchanged, not the current print list.
+
 [中文](BOARD_SERVICE.zh-CN.md) · [Candidate](README.md) · [Native](native/AgentDock_R30_A34_BoardService.f3d) · [Evidence](evidence/A34/)
 
 ## Problem and resulting assembly

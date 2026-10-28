@@ -1,0 +1,46 @@
+{
+  "pass": true,
+  "parts": [
+    {
+      "file": "P04_cap.stl",
+      "sha256": "57016124e1737e00fc381649826e3e9a2b99c9cea50dd3cd09ba64aa365de1f5",
+      "triangles": 52,
+      "vertices": 28,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 176.36000000000004,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        3.4,
+        11.8,
+        6.0
+      ]
+    },
+    {
+      "file": "P04_base.stl",
+      "sha256": "8c00ac85492c5dc5d6e533d2bdab2c40df59b2dd81ca3be023f324479ef352ed",
+      "triangles": 170,
+      "vertices": 83,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 3255.58,
+      "min_mm": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        22.0,
+        30.0,
+        29.0
+      ]
+    }
+  ],
+  "units": "mm",
+  "scale": 1,
+  "physical_validation": false
+}
