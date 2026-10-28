@@ -1,8 +1,12 @@
-# R30 — serviceable assembly, A34
+# R30 — serviceable assembly, A35
 
-[中文](README.zh-CN.md) · [A34 native](native/AgentDock_R30_A34_BoardService.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A35 native](native/AgentDock_R30_A35_Clean.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A34 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A35 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+
+## A35 current geometry only
+
+A35 removes superseded hidden assemblies from a separate A34 copy. File size falls from 36.26 MB to 19.06 MB; all 2,796 visible body summaries and the current MIC routing reserve are retained. The old files and the unsaved A15 review are separately preserved. This is file hygiene, with no mechanical redesign or new physical acceptance. See [cleanup and future workflow](REVISION_HYGIENE.md).
 
 ## A34 removable selectors and mainboard service
 

@@ -2,14 +2,14 @@
 
 [English](DESIGN_MAP.md) · [迭代历史](DESIGN_HISTORY.zh-CN.md) · [CAD 管理](README.zh-CN.md)
 
-当前由 R30 A34 整机审阅候选、R29 独立试件几何、S01 条件切片组成，均不是实物制造放行。早期正式 Rev0.1 需求文件保留为历史草案；下面的后续决定是补充，下一次正式发布前需要统一修订。
+当前由 R30 A35 整机审阅候选、R29 独立试件几何、S01 条件切片组成，均不是实物制造放行。早期正式 Rev0.1 需求文件保留为历史草案；下面的后续决定是补充，下一次正式发布前需要统一修订。
 
 ## 从哪里查设计细节
 
 | 问题 | 当前记录 |
 |---|---|
 | 原始受控需求 | [AD-MRS-001 中文 Rev0.1](archive/voice-branch/mechanical/enclosure-v0.2.1a/documents/AD-MRS-001_Enclosure_Requirements_ZH_Rev0.1.pdf)，历史草案 |
-| 整机实体 | [R30 A34 Fusion](assemblies/R30-serviceable/native/AgentDock_R30_A34_BoardService.f3d) |
+| 整机实体 | [R30 A35 Fusion](assemblies/R30-serviceable/native/AgentDock_R30_A35_Clean.f3d) |
 | 机构和原厂模型的变动原因 | [R01–R29 历史及原始补充记录](DESIGN_HISTORY.zh-CN.md) |
 | N3 卡槽、B3 按钮、开关联动与装配 | [R29 中文说明](prototypes/R29-integrable/README.zh-CN.md)、[图示](prototypes/R29-integrable/review.html) |
 | 数字检查与实物缺口 | [当前状态](prototypes/R29-integrable/STATUS.md)、[原生几何核验](prototypes/R29-integrable/evidence/geometry-qa.json)、[网格核验](prototypes/R29-integrable/evidence/mesh-qa.json) |
@@ -44,4 +44,4 @@ R29候选上盖增加卡槽释放缺口X=cx+21.1…28.3、Y79.6…84.5，以及�
 
 ## R30 当前迭代
 
-[R30 A34](assemblies/R30-serviceable/README.zh-CN.md) 落实中的 [最新评审要求](assemblies/R30-serviceable/REVIEW_2026-10-27.zh-CN.md)。底座/前盖接缝 X121，后盖 X112.5；前/后盖规定抬升 9.5/1.2 mm。新增外壳静态及 132 个拆盖位置通过；安装审查、打印工艺和实物验收仍开放。当前打印交付仍为 R29/S01。
+[R30 A35](assemblies/R30-serviceable/README.zh-CN.md) 落实中的 [最新评审要求](assemblies/R30-serviceable/REVIEW_2026-10-27.zh-CN.md)。底座/前盖接缝 X121，后盖 X112.5；前/后盖规定抬升 9.5/1.2 mm。新增外壳静态及 132 个拆盖位置通过；安装审查、打印工艺和实物验收仍开放。当前打印交付仍为 R29/S01。

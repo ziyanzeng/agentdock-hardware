@@ -4,7 +4,7 @@
 
 项目：**AgentDock → CAD Review**。Git 长期分支：`cad/mechanical-design`。以下链接需使用有项目权限的 Autodesk 账号打开；没有启用公开分享。模型状态见对应设计 README，上传不等于物理验收。
 
-已同步 101 份有名称的原生模型，其中 13 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
+已同步 103 份有名称的原生模型，其中 14 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
 
 [完整路径、哈希与云端 ID](registry/fusion-cloud-map.json) · [同步流程](SYNC_POLICY.zh-CN.md)
 
@@ -111,3 +111,5 @@
 | AgentDock_R30_A32_BoardService | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uNjBfOElmYUJUTkNRMnplU2tIN1JMdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlpsMW1lVjNqU2l5MGFLd0FqWFRVN1E) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A32_BoardService.f3d) | 上传/云端处理完成 |
 | AgentDock_R30_A33_BoardService | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uclFZSjRhenFRa2lOTDdBUGRHOHZUdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOm90NUVwSVN3UzVpSDlZQzVtcVdXMmc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A33_BoardService.f3d) | 上传/云端处理完成 |
 | AgentDock_R30_A34_BoardService | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOm1YOVpLa0NzVEttaEk1clRMV3NNdEE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A34_BoardService.f3d) | 云端重开摘要一致 |
+| AgentDock_R30_A35_Clean | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmJ3bjZ2bWdkVC1XM05td3lqT1I5cFE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A35_Clean.f3d) | 云端重开摘要一致 |
+| before-cleanup-015838 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uU1Zvejg1SW5RcUdZeHc5Yk9WbnVrUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnhvdWZNdkliUWZHOVQ2SXdyb3pkM3c) | [native](archive/review-session-2026-10-27/before-cleanup-015838.f3d) | 上传/云端处理完成 |

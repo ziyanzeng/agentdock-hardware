@@ -4,7 +4,7 @@
 
 Project: **AgentDock → CAD Review**. Long-lived Git branch: `cad/mechanical-design`. Links require an Autodesk account with project access; public sharing is not enabled. Engineering status follows each design README; upload is not physical acceptance.
 
-101 named native models are synchronized; 13 primary review models were reopened from cloud and compared with local geometry summaries. Recovery/cache/session duplicates remain in Git and are outside this routine review index.
+103 named native models are synchronized; 14 primary review models were reopened from cloud and compared with local geometry summaries. Recovery/cache/session duplicates remain in Git and are outside this routine review index.
 
 [Full paths, hashes and cloud IDs](registry/fusion-cloud-map.json) · [Synchronization workflow](SYNC_POLICY.md)
 
@@ -111,3 +111,5 @@ Project: **AgentDock → CAD Review**. Long-lived Git branch: `cad/mechanical-de
 | AgentDock_R30_A32_BoardService | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uNjBfOElmYUJUTkNRMnplU2tIN1JMdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlpsMW1lVjNqU2l5MGFLd0FqWFRVN1E) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A32_BoardService.f3d) | Upload/cloud processing complete |
 | AgentDock_R30_A33_BoardService | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uclFZSjRhenFRa2lOTDdBUGRHOHZUdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOm90NUVwSVN3UzVpSDlZQzVtcVdXMmc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A33_BoardService.f3d) | Upload/cloud processing complete |
 | AgentDock_R30_A34_BoardService | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOm1YOVpLa0NzVEttaEk1clRMV3NNdEE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A34_BoardService.f3d) | Cloud reopen summary matched |
+| AgentDock_R30_A35_Clean | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmJ3bjZ2bWdkVC1XM05td3lqT1I5cFE) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A35_Clean.f3d) | Cloud reopen summary matched |
+| before-cleanup-015838 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uU1Zvejg1SW5RcUdZeHc5Yk9WbnVrUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnhvdWZNdkliUWZHOVQ2SXdyb3pkM3c) | [native](archive/review-session-2026-10-27/before-cleanup-015838.f3d) | Upload/cloud processing complete |

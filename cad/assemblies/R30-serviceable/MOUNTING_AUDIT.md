@@ -1,6 +1,6 @@
 # R30 installation and manufacturing audit — open
 
-[中文](MOUNTING_AUDIT.zh-CN.md) · [Candidate and evidence](README.md) · [Every visible body](evidence/A34/mounting-inventory.json)
+[中文](MOUNTING_AUDIT.zh-CN.md) · [Candidate and evidence](README.md) · [Every visible body](evidence/A35/mounting-inventory.json)
 
 Scope: R26 whole-device geometry plus R29 controls and R30 A14 pinless/simplified shell and A15 front-wall microphone, plus A16 captive Hall nuts, A19 remote REC and A21 driver snap retention and A25 nominal reader docks plus A29 optical/Voice retention and A34 removable B3/mainboard retention. All 2,796 visible bodies are assigned to the 22 families below; this includes soldered package bodies and modeled fastener pieces, not 2,796 independent purchased parts. Unmodeled wires, glue and some fasteners are additional work. **The complete mounting audit has not passed.** Digital checks mean only the stated nominal geometry was checked.
 

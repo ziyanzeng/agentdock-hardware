@@ -1,6 +1,6 @@
 # R30 装配与制造审查 — 未关闭
 
-[English](MOUNTING_AUDIT.md) · [候选与证据](README.zh-CN.md) · [全部可见实体](evidence/A34/mounting-inventory.json)
+[English](MOUNTING_AUDIT.md) · [候选与证据](README.zh-CN.md) · [全部可见实体](evidence/A35/mounting-inventory.json)
 
 范围：R26 既有整机、R29 操作件、R30 A14 无销/简化外壳、A15 前壁麦克风、A16 Hall 防转螺母槽、A19 REC 模块及 A21 驱动板卡扣固定及 A25 标称读卡板背框及 A29 光学/Voice 固定、A34 可拆 B3/主板固定。2,796 个可见实体全部归入下面 22 个审查族，不等于 2,796 个独立采购件。线束、胶和部分紧固件仍待设计。**整机装配审查未通过**，数字证据仅覆盖已记录的标称几何。
 

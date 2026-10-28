@@ -112,3 +112,11 @@ A34 passes static, 870 service positions, ten tool envelopes, ten fixed-axis nut
 Natives, paired BOARD_SERVICE notes, source hashes and rejected/passing evidence are under cad/. A34 is selected; R29/S01 remains the unchanged conditional isolated trial package. No R30 slice or electrical/procurement change. Our Fusion work documents close after use while the modified user A15 review remains. The whole objective stays open.
 
 Storage verification: all five new A30–A34 natives completed private Fusion upload/processing, bringing the index to 101. A34 cloud v1 matches 2,796 local visible geometry summaries. Only the user A15 document remains after checks. Actual acoustics, harness and print qualification remain unaccepted.
+
+## 2026-10-27 — A35 separate revision files, current geometry only
+
+Owner review exposed hidden historical components accumulating inside successor archives. A35 cleans a separate A34 copy: 723 → 499 root occurrences, 2,337 → 1,466 total occurrences, 36,255,760 → 19,058,294 bytes. All 2,796 visible body summaries and the current MIC routing reserve remain equal, including after native reopen. Historical files are untouched; the modified A15 review was exported and checked separately before all documents closed. No mechanical geometry or physical status changed.
+
+Future iterations copy and rename the current file first, then replace parts in place. The new helper rejects unregistered hidden geometry; the canonical entrypoint disables old append-and-hide builders. Historical component labels may remain on current parts. See cad/assemblies/R30-serviceable/REVISION_HYGIENE.md and A35 evidence. This does not establish a measured frame-rate improvement or a print release.
+
+Storage verification: A35 and the preserved A15 review both completed private Fusion processing; the index now has 103 native files. A35 cloud v1 was reopened and matches all 2,796 local visible body summaries. The copy/rename/in-place replacement and hidden-history rejection check passed; no test revision was saved. All working documents are closed.

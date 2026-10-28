@@ -17,6 +17,14 @@ def setup():
 
 def run_mode(mode):
  setup()
+ # Retain old generators as provenance, but never use their append-and-hide behavior
+ # for another current assembly. New work starts through revision_copy.begin_revision.
+ legacy_builds={'r29_r30_build','r29_r30_shell_build','r29_r30_mic_build',
+  'r29_r30_frontmic_build','r29_r30_hall_service','r29_r30_remote_rec_build',
+  'r29_r30_drivers_build','r29_r30_drivers_detail','r29_r30_readers_build',
+  'r29_r30_optics_build','r29_r30_board_service_build'}
+ if mode in legacy_builds:
+  raise RuntimeError('Historical generator disabled: copy the current registry design with revision_copy.begin_revision, then replace bodies in place. Do not append hidden revisions.')
  if mode=='r29_status':
   A.APP.userInterface.messageBox('AgentDock CAD: '+str(CAD)+'\nOpen documents: '+str(A.APP.documents.count)+'\nChoose an explicit operation in cad/operation.txt. No design changed.');return
  if mode.startswith('r29_cloud_'):
@@ -31,6 +39,8 @@ def run_mode(mode):
   mod=load('r30_frontmic_check');mod.run(globals(),mode);return
  if mode=='r29_r30_frontmic_build':
   mod=load('r30_frontmic');mod.run(globals(),mode);return
+ if mode.startswith('r29_r30_revision_hygiene_'):
+  mod=load('r30_revision_hygiene');mod.run(globals(),mode);return
  if mode=='r29_r30_board_service_check':
   mod=load('r30_board_service_check');mod.run(globals(),mode);return
  if mode=='r29_r30_board_service_build':

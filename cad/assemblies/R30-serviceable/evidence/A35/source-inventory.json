@@ -1,0 +1,6519 @@
+{
+  "source": "assemblies/R30-serviceable/native/AgentDock_R30_A34_BoardService.f3d",
+  "bytes": 36255760,
+  "import_seconds": 4.96897250006441,
+  "design_type": "0",
+  "root_occurrences": [
+    {
+      "name": "AD-MP-001_BASE_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 28,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-003_LID_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 18,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-002_BASE_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 35,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-004_LID_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 37,
+      "features": 0
+    },
+    {
+      "name": "AD-PCB-MAIN_v020",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-PCB-VOICE_A_v021a",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-PCB-MIC_A_v021a",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "VENDOR_FH12_30S_REFERENCE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "VENDOR_FH12_10S_REFERENCE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-050_LIGHT_GUIDE_1_OPTICAL_ROUTE_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-050_LIGHT_GUIDE_2_OPTICAL_ROUTE_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-050_LIGHT_GUIDE_3_OPTICAL_ROUTE_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-050_LIGHT_GUIDE_4_OPTICAL_ROUTE_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-050_LIGHT_GUIDE_5_OPTICAL_ROUTE_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-060_MIC_SUPPORT_ACOUSTIC_PATH_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-MP-070_REC_CAP_LINKAGE_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-080_FOOT_1_MATERIAL_TBD",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-080_FOOT_2_MATERIAL_TBD",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-080_FOOT_3_MATERIAL_TBD",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-080_FOOT_4_MATERIAL_TBD",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-010_CARD_1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 5,
+      "features": 5
+    },
+    {
+      "name": "AD-EC-010_NFC_B0BKZVMPCV_1_THICKNESS_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-041_CARD_GUIDE_1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 6,
+      "features": 6
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_1_-1_UNQUALIFIED",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_1_1_UNQUALIFIED",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-EC-020_RC522_1_EXACT_BOARD_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MA-040_VOICE_SELECTOR_1_CAM_PATH_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 4,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-040_SELECTOR_SLIDER_1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 3,
+      "features": 3
+    },
+    {
+      "name": "AD-MA-040_CAM_AND_SPRING_RESERVE_1_UNRESOLVED",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MA-020_FLIP_SUPPORT_1_INTERFACE_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 2,
+      "child_occurrences": 0,
+      "sketches": 3,
+      "features": 3
+    },
+    {
+      "name": "AD-MA-020_FLIP_DISPLAY_1_REFERENCE_ENVELOPE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 2,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-MA-020_FLIP_AXIS_1_REFERENCE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-EC-031_ULN2003_MODULE_1_EXACT_BOARD_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-EC-030_MOTOR_1_REFERENCE_NOT_ELEGOO",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-040_FB15ANEP4_1_CLEARANCE_ONLY",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-PCB-HALL_1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-030_RADIAL_9098_1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-010_CARD_2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 5,
+      "features": 5
+    },
+    {
+      "name": "AD-EC-010_NFC_B0BKZVMPCV_2_THICKNESS_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-041_CARD_GUIDE_2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 6,
+      "features": 6
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_2_-1_UNQUALIFIED",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_2_1_UNQUALIFIED",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-EC-020_RC522_2_EXACT_BOARD_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MA-040_VOICE_SELECTOR_2_CAM_PATH_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 4,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-040_SELECTOR_SLIDER_2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 3,
+      "features": 3
+    },
+    {
+      "name": "AD-MA-040_CAM_AND_SPRING_RESERVE_2_UNRESOLVED",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MA-020_FLIP_SUPPORT_2_INTERFACE_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 2,
+      "child_occurrences": 0,
+      "sketches": 3,
+      "features": 3
+    },
+    {
+      "name": "AD-MA-020_FLIP_DISPLAY_2_REFERENCE_ENVELOPE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 2,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-MA-020_FLIP_AXIS_2_REFERENCE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-EC-031_ULN2003_MODULE_2_EXACT_BOARD_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-EC-030_MOTOR_2_REFERENCE_NOT_ELEGOO",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-040_FB15ANEP4_2_CLEARANCE_ONLY",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-PCB-HALL_2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-030_RADIAL_9098_2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-010_CARD_3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 5,
+      "features": 5
+    },
+    {
+      "name": "AD-EC-010_NFC_B0BKZVMPCV_3_THICKNESS_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MP-041_CARD_GUIDE_3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 6,
+      "features": 6
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_3_-1_UNQUALIFIED",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-MP-041_CARD_FLEXURE_3_1_UNQUALIFIED",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-EC-020_RC522_3_EXACT_BOARD_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MA-040_VOICE_SELECTOR_3_CAM_PATH_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 4,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-040_SELECTOR_SLIDER_3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 3,
+      "features": 3
+    },
+    {
+      "name": "AD-MA-040_CAM_AND_SPRING_RESERVE_3_UNRESOLVED",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-MA-020_FLIP_SUPPORT_3_INTERFACE_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 2,
+      "child_occurrences": 0,
+      "sketches": 3,
+      "features": 3
+    },
+    {
+      "name": "AD-MA-020_FLIP_DISPLAY_3_REFERENCE_ENVELOPE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 2,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-MA-020_FLIP_AXIS_3_REFERENCE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-EC-031_ULN2003_MODULE_3_EXACT_BOARD_TBD",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "AD-EC-030_MOTOR_3_REFERENCE_NOT_ELEGOO",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-040_FB15ANEP4_3_CLEARANCE_ONLY",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-PCB-HALL_3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-030_RADIAL_9098_3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 1
+    },
+    {
+      "name": "REVIEW_ONLY_CLEARANCE_ENVELOPES",
+      "visible": false,
+      "light_on": false,
+      "bodies": 12,
+      "child_occurrences": 0,
+      "sketches": 12,
+      "features": 12
+    },
+    {
+      "name": "AD-WH_ROUTE_CENTERLINES_NOT_CABLE_SOLIDS",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-100_COMPLETE_WIDE_FLIP_MODULE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 1,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-100_COMPLETE_WIDE_FLIP_MODULE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 1,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-100_COMPLETE_WIDE_FLIP_MODULE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 1,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-PCB-MAIN_R04_ACTUAL",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 704,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-PCB-VOICE_R04_ACTUAL",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 349,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-PCB-MIC_R04_ACTUAL",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 36,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 49,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 49,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-104_COMPLETE_TALL_FLIP_MODULE_SLOT3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 49,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-010_CARD_R05_LOW_1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 5,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-010_CARD_R05_LOW_2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 5,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-010_CARD_R05_LOW_3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 5,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-105_COMPACT_FLIP_SLOT1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 49,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-105_COMPACT_FLIP_SLOT2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 49,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MA-105_COMPACT_FLIP_SLOT3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 49,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-031_ULN2003_PUBLIC_REFERENCE_1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 16,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-086_DRIVER_CARRIER_1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 20,
+      "features": 20
+    },
+    {
+      "name": "AD-EC-040_NKK_FB15ANEP4_DERIVED_1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 5,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-087_NKK_BRACKET_1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 7,
+      "features": 7
+    },
+    {
+      "name": "AD-EC-031_ULN2003_PUBLIC_REFERENCE_2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 16,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-086_DRIVER_CARRIER_2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 20,
+      "features": 20
+    },
+    {
+      "name": "AD-EC-040_NKK_FB15ANEP4_DERIVED_2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 5,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-087_NKK_BRACKET_2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 7,
+      "features": 7
+    },
+    {
+      "name": "AD-EC-031_ULN2003_PUBLIC_REFERENCE_3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 16,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-086_DRIVER_CARRIER_3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 20,
+      "features": 20
+    },
+    {
+      "name": "AD-EC-040_NKK_FB15ANEP4_DERIVED_3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 0,
+      "child_occurrences": 5,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-MP-087_NKK_BRACKET_3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 7,
+      "features": 7
+    },
+    {
+      "name": "AD-EC-FFC_MAIN_J13_HIROSE_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-FFC_VOICE_J1_HIROSE_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-FFC_VOICE_J9_HIROSE_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-FFC_MIC_J1_HIROSE_FACTORY",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_mainboard_J1_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 6,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_mainboard_J3_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 7,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_mainboard_J4_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 7,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_mainboard_J5_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 7,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_mainboard_J6_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_mainboard_J7_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_mainboard_J8_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_voice-a_J2_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_voice-a_J3_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_voice-a_J4_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_voice-a_J5_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_voice-a_J6_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_voice-a_J7_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_probe1_J1_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_probe2_J1_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HEADER_probe3_J1_WURTH_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-CAP_MAIN_C24_PANASONIC_E_FACTORY",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-MIC_MIC1_DMM4026_SNAPMAGIC",
+      "visible": false,
+      "light_on": false,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R1_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R2_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R3_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R4_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R5_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R6_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R7_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R8_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R9_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R10_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R11_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R12_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R13_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R14_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R15_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R16_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R17_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R21_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R22_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R23_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R24_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R25_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R26_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R27_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R28_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R29_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R30_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R31_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R35_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R36_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R37_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R38_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R39_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R40_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R41_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R42_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R43_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R44_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R45_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R46_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R49_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R50_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R51_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R52_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R53_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R54_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R55_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R56_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R57_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R58_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R59_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mainboard_R60_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R1_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R2_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R3_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R4_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R5_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R6_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R7_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R8_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R9_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R10_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R11_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R12_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R13_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R14_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R15_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R16_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R17_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R18_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R19_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R20_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R21_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R22_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R23_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R24_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R25_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R26_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R27_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R28_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R29_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R30_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R31_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_voice-a_R32_YAGEO",
+      "visible": true,
+      "light_on": true,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mic-a_R1_YAGEO",
+      "visible": false,
+      "light_on": false,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-RES_mic-a_R2_YAGEO",
+      "visible": false,
+      "light_on": false,
+      "bodies": 9,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI_mainboard_U4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 15,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI_mainboard_U5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 10,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI_mainboard_U7",
+      "visible": true,
+      "light_on": true,
+      "bodies": 7,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI_mainboard_U9",
+      "visible": true,
+      "light_on": true,
+      "bodies": 6,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI_mainboard_U10",
+      "visible": true,
+      "light_on": true,
+      "bodies": 6,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI_voice-a_U4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 6,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI_voice-a_U5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 6,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HALL_TI_FORMED_SLOT1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 3,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HALL_TI_FORMED_SLOT2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 3,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-HALL_TI_FORMED_SLOT3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 3,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_CARRIAGE_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_COVER_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_128.8_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_COVER_128.8_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_138.5_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_COVER_138.5_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_RIGHT_POST_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_133.5_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_133.5_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_138.5_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_138.5_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_CARRIAGE_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_COVER_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_128.8_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_COVER_128.8_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_138.5_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_COVER_138.5_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_RIGHT_POST_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_133.5_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_133.5_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_138.5_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_138.5_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_CARRIAGE_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_COVER_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_128.8_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_COVER_128.8_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_SCREW_COVER_138.5_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_COVER_138.5_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_RIGHT_POST_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_133.5_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_133.5_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-R13_SCREW_CLAMP_138.5_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R13_NUT_CLAMP_138.5_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 2
+    },
+    {
+      "name": "AD-EC-TI14_mainboard_U8",
+      "visible": true,
+      "light_on": true,
+      "bodies": 7,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI14_mainboard_U13",
+      "visible": true,
+      "light_on": true,
+      "bodies": 7,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI14_mainboard_U14",
+      "visible": true,
+      "light_on": true,
+      "bodies": 7,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI14_voice-a_U1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 25,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI14_voice-a_U2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 15,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-TI14_voice-a_U3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 7,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C6",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C7",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C8",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C9",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C10",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C11",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C15",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C16",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C17",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C18",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C23",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C25",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C26",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C29",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C30",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C31",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C32",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mainboard_C40",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_voice-a_C5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_voice-a_C6",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_voice-a_C10",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_mic-a_C1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_probe1_C1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_probe2_C1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-KEMET_probe3_C1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-ESWITCH_voice-a_SW4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-ESWITCH_voice-a_SW5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_BASE_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_BASE_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_FRAME_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S1_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S1_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S1_3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S1_3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S1_4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S1_4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_FRAME_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S2_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S2_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S2_3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S2_3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S2_4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S2_4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_FRAME_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S3_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S3_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S3_3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S3_3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_SCREW_S3_4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R17_NUT_S3_4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_FRAME_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S1_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S1_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S1_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S1_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_FRAME_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S2_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S2_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S2_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S2_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_FRAME_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_SCREW_S3_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_MOTOR_NUT_S3_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_SCREW_S3_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R18_BRIDGE_NUT_S3_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 1,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_FRAME_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_L_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S1_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S1_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_R_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S1_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S1_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_BEARING_L_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_BEARING_R_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_D_SHAFT_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_L_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_R_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_GEAR_MOTOR_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_GEAR_IDLER_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_GEAR_DRUM_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_SCREW_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_NUT_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_IDLER_SHOULDER_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_INDEX_HUB_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_SCREW_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_NUT_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_FRAME_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_L_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S2_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S2_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_R_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S2_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S2_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_BEARING_L_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_BEARING_R_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_D_SHAFT_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_L_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_R_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_GEAR_MOTOR_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_GEAR_IDLER_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_GEAR_DRUM_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_SCREW_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_NUT_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_IDLER_SHOULDER_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_INDEX_HUB_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_SCREW_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_NUT_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_FRAME_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_L_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_L_S3_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_L_S3_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_R_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_SCREW_R_S3_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_CAP_NUT_R_S3_2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_BEARING_L_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_BEARING_R_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_D_SHAFT_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_L_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_R_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_GEAR_MOTOR_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_GEAR_IDLER_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_GEAR_DRUM_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_SCREW_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_DRUM_CLAMP_NUT_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_IDLER_SHOULDER_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_INDEX_HUB_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_SCREW_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_INDEX_CLAMP_NUT_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_LID_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R19_LID_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_FRAME_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_GEAR_IDLER_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_IDLER_SCREW_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_WASHER_FRONT_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_WASHER_REAR_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_IDLER_NUT_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_SLEEVE_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_FRAME_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_GEAR_IDLER_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_IDLER_SCREW_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_WASHER_FRONT_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_WASHER_REAR_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_IDLER_NUT_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_SLEEVE_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_FRAME_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_GEAR_IDLER_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_IDLER_SCREW_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_WASHER_FRONT_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_WASHER_REAR_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_IDLER_NUT_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R20_SLEEVE_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_SHELL_REFERENCE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_A7",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_A9",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_A12",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_A8",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_A6",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_A5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_A4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_A1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_B1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_B4",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_B5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_B6",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_B7",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_B8",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_B9",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R21_USB_PIN_B12",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_BASE_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_BASE_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_GUIDE_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_SCREW_S1_-1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_NUT_S1_-1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_SCREW_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_NUT_S1_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_GUIDE_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_SCREW_S2_-1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_NUT_S2_-1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_SCREW_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_NUT_S2_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_GUIDE_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 2,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_SCREW_S3_-1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_NUT_S3_-1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_SCREW_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R22_NUT_S3_1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-EC-ST23_mainboard_U1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 66,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R24_RC522_1_PROVISIONAL",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R24_RC522_2_PROVISIONAL",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R24_RC522_3_PROVISIONAL",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R25_9098_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R25_9098_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R25_9098_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_INDEX_HUB_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_MAGNET_CAP_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_CAP_NUT_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_CAP_SCREW_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_KEYED_RESIN_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_INDEX_HUB_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_MAGNET_CAP_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_CAP_NUT_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_CAP_SCREW_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_KEYED_RESIN_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_INDEX_HUB_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_MAGNET_CAP_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_CAP_NUT_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_CAP_SCREW_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 3,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R26_KEYED_RESIN_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "_R30_construction",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_BASE_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_BASE_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_N3_S1_N3_01_open_front_slot",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_N3_S1_N3_02_card",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_N3_S1_N3_03_top_release_latch",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_B3_01_guide",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_B3_02_slider_and_cap",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_B3_03_keeper_L",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_B3_03_keeper_R",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_B3_04_follower_arm",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_B3_06_detector_spacer_L",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_B3_06_detector_spacer_R",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_B3_07_detector_mount",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_B3_08_switch_overtravel_guard",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_B3_09_printed_return_spring",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_EC_FB15ANEP4_body",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_EC_FB15ANEP4_plunger",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_EC_FB15ANEP4_terminal_-1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_EC_FB15ANEP4_terminal_1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_EC_NKK_mount_nut",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_WIRE_pair_clearance_-1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S1_WIRE_pair_clearance_1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_BUTTON_BRIDGE_L_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_BUTTON_BRIDGE_R_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_N3_S2_N3_01_open_front_slot",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_N3_S2_N3_02_card",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_N3_S2_N3_03_top_release_latch",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_B3_01_guide",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_B3_02_slider_and_cap",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_B3_03_keeper_L",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_B3_03_keeper_R",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_B3_04_follower_arm",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_B3_06_detector_spacer_L",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_B3_06_detector_spacer_R",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_B3_07_detector_mount",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_B3_08_switch_overtravel_guard",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_B3_09_printed_return_spring",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_EC_FB15ANEP4_body",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_EC_FB15ANEP4_plunger",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_EC_FB15ANEP4_terminal_-1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_EC_FB15ANEP4_terminal_1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_EC_NKK_mount_nut",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_WIRE_pair_clearance_-1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S2_WIRE_pair_clearance_1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_BUTTON_BRIDGE_L_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_BUTTON_BRIDGE_R_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_N3_S3_N3_01_open_front_slot",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_N3_S3_N3_02_card",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_N3_S3_N3_03_top_release_latch",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_B3_01_guide",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_B3_02_slider_and_cap",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_B3_03_keeper_L",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_B3_03_keeper_R",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_B3_04_follower_arm",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_B3_06_detector_spacer_L",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_B3_06_detector_spacer_R",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_B3_07_detector_mount",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_B3_08_switch_overtravel_guard",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_B3_09_printed_return_spring",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_EC_FB15ANEP4_body",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_EC_FB15ANEP4_plunger",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_EC_FB15ANEP4_terminal_-1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_EC_FB15ANEP4_terminal_1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_EC_NKK_mount_nut",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_WIRE_pair_clearance_-1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_B3_S3_WIRE_pair_clearance_1.27",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_BUTTON_BRIDGE_L_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_BUTTON_BRIDGE_R_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_FRAME_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_DISPLAY_LEDGE_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_FRAME_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_DISPLAY_LEDGE_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_FRAME_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_DISPLAY_LEDGE_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_FRONT_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_FRONT_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_REAR_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30_REAR_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "_R30A05_construction",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A05_MIC_CARRIER",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A05_MIC_PORT_GASKET_COMPRESSED_REFERENCE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A05_MIC_KEEPER_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A05_MIC_CLAMP_PAD_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A05_MIC_M2x4_SCREW_ENVELOPE_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A05_MIC_KEEPER_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A05_MIC_CLAMP_PAD_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A05_MIC_M2x4_SCREW_ENVELOPE_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A05_BASE_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A05_FRONT_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "_R30A14_construction",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_BASE_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 1
+    },
+    {
+      "name": "AD-R30A14_BASE_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 1
+    },
+    {
+      "name": "AD-R30A14_FRONT_L",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 1
+    },
+    {
+      "name": "AD-R30A14_FRONT_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 1
+    },
+    {
+      "name": "AD-R30A14_REAR_L",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 1
+    },
+    {
+      "name": "AD-R30A14_REAR_R",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 1
+    },
+    {
+      "name": "AD-R30A14_FRAME_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_HALL_KEEPER_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_FLAT_BRIDGE_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_HALL_SCREW_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_HALL_NUT_S1",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_FRAME_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_HALL_KEEPER_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_FLAT_BRIDGE_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_HALL_SCREW_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_HALL_NUT_S2",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_FRAME_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_HALL_KEEPER_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_FLAT_BRIDGE_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_HALL_SCREW_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 4,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A14_HALL_NUT_S3",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "_R30A15_construction",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_ELECTRONICS",
+      "visible": true,
+      "light_on": true,
+      "bodies": 61,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_BASE_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_EDGE_PAD_227.8_14.2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_EDGE_PAD_227.8_26.5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_EDGE_PAD_246.8_14.2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_EDGE_PAD_246.8_26.5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_KEEPER",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_GASKET_COMPRESSED_REFERENCE",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_M3x8_SCREW_REFERENCE_8.5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_M3_NUT_REFERENCE_8.5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_M3x8_SCREW_REFERENCE_34.5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_MIC_M3_NUT_REFERENCE_34.5",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A15_FFC_CORRIDOR_REFERENCE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 64,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "_A16_construction",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A16_FRAME_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A16_HALL_KEEPER_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A16_HALL_NUT_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A16_FRAME_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A16_HALL_KEEPER_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A16_HALL_NUT_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A16_FRAME_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A16_HALL_KEEPER_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A16_HALL_NUT_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "_A19_construction",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A19_REC_SUPPORT_BRIDGE",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A19_REC_GUIDE_KEEPER",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A19_REC_CAP",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A19_REC_REMOTE_TL1105AF100Q",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A19_REC_STOP_M3x12_28",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A19_REC_STOP_NUT_28",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A19_REC_STOP_M3x12_42",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A19_REC_STOP_NUT_42",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "_A21_construction",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A21_BASE_L",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A21_BASE_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A21_DRIVER_CARRIER_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A21_DRIVER_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 16,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A21_DRIVER_CARRIER_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A21_DRIVER_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 16,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A21_DRIVER_CARRIER_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A21_DRIVER_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 16,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "_A25_construction",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A25_N3_SLOT_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A25_READER_FRAME_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A25_READER_PCB_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A25_N3_SLOT_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A25_READER_FRAME_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A25_READER_PCB_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A25_N3_SLOT_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A25_READER_FRAME_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A25_READER_PCB_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "_A29_construction",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_BASE_R",
+      "visible": false,
+      "light_on": false,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_FRONT_R",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_RECEIVER_SLOT1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_RECEIVER_REAR",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_RECEIVER_VALID",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_ROD_SLOT1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_WINDOW_SLOT1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_ROD_SLOT2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_WINDOW_SLOT2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_ROD_SLOT3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_WINDOW_SLOT3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_ROD_REC",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_WINDOW_REC",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_ROD_VALID",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_WINDOW_VALID",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_VOICE_NUT_141_15",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_VOICE_SCREW_141_15",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_VOICE_NUT_141_67",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_VOICE_SCREW_141_67",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_VOICE_NUT_193_15",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_VOICE_SCREW_193_15",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_VOICE_NUT_193_67",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A29_VOICE_SCREW_193_67",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "_board_service_construction",
+      "visible": true,
+      "light_on": true,
+      "bodies": 0,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_BASE_L",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_BASE_R",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_MAIN_NUT_13_15",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_MAIN_SCREW_13_15",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_MAIN_NUT_13_65",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_MAIN_SCREW_13_65",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_MAIN_NUT_103_15",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_MAIN_SCREW_103_15",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_MAIN_NUT_103_65",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_MAIN_SCREW_103_65",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_BRIDGE_L_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_NUT_L_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_SCREW_L_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_BRIDGE_R_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_NUT_R_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_SCREW_R_S1",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_BRIDGE_L_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_NUT_L_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_SCREW_L_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_BRIDGE_R_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_NUT_R_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_SCREW_R_S2",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_BRIDGE_L_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_NUT_L_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_SCREW_L_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_BRIDGE_R_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_NUT_R_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    },
+    {
+      "name": "AD-R30A34_GUIDE_SCREW_R_S3",
+      "visible": true,
+      "light_on": true,
+      "bodies": 1,
+      "child_occurrences": 0,
+      "sketches": 0,
+      "features": 0
+    }
+  ],
+  "all_occurrences": 2337,
+  "components": 2224,
+  "visible_bodies": 2796,
+  "root_bodies": 0
+}
