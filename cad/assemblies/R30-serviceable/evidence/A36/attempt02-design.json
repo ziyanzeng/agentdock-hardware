@@ -1,0 +1,78 @@
+{
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A35_Clean.f3d",
+  "parent_sha256": "fa732748dfa1bc2d4c98ab2471f76515b3d23a6423fbab39b09805ac35877448",
+  "revision": "R30-A36",
+  "target": "assemblies/R30-serviceable/native/AgentDock_R30_A36_FlipMount.f3d",
+  "allowed_hidden": [
+    "AD-R30A15_FFC_CORRIDOR_REFERENCE"
+  ],
+  "modified_components": [
+    "AD-R30A16_FRAME_S1",
+    "AD-R30A16_FRAME_S2",
+    "AD-R30A16_FRAME_S3",
+    "AD-R30A34_BASE_L",
+    "AD-R30A34_BASE_R"
+  ],
+  "removed_components": [
+    "AD-R17_SCREW_S1_2",
+    "AD-R17_NUT_S1_2",
+    "AD-R17_SCREW_S1_3",
+    "AD-R17_NUT_S1_3",
+    "AD-R17_SCREW_S1_4",
+    "AD-R17_NUT_S1_4",
+    "AD-R17_SCREW_S2_2",
+    "AD-R17_NUT_S2_2",
+    "AD-R17_SCREW_S2_3",
+    "AD-R17_NUT_S2_3",
+    "AD-R17_SCREW_S2_4",
+    "AD-R17_NUT_S2_4",
+    "AD-R17_SCREW_S3_2",
+    "AD-R17_NUT_S3_2",
+    "AD-R17_SCREW_S3_3",
+    "AD-R17_NUT_S3_3",
+    "AD-R17_SCREW_S3_4",
+    "AD-R17_NUT_S3_4"
+  ],
+  "renamed_components": [
+    {
+      "old": "AD-R17_SCREW_S1_1",
+      "new": "AD-FLIP_LOCK_SCREW_S1"
+    },
+    {
+      "old": "AD-R17_NUT_S1_1",
+      "new": "AD-FLIP_LOCK_NUT_S1"
+    },
+    {
+      "old": "AD-R17_SCREW_S2_1",
+      "new": "AD-FLIP_LOCK_SCREW_S2"
+    },
+    {
+      "old": "AD-R17_NUT_S2_1",
+      "new": "AD-FLIP_LOCK_NUT_S2"
+    },
+    {
+      "old": "AD-R17_SCREW_S3_1",
+      "new": "AD-FLIP_LOCK_SCREW_S3"
+    },
+    {
+      "old": "AD-R17_NUT_S3_1",
+      "new": "AD-FLIP_LOCK_NUT_S3"
+    }
+  ],
+  "old_base_screws": 12,
+  "new_base_screws": 3,
+  "old_base_nuts": 12,
+  "new_base_nuts": 3,
+  "key_stations_per_module": 4,
+  "key_length_mm": 6,
+  "receiver_length_mm": 8.5,
+  "receiver_roof_mm": 2.7,
+  "release_slide_rear_mm": 9,
+  "locking_axis_y_mm": 168,
+  "driver_plate_cutout_mm": [
+    64,
+    13.1
+  ],
+  "physical_validation": false,
+  "print_release": false
+}

@@ -1,8 +1,12 @@
-# R30 可维护总成 — A35
+# R30 可维护总成 — A36
 
-[English](README.md) · [A35 原生模型](native/AgentDock_R30_A35_Clean.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
+[English](README.md) · [A36 原生模型](native/AgentDock_R30_A36_FlipMount.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
 
-**A35 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+**A36 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+
+## A36 翻页模块底座接口
+
+每套四颗底部紧固螺钉改为四个短定位键和一颗从上方操作的 M3 锁定螺钉。底脚经过避让，向后 7 mm 解锁时不碰驱动板和原底座接缝。三套模块均可按标称检查序列取出，相邻模块及驱动板保持安装。921 个维护位置、三个工具包络及正向几何约束通过；三套支架消除 X 偏移后实体差集为零。2,731 个未修改实体摘要一致，重开后总计 2,751 个可见实体。见[装配/打印说明](FLIP_MOUNTS.zh-CN.md)、[底脚局部图](images/R30_A36_joint_exploded.png)及[证据](evidence/A36/)。实际配合、刚度、线束和打印仍待验证。
 
 ## A35 文件只保留当前装配
 

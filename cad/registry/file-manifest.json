@@ -1,5 +1,5 @@
 {
-  "revision": "R30-A35",
+  "revision": "R30-A36",
   "files": {
     ".gitattributes": {
       "bytes": 441,
@@ -18,36 +18,36 @@
       "sha256": "aea03e1c6e42d122ec1a51a748093c66d7a858daf459a169db25d8584ab4a783"
     },
     "CLOUD_INDEX.md": {
-      "bytes": 40442,
-      "sha256": "b078ce06d23a3f039d749689b88038d954b0a6a46c25919c5c148884df71316d"
+      "bytes": 42191,
+      "sha256": "ee47120f64592cd49624c620483faf004c0ea2317dfe0ac7e16b29ea8fba23cc"
     },
     "CLOUD_INDEX.zh-CN.md": {
-      "bytes": 39746,
-      "sha256": "1444cde94bfef945e04e032c6bdcfbc3995432860b99961f907b4e10b20e4cc5"
+      "bytes": 41463,
+      "sha256": "476fd1cbd1e1e3888fdbf1b35425c11c1541cfd74fd59de96ccea7eabcd14719"
     },
     "DESIGN_HISTORY.md": {
-      "bytes": 32258,
-      "sha256": "b2f650c21fff2b1c03ff672aff26662a8ca3018d8493b1dab07d3f2b22de9f69"
+      "bytes": 34282,
+      "sha256": "ebaa5f4d7cc1c5d429ef1b639d534526f1ea84057b643d68a57cfc9ede5ee296"
     },
     "DESIGN_HISTORY.zh-CN.md": {
-      "bytes": 27491,
-      "sha256": "4a9adc0086a9bb6a347a50e39a6c108eb3106ed73ed966a78ec42c6deede0cda"
+      "bytes": 29179,
+      "sha256": "4bd05ee387f6e2ff240f52eef9a077839604531c7ec6febe5e7f20a94d427acb"
     },
     "DESIGN_MAP.md": {
-      "bytes": 6250,
-      "sha256": "69919865495a67f4815ab5e1c28f5380d1b39a3a2be5c87fa5f3624c4725cf08"
+      "bytes": 6254,
+      "sha256": "db3f6f9abc6c38b46548acc2247a219f4037ee79fb72de23f42aca751096778f"
     },
     "DESIGN_MAP.zh-CN.md": {
-      "bytes": 5431,
-      "sha256": "a63a59c91c673799f46112fed8e7d35968120474a3e44a4ea19d56f4a31a7460"
+      "bytes": 5435,
+      "sha256": "d7d3896b5759b2531bd923baf0393b55defab717592df5b7ec8ae72714bb45d6"
     },
     "README.md": {
-      "bytes": 5526,
-      "sha256": "87da01e6e46dc6db799f95bb92f9aedc16e323962469105be7c9e2196ca1de60"
+      "bytes": 5530,
+      "sha256": "fa855d59a00e7cd36d33a86785e1f8df8c8770a1d441d4679466724342513ee4"
     },
     "README.zh-CN.md": {
-      "bytes": 4448,
-      "sha256": "c5187891c597df3ddaeb843901c1569e7274fc2de223e35afeee4cafab117cdc"
+      "bytes": 4452,
+      "sha256": "25be2620620d5cd9196352ee5ad4483d5ecc5df1f96a40c44b969ba4ce7c7fa7"
     },
     "SYNC_POLICY.md": {
       "bytes": 4723,
@@ -5645,13 +5645,21 @@
       "bytes": 4658,
       "sha256": "a8a260b31c438509dd03552b836bbaa4b48b0f1a56aef4a2519185c166d03429"
     },
+    "assemblies/R30-serviceable/FLIP_MOUNTS.md": {
+      "bytes": 6752,
+      "sha256": "edcdd2f43392457f1394ce84216651b7e066bace8601f970e111f175ac3252fe"
+    },
+    "assemblies/R30-serviceable/FLIP_MOUNTS.zh-CN.md": {
+      "bytes": 5536,
+      "sha256": "a6f035bb51319d287092f9cca3365b4941c71ec5aa8e1a988c565c89e4cbf463"
+    },
     "assemblies/R30-serviceable/MOUNTING_AUDIT.md": {
-      "bytes": 12125,
-      "sha256": "502fc119b8667a2d1a0ebb33c274addb39d767002bcc15d7a22999967100a400"
+      "bytes": 12324,
+      "sha256": "00c3696131c1dcff4742385934a11249c4c6b9812b6700cc65fd6053bb19d40a"
     },
     "assemblies/R30-serviceable/MOUNTING_AUDIT.zh-CN.md": {
-      "bytes": 10308,
-      "sha256": "9f9e7ce2fe941887cc471664c6e4a6985c562988d0dd5775b900134dd6068976"
+      "bytes": 10618,
+      "sha256": "2e5a4c370eff77d3713df2a661ddee5b8867e4dc97d250ee2cfe3f04d64206bd"
     },
     "assemblies/R30-serviceable/OPTICAL_MOUNTS.md": {
       "bytes": 7565,
@@ -5670,12 +5678,12 @@
       "sha256": "d50062d7ab13265237506d597d4be49f35b1645236d8e4c1d896f07184a48a9d"
     },
     "assemblies/R30-serviceable/README.md": {
-      "bytes": 16637,
-      "sha256": "cb96e12ffe9d26185a479f7b1536e14d2754f6f7c3f07efb2d84cb79ead5b55e"
+      "bytes": 17401,
+      "sha256": "8226f074bd68c7bc38e033524770369b197f81d3a5d3253e7adb20f6613b715f"
     },
     "assemblies/R30-serviceable/README.zh-CN.md": {
-      "bytes": 13987,
-      "sha256": "a0a4f97a255860529398b6627076e6e06500565d7a17e59acd18cb00e81e9730"
+      "bytes": 14675,
+      "sha256": "47fc64cd6b2f62d63bd7363dfd063c0c1ea16e3f2f3d5fe598dc3097f1a5fa8f"
     },
     "assemblies/R30-serviceable/REVIEW_2026-10-27.md": {
       "bytes": 5297,
@@ -7465,6 +7473,210 @@
       "bytes": 376,
       "sha256": "ca7b9670db14b3d6b4494d76b31bac59710079b9b2dfae75849107ed737f2f54"
     },
+    "assemblies/R30-serviceable/evidence/A36/attempt01-build-status.json": {
+      "bytes": 437,
+      "sha256": "370f31c284c0714ebbf7586b071db899ab6e209a2bc99119083168c3abe1d58a"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt01-design.json": {
+      "bytes": 1852,
+      "sha256": "74e9abac1636908433e95d56ed82f04a641d66109a0d51ebf649e7ef5ac98784"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt01-static-check.json": {
+      "bytes": 3101,
+      "sha256": "3667e895e35cf12e7569abdf8f3a47a94fc7e1dd81b231a508b7d0a3e74ce7a9"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt02-build-status.json": {
+      "bytes": 459,
+      "sha256": "7d28c3f658901b901c5a5f9be33ecf24e47dd2b5b14199ffeb7fcad424af903e"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt02-design.json": {
+      "bytes": 1852,
+      "sha256": "74e9abac1636908433e95d56ed82f04a641d66109a0d51ebf649e7ef5ac98784"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt02-inherited-comparison.json": {
+      "bytes": 96,
+      "sha256": "d2bc35219e4413b27b838d9a76c7a6de19fba2a1321ac9fdef141e7672cdfb02"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt02-local-differences.json": {
+      "bytes": 2963,
+      "sha256": "3f9c0d1d8d1be89bf3444565a6644054ec4fa47abc14179a56072729892adb0b"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt02-service.json": {
+      "bytes": 169873,
+      "sha256": "3da78cf22480583c341f24c602cd2848891260b10ba4f12862e6565540dd8aa5"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt02-static-check.json": {
+      "bytes": 2354,
+      "sha256": "cee4951741e88b8cf6f3c51ae7ad871773c70795f8a2c9b73332b9fe2eabd93e"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt02-tool-and-retention.json": {
+      "bytes": 3688,
+      "sha256": "5cfb897cbcb174b985e18b26a17d270fbd7c6efb229fd63307b57b4e62d1db32"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt03-build-status.json": {
+      "bytes": 459,
+      "sha256": "e1c2d0d7caa76f0036882b7859fd80ed2441924569c108e1258501b694ffd7d4"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt03-design.json": {
+      "bytes": 1942,
+      "sha256": "7247910abd6f27eb77f5b338bac4f240ef014d26aeb18ccfe3a55638717c22e9"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt03-inherited-comparison.json": {
+      "bytes": 96,
+      "sha256": "d2bc35219e4413b27b838d9a76c7a6de19fba2a1321ac9fdef141e7672cdfb02"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt03-local-differences.json": {
+      "bytes": 2966,
+      "sha256": "28e0950c3388e651578d64c9d8bacc93c8baeeddab378bed911e3eafa906e8b3"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt03-service.json": {
+      "bytes": 155698,
+      "sha256": "02f2d2731708a22841a4f97a61a24b16dc9f3fb08fd88c2564841fdd11b2bf6d"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt03-static-check.json": {
+      "bytes": 6121,
+      "sha256": "07de3d74922a3162c206202b3c8f4a58e96fa2b3297f308d46c7843a638ff474"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt03-tool-and-retention.json": {
+      "bytes": 8672,
+      "sha256": "dcd34ef226bf7e022cb870e5b5e230124e00de3a785ae68a8a5f9b978a232a3f"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt04-build-status.json": {
+      "bytes": 929,
+      "sha256": "9e56f964fff4a35f56ae8bafb2179684e9ad5d4cf3ed200b5fed4fcd889ccbbd"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt04-design.json": {
+      "bytes": 2020,
+      "sha256": "913dda717108e28890b05da8e4de7eeade0d707f5a1ac78a73b4f1cee9bc4824"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt04-inherited-comparison.json": {
+      "bytes": 96,
+      "sha256": "d2bc35219e4413b27b838d9a76c7a6de19fba2a1321ac9fdef141e7672cdfb02"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt04-local-differences.json": {
+      "bytes": 2964,
+      "sha256": "cbc882c1d43ba0f2d9f17e4b3b1bf9b7c678272c711bbe3b1938793eb1bc57d1"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt04-service.json": {
+      "bytes": 72067,
+      "sha256": "fff733b65839b23d622143aa7694f641cfe6761c19d21423827899ef58cf192e"
+    },
+    "assemblies/R30-serviceable/evidence/A36/attempt04-static-check.json": {
+      "bytes": 6121,
+      "sha256": "07de3d74922a3162c206202b3c8f4a58e96fa2b3297f308d46c7843a638ff474"
+    },
+    "assemblies/R30-serviceable/evidence/A36/baseline-module-extraction.json": {
+      "bytes": 31472,
+      "sha256": "c120378714485f1e3d3e0d8248c08b32865fcc8b8b622191b37b7bf6ca8a7b9f"
+    },
+    "assemblies/R30-serviceable/evidence/A36/builder-023743.py": {
+      "bytes": 16293,
+      "sha256": "1b8efdb1a897baf664ef449eea82878356d8aab80e0d3bd7f8da74ffeba7344b"
+    },
+    "assemblies/R30-serviceable/evidence/A36/builder-024332.py": {
+      "bytes": 16646,
+      "sha256": "5a5f02b534e10a03a530b41836409af48f45b407e7780440e59e8a68527c6de8"
+    },
+    "assemblies/R30-serviceable/evidence/A36/builder-024942.py": {
+      "bytes": 16945,
+      "sha256": "075ae4421fdf3d30cafd5bc96e19a4b43ceea12c849b4001d39e58194c2b122e"
+    },
+    "assemblies/R30-serviceable/evidence/A36/builder-025418.py": {
+      "bytes": 17243,
+      "sha256": "105251ac541283e4f04fa40a70e11af7e836d589e6c59bf447a0b7328c2659a4"
+    },
+    "assemblies/R30-serviceable/evidence/A36/cover-compatibility.json": {
+      "bytes": 304,
+      "sha256": "f779de237fc6d0078d0d0f6fddc3371646fc99f1d1608901b9bec0c8fe8dbb90"
+    },
+    "assemblies/R30-serviceable/evidence/A36/design.json": {
+      "bytes": 2142,
+      "sha256": "e6ac320b78273b7959496f11d1c49828a27b99f12aafc38739a6e0f224d2da12"
+    },
+    "assemblies/R30-serviceable/evidence/A36/executed-builder.py": {
+      "bytes": 17741,
+      "sha256": "fb503b5a16132f86806b80e2e4fcc9fb3f2a5263a28fdee01022d66853021965"
+    },
+    "assemblies/R30-serviceable/evidence/A36/export.json": {
+      "bytes": 562,
+      "sha256": "e98f20c271ebeaf3cca8b8f67b258590957a6a488ef38e38ceb238c2d362c564"
+    },
+    "assemblies/R30-serviceable/evidence/A36/frame-foot-sections.json": {
+      "bytes": 1245,
+      "sha256": "bb9ebb6590df7ba457c0b0681f8a1b2ca1556839f92fd3fb319eec7a0a80b8a7"
+    },
+    "assemblies/R30-serviceable/evidence/A36/frame-reference.png": {
+      "bytes": 393554,
+      "sha256": "da27265f6ae3d8fc8f17494e613f15597782ee1030fdca77d281bea121ea7251"
+    },
+    "assemblies/R30-serviceable/evidence/A36/frame-reuse.json": {
+      "bytes": 402,
+      "sha256": "f71af3e63461edf190718936660f7df2e91743712ad96e3033336bb76f2adef5"
+    },
+    "assemblies/R30-serviceable/evidence/A36/inherited-comparison.json": {
+      "bytes": 218,
+      "sha256": "f8e3034dba60d5d06d12e424d1fb90935996990a65d5940a407098d7229d37a5"
+    },
+    "assemblies/R30-serviceable/evidence/A36/local-differences.json": {
+      "bytes": 3010,
+      "sha256": "5ccb6046b78c68363aa31674bb2bfc293d4b98c4bef64b21cb7e5f7c1b8b3cd5"
+    },
+    "assemblies/R30-serviceable/evidence/A36/mounting-inventory.json": {
+      "bytes": 1192116,
+      "sha256": "650fba41141d95bea63e0f5c67f37e6610ae2a4d33b459a653443572a4824f66"
+    },
+    "assemblies/R30-serviceable/evidence/A36/nut-restraint.json": {
+      "bytes": 8223,
+      "sha256": "ae261623cd50c88398f11f0c8c21a8d3212a44f0629dc90e6e3d5952cd63044b"
+    },
+    "assemblies/R30-serviceable/evidence/A36/output-inventory.json": {
+      "bytes": 1106326,
+      "sha256": "1a8464b23548120c6fd079641fffc478fabc4c73cf8012c8e9cbce8d10be6d52"
+    },
+    "assemblies/R30-serviceable/evidence/A36/probe-status.json": {
+      "bytes": 211,
+      "sha256": "9e11ca074f5407155a075b04a4eef43a176d256b4e1b75f6442cbb3f8620eada"
+    },
+    "assemblies/R30-serviceable/evidence/A36/rear-lock-tool-candidates.json": {
+      "bytes": 1444,
+      "sha256": "6a8935b7de8e455dc2de195bb08b3462a4a14c66d408bc5379d4644d1cf7c40e"
+    },
+    "assemblies/R30-serviceable/evidence/A36/rejected-023743.f3d": {
+      "bytes": 18367517,
+      "sha256": "633af2a2f8880548f1f6dda038a8550167c8bbc334269c45648eeb86cd419020"
+    },
+    "assemblies/R30-serviceable/evidence/A36/rejected-024332.f3d": {
+      "bytes": 18333701,
+      "sha256": "2eaadfe604c82d37b4976d45d57c2079b1ee657e56f7ebacd7ad60813bac5f54"
+    },
+    "assemblies/R30-serviceable/evidence/A36/rejected-024942.f3d": {
+      "bytes": 18339677,
+      "sha256": "21f1200b79ccaf869a7cf9c5cb10b919e751785b5ceef0381b0c0cafc0770ee1"
+    },
+    "assemblies/R30-serviceable/evidence/A36/rejected-025418.f3d": {
+      "bytes": 18359630,
+      "sha256": "62d24271f107b8bb19bb803cbe3becc284ad9fe056d976b636814732061e2b79"
+    },
+    "assemblies/R30-serviceable/evidence/A36/reopen.json": {
+      "bytes": 225,
+      "sha256": "0fa18f1359c25a831a53129225927c95ca77f5d17ddc6d44b6d89351e37ce19f"
+    },
+    "assemblies/R30-serviceable/evidence/A36/review-status.json": {
+      "bytes": 101,
+      "sha256": "43738c4e47c3457d604b9294b80472ebf3aee97e380d73b7f6bc91d9547d42a2"
+    },
+    "assemblies/R30-serviceable/evidence/A36/service.json": {
+      "bytes": 122187,
+      "sha256": "c3272bc6c5d9df78470644c31d925de62625e8c8bcb30a03762bd5c3cc3be67b"
+    },
+    "assemblies/R30-serviceable/evidence/A36/static-check.json": {
+      "bytes": 6243,
+      "sha256": "5bf65c9f4b30070f3d941e122685a28b854693632b6d19dd41e5fa8b68c6855d"
+    },
+    "assemblies/R30-serviceable/evidence/A36/tool-and-retention.json": {
+      "bytes": 8753,
+      "sha256": "d7750665e79a9a1c2ad35f3a89ca9bb10106d12286186d4bbdd94b42ff048a20"
+    },
     "assemblies/R30-serviceable/evidence/archive-integrity.json": {
       "bytes": 432,
       "sha256": "48091ffff8b5ecb3e8d52aab9f52df61150e75d9c027d952ceb0cc3299106545"
@@ -7845,6 +8057,14 @@
       "bytes": 348699,
       "sha256": "94aa10168675061ac50b2ddc9916c223fd07331fd9de06bacf935bb1b861fa8d"
     },
+    "assemblies/R30-serviceable/images/R30_A36_frame.png": {
+      "bytes": 344031,
+      "sha256": "4ff56577023c7fc008bb2a7959de40d98d961e3ad26457ff959a67689bcc95fa"
+    },
+    "assemblies/R30-serviceable/images/R30_A36_joint_exploded.png": {
+      "bytes": 328752,
+      "sha256": "5d57283934c82880b8daa7ec28809ae3ddbcd976528e15f7b05a20fb2480747e"
+    },
     "assemblies/R30-serviceable/native/AgentDock_R30_A01_CoverStudy.f3d": {
       "bytes": 31141080,
       "sha256": "6556980d362bddbe2a0a8a2a4e1cb97ecc3f160b25c5b15c529dc301f8fe97d1"
@@ -7968,6 +8188,10 @@
     "assemblies/R30-serviceable/native/AgentDock_R30_A35_Clean.f3d": {
       "bytes": 19058294,
       "sha256": "fa732748dfa1bc2d4c98ab2471f76515b3d23a6423fbab39b09805ac35877448"
+    },
+    "assemblies/R30-serviceable/native/AgentDock_R30_A36_FlipMount.f3d": {
+      "bytes": 18508174,
+      "sha256": "6a70a741a3356295d45dab9595b96a0b564542b21ac11c4781e778f726112c6e"
     },
     "assemblies/R30-serviceable/session-backup/20261027T193735Z_00_AgentDock_R26_Magnet_Retention_Review.f3d": {
       "bytes": 30878654,
@@ -8694,16 +8918,16 @@
       "sha256": "9ef34488a9bd7a53e737b7dd2f88f3fac503e55b1e88e28c1f0f835303e334ae"
     },
     "registry/cloud-reopen-qa.json": {
-      "bytes": 4474,
-      "sha256": "b77d338346388f2400ed2f026cac0b0c007ca1e36af21e4e120e50fc408240f2"
+      "bytes": 4770,
+      "sha256": "88b186c3255022980f3b59d8d75dca7110b2686ad6537d9900dff1d3a23ede80"
     },
     "registry/cloud-sync-plan.json": {
-      "bytes": 27665,
-      "sha256": "2537f982dd2972b9bb75bd9d1ecbad24586d643ce84b32b426004fd633195ff1"
+      "bytes": 28900,
+      "sha256": "11327e06ee051f2042f4e7423ebbe47f3cf0f0dd4d9b95d6f3bde489e5a027fe"
     },
     "registry/current-design.json": {
-      "bytes": 1473,
-      "sha256": "16177d38bcdf419e3d78b1f2eac6c850b264cb351b18ceae1fb59d819ec51c7a"
+      "bytes": 1598,
+      "sha256": "9ba9db6235550c3a56cf35c9324c2bbe618c0915973fca9f8585c1d91de2a3f7"
     },
     "registry/dispatcher-before-r29.py.txt": {
       "bytes": 74197,
@@ -8714,8 +8938,8 @@
       "sha256": "06f0ea5cb9a38f5d144741761bd2c12dc370ca33adebb1e501eb81355132fd34"
     },
     "registry/fusion-cloud-map.json": {
-      "bytes": 103724,
-      "sha256": "15052ba16583d8dcdc060702334c08e9cc6d71afaa3903acfded60f8b5595fad"
+      "bytes": 108520,
+      "sha256": "d716f6a28ace82d5e872be93d9cf1c8e739a60dd72d106e5834c561c6a400119"
     },
     "registry/fusion-open-documents.json": {
       "bytes": 3,
@@ -8750,8 +8974,8 @@
       "sha256": "dbf072075a014e3f5ff0f4d7f962bff7b90ae1c376017128dfc10db83c526736"
     },
     "tools/AgentDockCAD/AgentDockCAD.py": {
-      "bytes": 32351,
-      "sha256": "644c1ccc08bdd1f521a9f0d66c3edcb966aa2c30881a127baf2457f024c2118f"
+      "bytes": 32556,
+      "sha256": "b6cba08a7022f82640ea01153366bfb466fc35520be1d6a96c3fb3400e86db79"
     },
     "tools/AgentDockCAD/lib/AgentDockR01.py": {
       "bytes": 74833,
@@ -8792,6 +9016,14 @@
     "tools/AgentDockCAD/lib/r30_flip.py": {
       "bytes": 5240,
       "sha256": "c50401124dcd207bd6d2cb8cbc467fdfb726a8c030a3ce7dd2a436d57aa341c1"
+    },
+    "tools/AgentDockCAD/lib/r30_flip_mount.py": {
+      "bytes": 17741,
+      "sha256": "fb503b5a16132f86806b80e2e4fcc9fb3f2a5263a28fdee01022d66853021965"
+    },
+    "tools/AgentDockCAD/lib/r30_flip_mount_review.py": {
+      "bytes": 5385,
+      "sha256": "3558046c26045569ebfe49ce5204a0fba5a1eb3ff076b3b0f8e08fa96246387e"
     },
     "tools/AgentDockCAD/lib/r30_frontmic.py": {
       "bytes": 15194,
@@ -8870,8 +9102,8 @@
       "sha256": "eda7a371c57b94a3aabc05953b1983b9e5299751ac54a2917ecb895e258b89e1"
     },
     "tools/audit_r30.py": {
-      "bytes": 4678,
-      "sha256": "9fa584d54d6b75fb9c1a5c688fd120b5ab89589dc09695ffaff65077f0aa9701"
+      "bytes": 4736,
+      "sha256": "56a449af660aaf8a3bb4d1b493e1cd62fe857af4c9520dc6a27b72ca6ec57e99"
     },
     "tools/build_r29_review.py": {
       "bytes": 7259,

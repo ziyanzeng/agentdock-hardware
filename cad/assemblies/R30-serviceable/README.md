@@ -1,8 +1,12 @@
-# R30 — serviceable assembly, A35
+# R30 — serviceable assembly, A36
 
-[中文](README.zh-CN.md) · [A35 native](native/AgentDock_R30_A35_Clean.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A36 native](native/AgentDock_R30_A36_FlipMount.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A35 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A36 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+
+## A36 flip base interface
+
+The four bottom fasteners per module become four short locating keys and one top-access M3 locking screw. The foot clears the driver and existing base seam during a 7 mm rearward release. All three full modules can be removed in the nominal sequence while neighboring modules and drivers remain installed. 921 service poses, three tool envelopes and positive geometric constraints pass; the three frame solids match after removing their X offsets. 2,731 untouched body summaries remain equal; the reopened assembly has 2,751 visible bodies. See [assembly/printing notes](FLIP_MOUNTS.md), [foot detail](images/R30_A36_joint_exploded.png) and [evidence](evidence/A36/). Fit, stiffness, harnesses and print qualification remain open.
 
 ## A35 current geometry only
 

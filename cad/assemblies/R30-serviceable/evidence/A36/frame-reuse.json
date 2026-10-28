@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "slot": 2,
+      "translation_removed_mm": 120,
+      "S1_minus_slot_mm3": 0.0,
+      "slot_minus_S1_mm3": 0.0
+    },
+    {
+      "slot": 3,
+      "translation_removed_mm": 240,
+      "S1_minus_slot_mm3": 0.0,
+      "slot_minus_S1_mm3": 0.0
+    }
+  ],
+  "one_nominal_frame_geometry_for_three_slots": true,
+  "printed_interchangeability_not_measured": true
+}
