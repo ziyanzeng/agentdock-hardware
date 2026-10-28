@@ -1,8 +1,14 @@
-# R30 — serviceable assembly, A21
+# R30 — serviceable assembly, A25
 
-[中文](README.zh-CN.md) · [A21 native](native/AgentDock_R30_A21_DriverMounts.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A25 native](native/AgentDock_R30_A25_ReaderMounts.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A21 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A25 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+
+## A25 reader docks
+
+Three independent frames now attach to the N3 legs through short sideways dovetails; short edge guides and a top flexure retain each nominal reader. No fasteners are added. The front cover limits dock lift; PCB-only service removes that cover, while whole-dock service removes both covers and uses a short rearward step. Flip modules stay installed. The N3 rear print plane is retained.
+
+The 40×60 outline comes from the indexed HiLetgo page; **1.6 mm board thickness and connector/component reserves are assumptions**. Actual lot fit and RF alignment remain open. See [reader assembly/printing notes](READER_MOUNTS.md) and [A25 evidence](evidence/A25/). A22–A24 preserve interference and print-orientation development.
 
 ## A21 driver retention
 

@@ -1,0 +1,8 @@
+{
+  "A22": "Rejected: pocket refills, PCB and rear-cover intersections; raw static-check.json retained",
+  "A23": "Installed static pass only; superseded for common rear print plane",
+  "A24": "Nominal service pass; superseded because N3 rear tabs lift the original print plane",
+  "A25": "Selected nominal review; sideways tabs retain N3 plane; whole dock service uses both covers and rearward step",
+  "source_snapshot_policy": "generator.py and checker.py preserve executed sources; current generator service-description metadata corrected after build without changing geometry",
+  "physical_validation": false
+}

@@ -1,8 +1,14 @@
-# R30 可维护总成 — A21
+# R30 可维护总成 — A25
 
-[English](README.md) · [A21 原生模型](native/AgentDock_R30_A21_DriverMounts.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
+[English](README.md) · [A25 原生模型](native/AgentDock_R30_A25_ReaderMounts.f3d) · [Fusion 云端索引](../../CLOUD_INDEX.zh-CN.md) · [未关闭装配审查](MOUNTING_AUDIT.zh-CN.md)
 
-**A21 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+**A25 为当前审阅候选：无独立销的外壳接缝、简化翻页支架、后盖三面支撑、前壁麦克风。尚未放行打印。** 独立 N3/B3 试件仍使用 [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip)。控制设计方向的用户决定见[日期评审记录](REVIEW_2026-10-27.zh-CN.md)。
+
+## A25 读卡板背框
+
+三个独立背框用侧向短燕尾榫连接 N3 支脚，以短边缘导向和顶部弹片固定标称读卡板，不增加紧固件。前盖限制背框上移；只拆 PCB 时拆前盖，拆整套背框时拆两块盖板并增加一次短距离后移，翻牌机构均保持安装。N3 原后贴床面保留。
+
+40×60 板框来自 HiLetgo 索引页面；**1.6 mm 板厚及元件/接头预留均为假设**，实际批次配合和射频对准尚未关闭。见[读卡板装配与打印说明](READER_MOUNTS.zh-CN.md)和 [A25 证据](evidence/A25/)。A22–A24 保留干涉排查与打印朝向迭代过程。
 
 ## A21 驱动板固定
 

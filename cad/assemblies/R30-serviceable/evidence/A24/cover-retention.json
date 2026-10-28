@@ -1,0 +1,27 @@
+{
+  "slots": [
+    {
+      "slot": 1,
+      "frame_max_z_mm": 67.5,
+      "front_cover_underside_z_mm": 68,
+      "retention_free_lift_mm": 0.5,
+      "minimum_tab_clear_lift_mm": 10.0
+    },
+    {
+      "slot": 2,
+      "frame_max_z_mm": 67.5,
+      "front_cover_underside_z_mm": 68,
+      "retention_free_lift_mm": 0.5,
+      "minimum_tab_clear_lift_mm": 10.0
+    },
+    {
+      "slot": 3,
+      "frame_max_z_mm": 67.5,
+      "front_cover_underside_z_mm": 68,
+      "retention_free_lift_mm": 0.5,
+      "minimum_tab_clear_lift_mm": 10.0
+    }
+  ],
+  "requires_front_cover_installed": true,
+  "load_capacity_not_established": true
+}

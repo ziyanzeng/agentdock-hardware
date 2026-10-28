@@ -1,0 +1,57 @@
+{
+  "revision": "R30-A23",
+  "parent": "assemblies/R30-serviceable/native/AgentDock_R30_A21_DriverMounts.f3d",
+  "selected_reader": "HiLetgo B07VLDSYRW; exact received lot unmeasured",
+  "outline_mm": [
+    40,
+    60
+  ],
+  "outline_source": "https://hiletgo.com/ProductDetail/2152065.html search-indexed manufacturer claim; direct fetch 502",
+  "PCB_thickness_design_target_mm": 1.6,
+  "PCB_thickness_source": "assumption, not manufacturer specification",
+  "PCB_front_y_mm": 90,
+  "PCB_bottom_z_mm": 6,
+  "PCB_edge_channel_y_mm": [
+    89.7,
+    91.9
+  ],
+  "PCB_side_clearance_mm": 0.4,
+  "short_guide_z_mm": [
+    [
+      10,
+      14
+    ],
+    [
+      50,
+      54
+    ]
+  ],
+  "board_top_stop_gap_mm": 0.3,
+  "board_release_mm": 2,
+  "spring_beam_mm": [
+    30.3,
+    1.2,
+    1.6
+  ],
+  "dock_tabs_z_mm": [
+    5,
+    13
+  ],
+  "dock_pocket_top_z_mm": 13.4,
+  "dock_floor_z_mm": 3,
+  "cover_retention": "frame max Z67.5, cover underside Z68; cover limits lift to 0.5 vs 10.4 required to clear sockets",
+  "new_separate_prints": 3,
+  "new_fasteners": 0,
+  "slot_body_changes": "two additive short dovetail tabs per existing N3, card/latch geometry retained",
+  "service": "remove front cover; disconnect reader leads; release top latch and lift PCB, or lift whole dock 11 mm then move rearward 7 mm and lift",
+  "unknown": [
+    "module thickness and actual edge keepouts",
+    "antenna-to-tag alignment and RF read reliability",
+    "actual header and mating plug",
+    "wire routing and hand access",
+    "printed snap force, creep and fit"
+  ],
+  "physical_validation": false,
+  "print_release": false,
+  "whole_objective_complete": false
+}
