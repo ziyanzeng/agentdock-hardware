@@ -1,0 +1,1584 @@
+{
+  "links": [
+    {
+      "id": "AD-WH-001",
+      "from": "mainboard:J13",
+      "to": "voice-a:J1",
+      "conductors": 30,
+      "candidate_mating_part": "0150200324",
+      "nominal_length_mm": 127,
+      "status": "FFC_GEOMETRY_AND_CONTINUITY_OPEN",
+      "native_start_connector": {
+        "reference": "J13",
+        "value": "FH12-30S-0.5SH(55)",
+        "footprint": "Hirose_FH12-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal",
+        "properties": {
+          "Reference": "J13",
+          "Value": "FH12-30S-0.5SH(55)",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/Hirose",
+          "MPN": "FH12-30S-0.5SH(55)"
+        },
+        "position_xy_mm": [
+          80.0,
+          145.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/GND",
+            "xy_mm": [
+              72.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/ADC_AUDIO",
+            "xy_mm": [
+              73.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/GND",
+            "xy_mm": [
+              73.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 4,
+            "net": "/I2S_DATA",
+            "xy_mm": [
+              74.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 5,
+            "net": "/GND",
+            "xy_mm": [
+              74.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 6,
+            "net": "/I2S_BCLK",
+            "xy_mm": [
+              75.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 7,
+            "net": "/GND",
+            "xy_mm": [
+              75.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 8,
+            "net": "/I2S_WS",
+            "xy_mm": [
+              76.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 9,
+            "net": "/GND",
+            "xy_mm": [
+              76.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 10,
+            "net": "/I2C3_SCL",
+            "xy_mm": [
+              77.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 11,
+            "net": "/I2C3_SDA",
+            "xy_mm": [
+              77.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 12,
+            "net": "/GND",
+            "xy_mm": [
+              78.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 13,
+            "net": "/IO_INT_N",
+            "xy_mm": [
+              78.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 14,
+            "net": "/PRESENT_N",
+            "xy_mm": [
+              79.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 15,
+            "net": "/NRST",
+            "xy_mm": [
+              79.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 16,
+            "net": "/GND",
+            "xy_mm": [
+              80.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 17,
+            "net": "/HALL1_RAW",
+            "xy_mm": [
+              80.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 18,
+            "net": "/HALL2_RAW",
+            "xy_mm": [
+              81.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 19,
+            "net": "/HALL3_RAW",
+            "xy_mm": [
+              81.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 20,
+            "net": "/GND",
+            "xy_mm": [
+              82.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 21,
+            "net": "/VOICE_EN",
+            "xy_mm": [
+              82.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 22,
+            "net": "/REC_LED",
+            "xy_mm": [
+              83.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 23,
+            "net": "/GND",
+            "xy_mm": [
+              83.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 24,
+            "net": "/SPARE_PC13",
+            "xy_mm": [
+              84.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 25,
+            "net": "/GND",
+            "xy_mm": [
+              84.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 26,
+            "net": "/3V3_LOGIC",
+            "xy_mm": [
+              85.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 27,
+            "net": "/3V3_LOGIC",
+            "xy_mm": [
+              85.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 28,
+            "net": "/GND",
+            "xy_mm": [
+              86.25,
+              143.15
+            ]
+          },
+          {
+            "pin": 29,
+            "net": "/5V_PROTECTED",
+            "xy_mm": [
+              86.75,
+              143.15
+            ]
+          },
+          {
+            "pin": 30,
+            "net": "/5V_PROTECTED",
+            "xy_mm": [
+              87.25,
+              143.15
+            ]
+          },
+          {
+            "pin": "MP",
+            "net": "",
+            "xy_mm": [
+              70.85,
+              146.4
+            ]
+          },
+          {
+            "pin": "MP",
+            "net": "",
+            "xy_mm": [
+              89.15,
+              146.4
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-002",
+      "from": "voice-a:J9",
+      "to": "mic-a:J1",
+      "conductors": 10,
+      "candidate_mating_part": "0150200100",
+      "nominal_length_mm": 76,
+      "status": "FFC_GEOMETRY_AND_CONTINUITY_OPEN",
+      "native_start_connector": {
+        "reference": "J9",
+        "value": "FH12-10S-0.5SH(55)",
+        "footprint": "Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal",
+        "properties": {
+          "Reference": "J9",
+          "Value": "FH12-10S-0.5SH(55)",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/Hirose",
+          "MPN": "FH12-10S-0.5SH(55)"
+        },
+        "position_xy_mm": [
+          105.0,
+          83.0
+        ],
+        "rotation_deg": 90.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/GND",
+            "xy_mm": [
+              103.15,
+              85.25
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/3V3_VOICE",
+            "xy_mm": [
+              103.15,
+              84.75
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/GND",
+            "xy_mm": [
+              103.15,
+              84.25
+            ]
+          },
+          {
+            "pin": 4,
+            "net": "/I2S_WS",
+            "xy_mm": [
+              103.15,
+              83.75
+            ]
+          },
+          {
+            "pin": 5,
+            "net": "/GND",
+            "xy_mm": [
+              103.15,
+              83.25
+            ]
+          },
+          {
+            "pin": 6,
+            "net": "/I2S_BCLK",
+            "xy_mm": [
+              103.15,
+              82.75
+            ]
+          },
+          {
+            "pin": 7,
+            "net": "/GND",
+            "xy_mm": [
+              103.15,
+              82.25
+            ]
+          },
+          {
+            "pin": 8,
+            "net": "/I2S_DATA",
+            "xy_mm": [
+              103.15,
+              81.75
+            ]
+          },
+          {
+            "pin": 9,
+            "net": "/GND",
+            "xy_mm": [
+              103.15,
+              81.25
+            ]
+          },
+          {
+            "pin": 10,
+            "net": "/GND",
+            "xy_mm": [
+              103.15,
+              80.75
+            ]
+          },
+          {
+            "pin": "MP",
+            "net": "",
+            "xy_mm": [
+              106.4,
+              87.15
+            ]
+          },
+          {
+            "pin": "MP",
+            "net": "",
+            "xy_mm": [
+              106.4,
+              78.85
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-011",
+      "from": "mainboard:J6",
+      "to": "RC522-1",
+      "conductors": 8,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J6",
+        "value": "NFC1 1x8 [TBC]",
+        "footprint": "PinHeader_1x08_P2.54mm_Vertical",
+        "properties": {
+          "Reference": "J6",
+          "Value": "NFC1 1x8 [TBC]",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket"
+        },
+        "position_xy_mm": [
+          54.5,
+          72.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/3V3_NFC_RESERVED",
+            "xy_mm": [
+              54.5,
+              72.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/GND",
+            "xy_mm": [
+              54.5,
+              74.54
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/SPI1_SCK",
+            "xy_mm": [
+              54.5,
+              77.08
+            ]
+          },
+          {
+            "pin": 4,
+            "net": "/SPI1_MOSI",
+            "xy_mm": [
+              54.5,
+              79.62
+            ]
+          },
+          {
+            "pin": 5,
+            "net": "/NFC1_MISO_RAW",
+            "xy_mm": [
+              54.5,
+              82.16
+            ]
+          },
+          {
+            "pin": 6,
+            "net": "/NFC1_CS_N",
+            "xy_mm": [
+              54.5,
+              84.7
+            ]
+          },
+          {
+            "pin": 7,
+            "net": "/NFC1_RST_N",
+            "xy_mm": [
+              54.5,
+              87.24
+            ]
+          },
+          {
+            "pin": 8,
+            "net": "/NFC1_IRQ_N",
+            "xy_mm": [
+              54.5,
+              89.78
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-021",
+      "from": "mainboard:J3",
+      "to": "ULN2003-1:input-power",
+      "conductors": 6,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J3",
+        "value": "EXT_MOTOR1 1x6 [MPN TBC]",
+        "footprint": "PinHeader_1x06_P2.54mm_Vertical",
+        "properties": {
+          "Reference": "J3",
+          "Value": "EXT_MOTOR1 1x6 [MPN TBC]",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket"
+        },
+        "position_xy_mm": [
+          106.5,
+          85.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/M1_IN1",
+            "xy_mm": [
+              106.5,
+              85.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/M1_IN2",
+            "xy_mm": [
+              106.5,
+              87.54
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/M1_IN3",
+            "xy_mm": [
+              106.5,
+              90.08
+            ]
+          },
+          {
+            "pin": 4,
+            "net": "/M1_IN4",
+            "xy_mm": [
+              106.5,
+              92.62
+            ]
+          },
+          {
+            "pin": 5,
+            "net": "/5V_MOTOR",
+            "xy_mm": [
+              106.5,
+              95.16
+            ]
+          },
+          {
+            "pin": 6,
+            "net": "/GND",
+            "xy_mm": [
+              106.5,
+              97.7
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-031",
+      "from": "ULN2003-1:motor",
+      "to": "28BYJ48-1",
+      "conductors": 5,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": null,
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-041",
+      "from": "voice-a:J2",
+      "to": "Hall-probe-1",
+      "conductors": 3,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J2",
+        "value": "REMOTE_3P",
+        "footprint": "WR_PHD_61300311121",
+        "properties": {
+          "Reference": "J2",
+          "Value": "REMOTE_3P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300311121"
+        },
+        "position_xy_mm": [
+          54.0,
+          72.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/3V3_LOGIC",
+            "xy_mm": [
+              54.0,
+              72.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/GND",
+            "xy_mm": [
+              54.0,
+              74.54
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/HALL1_RAW",
+            "xy_mm": [
+              54.0,
+              77.08
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-051",
+      "from": "voice-a:J5",
+      "to": "B3-1:FB15ANEP4",
+      "conductors": 2,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J5",
+        "value": "REMOTE_2P",
+        "footprint": "WR_PHD_61300211121",
+        "properties": {
+          "Reference": "J5",
+          "Value": "REMOTE_2P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300211121"
+        },
+        "position_xy_mm": [
+          63.0,
+          57.0
+        ],
+        "rotation_deg": 90.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/KEY1_CONTACT",
+            "xy_mm": [
+              63.0,
+              57.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/GND",
+            "xy_mm": [
+              65.54,
+              57.0
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-012",
+      "from": "mainboard:J7",
+      "to": "RC522-2",
+      "conductors": 8,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J7",
+        "value": "NFC2 1x8 [TBC]",
+        "footprint": "PinHeader_1x08_P2.54mm_Vertical",
+        "properties": {
+          "Reference": "J7",
+          "Value": "NFC2 1x8 [TBC]",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket"
+        },
+        "position_xy_mm": [
+          54.5,
+          97.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/3V3_NFC_RESERVED",
+            "xy_mm": [
+              54.5,
+              97.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/GND",
+            "xy_mm": [
+              54.5,
+              99.54
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/SPI1_SCK",
+            "xy_mm": [
+              54.5,
+              102.08
+            ]
+          },
+          {
+            "pin": 4,
+            "net": "/SPI1_MOSI",
+            "xy_mm": [
+              54.5,
+              104.62
+            ]
+          },
+          {
+            "pin": 5,
+            "net": "/NFC2_MISO_RAW",
+            "xy_mm": [
+              54.5,
+              107.16
+            ]
+          },
+          {
+            "pin": 6,
+            "net": "/NFC2_CS_N",
+            "xy_mm": [
+              54.5,
+              109.7
+            ]
+          },
+          {
+            "pin": 7,
+            "net": "/NFC2_RST_N",
+            "xy_mm": [
+              54.5,
+              112.24
+            ]
+          },
+          {
+            "pin": 8,
+            "net": "/NFC2_IRQ_N",
+            "xy_mm": [
+              54.5,
+              114.78
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-022",
+      "from": "mainboard:J4",
+      "to": "ULN2003-2:input-power",
+      "conductors": 6,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J4",
+        "value": "EXT_MOTOR2 1x6 [MPN TBC]",
+        "footprint": "PinHeader_1x06_P2.54mm_Vertical",
+        "properties": {
+          "Reference": "J4",
+          "Value": "EXT_MOTOR2 1x6 [MPN TBC]",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket"
+        },
+        "position_xy_mm": [
+          106.5,
+          106.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/M2_IN1",
+            "xy_mm": [
+              106.5,
+              106.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/M2_IN2",
+            "xy_mm": [
+              106.5,
+              108.54
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/M2_IN3",
+            "xy_mm": [
+              106.5,
+              111.08
+            ]
+          },
+          {
+            "pin": 4,
+            "net": "/M2_IN4",
+            "xy_mm": [
+              106.5,
+              113.62
+            ]
+          },
+          {
+            "pin": 5,
+            "net": "/5V_MOTOR",
+            "xy_mm": [
+              106.5,
+              116.16
+            ]
+          },
+          {
+            "pin": 6,
+            "net": "/GND",
+            "xy_mm": [
+              106.5,
+              118.7
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-032",
+      "from": "ULN2003-2:motor",
+      "to": "28BYJ48-2",
+      "conductors": 5,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": null,
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-042",
+      "from": "voice-a:J3",
+      "to": "Hall-probe-2",
+      "conductors": 3,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J3",
+        "value": "REMOTE_3P",
+        "footprint": "WR_PHD_61300311121",
+        "properties": {
+          "Reference": "J3",
+          "Value": "REMOTE_3P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300311121"
+        },
+        "position_xy_mm": [
+          54.0,
+          82.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/3V3_LOGIC",
+            "xy_mm": [
+              54.0,
+              82.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/GND",
+            "xy_mm": [
+              54.0,
+              84.54
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/HALL2_RAW",
+            "xy_mm": [
+              54.0,
+              87.08
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-052",
+      "from": "voice-a:J6",
+      "to": "B3-2:FB15ANEP4",
+      "conductors": 2,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J6",
+        "value": "REMOTE_2P",
+        "footprint": "WR_PHD_61300211121",
+        "properties": {
+          "Reference": "J6",
+          "Value": "REMOTE_2P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300211121"
+        },
+        "position_xy_mm": [
+          78.0,
+          57.0
+        ],
+        "rotation_deg": 90.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/KEY2_CONTACT",
+            "xy_mm": [
+              78.0,
+              57.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/GND",
+            "xy_mm": [
+              80.54,
+              57.0
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-013",
+      "from": "mainboard:J8",
+      "to": "RC522-3",
+      "conductors": 8,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J8",
+        "value": "NFC3 1x8 [TBC]",
+        "footprint": "PinHeader_1x08_P2.54mm_Vertical",
+        "properties": {
+          "Reference": "J8",
+          "Value": "NFC3 1x8 [TBC]",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket"
+        },
+        "position_xy_mm": [
+          54.5,
+          122.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/3V3_NFC_RESERVED",
+            "xy_mm": [
+              54.5,
+              122.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/GND",
+            "xy_mm": [
+              54.5,
+              124.54
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/SPI1_SCK",
+            "xy_mm": [
+              54.5,
+              127.08
+            ]
+          },
+          {
+            "pin": 4,
+            "net": "/SPI1_MOSI",
+            "xy_mm": [
+              54.5,
+              129.62
+            ]
+          },
+          {
+            "pin": 5,
+            "net": "/NFC3_MISO_RAW",
+            "xy_mm": [
+              54.5,
+              132.16
+            ]
+          },
+          {
+            "pin": 6,
+            "net": "/NFC3_CS_N",
+            "xy_mm": [
+              54.5,
+              134.7
+            ]
+          },
+          {
+            "pin": 7,
+            "net": "/NFC3_RST_N",
+            "xy_mm": [
+              54.5,
+              137.24
+            ]
+          },
+          {
+            "pin": 8,
+            "net": "/NFC3_IRQ_N",
+            "xy_mm": [
+              54.5,
+              139.78
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-023",
+      "from": "mainboard:J5",
+      "to": "ULN2003-3:input-power",
+      "conductors": 6,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J5",
+        "value": "EXT_MOTOR3 1x6 [MPN TBC]",
+        "footprint": "PinHeader_1x06_P2.54mm_Vertical",
+        "properties": {
+          "Reference": "J5",
+          "Value": "EXT_MOTOR3 1x6 [MPN TBC]",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket"
+        },
+        "position_xy_mm": [
+          106.5,
+          127.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/M3_IN1",
+            "xy_mm": [
+              106.5,
+              127.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/M3_IN2",
+            "xy_mm": [
+              106.5,
+              129.54
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/M3_IN3",
+            "xy_mm": [
+              106.5,
+              132.08
+            ]
+          },
+          {
+            "pin": 4,
+            "net": "/M3_IN4",
+            "xy_mm": [
+              106.5,
+              134.62
+            ]
+          },
+          {
+            "pin": 5,
+            "net": "/5V_MOTOR",
+            "xy_mm": [
+              106.5,
+              137.16
+            ]
+          },
+          {
+            "pin": 6,
+            "net": "/GND",
+            "xy_mm": [
+              106.5,
+              139.7
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-033",
+      "from": "ULN2003-3:motor",
+      "to": "28BYJ48-3",
+      "conductors": 5,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": null,
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-043",
+      "from": "voice-a:J4",
+      "to": "Hall-probe-3",
+      "conductors": 3,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J4",
+        "value": "REMOTE_3P",
+        "footprint": "WR_PHD_61300311121",
+        "properties": {
+          "Reference": "J4",
+          "Value": "REMOTE_3P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300311121"
+        },
+        "position_xy_mm": [
+          54.0,
+          92.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/3V3_LOGIC",
+            "xy_mm": [
+              54.0,
+              92.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/GND",
+            "xy_mm": [
+              54.0,
+              94.54
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/HALL3_RAW",
+            "xy_mm": [
+              54.0,
+              97.08
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-053",
+      "from": "voice-a:J7",
+      "to": "B3-3:FB15ANEP4",
+      "conductors": 2,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J7",
+        "value": "REMOTE_2P",
+        "footprint": "WR_PHD_61300211121",
+        "properties": {
+          "Reference": "J7",
+          "Value": "REMOTE_2P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300211121"
+        },
+        "position_xy_mm": [
+          93.0,
+          57.0
+        ],
+        "rotation_deg": 90.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/KEY3_CONTACT",
+            "xy_mm": [
+              93.0,
+              57.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/GND",
+            "xy_mm": [
+              95.54,
+              57.0
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-054",
+      "from": "voice-a:J8",
+      "to": "REC:TL1105AF100Q",
+      "conductors": 2,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J8",
+        "value": "REMOTE_2P",
+        "footprint": "WR_PHD_61300211121",
+        "properties": {
+          "Reference": "J8",
+          "Value": "REMOTE_2P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300211121"
+        },
+        "position_xy_mm": [
+          105.0,
+          70.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/KEY4_CONTACT",
+            "xy_mm": [
+              105.0,
+              70.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/GND",
+            "xy_mm": [
+              105.0,
+              72.54
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-060",
+      "from": "mainboard:J2",
+      "to": "host:USB-C",
+      "conductors": null,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J2",
+        "value": "USB4085-GF-A",
+        "footprint": "USB4085_Prototype1_Preserved",
+        "properties": {
+          "Reference": "J2",
+          "Value": "USB4085-GF-A",
+          "Datasheet": "https://gct.co/connector/usb4085",
+          "Description": ""
+        },
+        "position_xy_mm": [
+          82.975,
+          56.1
+        ],
+        "rotation_deg": 180.0,
+        "pads": [
+          {
+            "pin": "A1",
+            "net": "/GND",
+            "xy_mm": [
+              82.975,
+              56.1
+            ]
+          },
+          {
+            "pin": "A12",
+            "net": "/GND",
+            "xy_mm": [
+              77.025,
+              56.1
+            ]
+          },
+          {
+            "pin": "A4",
+            "net": "/VBUS_RAW",
+            "xy_mm": [
+              82.125,
+              56.1
+            ]
+          },
+          {
+            "pin": "A5",
+            "net": "/USB_CC1",
+            "xy_mm": [
+              81.275,
+              56.1
+            ]
+          },
+          {
+            "pin": "A6",
+            "net": "/USB_D_P",
+            "xy_mm": [
+              80.425,
+              56.1
+            ]
+          },
+          {
+            "pin": "A7",
+            "net": "/USB_D_N",
+            "xy_mm": [
+              79.575,
+              56.1
+            ]
+          },
+          {
+            "pin": "A8",
+            "net": "unconnected-(J2-SBU1-PadA8)",
+            "xy_mm": [
+              78.725,
+              56.1
+            ]
+          },
+          {
+            "pin": "A9",
+            "net": "/VBUS_RAW",
+            "xy_mm": [
+              77.875,
+              56.1
+            ]
+          },
+          {
+            "pin": "B1",
+            "net": "/GND",
+            "xy_mm": [
+              77.025,
+              54.75
+            ]
+          },
+          {
+            "pin": "B12",
+            "net": "/GND",
+            "xy_mm": [
+              82.975,
+              54.75
+            ]
+          },
+          {
+            "pin": "B4",
+            "net": "/VBUS_RAW",
+            "xy_mm": [
+              77.875,
+              54.75
+            ]
+          },
+          {
+            "pin": "B5",
+            "net": "/USB_CC2",
+            "xy_mm": [
+              78.725,
+              54.75
+            ]
+          },
+          {
+            "pin": "B6",
+            "net": "/USB_D_P",
+            "xy_mm": [
+              79.575,
+              54.75
+            ]
+          },
+          {
+            "pin": "B7",
+            "net": "/USB_D_N",
+            "xy_mm": [
+              80.425,
+              54.75
+            ]
+          },
+          {
+            "pin": "B8",
+            "net": "unconnected-(J2-SBU2-PadB8)",
+            "xy_mm": [
+              81.275,
+              54.75
+            ]
+          },
+          {
+            "pin": "B9",
+            "net": "/VBUS_RAW",
+            "xy_mm": [
+              82.125,
+              54.75
+            ]
+          },
+          {
+            "pin": "SH",
+            "net": "/GND",
+            "xy_mm": [
+              84.325,
+              55.12
+            ]
+          },
+          {
+            "pin": "SH",
+            "net": "/GND",
+            "xy_mm": [
+              84.325,
+              51.74
+            ]
+          },
+          {
+            "pin": "SH",
+            "net": "/GND",
+            "xy_mm": [
+              75.675,
+              55.12
+            ]
+          },
+          {
+            "pin": "SH",
+            "net": "/GND",
+            "xy_mm": [
+              75.675,
+              51.74
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    },
+    {
+      "id": "AD-WH-061",
+      "from": "mainboard:J1",
+      "to": "temporary:SWD",
+      "conductors": 5,
+      "candidate_mating_part": null,
+      "nominal_length_mm": null,
+      "status": "MATING_PART_ROUTE_AND_STRAIN_RELIEF_OPEN",
+      "native_start_connector": {
+        "reference": "J1",
+        "value": "SWD 1x5 (custom)",
+        "footprint": "PinHeader_1x05_P2.54mm_Vertical",
+        "properties": {
+          "Reference": "J1",
+          "Value": "SWD 1x5 (custom)",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket"
+        },
+        "position_xy_mm": [
+          64.0,
+          79.0
+        ],
+        "rotation_deg": 0.0,
+        "pads": [
+          {
+            "pin": 1,
+            "net": "/3V3_LOGIC",
+            "xy_mm": [
+              64.0,
+              79.0
+            ]
+          },
+          {
+            "pin": 2,
+            "net": "/SWDIO",
+            "xy_mm": [
+              64.0,
+              81.54
+            ]
+          },
+          {
+            "pin": 3,
+            "net": "/SWCLK",
+            "xy_mm": [
+              64.0,
+              84.08
+            ]
+          },
+          {
+            "pin": 4,
+            "net": "/GND",
+            "xy_mm": [
+              64.0,
+              86.62
+            ]
+          },
+          {
+            "pin": 5,
+            "net": "/NRST",
+            "xy_mm": [
+              64.0,
+              89.16
+            ]
+          }
+        ]
+      },
+      "cover_crossing_permitted": false,
+      "cut_length_released": false
+    }
+  ],
+  "unmodeled_wires_are_not_accepted": true,
+  "all_19_pcb_connectors_covered": true
+}

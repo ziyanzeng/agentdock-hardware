@@ -1,0 +1,76 @@
+{
+  "source": "tools/AgentDockCAD/lib/r30_frontmic.py:cable_check",
+  "studies": [
+    {
+      "steps": 640,
+      "centerline_length_mm": 51.43478250251961,
+      "edges": [
+        {
+          "half_width_mm": 2.75,
+          "side": -1,
+          "edge_length_mm": 48.99032988511164,
+          "local_edge_over_center_min": 0.8346164239881423,
+          "local_edge_over_center_max": 1.1212207132300698
+        },
+        {
+          "half_width_mm": 2.75,
+          "side": 1,
+          "edge_length_mm": 54.274705885449606,
+          "local_edge_over_center_min": 0.8923511262272061,
+          "local_edge_over_center_max": 1.172767429243063
+        },
+        {
+          "half_width_mm": 3,
+          "side": -1,
+          "edge_length_mm": 48.78817479249404,
+          "local_edge_over_center_min": 0.8201036622387993,
+          "local_edge_over_center_max": 1.1327670199796027
+        },
+        {
+          "half_width_mm": 3,
+          "side": 1,
+          "edge_length_mm": 54.55263782598059,
+          "local_edge_over_center_min": 0.8834142482191889,
+          "local_edge_over_center_max": 1.1887295204169102
+        }
+      ]
+    },
+    {
+      "steps": 1280,
+      "centerline_length_mm": 51.43482124438988,
+      "edges": [
+        {
+          "half_width_mm": 2.75,
+          "side": -1,
+          "edge_length_mm": 48.990366757405695,
+          "local_edge_over_center_min": 0.8345952151691917,
+          "local_edge_over_center_max": 1.1213137960398338
+        },
+        {
+          "half_width_mm": 2.75,
+          "side": 1,
+          "edge_length_mm": 54.27474770294528,
+          "local_edge_over_center_min": 0.8922583691040084,
+          "local_edge_over_center_max": 1.172797932551332
+        },
+        {
+          "half_width_mm": 3,
+          "side": -1,
+          "edge_length_mm": 48.788211551091,
+          "local_edge_over_center_min": 0.8200812086515991,
+          "local_edge_over_center_max": 1.1328684751166735
+        },
+        {
+          "half_width_mm": 3,
+          "side": 1,
+          "edge_length_mm": 54.55267998819128,
+          "local_edge_over_center_min": 0.8833132471045353,
+          "local_edge_over_center_max": 1.1887631037647235
+        }
+      ]
+    }
+  ],
+  "conclusion": "Reject the prescribed A15 centerline+width-frame as a realizable unstretched flat ribbon. This is a geometric metric diagnostic, not a material strain simulation or proof that no alternate route exists.",
+  "76mm_reach_proven": false,
+  "bend_radius_qualified": false
+}

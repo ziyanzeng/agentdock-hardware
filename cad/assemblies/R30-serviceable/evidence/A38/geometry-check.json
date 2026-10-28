@@ -1,0 +1,28 @@
+{
+  "pass": true,
+  "source": "assemblies/R30-serviceable/native/AgentDock_R30_A37_JoinedGuideCorners.f3d",
+  "source_sha256": "cf4996e5e32e04dafb5debbd699be209bb610625e944798b87d55486c082607f",
+  "unchanged_visible_body_summaries": 2750,
+  "visible_body_count": 2751,
+  "static_hits": [],
+  "column_cross_section_mm2": 14.999999999999623,
+  "front_foot_contact_mm2": 19.99999999999993,
+  "column_bounds_at_tail_mm": {
+    "min": [
+      153.5,
+      5.499999999999999,
+      14.650000000000002
+    ],
+    "max": [
+      158.49999999999997,
+      8.5,
+      14.75
+    ]
+  },
+  "tail_clearance_x_mm": 0.5,
+  "foot_reduced_from_nominal_mm2": 32,
+  "added_printed_parts": 0,
+  "added_fasteners": 0,
+  "removed_hidden_reference_bodies": 64,
+  "physical_strength_qualified": false
+}

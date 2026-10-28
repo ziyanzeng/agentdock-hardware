@@ -4,7 +4,7 @@
 
 Project: **AgentDock → CAD Review**. Long-lived Git branch: `cad/mechanical-design`. Links require an Autodesk account with project access; public sharing is not enabled. Engineering status follows each design README; upload is not physical acceptance.
 
-115 named native models are synchronized; 18 primary review models were reopened from cloud and compared with local geometry summaries. Recovery/cache/session duplicates remain in Git and are outside this routine review index.
+117 named native models are synchronized; 18 primary review models were reopened from cloud and compared with local geometry summaries. Recovery/cache/session duplicates remain in Git and are outside this routine review index.
 
 [Full paths, hashes and cloud IDs](registry/fusion-cloud-map.json) · [Synchronization workflow](SYNC_POLICY.md)
 
@@ -125,3 +125,5 @@ Project: **AgentDock → CAD Review**. Long-lived Git branch: `cad/mechanical-de
 | AgentDock_P02_A37_print_layout | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28ublcyTElOU09RMHVxb0d2aDNWRlEtdw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOkJrUU1GeFhyUUhXYldMTU0zUGJNaGc) | [native](prototypes/P02-flip-mount/native/AgentDock_P02_A37_print_layout.f3d) | Cloud reopen summary matched |
 | AgentDock_P02_A36_mount_coupon | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTHpZalcyNXlSMnFrWXVYZnQ4eWdsZw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOkQwdTZtZ2hOU3ZLeWlqdGJOMldLZ3c) | [native](prototypes/P02-flip-mount/rejected-A36/native/AgentDock_P02_A36_mount_coupon.f3d) | Upload/cloud processing complete |
 | AgentDock_P02_A36_print_layout | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uTHpZalcyNXlSMnFrWXVYZnQ4eWdsZw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnJxRkxnaXdGVGRLbkJocXZ6RFhTR0E) | [native](prototypes/P02-flip-mount/rejected-A36/native/AgentDock_P02_A36_print_layout.f3d) | Upload/cloud processing complete |
+| AgentDock_R30_A38_FFCAccess | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOklUNTZaRU9vU3VhbzE1cUphSUhjV2c) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A38_FFCAccess.f3d) | Upload/cloud processing complete |
+| rejected-042942 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uLU5ZRjdscDNUdGFlcXhPQkRySnpndw/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOk9waTVma21xUVA2U2M2RXBlOHdQSmc) | [native](assemblies/R30-serviceable/evidence/A38/rejected-042942.f3d) | Upload/cloud processing complete |

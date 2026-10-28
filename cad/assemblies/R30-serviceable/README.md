@@ -1,8 +1,12 @@
-# R30 — serviceable assembly, A37
+# R30 — serviceable assembly, A38
 
-[中文](README.zh-CN.md) · [A37 native](native/AgentDock_R30_A37_JoinedGuideCorners.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
+[中文](README.zh-CN.md) · [A38 native](native/AgentDock_R30_A38_FFCAccess.f3d) · [Fusion cloud index](../../CLOUD_INDEX.md) · [Open mounting audit](MOUNTING_AUDIT.md)
 
-**A37 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+**A38 is the current review candidate: pinless shell joints, simpler flip supports, three-sided rear-cover support and a front-wall microphone. It is not a print release.** The isolated N3/B3 print handoff remains [R29/S01](../../deliverables/AgentDock_R29_S01_P1S_PLA_04.zip). The dated [owner review](REVIEW_2026-10-27.md) records the controlling decisions.
+
+## A38 FFC entry clearance
+
+The S2 front support column shifts outward while retaining its 5×3 mm section; relief stays open to the foot. The former 1.05 mm³ tail-envelope collision is removed. 136 module extraction poses with the straight cable reserve pass, with no added parts/fasteners; 2,750 other visible body summaries match. The disproved hidden S ribbon is removed from the copy. See [complete interface record](HARNESS_INTERFACES.md). Full cable shape, reduced front foot and actual operation remain unqualified.
 
 ## A37 joined guide corners and P02 trial
 
@@ -70,7 +74,7 @@ The microphone board occupies X227.8–247.8, Z14–29; its bare acoustic face i
 
 The floor port and old MIC carrier/pockets are removed from the active design. The top panel has no microphone opening. Both covers can be removed without unplugging the microphone. To service the MIC itself: remove the front cover, remove the two screws, withdraw the keeper/pads, disconnect its FFC, then withdraw the board inward. Nuts can slide to the right through the open channels. The keeper's rear Y10 face is the proposed print-bed face; posts face upward.
 
-The baseline 30 mm FFC does **not** reach this layout. A 10-way, 0.5 mm pitch, 76±3 mm cable is proposed, with a 51.43 mm sampled routing corridor, 8 mm provisional combined insertion budget and about 13.57 mm remaining at minimum cable length. A 35×30×20 mm free volume is reserved for slack. [Molex drawing](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/152/15266/152660029_sd.pdf?inline=) lists 152660099 Type A and 152660100 opposite-side Type D at this length. **Neither contact arrangement is electrically accepted:** AD-ICD-FFC-001 remains open. The hidden orange corridor is a nonprintable space reservation, not a qualified flexible cable. Contact mapping, engagement, twist/bend limits, strain relief and longer-cable I²S behavior require validation. BOM and PCB net meaning are unchanged.
+The 30 mm baseline FFC is unsuitable. H01 rejects the old S ribbon as a realizable flat-cable shape; the 51.43 mm centerline and 13.57 mm spare calculation do not prove reach. A38 removes that hidden reserve. A 76 mm gold/opposite-face cable remains a candidate only; routing, continuity, engagement, bending and strain relief remain open. See [harness correction](HARNESS_INTERFACES.md).
 
 The short sealed route follows the direction of [PUI's application guide, pp. 3–4](https://puiaudio.com/wp-content/uploads/2022/08/Wide-BandMEMSMicrophonesApplicationGuide.pdf). Its performance is not established by CAD. Dust protection, sealing, button/motor noise and acoustic response remain physical tests.
 
@@ -116,7 +120,7 @@ The short sealed route follows the direction of [PUI's application guide, pp. 3�
 
 ## Open work and storage
 
-The whole mounting/manufacturing objective remains open: REC harness/calibration; optical material/adhesive/brightness and printed qualification; reader retention and driver lot/print qualification; actual harnesses/contact mapping; Hall tooling and magnetic-gap tests; complete flip dynamics; orientation/support removal; joint stiffness/fit/fatigue; thermal, RF and acoustic tests. The largest right rear panel extends about 248 mm along X before brim/support/orientation allowances, so it is not automatically qualified for a nominal 256 mm bed. No R30 slicing or print release is claimed. R29/S01 is unchanged.
+The whole mounting/manufacturing objective remains open: REC harness/calibration; optical material/adhesive/brightness and printed qualification; reader retention and driver lot/print qualification; actual harnesses/contact mapping; Hall tooling and magnetic-gap tests; complete flip dynamics; orientation/support removal; joint stiffness/fit/fatigue; thermal, RF and acoustic tests. The largest right rear panel extends about 248 mm along X before brim/support/orientation allowances, so it is not automatically qualified for a nominal 256 mm bed. P03 supplies conditional shell slices and bed-margin studies; whole-device print release remains open. R29/S01 is unchanged.
 
 `r29_r30_shell_build/check` maintain A14 and refuse native overwrite. `r29_r30_frontmic_build/check` maintain A15 from the hash/cloud-version-guarded A14 parent. Exact executed sources, failed attempts and raw checks are retained by revision. Models are native direct B-Rep, not a fully constrained parametric timeline. Save/verify/close each temporary document. Maintain Git/LFS on `cad/mechanical-design` and completed private Fusion records in `AgentDock/CAD Review`; ordinary pushes have standing user authorization. Neither synchronization nor CAD checks establish physical acceptance.
 

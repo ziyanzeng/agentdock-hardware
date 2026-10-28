@@ -27,6 +27,10 @@ def run_mode(mode):
   raise RuntimeError('Historical generator disabled: copy the current registry design with revision_copy.begin_revision, then replace bodies in place. Do not append hidden revisions.')
  if mode=='r29_status':
   A.APP.userInterface.messageBox('AgentDock CAD: '+str(CAD)+'\nOpen documents: '+str(A.APP.documents.count)+'\nChoose an explicit operation in cad/operation.txt. No design changed.');return
+ if mode=='r29_r30_harness_probe':
+  mod=load('r30_harness_probe');mod.run(globals());return
+ if mode=='r29_r30_ffc_clearance':
+  mod=load('r30_ffc_clearance');mod.run(globals());return
  if mode.startswith('r29_cloud_'):
   mod=load('cloud_sync');mod.run(globals(),mode);return
  if mode=='r29_r30_shell_print_diagonal':

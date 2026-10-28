@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "mesh": {
+    "file": "S2_left_support.stl",
+    "sha256": "978fe3b3cd5e38e2b07410ab91de9479bdd00d6cb4a3bd818ffd039d0c5c3b3a",
+    "triangles": 676,
+    "vertices": 336,
+    "closed_manifold": true,
+    "connected_shells": 1,
+    "volume_mm3": 5123.819715078554,
+    "min_mm": [
+      153.5,
+      5.0,
+      3.0
+    ],
+    "max_mm": [
+      164.10001,
+      76.0,
+      64.0
+    ]
+  },
+  "physical_validation": false,
+  "full_self_intersection_scan": false
+}

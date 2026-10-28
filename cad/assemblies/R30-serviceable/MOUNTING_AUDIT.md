@@ -1,6 +1,6 @@
 # R30 installation and manufacturing audit — open
 
-[中文](MOUNTING_AUDIT.zh-CN.md) · [Candidate and evidence](README.md) · [Every visible body](evidence/A37/mounting-inventory.json)
+[中文](MOUNTING_AUDIT.zh-CN.md) · [Candidate and evidence](README.md) · [Every visible body](evidence/A38/mounting-inventory.json)
 
 Scope: R26 whole-device geometry plus R29 controls and R30 A14 pinless/simplified shell and A15 front-wall microphone, plus A16 captive Hall nuts, A19 remote REC and A21 driver snap retention and A25 nominal reader docks plus A29 optical/Voice retention, A34 removable B3/mainboard retention and A36 top-service flip-module base joints. All 2,751 visible bodies are assigned to the 22 families below; this includes soldered package bodies and modeled fastener pieces, not 2,751 independent purchased parts. Unmodeled wires, glue and some fasteners are additional work. **The complete mounting audit has not passed.** Digital checks mean only the stated nominal geometry was checked.
 
@@ -61,3 +61,5 @@ A37 joins exterior corners of the F02/F03/F11 base guides, repairing 24 edge-onl
 ## P03 shell print process
 
 [Six-part process plan](SHELL_PRINT_PLAN.md) selects Z-up parts and a 45° XY rear-right layout. Rear-right bed margin grows from 1.086 to 7.248 mm; front face-up printing avoids support inside the five optical bores. Eleven conditional slices pass digital checks. Six selected parts estimate 711.79 g / about 55 h. A37 geometry/native/cloud remain unchanged; adhesion, support cleanup, shell joints and physical assembly remain unqualified.
+
+A38/H01 addendum: the S2 front-left column clears Voice J1 straight entry, with 136 removal poses passing. MIC actuation requires prior keeper removal. The old S ribbon is rejected; 76 mm reach is unaccepted. All 19 PCB connectors / 20 links are registered, while complete mating harnesses and strain relief remain open. See [HARNESS_INTERFACES](HARNESS_INTERFACES.md).

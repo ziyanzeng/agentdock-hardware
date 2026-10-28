@@ -1,0 +1,57 @@
+{
+  "retrieved_date": "2026-10-27",
+  "sources": [
+    {
+      "id": "HRS-CURRENT",
+      "url": "https://www.hirose.com/en/product/p/CL0586-0522-3-55",
+      "method": "web product page and linked series catalog",
+      "page_updated": "2026-10-02",
+      "catalog_footer": "2017.1; website stamp Oct.1.2026",
+      "local_pdf": null
+    },
+    {
+      "id": "HRS-LOCAL",
+      "path": "electrical-worktree/components/prototype2/datasheets/Hirose-FH12.pdf",
+      "sha256": "4be8ac44852c95401baf6ad7a2092157efa03c033c555fbe94df84b8840d06fd",
+      "edition": "2013.11 historical local catalog",
+      "pages_checked": [
+        2,
+        4,
+        15,
+        17,
+        18
+      ],
+      "rendered_page_checked": 4,
+      "method": "pypdf text; pypdfium2 rendered page 4",
+      "limits": "Historical PDF cross-checked with current primary catalog text; not a new vendor download"
+    },
+    {
+      "id": "MOLEX-AU",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/150/15020/150200175_sd.pdf",
+      "document": "SD-15020-001 PSD001 F",
+      "approval_date": "2026-02-16",
+      "method": "web indexed PDF text",
+      "local_pdf": null,
+      "limits": "Direct curl HTTP/2 and HTTP/1.1 retrieval failed; no hash or visual PDF review claimed"
+    },
+    {
+      "id": "DK-10",
+      "url": "https://www.digikey.com/en/products/detail/molex/0150200100/2817208",
+      "method": "web indexed page",
+      "crawl_age": "3 weeks",
+      "observed_indexed_stock": 2755,
+      "live_stock_verified": false,
+      "delivery_verified": false
+    },
+    {
+      "id": "DK-30",
+      "url": "https://www.digikey.com/en/products/detail/molex/0150200324/2972433",
+      "method": "web indexed page",
+      "crawl_age": "7 months",
+      "observed_indexed_stock": 361,
+      "live_stock_verified": false,
+      "delivery_verified": false
+    }
+  ],
+  "no_purchase": true
+}
