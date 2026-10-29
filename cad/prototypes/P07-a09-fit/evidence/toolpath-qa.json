@@ -1,0 +1,109 @@
+{
+  "pass": true,
+  "plates": [
+    {
+      "file": "prototypes/P07-a09-fit/print/Team17_P07-V1_NFCFit_QTY1set_X1C_PLA_0p4.gcode.3mf",
+      "sha256": "81772b8b7755421dcd0808c3b75c086b542c8ffb400b6bb33da0a51798fb82c3",
+      "gcode_sha256": "0861267709e9c99ee09e0ebfa6fb4aebd38dfed6e64d91c2ba793185d80ed866",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 3,
+      "print_seconds": 5640,
+      "grams": 19.0,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          32.086,
+          35.086,
+          0.2
+        ],
+        [
+          169.914,
+          109.914,
+          8.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 566,
+        "Inner wall": 2184,
+        "Outer wall": 576,
+        "Bottom surface": 775,
+        "Internal solid infill": 8685,
+        "Sparse infill": 8035,
+        "Floating vertical shell": 51,
+        "Bridge": 557,
+        "Top surface": 797
+      },
+      "extrusion_z_plane_count": 50,
+      "physical_validation": false,
+      "support_path_count": 0,
+      "support_feature_seconds": 0,
+      "warnings": ""
+    },
+    {
+      "file": "prototypes/P07-a09-fit/print/Team17_P07-V1_PanelBondFit_QTY1set_X1C_PLA_0p4.gcode.3mf",
+      "sha256": "f43399f2f94bd574cc10a2d140bfb9a59a849c013c7ff4d6fbe6f30a8fbb6074",
+      "gcode_sha256": "143a7e7efcca18ab7bc68d5fef79cbc5c93d43f7ed8527b1486c645813890346",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 5,
+      "print_seconds": 10644,
+      "grams": 32.11,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          27.086,
+          33.086,
+          0.2
+        ],
+        [
+          208.814,
+          121.914,
+          51.4
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 1209,
+        "Inner wall": 13093,
+        "Outer wall": 3993,
+        "Bottom surface": 1361,
+        "Internal solid infill": 12002,
+        "Sparse infill": 56931,
+        "Floating vertical shell": 147,
+        "Bridge": 1237,
+        "Top surface": 954,
+        "Gap infill": 31
+      },
+      "extrusion_z_plane_count": 321,
+      "physical_validation": false,
+      "support_path_count": 0,
+      "support_feature_seconds": 0,
+      "warnings": ""
+    }
+  ],
+  "physical_validation": false
+}

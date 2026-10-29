@@ -74,3 +74,14 @@ The separately named A09 native was saved locally and, after the owner's explici
 The owner corrected the earlier FFC inventory assumption: neither cable is ordered, and selection must follow the design. Selected GCT 05-30-D-0152-A-4-06-4-G (30-way, 152 mm) and 05-10-D-0127-A-4-06-4-G (10-way, 127 mm), one each; both use opposite-face gold contacts and 0.5 mm pitch. Live DigiKey prices were $2.54/$1.51 and stock 480/387. Main-route native checks clear four external-length samples 141/143/147/151 mm; the 155 mm sample collides with a beam and is rejected. A coarse-box front-wall false positive resolves with a finer conservative grid. Nonlocal strip self-clearance passes. MIC retains the existing 115–127 mm study. Insertion, R2 mm main-cable bending, retention and actual electrical signals remain physical qualifications. No order, new prototype, print or TA message occurred; the pure Gerber ZIP is unchanged.
 
 [Selection and sources](../../releases/r31-controls-2026-10-29/FFC_SELECTION.md) · [Current A09 native evidence](../../cad/assemblies/R31-simple/evidence/A09/) · [Main FFC H04 evidence](../../cad/assemblies/R31-simple/evidence/H04/)
+
+
+## Small validation preparation after A09
+
+After confirming per-part structural decisions, orientations and slice records for all 133 current printed bodies, extracted eight P07 specimens directly from A09: complete straight NFC guide/front/plain card; actual selector-to-post floor/post and beam sections; a loose cover-aperture gauge; and two floor-seam pieces with one locator. No full-assembly or PCB change and no reuse of withdrawn P06 switch/through-hole LED assumptions. Native solids, cross-component clearance and local reopen summaries pass; isolated views were inspected.
+
+Two plates use the unchanged A09 X1C/PLA/0.4 mm/0.16 mm/four-wall process. Support remains enabled but both produce zero Support paths and no warnings: NFC 19.0 g/5640 s, panel/bond 32.11 g/10644 s. The loose cover must be held at its independent datum, not rested on the PCB. Local seam and beam specimens do not establish whole-device strength. All 11 CSV cases are untested; tag installation remains deferred at the owner's request. No print job, purchase or TA message was sent. Physical work requires actual prints/components; slicing is not a substitute.
+
+[P07 files and instructions](../../cad/prototypes/P07-a09-fit/README.md)
+
+P07 private Fusion v1 completed and reopened with matching local/cloud solid summaries and mesh; all review documents closed. The two-plate fit ZIP contains 26 files, with its content hashes outside the archive in the P07 evidence directory.

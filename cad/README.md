@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-**Current: R31 A09, integral base halves and recessed slot controls.** The LED/commercial-latching-button PCB upgrade was completed and visually checked in KiCad first, then integrated into the complete Fusion assembly. All four control PCBs now share the recessed height; keycaps are deferred. This is a digital review candidate. No current prototype or print package is selected.
+**Current: R31 A09, integral base halves and recessed slot controls.** The LED/commercial-latching-button PCB upgrade was completed and visually checked in KiCad first, then integrated into the complete Fusion assembly. All four control PCBs now share the recessed height; keycaps are deferred. This is a digital review candidate. No full-device print is selected; P07 below is a small fit-study candidate.
 
 | Purpose | Current record |
 |---|---|
@@ -34,3 +34,5 @@ After intentional changes, run `python3 cad/tools/catalog.py --write` then `--ch
 A08 restores two integral floor/wall/post base halves joined by two short locators and one bonded middle seam. The 133 current printed bodies generate no support paths in local orientation studies; physical qualification remains open.
 
 A09 lowers the complete recording/Master panel 6 mm and removes the raised beam land. All four PCB bottoms are Z61.4 and released switch tips Z77.195, projecting 5.195 mm above the cover. PCB sources, FFC connectors and integral base halves remain unchanged.
+
+P07 is the [current small fit-study candidate](prototypes/P07-a09-fit/README.md), extracted after A09 simplification. Two locally sliced plates contain eight specimens; no physical test has passed.

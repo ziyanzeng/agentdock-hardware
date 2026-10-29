@@ -2,7 +2,7 @@
 
 [English](DESIGN_MAP.md) · [历史](DESIGN_HISTORY.zh-CN.md) · [CAD 管理](README.zh-CN.md)
 
-当前为 **R31 A09** 整机数字审阅候选。[原生模型与完整证据](assemblies/R31-simple/README.zh-CN.md)。先完成 PCB 升级打包，再精简 CAD；没有选中新 prototype。旧 MRS／MDD、R30／P05 几何均为历史输入，不是当前制造图。
+当前为 **R31 A09** 整机数字审阅候选。[原生模型与完整证据](assemblies/R31-simple/README.zh-CN.md)。先完成 PCB 升级打包，再精简 CAD；P07 配合小样已准备但未打印。旧 MRS／MDD、R30／P05 几何均为历史输入，不是当前制造图。
 
 | 部位 | 当前决定 | 尚待验证 |
 |---|---|---|

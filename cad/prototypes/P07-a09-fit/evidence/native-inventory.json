@@ -1,0 +1,403 @@
+{
+  "bodies": [
+    {
+      "path": "P07_N1_NFC_BackGuide:1",
+      "name": "P07_N1_NFC_BackGuide",
+      "bounds": {
+        "min": [
+          41.00000000000001,
+          77.7,
+          2.9999999999999982
+        ],
+        "max": [
+          78.99999999999999,
+          85.69999999999999,
+          72.00000000000001
+        ]
+      },
+      "volume_mm3": 7825.439999999963,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "P07_N2_NFC_Front:1",
+      "name": "P07_N2_NFC_Front",
+      "bounds": {
+        "min": [
+          41.0,
+          77.7,
+          26.000000000000007
+        ],
+        "max": [
+          79.0,
+          79.7,
+          67.0
+        ]
+      },
+      "volume_mm3": 3115.9999999999895,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "P07_N3_Card_32x60x3:1",
+      "name": "P07_N3_Card_32x60x3",
+      "bounds": {
+        "min": [
+          44.0,
+          80.0,
+          25.999999999999996
+        ],
+        "max": [
+          76.0,
+          83.0,
+          86.0
+        ]
+      },
+      "volume_mm3": 5760.000000000012,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "P07_P1_FloorAndPost:1",
+      "name": "P07_P1_FloorAndPost",
+      "bounds": {
+        "min": [
+          38.00000000000001,
+          21.0,
+          0.0
+        ],
+        "max": [
+          140.0,
+          53.00000000000001,
+          51.4
+        ]
+      },
+      "volume_mm3": 14438.40000000002,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "P07_P2_ButtonBeam:1",
+      "name": "P07_P2_ButtonBeam",
+      "bounds": {
+        "min": [
+          30.000000000000007,
+          31.0,
+          51.4
+        ],
+        "max": [
+          140.0,
+          48.0,
+          63.2
+        ]
+      },
+      "volume_mm3": 18154.95712262374,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "P07_P3_CoverGauge:1",
+      "name": "P07_P3_CoverGauge",
+      "bounds": {
+        "min": [
+          39.0,
+          16.0,
+          68.0
+        ],
+        "max": [
+          81.0,
+          58.00000000000001,
+          72.0
+        ]
+      },
+      "volume_mm3": 3359.3600000000033,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "P07_G1_SeamLeft:1",
+      "name": "P07_G1_SeamLeft",
+      "bounds": {
+        "min": [
+          165.0,
+          30.0,
+          0.0
+        ],
+        "max": [
+          182.10000000000002,
+          46.0,
+          3.0
+        ]
+      },
+      "volume_mm3": 754.8000000000008,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "P07_G2_SeamRight:1",
+      "name": "P07_G2_SeamRight",
+      "bounds": {
+        "min": [
+          180.09999999999997,
+          30.0,
+          0.0
+        ],
+        "max": [
+          196.0,
+          46.0,
+          3.0
+        ]
+      },
+      "volume_mm3": 720.0000000000026,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "000_SOT-23_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          51.75000000000001,
+          32.5,
+          62.99500000000001
+        ],
+        "max": [
+          54.25000000000001,
+          35.5,
+          64.19500000000001
+        ]
+      },
+      "volume_mm3": 4.402523112082251,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "001_R_0805_2012Metric_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          56.400000000000006,
+          34.0,
+          62.99500000000001
+        ],
+        "max": [
+          57.600000000000016,
+          36.0,
+          63.44500000000001
+        ]
+      },
+      "volume_mm3": 1.0002281402964612,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "002_LED_0805_2012Metric_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          65.0,
+          28.375,
+          62.99500000000001
+        ],
+        "max": [
+          67.0,
+          29.625,
+          64.095
+        ]
+      },
+      "volume_mm3": 2.110324333847295,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "003_P:/E-Switch Secure/3D_MODELS_STP_FORMAT/TL2201xxYA.stp_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          55.44999999999999,
+          37.75,
+          59.495000000000005
+        ],
+        "max": [
+          64.25,
+          46.25,
+          77.195
+        ]
+      },
+      "volume_mm3": 408.18644554930864,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "004_PinHeader_1x05_P254mm_Vertical_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          53.649999999999984,
+          23.730000000000004,
+          52.775000000000006
+        ],
+        "max": [
+          66.34999999999998,
+          26.269999999999996,
+          64.31500000000001
+        ]
+      },
+      "volume_mm3": 98.45554693333649,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "005_panel_PCB_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          45.0,
+          22.0,
+          61.400000000000006
+        ],
+        "max": [
+          75.0,
+          52.0,
+          62.910000000000004
+        ]
+      },
+      "volume_mm3": 1331.2250222699797,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "006_LED_0805_2012Metric_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          53.00000000000001,
+          28.375,
+          62.99500000000001
+        ],
+        "max": [
+          55.0,
+          29.625,
+          64.095
+        ]
+      },
+      "volume_mm3": 2.1103243338472946,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "007_R_0805_2012Metric_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          62.399999999999984,
+          34.0,
+          62.99500000000001
+        ],
+        "max": [
+          63.599999999999994,
+          36.0,
+          63.44500000000001
+        ]
+      },
+      "volume_mm3": 1.0002281402964612,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "008_R_0805_2012Metric_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          56.400000000000006,
+          30.0,
+          62.99500000000001
+        ],
+        "max": [
+          57.600000000000016,
+          32.0,
+          63.44500000000001
+        ]
+      },
+      "volume_mm3": 1.0002281402964568,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "009_R_0805_2012Metric_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          49.49999999999999,
+          28.4,
+          62.99500000000001
+        ],
+        "max": [
+          51.499999999999986,
+          29.6,
+          63.44500000000001
+        ]
+      },
+      "volume_mm3": 1.0002281402964508,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "010_SOT-23_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          65.75,
+          32.5,
+          62.99500000000001
+        ],
+        "max": [
+          68.25,
+          35.5,
+          64.19500000000001
+        ]
+      },
+      "volume_mm3": 4.4025231120822514,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "011_R_0805_2012Metric_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          62.399999999999984,
+          30.0,
+          62.99500000000001
+        ],
+        "max": [
+          63.599999999999994,
+          32.0,
+          63.44500000000001
+        ]
+      },
+      "volume_mm3": 1.0002281402964568,
+      "solid": true,
+      "lumps": 1
+    },
+    {
+      "path": "REF_R31_B05_MasterPCB_NOT_PRINTED:1",
+      "name": "012_R_0805_2012Metric_\u5b9e\u4f531",
+      "bounds": {
+        "min": [
+          68.50000000000001,
+          28.4,
+          62.99500000000001
+        ],
+        "max": [
+          70.5,
+          29.6,
+          63.44500000000001
+        ]
+      },
+      "volume_mm3": 1.0002281402964508,
+      "solid": true,
+      "lumps": 1
+    }
+  ]
+}

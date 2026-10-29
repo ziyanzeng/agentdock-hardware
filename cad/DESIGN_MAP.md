@@ -2,7 +2,7 @@
 
 [中文](DESIGN_MAP.zh-CN.md) · [History](DESIGN_HISTORY.md) · [CAD management](README.md)
 
-Current: **R31 A09** complete-device digital review candidate. [Native model and detailed evidence](assemblies/R31-simple/README.md). PCB upgrade and packaging preceded CAD simplification; no new prototype is selected. Older MRS/MDD documents and R30/P05 geometry are historical inputs, not current manufacturing drawings.
+Current: **R31 A09** complete-device digital review candidate. [Native model and detailed evidence](assemblies/R31-simple/README.md). PCB upgrade and packaging preceded CAD simplification; P07 fit samples are prepared but unprinted. Older MRS/MDD documents and R30/P05 geometry are historical inputs, not current manufacturing drawings.
 
 | Area | Current decision | Remaining qualification |
 |---|---|---|

@@ -4,7 +4,7 @@
 
 项目：**AgentDock → CAD Review**。Git 长期分支：`cad/mechanical-design`。以下链接需使用有项目权限的 Autodesk 账号打开；没有启用公开分享。模型状态见对应设计 README，上传不等于物理验收。
 
-已同步 143 份有名称的原生模型，其中 35 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
+已同步 144 份有名称的原生模型，其中 36 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
 
 [完整路径、哈希与云端 ID](registry/fusion-cloud-map.json) · [同步流程](SYNC_POLICY.zh-CN.md)
 
@@ -153,3 +153,4 @@
 | AgentDock_R31_A06_PostsBeamsPanels | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmpZZHpSM3R3UzRxT0FOeTlyV3BqVWc) | [native](assemblies/R31-simple/native/AgentDock_R31_A06_PostsBeamsPanels.f3d) | 云端重开摘要一致 |
 | AgentDock_R31_A07_FlatDrumGears | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlJKNDZPa1gtVEFLaWNnUF9ISGpZX3c) | [native](assemblies/R31-simple/native/AgentDock_R31_A07_FlatDrumGears.f3d) | 云端重开摘要一致 |
 | AgentDock_R31_A08_IntegralBaseHalves | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmNwTjNySmJVU1dhRWdEQ1lQaWFpRFE) | [native](assemblies/R31-simple/native/AgentDock_R31_A08_IntegralBaseHalves.f3d) | 云端重开摘要一致 |
+| AgentDock_P07_V1_A09_FitSamples | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uVTgwaVptYzFUOVM0VTRlS3R5UWhLUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOjZES1NUaVNHUll1WGhsM2tZQW9Kbnc) | [native](prototypes/P07-a09-fit/native/AgentDock_P07_V1_A09_FitSamples.f3d) | 云端重开摘要一致 |

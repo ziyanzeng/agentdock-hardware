@@ -4,7 +4,7 @@
 
 Project: **AgentDock → CAD Review**. Long-lived Git branch: `cad/mechanical-design`. Links require an Autodesk account with project access; public sharing is not enabled. Engineering status follows each design README; upload is not physical acceptance.
 
-143 named native models are synchronized; 35 primary review models were reopened from cloud and compared with local geometry summaries. Recovery/cache/session duplicates remain in Git and are outside this routine review index.
+144 named native models are synchronized; 36 primary review models were reopened from cloud and compared with local geometry summaries. Recovery/cache/session duplicates remain in Git and are outside this routine review index.
 
 [Full paths, hashes and cloud IDs](registry/fusion-cloud-map.json) · [Synchronization workflow](SYNC_POLICY.md)
 
@@ -153,3 +153,4 @@ Project: **AgentDock → CAD Review**. Long-lived Git branch: `cad/mechanical-de
 | AgentDock_R31_A06_PostsBeamsPanels | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmpZZHpSM3R3UzRxT0FOeTlyV3BqVWc) | [native](assemblies/R31-simple/native/AgentDock_R31_A06_PostsBeamsPanels.f3d) | Cloud reopen summary matched |
 | AgentDock_R31_A07_FlatDrumGears | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlJKNDZPa1gtVEFLaWNnUF9ISGpZX3c) | [native](assemblies/R31-simple/native/AgentDock_R31_A07_FlatDrumGears.f3d) | Cloud reopen summary matched |
 | AgentDock_R31_A08_IntegralBaseHalves | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmNwTjNySmJVU1dhRWdEQ1lQaWFpRFE) | [native](assemblies/R31-simple/native/AgentDock_R31_A08_IntegralBaseHalves.f3d) | Cloud reopen summary matched |
+| AgentDock_P07_V1_A09_FitSamples | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uVTgwaVptYzFUOVM0VTRlS3R5UWhLUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOjZES1NUaVNHUll1WGhsM2tZQW9Kbnc) | [native](prototypes/P07-a09-fit/native/AgentDock_P07_V1_A09_FitSamples.f3d) | Cloud reopen summary matched |

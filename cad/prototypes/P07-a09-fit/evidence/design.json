@@ -1,0 +1,328 @@
+{
+  "revision": "P07-V1",
+  "source": "assemblies/R31-simple/native/AgentDock_R31_A09_LevelControls.f3d",
+  "source_sha256": "5f33b90176914b7c8240a35d881c72850afcb93f1369a8f73ce7f349f58943f8",
+  "source_unchanged": true,
+  "parts": [
+    {
+      "name": "P07_N1_NFC_BackGuide",
+      "source_component": "AD-R31_NFC_GUIDE_1",
+      "source_body": "NFC_GUIDE_1",
+      "source_volume_mm3": 7825.439999999963,
+      "clip_box_mm": null,
+      "print_up": [
+        0,
+        -1,
+        0
+      ],
+      "description": "Complete current straight guide, rails and bottom stop.",
+      "bounds_mm": {
+        "min": [
+          41.00000000000001,
+          77.7,
+          2.9999999999999982
+        ],
+        "max": [
+          78.99999999999999,
+          85.69999999999999,
+          72.00000000000001
+        ]
+      },
+      "volume_mm3": 7825.439999999963,
+      "faces": 14,
+      "solid": true,
+      "lumps": 1,
+      "stl": "prototypes/P07-a09-fit/source-stl/P07_N1_NFC_BackGuide.stl",
+      "stl_sha256": "31c11c8034970572a521c20c720d1705593caa0552141641d4281c5ea35d180f",
+      "quantity": 1
+    },
+    {
+      "name": "P07_N2_NFC_Front",
+      "source_component": "AD-R31_NFC_FRONT_PLATE_1",
+      "source_body": "NFC_FRONT_PLATE_1",
+      "source_volume_mm3": 3115.9999999999895,
+      "clip_box_mm": null,
+      "print_up": [
+        0,
+        1,
+        0
+      ],
+      "description": "Complete current flat front retainer; bond only its rail contact faces.",
+      "bounds_mm": {
+        "min": [
+          41.0,
+          77.7,
+          26.000000000000007
+        ],
+        "max": [
+          79.0,
+          79.7,
+          67.0
+        ]
+      },
+      "volume_mm3": 3115.9999999999895,
+      "faces": 6,
+      "solid": true,
+      "lumps": 1,
+      "stl": "prototypes/P07-a09-fit/source-stl/P07_N2_NFC_Front.stl",
+      "stl_sha256": "3641b94d8363de9f5ee6f5648e0c9d8d8bac71613c77b22b77df07fcb43c5649",
+      "quantity": 1
+    },
+    {
+      "name": "P07_N3_Card_32x60x3",
+      "source_component": "AD-R31_NFC_CARD_1",
+      "source_body": "NFC_CARD_1",
+      "source_volume_mm3": 5760.000000000012,
+      "clip_box_mm": null,
+      "print_up": [
+        0,
+        1,
+        0
+      ],
+      "description": "Complete plain card; NFC sticker remains deferred.",
+      "bounds_mm": {
+        "min": [
+          44.0,
+          80.0,
+          25.999999999999996
+        ],
+        "max": [
+          76.0,
+          83.0,
+          86.0
+        ]
+      },
+      "volume_mm3": 5760.000000000012,
+      "faces": 6,
+      "solid": true,
+      "lumps": 1,
+      "stl": "prototypes/P07-a09-fit/source-stl/P07_N3_Card_32x60x3.stl",
+      "stl_sha256": "c9f760be7671525954adbcac3ae0a0f59ae27b358eb8d287a8e47d249cf66d4e",
+      "quantity": 1
+    },
+    {
+      "name": "P07_P1_FloorAndPost",
+      "source_component": "AD-R30A34_BASE_L",
+      "source_body": "BASE_L",
+      "source_volume_mm3": 216005.3387384488,
+      "clip_box_mm": [
+        38,
+        21,
+        0,
+        102,
+        32,
+        52
+      ],
+      "print_up": [
+        0,
+        0,
+        1
+      ],
+      "description": "Cropped native floor and first control post. No extra support geometry.",
+      "bounds_mm": {
+        "min": [
+          38.00000000000001,
+          21.0,
+          0.0
+        ],
+        "max": [
+          140.0,
+          53.00000000000001,
+          51.4
+        ]
+      },
+      "volume_mm3": 14438.40000000002,
+      "faces": 11,
+      "solid": true,
+      "lumps": 1,
+      "stl": "prototypes/P07-a09-fit/source-stl/P07_P1_FloorAndPost.stl",
+      "stl_sha256": "751730235aaac03e98f2196de574d9473c58f887ce65764aef59a492089b433d",
+      "quantity": 1
+    },
+    {
+      "name": "P07_P2_ButtonBeam",
+      "source_component": "AD-R31_CONTROL_BEAM_1",
+      "source_body": "CONTROL_BEAM_1",
+      "source_volume_mm3": 24672.435683935608,
+      "clip_box_mm": [
+        29.9,
+        30.9,
+        48,
+        110.1,
+        17.2,
+        17
+      ],
+      "print_up": [
+        0,
+        0,
+        1
+      ],
+      "description": "Actual first-selector cantilever from X30 to140; original switch and post lever arm retained.",
+      "bounds_mm": {
+        "min": [
+          30.000000000000007,
+          31.0,
+          51.4
+        ],
+        "max": [
+          140.0,
+          48.0,
+          63.2
+        ]
+      },
+      "volume_mm3": 18154.95712262374,
+      "faces": 14,
+      "solid": true,
+      "lumps": 1,
+      "stl": "prototypes/P07-a09-fit/source-stl/P07_P2_ButtonBeam.stl",
+      "stl_sha256": "d107772a6abe551471373ff679f812deb0029a326f5ad0b18f9a51889b51a37d",
+      "quantity": 1
+    },
+    {
+      "name": "P07_P3_CoverGauge",
+      "source_component": "AD-R30A14_FRONT_L",
+      "source_body": "FRONT_L",
+      "source_volume_mm3": 61779.44000000006,
+      "clip_box_mm": [
+        39,
+        16,
+        67.9,
+        42,
+        42,
+        4.2
+      ],
+      "print_up": [
+        0,
+        0,
+        1
+      ],
+      "description": "Loose native cover crop for aperture/height comparison; it has no shell support in this fixture.",
+      "bounds_mm": {
+        "min": [
+          39.0,
+          16.0,
+          68.0
+        ],
+        "max": [
+          81.0,
+          58.00000000000001,
+          72.0
+        ]
+      },
+      "volume_mm3": 3359.3600000000033,
+      "faces": 10,
+      "solid": true,
+      "lumps": 1,
+      "stl": "prototypes/P07-a09-fit/source-stl/P07_P3_CoverGauge.stl",
+      "stl_sha256": "3a80d89d98e38874c07b1834b1600550947b80fb52def36c66b7cb1726610c88",
+      "quantity": 1
+    },
+    {
+      "name": "P07_G1_SeamLeft",
+      "source_component": "AD-R30A34_BASE_L",
+      "source_body": "BASE_L",
+      "source_volume_mm3": 216005.3387384488,
+      "clip_box_mm": [
+        165,
+        30,
+        -0.1,
+        18,
+        16,
+        3.2
+      ],
+      "print_up": [
+        0,
+        0,
+        1
+      ],
+      "description": "Actual floor seam with one locating bump; not a full-shell load surrogate.",
+      "bounds_mm": {
+        "min": [
+          165.0,
+          30.0,
+          0.0
+        ],
+        "max": [
+          182.10000000000002,
+          46.0,
+          3.0
+        ]
+      },
+      "volume_mm3": 754.8000000000008,
+      "faces": 10,
+      "solid": true,
+      "lumps": 1,
+      "stl": "prototypes/P07-a09-fit/source-stl/P07_G1_SeamLeft.stl",
+      "stl_sha256": "5caf469003a529dad1ab2e4eb1c84a22603fd1d2be7f969a2ccbe92e47dc1387",
+      "quantity": 1
+    },
+    {
+      "name": "P07_G2_SeamRight",
+      "source_component": "AD-R30A34_BASE_R",
+      "source_body": "BASE_R",
+      "source_volume_mm3": 219956.53033947147,
+      "clip_box_mm": [
+        179,
+        30,
+        -0.1,
+        17,
+        16,
+        3.2
+      ],
+      "print_up": [
+        0,
+        0,
+        1
+      ],
+      "description": "Actual matching open-edge pocket and middle gap.",
+      "bounds_mm": {
+        "min": [
+          180.09999999999997,
+          30.0,
+          0.0
+        ],
+        "max": [
+          196.0,
+          46.0,
+          3.0
+        ]
+      },
+      "volume_mm3": 720.0000000000026,
+      "faces": 10,
+      "solid": true,
+      "lumps": 1,
+      "stl": "prototypes/P07-a09-fit/source-stl/P07_G2_SeamRight.stl",
+      "stl_sha256": "b0befea988db7ee4e1b4c8e4d71cbfb4f77b04d7b15e2b1eea5d6771d69c7e46",
+      "quantity": 1
+    }
+  ],
+  "printable_part_count": 8,
+  "reference_PCB_printed": false,
+  "cross_component_hits": [],
+  "native_reopen_equal": true,
+  "key_geometry": {
+    "PCB_bottom_z_mm": 61.4,
+    "cover_top_z_mm": 72,
+    "released_tip_z_mm": 77.195,
+    "card_mm": [
+      32,
+      60,
+      3
+    ],
+    "guide_clear_width_mm": 32.6,
+    "guide_clear_depth_mm": 3.6,
+    "post_bounds_x_mm": [
+      126,
+      134
+    ],
+    "button_center_x_mm": 60
+  },
+  "coupon_limits": [
+    "Cover crop is a loose aperture/height gauge; support manually at the marked datum, not on the PCB.",
+    "Panel fixture preserves the selector-to-post lever arm; it does not qualify the complete joined beam, all columns or full-shell strength.",
+    "Seam specimen proves local locator fit and qualitative glue handling only; it is not full-device load or creep evidence.",
+    "NFC tag placement, powered buttons, LED behavior, actual FFCs, print quality and bonds have not been tested."
+  ],
+  "physical_validation": false,
+  "remaining_documents": 0
+}

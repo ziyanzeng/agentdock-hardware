@@ -1,0 +1,502 @@
+{
+  "parts": [
+    {
+      "name": "P07_N1_NFC_BackGuide",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -41.0,
+          -3.0,
+          85.7
+        ],
+        "dimensions_mm": [
+          38.0,
+          69.0,
+          8.0
+        ],
+        "bed_contact_mm2": 2622.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 8.0
+      },
+      "mesh": {
+        "file": "P07_N1_NFC_BackGuide.stl",
+        "sha256": "2579028451ab0290276d6212be50108ac6a8f9de536ee97313c102207e40cada",
+        "triangles": 44,
+        "vertices": 24,
+        "closed_manifold": true,
+        "connected_shells": 1,
+        "volume_mm3": 7825.4400000000005,
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_mm": [
+          38.0,
+          69.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "name": "P07_N2_NFC_Front",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -41.0,
+          67.0,
+          -77.7
+        ],
+        "dimensions_mm": [
+          38.0,
+          41.0,
+          2.0
+        ],
+        "bed_contact_mm2": 1558.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.0
+      },
+      "mesh": {
+        "file": "P07_N2_NFC_Front.stl",
+        "sha256": "9f851e5e6a366fe5724de7772b3e4dc603e960d42cbb2b0266ef1727a3f4423e",
+        "triangles": 12,
+        "vertices": 8,
+        "closed_manifold": true,
+        "connected_shells": 1,
+        "volume_mm3": 3116.0000000000005,
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_mm": [
+          38.0,
+          41.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "name": "P07_N3_Card_32x60x3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -44.0,
+          86.0,
+          -80.0
+        ],
+        "dimensions_mm": [
+          32.0,
+          60.0,
+          3.0
+        ],
+        "bed_contact_mm2": 1920.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "mesh": {
+        "file": "P07_N3_Card_32x60x3.stl",
+        "sha256": "d26e996c8caef8dac00074a644e560f361a46653a4d1e9ff615e5356320c7b2e",
+        "triangles": 12,
+        "vertices": 8,
+        "closed_manifold": true,
+        "connected_shells": 1,
+        "volume_mm3": 5760.0,
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_mm": [
+          32.0,
+          60.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "name": "P07_P1_FloorAndPost",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -38.0,
+          -21.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          102.0,
+          32.0,
+          51.4
+        ],
+        "bed_contact_mm2": 3264.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 51.4
+      },
+      "mesh": {
+        "file": "P07_P1_FloorAndPost.stl",
+        "sha256": "93137c76949770b35d7fc4c7e60985ccfcef600d4f3a78974ec33341c65dcfc9",
+        "triangles": 28,
+        "vertices": 16,
+        "closed_manifold": true,
+        "connected_shells": 1,
+        "volume_mm3": 14438.400000000001,
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_mm": [
+          102.0,
+          32.0,
+          51.4
+        ]
+      }
+    },
+    {
+      "name": "P07_P2_ButtonBeam",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -30.0,
+          -31.0,
+          -51.4
+        ],
+        "dimensions_mm": [
+          110.0,
+          17.0,
+          11.800000000000004
+        ],
+        "bed_contact_mm2": 1814.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 11.800000000000004
+      },
+      "mesh": {
+        "file": "P07_P2_ButtonBeam.stl",
+        "sha256": "fd81475b595c03017340ae65cc456d65b675686bcee07255cf2a1869ca08418e",
+        "triangles": 320,
+        "vertices": 160,
+        "closed_manifold": true,
+        "connected_shells": 1,
+        "volume_mm3": 18154.88129154741,
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_mm": [
+          110.0,
+          17.0,
+          11.8
+        ]
+      }
+    },
+    {
+      "name": "P07_P3_CoverGauge",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -39.0,
+          -16.0,
+          -68.0
+        ],
+        "dimensions_mm": [
+          42.0,
+          42.0,
+          4.0
+        ],
+        "bed_contact_mm2": 839.8399999999998,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 4.0
+      },
+      "mesh": {
+        "file": "P07_P3_CoverGauge.stl",
+        "sha256": "945cc794dc15d792b6f8b3a33406266d8fa9de69c4204eac05bea45de20cc176",
+        "triangles": 32,
+        "vertices": 16,
+        "closed_manifold": true,
+        "connected_shells": 1,
+        "volume_mm3": 3359.3599999999988,
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_mm": [
+          42.0,
+          42.0,
+          4.0
+        ]
+      }
+    },
+    {
+      "name": "P07_G1_SeamLeft",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -165.0,
+          -30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          17.100009999999997,
+          16.0,
+          3.0
+        ],
+        "bed_contact_mm2": 251.59996,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "mesh": {
+        "file": "P07_G1_SeamLeft.stl",
+        "sha256": "9e6f2975f61f4676d5404ad05076d8fbc35a6a9281a798a04fbe4e8b15da9c6b",
+        "triangles": 28,
+        "vertices": 16,
+        "closed_manifold": true,
+        "connected_shells": 1,
+        "volume_mm3": 754.79988,
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_mm": [
+          17.10001,
+          16.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "name": "P07_G2_SeamRight",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -180.10001,
+          -30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.899990000000003,
+          16.0,
+          3.0
+        ],
+        "bed_contact_mm2": 239.99984000000006,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "mesh": {
+        "file": "P07_G2_SeamRight.stl",
+        "sha256": "b8bad3a43df8fcf1dfb6dd84b7a767ec5bbeb5ef5daeef96ed25306487e02133",
+        "triangles": 28,
+        "vertices": 16,
+        "closed_manifold": true,
+        "connected_shells": 1,
+        "volume_mm3": 719.99952,
+        "min_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_mm": [
+          15.89999,
+          16.0,
+          3.0
+        ]
+      }
+    }
+  ],
+  "plates": {
+    "Team17_P07-V1_NFCFit_QTY1set_X1C_PLA_0p4": {
+      "P07_N1_NFC_BackGuide": [
+        35,
+        40
+      ],
+      "P07_N2_NFC_Front": [
+        85,
+        40
+      ],
+      "P07_N3_Card_32x60x3": [
+        135,
+        40
+      ]
+    },
+    "Team17_P07-V1_PanelBondFit_QTY1set_X1C_PLA_0p4": {
+      "P07_P1_FloorAndPost": [
+        30,
+        38
+      ],
+      "P07_P2_ButtonBeam": [
+        30,
+        90
+      ],
+      "P07_P3_CoverGauge": [
+        155,
+        40
+      ],
+      "P07_G1_SeamLeft": [
+        160,
+        105
+      ],
+      "P07_G2_SeamRight": [
+        190,
+        105
+      ]
+    }
+  },
+  "profiles": [
+    {
+      "source": "assemblies/R31-simple/manufacturing/A09-candidate/profiles/machine.json",
+      "sha256": "a178190f71e3a22488a4bcf459a0a4daf61bd51fc8fd51f2a562a8321215e519",
+      "target": "machine.json"
+    },
+    {
+      "source": "assemblies/R31-simple/manufacturing/A09-candidate/profiles/filament.json",
+      "sha256": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381",
+      "target": "filament.json"
+    },
+    {
+      "source": "assemblies/R31-simple/manufacturing/A09-candidate/profiles/process-supported.json",
+      "sha256": "60f2933385ff1fab4d7e80f1c971dfac860c851060f77541c9185dfd1432708e",
+      "target": "process-supported.json"
+    }
+  ],
+  "settings_changes": null,
+  "automatic_support_enabled": true,
+  "physical_validation": false
+}

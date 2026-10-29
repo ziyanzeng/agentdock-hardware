@@ -33,6 +33,10 @@ def run_mode(mode):
   load('r31_level_controls').run(globals());return
  if mode=='r29_r31_level_controls_finalize':
   load('r31_level_controls').finalize(globals());return
+ if mode=='r29_r31_p07_review':
+  load('r31_p07_samples').review(globals());return
+ if mode=='r29_r31_p07_samples':
+  load('r31_p07_samples').run(globals());return
  if mode=='r29_r31_main_ffc_probe':
   load('r31_main_ffc_probe').run(globals());return
  if mode=='r29_r31_flat_gears':
