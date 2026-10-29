@@ -60,3 +60,5 @@ The CLI parity warnings are preserved, not suppressed: panel SW1 pins 1/4/5/6; V
 For current editable sources, open repository `pcb/r31/panel/panel.kicad_pro` or `pcb/r31/voice-a/voice-a.kicad_pro` in KiCad 10.0.6 with the standard KiCad libraries installed. The older `AgentDock-R31-native-source.zip` predates the Team17/B02/B05 silkscreen update. Project-local custom libraries and vendor model/datasheet dependencies are bundled. Do not open a loose PCB in a different project's context. Native sources take precedence over pictures.
 
 Digital checks do not establish button fit, LED brightness, harness correctness, FFC continuity, power under firmware load or manufacturing yield. Five LEDs fit the existing extension planning budget by calculation; the whole device still requires physical current measurement. Continue the complete CAD revision using straight posts, beams and plates before any further prototype work.
+
+The [current pin-by-pin wiring table](WIRING.md) covers both FFCs and all four five-conductor panel harnesses. Ordered FFC specifications and physical results remain unconfirmed. This assembly reference is outside the pure Gerber TA ZIP.

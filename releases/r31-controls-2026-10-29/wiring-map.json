@@ -1,0 +1,860 @@
+{
+  "revision": "R31",
+  "cad_baseline": "R31-A08",
+  "pcb_sha256": {
+    "mainboard": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630",
+    "voice-a": "c08dc93acceed0944e5bf4fe01222da584921e03c9553ab1eecadec1f225b688",
+    "mic-a": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123",
+    "panel": "86573aa7d319b9a2c4b4646c84657670451b8a40541bad466c8ce7a7afe296ca"
+  },
+  "links": [
+    {
+      "id": "FFC30",
+      "from": {
+        "board": "mainboard",
+        "reference": "J13",
+        "footprint": "Connector_FFC-FPC:Hirose_FH12-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal",
+        "position_rotation": [
+          80,
+          145
+        ],
+        "layer": "F.Cu",
+        "properties": {
+          "Reference": "J13",
+          "Value": "FH12-30S-0.5SH(55)",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/Hirose",
+          "MPN": "FH12-30S-0.5SH(55)"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "ADC_AUDIO",
+          "3": "GND",
+          "4": "I2S_DATA",
+          "5": "GND",
+          "6": "I2S_BCLK",
+          "7": "GND",
+          "8": "I2S_WS",
+          "9": "GND",
+          "10": "I2C3_SCL",
+          "11": "I2C3_SDA",
+          "12": "GND",
+          "13": "IO_INT_N",
+          "14": "PRESENT_N",
+          "15": "NRST",
+          "16": "GND",
+          "17": "HALL1_RAW",
+          "18": "HALL2_RAW",
+          "19": "HALL3_RAW",
+          "20": "GND",
+          "21": "VOICE_EN",
+          "22": "REC_LED",
+          "23": "GND",
+          "24": "SPARE_PC13",
+          "25": "GND",
+          "26": "3V3_LOGIC",
+          "27": "3V3_LOGIC",
+          "28": "GND",
+          "29": "5V_PROTECTED",
+          "30": "5V_PROTECTED",
+          "MP": ""
+        }
+      },
+      "to": {
+        "board": "voice-a",
+        "reference": "J1",
+        "footprint": "Connector_FFC-FPC:Hirose_FH12-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal",
+        "position_rotation": [
+          80,
+          105
+        ],
+        "layer": "F.Cu",
+        "properties": {
+          "Reference": "J1",
+          "Value": "FH12-30S-0.5SH(55)",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/Hirose",
+          "MPN": "FH12-30S-0.5SH(55)"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "unconnected-(J1-Pad2)",
+          "3": "GND",
+          "4": "I2S_DATA",
+          "5": "GND",
+          "6": "I2S_BCLK",
+          "7": "GND",
+          "8": "I2S_WS",
+          "9": "GND",
+          "10": "I2C3_SCL",
+          "11": "I2C3_SDA",
+          "12": "GND",
+          "13": "IO_INT_N",
+          "14": "GND",
+          "15": "NRST",
+          "16": "GND",
+          "17": "HALL1_RAW",
+          "18": "HALL2_RAW",
+          "19": "HALL3_RAW",
+          "20": "GND",
+          "21": "VOICE_EN",
+          "22": "REC_LED",
+          "23": "GND",
+          "24": "unconnected-(J1-Pad24)",
+          "25": "GND",
+          "26": "3V3_LOGIC",
+          "27": "3V3_LOGIC",
+          "28": "GND",
+          "29": "5V_PROTECTED",
+          "30": "5V_PROTECTED",
+          "MP": ""
+        }
+      },
+      "pairs": [
+        {
+          "from_pin": 1,
+          "from_net": "GND",
+          "to_pin": 1,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 2,
+          "from_net": "ADC_AUDIO",
+          "to_pin": 2,
+          "to_net": "unconnected-(J1-Pad2)",
+          "note": "Unused on Voice A; keep conductor identity"
+        },
+        {
+          "from_pin": 3,
+          "from_net": "GND",
+          "to_pin": 3,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 4,
+          "from_net": "I2S_DATA",
+          "to_pin": 4,
+          "to_net": "I2S_DATA",
+          "note": ""
+        },
+        {
+          "from_pin": 5,
+          "from_net": "GND",
+          "to_pin": 5,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 6,
+          "from_net": "I2S_BCLK",
+          "to_pin": 6,
+          "to_net": "I2S_BCLK",
+          "note": ""
+        },
+        {
+          "from_pin": 7,
+          "from_net": "GND",
+          "to_pin": 7,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 8,
+          "from_net": "I2S_WS",
+          "to_pin": 8,
+          "to_net": "I2S_WS",
+          "note": ""
+        },
+        {
+          "from_pin": 9,
+          "from_net": "GND",
+          "to_pin": 9,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 10,
+          "from_net": "I2C3_SCL",
+          "to_pin": 10,
+          "to_net": "I2C3_SCL",
+          "note": ""
+        },
+        {
+          "from_pin": 11,
+          "from_net": "I2C3_SDA",
+          "to_pin": 11,
+          "to_net": "I2C3_SDA",
+          "note": ""
+        },
+        {
+          "from_pin": 12,
+          "from_net": "GND",
+          "to_pin": 12,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 13,
+          "from_net": "IO_INT_N",
+          "to_pin": 13,
+          "to_net": "IO_INT_N",
+          "note": ""
+        },
+        {
+          "from_pin": 14,
+          "from_net": "PRESENT_N",
+          "to_pin": 14,
+          "to_net": "GND",
+          "note": "Intentional presence strap"
+        },
+        {
+          "from_pin": 15,
+          "from_net": "NRST",
+          "to_pin": 15,
+          "to_net": "NRST",
+          "note": ""
+        },
+        {
+          "from_pin": 16,
+          "from_net": "GND",
+          "to_pin": 16,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 17,
+          "from_net": "HALL1_RAW",
+          "to_pin": 17,
+          "to_net": "HALL1_RAW",
+          "note": ""
+        },
+        {
+          "from_pin": 18,
+          "from_net": "HALL2_RAW",
+          "to_pin": 18,
+          "to_net": "HALL2_RAW",
+          "note": ""
+        },
+        {
+          "from_pin": 19,
+          "from_net": "HALL3_RAW",
+          "to_pin": 19,
+          "to_net": "HALL3_RAW",
+          "note": ""
+        },
+        {
+          "from_pin": 20,
+          "from_net": "GND",
+          "to_pin": 20,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 21,
+          "from_net": "VOICE_EN",
+          "to_pin": 21,
+          "to_net": "VOICE_EN",
+          "note": ""
+        },
+        {
+          "from_pin": 22,
+          "from_net": "REC_LED",
+          "to_pin": 22,
+          "to_net": "REC_LED",
+          "note": ""
+        },
+        {
+          "from_pin": 23,
+          "from_net": "GND",
+          "to_pin": 23,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 24,
+          "from_net": "SPARE_PC13",
+          "to_pin": 24,
+          "to_net": "unconnected-(J1-Pad24)",
+          "note": "Unused on Voice A; keep conductor identity"
+        },
+        {
+          "from_pin": 25,
+          "from_net": "GND",
+          "to_pin": 25,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 26,
+          "from_net": "3V3_LOGIC",
+          "to_pin": 26,
+          "to_net": "3V3_LOGIC",
+          "note": ""
+        },
+        {
+          "from_pin": 27,
+          "from_net": "3V3_LOGIC",
+          "to_pin": 27,
+          "to_net": "3V3_LOGIC",
+          "note": ""
+        },
+        {
+          "from_pin": 28,
+          "from_net": "GND",
+          "to_pin": 28,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 29,
+          "from_net": "5V_PROTECTED",
+          "to_pin": 29,
+          "to_net": "5V_PROTECTED",
+          "note": ""
+        },
+        {
+          "from_pin": 30,
+          "from_net": "5V_PROTECTED",
+          "to_pin": 30,
+          "to_net": "5V_PROTECTED",
+          "note": ""
+        }
+      ],
+      "actual_cable_mpn": null,
+      "actual_total_length_mm": null,
+      "actual_contact_faces": null,
+      "physical_continuity_pass": false,
+      "route_accepted_for_actual_cable": false
+    },
+    {
+      "id": "FFC10",
+      "from": {
+        "board": "voice-a",
+        "reference": "J9",
+        "footprint": "Connector_FFC-FPC:Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal",
+        "position_rotation": [
+          105,
+          83,
+          90
+        ],
+        "layer": "F.Cu",
+        "properties": {
+          "Reference": "J9",
+          "Value": "FH12-10S-0.5SH(55)",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/Hirose",
+          "MPN": "FH12-10S-0.5SH(55)"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "3V3_VOICE",
+          "3": "GND",
+          "4": "I2S_WS",
+          "5": "GND",
+          "6": "I2S_BCLK",
+          "7": "GND",
+          "8": "I2S_DATA",
+          "9": "GND",
+          "10": "GND",
+          "MP": ""
+        }
+      },
+      "to": {
+        "board": "mic-a",
+        "reference": "J1",
+        "footprint": "Connector_FFC-FPC:Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal",
+        "position_rotation": [
+          57.5,
+          64.5
+        ],
+        "layer": "F.Cu",
+        "properties": {
+          "Reference": "J1",
+          "Value": "FH12-10S-0.5SH(55)",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/Hirose",
+          "MPN": "FH12-10S-0.5SH(55)"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "3V3_VOICE",
+          "3": "GND",
+          "4": "I2S_WS",
+          "5": "GND",
+          "6": "I2S_BCLK",
+          "7": "GND",
+          "8": "I2S_DATA",
+          "9": "GND",
+          "10": "GND",
+          "MP": ""
+        }
+      },
+      "pairs": [
+        {
+          "from_pin": 1,
+          "from_net": "GND",
+          "to_pin": 1,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 2,
+          "from_net": "3V3_VOICE",
+          "to_pin": 2,
+          "to_net": "3V3_VOICE",
+          "note": ""
+        },
+        {
+          "from_pin": 3,
+          "from_net": "GND",
+          "to_pin": 3,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 4,
+          "from_net": "I2S_WS",
+          "to_pin": 4,
+          "to_net": "I2S_WS",
+          "note": ""
+        },
+        {
+          "from_pin": 5,
+          "from_net": "GND",
+          "to_pin": 5,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 6,
+          "from_net": "I2S_BCLK",
+          "to_pin": 6,
+          "to_net": "I2S_BCLK",
+          "note": ""
+        },
+        {
+          "from_pin": 7,
+          "from_net": "GND",
+          "to_pin": 7,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 8,
+          "from_net": "I2S_DATA",
+          "to_pin": 8,
+          "to_net": "I2S_DATA",
+          "note": ""
+        },
+        {
+          "from_pin": 9,
+          "from_net": "GND",
+          "to_pin": 9,
+          "to_net": "GND",
+          "note": ""
+        },
+        {
+          "from_pin": 10,
+          "from_net": "GND",
+          "to_pin": 10,
+          "to_net": "GND",
+          "note": ""
+        }
+      ],
+      "actual_cable_mpn": null,
+      "actual_total_length_mm": null,
+      "actual_contact_faces": null,
+      "physical_continuity_pass": false,
+      "route_accepted_for_actual_cable": false
+    },
+    {
+      "id": "PANEL1",
+      "population": "Slot D1 only",
+      "from": {
+        "board": "voice-a",
+        "reference": "J5",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "position_rotation": [
+          64,
+          60,
+          90
+        ],
+        "layer": "F.Cu",
+        "properties": {
+          "Reference": "J5",
+          "Value": "PANEL_1_5P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300511121"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "KEY1_CONTACT",
+          "3": "5V_PROTECTED",
+          "4": "SLOT1_LED",
+          "5": "GND"
+        }
+      },
+      "to": {
+        "board": "panel",
+        "reference": "J1",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "position_rotation": [
+          70.08,
+          77,
+          90
+        ],
+        "layer": "B.Cu",
+        "properties": {
+          "Reference": "J1",
+          "Value": "PANEL_5P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300511121"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "KEY_CONTACT",
+          "3": "5V_LED",
+          "4": "LED_A_EN",
+          "5": "LED_B_EN"
+        }
+      },
+      "pairs": [
+        {
+          "from_pin": 1,
+          "from_net": "GND",
+          "to_pin": 1,
+          "to_net": "GND",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 2,
+          "from_net": "KEY1_CONTACT",
+          "to_pin": 2,
+          "to_net": "KEY_CONTACT",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 3,
+          "from_net": "5V_PROTECTED",
+          "to_pin": 3,
+          "to_net": "5V_LED",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 4,
+          "from_net": "SLOT1_LED",
+          "to_pin": 4,
+          "to_net": "LED_A_EN",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 5,
+          "from_net": "GND",
+          "to_pin": 5,
+          "to_net": "LED_B_EN",
+          "note": "Unused LED B channel grounded; D2/Q2/R2/R4/R6 DNP"
+        }
+      ],
+      "actual_cut_length_mm": null,
+      "physical_continuity_pass": false
+    },
+    {
+      "id": "PANEL2",
+      "population": "Slot D1 only",
+      "from": {
+        "board": "voice-a",
+        "reference": "J6",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "position_rotation": [
+          79,
+          60,
+          90
+        ],
+        "layer": "F.Cu",
+        "properties": {
+          "Reference": "J6",
+          "Value": "PANEL_2_5P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300511121"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "KEY2_CONTACT",
+          "3": "5V_PROTECTED",
+          "4": "SLOT2_LED",
+          "5": "GND"
+        }
+      },
+      "to": {
+        "board": "panel",
+        "reference": "J1",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "position_rotation": [
+          70.08,
+          77,
+          90
+        ],
+        "layer": "B.Cu",
+        "properties": {
+          "Reference": "J1",
+          "Value": "PANEL_5P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300511121"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "KEY_CONTACT",
+          "3": "5V_LED",
+          "4": "LED_A_EN",
+          "5": "LED_B_EN"
+        }
+      },
+      "pairs": [
+        {
+          "from_pin": 1,
+          "from_net": "GND",
+          "to_pin": 1,
+          "to_net": "GND",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 2,
+          "from_net": "KEY2_CONTACT",
+          "to_pin": 2,
+          "to_net": "KEY_CONTACT",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 3,
+          "from_net": "5V_PROTECTED",
+          "to_pin": 3,
+          "to_net": "5V_LED",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 4,
+          "from_net": "SLOT2_LED",
+          "to_pin": 4,
+          "to_net": "LED_A_EN",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 5,
+          "from_net": "GND",
+          "to_pin": 5,
+          "to_net": "LED_B_EN",
+          "note": "Unused LED B channel grounded; D2/Q2/R2/R4/R6 DNP"
+        }
+      ],
+      "actual_cut_length_mm": null,
+      "physical_continuity_pass": false
+    },
+    {
+      "id": "PANEL3",
+      "population": "Slot D1 only",
+      "from": {
+        "board": "voice-a",
+        "reference": "J7",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "position_rotation": [
+          94,
+          60,
+          90
+        ],
+        "layer": "F.Cu",
+        "properties": {
+          "Reference": "J7",
+          "Value": "PANEL_3_5P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300511121"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "KEY3_CONTACT",
+          "3": "5V_PROTECTED",
+          "4": "SLOT3_LED",
+          "5": "GND"
+        }
+      },
+      "to": {
+        "board": "panel",
+        "reference": "J1",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "position_rotation": [
+          70.08,
+          77,
+          90
+        ],
+        "layer": "B.Cu",
+        "properties": {
+          "Reference": "J1",
+          "Value": "PANEL_5P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300511121"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "KEY_CONTACT",
+          "3": "5V_LED",
+          "4": "LED_A_EN",
+          "5": "LED_B_EN"
+        }
+      },
+      "pairs": [
+        {
+          "from_pin": 1,
+          "from_net": "GND",
+          "to_pin": 1,
+          "to_net": "GND",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 2,
+          "from_net": "KEY3_CONTACT",
+          "to_pin": 2,
+          "to_net": "KEY_CONTACT",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 3,
+          "from_net": "5V_PROTECTED",
+          "to_pin": 3,
+          "to_net": "5V_LED",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 4,
+          "from_net": "SLOT3_LED",
+          "to_pin": 4,
+          "to_net": "LED_A_EN",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 5,
+          "from_net": "GND",
+          "to_pin": 5,
+          "to_net": "LED_B_EN",
+          "note": "Unused LED B channel grounded; D2/Q2/R2/R4/R6 DNP"
+        }
+      ],
+      "actual_cut_length_mm": null,
+      "physical_continuity_pass": false
+    },
+    {
+      "id": "PANEL4",
+      "population": "Master D1 and D2",
+      "from": {
+        "board": "voice-a",
+        "reference": "J8",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "position_rotation": [
+          105,
+          65
+        ],
+        "layer": "F.Cu",
+        "properties": {
+          "Reference": "J8",
+          "Value": "PANEL_4_5P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300511121"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "KEY4_CONTACT",
+          "3": "5V_PROTECTED",
+          "4": "POWER_LED_EN",
+          "5": "REC_LED"
+        }
+      },
+      "to": {
+        "board": "panel",
+        "reference": "J1",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "position_rotation": [
+          70.08,
+          77,
+          90
+        ],
+        "layer": "B.Cu",
+        "properties": {
+          "Reference": "J1",
+          "Value": "PANEL_5P",
+          "Datasheet": "",
+          "Description": "",
+          "KiLib_Generator": "connector/pin_header_socket",
+          "MPN": "61300511121"
+        },
+        "pin_nets": {
+          "1": "GND",
+          "2": "KEY_CONTACT",
+          "3": "5V_LED",
+          "4": "LED_A_EN",
+          "5": "LED_B_EN"
+        }
+      },
+      "pairs": [
+        {
+          "from_pin": 1,
+          "from_net": "GND",
+          "to_pin": 1,
+          "to_net": "GND",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 2,
+          "from_net": "KEY4_CONTACT",
+          "to_pin": 2,
+          "to_net": "KEY_CONTACT",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 3,
+          "from_net": "5V_PROTECTED",
+          "to_pin": 3,
+          "to_net": "5V_LED",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 4,
+          "from_net": "POWER_LED_EN",
+          "to_pin": 4,
+          "to_net": "LED_A_EN",
+          "note": "Same-number harness; board-local aliases differ"
+        },
+        {
+          "from_pin": 5,
+          "from_net": "REC_LED",
+          "to_pin": 5,
+          "to_net": "LED_B_EN",
+          "note": "Same-number harness; board-local aliases differ"
+        }
+      ],
+      "actual_cut_length_mm": null,
+      "physical_continuity_pass": false
+    }
+  ],
+  "pair_count": 60,
+  "sources_modified": false,
+  "physical_validation": false,
+  "scope": "Two FFCs and four new five-conductor panel harnesses. Existing motor/NFC/Hall/USB/SWD links are not changed."
+}

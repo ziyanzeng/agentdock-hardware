@@ -1,0 +1,61 @@
+link,from_board,from_connector,from_pin,from_net,to_board,to_connector,to_pin,to_net,note,measured_result
+FFC30,mainboard,J13,1,GND,voice-a,J1,1,GND,,NOT_TESTED
+FFC30,mainboard,J13,2,ADC_AUDIO,voice-a,J1,2,unconnected-(J1-Pad2),Unused on Voice A; keep conductor identity,NOT_TESTED
+FFC30,mainboard,J13,3,GND,voice-a,J1,3,GND,,NOT_TESTED
+FFC30,mainboard,J13,4,I2S_DATA,voice-a,J1,4,I2S_DATA,,NOT_TESTED
+FFC30,mainboard,J13,5,GND,voice-a,J1,5,GND,,NOT_TESTED
+FFC30,mainboard,J13,6,I2S_BCLK,voice-a,J1,6,I2S_BCLK,,NOT_TESTED
+FFC30,mainboard,J13,7,GND,voice-a,J1,7,GND,,NOT_TESTED
+FFC30,mainboard,J13,8,I2S_WS,voice-a,J1,8,I2S_WS,,NOT_TESTED
+FFC30,mainboard,J13,9,GND,voice-a,J1,9,GND,,NOT_TESTED
+FFC30,mainboard,J13,10,I2C3_SCL,voice-a,J1,10,I2C3_SCL,,NOT_TESTED
+FFC30,mainboard,J13,11,I2C3_SDA,voice-a,J1,11,I2C3_SDA,,NOT_TESTED
+FFC30,mainboard,J13,12,GND,voice-a,J1,12,GND,,NOT_TESTED
+FFC30,mainboard,J13,13,IO_INT_N,voice-a,J1,13,IO_INT_N,,NOT_TESTED
+FFC30,mainboard,J13,14,PRESENT_N,voice-a,J1,14,GND,Intentional presence strap,NOT_TESTED
+FFC30,mainboard,J13,15,NRST,voice-a,J1,15,NRST,,NOT_TESTED
+FFC30,mainboard,J13,16,GND,voice-a,J1,16,GND,,NOT_TESTED
+FFC30,mainboard,J13,17,HALL1_RAW,voice-a,J1,17,HALL1_RAW,,NOT_TESTED
+FFC30,mainboard,J13,18,HALL2_RAW,voice-a,J1,18,HALL2_RAW,,NOT_TESTED
+FFC30,mainboard,J13,19,HALL3_RAW,voice-a,J1,19,HALL3_RAW,,NOT_TESTED
+FFC30,mainboard,J13,20,GND,voice-a,J1,20,GND,,NOT_TESTED
+FFC30,mainboard,J13,21,VOICE_EN,voice-a,J1,21,VOICE_EN,,NOT_TESTED
+FFC30,mainboard,J13,22,REC_LED,voice-a,J1,22,REC_LED,,NOT_TESTED
+FFC30,mainboard,J13,23,GND,voice-a,J1,23,GND,,NOT_TESTED
+FFC30,mainboard,J13,24,SPARE_PC13,voice-a,J1,24,unconnected-(J1-Pad24),Unused on Voice A; keep conductor identity,NOT_TESTED
+FFC30,mainboard,J13,25,GND,voice-a,J1,25,GND,,NOT_TESTED
+FFC30,mainboard,J13,26,3V3_LOGIC,voice-a,J1,26,3V3_LOGIC,,NOT_TESTED
+FFC30,mainboard,J13,27,3V3_LOGIC,voice-a,J1,27,3V3_LOGIC,,NOT_TESTED
+FFC30,mainboard,J13,28,GND,voice-a,J1,28,GND,,NOT_TESTED
+FFC30,mainboard,J13,29,5V_PROTECTED,voice-a,J1,29,5V_PROTECTED,,NOT_TESTED
+FFC30,mainboard,J13,30,5V_PROTECTED,voice-a,J1,30,5V_PROTECTED,,NOT_TESTED
+FFC10,voice-a,J9,1,GND,mic-a,J1,1,GND,,NOT_TESTED
+FFC10,voice-a,J9,2,3V3_VOICE,mic-a,J1,2,3V3_VOICE,,NOT_TESTED
+FFC10,voice-a,J9,3,GND,mic-a,J1,3,GND,,NOT_TESTED
+FFC10,voice-a,J9,4,I2S_WS,mic-a,J1,4,I2S_WS,,NOT_TESTED
+FFC10,voice-a,J9,5,GND,mic-a,J1,5,GND,,NOT_TESTED
+FFC10,voice-a,J9,6,I2S_BCLK,mic-a,J1,6,I2S_BCLK,,NOT_TESTED
+FFC10,voice-a,J9,7,GND,mic-a,J1,7,GND,,NOT_TESTED
+FFC10,voice-a,J9,8,I2S_DATA,mic-a,J1,8,I2S_DATA,,NOT_TESTED
+FFC10,voice-a,J9,9,GND,mic-a,J1,9,GND,,NOT_TESTED
+FFC10,voice-a,J9,10,GND,mic-a,J1,10,GND,,NOT_TESTED
+PANEL1,voice-a,J5,1,GND,panel,J1,1,GND,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL1,voice-a,J5,2,KEY1_CONTACT,panel,J1,2,KEY_CONTACT,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL1,voice-a,J5,3,5V_PROTECTED,panel,J1,3,5V_LED,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL1,voice-a,J5,4,SLOT1_LED,panel,J1,4,LED_A_EN,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL1,voice-a,J5,5,GND,panel,J1,5,LED_B_EN,Unused LED B channel grounded; D2/Q2/R2/R4/R6 DNP,NOT_TESTED
+PANEL2,voice-a,J6,1,GND,panel,J1,1,GND,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL2,voice-a,J6,2,KEY2_CONTACT,panel,J1,2,KEY_CONTACT,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL2,voice-a,J6,3,5V_PROTECTED,panel,J1,3,5V_LED,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL2,voice-a,J6,4,SLOT2_LED,panel,J1,4,LED_A_EN,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL2,voice-a,J6,5,GND,panel,J1,5,LED_B_EN,Unused LED B channel grounded; D2/Q2/R2/R4/R6 DNP,NOT_TESTED
+PANEL3,voice-a,J7,1,GND,panel,J1,1,GND,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL3,voice-a,J7,2,KEY3_CONTACT,panel,J1,2,KEY_CONTACT,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL3,voice-a,J7,3,5V_PROTECTED,panel,J1,3,5V_LED,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL3,voice-a,J7,4,SLOT3_LED,panel,J1,4,LED_A_EN,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL3,voice-a,J7,5,GND,panel,J1,5,LED_B_EN,Unused LED B channel grounded; D2/Q2/R2/R4/R6 DNP,NOT_TESTED
+PANEL4,voice-a,J8,1,GND,panel,J1,1,GND,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL4,voice-a,J8,2,KEY4_CONTACT,panel,J1,2,KEY_CONTACT,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL4,voice-a,J8,3,5V_PROTECTED,panel,J1,3,5V_LED,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL4,voice-a,J8,4,POWER_LED_EN,panel,J1,4,LED_A_EN,Same-number harness; board-local aliases differ,NOT_TESTED
+PANEL4,voice-a,J8,5,REC_LED,panel,J1,5,LED_B_EN,Same-number harness; board-local aliases differ,NOT_TESTED

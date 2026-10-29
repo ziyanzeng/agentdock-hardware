@@ -62,3 +62,5 @@ CLI 警告原样保留，没有屏蔽：面板 SW1 的 1/4/5/6 脚；Voice A 的
 数字检查不等于按钮实物配合、灯光亮度、线束方向、FFC 导通、固件负载功耗或加工良率已验证。五颗 LED 经计算符合原有扩展预算，整机仍需实测电流。接下来按直柱、横梁、直板完成整机 CAD 精简，再考虑后续 prototype。
 
 当前可编辑源文件请打开仓库 `pcb/r31/panel/panel.kicad_pro` 或 `pcb/r31/voice-a/voice-a.kicad_pro`；本目录旧原生源码 ZIP 早于 Team17／B02／B05 丝印更新。
+
+[当前逐针接线表](WIRING.zh-CN.md)覆盖两条 FFC 与四条五芯面板线束；已下单的 FFC 规格和实测结果仍未确认。此装配资料不加入 TA 的纯 Gerber ZIP。
