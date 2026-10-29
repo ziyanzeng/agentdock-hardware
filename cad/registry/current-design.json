@@ -1,9 +1,9 @@
 {
-  "revision": "R31-A08",
-  "assembly_native": "assemblies/R31-simple/native/AgentDock_R31_A08_IntegralBaseHalves.f3d",
-  "assembly_sha256": "965886cc684250933a9960e6cb1104baa41b73cd048a1f6d33c95e88f50d64a4",
-  "assembly_status": "digitally_reviewed_integral_base_halves",
-  "inventory": "assemblies/R31-simple/evidence/A08/output-inventory.json",
+  "revision": "R31-A09",
+  "assembly_native": "assemblies/R31-simple/native/AgentDock_R31_A09_LevelControls.f3d",
+  "assembly_sha256": "5f33b90176914b7c8240a35d881c72850afcb93f1369a8f73ce7f349f58943f8",
+  "assembly_status": "digitally_reviewed_level_controls",
+  "inventory": "assemblies/R31-simple/evidence/A09/output-inventory.json",
   "conditional_print_package": "deliverables/AgentDock_P05_A43_X1C_PLA_04.zip",
   "whole_objective_complete": false,
   "physical_validation": false,
@@ -12,7 +12,7 @@
     "Physical fit, bonding, flip dynamics, current, RF/audio and complete harness qualification remain open",
     "A07 D-bore gear fit, bonded axial retention and torque/creep qualification"
   ],
-  "geometry_baseline": "R31-A08",
+  "geometry_baseline": "R31-A09",
   "history_policy": "current_geometry_only_external_revision_archives",
   "allowed_hidden_references": [],
   "conditional_mount_trial_package": "deliverables/AgentDock_P02_A37_P1S_PLA_04.zip",
@@ -41,14 +41,18 @@
   "deferred_keycap_work": true,
   "new_prototype_released": false,
   "shell_process_study_status": "historical_R30_not_current_R31_print_instruction",
-  "manufacturing_review": "assemblies/R31-simple/manufacturing/A08-candidate/evidence/part-orientations.json",
+  "manufacturing_review": "assemblies/R31-simple/manufacturing/A09-candidate/evidence/part-orientations.json",
   "base_policy": "two_integral_halves_floor_walls_posts_short_locators_and_bonded_middle_seam",
+  "control_height_policy": "all_four_PCB_bottoms_Z61.4_switch_tips_Z77.195",
   "current_cloud_verified": {
-    "file_id": "urn:adsk.wipprod:dm.lineage:cpN3rJbUSWaEgDCYPiaiDQ",
+    "file_id": "urn:adsk.wipprod:dm.lineage:KcFb_bJRQKG6z-IoJmDnNA",
     "version": 1,
     "visible_geometry_summary_equal": true,
     "mesh_geometry_equal": true,
     "hidden_geometry": false,
     "record": "registry/cloud-reopen-qa.json"
-  }
+  },
+  "ffc_selection": "../releases/r31-controls-2026-10-29/ffc-selection.json",
+  "ffc_procurement_status": "not_ordered_owner_confirmed_2026-10-29",
+  "main_ffc_study": "assemblies/R31-simple/evidence/H04/native-clearance.json"
 }

@@ -711,10 +711,63 @@
           "hidden_bodies": []
         }
       }
+    },
+    {
+      "path": "assemblies/R31-simple/native/AgentDock_R31_A09_LevelControls.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:KcFb_bJRQKG6z-IoJmDnNA",
+      "version": 1,
+      "local_body_count": 1885,
+      "cloud_body_count": 1885,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "5f33b90176914b7c8240a35d881c72850afcb93f1369a8f73ce7f349f58943f8",
+      "local_bytes": 23226518,
+      "mesh_geometry_equal": true,
+      "local_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "cloud_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "revision_hygiene": {
+        "local": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 245,
+          "all_occurrences": 917,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        },
+        "cloud": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 245,
+          "all_occurrences": 917,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        }
+      }
     }
   ],
   "preserved_user_documents": [],
   "remaining_documents": 0,
-  "checked_utc": "2026-10-29T22:12:11.594105+00:00",
+  "checked_utc": "2026-10-29T22:37:06.277552+00:00",
   "passed": true
 }

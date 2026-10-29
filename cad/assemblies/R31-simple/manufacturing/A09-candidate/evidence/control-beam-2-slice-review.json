@@ -1,0 +1,52 @@
+{
+  "file": "assemblies/R31-simple/manufacturing/A09-candidate/sliced-study/control-beam-2_review.gcode.3mf",
+  "sha256": "fd23d1068e89466d252f23ffc943be80d3aca52d23d45b4971d17543505adc59",
+  "gcode_sha256": "67ec50e903064997b123b28e17d8e68b503bca660fa207d756868d120093e799",
+  "md5_verified": true,
+  "profiles": {
+    "printer_model": "Bambu Lab X1 Carbon",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "filament_type": [
+      "PLA"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.16",
+    "enable_support": "1"
+  },
+  "object_count": 1,
+  "print_seconds": 6122,
+  "grams": 20.0,
+  "support_used": "true",
+  "extrusion_width_bounds_mm": [
+    [
+      37.136,
+      114.586,
+      0.2
+    ],
+    [
+      218.864,
+      137.414,
+      11.88
+    ]
+  ],
+  "exclude_region_clear": true,
+  "role_path_counts": {
+    "Brim": 333,
+    "Inner wall": 10708,
+    "Outer wall": 3437,
+    "Bottom surface": 617,
+    "Internal solid infill": 6638,
+    "Sparse infill": 52126,
+    "Floating vertical shell": 57,
+    "Bridge": 596,
+    "Top surface": 448,
+    "Gap infill": 57
+  },
+  "extrusion_z_plane_count": 74,
+  "physical_validation": false,
+  "support_feature_seconds": 0,
+  "support_path_count": 0,
+  "warnings": ""
+}

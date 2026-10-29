@@ -4,9 +4,9 @@
 
 ## Current branch of the design
 
-**R31 A08 is the current complete-device digital review candidate. LED/commercial-latching-button PCBs were completed and packaged first; CAD then changed to straight columns, beams and plates. The three slot boards sit another 6 mm deeper. Keycaps are deferred. P05/P06 and older print selections are withdrawn; no new prototype was released.**
+**R31 A09 is the current complete-device digital review candidate. LED/commercial-latching-button PCBs were completed and packaged first; CAD then changed to straight columns, beams and plates. All four control boards now share the recessed height. Keycaps are deferred. P05/P06 and older print selections are withdrawn; no new prototype was released.**
 
-Original MRS/MDD files, the old website and the revision descriptions below are preserved history, not current manufacturing drawings. Start at the [design map](DESIGN_MAP.md) and [R31 A08](assemblies/R31-simple/README.md).
+Original MRS/MDD files, the old website and the revision descriptions below are preserved history, not current manufacturing drawings. Start at the [design map](DESIGN_MAP.md) and [R31 A09](assemblies/R31-simple/README.md).
 
 A07 removes outer drum-gear clamp hubs and six fasteners while preserving teeth and inner bearing necks. The owner then rejected a base assembled from separate plates. A08 restores two integral floor/wall/post halves, located by two short bumps and bonded along the middle seam, removing ten printed pieces. The 361.6 × 181.6 mm whole base exceeds the X1C bed; each half fits.
 
@@ -229,3 +229,5 @@ A40 is 18,251,705 bytes: 2,738 B-Rep bodies plus one reference mesh, no hidden h
 At the owner’s direction, PCB upgrades preceded mechanical work; all FFC interfaces and mainboard/MIC-A were preserved. Real KiCad editing, DRC, 3D and Gerber inspection produced a package for the user to forward to the TA. A01–A05 successively resolved straight-plate/motor/leaf, beam/cover, old index-clamp and FFC access conflicts. A06 lowers three slot PCB bottoms from Z67.4 to Z61.4 mm, retaining Master height. Actual Fusion section analysis confirms the large switch body below the cover, released tip about 5.2 mm above it and about 2.3 mm above after maximum nominal stroke.
 
 A06 native static and scoped motion/access checks pass. Cloud v1 reopened with matching solid summaries and mesh, without hidden historical geometry. Necessary flip/drivetrain geometry is retained; locating pins and glue replace complex retention. See [R31 explanation and evidence](assemblies/R31-simple/README.md). Physical strength/fits, FFCs, RF/audio, brightness, power and keycaps remain subsequent work. No new prototype or print was made.
+
+A09 lowers the complete recording/Master panel 6 mm and removes the raised beam land. All four PCB bottoms are Z61.4 and released switch tips Z77.195, projecting 5.195 mm above the cover. PCB sources, FFC connectors and integral base halves remain unchanged.

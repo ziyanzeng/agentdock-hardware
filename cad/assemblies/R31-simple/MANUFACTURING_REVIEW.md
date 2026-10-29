@@ -1,10 +1,10 @@
-# A08 per-part manufacturing review
+# A09 per-part manufacturing review
 
 [中文](MANUFACTURING_REVIEW.zh-CN.md)
 
 The 133 current printed bodies are individually mapped below to Fusion identities, selected orientation and actual slice representatives. Unchanged bodies inherit A06 records; idlers lie flat, A07 replaces three drum gears, and A08 replaces two bases and removes ten independent members. All current orientations have zero generated Support paths. Bridge paths are not support; slicing does not prove bridge quality, dimensional fit or load capacity.
 
-[Full transforms, hashes and slice associations](manufacturing/A08-candidate/evidence/part-orientations.json)
+[Full transforms, hashes and slice associations](manufacturing/A09-candidate/evidence/part-orientations.json)
 
 Profile: X1 Carbon, PLA, 0.4 mm nozzle, 0.16 mm layers, four walls, Textured PEI. Automatic support remains enabled to expose support demand. The metadata field support_used reflects the enabled setting; conclusions use actual Support paths and feature time. No printer was connected, no job sent and no prototype fabricated.
 
@@ -142,7 +142,7 @@ Profile: X1 Carbon, PLA, 0.4 mm nozzle, 0.16 mm layers, four walls, Textured PEI
 | R31-P105 | `AD-R30A34_BASE_L:1/BASE_L` | base | 182.90 × 181.60 × 68.00 | 0, 0, 1 | base-L | 0 |
 | R31-P106 | `AD-R30A34_BASE_R:1/BASE_R` | base | 180.70 × 181.60 × 68.00 | 0, 0, 1 | base-R | 0 |
 | R31-P117 | `AD-R31_CONTROL_BEAM_1:1/CONTROL_BEAM_1` | beam | 149.90 × 17.00 × 11.80 | 0, 0, 1 | R31-P117 | 0 |
-| R31-P118 | `AD-R31_CONTROL_BEAM_2:1/CONTROL_BEAM_2` | beam | 175.90 × 17.00 × 17.80 | 0, 0, 1 | R31-P118 | 0 |
+| R31-P118 | `AD-R31_CONTROL_BEAM_2:1/CONTROL_BEAM_2` | beam | 175.90 × 17.00 × 11.80 | 0, 0, 1 | control-beam-2 | 0 |
 | R31-P119 | `AD-R31_CONTROL_BEAM_GLUE_SPLICE:1/CONTROL_BEAM_GLUE_SPLICE` | splice | 30.00 × 17.00 × 3.00 | 0, 0, 1 | R31-P119 | 0 |
 | R31-P120 | `AD-R31_FLIP_LEFT_PLATE_1:1/FLIP_LEFT_PLATE_1` | flipleft | 48.00 × 142.00 × 3.80 | 1, 0, 0 | R31-P120 | 0 |
 | R31-P121 | `AD-R31_FLIP_RIGHT_COLUMN_1:1/FLIP_RIGHT_COLUMN_1` | flipright | 20.00 × 142.00 × 3.85 | 1, 0, 0 | R31-P121 | 0 |
@@ -170,3 +170,5 @@ Profile: X1 Carbon, PLA, 0.4 mm nozzle, 0.16 mm layers, four walls, Textured PEI
 | R31-P143 | `AD-R31_NFC_CARD_3:1/NFC_CARD_3` | nfccard | 32.00 × 60.00 × 3.00 | 0, 1, 0 | R31-P137 | 0 |
 
 Base assembly: rest both halves on a common flat surface. Two 6 mm wide floor-edge bumps project 2.2 mm into open-edge notches, with nominal 0.2 mm lateral clearance per side and 0.25 mm end clearance. Bond the single middle seam after locating. Floors, walls, PCB standoffs and control posts print integrally; the old underside splice is removed. Adhesive choice, shrinkage and actual fit remain unqualified.
+
+A09: Master raised land removed; control-beam-2 freshly sliced, 20.0 g, zero Support paths. The other 132 printed bodies inherit unchanged geometry evidence.

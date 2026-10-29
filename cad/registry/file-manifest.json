@@ -1,5 +1,5 @@
 {
-  "revision": "R31-A08",
+  "revision": "R31-A09",
   "files": {
     ".DS_Store": {
       "bytes": 6148,
@@ -22,28 +22,28 @@
       "sha256": "aea03e1c6e42d122ec1a51a748093c66d7a858daf459a169db25d8584ab4a783"
     },
     "CLOUD_INDEX.md": {
-      "bytes": 54662,
-      "sha256": "4344f12a706d3fc2aa1bb0e68e4cdfb2c248115f533b500b09735c0ea62095d8"
+      "bytes": 55026,
+      "sha256": "b996191264f661e29e9bebb06749bf85974b677a6c20a316b4adfa89d6e64b2e"
     },
     "CLOUD_INDEX.zh-CN.md": {
-      "bytes": 53753,
-      "sha256": "2ba7b0a54c846abb181715fd7e0bf10a98cd6f11ccf41b07765a607ed9aa12ee"
+      "bytes": 54113,
+      "sha256": "3f6a7ac295ec06694ced600879254fbab783fc8949b67194a1bebdd7cc2f42d8"
     },
     "DESIGN_HISTORY.md": {
-      "bytes": 44312,
-      "sha256": "020b940869f060eb3ed69354e2e86ce00dcb3479f7f77576650bf32145bc536f"
+      "bytes": 44580,
+      "sha256": "5b4f07ec8b8a8bee57052f94b9fcc1fb77b914dded027d3a9e1385ecc6f23883"
     },
     "DESIGN_HISTORY.zh-CN.md": {
-      "bytes": 37745,
-      "sha256": "2aa64be2f530c9cea91823003489a22ebd2a808cd71d1e9a53621085d9de4868"
+      "bytes": 37969,
+      "sha256": "4dfcb8121e032a26449e8bbc0f19478d478bd2b9ff72e8c8b7c2ba118142f176"
     },
     "DESIGN_MAP.md": {
-      "bytes": 3719,
-      "sha256": "009fb52b80db28d207833b8dceccb8e790074ddfd9e17e6def267c36560bffc4"
+      "bytes": 4016,
+      "sha256": "b0b71d68e3cbc6bf199799fb4717c1de706aad864e5c8ac1a252f7844c4275f7"
     },
     "DESIGN_MAP.zh-CN.md": {
-      "bytes": 3304,
-      "sha256": "897e1d2d488dc200003a3844e237c4b03220ff415130a2772a75f53e344e95bc"
+      "bytes": 3530,
+      "sha256": "dee2ecca4438e241821ac1411455268ea3dc3cb02cd92b77b55665c2755af3a9"
     },
     "DESIGN_RESET_REVIEW_2026-10-28.md": {
       "bytes": 12389,
@@ -54,12 +54,12 @@
       "sha256": "b5f2a5bb95ffb36bb15a106eaff49e3e5f09cff7c04e7f355837092ffa6d066f"
     },
     "README.md": {
-      "bytes": 4171,
-      "sha256": "21d322e387044f93aec336bc086b99557754280051edca142f17f66bc60a51e8"
+      "bytes": 4446,
+      "sha256": "17cc79316c5682232c121512709d7340807e0666a0eb29a620b126b402d74b69"
     },
     "README.zh-CN.md": {
-      "bytes": 3526,
-      "sha256": "3e47838879d4815eb5fe5b3c732f9e742cef285706b36f378f33d91391b21bff"
+      "bytes": 3755,
+      "sha256": "9c534ba59d594e39a808e1f9e1fc562bfb4673f28d82db6ed3d46e37a7e85e47"
     },
     "SYNC_POLICY.md": {
       "bytes": 4723,
@@ -9902,12 +9902,12 @@
       "sha256": "4e102f5040df910227a6fe2b64a49a35d87aa024860647594054097af62159ef"
     },
     "assemblies/R31-simple/MANUFACTURING_REVIEW.md": {
-      "bytes": 23014,
-      "sha256": "df155d30183f4fefd3002a110872c660da4e36d8446418ecfa660828094d39bc"
+      "bytes": 23179,
+      "sha256": "768f0a1f4816446a1ec09b293e5fb7ffa0f40a7ad3eb935aca7dacc0aa72d7a6"
     },
     "assemblies/R31-simple/MANUFACTURING_REVIEW.zh-CN.md": {
-      "bytes": 22378,
-      "sha256": "648803e4d70209f66a2fd35a77ee7e06c4c09969ee973d10d8dceb27daae025e"
+      "bytes": 22521,
+      "sha256": "e1bae167dc38ad1df53e60de32982a2f9d6957be2c549cb65a781392921bc45d"
     },
     "assemblies/R31-simple/PART_REVIEW.md": {
       "bytes": 49750,
@@ -9918,12 +9918,12 @@
       "sha256": "454c5c07936dff621abb45b3f37a031dff72876a1e3ae75a95026517ee1de8b4"
     },
     "assemblies/R31-simple/README.md": {
-      "bytes": 10354,
-      "sha256": "2ecc82c336b91cd970ca98b37b9fa03c898134201220c4be15c71e9c5172ffda"
+      "bytes": 10960,
+      "sha256": "07a9b4c2917aafc6029fd6d218ceb0def3385ffeaaffee24ef83f9cd30206cda"
     },
     "assemblies/R31-simple/README.zh-CN.md": {
-      "bytes": 8492,
-      "sha256": "59343845f86b0b7f81b619704a03688ead70e01f26d9a473e90e2f0d79756c96"
+      "bytes": 9000,
+      "sha256": "29910f00c0027342dd69ce5eb84346ed70dbebad3e20bf1067225b567c19496c"
     },
     "assemblies/R31-simple/evidence/A01/assembly-iso.png": {
       "bytes": 512479,
@@ -10365,6 +10365,46 @@
       "bytes": 763282,
       "sha256": "2b7f5fea8f5fb7e1c8c7a567baf825cddb80c367c4399df5fa3dbd367e62276c"
     },
+    "assemblies/R31-simple/evidence/A09/assembly-iso.png": {
+      "bytes": 505232,
+      "sha256": "87d1c8f8944e5e831a43e7bc25137e1ed951cfe15cd4423591e492b60647c1bd"
+    },
+    "assemblies/R31-simple/evidence/A09/button-recess.json": {
+      "bytes": 1938,
+      "sha256": "83662744e1835b8bb9aa23130853db429d714d8152bf74b5863618a2ef74db7d"
+    },
+    "assemblies/R31-simple/evidence/A09/control-beam-2.stl": {
+      "bytes": 39484,
+      "sha256": "fbf1e4ace1717518c8f16263558ea999520d9233621df8309abb6a60399c10e1"
+    },
+    "assemblies/R31-simple/evidence/A09/controls-front.png": {
+      "bytes": 108926,
+      "sha256": "ced2df141a4ffc7c8553570d8c7204618b8719c4c52d46824dc91196d9915edc"
+    },
+    "assemblies/R31-simple/evidence/A09/executed-builder.py": {
+      "bytes": 7471,
+      "sha256": "5e632b2943dcae9dfa26acd8c400ec0ed1695a87d78c836289b3e8537e4f490a"
+    },
+    "assemblies/R31-simple/evidence/A09/export.json": {
+      "bytes": 405,
+      "sha256": "ca4bc90b0bda2fc22a7248a9ec9755ce34ea7a39ec978a451a5d243f30d03f7e"
+    },
+    "assemblies/R31-simple/evidence/A09/level-controls.json": {
+      "bytes": 7454,
+      "sha256": "fcfcda8a3e7e9aa86772a4a77e2e8f7d472badb579cc0d85f8da5f3240ee28d7"
+    },
+    "assemblies/R31-simple/evidence/A09/output-inventory.json": {
+      "bytes": 763451,
+      "sha256": "1817db3573664289c82089c1fc639b2dbf74fb7edd38768192ecfc8aaf8d16bf"
+    },
+    "assemblies/R31-simple/evidence/A09/pcb-imports.json": {
+      "bytes": 1404,
+      "sha256": "23d7908db4760c0a8247af718b68c4ddd6632e2723b3b44fbc78f231921c9871"
+    },
+    "assemblies/R31-simple/evidence/A09/prior-review-session.json": {
+      "bytes": 114,
+      "sha256": "e05ad5d940669d12316ebc62c7fb6e4aa7e7f660b73c005237ec1093c34671ad"
+    },
     "assemblies/R31-simple/evidence/A43-audit/cloud-version.json": {
       "bytes": 138,
       "sha256": "e29f314c59612be5e734d7a3d6c12cab7dfc671e95fa13e4f98f93ca1d7ea352"
@@ -10376,6 +10416,46 @@
     "assemblies/R31-simple/evidence/A43-audit/native-geometry.json": {
       "bytes": 7242872,
       "sha256": "b819195a3fa8ea54d833d3d9453b471b213b360a8967615971091f95f4090fac"
+    },
+    "assemblies/R31-simple/evidence/H04/coarse-native-clearance.json": {
+      "bytes": 32261,
+      "sha256": "a3a22fff2b311b0fae9e0d10a25e4071a221646636964ae0074371ad471db430"
+    },
+    "assemblies/R31-simple/evidence/H04/executed-native-probe.py": {
+      "bytes": 3813,
+      "sha256": "d3d0b20655b18c991a826e070bdd5794c1772a484832c4f69fe597009d418a34"
+    },
+    "assemblies/R31-simple/evidence/H04/executed-route-preparation.py": {
+      "bytes": 2468,
+      "sha256": "08ad3065a3e44beed79407dd586eae5cb3636f7456f23c1874e909ac7e82db01"
+    },
+    "assemblies/R31-simple/evidence/H04/executed-self-check.py": {
+      "bytes": 1602,
+      "sha256": "6c6f118ecb5fd0b1408716eb5e953274aa5e1d0484bf53bcb3f9d1b7413fac4d"
+    },
+    "assemblies/R31-simple/evidence/H04/main-152mm-family.json": {
+      "bytes": 4383880,
+      "sha256": "78a5af7e230d7cd7ce2504db6d22ed800cb5613caba559ab42afda8ffae7e4f4"
+    },
+    "assemblies/R31-simple/evidence/H04/main-route-147.png": {
+      "bytes": 452643,
+      "sha256": "1fc94fa5f901bed6dfcb89fc1274b6efbdeee92fd90f931b988ccdd8a144522b"
+    },
+    "assemblies/R31-simple/evidence/H04/mic-inheritance.json": {
+      "bytes": 454,
+      "sha256": "b88355b8f7bf233ee54d85c9dd7d6d35471b557a71e3d8720c6660830e5ec7ab"
+    },
+    "assemblies/R31-simple/evidence/H04/native-clearance.json": {
+      "bytes": 4469,
+      "sha256": "3b338879aaf86f507b17ea7d3923cb0caf866a72010746275c8676929eda844c"
+    },
+    "assemblies/R31-simple/evidence/H04/native-status.json": {
+      "bytes": 135,
+      "sha256": "7bad084e32e460ca514b09363d4b0ab5cd3d403c2c825426bb8f5791fc3338e8"
+    },
+    "assemblies/R31-simple/evidence/H04/self-clearance.json": {
+      "bytes": 896,
+      "sha256": "34bc55adc85d72b20995f2ee74a25a3c1e5ed422c6b342b01a7207a0679ae63c"
     },
     "assemblies/R31-simple/evidence/interface-probe/executed-probe.py": {
       "bytes": 2313,
@@ -13329,6 +13409,74 @@
       "bytes": 1028898,
       "sha256": "d374f5afe2bde185a55c3d92c613959b8fc521eed40cbefcb7ccbec2928f1272"
     },
+    "assemblies/R31-simple/manufacturing/A09-candidate/evidence/cli-output/control-beam-2/plate_1.gcode": {
+      "bytes": 2841660,
+      "sha256": "67ec50e903064997b123b28e17d8e68b503bca660fa207d756868d120093e799"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/evidence/cli-output/control-beam-2/result.json": {
+      "bytes": 1703,
+      "sha256": "a897da8d51deaa1430a374a23460f2918ad44a6e874efb58d055458b2d27901f"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/evidence/control-beam-2-layer-0.20.svg": {
+      "bytes": 172880,
+      "sha256": "08bf0209056190ae89a14b018c1dbcf51519c3bde6d254ce5bf99684b52cc716"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/evidence/control-beam-2-layer-1.00.svg": {
+      "bytes": 293761,
+      "sha256": "e0ffb54464a71c4b851895f9b083e5da41a0f94fbc6ccb5f44fc5036e18c4571"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/evidence/control-beam-2-layer-6.44.svg": {
+      "bytes": 330923,
+      "sha256": "de9d90351210a2281ad3ae121722c29440e420ea32e5fbaf500675c59321b5ff"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/evidence/control-beam-2-slice-review.json": {
+      "bytes": 1240,
+      "sha256": "c68cbb17782417e197b3846b77788a4426c5f13fee23458d0b975ff3ce116a8d"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/evidence/control-beam-2-slice.log": {
+      "bytes": 202,
+      "sha256": "f9a025d91e34e14e7b93b3e1317222f28d15c918f326321cb44e0e17ef14b23d"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/evidence/part-orientations.json": {
+      "bytes": 183496,
+      "sha256": "493eddfe90b9fee34f59e970875c97c9338950aca1892eb1f8fa94334c0b8e88"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/evidence/slice-commands.json": {
+      "bytes": 1283,
+      "sha256": "290ee50b31df8578ba836e68a26b2dad1b0897784efd7c116851f59fb0643bcd"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/images/control-beam-2-plate_1.png": {
+      "bytes": 4135,
+      "sha256": "3524d9dbca0aa2e6bce3584c4252db9ddb08111f0ceed78170d345a9fc48658f"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/images/control-beam-2-top_1.png": {
+      "bytes": 1416,
+      "sha256": "841e452a69b963d298ebdde83aca51cbe07bcb7fd95b3d553aed488e0ef6d6ba"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/inputs/control-beam-2.3mf": {
+      "bytes": 6973,
+      "sha256": "f35560c86435c2a5c4aedb2a14d13e157464970fc59bcbe39b6bb90242d019a2"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/oriented-stl/control-beam-2.stl": {
+      "bytes": 39484,
+      "sha256": "911abbdc720cad4bb52b9bc7c86dc717a97aa701a2c680061cc37900028241fc"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/profiles/filament.json": {
+      "bytes": 7742,
+      "sha256": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/profiles/machine.json": {
+      "bytes": 35585,
+      "sha256": "a178190f71e3a22488a4bcf459a0a4daf61bd51fc8fd51f2a562a8321215e519"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/profiles/process-supported.json": {
+      "bytes": 7939,
+      "sha256": "60f2933385ff1fab4d7e80f1c971dfac860c851060f77541c9185dfd1432708e"
+    },
+    "assemblies/R31-simple/manufacturing/A09-candidate/sliced-study/control-beam-2_review.gcode.3mf": {
+      "bytes": 511620,
+      "sha256": "fd23d1068e89466d252f23ffc943be80d3aca52d23d45b4971d17543505adc59"
+    },
     "assemblies/R31-simple/native/AgentDock_R31_A01_PostsBeamsPanels.f3d": {
       "bytes": 24219403,
       "sha256": "9f95bdd7065a61845cddcd47f1fce072c05860cdd9b9a12dec86f74d85cfe06f"
@@ -13360,6 +13508,10 @@
     "assemblies/R31-simple/native/AgentDock_R31_A08_IntegralBaseHalves.f3d": {
       "bytes": 23245265,
       "sha256": "965886cc684250933a9960e6cb1104baa41b73cd048a1f6d33c95e88f50d64a4"
+    },
+    "assemblies/R31-simple/native/AgentDock_R31_A09_LevelControls.f3d": {
+      "bytes": 23226518,
+      "sha256": "5f33b90176914b7c8240a35d881c72850afcb93f1369a8f73ce7f349f58943f8"
     },
     "assemblies/R31-simple/references/TL2201EEYA.pdf": {
       "bytes": 194052,
@@ -15214,16 +15366,16 @@
       "sha256": "9ef34488a9bd7a53e737b7dd2f88f3fac503e55b1e88e28c1f0f835303e334ae"
     },
     "registry/cloud-reopen-qa.json": {
-      "bytes": 24922,
-      "sha256": "cc0aab56948c4e3d5db70ea00af1375e48118c476f25007bd2095f1e6fcde15c"
+      "bytes": 26685,
+      "sha256": "e56a416cd506d08f801fc1e384c12d7122e449771872c055864d9a4179d083c7"
     },
     "registry/cloud-sync-plan.json": {
-      "bytes": 37295,
-      "sha256": "bf6afddadd4a02159df7bb9d067218775e2ab5c1e85eddd20764e9d8fc2b1176"
+      "bytes": 37537,
+      "sha256": "a9f6d1dd8fe0335f7f269668ea0117d32ebace85127bec019999fee233c7cce0"
     },
     "registry/current-design.json": {
-      "bytes": 2877,
-      "sha256": "f12f2978616fd7744a062977ac1924eff2b24244d90b383db7fad1e60393b6b9"
+      "bytes": 3170,
+      "sha256": "49e5ad3bf8a0cf226e2e3ff997d1d98b556d181b2c89047dd3af8a966c586907"
     },
     "registry/dispatcher-before-r29.py.txt": {
       "bytes": 74197,
@@ -15234,8 +15386,8 @@
       "sha256": "06f0ea5cb9a38f5d144741761bd2c12dc370ca33adebb1e501eb81355132fd34"
     },
     "registry/fusion-cloud-map.json": {
-      "bytes": 141346,
-      "sha256": "4291beeeb7d5af01cba405a5e6a0058b589e884e30e541bfc297044a721c9b11"
+      "bytes": 142279,
+      "sha256": "f892c9a73ad3890ab3ad1a7b07370129c7e13ceb5c995051e6d4030b00903c3c"
     },
     "registry/fusion-open-documents.json": {
       "bytes": 3,
@@ -15270,8 +15422,8 @@
       "sha256": "dbf072075a014e3f5ff0f4d7f962bff7b90ae1c376017128dfc10db83c526736"
     },
     "tools/AgentDockCAD/AgentDockCAD.py": {
-      "bytes": 35700,
-      "sha256": "6c539cd292445282fb761772dd16cee617171c63c14d8c4167f0a441f53940c4"
+      "bytes": 35975,
+      "sha256": "ca778ef98b53b293f8bfc1fb081e1ee5592647e6c300713afc463c3574d74ed0"
     },
     "tools/AgentDockCAD/lib/AgentDockR01.py": {
       "bytes": 74833,
@@ -15477,6 +15629,14 @@
       "bytes": 7622,
       "sha256": "c1ceded55297192aa4ec525bc0bf2123e5bdfac4a222c9f311c9c4069b819f23"
     },
+    "tools/AgentDockCAD/lib/r31_level_controls.py": {
+      "bytes": 7471,
+      "sha256": "5e632b2943dcae9dfa26acd8c400ec0ed1695a87d78c836289b3e8537e4f490a"
+    },
+    "tools/AgentDockCAD/lib/r31_main_ffc_probe.py": {
+      "bytes": 3813,
+      "sha256": "d3d0b20655b18c991a826e070bdd5794c1772a484832c4f69fe597009d418a34"
+    },
     "tools/AgentDockCAD/lib/r31_p06_samples.py": {
       "bytes": 9702,
       "sha256": "dbbb92f9c4da9e30eae50e3e73ce00a3c3054af3f0b39a272f8c0c1080e91e91"
@@ -15549,6 +15709,10 @@
       "bytes": 2246,
       "sha256": "e8f00cc6fc8e74d94742638a7da39ca1a00d4bd0a79c2e25a7f070fd2b6ffad3"
     },
+    "tools/check_r31_main_ffc.py": {
+      "bytes": 1602,
+      "sha256": "6c6f118ecb5fd0b1408716eb5e953274aa5e1d0484bf53bcb3f9d1b7413fac4d"
+    },
     "tools/check_r31_review.py": {
       "bytes": 1474,
       "sha256": "45867dcbf545ffb5f8404fd0c1544e57d9f948ae77a68e9d98213e3719e20b83"
@@ -15564,6 +15728,10 @@
     "tools/design_ffc_route.py": {
       "bytes": 6945,
       "sha256": "c09da76814ac60441d3db08dd9343c6689f4c2109df5021162ebf3c20301f94b"
+    },
+    "tools/design_r31_main_ffc.py": {
+      "bytes": 2468,
+      "sha256": "08ad3065a3e44beed79407dd586eae5cb3636f7456f23c1874e909ac7e82db01"
     },
     "tools/extract_harness_interfaces.py": {
       "bytes": 2154,
@@ -15612,6 +15780,10 @@
     "tools/prepare_r31_a08_print.py": {
       "bytes": 5488,
       "sha256": "514a2066411ba2d22b498ff945ecbd939ee1f8d9856f1c4678a3df5530483077"
+    },
+    "tools/prepare_r31_a09_print.py": {
+      "bytes": 5560,
+      "sha256": "2cf7d458ee456287c546f211986ea9c036d761e753ef5ea93ce1de6436a7e3d7"
     },
     "tools/prepare_s01_plates.py": {
       "bytes": 1865,

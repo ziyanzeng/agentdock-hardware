@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-29",
+  "cad_baseline": "R31-A09",
+  "procurement_status": "owner confirms neither cable ordered",
+  "status": "selected catalog parts; assembly and electrical qualification pending",
+  "parts": [
+    {
+      "id": "FFC30",
+      "link": "Main J13 → Voice A J1",
+      "mpn": "05-30-D-0152-A-4-06-4-G",
+      "digikey": "2073-05-30-D-0152-A-4-06-4-G-ND",
+      "url": "https://www.digikey.com/en/products/detail/gct/05-30-D-0152-A-4-06-4-G/26775920",
+      "conductors": 30,
+      "length_mm": 152,
+      "quantity": 1,
+      "unit_price_usd": 2.54,
+      "stock_observed": 480,
+      "manufacturer": "GCT",
+      "pitch_mm": 0.5,
+      "contact_faces": "opposite (Type D)",
+      "plating": "gold",
+      "terminal_thickness_mm": 0.3,
+      "terminal_thickness_tolerance_mm": 0.03,
+      "total_length_tolerance_mm": 3,
+      "exposed_conductor_mm": 4,
+      "support_strip_mm": 6,
+      "ordered": false,
+      "physical_validation": false
+    },
+    {
+      "id": "FFC10",
+      "link": "Voice A J9 → MIC-A J1",
+      "mpn": "05-10-D-0127-A-4-06-4-G",
+      "digikey": "2073-05-10-D-0127-A-4-06-4-G-ND",
+      "url": "https://www.digikey.com/en/products/detail/gct/05-10-D-0127-A-4-06-4-G/26775865",
+      "conductors": 10,
+      "length_mm": 127,
+      "quantity": 1,
+      "unit_price_usd": 1.51,
+      "stock_observed": 387,
+      "manufacturer": "GCT",
+      "pitch_mm": 0.5,
+      "contact_faces": "opposite (Type D)",
+      "plating": "gold",
+      "terminal_thickness_mm": 0.3,
+      "terminal_thickness_tolerance_mm": 0.03,
+      "total_length_tolerance_mm": 3,
+      "exposed_conductor_mm": 4,
+      "support_strip_mm": 6,
+      "ordered": false,
+      "physical_validation": false
+    }
+  ],
+  "live_price_stock_source": "DigiKey product-page UI observed 2026-10-29; can change",
+  "main_route_evidence": "../../cad/assemblies/R31-simple/evidence/H04/native-clearance.json",
+  "main_route_scope": "141,143,147,151 mm external samples clear; 155 mm interferes with control beam. 2 mm radius and 2..4 mm insertion per end are unmeasured design assumptions.",
+  "mic_route_scope": "Inherited 115,119,123,127 mm external samples; actual seating and signals not measured",
+  "references": [
+    "https://gct.co/files/drawings/gct-flat-flex-cable.pdf",
+    "https://gct.co/files/specs/gct-flat-flex-cables-spec_reva.pdF",
+    "../../components/prototype2/datasheets/Hirose-FH12.pdf"
+  ]
+}

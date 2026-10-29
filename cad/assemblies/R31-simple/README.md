@@ -1,10 +1,10 @@
-# R31 A08 — integral base halves and simple supports
+# R31 A09 — level controls and integral base halves
 
-[中文](README.zh-CN.md) · [Native Fusion](native/AgentDock_R31_A08_IntegralBaseHalves.f3d) · [PCB handoff](../../../releases/r31-controls-2026-10-29/README.md) · [Private cloud index](../../CLOUD_INDEX.md)
+[中文](README.zh-CN.md) · [Native Fusion](native/AgentDock_R31_A09_LevelControls.f3d) · [PCB handoff](../../../releases/r31-controls-2026-10-29/README.md) · [Private cloud index](../../CLOUD_INDEX.md)
 
-A08 is the current complete-device **digital review candidate**. The R31 LED/latching-switch PCB package was completed first in KiCad; the whole CAD assembly then adopted those saved STEP interfaces. Three slot boards were subsequently lowered another 6 mm at the owner's request. No new prototype, print job, keycap, fabrication order or physical acceptance is included.
+A09 is the current complete-device **digital review candidate**. The R31 LED/latching-switch PCB package was completed first in KiCad; the whole CAD assembly then adopted those saved STEP interfaces. Three slot boards were subsequently lowered another 6 mm; A09 also lowers the Master PCB 6 mm so all four controls are level. No new prototype, print job, keycap, fabrication order or physical acceptance is included.
 
-![Actual Fusion assembly](evidence/A08/assembly-iso.png)
+![Actual Fusion assembly](evidence/A09/assembly-iso.png)
 
 A08 corrects excessive fragmentation of the base. The complete 361.6 × 181.6 mm footprint exceeds the X1 Carbon 256 × 256 mm bed, so the base has only **two integral halves**. Each combines its floor, three walls, PCB standoffs and control posts. Two short floor-edge bumps locate the middle seam for bonding. The old underside splice is removed. Left/right print envelopes are 182.9 × 181.6 × 68 mm and 180.7 × 181.6 × 68 mm. Both upright local slices generate zero support paths.
 
@@ -16,7 +16,7 @@ The custom printed selector cams, return mechanisms, detector linkages, NFC catc
 
 | Assembly | Current construction |
 |---|---|
-| Controls | Three straight 8 × 12 mm columns integrated into the base halves; two 17 × 10 mm horizontal beams and one flat seam splice. Boards bear directly on the beams, with switch-lead clearance holes and two locating pins each. The Master board uses one simple raised land integral to its beam. |
+| Controls | Three straight 8 × 12 mm columns integrated into the base halves; two 17 × 10 mm horizontal beams and one flat seam splice. Boards bear directly on the beams, with switch-lead clearance holes and two locating pins each. All four boards share one seating height; A09 removes the Master raised land. |
 | Each flip display | One straight 3.8 × 48 mm vertical plate, one 3.85 × 20 mm vertical column, a bottom beam and a top beam. The top beam retains the functional leaf-release tongue and two locating pins. |
 | Hall sensor | Flat windowed backing and one horizontal shelf. Sensor, magnet and axis positions are retained. |
 | Magnetic index | Plain round D-bore hub with a rectangular magnet pocket. Bond the magnet in the pocket and the keyed hub to the shaft; separate cap and clamp hardware are removed. |
@@ -30,26 +30,29 @@ A07 removes the outboard clamp hubs from all three 60-tooth drum gears and delet
 
 The [current per-part manufacturing review](MANUFACTURING_REVIEW.md) records orientation, assembly necessity and remaining fits for all 133 printed bodies.
 
-## Three recessed slot switches
+## Four equally recessed switches
 
 Slot centers remain X60/180/300, switch center Y42; top cover Z72 mm. PCB bottom moves from Z67.4 to **Z61.4 mm**. Its nominal 1.6 mm upper face is therefore 9 mm below the cover. The aligned TL2201 supplier STEP places the large switch body top at Z71.495, about 0.505 mm below the cover; only the upper plunger projects above it.
 
-| Nominal relationship | Three slot panels | Master panel, unchanged |
+| Nominal relationship | Three slot panels | Master panel, lowered 6 mm in A09 |
 |---|---:|---:|
-| PCB bottom Z | 61.4 mm | 67.4 mm |
-| PCB upper-face recess | 9.0 mm | 3.0 mm |
-| Released tip above cover | 5.195 mm | 11.195 mm |
-| Tip above cover after 2.88 mm maximum specified stroke | 2.315 mm | 8.315 mm |
+| PCB bottom Z | 61.4 mm | 61.4 mm |
+| PCB upper-face recess | 9.0 mm | 9.0 mm |
+| Released tip above cover | 5.195 mm | 5.195 mm |
+| Tip above cover after 2.88 mm maximum specified stroke | 2.315 mm | 2.315 mm |
 
 Dimensions use the aligned native STEP and E-Switch drawing P010354 Rev H (8.5 mm body, 5.7 mm upper section, travel 2.50 ±0.38 mm). They are nominal geometry, not a completed tolerance stack. The 30.4 mm square openings remain for later keycap development. A future cap must conceal the base/PCB while preserving the full stroke and LED visibility; no cap geometry or print was made here.
 
-![Native Fusion section at Y42](evidence/A06/button-native-section-2.png)
 
 ## Electrical interfaces retained
 
 The assembly uses the checked R31 Voice A STEP at its original board datum and four R31 panel STEPs with the actual Slot/Master populations. Mainboard and MIC-A native files, all FFC coordinates/rotations/pin assignments and unrelated circuitry are unchanged. The first control column moves to X126–134 to clear Main J13; the MIC support opens on the left to clear its cable and finger space. No connector was moved to accommodate the frame.
 
 Three Slot panels fit one LED each; Master fits two. The white LED is the DigiKey-listed ROHM SMLMN2WB1CW1 0805 with AO3400A low-side drive and 3.3 kΩ limiting. The five LEDs add under 10 mA in the documented conservative screening and fit the existing 80 mA extension planning allocation. See the [power evidence](../../../releases/r31-controls-2026-10-29/ENGINEERING.md) for assumptions and the unresolved old whole-device load estimate.
+
+![A09 level controls, front elevation](evidence/A09/controls-front.png)
+
+A09 changes only the Master panel placement and right control beam. Native changed-solid, switch-travel and downward harness-reserve checks are clear. The changed beam was re-sliced without generated support; 132 unchanged printed bodies inherit their prior records.
 
 ## Checks actually performed
 
@@ -75,3 +78,5 @@ The design remains a nominal CAD candidate. Adhesive choice/strength, tall-plate
 ## Preserved iteration record
 
 A01 exposed plate/motor, column/leaf and magnet-cap collisions. A02 corrected static interference. A03 consolidated supports but exposed cover/beam and retained index-clamp collisions. A04 removed those conflicts; connector-space review then found two blocked FFC exits. A05 clears those exits. A06 incorporates the owner's deeper three-slot PCB placement. A07 flattens the drum-gear outer face and removes clamp fasteners. A08 restores two integral base halves at the owner's correction, retaining only short locating bumps and a bonded central seam. Every named native and executed source is retained outside the current assembly. Earlier P05 physical feedback was negative; P06 is a withdrawn preliminary study and must not be treated as a current prototype instruction.
+
+A09 [FFC selection](../../../releases/r31-controls-2026-10-29/FFC_SELECTION.md) specifies GCT 30-way 152 mm and 10-way 127 mm cables, one each. H04 records the new main-route native clearance and self-clearance study; both cables remain unpurchased and physically unqualified.

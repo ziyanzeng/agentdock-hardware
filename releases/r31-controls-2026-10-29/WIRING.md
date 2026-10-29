@@ -8,11 +8,11 @@ Read from the four saved PCB designs: 40 FFC pin pairs and 20 pin pairs across f
 
 ## Two FFC links
 
-Main J13–Voice A J1 uses 30 conductors at 0.5 mm pitch; Voice A J9–MIC-A J1 uses 10 at 0.5 mm pitch. Each conductor must preserve the numbered connections below. The ordered MPNs, lengths and contact-face types are not yet confirmed; historical candidates are not receipt records.
+Main J13–Voice A J1 uses 30 conductors at 0.5 mm pitch; Voice A J9–MIC-A J1 uses 10 at 0.5 mm pitch. Each conductor must preserve the numbered connections below. The owner confirms neither cable is ordered. The selected GCT parts and current route assumptions are in [FFC selection](FFC_SELECTION.md).
 
 Earlier work proposed opposite-face contact candidates and identified a reversal risk for same-face cables in these interfaces. Establish conductor identity with the cable disconnected, then verify insertion against connector pin numbers; the folded shape does not prove identity. Multiple ground contacts are already connected on the boards, so testing a seated cable cannot independently establish every ground conductor position.
 
-The complete main–Voice route is not accepted; existing evidence does not establish reach for the historical 127 mm candidate. The MIC 115–127 mm external route is a nominal space study; engagement, bend radius and actual retention remain unmeasured. Old A38 module-removal and added cable-holder suggestions are superseded by A08 and the owner’s no-holder instruction.
+A09 main-route samples at 141/143/147/151 mm external length clear the assembly for the selected 152 mm cable. MIC retains the 115–127 mm external study for the selected 127 mm cable. Engagement, bend behavior, retention and electrical continuity remain unmeasured. Old A38 module-removal and cable-holder suggestions are superseded by the current integral base and the owner’s no-holder instruction.
 
 ## FFC30: mainboard J13 → voice-a J1
 

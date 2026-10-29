@@ -61,4 +61,4 @@ For current editable sources, open repository `pcb/r31/panel/panel.kicad_pro` or
 
 Digital checks do not establish button fit, LED brightness, harness correctness, FFC continuity, power under firmware load or manufacturing yield. Five LEDs fit the existing extension planning budget by calculation; the whole device still requires physical current measurement. Continue the complete CAD revision using straight posts, beams and plates before any further prototype work.
 
-The [current pin-by-pin wiring table](WIRING.md) covers both FFCs and all four five-conductor panel harnesses. Ordered FFC specifications and physical results remain unconfirmed. This assembly reference is outside the pure Gerber TA ZIP.
+The [current pin-by-pin wiring table](WIRING.md) covers both FFCs and all four five-conductor panel harnesses. The owner confirms neither FFC is ordered; [selected DigiKey parts](FFC_SELECTION.md) are now recorded. Physical results remain unconfirmed. This assembly reference is outside the pure Gerber TA ZIP.

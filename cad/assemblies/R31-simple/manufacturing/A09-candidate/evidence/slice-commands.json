@@ -1,0 +1,30 @@
+[
+  {
+    "code": "control-beam-2",
+    "command": [
+      "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+      "--datadir",
+      "/tmp/agentdock-r31-a09-review-config",
+      "--debug",
+      "2",
+      "--load-settings",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A09-candidate/profiles/machine.json;/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A09-candidate/profiles/process-supported.json",
+      "--load-filaments",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A09-candidate/profiles/filament.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--arrange",
+      "0",
+      "--orient",
+      "0",
+      "--slice",
+      "0",
+      "--outputdir",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A09-candidate/evidence/cli-output/control-beam-2",
+      "--export-3mf",
+      "control-beam-2_review.gcode.3mf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A09-candidate/inputs/control-beam-2.3mf"
+    ],
+    "returncode": 0
+  }
+]

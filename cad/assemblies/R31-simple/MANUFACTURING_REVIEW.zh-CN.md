@@ -1,10 +1,10 @@
-# A08 逐件制造审阅
+# A09 逐件制造审阅
 
 [English](MANUFACTURING_REVIEW.md)
 
 当前 133 个打印实体；下表逐一对应 Fusion 实体、已选方向和实际切片代表。几何未变的件继承 A06 记录，惰轮改平放，A07 更新三只大齿轮，A08 替换两个底座并删去十个独立件。全部当前方向都未生成 Support 类型路径。桥接路径不等于支撑，切片没有证明桥接质量、尺寸配合或受力。
 
-[完整方向／哈希／切片关联](manufacturing/A08-candidate/evidence/part-orientations.json)
+[完整方向／哈希／切片关联](manufacturing/A09-candidate/evidence/part-orientations.json)
 
 配置：X1 Carbon、PLA、0.4 mm 喷嘴、0.16 mm 层高、四圈墙、纹理 PEI；自动支撑启用以暴露悬空需求。记录中的 support_used 字段只反映启用设置，实际结论来自 Support 路径数和支撑用时。未连接打印机，没有发送打印或制作 prototype。
 
@@ -142,7 +142,7 @@
 | R31-P105 | `AD-R30A34_BASE_L:1/BASE_L` | base | 182.90 × 181.60 × 68.00 | 0, 0, 1 | base-L | 0 |
 | R31-P106 | `AD-R30A34_BASE_R:1/BASE_R` | base | 180.70 × 181.60 × 68.00 | 0, 0, 1 | base-R | 0 |
 | R31-P117 | `AD-R31_CONTROL_BEAM_1:1/CONTROL_BEAM_1` | beam | 149.90 × 17.00 × 11.80 | 0, 0, 1 | R31-P117 | 0 |
-| R31-P118 | `AD-R31_CONTROL_BEAM_2:1/CONTROL_BEAM_2` | beam | 175.90 × 17.00 × 17.80 | 0, 0, 1 | R31-P118 | 0 |
+| R31-P118 | `AD-R31_CONTROL_BEAM_2:1/CONTROL_BEAM_2` | beam | 175.90 × 17.00 × 11.80 | 0, 0, 1 | control-beam-2 | 0 |
 | R31-P119 | `AD-R31_CONTROL_BEAM_GLUE_SPLICE:1/CONTROL_BEAM_GLUE_SPLICE` | splice | 30.00 × 17.00 × 3.00 | 0, 0, 1 | R31-P119 | 0 |
 | R31-P120 | `AD-R31_FLIP_LEFT_PLATE_1:1/FLIP_LEFT_PLATE_1` | flipleft | 48.00 × 142.00 × 3.80 | 1, 0, 0 | R31-P120 | 0 |
 | R31-P121 | `AD-R31_FLIP_RIGHT_COLUMN_1:1/FLIP_RIGHT_COLUMN_1` | flipright | 20.00 × 142.00 × 3.85 | 1, 0, 0 | R31-P121 | 0 |
@@ -170,3 +170,5 @@
 | R31-P143 | `AD-R31_NFC_CARD_3:1/NFC_CARD_3` | nfccard | 32.00 × 60.00 × 3.00 | 0, 1, 0 | R31-P137 | 0 |
 
 底座装配：两半平放在同一平面，中缝两个 6 mm 宽、2.2 mm 外伸的底缘凸点进入开边缺口，标称两侧各 0.2 mm 让位、端面 0.25 mm 让位；定位后粘接一条中缝。底板、侧壁、PCB 支柱和按钮立柱一体打印，原底部拼板删除。实际胶种、收缩及配合仍需实测。
+
+A09 删除 Master 垫高台；右控制梁重新切片 20.0 g、支撑路径零。其余 132 个打印实体沿用未变几何证据。

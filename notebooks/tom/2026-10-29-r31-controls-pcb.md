@@ -63,3 +63,14 @@ The left/right envelopes are 182.9 × 181.6 × 68 mm and 180.7 × 181.6 × 68 mm
 ## R31 wiring handoff
 
 Read 60 pin pairs from the current saved mainboard, Voice A, MIC-A and panel PCBs into WIRING documents, a machine-readable map and an untested CSV. Two FFCs account for 40 pairs; four panel harnesses add 20. Preserve Voice pins 2/24 as NC and pin 14 as the intentional PRESENT_N ground strap. Panel wiring follows pin numbers rather than apparent left/right order. No PCB edit, repeated DRC or change to the pure Gerber TA ZIP occurred. Historical FFC candidates do not establish ordered specifications; the owner has been asked for actual MPN/length/contact-face data. Actual routing and continuity remain dependent on those specifications and hardware.
+
+
+## A09 control leveling and FFC selection
+
+The owner found the Master/voice button higher than the three selectors in A08. A09 lowers the entire Master PCB by 6 mm and removes its raised land from the right straight control beam. All four PCB bottoms are now Z61.4 mm; released switch tips are Z77.195 mm, 5.195 mm above the Z72 cover. Other geometry and all native PCB/FFC interfaces remain unchanged. Actual Fusion front and assembly views were inspected; changed-solid, travel and plug reserves are clear. The changed beam's local slice uses no support; the other 132 printed bodies inherit their prior records.
+
+The separately named A09 native was saved locally and, after the owner's explicit destination approval, synchronized to private AgentDock → CAD Review → 01_Current_Assembly. Cloud v1 reports complete; a cloud reopen matches the local solid summaries and inherited mesh with no hidden geometry. The registry records SHA-256 and cloud identity. Review documents were closed.
+
+The owner corrected the earlier FFC inventory assumption: neither cable is ordered, and selection must follow the design. Selected GCT 05-30-D-0152-A-4-06-4-G (30-way, 152 mm) and 05-10-D-0127-A-4-06-4-G (10-way, 127 mm), one each; both use opposite-face gold contacts and 0.5 mm pitch. Live DigiKey prices were $2.54/$1.51 and stock 480/387. Main-route native checks clear four external-length samples 141/143/147/151 mm; the 155 mm sample collides with a beam and is rejected. A coarse-box front-wall false positive resolves with a finer conservative grid. Nonlocal strip self-clearance passes. MIC retains the existing 115–127 mm study. Insertion, R2 mm main-cable bending, retention and actual electrical signals remain physical qualifications. No order, new prototype, print or TA message occurred; the pure Gerber ZIP is unchanged.
+
+[Selection and sources](../../releases/r31-controls-2026-10-29/FFC_SELECTION.md) · [Current A09 native evidence](../../cad/assemblies/R31-simple/evidence/A09/) · [Main FFC H04 evidence](../../cad/assemblies/R31-simple/evidence/H04/)

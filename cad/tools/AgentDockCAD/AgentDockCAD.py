@@ -29,6 +29,12 @@ def run_mode(mode):
   A.APP.userInterface.messageBox('AgentDock CAD: '+str(CAD)+'\nOpen documents: '+str(A.APP.documents.count)+'\nChoose an explicit operation in cad/operation.txt. No design changed.');return
  if mode=='r29_r31_print_audit':
   load('r31_print_audit').run(globals());return
+ if mode=='r29_r31_level_controls':
+  load('r31_level_controls').run(globals());return
+ if mode=='r29_r31_level_controls_finalize':
+  load('r31_level_controls').finalize(globals());return
+ if mode=='r29_r31_main_ffc_probe':
+  load('r31_main_ffc_probe').run(globals());return
  if mode=='r29_r31_flat_gears':
   load('r31_flat_gears').run(globals());return
  if mode=='r29_r31_flat_gears_finalize':
