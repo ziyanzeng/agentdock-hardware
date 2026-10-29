@@ -1,0 +1,87 @@
+{
+  "team": 17,
+  "revision": "R31",
+  "date": "2026-10-29",
+  "scope": "incremental bare-PCB submission",
+  "unique_designs": 2,
+  "total_required_bare_pcbs": 5,
+  "boards": [
+    {
+      "id": "B02",
+      "purpose": "VoiceA_Controls",
+      "qty": 1,
+      "size": "60x60mm",
+      "layers": 4,
+      "silk": "TEAM17\nB02 R31\n20261029",
+      "fabrication_zip": "Team17_B02_VoiceA_Controls_R31_60x60mm_4Layer_QTY1_Gerbers_Drill.zip",
+      "native_files_sha256": {
+        "pcb/r31/voice-a/voice-a.kicad_pcb": "c08dc93acceed0944e5bf4fe01222da584921e03c9553ab1eecadec1f225b688",
+        "pcb/r31/voice-a/voice-a.kicad_sch": "9f94ce711149cf97928d862c79028cdd3d49b83db07e3d4074f62bcdf5c8e5c0",
+        "pcb/r31/voice-a/voice-a.kicad_pro": "8a5e0c97905dd8e6c5fe35bac7ec072b67abe3c32282946233f7ccc1ab4f0609"
+      },
+      "gerber_and_drill_sha256": {
+        "voice-a-B_Cu.gbl": "fb0814584f9e58d943e7421127c0604183fb821f73188d9b4d71f580219943c9",
+        "voice-a-B_Mask.gbs": "8c3c4abdf6fa807ab4e521685617735b8682a20d5d9ddab59853302222dd755a",
+        "voice-a-B_Silkscreen.gbo": "90cd17bfcf7eebb61a2e54ed533042a0d4ee5dd8f1d040bd68a7e1219c45d8fe",
+        "voice-a-Edge_Cuts.gm1": "edf1f510ce3a4636bff733ab8666f708571a13f5cc48d4a031b1a75fe6b17178",
+        "voice-a-F_Cu.gtl": "c63abde3cc683a301fef54235d1a11e64601c196f5d5496fa0890292419ff199",
+        "voice-a-F_Mask.gts": "93bde5e9759ee3887e3c5da4f9e29cb4f5ed9bec5d400c3a61d785b1eb448181",
+        "voice-a-F_Silkscreen.gto": "e61aec1bafe4dc5bbb2fae49bbc02924d8916600a0c4e947ad3fcfe24daf1c7a",
+        "voice-a-GND.g1": "a3a1767da1a1f19d3a22979f806e4ce932d0b3889ee8e790afa935f2ce619920",
+        "voice-a-NPTH.drl": "9d80b49ad907a85115638b8623b351343e3b5c6c81b4711d61f32c80ae6fb4e8",
+        "voice-a-PTH.drl": "2400460475431232b5f35c7c2b295dbf3c6190a32dddf9c9049257ed2ab22cee",
+        "voice-a-Power_Signals.g2": "bd22529066e94e53752b94717e9c6f69081d55046205502856e0c3d21e214bde"
+      },
+      "drc_violations": 0,
+      "unconnected": 0,
+      "cli_explicit_no_connect_parity_warnings": 9,
+      "numbered_pads_matched": 218,
+      "only_silkscreen_changed_since_R31_commit": true,
+      "all_other_fabrication_layers_equal_ignoring_export_date": true
+    },
+    {
+      "id": "B05",
+      "purpose": "LatchedButton_LED_Panel",
+      "qty": 4,
+      "size": "30x30mm",
+      "layers": 2,
+      "silk": "TEAM17 B05 R31",
+      "fabrication_zip": "Team17_B05_LatchedButton_LED_Panel_R31_30x30mm_2Layer_QTY4_Gerbers_Drill.zip",
+      "native_files_sha256": {
+        "pcb/r31/panel/panel.kicad_pcb": "86573aa7d319b9a2c4b4646c84657670451b8a40541bad466c8ce7a7afe296ca",
+        "pcb/r31/panel/panel.kicad_sch": "466acd04e7c8db85c79556a18510f42a2f9b4708df8aaad54a2f8cfb445d1b2b",
+        "pcb/r31/panel/panel.kicad_pro": "2f01f0e42101c4bea31d752eb6c6d68cd30f1aa33a4e1fb9ca7df18799f54057"
+      },
+      "gerber_and_drill_sha256": {
+        "panel-B_Cu.gbl": "f75c5a0d677ad27a8b3eefa4e77887cad12b914badd7286d7a602862efc72bf2",
+        "panel-B_Mask.gbs": "1de42cb5005612264775b4a65d69b1f1397a23ef08dbbd0e76e91aac4151feb8",
+        "panel-B_Silkscreen.gbo": "69cfcdfd085ba04948fcae2b2a23892a37cdc3d16adf39f1bce3fc2f9aaa09ac",
+        "panel-Edge_Cuts.gm1": "e620beaeb7c4b918dab60ab8b2576edb0d42291f2702d85edf997f58391dd049",
+        "panel-F_Cu.gtl": "96340a97e83f694b40f17409760561685edbca6105693fba1290b3205623edbb",
+        "panel-F_Mask.gts": "23a0707cc8b0b0f3495cd9a8506ffd7244ad3e221a732cd006db629c2276f1a4",
+        "panel-F_Silkscreen.gto": "624b8845fa573874cd9e5c24f58f1dc937911a5713d3749feeb3f2c5b7cb1ea3",
+        "panel-NPTH.drl": "c8718b7268dd91c745e8614a22fd6669f85c99e15aa2422a7aaa419606caa2e7",
+        "panel-PTH.drl": "53dccea2b96d8c55891176a09622999830fd5d0ed102360b476e75eceee8e63e"
+      },
+      "drc_violations": 0,
+      "unconnected": 0,
+      "cli_explicit_no_connect_parity_warnings": 4,
+      "numbered_pads_matched": 33,
+      "only_silkscreen_changed_since_R31_commit": true,
+      "all_other_fabrication_layers_equal_ignoring_export_date": true
+    }
+  ],
+  "excluded": [
+    "Mainboard",
+    "MIC-A",
+    "Hall sensor boards",
+    "Voice C",
+    "CAD print parts"
+  ],
+  "source_base_commit": "f11f9c019ad5788cae0535789d31cf437cacccec",
+  "source_state": "base plus two silkscreen text edits; identified by file hashes",
+  "gui_review": "Native KiCad text editing and PCB inspection; refreshed Gerber silk/mask/outline inspection",
+  "physical_tests_passed": false,
+  "ta_message_sent": false,
+  "fabrication_order_placed": false
+}

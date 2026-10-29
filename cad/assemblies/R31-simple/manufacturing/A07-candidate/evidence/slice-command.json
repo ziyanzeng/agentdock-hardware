@@ -1,0 +1,27 @@
+{
+  "command": [
+    "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+    "--datadir",
+    "/tmp/agentdock-r31-a07-review-config",
+    "--debug",
+    "2",
+    "--load-settings",
+    "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A07-candidate/profiles/machine.json;/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A07-candidate/profiles/process-supported.json",
+    "--load-filaments",
+    "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A07-candidate/profiles/filament.json",
+    "--curr-bed-type",
+    "Textured PEI Plate",
+    "--arrange",
+    "0",
+    "--orient",
+    "0",
+    "--slice",
+    "0",
+    "--outputdir",
+    "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A07-candidate/evidence/cli-output/drum-flat",
+    "--export-3mf",
+    "drum-flat_review.gcode.3mf",
+    "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A07-candidate/inputs/drum-flat.3mf"
+  ],
+  "returncode": 0
+}

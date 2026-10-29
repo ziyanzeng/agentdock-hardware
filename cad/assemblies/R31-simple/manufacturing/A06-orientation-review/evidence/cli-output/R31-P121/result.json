@@ -1,0 +1,51 @@
+{
+    "error_string": "Success.",
+    "export_time": 271,
+    "layer_height": 0.1599999964237213,
+    "plate_index": 0,
+    "prepare_time": 3,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 163.13330078125,
+                "Bridge": 197.4305877685547,
+                "Brim": 100.25690460205078,
+                "Custom": 561.1488647460938,
+                "Flush": 29.0,
+                "Gap infill": 0.61277836561203,
+                "Inner wall": 460.42242431640625,
+                "Internal solid infill": 957.0687866210938,
+                "Outer wall": 234.2476806640625,
+                "Overhang wall": 0.08320067822933197,
+                "Sparse infill": 379.0169372558594,
+                "Top surface": 196.20281982421875,
+                "Travel": 61.57806396484375,
+                "Undefined": 46.233924865722656
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 10.181004524230957,
+                    "total_used_g": 10.181004524230957
+                }
+            ],
+            "generate_support_material_time": 1,
+            "id": 1,
+            "infill_time": 19,
+            "layer_filament_change": 0,
+            "main_predication": 2720.81787109375,
+            "make_perimeters_time": 12,
+            "obj_cached_cnt": 0,
+            "sliced_time": 77,
+            "sliced_time_with_cache": 40,
+            "total_predication": 3324.59228515625,
+            "triangle_count": 400,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 25.0,
+    "wall_loops": 4
+}

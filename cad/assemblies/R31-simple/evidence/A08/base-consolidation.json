@@ -1,0 +1,138 @@
+{
+  "revision": "R31-A08",
+  "halves": [
+    {
+      "side": "L",
+      "path": "AD-R30A34_BASE_L:1",
+      "merged_components": [
+        "AD-R31_FRONT_WALL_L",
+        "AD-R31_REAR_WALL_L",
+        "AD-R31_LEFT_WALL",
+        "AD-R31_CONTROL_POST_1"
+      ],
+      "bounds_mm": {
+        "min": [
+          -0.8000000000000002,
+          -0.8,
+          0.0
+        ],
+        "max": [
+          182.10000000000002,
+          180.79999999999998,
+          68.0
+        ]
+      },
+      "volume_mm3": 216005.3387384488,
+      "faces": 51,
+      "solid": true,
+      "lumps": 1,
+      "stl": "assemblies/R31-simple/evidence/A08/base-L.stl",
+      "stl_sha256": "7702a788622948f6222d92b12cc7695e8657d6ac3b0257ce1b9aa23390faa1b1"
+    },
+    {
+      "side": "R",
+      "path": "AD-R30A34_BASE_R:1",
+      "merged_components": [
+        "AD-R31_FRONT_WALL_R",
+        "AD-R31_REAR_WALL_R",
+        "AD-R31_RIGHT_WALL",
+        "AD-R31_CONTROL_POST_2",
+        "AD-R31_CONTROL_POST_3"
+      ],
+      "bounds_mm": {
+        "min": [
+          180.09999999999997,
+          -0.8000000000000007,
+          0.0
+        ],
+        "max": [
+          360.79999999999995,
+          180.79999999999998,
+          68.0
+        ]
+      },
+      "volume_mm3": 219956.53033947147,
+      "faces": 37,
+      "solid": true,
+      "lumps": 1,
+      "stl": "assemblies/R31-simple/evidence/A08/base-R.stl",
+      "stl_sha256": "8e9f15fd023881ffe2dae464801910ed3a256a8682eeb6351ccc4c2073edc237"
+    }
+  ],
+  "removed_components": [
+    "AD-R31_FRONT_WALL_L:1",
+    "AD-R31_REAR_WALL_L:1",
+    "AD-R31_LEFT_WALL:1",
+    "AD-R31_CONTROL_POST_1:1",
+    "AD-R31_FRONT_WALL_R:1",
+    "AD-R31_REAR_WALL_R:1",
+    "AD-R31_RIGHT_WALL:1",
+    "AD-R31_CONTROL_POST_2:1",
+    "AD-R31_CONTROL_POST_3:1",
+    "AD-R31_FLOOR_GLUE_SPLICE:1"
+  ],
+  "body_count_delta": -10,
+  "printed_body_count": 133,
+  "metal_component_instances": 30,
+  "whole_base_plan_mm": [
+    361.6,
+    181.6
+  ],
+  "bed_plan_mm": [
+    256,
+    256
+  ],
+  "alignment": {
+    "type": "two short rectangular floor-edge bumps",
+    "positions_y_mm": [
+      35,
+      145
+    ],
+    "male_projection_from_left_edge_mm": 2.2,
+    "male_width_mm": 6,
+    "male_height_mm": 3,
+    "nominal_seam_gap_mm": 0.2,
+    "socket_lateral_clearance_per_side_mm": 0.2,
+    "socket_end_clearance_mm": 0.25,
+    "z_alignment": "Place both flat bottoms on a common flat surface while bonding"
+  },
+  "assembly": "Bring the two integral base halves together along X and bond the single middle seam.",
+  "unaffected_geometry_summary_equal": true,
+  "retained_meshes_equal": true,
+  "static_hits": [],
+  "assembly_offsets": [
+    {
+      "right_offset_x_mm": 0,
+      "intersection_mm3": 0.0
+    },
+    {
+      "right_offset_x_mm": 0.2,
+      "intersection_mm3": 0.0
+    },
+    {
+      "right_offset_x_mm": 0.5,
+      "intersection_mm3": 0.0
+    },
+    {
+      "right_offset_x_mm": 1,
+      "intersection_mm3": 0.0
+    },
+    {
+      "right_offset_x_mm": 2,
+      "intersection_mm3": 0.0
+    },
+    {
+      "right_offset_x_mm": 3,
+      "intersection_mm3": 0.0
+    },
+    {
+      "right_offset_x_mm": 5,
+      "intersection_mm3": 0.0
+    },
+    {
+      "right_offset_x_mm": 10,
+      "intersection_mm3": 0.0
+    }
+  ],
+  "physical_validation": false
+}

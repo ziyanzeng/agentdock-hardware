@@ -1,0 +1,49 @@
+{
+  "file": "assemblies/R31-simple/manufacturing/A07-candidate/sliced-study/drum-flat_review.gcode.3mf",
+  "sha256": "ae987805d515e79de30201613a46682c415715d915a0ff6de7547711cf5d2abe",
+  "gcode_sha256": "98e60e7def70560cac84e536cdd8e73603741c248f6fe714d824b19a9f37d273",
+  "md5_verified": true,
+  "profiles": {
+    "printer_model": "Bambu Lab X1 Carbon",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "filament_type": [
+      "PLA"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.16",
+    "enable_support": "1"
+  },
+  "object_count": 1,
+  "print_seconds": 2575,
+  "grams": 7.18,
+  "support_used": "true",
+  "extrusion_width_bounds_mm": [
+    [
+      94.09,
+      92.09,
+      0.2
+    ],
+    [
+      161.91,
+      159.91,
+      3.88
+    ]
+  ],
+  "exclude_region_clear": true,
+  "role_path_counts": {
+    "Brim": 4267,
+    "Inner wall": 16512,
+    "Outer wall": 6310,
+    "Bottom surface": 302,
+    "Internal solid infill": 3734,
+    "Top surface": 268,
+    "Gap infill": 278
+  },
+  "extrusion_z_plane_count": 24,
+  "physical_validation": false,
+  "support_feature_seconds": 0,
+  "support_path_count": 0,
+  "warnings": ""
+}

@@ -1,0 +1,152 @@
+{
+  "changed": [
+    {
+      "slot": 1,
+      "path": "AD-R19_GEAR_DRUM_S1:1",
+      "old_faces": 379,
+      "new_faces": 366,
+      "old_volume_mm3": 6362.511509059976,
+      "new_volume_mm3": 5612.514368475481,
+      "old_bounds_mm": {
+        "min": [
+          1.5499999999999976,
+          96.00239496406206,
+          75.4347187672243
+        ],
+        "max": [
+          11.0,
+          157.9976050359379,
+          137.4299288391001
+        ]
+      },
+      "new_bounds_mm": {
+        "min": [
+          7.124895623377543,
+          96.00239496406206,
+          75.4347187672243
+        ],
+        "max": [
+          11.0,
+          157.9976050359379,
+          137.4299288391001
+        ]
+      },
+      "broad_face_x_mm": 7.124895623377543,
+      "remaining_axial_bore_length_mm": 3.875104376622457,
+      "outer_tooth_region_volume_mm3": [
+        5300.427735513649,
+        5300.427735513649
+      ],
+      "change_is_intersection_with_halfspace": true,
+      "bearing_neck_preserved": true,
+      "retention": "D bore transmits torque; adhesive supplies axial retention; physical qualification pending",
+      "stl": "assemblies/R31-simple/evidence/A07/drum-gear-S1.stl",
+      "stl_sha256": "c90e34f9b134defcfa5463aaec1ae7438d5934d12b4fb7084a29cd3a207b15fc"
+    },
+    {
+      "slot": 2,
+      "path": "AD-R19_GEAR_DRUM_S2:1",
+      "old_faces": 379,
+      "new_faces": 366,
+      "old_volume_mm3": 6362.511509059942,
+      "new_volume_mm3": 5612.5143684754485,
+      "old_bounds_mm": {
+        "min": [
+          121.55000000000001,
+          96.00239496406206,
+          75.4347187672243
+        ],
+        "max": [
+          130.99999999999997,
+          157.9976050359379,
+          137.4299288391001
+        ]
+      },
+      "new_bounds_mm": {
+        "min": [
+          127.12489562337757,
+          96.00239496406206,
+          75.4347187672243
+        ],
+        "max": [
+          130.99999999999997,
+          157.9976050359379,
+          137.4299288391001
+        ]
+      },
+      "broad_face_x_mm": 127.12489562337757,
+      "remaining_axial_bore_length_mm": 3.875104376622403,
+      "outer_tooth_region_volume_mm3": [
+        5300.427735513616,
+        5300.427735513616
+      ],
+      "change_is_intersection_with_halfspace": true,
+      "bearing_neck_preserved": true,
+      "retention": "D bore transmits torque; adhesive supplies axial retention; physical qualification pending",
+      "stl": "assemblies/R31-simple/evidence/A07/drum-gear-S2.stl",
+      "stl_sha256": "c758b629da1dcd957740b67a629bae21ef6eda62edbb678e88f50578bb687a82"
+    },
+    {
+      "slot": 3,
+      "path": "AD-R19_GEAR_DRUM_S3:1",
+      "old_faces": 379,
+      "new_faces": 366,
+      "old_volume_mm3": 6362.5115090599265,
+      "new_volume_mm3": 5612.514368475449,
+      "old_bounds_mm": {
+        "min": [
+          241.55,
+          96.00239496406206,
+          75.4347187672243
+        ],
+        "max": [
+          251.0,
+          157.9976050359379,
+          137.4299288391001
+        ]
+      },
+      "new_bounds_mm": {
+        "min": [
+          247.12489562337754,
+          96.00239496406206,
+          75.4347187672243
+        ],
+        "max": [
+          251.0,
+          157.9976050359379,
+          137.4299288391001
+        ]
+      },
+      "broad_face_x_mm": 247.12489562337754,
+      "remaining_axial_bore_length_mm": 3.8751043766224598,
+      "outer_tooth_region_volume_mm3": [
+        5300.42773551362,
+        5300.42773551362
+      ],
+      "change_is_intersection_with_halfspace": true,
+      "bearing_neck_preserved": true,
+      "retention": "D bore transmits torque; adhesive supplies axial retention; physical qualification pending",
+      "stl": "assemblies/R31-simple/evidence/A07/drum-gear-S3.stl",
+      "stl_sha256": "a0d2b57ed68607b3d07929496657f46667681b438396722eb71c74b6fe2201fc"
+    }
+  ],
+  "removed": [
+    "AD-R19_DRUM_CLAMP_SCREW_S1:1",
+    "AD-R19_DRUM_CLAMP_NUT_S1:1",
+    "AD-R19_DRUM_CLAMP_SCREW_S2:1",
+    "AD-R19_DRUM_CLAMP_NUT_S2:1",
+    "AD-R19_DRUM_CLAMP_SCREW_S3:1",
+    "AD-R19_DRUM_CLAMP_NUT_S3:1"
+  ],
+  "unaffected_geometry_summary_equal": true,
+  "retained_meshes_equal": true,
+  "no_added_material": true,
+  "printable_body_count": 143,
+  "metal_component_instances": 30,
+  "physical_validation": false,
+  "open_checks": [
+    "D-bore printed fit",
+    "adhesive axial retention and debond service",
+    "torque, creep and flip dynamics"
+  ]
+}

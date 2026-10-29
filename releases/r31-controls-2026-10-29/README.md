@@ -2,7 +2,11 @@
 
 [中文](README.zh-CN.md)
 
+**Current TA submission:** [Team17 R31 incremental ZIP](../../submissions/Team17_R31_B02-QTY1_B05-QTY4_Controls_Incremental_20261029.zip). It contains only B02 Voice A ×1 and B05 button/LED panel ×4. Both native boards and exported silkscreens carry TEAM17, board ID and R31. The older full/source ZIPs in this directory are retained as pre-label historical snapshots; use the linked incremental ZIP for this submission.
+
 This package replaces the printed latch mechanism with commercial TL2201EEYA switches and adds five white SMD status LEDs on four identical panel PCBs. It contains the saved KiCad 10.0.6 sources, fabrication outputs, assembly BOM, PDFs, STEP models and actual digital review evidence. It is ready for TA review; no order, fabrication, soldering, physical test or complete enclosure acceptance is recorded.
+
+See the [controls/indicator contract](INTERACTION.md) for LED timing, contact/Schmitt polarity, frozen recording targets and manual restart. These are firmware acceptance requirements, not passed physical tests.
 
 ## Boards to make
 
@@ -13,7 +17,7 @@ This package replaces the printed latch mechanism with commercial TL2201EEYA swi
 
 Voice A copper order is F.Cu / GND / Power_Signals / B.Cu. Panel order is F.Cu / B.Cu. Gerbers and separate plated/non-plated Excellon drill files are included. Drill maps and reports are in `fabrication/`. Use the manufacturer's normal stack-up consistent with the specified layer count and finished thickness; no controlled-impedance requirement is introduced. Quantity in this table means installed boards per device; supplier minimum order quantities are separate.
 
-Mainboard and MIC-A are included in the native source archive only as unchanged interface references. They are not new boards to order in this package. Their PCB, schematic and project hashes match the Prototype 2 source commit `03ce694616a7f1f797079bf53010b97a1a297e06`. Every FFC connector's location, orientation and pin meaning is preserved. The Voice A bottom footer retains the source revision/date; the new top legend **R31 VOICE A**, file hashes and this package identify this revision.
+Mainboard and MIC-A are included in the native source archive only as unchanged interface references. They are not new boards to order in this package. Their PCB, schematic and project hashes match the Prototype 2 source commit `03ce694616a7f1f797079bf53010b97a1a297e06`. Every FFC connector's location, orientation and pin meaning is preserved. The current Voice A footer is **TEAM17 / B02 R31 / 20261029**; the panel legend is **TEAM17 B05 R31**. These two text changes preserve every other native PCB field. The incremental manifest records the final source hashes and fresh CLI checks. The exports and archives in this directory retain their earlier snapshot; their review hashes do not identify the later silkscreen edit.
 
 ## Assemble and wire
 
@@ -53,6 +57,6 @@ The CLI parity warnings are preserved, not suppressed: panel SW1 pins 1/4/5/6; V
 
 ## Open the editable design
 
-Unzip `AgentDock-R31-native-source.zip`, retain its folder structure, and open `AgentDock-R31/pcb/r31/panel/panel.kicad_pro` or `.../voice-a/voice-a.kicad_pro` in KiCad 10.0.6 with the standard KiCad libraries installed. Project-local custom libraries and vendor model/datasheet dependencies are bundled. Do not open a loose PCB in a different project's context. Native sources take precedence over pictures.
+For current editable sources, open repository `pcb/r31/panel/panel.kicad_pro` or `pcb/r31/voice-a/voice-a.kicad_pro` in KiCad 10.0.6 with the standard KiCad libraries installed. The older `AgentDock-R31-native-source.zip` predates the Team17/B02/B05 silkscreen update. Project-local custom libraries and vendor model/datasheet dependencies are bundled. Do not open a loose PCB in a different project's context. Native sources take precedence over pictures.
 
 Digital checks do not establish button fit, LED brightness, harness correctness, FFC continuity, power under firmware load or manufacturing yield. Five LEDs fit the existing extension planning budget by calculation; the whole device still requires physical current measurement. Continue the complete CAD revision using straight posts, beams and plates before any further prototype work.

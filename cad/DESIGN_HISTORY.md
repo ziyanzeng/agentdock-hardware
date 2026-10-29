@@ -4,9 +4,11 @@
 
 ## Current branch of the design
 
-**R31 A06 is the current complete-device digital review candidate. LED/commercial-latching-button PCBs were completed and packaged first; CAD then changed to straight columns, beams and plates. The three slot boards sit another 6 mm deeper. Keycaps are deferred. P05/P06 and older print selections are withdrawn; no new prototype was released.**
+**R31 A08 is the current complete-device digital review candidate. LED/commercial-latching-button PCBs were completed and packaged first; CAD then changed to straight columns, beams and plates. The three slot boards sit another 6 mm deeper. Keycaps are deferred. P05/P06 and older print selections are withdrawn; no new prototype was released.**
 
-Original MRS/MDD files, the old website and the revision descriptions below are preserved history, not current manufacturing drawings. Start at the [design map](DESIGN_MAP.md) and [R31 A06](assemblies/R31-simple/README.md).
+Original MRS/MDD files, the old website and the revision descriptions below are preserved history, not current manufacturing drawings. Start at the [design map](DESIGN_MAP.md) and [R31 A08](assemblies/R31-simple/README.md).
+
+A07 removes outer drum-gear clamp hubs and six fasteners while preserving teeth and inner bearing necks. The owner then rejected a base assembled from separate plates. A08 restores two integral floor/wall/post halves, located by two short bumps and bonded along the middle seam, removing ten printed pieces. The 361.6 × 181.6 mm whole base exceeds the X1C bed; each half fits.
 
 ## Why the main directions changed
 

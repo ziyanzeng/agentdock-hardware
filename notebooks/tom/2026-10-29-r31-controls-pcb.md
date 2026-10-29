@@ -41,3 +41,20 @@ This digital iteration is complete. Physical qualification, keycaps, adhesive st
 - [Visual and exported-file review](../../releases/r31-controls-2026-10-29/visual-review.json)
 - [Power/drive evidence](../../releases/r31-controls-2026-10-29/ENGINEERING.md)
 - [Current CAD scope](../../cad/assemblies/R31-simple/README.md)
+
+## Incremental TA submission and board identification
+
+On the owner's explicit instruction, added actual front silkscreen TEAM17 / B02 R31 / 20261029 to Voice A and TEAM17 B05 R31 to the new panel through KiCad. A stale open Voice A buffer carried older metadata and a displaced SLOT 1 label; after backing it up and closing that board, retained the new footer on the authoritative f11f9c0 source. Reopened it in KiCad and inspected the refreshed Gerber. Final full S-expression comparisons allow exactly the two requested text edits; no circuit, routing, drill, FFC or other native field changed.
+
+[Current TA ZIP](../../submissions/Team17_R31_B02-QTY1_B05-QTY4_Controls_Incremental_20261029.zip) follows the prior nested fabrication-ZIP format: B02 Voice A R31 QTY1 and B05 latched-button/LED panel R31 QTY4. Mainboard, MIC-A, Hall and Voice C are excluded entirely. Reference PDFs/BOM/actual Gerber screenshots cover only the two included designs. All filenames identify team, board, revision, purpose and required quantity. No inferred gbrjob stack-up is included.
+
+Fresh final CLI DRC: 0 geometry / 0 unconnected for both; original 9 Voice A and 4 panel explicit-NC parity warnings retained. All numbered pads match schematic netlists. Every non-front-silk Gerber/drill equals the previously reviewed output after export timestamps are removed. Inner and outer ZIP CRC and 18 packaged content hashes passed. Final source hashes are in SOURCE_AND_QUANTITY_MANIFEST.json. Earlier release exports/ZIPs remain historical snapshots. A06 mechanical source geometry is unaffected by these text changes. No TA message, order or printing was performed.
+
+
+## A07/A08 print direction and base correction
+
+The owner's final TA ZIP requirement is exactly two Gerber/drill ZIPs, with no TXT, PDF or explanatory files. The delivered outer ZIP follows that rule; references and hash records remain outside it. The earlier statement about 18 packaged hashes described the superseded larger wrapper.
+
+Exported all 143 A06 printable native bodies and studied their orientations. Actual slicing showed support on upright idlers and drum gears. The idlers now lie flat. A07 removes the drum gears' outer clamp hubs and six fasteners while retaining teeth, D bores and bearing necks; adhesive supplies axial retention. The owner then rejected excessive base fragmentation. A08 restores two integral floor/wall/post base halves with two short locating bumps and a bonded middle seam, removing ten separate printed pieces: 133 remain.
+
+The left/right envelopes are 182.9 × 181.6 × 68 mm and 180.7 × 181.6 × 68 mm. Upright local X1C/PLA/0.4 mm slices generate no support and estimate 235.05 g / 238.45 g. Unchanged parts retain their earlier geometry-bound slice records; all 133 current bodies have zero generated support paths. Bridging quality, bonds, D-bore fit and mechanical loads remain untested. No new prototype, real print, procurement or TA message occurred. Named A07/A08 local/cloud identities and reopen status are in the CAD registry.

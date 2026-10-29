@@ -1,5 +1,5 @@
 {
-  "revision": "R31-A06",
+  "revision": "R31-A08",
   "files": {
     ".DS_Store": {
       "bytes": 6148,
@@ -22,28 +22,28 @@
       "sha256": "aea03e1c6e42d122ec1a51a748093c66d7a858daf459a169db25d8584ab4a783"
     },
     "CLOUD_INDEX.md": {
-      "bytes": 53924,
-      "sha256": "695e3f8b686d72349af6f61b01b6065bd4fb9c2bd3f6859ae7073125cbb40546"
+      "bytes": 54662,
+      "sha256": "4344f12a706d3fc2aa1bb0e68e4cdfb2c248115f533b500b09735c0ea62095d8"
     },
     "CLOUD_INDEX.zh-CN.md": {
-      "bytes": 53023,
-      "sha256": "b050ee8493859c4bd3648cc14c1b4d7d85363caafce4cc5f672a0da7add2a9c2"
+      "bytes": 53753,
+      "sha256": "2ba7b0a54c846abb181715fd7e0bf10a98cd6f11ccf41b07765a607ed9aa12ee"
     },
     "DESIGN_HISTORY.md": {
-      "bytes": 43933,
-      "sha256": "2d808ea03455ce537743412758d06b7c2fef0e58800bec3b4c556408d77ae468"
+      "bytes": 44312,
+      "sha256": "020b940869f060eb3ed69354e2e86ce00dcb3479f7f77576650bf32145bc536f"
     },
     "DESIGN_HISTORY.zh-CN.md": {
-      "bytes": 37395,
-      "sha256": "d0ee9efff0b7f214941a8db32c2715ef88927a75e09e803e8e07afd607ba04c1"
+      "bytes": 37745,
+      "sha256": "2aa64be2f530c9cea91823003489a22ebd2a808cd71d1e9a53621085d9de4868"
     },
     "DESIGN_MAP.md": {
-      "bytes": 3553,
-      "sha256": "105e235e1dc93e47a972c75566ee33b1f0a9c6b793274e73d3d7279bdc502ca8"
+      "bytes": 3719,
+      "sha256": "009fb52b80db28d207833b8dceccb8e790074ddfd9e17e6def267c36560bffc4"
     },
     "DESIGN_MAP.zh-CN.md": {
-      "bytes": 3094,
-      "sha256": "0bac40d48360ea479ced3a16d73632b06fee41fdd4b7b8c7d621208ced82d471"
+      "bytes": 3304,
+      "sha256": "897e1d2d488dc200003a3844e237c4b03220ff415130a2772a75f53e344e95bc"
     },
     "DESIGN_RESET_REVIEW_2026-10-28.md": {
       "bytes": 12389,
@@ -54,12 +54,12 @@
       "sha256": "b5f2a5bb95ffb36bb15a106eaff49e3e5f09cff7c04e7f355837092ffa6d066f"
     },
     "README.md": {
-      "bytes": 3888,
-      "sha256": "a86ed3af9e5feb3094520a7520349a4b2b27261aa86f272a7e79c330fcea9cf8"
+      "bytes": 4171,
+      "sha256": "21d322e387044f93aec336bc086b99557754280051edca142f17f66bc60a51e8"
     },
     "README.zh-CN.md": {
-      "bytes": 3274,
-      "sha256": "0cc04b7d8896b29131ad17e350337ecdebe84d4cd03db95dadd2bbdabee21dc8"
+      "bytes": 3526,
+      "sha256": "3e47838879d4815eb5fe5b3c732f9e742cef285706b36f378f33d91391b21bff"
     },
     "SYNC_POLICY.md": {
       "bytes": 4723,
@@ -9901,6 +9901,14 @@
       "bytes": 30878654,
       "sha256": "4e102f5040df910227a6fe2b64a49a35d87aa024860647594054097af62159ef"
     },
+    "assemblies/R31-simple/MANUFACTURING_REVIEW.md": {
+      "bytes": 23014,
+      "sha256": "df155d30183f4fefd3002a110872c660da4e36d8446418ecfa660828094d39bc"
+    },
+    "assemblies/R31-simple/MANUFACTURING_REVIEW.zh-CN.md": {
+      "bytes": 22378,
+      "sha256": "648803e4d70209f66a2fd35a77ee7e06c4c09969ee973d10d8dceb27daae025e"
+    },
     "assemblies/R31-simple/PART_REVIEW.md": {
       "bytes": 49750,
       "sha256": "e7eaf8061815fdba51499e33f3bb74602cd331f066f4b5e9ac1c6e15c0cbdde0"
@@ -9910,12 +9918,12 @@
       "sha256": "454c5c07936dff621abb45b3f37a031dff72876a1e3ae75a95026517ee1de8b4"
     },
     "assemblies/R31-simple/README.md": {
-      "bytes": 8868,
-      "sha256": "7db8f1b983569cd389f42319039fedf50cea04b1ef267d9019c16aee16dadc61"
+      "bytes": 10354,
+      "sha256": "2ecc82c336b91cd970ca98b37b9fa03c898134201220c4be15c71e9c5172ffda"
     },
     "assemblies/R31-simple/README.zh-CN.md": {
-      "bytes": 7283,
-      "sha256": "d8b7f716e270be79eaaf2cf5021b71151b93764668b4e23a7dce2ce0f8315306"
+      "bytes": 8492,
+      "sha256": "59343845f86b0b7f81b619704a03688ead70e01f26d9a473e90e2f0d79756c96"
     },
     "assemblies/R31-simple/evidence/A01/assembly-iso.png": {
       "bytes": 512479,
@@ -10281,6 +10289,82 @@
       "bytes": 455532,
       "sha256": "6be464ea3c0e7bed29ed389e1ff5e0075d1b69a0ceb7b2fc3127aa3a66814d52"
     },
+    "assemblies/R31-simple/evidence/A07/assembly-iso.png": {
+      "bytes": 509213,
+      "sha256": "9a861d9a4d7c674897239a9a9bad2a35688a544d6c0ecad19b32ef3445d90d89"
+    },
+    "assemblies/R31-simple/evidence/A07/assembly-left.png": {
+      "bytes": 66266,
+      "sha256": "db8476379a6517625e21bb74f5aec62781ccec114b0401789de8a09486766222"
+    },
+    "assemblies/R31-simple/evidence/A07/drum-bore.png": {
+      "bytes": 69002,
+      "sha256": "799be9764ae7794d7c58421b72e526efa24139fcbbb912bc0b7b2e875bdd31b9"
+    },
+    "assemblies/R31-simple/evidence/A07/drum-gear-S1.stl": {
+      "bytes": 819884,
+      "sha256": "c90e34f9b134defcfa5463aaec1ae7438d5934d12b4fb7084a29cd3a207b15fc"
+    },
+    "assemblies/R31-simple/evidence/A07/drum-gear-S2.stl": {
+      "bytes": 819884,
+      "sha256": "c758b629da1dcd957740b67a629bae21ef6eda62edbb678e88f50578bb687a82"
+    },
+    "assemblies/R31-simple/evidence/A07/drum-gear-S3.stl": {
+      "bytes": 819884,
+      "sha256": "a0d2b57ed68607b3d07929496657f46667681b438396722eb71c74b6fe2201fc"
+    },
+    "assemblies/R31-simple/evidence/A07/drum-isolated.png": {
+      "bytes": 380542,
+      "sha256": "5bb9a48478e2355b50715865c0b9d5d9c0336e0471662508b8647caeb194a76c"
+    },
+    "assemblies/R31-simple/evidence/A07/executed-builder.py": {
+      "bytes": 6211,
+      "sha256": "fc80a2c1d1e33dbb0701412e680f99b598358b9490376f8ebfe586fa65a1efd4"
+    },
+    "assemblies/R31-simple/evidence/A07/export.json": {
+      "bytes": 403,
+      "sha256": "b9902a87bbec02803bec5d5eaf11fd8d5eaf67f2307ad1413c541a639a6e2ebb"
+    },
+    "assemblies/R31-simple/evidence/A07/geometry-change.json": {
+      "bytes": 4407,
+      "sha256": "2a0dd7ef28180cf81596174b3ca5fffcbaafc9972d89dcc01eb1d6222652f804"
+    },
+    "assemblies/R31-simple/evidence/A07/output-inventory.json": {
+      "bytes": 767075,
+      "sha256": "6e9cc967534b12a573efdc6ebcae8274bc1077982f404c5b4da76784533696a1"
+    },
+    "assemblies/R31-simple/evidence/A08/assembly-iso.png": {
+      "bytes": 506173,
+      "sha256": "4d2a87f98dffa990c245c84503076938751873267d833e5a52eb7f3d68b42611"
+    },
+    "assemblies/R31-simple/evidence/A08/base-L.stl": {
+      "bytes": 91284,
+      "sha256": "7702a788622948f6222d92b12cc7695e8657d6ac3b0257ce1b9aa23390faa1b1"
+    },
+    "assemblies/R31-simple/evidence/A08/base-R.stl": {
+      "bytes": 41284,
+      "sha256": "8e9f15fd023881ffe2dae464801910ed3a256a8682eeb6351ccc4c2073edc237"
+    },
+    "assemblies/R31-simple/evidence/A08/base-consolidation.json": {
+      "bytes": 3265,
+      "sha256": "2f8ebee7a4ca1b935fbdfeaf46291247ce791940694f1b07eb04a7e628c7b7b7"
+    },
+    "assemblies/R31-simple/evidence/A08/executed-builder.py": {
+      "bytes": 7622,
+      "sha256": "c1ceded55297192aa4ec525bc0bf2123e5bdfac4a222c9f311c9c4069b819f23"
+    },
+    "assemblies/R31-simple/evidence/A08/export.json": {
+      "bytes": 405,
+      "sha256": "98712b634a17cfc2578640f2c5ef6c11cfc16e6db9e54c69ef8e40b7fb24f388"
+    },
+    "assemblies/R31-simple/evidence/A08/integral-base-halves.png": {
+      "bytes": 296927,
+      "sha256": "018780d707ac7eec765a31f937c9ff1ae2627c37cec604217c405fa86a364a8d"
+    },
+    "assemblies/R31-simple/evidence/A08/output-inventory.json": {
+      "bytes": 763282,
+      "sha256": "2b7f5fea8f5fb7e1c8c7a567baf825cddb80c367c4399df5fa3dbd367e62276c"
+    },
     "assemblies/R31-simple/evidence/A43-audit/cloud-version.json": {
       "bytes": 138,
       "sha256": "e29f314c59612be5e734d7a3d6c12cab7dfc671e95fa13e4f98f93ca1d7ea352"
@@ -10309,6 +10393,2942 @@
       "bytes": 1640442,
       "sha256": "89fe8ba109568476838a1db0277c79db29c0b7db7a07c1b395c588c949cbb07a"
     },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P001-layer-0.20.svg": {
+      "bytes": 174154,
+      "sha256": "6c4fbe0b0c293f6c553d3e097f821cd1c16382b282dc30644e6f64e51c2573c4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P001-layer-0.52.svg": {
+      "bytes": 41881,
+      "sha256": "0e82274ab960076f2f8d099a1f1a7753e42e3e8886ca51f72daf2da643893a5a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P001-slice.log": {
+      "bytes": 202,
+      "sha256": "365cc4eb339527f78003d6f218ebee6b6c2bd3885977e006cb936b78e091672c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P011-layer-0.20.svg": {
+      "bytes": 174308,
+      "sha256": "2e7ea7941239996184d3ffbc6b79dc58485860dde471ac31846657c973a6747c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P011-layer-0.52.svg": {
+      "bytes": 41577,
+      "sha256": "e403668b7df0e2b7d237a780f1026dc3e4b722d58708ed4cded17e368fb885a0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P011-slice.log": {
+      "bytes": 202,
+      "sha256": "a21e96b32c623ea541943bc313a7e785af2ea9a304503a38ad427ba27e62be11"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P012-layer-0.20.svg": {
+      "bytes": 174366,
+      "sha256": "c71073a6e36fdf7ae2734420f44f0aaa78e4ea9e88e28915fb7efb012dd3c9b1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P012-layer-0.52.svg": {
+      "bytes": 41881,
+      "sha256": "c4ebca1c76d549eeeffde000478a27b6b4db773ed47cee6d1c5da030f4c98cb4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P012-slice.log": {
+      "bytes": 202,
+      "sha256": "4f741734b1338ae1d60b916d21cf492a7458c73bcb65348d939feaacb3650c23"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P019-layer-0.20.svg": {
+      "bytes": 174513,
+      "sha256": "b7fd0d6b59104c663108f72b96a8f1a8588b3e966b81fdf3d5c473080debf5b0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P019-layer-0.52.svg": {
+      "bytes": 41801,
+      "sha256": "c3b92bfe048acb8d7c36be2487c231c4a33d1a031d9941c2a28ef66a1dd90e06"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P019-slice.log": {
+      "bytes": 202,
+      "sha256": "6698567be1a6ec33e034d866b673869bb7d7643762660bca13c56552d71039ff"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P021-layer-0.20.svg": {
+      "bytes": 172978,
+      "sha256": "296590c247c00aa2e6f9dd7ebf82ab99c9dbd2885c4dec6f08b14ba6abadc72b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P021-layer-0.52.svg": {
+      "bytes": 41473,
+      "sha256": "ce3859becfccae2231159bb1a19ca03c9ee292f8de9dfad1847f5bd2731af826"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P021-slice.log": {
+      "bytes": 202,
+      "sha256": "423e5c696876b30c9fd7b1da33537819f941d4fef23bd099399ae17366187a9a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P073-layer-0.20.svg": {
+      "bytes": 225493,
+      "sha256": "bf646571d6280e99bc0b47047f73249282b160a9f7fdc7d2909b1bd2487ae2ee"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P073-layer-1.00.svg": {
+      "bytes": 194509,
+      "sha256": "3d2059b3e1b6120b3391f7507542d5ad2182d2b64da5a521f21ed3056a68f2c5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P073-layer-1.48.svg": {
+      "bytes": 115461,
+      "sha256": "9c021c9b7080e58378bcf9c10f582d19df9bf10a8f17f9deb1133efa9f43010f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P073-slice.log": {
+      "bytes": 202,
+      "sha256": "854b2a1c862ce14ec65887f8f4ce217cb7f274a05a2c4f1eee4170b3ce23c230"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P075-layer-0.20.svg": {
+      "bytes": 433981,
+      "sha256": "ae2fa00ec05e76da07c49276fdf286a45fc6081d4148e64577207e1b49f0f390"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P075-layer-1.00.svg": {
+      "bytes": 241418,
+      "sha256": "a1a707f106e73324058c64fab2648eb8d6bc340792fce88f1b6cade98c45cabb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P075-layer-1.96.svg": {
+      "bytes": 125920,
+      "sha256": "65cfcf0c61be0b10bce9998564048d1f1f6d77f1fb40ce270ecb972da471cc20"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P075-slice.log": {
+      "bytes": 202,
+      "sha256": "e044ef42476e44f80cfef4dabd75387e3db23dfbc15d9cd74f3be089746b5eb9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P076-layer-0.20.svg": {
+      "bytes": 20596,
+      "sha256": "c9e5babd12f10ba4cfc25acac5e4d1ce7bd89388c8b438f7a0a60954c6c2c6a6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P076-layer-1.00.svg": {
+      "bytes": 24555,
+      "sha256": "40aa83e6df754e8f5b4a674db29f4ace74d28402c8ad799aef3c9b443f4b55a9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P076-layer-6.44.svg": {
+      "bytes": 20299,
+      "sha256": "3d96f0c0bf50d760ed964bc713301085546a08d5a43b916cd1adc5bf5dbfe1b3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P076-slice.log": {
+      "bytes": 202,
+      "sha256": "d256c79360076cdc4f3c8cd387ae3721d42e22abb45b80f09fda618de6cc342c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P076_face_up-layer-0.20.svg": {
+      "bytes": 209312,
+      "sha256": "4f5eaddc206d36cc498e0bd14151a7dccc356c0692620f919fa1798399babc14"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P076_face_up-layer-1.00.svg": {
+      "bytes": 61800,
+      "sha256": "33146545b56c17d8622f5695048decf8e69d07537d22283b82dbcb50ba336b36"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P076_face_up-layer-6.44.svg": {
+      "bytes": 475440,
+      "sha256": "bbe7d0ed9c0b46435ac5d18183431aa4feb068df23a5043af550c464fda3fbcc"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P076_face_up-slice.log": {
+      "bytes": 202,
+      "sha256": "2b0aec70e7494ab3799ea345845e51955904735a61589c7ed649965ffbe6236e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P085-layer-0.20.svg": {
+      "bytes": 22863,
+      "sha256": "a3d31d96251eaac9dd977cbefda28a48806a991aac6cd2cd60f86b9d583c9c53"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P085-layer-1.00.svg": {
+      "bytes": 17543,
+      "sha256": "a1a1af3aed85029161fb506303fa74373ca149ca13e3f94b7d5641abf2755ffc"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P085-layer-6.44.svg": {
+      "bytes": 28342,
+      "sha256": "d48b50ff55d38b1785f9f4ecf212ce82955f33cc1a9d094aac2afb985bd6b702"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P085-slice.log": {
+      "bytes": 202,
+      "sha256": "3ff5791849ee727394a679097f7a11c60b0dbd9d91622d3806dc92d8df785d56"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P085_face_up-layer-0.20.svg": {
+      "bytes": 74653,
+      "sha256": "795129ce9673cc6d3bd65d510bb08434181d7fbb4792f788d61544ce53ad439d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P085_face_up-layer-1.00.svg": {
+      "bytes": 138985,
+      "sha256": "d96d48b194cfd213632a9b5b3612f571ac0733fe3a624976bf8ec1b409de5117"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P085_face_up-layer-2.44.svg": {
+      "bytes": 21346,
+      "sha256": "d5fc842739ae8b566fd2d155556e3908b117ff3e065c4cd6c04e10c757ce34b6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P085_face_up-slice.log": {
+      "bytes": 202,
+      "sha256": "103b6ce53865001b8169193626dc1c23908c696f5c91b3cf9cbb1aca487af0f1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P088-layer-0.20.svg": {
+      "bytes": 152918,
+      "sha256": "29105b4fc6ff463567429b225e1d94fd849eb55226bc67d2466324798f7dd62c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P088-layer-1.00.svg": {
+      "bytes": 91904,
+      "sha256": "9792d75dd7aceee680c813df509796bb4d11e8753cf363fedef045fe7835ec6f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P088-layer-6.28.svg": {
+      "bytes": 36318,
+      "sha256": "346cc75c3057fcab6329ecb3ba4644e6b15a9070a67a1d76a9fb8454e0671ca3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P088-slice.log": {
+      "bytes": 202,
+      "sha256": "5c86f6939a2730dece80c06c82c4c87e6fc541fcc59da7eed7219dc93931691d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P091-layer-0.20.svg": {
+      "bytes": 307653,
+      "sha256": "536e1bc0be246f5c700ce459b1c8c5be86ba53d065657e7d26970b9bf511b609"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P091-layer-1.00.svg": {
+      "bytes": 1871452,
+      "sha256": "c9f60473b617143c8c46534cef9acf63a8e4db755927d701541a994939c57acb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P091-layer-4.04.svg": {
+      "bytes": 125094,
+      "sha256": "ab3328e31928e6a385cb0d8412f08cc09f7744cb4601537179192c7d534ec065"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P091-slice.log": {
+      "bytes": 202,
+      "sha256": "55e0a0ba3a1cf41bf4a70fe9d3fb023ea432ef38bcb599967ba181ce9dd9554c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P092-layer-0.20.svg": {
+      "bytes": 149048,
+      "sha256": "a744f8672a602fe067bc32be11a9fd6b5330e4971e7ced83daced977e1f02be6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P092-layer-1.00.svg": {
+      "bytes": 328185,
+      "sha256": "7f0d6d737ff5fe24e2cade79a6a02fc3cd83d4773558a6e9e8768d8b0f49cf3d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P092-layer-4.04.svg": {
+      "bytes": 94266,
+      "sha256": "121f855274c65fac5bef9819508495921cacbe23762c130182440e081701fb12"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P092-slice.log": {
+      "bytes": 202,
+      "sha256": "fee80bb753700a9d3ebc33f2e4ae011311b0a0e70222d53af3c08e8a6db2826e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P093-layer-0.20.svg": {
+      "bytes": 151026,
+      "sha256": "216ec7de11471437bcb2d6840c3516803f9540f9334ab48ef62b1785d2bfbb5d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P093-layer-1.00.svg": {
+      "bytes": 331403,
+      "sha256": "8a41177e8a05a4436ad9c78386258bf88ac9d8daaf2e701bbf4bed524cd7ca29"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P093-layer-4.04.svg": {
+      "bytes": 95401,
+      "sha256": "0b99b592f05922ca6f279b26c4a7805d81b97a277529cbf0aad879553a0044ac"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P093-slice.log": {
+      "bytes": 202,
+      "sha256": "da7cf6d1ebf879d3be444e375084554cfe28db2c54f2cf664bc65c5208dadc7e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P094-layer-0.20.svg": {
+      "bytes": 51705,
+      "sha256": "844ee801738b4a8776436e12d6c43721283deac2bf5a624e733e7325637b59f8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P094-layer-1.00.svg": {
+      "bytes": 8862,
+      "sha256": "f8723a5cd79c4fb6a67a17b3ea23261c9caf6e4e610be721155db699af9ffe7f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P094-layer-4.84.svg": {
+      "bytes": 14921,
+      "sha256": "c00a607110dbeb62e374ed062a0eb21a7d5a9f6f2df4c3045e27878124d00f8a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P094-slice.log": {
+      "bytes": 202,
+      "sha256": "331e90bdabdbf9227987d4d8f6cc3a0358abf855eb73265ea405ec8da9854614"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P095-layer-0.20.svg": {
+      "bytes": 71167,
+      "sha256": "d51e7b8da74fc03b01eed309f397b07ed7bdacb7d705a770de6b7d9314a18aac"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P095-layer-1.00.svg": {
+      "bytes": 51227,
+      "sha256": "6d8c423a9256abeb2a879b39685ca5fb3f1356e9861adc8694fe07d0b1d81325"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P095-layer-2.44.svg": {
+      "bytes": 27843,
+      "sha256": "17be2b6930a7a6b47312d06c625782d1ebaa7b1e0801c750d4e9dc2272176315"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P095-slice.log": {
+      "bytes": 202,
+      "sha256": "8ccc8ec89df8b83891929d436bc3e3310c00e8a3f52b44737c9d47eda0a082af"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P098-layer-0.20.svg": {
+      "bytes": 58241,
+      "sha256": "baec0f9b46b0aafb2f287025882599e41213748d4840b8ba4a0e05744b0c8445"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P098-layer-1.00.svg": {
+      "bytes": 176683,
+      "sha256": "a64f2f275d2020af2d68b82b5efb429b6d7dcdb1325b05623ec2abad1831904f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P098-layer-6.44.svg": {
+      "bytes": 174714,
+      "sha256": "977d92d5e827d8f0ce1016bec760c0901d5b0880e5515f4c3cf7b6f25b6bde13"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P098-slice.log": {
+      "bytes": 202,
+      "sha256": "a1b6597a82ac91f3b4bb707828810b46798e95ce27b393c8bf6b1b69fa2dc092"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P101-layer-0.20.svg": {
+      "bytes": 72710,
+      "sha256": "df1a08623a1ad83ba8d25b6ca7352286cf5e08e44dd33e320aa90e7f756c49d5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P101-layer-1.00.svg": {
+      "bytes": 354590,
+      "sha256": "3388144c57d1c9cfdbd1c527520d012da9344d36739dbf61926cc1430682618d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P101-layer-2.92.svg": {
+      "bytes": 31378,
+      "sha256": "6bd9eae460c98cd9a2ca930af2fb469a62e2f2b98d392eb32a793039d3f60c82"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P101-slice.log": {
+      "bytes": 202,
+      "sha256": "9c1a19b74ccb8363f938067b041b93396324a244cdfced6979812f553714bc23"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P104-layer-0.20.svg": {
+      "bytes": 351073,
+      "sha256": "f1b7385aac002ea0ceb54720cc5aed874665368aae161cb5edd4507e212990de"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P104-layer-1.00.svg": {
+      "bytes": 1754719,
+      "sha256": "2140b3999ee43d13bb14ef754765597b5598b2cd6995c2215901cf0aa4e4eb91"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P104-layer-4.04.svg": {
+      "bytes": 144823,
+      "sha256": "5b6068a6d03f30be55fff61c4cb10fb576dc73d1a8fa8b0f2fe8cd441a9fd294"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P104-slice.log": {
+      "bytes": 202,
+      "sha256": "35c61f90af6bd6f9e3a6bb4281a076c485228e460f65b92db7ca125df4f2e95d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P105-layer-0.20.svg": {
+      "bytes": 189296,
+      "sha256": "b36d2b22d35858e0b84588631a737af3ec6c7635babd494f80493b1985f72a87"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P105-layer-1.00.svg": {
+      "bytes": 4031652,
+      "sha256": "5eee420c94988f2c1625be140f1192584618a73d93ea500676a1492cd40fc852"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P105-layer-6.44.svg": {
+      "bytes": 152781,
+      "sha256": "85f8d7139ed0b61481c915c042e4d13d48eb78899f8219d18f10b99472f005c7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P105-slice.log": {
+      "bytes": 202,
+      "sha256": "45f0a74816eb00343d25d65c049b75b373e20252f4a7b8afee1a04b4a60ea155"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P106-layer-0.20.svg": {
+      "bytes": 189296,
+      "sha256": "0b4d84b75b10d6b627f4b797b9103409fc9844fa5e44b7f00f03f8d27efe0912"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P106-layer-1.00.svg": {
+      "bytes": 4031652,
+      "sha256": "43a28282aeadb38852f25a8899edb28e9727110cab2a033282e1f77ed70c65f6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P106-layer-6.44.svg": {
+      "bytes": 50930,
+      "sha256": "7fb673f644c19c3fa31530674539e5cde3ad5fe929a8051f25692e118811a20e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P106-slice.log": {
+      "bytes": 202,
+      "sha256": "21bf3561ef80c6b7c16240e1ec8a00adcbd103aa5ba67b80440677943a682058"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P107-layer-0.20.svg": {
+      "bytes": 112590,
+      "sha256": "d4f6d41a5c0264d8eab1b56e3d475ca4339aec47939ea645f973c20fb9b0229a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P107-layer-1.00.svg": {
+      "bytes": 106844,
+      "sha256": "07ddcb6a59eea1af5cf8eb6f1b39947ff0357fd4917a438bff930bfcbb0a2701"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P107-layer-1.96.svg": {
+      "bytes": 54504,
+      "sha256": "9814fe25fbae0396224519ab6ba6aa53672177e730cd70b596d032af569d73c0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P107-slice.log": {
+      "bytes": 202,
+      "sha256": "0720e2c0c56c21773b1bd3719badaf456d2e3130aecf47b6bbfc94b8aa589d43"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P108-layer-0.20.svg": {
+      "bytes": 136001,
+      "sha256": "ad40706937e9e808041e330cfc4ba8e28e0093c36c197f427a8ab3ac33e9703c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P108-layer-1.00.svg": {
+      "bytes": 1416653,
+      "sha256": "49a980a35e3ed22f9620141d9c76d246d98e6f78208e4e681132f6696a14a186"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P108-layer-3.24.svg": {
+      "bytes": 68170,
+      "sha256": "4e025386380e3e1a970f229cbc0c9ff36e5648c8017ff3422e23a52d422d4863"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P108-slice.log": {
+      "bytes": 202,
+      "sha256": "58201ab75cc5f7a188aafc818f9bb64ed8d88e33967a7b693064e72640812eaa"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P110-layer-0.20.svg": {
+      "bytes": 160598,
+      "sha256": "bd51aa4416926e117123af57dc903902f971e374eaadce521e9d7dbea47cad1e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P110-layer-1.00.svg": {
+      "bytes": 1431784,
+      "sha256": "3511f242230f8165bda748b27aa1a958714fcbf3b75f4886f9a8a66afbebd146"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P110-layer-3.24.svg": {
+      "bytes": 72837,
+      "sha256": "06d57f1261445ce4284a30aabd04e68c36d4f784720b0dd2f2179e31498c891b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P110-slice.log": {
+      "bytes": 202,
+      "sha256": "32e3e152cee73401f56a2c58ea84f00ff7685f5f3051f54dd14398394e71bf8a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P112-layer-0.20.svg": {
+      "bytes": 163318,
+      "sha256": "8b1df34c65f7c2eb26a91b91431c1f3a7c3af5eedafd7d2db63e41cefeb68c2e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P112-layer-1.00.svg": {
+      "bytes": 1359009,
+      "sha256": "f3e8ef3d9b5294091b54e2be54675cf1f160c6effb1e923207125b524e4d2331"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P112-layer-3.24.svg": {
+      "bytes": 77136,
+      "sha256": "40eca6ac87429bd3127072f430653ca8560103e564c02b450602fccc4aaa7053"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P112-slice.log": {
+      "bytes": 202,
+      "sha256": "c3f7083f1ef7dc24c6d0d3f71809ad6a372441ffbaa31a3836b6e031613ebd59"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P113-layer-0.20.svg": {
+      "bytes": 133455,
+      "sha256": "6c564f2a7e10a934361d0366c037852fdb1902a0e69dbfacd6444f0e7266dcec"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P113-layer-1.00.svg": {
+      "bytes": 1378706,
+      "sha256": "515b07e206ce7231af0c36a68a7f3efbfaa8f901f21a50ff72453044808e0702"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P113-layer-3.24.svg": {
+      "bytes": 66670,
+      "sha256": "1ed18874972f2c6c0df6cfd172baa8c541e2d3dc833ce763b2070e8dfc57a735"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P113-slice.log": {
+      "bytes": 202,
+      "sha256": "2a30e047c78ba27e28d0d517e886546f0e5da5d8d2966f9b100546c56731b5f5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P114-layer-0.20.svg": {
+      "bytes": 50053,
+      "sha256": "9fc99e6e3b9f9668f704c18a2f41a3aef33c109251b794a691abc7e31da48a5c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P114-layer-1.00.svg": {
+      "bytes": 59051,
+      "sha256": "af59d837a700d018a5615eefae2143a7d28507d988d599a2fd5d95eac1bb159e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P114-layer-6.44.svg": {
+      "bytes": 56572,
+      "sha256": "02fe003636996ff0f4aeeb92efefb812069daf037770eda09cff67fd18742431"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P114-slice.log": {
+      "bytes": 202,
+      "sha256": "6b4f4f14405be3fdf39f30bc391bed97c083080095eba157f922a02bdf812d0a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P117-layer-0.20.svg": {
+      "bytes": 145094,
+      "sha256": "6c378a400730fcb13c80a6f27f5a6064dc3b7710f1a55764915461ff2e394d47"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P117-layer-1.00.svg": {
+      "bytes": 251809,
+      "sha256": "47cb45dab1173e7486a5b86b31a86d4e177cf856d57568c28faed48c42fefd1d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P117-layer-6.44.svg": {
+      "bytes": 283252,
+      "sha256": "230a9290d5911e7d4b3c787deef9788cff2b717c4eb610b8cac727c2fd12cf58"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P117-slice.log": {
+      "bytes": 202,
+      "sha256": "9e042465fb0235f90dbfe74c5faf2129d1d1dcdede3a84983614ec5459eb0dff"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P118-layer-0.20.svg": {
+      "bytes": 172338,
+      "sha256": "165fd0ffac8d3ebb1c3ce9cdef8d978b7f2681eeb9f00b96b833b5b487fcf81a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P118-layer-1.00.svg": {
+      "bytes": 293704,
+      "sha256": "eba5ecbd9c9dcaa98f1a9e4dd658344f5565842787463b1d855c2966888f2f59"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P118-layer-6.44.svg": {
+      "bytes": 330866,
+      "sha256": "4d1b03e7a715224da6a9560ec760bd288df2050a0d8ccea66b09e1023b03a974"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P118-slice.log": {
+      "bytes": 202,
+      "sha256": "942b555bf595ac3979520d57f8634df0e796164f931a9056a3a0a6b16c099f2b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P119-layer-0.20.svg": {
+      "bytes": 42585,
+      "sha256": "fc9e1a206f53c2cb17c2d66a11aa270107ce76dd63b30da798a775c19c2497e2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P119-layer-1.00.svg": {
+      "bytes": 48907,
+      "sha256": "b21dd4bc0a7a98281ce1e9511e03f206c2907eb9d5e1432755757875ea5a7616"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P119-layer-2.92.svg": {
+      "bytes": 13553,
+      "sha256": "098bd7f3dd69f93c97b1b7b6632b7f7ce5e2b07fc373905a5878488c30444855"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P119-slice.log": {
+      "bytes": 202,
+      "sha256": "1a89507ec81f0f54e261c2541443f6f88606a087ebfb3ee5a156b24954d35038"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P120-layer-0.20.svg": {
+      "bytes": 272409,
+      "sha256": "19b94f2e1a7eb9267d91b19e9a37e49a47565cbf6d30e8f07d8cffece6a06d49"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P120-layer-1.00.svg": {
+      "bytes": 903146,
+      "sha256": "ac3133a7e5b3b31531afb5af87b5089ade39fb0be6e0f1c19225da3282639981"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P120-layer-3.72.svg": {
+      "bytes": 115536,
+      "sha256": "36242388989fe825ea8f5fe6351886db6ad4e57fe02f8b9fc562c20e4c09ba53"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P120-slice.log": {
+      "bytes": 202,
+      "sha256": "c3f9331449cbf966fc3f8da4ede4c769ead4e74b5b82ff69d7f7e2c6a81b0f71"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P121-layer-0.20.svg": {
+      "bytes": 136465,
+      "sha256": "6f0ed3e1c4566bc955d66476d679e5e71fd977db6a598beb8bea0a270d6ebe8b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P121-layer-1.00.svg": {
+      "bytes": 343915,
+      "sha256": "b718a248562b128b3e214585c3d37a5c9c76575ac5575cdb55307e23a5350526"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P121-layer-3.88.svg": {
+      "bytes": 58857,
+      "sha256": "7bdea0f2fbb6961f382b4e9b21f13d6d3a124a0311a680fe07d416aab0161598"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P121-slice.log": {
+      "bytes": 202,
+      "sha256": "904110eef884f6f4a97586dae06327d932814623a410c7c7555d8308bf003d0f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P122-layer-0.20.svg": {
+      "bytes": 69330,
+      "sha256": "6ec043aee43ef6166573af5e37ea91f676ee1df0fe4ea9b9e08cc86cc43792a8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P122-layer-1.00.svg": {
+      "bytes": 178903,
+      "sha256": "91028f794120b1b8fe8978f7658dd2d0a518d5aa042f9f789e635e893f34607a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P122-layer-5.00.svg": {
+      "bytes": 28942,
+      "sha256": "c2b4a76b136200e91c40221f765aae22902fb8db5c764d14c008a432e4ba7c8e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P122-slice.log": {
+      "bytes": 202,
+      "sha256": "6b8dbc1940e1c40906b5a6ba206a4bf0670656de37deb484f3b583d6254aef11"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P123-layer-0.20.svg": {
+      "bytes": 72097,
+      "sha256": "ad644a66379d9a1df3d8748c5d5affa3a6f0844f74d018016ed5d604fb64633c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P123-layer-1.00.svg": {
+      "bytes": 108386,
+      "sha256": "865d83885b9f79f8255b0c340e74b5582fef4059959b050fd67ad762852d05b8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P123-layer-6.44.svg": {
+      "bytes": 1260,
+      "sha256": "585f65772a32cbc38f9db21cc63a5394fe81ba816720c214aa3440e9bad7dcef"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P123-slice.log": {
+      "bytes": 202,
+      "sha256": "0fb246418e4ee83553fc660c7ec414df597ecc6560646aee509af3f51cc3818f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P124-layer-0.20.svg": {
+      "bytes": 34225,
+      "sha256": "625661d6e54c452d1f2dac276d72b89623f5ab2f1f37fc538d4593007cbb4d92"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P124-layer-1.00.svg": {
+      "bytes": 19321,
+      "sha256": "906e96a42f1f4b8d8d2ef44aa4084023a3ea5a34c14663e257353e06ed4ec0b4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P124-layer-2.92.svg": {
+      "bytes": 8385,
+      "sha256": "31d0a6bff3289ec33d32f8bdb522bb88c83aa700d0185fc5fa26a10f9d86aa42"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P124-slice.log": {
+      "bytes": 202,
+      "sha256": "f0145c53647d557be257fa6b2f5847b3c725b5b5e35831b1aa04047a2ac37a9d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P135-layer-0.20.svg": {
+      "bytes": 70752,
+      "sha256": "87081aa32ad1253da0c84275232c7ef8de56fcf438a0873272a217e9fef03c71"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P135-layer-1.00.svg": {
+      "bytes": 301840,
+      "sha256": "812b7a6f8fce1501d9944b8c0154d4e00b66b2da6c78887d5d7eb69a04657d7d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P135-layer-6.44.svg": {
+      "bytes": 2761,
+      "sha256": "36884e4b1b997e3dd48757526586128b186d40d93401ca7684ab6300a57a90fd"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P135-slice.log": {
+      "bytes": 202,
+      "sha256": "d7524336f7cbcf29bb03588c5689d23068453e9e997c153668132d5550370a88"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P136-layer-0.20.svg": {
+      "bytes": 57937,
+      "sha256": "8e5359d9261f040671aa6d84e7dbf8d68d653bdfa23c2b24017d45142eb26b80"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P136-layer-1.00.svg": {
+      "bytes": 43041,
+      "sha256": "c9ea2ed1d69853fad73036c3e59fda0490a5cc683c49c2a45d1cd011ca8363ec"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P136-layer-1.96.svg": {
+      "bytes": 22369,
+      "sha256": "bd6ed198f314456a6a7d37f0f1973379071ef4a1e05d846eb247d78689a734ef"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P136-slice.log": {
+      "bytes": 202,
+      "sha256": "e66889ec0bb265c3291a439aa6b75b217f1f2b4bb955bab5cf14cfeed46d4930"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P137-layer-0.20.svg": {
+      "bytes": 63652,
+      "sha256": "316652ad55752b8385f555540a57008986bc08b806067df2a4cbb11f1f1e7d53"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P137-layer-1.00.svg": {
+      "bytes": 216277,
+      "sha256": "140c31b059164e9415b3f595f2d2d556e63ca1bf0a213c865bb16ed09d63904f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P137-layer-2.92.svg": {
+      "bytes": 25944,
+      "sha256": "df1e0599a425702561fbea549a987666b9c55249e3072689a3751176656806b4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/R31-P137-slice.log": {
+      "bytes": 202,
+      "sha256": "93f8db45b18a1dc3d0e388055423c7142052baafca8fdeac88563f8c52939efd"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P001/plate_1.gcode": {
+      "bytes": 132068,
+      "sha256": "bf1a896c928432464144c44d3cda1201142380524de7512ef9597ec7b7fb1662"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P001/result.json": {
+      "bytes": 1604,
+      "sha256": "6224960865c34fe640d0cb24c22547714b7500df5933961e171cfea78d76eb22"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P011/plate_1.gcode": {
+      "bytes": 131820,
+      "sha256": "0e4a2c2e66909d338acd4adf2f65fb2234a7003b010f57287db9e36ea96a52c5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P011/result.json": {
+      "bytes": 1606,
+      "sha256": "d81c1c14bbf8c132b5025b02cc9f85c177d23582c4a4b4a87d8145c8a1a3ce4f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P012/plate_1.gcode": {
+      "bytes": 132086,
+      "sha256": "3ab048e24820ba72aca57311d503b2276036180bef934ad2df1d910606526480"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P012/result.json": {
+      "bytes": 1602,
+      "sha256": "8a4bf768bf7d79c780430198d3381444797de713e0d8be357428093f2a2fd51d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P019/plate_1.gcode": {
+      "bytes": 132096,
+      "sha256": "e41490d367a4fcc09ef5a113019a0855bcc10baf68ba94c8211fe50d599c8c6f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P019/result.json": {
+      "bytes": 1604,
+      "sha256": "80218e89b4cc11bb0bd82dc111e03c4edd7e48e184efd522929791c8fd686b29"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P021/plate_1.gcode": {
+      "bytes": 131859,
+      "sha256": "29d723b79e4f254eb0a99478a357e7954316982e6da9fd1381b90ef52fd42736"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P021/result.json": {
+      "bytes": 1600,
+      "sha256": "62df56761f95795a2341648e533528b5cf6b9c6463635215f840775436b0e3b3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P073/plate_1.gcode": {
+      "bytes": 545197,
+      "sha256": "dd6da8fd0db585f8367079437a8deebeeba9f489dba56a2d0c4800597eec3151"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P073/result.json": {
+      "bytes": 1611,
+      "sha256": "7a6e30368dba05ab677d4488b29a344b8a8cc85408653163d650c128b83a7718"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P075/plate_1.gcode": {
+      "bytes": 911248,
+      "sha256": "7ba268a5c4d3c15553a49a8adbc54d3c374ff47c26af206fd91a48268b7b72d6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P075/result.json": {
+      "bytes": 1494,
+      "sha256": "57549f20654aa358a4830efe09e4e2cf7dcc86189fe625a261402816629eb5e8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P076/plate_1.gcode": {
+      "bytes": 2218182,
+      "sha256": "16b1814f85a5399fea5fc2b779b9f1ee745cffb56ab904ad85a9e1d601cc3b1d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P076/result.json": {
+      "bytes": 1820,
+      "sha256": "276078f4460de53c42f989319a836e899b5a0cf110a1468f50b3f83361d28333"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P076_face_up/plate_1.gcode": {
+      "bytes": 1607444,
+      "sha256": "40dfd314c517cb05cf046d872723ed85a5c87f13b1336d20e075e36898487aed"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P076_face_up/result.json": {
+      "bytes": 1912,
+      "sha256": "8ac048ce9069ee04715e504635f4c3b84e1778f597418bfd7464ea3abf3176f5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P085/plate_1.gcode": {
+      "bytes": 1046918,
+      "sha256": "6da4234cd963c86e28e0b3f5f7af4bee001d72ed819d23c0a852eaa63a5fa7cf"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P085/result.json": {
+      "bytes": 1565,
+      "sha256": "c1ed257c69df1b43d1ee462dbdeb16fbcefa5a1cc88775da72b14a21f1a3ecaa"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P085_face_up/plate_1.gcode": {
+      "bytes": 773292,
+      "sha256": "e4899910d93fba903183a26c849e93289be09cb63995d5ed3ca40f8d75785df2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P085_face_up/result.json": {
+      "bytes": 1709,
+      "sha256": "df7df92d47d44b08397c7193b8e3a33b73d61cb20351f0a3022da6c955c766a5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P088/plate_1.gcode": {
+      "bytes": 601126,
+      "sha256": "80abb9fe50686b27226ea790c55b22e97f9c0efbaa30e08c98cdcdd35166d861"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P088/result.json": {
+      "bytes": 1706,
+      "sha256": "0b4aa9fed0a9a6ff989c993e71fd60a32a34066a1bbb9b48739873b99648eee4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P091/plate_1.gcode": {
+      "bytes": 4260207,
+      "sha256": "e3d36766fb32252bde8ef2bf5217c5aa58ed3c193dd91a2d92e03a798324d96f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P091/result.json": {
+      "bytes": 1699,
+      "sha256": "c33c4c8eb6689f20f9d879fdbcd40e498beeb910c830377cd198fd4d2bd4871a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P092/plate_1.gcode": {
+      "bytes": 1041068,
+      "sha256": "20c0e2f4278dde728863cd3d2e6aeb2a0164e1b273a6f937be6d86dd3262a3f4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P092/result.json": {
+      "bytes": 1653,
+      "sha256": "b646f1653b52170778acfd463dbf406864d50e6254cb249baa9fe1910f106ee8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P093/plate_1.gcode": {
+      "bytes": 1061998,
+      "sha256": "8325cbed4f6208bcb61ded9178c683fc5ff9efabebd31ff92fb7c94eb3c59062"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P093/result.json": {
+      "bytes": 1699,
+      "sha256": "bdfb005374d41a43b0519142a7ec3a66d559ff3c89b1842cb9d91eef87645d18"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P094/plate_1.gcode": {
+      "bytes": 162673,
+      "sha256": "9427594ed6385f87b72ffa7b4ddb75b3d8a472ee63f0fcaa9b83f68d04744dbb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P094/result.json": {
+      "bytes": 1441,
+      "sha256": "34ae7db0f393bfa25fe9a373d552d12438bd7882a9b3890aa610e1721b76e73c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P095/plate_1.gcode": {
+      "bytes": 266762,
+      "sha256": "5cda4ab5b5c0953bac4e6ccdaa569f0de3b0f19f00fd5a22cc622d0ad932d606"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P095/result.json": {
+      "bytes": 1696,
+      "sha256": "8ce5c0dfcf93a55e344ee9399c8fd3caea95945fc51fc1761c61cb16b7f82a52"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P098/plate_1.gcode": {
+      "bytes": 1094729,
+      "sha256": "3f48893dbbc49b566e2eca5aa1b9f5801f01c63520465859c4d4b70c82055df7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P098/result.json": {
+      "bytes": 1646,
+      "sha256": "1e9963b3429d7b395dd345f7bcac8198bc32a9faa189940d5bb653bd12237b14"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P101/plate_1.gcode": {
+      "bytes": 527511,
+      "sha256": "6233b5205e3b17bd2faf81393db5b607e911fa49f2721ef6810d1e919f599124"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P101/result.json": {
+      "bytes": 1654,
+      "sha256": "dd4843fe44c9fef8bb4fd9319ab01a214180ee24a77b87aaf8dbcff636704702"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P104/plate_1.gcode": {
+      "bytes": 4157083,
+      "sha256": "cd999285c05f06186dab2ef07e76ba97b09a29933bef0cf464d4cbb13ac02e21"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P104/result.json": {
+      "bytes": 1701,
+      "sha256": "b6688f4757c330772d95f713810e6c092eb829c4cc1a2f7b911b9cb851db3629"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P105/plate_1.gcode": {
+      "bytes": 6079051,
+      "sha256": "4a0e82a789dd3116d8387347914980fea6d97a0d594af082e9f39be56464b97b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P105/result.json": {
+      "bytes": 1689,
+      "sha256": "7a2b6996aca4201160c3e8947f0804dff11867649e818575492d83c0bd30855b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P106/plate_1.gcode": {
+      "bytes": 5157391,
+      "sha256": "baefc5d2db0d56e2690215afd87ec5ff9827fcd80cb9ccc670b5551f21fc7ee6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P106/result.json": {
+      "bytes": 1691,
+      "sha256": "acb606192c2476080be4c585e73cbe9160ebb38eb073f562247c714f9e35aeab"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P107/plate_1.gcode": {
+      "bytes": 314657,
+      "sha256": "6bd70cc6e475501ddcb1d36e65b530889dd3cd39ee531859242d926166072241"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P107/result.json": {
+      "bytes": 1600,
+      "sha256": "e00911645109361e585ac5cbfbab97be29093812a3de77d52d8b6c6de012dfc1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P108/plate_1.gcode": {
+      "bytes": 1951318,
+      "sha256": "6b8063d687669265f6746647c06b7cd1f073851483f15c5e1e432d9b2cb8db5b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P108/result.json": {
+      "bytes": 1635,
+      "sha256": "49078cd4023c2a2cb5a8311486ee704cbe03b37c6a120abfe1896c638823b6e9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P110/plate_1.gcode": {
+      "bytes": 2024920,
+      "sha256": "019bfbb24c83ac5b452e2c4faeaedf755b146dd2f1682c2b9d12972ce6ee27c5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P110/result.json": {
+      "bytes": 1697,
+      "sha256": "d2b337505c711d496622b4749dc8db1442e022b486c6b8c497f9448cb3398928"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P112/plate_1.gcode": {
+      "bytes": 1950470,
+      "sha256": "ea254f80d0f8f774464bb395a3742445e01a95d26f65ef63a8d399ea542b12e3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P112/result.json": {
+      "bytes": 1695,
+      "sha256": "61ace76af37037c5addbf8c6b814e7350cfd91977deeaf2931d7efe64465107f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P113/plate_1.gcode": {
+      "bytes": 1901857,
+      "sha256": "ca01f2d0fdbda5945143ab07b6900124cfeb6d852fa6b21880c4a203bd668192"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P113/result.json": {
+      "bytes": 1641,
+      "sha256": "cd3bb7808d36dad737ab4c9b7573005712538ad03eb6148603ff00386e8e1d67"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P114/plate_1.gcode": {
+      "bytes": 532956,
+      "sha256": "c4b3cc11250d6fe17807d9cf4145e720fc3e2c0dca7ec88966f928b6a28a181c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P114/result.json": {
+      "bytes": 1649,
+      "sha256": "3a53b33caf3957be5157d15b78bef6ef34cc024d2d4598da7d1b414e3820d7da"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P117/plate_1.gcode": {
+      "bytes": 2369075,
+      "sha256": "d0210515fcb9d59ba3157387dfc6f22a46668762010e7a328720724e55fd25ba"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P117/result.json": {
+      "bytes": 1702,
+      "sha256": "1477b90d5a05f3c8edd153fce62c484a03a72f51daba4c9c83205a96a351cb7b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P118/plate_1.gcode": {
+      "bytes": 3225900,
+      "sha256": "561ef226f22a72f3e90f84fd724b38e036d272b4bfd6ad53304ecb0516fa3e08"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P118/result.json": {
+      "bytes": 1701,
+      "sha256": "1d9f90fbfb25efd2e144a22c0450bfe92e37378748f6d60411a83c3715e7d040"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P119/plate_1.gcode": {
+      "bytes": 190609,
+      "sha256": "8e0466739e273e75c502ccde893fc4c1fe35a8e8f10658eade1a2afb8ba5958a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P119/result.json": {
+      "bytes": 1650,
+      "sha256": "990a52c8679a16144814b46c15f38e1319c6bde0bfc3fb350d14d79f28303345"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P120/plate_1.gcode": {
+      "bytes": 1914242,
+      "sha256": "52b6becde22f3b2dd81330a07aa5275b61ea22352d211961e129fe9965e6655a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P120/result.json": {
+      "bytes": 1751,
+      "sha256": "b5221406ab32e8d469a7cd7938546a7b796cc8f8aba309d739668f898c4b5f44"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P121/plate_1.gcode": {
+      "bytes": 916314,
+      "sha256": "a8aca480568c83646b0a58bb77a9a840dba5cd441e7ac775ffb553a47edce5bf"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P121/result.json": {
+      "bytes": 1754,
+      "sha256": "59148e85ba7949346b48ede0e5865cc96d4c7178b388c3821e39a6a2927ed9a6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P122/plate_1.gcode": {
+      "bytes": 705094,
+      "sha256": "d6793124ed3f69c3c5ce6465f33fa9c5d62511ea4734758846191418b91187ba"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P122/result.json": {
+      "bytes": 1647,
+      "sha256": "a16f4428d3149e74ee1c1ae967f27437fa3462db24812ab209ced81f24f59159"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P123/plate_1.gcode": {
+      "bytes": 451668,
+      "sha256": "290858b37a9b49ad5279623f04fe980f5f9cb14fb7b861bd991c2bd5b65f76b0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P123/result.json": {
+      "bytes": 1701,
+      "sha256": "ac0b8675cc714c1f16f1042c0bec945f116d0d8bcfa2c5f1615930c3aaffb33f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P124/plate_1.gcode": {
+      "bytes": 143362,
+      "sha256": "63cadc910ceecd131a3ff92e824292dffb2d4bdf370f8952c9b82c58d2919822"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P124/result.json": {
+      "bytes": 1647,
+      "sha256": "a5b3eb7ea8197d13f599af9167e65884b754324615d5c6fa968f7f6fcac02fb8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P135/plate_1.gcode": {
+      "bytes": 461460,
+      "sha256": "939e37bebe727d9e0f21018fddee56f2df34cb5b29e34804ba8f302cf8af6252"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P135/result.json": {
+      "bytes": 1648,
+      "sha256": "a87c365cd55a79f0242e7570ca76414861069495b0069ef72760b97a4cfddbbf"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P136/plate_1.gcode": {
+      "bytes": 179227,
+      "sha256": "214551e26c2c01bcab57124961b50e31a75a83c630329d127048ae6f1e81e817"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P136/result.json": {
+      "bytes": 1551,
+      "sha256": "d916560d16c353aa6fe755f5aa3557e80f8dcf950e95504f0935203c6c4608db"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P137/plate_1.gcode": {
+      "bytes": 390917,
+      "sha256": "8fda22ffc39aecb56a7d93334cb00990aabb2eedad7fae101754fe2bc9634857"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/cli-output/R31-P137/result.json": {
+      "bytes": 1648,
+      "sha256": "12de47c8aeb139e0587d2bc14c115d0ef0a1c49c3355c4c0fbbe9cdeccac097d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/executed-exporter.py": {
+      "bytes": 5532,
+      "sha256": "899c34886db563bdca47dd00a2a3a286a20189daf331ad5d79cd457164fc52d8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/export-status.json": {
+      "bytes": 131,
+      "sha256": "d168aadfa4a075821c7e14712059e526e17195e02c643ab0f1a538a48bff0434"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/native-bodies.json": {
+      "bytes": 460354,
+      "sha256": "9f0664b8cfe84177a3a2680de2c7d9d0005a9d0bffab65508c455ca9d239b0e6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/orientation-screen.json": {
+      "bytes": 1043707,
+      "sha256": "c2aaa930df0c102856aae7c5540fe4191a3bc8e4b3a3759dc3331a5aa57dfe95"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/slice-commands.json": {
+      "bytes": 50806,
+      "sha256": "84167f6f2e08a5d6585dbab66150a2b49773d992fb85725590a6d08ad56c7f5d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/slice-plan.json": {
+      "bytes": 14338,
+      "sha256": "ec4836282b24c3294ba1cee17a76a06d2aeb204964394f5be7ac5ae1c661fab9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/evidence/toolpath-review.json": {
+      "bytes": 59489,
+      "sha256": "3b000d656f89bbe5f7a0bd420915076aa29acdb6effb972ce9634f8505ef7555"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P001-plate_1.png": {
+      "bytes": 3343,
+      "sha256": "4a6085d059411936045db530bc2fe72262a9ff92da91749e788b59832f649b64"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P001-top_1.png": {
+      "bytes": 1485,
+      "sha256": "3456e654b071bccc006f019e648b9922b85fd08af18025a380919efeb4eea70c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P011-plate_1.png": {
+      "bytes": 3349,
+      "sha256": "7e94fd73038bdad264a0a470015d461eb67e878be845671c1e8b019287968a94"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P011-top_1.png": {
+      "bytes": 1485,
+      "sha256": "e187c373071fd08aa8c0a3f9e1921138ea8908397d517fe84df304d90ab27629"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P012-plate_1.png": {
+      "bytes": 3345,
+      "sha256": "0a38bb8710ed1594a0f1cd9ec24e7a9ba20e623777a0f57aa2cd4c5f3efc2b4b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P012-top_1.png": {
+      "bytes": 1485,
+      "sha256": "a1453487726ea43606b6a4cbbc1043fbae0b51b2f74865f94db486957e649fc2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P019-plate_1.png": {
+      "bytes": 3355,
+      "sha256": "8934f5ed84e323fe6db27dcb1959468965a6dd783b0e6d699f6da0893f04f902"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P019-top_1.png": {
+      "bytes": 1485,
+      "sha256": "5f31858d7a5162f5bdf994f8410b019828f90580235f750595623d65c6605334"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P021-plate_1.png": {
+      "bytes": 3422,
+      "sha256": "8dd608dbb77f4efc7168d38dae8cd58e67a241365f763479e825c9dfe6f4182f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P021-top_1.png": {
+      "bytes": 1482,
+      "sha256": "0c6927ad794c619124b1666e9188d1c80c024f2cdad6ffb857ca6239559f922e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P073-plate_1.png": {
+      "bytes": 8481,
+      "sha256": "379fae81fa20d899462251dd3628549b9faa1e587432d890261c4a1ff9baff1d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P073-top_1.png": {
+      "bytes": 1592,
+      "sha256": "dfb374bb9d42ec9db3a0238dff62eef37a2b5d1141af577492f5dfc92e546b38"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P075-plate_1.png": {
+      "bytes": 9716,
+      "sha256": "4b4aae5d4bb6ca3f6163701228c85e3b3a831b8463c85a6eddb8cc517b9096a4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P075-top_1.png": {
+      "bytes": 1792,
+      "sha256": "4591876bf4f982890a90a38cda80f009f73717ff9ed20ed4a546785c43b9d5db"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P076-plate_1.png": {
+      "bytes": 12616,
+      "sha256": "54e78b6fbc4301b125c9571de3eb9956c48a5358c236fc79187396d6ffc069d9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P076-top_1.png": {
+      "bytes": 3333,
+      "sha256": "5eb35c7d01b8d7f39323d8e9304960ff7cb4d5fe48b0fdc79f63f4e71c090c9c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P076_face_up-plate_1.png": {
+      "bytes": 7862,
+      "sha256": "6a00ea8f2587efad9a31cfe8e3ce303b08dc0db7b8b02aab537fb151dadcdd80"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P076_face_up-top_1.png": {
+      "bytes": 2542,
+      "sha256": "ba7bd3ae50bbbdc16ad1f8285bc61570845ff10f42c79755eef7d75e8bfb6ea9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P085-plate_1.png": {
+      "bytes": 14936,
+      "sha256": "65f6ad48c32fae833a225c54e82db6b595746528f8019affaba1c9ae2dfc71a2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P085-top_1.png": {
+      "bytes": 1658,
+      "sha256": "f7ca2efa88d3c2875c0e5237faceb482cadb9b1a71a903824c24b2d10b0f819d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P085_face_up-plate_1.png": {
+      "bytes": 8578,
+      "sha256": "f8f7863bf43b1ef54c2ed00fedc5213591d469d1f5ca2d46470cb479050a57ea"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P085_face_up-top_1.png": {
+      "bytes": 1705,
+      "sha256": "419d2afd7eeca3a92d97442504d2ff0b997c5a3a78742af26ee4eeb1d725e5d2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P088-plate_1.png": {
+      "bytes": 5295,
+      "sha256": "37f55a722327afafb1edbc71451ef7814dc6953f326c19e93d12974399f53f18"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P088-top_1.png": {
+      "bytes": 1425,
+      "sha256": "6c284507c62dd556866a0346fc4e3c71103783d77410acc491ddcbbd1de9a850"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P091-plate_1.png": {
+      "bytes": 4113,
+      "sha256": "65e59f1b183527d7e457911ee0eed16040084e093d7a627812bbf22111aa301e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P091-top_1.png": {
+      "bytes": 3011,
+      "sha256": "f54d94d91022b4004e16863ea6e9d502fc8f517f43aedc00524a155773f6201f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P092-plate_1.png": {
+      "bytes": 3066,
+      "sha256": "009b3517922ff5d580e16eb5ccdc80782d6be2a4fe1dcff9f650bddd01047127"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P092-top_1.png": {
+      "bytes": 2253,
+      "sha256": "44856ea75343ba7a8214bfefb7b72efcf68ce18e09e3b81bb0322f29589afd1d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P093-plate_1.png": {
+      "bytes": 3133,
+      "sha256": "9a9abd434280ff30fcb5d2d33f43b784c3b847424b5e90732e6acbe9e8563675"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P093-top_1.png": {
+      "bytes": 2487,
+      "sha256": "cb9faa36db52898389aebee59c796289fab736cf33d1c45b9a7f92b7b96c0140"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P094-plate_1.png": {
+      "bytes": 4514,
+      "sha256": "40c99fb994e4c8f9c4aa287b06dd207bf303fb7c5b5ea692abde5346b54ea458"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P094-top_1.png": {
+      "bytes": 1214,
+      "sha256": "a727042785b31e84878e24ca24a326e8a7d688366bfb433e0e15a7618ed68d23"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P095-plate_1.png": {
+      "bytes": 4477,
+      "sha256": "b4ef6a7b9b856cd24cc78dff9111a18f077dffb6de4120ce5880cf6f7e596422"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P095-top_1.png": {
+      "bytes": 1278,
+      "sha256": "a1c0534ebbf7a42540956e90c9c86b189da8797cd6e2515c9cad7df9b4e29c03"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P098-plate_1.png": {
+      "bytes": 3550,
+      "sha256": "33faa0f79c5b0c4eed6da32c838e22a4f43e5be091e9a108258f05ed07a7e868"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P098-top_1.png": {
+      "bytes": 1387,
+      "sha256": "73f1d00346079ea7c1649b4cb3003cc209dac6a0119b26939f64d5c0a7346c5d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P101-plate_1.png": {
+      "bytes": 3239,
+      "sha256": "f4f387aa9ff8b6a11b64b5804f5c16c7cab959fde7aec28e380db57503a3d667"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P101-top_1.png": {
+      "bytes": 1608,
+      "sha256": "552256b16563a20606bafeca0fef11911c3e2166283645aff51aa28b415bd830"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P104-plate_1.png": {
+      "bytes": 4546,
+      "sha256": "78373a4f1fa553693b90b136447d70b6d2c06eb7079863186f84fb59cbbaf7c4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P104-top_1.png": {
+      "bytes": 3024,
+      "sha256": "fff6d1160157092f5ce127adb7a79ecd220531d5134c33e60538e1dd498a23f7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P105-plate_1.png": {
+      "bytes": 4623,
+      "sha256": "756f74b1135cc67f7da017ed92dff1fe239563b83f80675f1bb75449824e154b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P105-top_1.png": {
+      "bytes": 4752,
+      "sha256": "175e809964d3b67c5eb89226c12effcc3aba99597d888b4af48ed8353a1f4c8b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P106-plate_1.png": {
+      "bytes": 3650,
+      "sha256": "f905056abb8cf79251732fb7379d5c247f9bdf7a8870cacf15092fca23199099"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P106-top_1.png": {
+      "bytes": 4625,
+      "sha256": "91e1391d6e85f08ae4b0b4168ff19a2d8fa593a8d24f9205145a798d26812281"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P107-plate_1.png": {
+      "bytes": 2860,
+      "sha256": "6dae221062d4ef478eca051ffb8e687839abcda4383569b0d88205e9d0b74fb1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P107-top_1.png": {
+      "bytes": 1960,
+      "sha256": "cd2d1cb4b4947f20d403fe95463bb59ab8ed207563a94c616b2e70bb5bea7eba"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P108-plate_1.png": {
+      "bytes": 3027,
+      "sha256": "1e52036d64e37b8d2e6c68714705fa59628479568cd84eafd882ba295ac07e98"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P108-top_1.png": {
+      "bytes": 2193,
+      "sha256": "1ee79a737322c12d6f94a3a6204f6980b9e779f2205301c4da7c9b783c0b21d7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P110-plate_1.png": {
+      "bytes": 3123,
+      "sha256": "dea75c221341f7ba32b0e686d323cf7a3940093a729f34f396b1ea8fe0ae8ffd"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P110-top_1.png": {
+      "bytes": 2256,
+      "sha256": "ff3bcae2d5fae7a14065885a3f3c3bbf4f6d4691f1bc36007691cf50c6530621"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P112-plate_1.png": {
+      "bytes": 3247,
+      "sha256": "5a5c9b6a320c5fd9f2a752f3e46f942b64df5927cb4c5494f1e258fbfb45368a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P112-top_1.png": {
+      "bytes": 2224,
+      "sha256": "908e21fe29a766125db25a2a024ea5aa8c03623dae60d6d52aabf53646c47d22"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P113-plate_1.png": {
+      "bytes": 3016,
+      "sha256": "b7f2808a10f7a1ed5e04fbb87f0b93ab0be9301c2ae3ea31ec41eca20c2d85df"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P113-top_1.png": {
+      "bytes": 2189,
+      "sha256": "2a2d69fafc6c6a89e0d705b6ab0ad4cf68d61edd0088d082134bbbc0b255f74e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P114-plate_1.png": {
+      "bytes": 3831,
+      "sha256": "163f8a099fd3336b89414a308aac17e4f655b5b95a07ac8748ae1217728cc179"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P114-top_1.png": {
+      "bytes": 1394,
+      "sha256": "c4a5ab51924b5181390c6a6644a266419ecf8d8cafa13214b2558f879b661a02"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P117-plate_1.png": {
+      "bytes": 3855,
+      "sha256": "663adfcda03ae46e73e2c717d3cbd8646f4f5243a35c76c598f82c73fd31f48a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P117-top_1.png": {
+      "bytes": 1372,
+      "sha256": "235e896b02cf2dbae972b9a2bd62e1ca8a58845726b546626e8eb8ed627e81dd"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P118-plate_1.png": {
+      "bytes": 4551,
+      "sha256": "812a16490677b1035c0fcc121c15c66147e90467c28c65d0d9b574e93bb569a0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P118-top_1.png": {
+      "bytes": 1424,
+      "sha256": "4a351e0fb78e58480f80ad3a555c0677ff966d4c55273669114035e042619f81"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P119-plate_1.png": {
+      "bytes": 3380,
+      "sha256": "599e98117ee6c7d2882e7d6f933a090ed06d21bc8dba1af305c7178e566012a8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P119-top_1.png": {
+      "bytes": 1207,
+      "sha256": "db0dc18b3a4ea2db366add9eb7f8f82008923b4abd156bd1346defa62c8d013e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P120-plate_1.png": {
+      "bytes": 4579,
+      "sha256": "921c6a5a88a20dec1b86fdc26fb848a69929742a37395dc1537ebee7275bacb3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P120-top_1.png": {
+      "bytes": 2887,
+      "sha256": "57792c6943cd533cf8f7a502494f9f0a56e50c149822fdb733ad85fba88079a8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P121-plate_1.png": {
+      "bytes": 3428,
+      "sha256": "12554d404e1b9c460da2819647818b46d68fe1afcd602740509c448370b7eafa"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P121-top_1.png": {
+      "bytes": 2158,
+      "sha256": "79fe48d777fa1a1d197b46818bc661f5521440bb98619cddeeb8c45ee62ab44b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P122-plate_1.png": {
+      "bytes": 3122,
+      "sha256": "6d11dd92515dd527ef1069686ffac635547a193b77a984d581f01e4640a40363"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P122-top_1.png": {
+      "bytes": 1302,
+      "sha256": "74f0e7b6afa7bce229cea0415814bdfa38e98ccf53f6a42cfee3eafcdad64c57"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P123-plate_1.png": {
+      "bytes": 4155,
+      "sha256": "2afc9c63dd54c5eab498261b97f819ac93a35980195b111c66ae24295980fc13"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P123-top_1.png": {
+      "bytes": 1284,
+      "sha256": "73613cf185129be80c995d6a7c7e08c2d01b3d500eeb2948495661799811f898"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P124-plate_1.png": {
+      "bytes": 3612,
+      "sha256": "0451523b1c6ee7c0892397b84554afd9004e616b1545b4834f6ceb5fa3e9d153"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P124-top_1.png": {
+      "bytes": 1214,
+      "sha256": "daa7870fce10691089e6042a74ce37581c72493fe4d8c451293316a2e3e5c2b1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P135-plate_1.png": {
+      "bytes": 4152,
+      "sha256": "7be1713db6ff71dc21dfd1d6fda05e64ee4d26bff5987259a05e27f860d45435"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P135-top_1.png": {
+      "bytes": 1608,
+      "sha256": "b9c28b71d74b4cbae634f2475519724f4b805967d4149b0698be840348be4bae"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P136-plate_1.png": {
+      "bytes": 3159,
+      "sha256": "6dbc21f11f7de4c4a0d8fa875dd1a2e408e6df6c6a965257806571eebe1ad115"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P136-top_1.png": {
+      "bytes": 1403,
+      "sha256": "f17c6794f20843b94d607ebacf60f5393a84529f5c2014c9f988d3832ea71ff1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P137-plate_1.png": {
+      "bytes": 3179,
+      "sha256": "f1afa1780cc7865d4e15f6201e4b76a33e7bc81a75bfc8d46c914ca6b9181979"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/images/R31-P137-top_1.png": {
+      "bytes": 1485,
+      "sha256": "d57170aaf78b33589dc62201b4f7b15d5efe2fb0df3a8b3b03f755df4999b618"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P001.3mf": {
+      "bytes": 4498,
+      "sha256": "48995e4a62f0542f151328e2e291bda652df9ccdcc55f7e0f3c6a8e87a46e8a2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P011.3mf": {
+      "bytes": 4505,
+      "sha256": "0c24aa925549f771385d185bbd18ab6a1cdd14003805aae4cce4642743495303"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P012.3mf": {
+      "bytes": 4505,
+      "sha256": "6ec3739273cc571198382c5cd395b2a3d773b36e1f777de36b724d0dfc57d71f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P019.3mf": {
+      "bytes": 4513,
+      "sha256": "701375ae8458e7dfc68a1d9711dda45bd89053fe7ca55ad6a71f8f855a17313c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P021.3mf": {
+      "bytes": 4428,
+      "sha256": "b5a98cf109d2c52d74852e6898e0be6cef8fa39df27019bd846f92077550adf7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P073.3mf": {
+      "bytes": 58683,
+      "sha256": "c1ad902e343daac7ab51268b5b9f1a12266cb5b9db97e489bd5fde9da56afdb3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P075.3mf": {
+      "bytes": 58304,
+      "sha256": "d16a74f5c6a79c9ef0a765f93d88fe13f0df5d9d987a9e07a95ed5af12fcc164"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P076.3mf": {
+      "bytes": 155067,
+      "sha256": "c62244903cf19fd7136258cb855dd56541d6035edb01a951de7a3b390a98165a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P076_face_up.3mf": {
+      "bytes": 155015,
+      "sha256": "47a0c18a74e0c85e09fcb33b2a15c8ab53c43d0b1780bc83ec0e5302d9fc9f31"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P085.3mf": {
+      "bytes": 66102,
+      "sha256": "2d98f69f84e9f1f0e5410419f47198e308b8487bee4ee55cd4954ec7ce8391d5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P085_face_up.3mf": {
+      "bytes": 65818,
+      "sha256": "68ed08551051c279628a5a5b3fb82a052414bc64d5fce662c8f24b99bd0b1dcf"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P088.3mf": {
+      "bytes": 11151,
+      "sha256": "7170083ee65380d5f943535314544af47dd82145b801bcc310fa4d20faa8d2d5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P091.3mf": {
+      "bytes": 1691,
+      "sha256": "8d09b21196a558e3eab20cf462b93b1e32942ea942d3d5753e9183391226caa1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P092.3mf": {
+      "bytes": 1344,
+      "sha256": "b2cbff93b24c921a2c7c79bbbdb29b5bf2bcf5badc6e03e2bbaa18c5a80be794"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P093.3mf": {
+      "bytes": 1338,
+      "sha256": "4b0deb77ffa88ab322d9f2290e6e715fb48f7dc2f112cc3870da5eadbaf73fb3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P094.3mf": {
+      "bytes": 1329,
+      "sha256": "4e025875e8bb7f49e66f1b6d2279a0882ef3b52317d878b62e812d045786ae3d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P095.3mf": {
+      "bytes": 1451,
+      "sha256": "c93e13fe1a3f186eb86ba2cdca1c325f27190a6256cb7e5c5f50c3aee18c6df9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P098.3mf": {
+      "bytes": 1160,
+      "sha256": "9d1cda529ef2c9f0675262b6fe53fb3b596dc22cf0b3a56c0180fb77801b607b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P101.3mf": {
+      "bytes": 1159,
+      "sha256": "c3ba6f25a98673d926bbded6196ca0a3c9ce234dc1c65e8c6116c31392568e7e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P104.3mf": {
+      "bytes": 1826,
+      "sha256": "d53da6e75603a69623b3accc9c37a79cdd9211f26925e2e3052c17e94a44f49a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P105.3mf": {
+      "bytes": 14918,
+      "sha256": "c4146c424e2a076f09ea53c41f96c13ae61a1728a60f8f2af0f2126ed74f7180"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P106.3mf": {
+      "bytes": 6024,
+      "sha256": "e647cd7e7dbf93eaf2324d5ac2518d679e3125c4f79d9cb29ac43c4b66dc87c0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P107.3mf": {
+      "bytes": 1157,
+      "sha256": "77fea59550dd03cd7b5fc0c7f23b96bbeb3aa81d37099eea9f574e0196d5377e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P108.3mf": {
+      "bytes": 1164,
+      "sha256": "1fa496fe8e305862304cddb0c19ff00e454dfa2ac6b68657ef2c597c5eee5aeb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P110.3mf": {
+      "bytes": 2304,
+      "sha256": "0ede3bc8cc427d51dd17ab3714b7ce29a9585f4d2ea196901c1803222c2a1240"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P112.3mf": {
+      "bytes": 1296,
+      "sha256": "74a796c2ce7178045e884154f84023b9daadd7305b6fa254d9c6ea2feae4e026"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P113.3mf": {
+      "bytes": 1163,
+      "sha256": "71d8819692a7eccb63c1aa31f2f8015710634760c16570080bfd2f880ab2ae9b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P114.3mf": {
+      "bytes": 1163,
+      "sha256": "bbff8fbb6737abc2e732b2ebaa8113bb141043d2d39ed4a7518092dd840d6da6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P117.3mf": {
+      "bytes": 4685,
+      "sha256": "7aceb650f60111271691cba8e0fb20117d0c2db73838da4f1f3794841a612504"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P118.3mf": {
+      "bytes": 7113,
+      "sha256": "1ce7a9007a1da6ee51e6476aaa25a73453e40c46c22585a525252e9837e946c8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P119.3mf": {
+      "bytes": 1158,
+      "sha256": "6003f3aa10fbb8bb0d615cf3c270fc1f9b9cb1bc12c1f3abf511f0404660d1ff"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P120.3mf": {
+      "bytes": 15203,
+      "sha256": "1cf34855ff1b174f94875447d1b2e60be005dad4fa24b706c2fa0373f26f51e0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P121.3mf": {
+      "bytes": 4245,
+      "sha256": "84ed5dbd3f0d11b85a6ebd6177d269741100a25debd953d456fca18d38c4f271"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P122.3mf": {
+      "bytes": 1161,
+      "sha256": "8a3244894b22c87aa24f56a02784680455b9045bf4c579034a17d3b66ea43329"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P123.3mf": {
+      "bytes": 4187,
+      "sha256": "a3afb80f0d52254bf46f56470bba2ca05e9a897a8ecf784c13a7493ea4f53ea0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P124.3mf": {
+      "bytes": 1168,
+      "sha256": "58e05e5abf4b8b470fb98c60930772d009fb1534ac97c7379251668f3aa8f0a1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P135.3mf": {
+      "bytes": 1399,
+      "sha256": "2156989d1250206db0e24b67b410ea5d09173f552c1aa1377e5c0eb4881067d4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P136.3mf": {
+      "bytes": 1159,
+      "sha256": "8e429873c880fe38fec0870f7e407c2364ec96285d47608c0547d942288038e4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/inputs/R31-P137.3mf": {
+      "bytes": 1157,
+      "sha256": "53b3fc0d386a008531aaf2f3e6780998f59736d031dffe9af39271dab53246a0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P001.stl": {
+      "bytes": 20284,
+      "sha256": "1642cf5faaea282bb8a35b079c502c4793d09c1fda7db3bed092adaf05d85bec"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P002.stl": {
+      "bytes": 20284,
+      "sha256": "a6ec8c99b1b781fad582e5921d29f46ac3d59244b22ccb44cc5b2c5029708105"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P003.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P004.stl": {
+      "bytes": 20284,
+      "sha256": "db73a872158bd250b3f04068f09c8ecc7166d4ee51380caa7d4389ed11161d1a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P005.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P006.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P007.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P008.stl": {
+      "bytes": 20284,
+      "sha256": "9141ffd2e9b3a962fab89a9ff2cc57ab1be34a6cceeadaedb9b9786b601b8e1b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P009.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P010.stl": {
+      "bytes": 20284,
+      "sha256": "e860dbce9c319d90cfe2ca1c2154d3d6e7f1efba131b3292b474a3985c228bd7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P011.stl": {
+      "bytes": 20284,
+      "sha256": "bd607dafd459eab65102986eae79d8f2813243972ad4f0192c15e131684f36f2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P012.stl": {
+      "bytes": 20284,
+      "sha256": "71d73e17035dcb68420cfdf81e556f0cf995ea08a3b4d6f4b8a4f4e06408decb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P013.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P014.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P015.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P016.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P017.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P018.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P019.stl": {
+      "bytes": 20284,
+      "sha256": "8a1db75dbe9c0d30417e2ea82a8c32f63ea6163630cf9bbe29c40632789def4a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P020.stl": {
+      "bytes": 20284,
+      "sha256": "5be432740f6ec1f005585b0bf7fa2ab2a665d989f63db832c926603636ca8f26"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P021.stl": {
+      "bytes": 20284,
+      "sha256": "685c28e75d60e5cc535cbd68d5b3cb4ba57e6474e71a9b8b19b32d9a6c60b27e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P022.stl": {
+      "bytes": 20284,
+      "sha256": "73620bfd761c2a3c186d61e3d61a8045e238a6b25c01934385948f7f0aad1d45"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P023.stl": {
+      "bytes": 20284,
+      "sha256": "f38c0c3ea1e7c604ab096bcde6b5e439eeab063157c97f314862de698e646f2d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P024.stl": {
+      "bytes": 20284,
+      "sha256": "5c3c8ca01d8b3dbc7a58bc0c960b37dab4fc693e0b22b98f42b394a53ec93c66"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P025.stl": {
+      "bytes": 20284,
+      "sha256": "1642cf5faaea282bb8a35b079c502c4793d09c1fda7db3bed092adaf05d85bec"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P026.stl": {
+      "bytes": 20284,
+      "sha256": "a6ec8c99b1b781fad582e5921d29f46ac3d59244b22ccb44cc5b2c5029708105"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P027.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P028.stl": {
+      "bytes": 20284,
+      "sha256": "db73a872158bd250b3f04068f09c8ecc7166d4ee51380caa7d4389ed11161d1a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P029.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P030.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P031.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P032.stl": {
+      "bytes": 20284,
+      "sha256": "9141ffd2e9b3a962fab89a9ff2cc57ab1be34a6cceeadaedb9b9786b601b8e1b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P033.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P034.stl": {
+      "bytes": 20284,
+      "sha256": "e860dbce9c319d90cfe2ca1c2154d3d6e7f1efba131b3292b474a3985c228bd7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P035.stl": {
+      "bytes": 20284,
+      "sha256": "bd607dafd459eab65102986eae79d8f2813243972ad4f0192c15e131684f36f2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P036.stl": {
+      "bytes": 20284,
+      "sha256": "71d73e17035dcb68420cfdf81e556f0cf995ea08a3b4d6f4b8a4f4e06408decb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P037.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P038.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P039.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P040.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P041.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P042.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P043.stl": {
+      "bytes": 20284,
+      "sha256": "8a1db75dbe9c0d30417e2ea82a8c32f63ea6163630cf9bbe29c40632789def4a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P044.stl": {
+      "bytes": 20284,
+      "sha256": "5be432740f6ec1f005585b0bf7fa2ab2a665d989f63db832c926603636ca8f26"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P045.stl": {
+      "bytes": 20284,
+      "sha256": "685c28e75d60e5cc535cbd68d5b3cb4ba57e6474e71a9b8b19b32d9a6c60b27e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P046.stl": {
+      "bytes": 20284,
+      "sha256": "73620bfd761c2a3c186d61e3d61a8045e238a6b25c01934385948f7f0aad1d45"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P047.stl": {
+      "bytes": 20284,
+      "sha256": "f38c0c3ea1e7c604ab096bcde6b5e439eeab063157c97f314862de698e646f2d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P048.stl": {
+      "bytes": 20284,
+      "sha256": "5c3c8ca01d8b3dbc7a58bc0c960b37dab4fc693e0b22b98f42b394a53ec93c66"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P049.stl": {
+      "bytes": 20284,
+      "sha256": "1642cf5faaea282bb8a35b079c502c4793d09c1fda7db3bed092adaf05d85bec"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P050.stl": {
+      "bytes": 20284,
+      "sha256": "a6ec8c99b1b781fad582e5921d29f46ac3d59244b22ccb44cc5b2c5029708105"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P051.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P052.stl": {
+      "bytes": 20284,
+      "sha256": "db73a872158bd250b3f04068f09c8ecc7166d4ee51380caa7d4389ed11161d1a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P053.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P054.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P055.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P056.stl": {
+      "bytes": 20284,
+      "sha256": "9141ffd2e9b3a962fab89a9ff2cc57ab1be34a6cceeadaedb9b9786b601b8e1b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P057.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P058.stl": {
+      "bytes": 20284,
+      "sha256": "e860dbce9c319d90cfe2ca1c2154d3d6e7f1efba131b3292b474a3985c228bd7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P059.stl": {
+      "bytes": 20284,
+      "sha256": "bd607dafd459eab65102986eae79d8f2813243972ad4f0192c15e131684f36f2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P060.stl": {
+      "bytes": 20284,
+      "sha256": "71d73e17035dcb68420cfdf81e556f0cf995ea08a3b4d6f4b8a4f4e06408decb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P061.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P062.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P063.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P064.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P065.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P066.stl": {
+      "bytes": 20284,
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P067.stl": {
+      "bytes": 20284,
+      "sha256": "8a1db75dbe9c0d30417e2ea82a8c32f63ea6163630cf9bbe29c40632789def4a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P068.stl": {
+      "bytes": 20284,
+      "sha256": "5be432740f6ec1f005585b0bf7fa2ab2a665d989f63db832c926603636ca8f26"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P069.stl": {
+      "bytes": 20284,
+      "sha256": "685c28e75d60e5cc535cbd68d5b3cb4ba57e6474e71a9b8b19b32d9a6c60b27e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P070.stl": {
+      "bytes": 20284,
+      "sha256": "73620bfd761c2a3c186d61e3d61a8045e238a6b25c01934385948f7f0aad1d45"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P071.stl": {
+      "bytes": 20284,
+      "sha256": "f38c0c3ea1e7c604ab096bcde6b5e439eeab063157c97f314862de698e646f2d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P072.stl": {
+      "bytes": 20284,
+      "sha256": "5c3c8ca01d8b3dbc7a58bc0c960b37dab4fc693e0b22b98f42b394a53ec93c66"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P073.stl": {
+      "bytes": 304284,
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P074.stl": {
+      "bytes": 304284,
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P075.stl": {
+      "bytes": 332284,
+      "sha256": "6501e78c7f258df0f70777faff6da0748a123b921f7c853dac40fcebef329aeb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P076.stl": {
+      "bytes": 863484,
+      "sha256": "a62ccbb22d12a5b0cdaa7a6bca27a65af60623dd471870a37c13f98fd97239f8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P076_face_up.stl": {
+      "bytes": 863484,
+      "sha256": "39573c54776fbe2721ebed0af05bb04472447d93afa334aa265dcbcf2535c87d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P077.stl": {
+      "bytes": 304284,
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P078.stl": {
+      "bytes": 304284,
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P079.stl": {
+      "bytes": 332284,
+      "sha256": "6501e78c7f258df0f70777faff6da0748a123b921f7c853dac40fcebef329aeb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P080.stl": {
+      "bytes": 863484,
+      "sha256": "a62ccbb22d12a5b0cdaa7a6bca27a65af60623dd471870a37c13f98fd97239f8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P081.stl": {
+      "bytes": 304284,
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P082.stl": {
+      "bytes": 304284,
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P083.stl": {
+      "bytes": 332284,
+      "sha256": "6501e78c7f258df0f70777faff6da0748a123b921f7c853dac40fcebef329aeb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P084.stl": {
+      "bytes": 863484,
+      "sha256": "a62ccbb22d12a5b0cdaa7a6bca27a65af60623dd471870a37c13f98fd97239f8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P085.stl": {
+      "bytes": 377284,
+      "sha256": "1e618e5bb6b37ef5e482801b73da061046fb2ba95bd49ea3c5da4c1185d96b2e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P085_face_up.stl": {
+      "bytes": 377284,
+      "sha256": "4c5b46afb9b378ec58b5a4efeb7ceeb8a672462319147f86bd5f39120d9dd725"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P086.stl": {
+      "bytes": 377284,
+      "sha256": "1e618e5bb6b37ef5e482801b73da061046fb2ba95bd49ea3c5da4c1185d96b2e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P087.stl": {
+      "bytes": 377284,
+      "sha256": "1e618e5bb6b37ef5e482801b73da061046fb2ba95bd49ea3c5da4c1185d96b2e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P088.stl": {
+      "bytes": 59884,
+      "sha256": "b50bcdb451858c92f82c2c0f8f7f103d61de47114746d42eb4b2b4d4fa0d000b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P089.stl": {
+      "bytes": 59884,
+      "sha256": "b50bcdb451858c92f82c2c0f8f7f103d61de47114746d42eb4b2b4d4fa0d000b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P090.stl": {
+      "bytes": 59884,
+      "sha256": "b50bcdb451858c92f82c2c0f8f7f103d61de47114746d42eb4b2b4d4fa0d000b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P091.stl": {
+      "bytes": 4284,
+      "sha256": "9ab9f2c0d02c3ff8c5d86c68d092edc46dcbb3e9861185c6bb868bbf675a6b2c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P092.stl": {
+      "bytes": 1884,
+      "sha256": "ef9a595b2a27779c77f659f189530408761b36c7248597640c1ddaf2eb8f628d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P093.stl": {
+      "bytes": 1884,
+      "sha256": "2c9f22505a71d52d13f97b29dd8fd22872d6b8776722087751e3d71e6761093f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P094.stl": {
+      "bytes": 1884,
+      "sha256": "160f401617101a586f00be1aef63940be1ea7628aa41418769ab04700405faf2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P095.stl": {
+      "bytes": 2684,
+      "sha256": "255b7d19976a2771b9e3da75a6de0e2cc18a421639088c89ff5578a6ba17109c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P096.stl": {
+      "bytes": 2684,
+      "sha256": "255b7d19976a2771b9e3da75a6de0e2cc18a421639088c89ff5578a6ba17109c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P097.stl": {
+      "bytes": 2684,
+      "sha256": "255b7d19976a2771b9e3da75a6de0e2cc18a421639088c89ff5578a6ba17109c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P098.stl": {
+      "bytes": 684,
+      "sha256": "e3c389770c4140081e81846fc4c6049f0d678246bb817c51352c82bd7d2a2d75"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P099.stl": {
+      "bytes": 684,
+      "sha256": "e3c389770c4140081e81846fc4c6049f0d678246bb817c51352c82bd7d2a2d75"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P100.stl": {
+      "bytes": 684,
+      "sha256": "e3c389770c4140081e81846fc4c6049f0d678246bb817c51352c82bd7d2a2d75"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P101.stl": {
+      "bytes": 684,
+      "sha256": "c3dc5f4b7f36185f093e9260b750aae6bab2001219cc09bdee4c7be54fe2d5e1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P102.stl": {
+      "bytes": 684,
+      "sha256": "c3dc5f4b7f36185f093e9260b750aae6bab2001219cc09bdee4c7be54fe2d5e1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P103.stl": {
+      "bytes": 684,
+      "sha256": "c3dc5f4b7f36185f093e9260b750aae6bab2001219cc09bdee4c7be54fe2d5e1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P104.stl": {
+      "bytes": 5284,
+      "sha256": "883c922bfa16fadd5e091d120e27569dfd9254b0f14b67309e13e5618020a5f9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P105.stl": {
+      "bytes": 88284,
+      "sha256": "6e444da010fd07dbd9a2dff4a2b50c8c08f5bdeaa1d5173ede282e845341828a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P106.stl": {
+      "bytes": 29884,
+      "sha256": "06e480114a864a05e0c2ba1eebbd88a11a1ce28cc82335cd27656ade5229d4b5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P107.stl": {
+      "bytes": 684,
+      "sha256": "28fa7cd367a94378ddae65f942f758c40b8d0f33823f30da28808f0b80ce8348"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P108.stl": {
+      "bytes": 684,
+      "sha256": "e7bc7f0de8d61ad0668fa62253321e8fced846ae101fa54859562a294aa8fb3a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P109.stl": {
+      "bytes": 684,
+      "sha256": "e7bc7f0de8d61ad0668fa62253321e8fced846ae101fa54859562a294aa8fb3a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P110.stl": {
+      "bytes": 8084,
+      "sha256": "5be80cc03402eebf6f9ae44f186f89f5ab0e2b9075bf6492d0688734e8696453"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P111.stl": {
+      "bytes": 684,
+      "sha256": "e7bc7f0de8d61ad0668fa62253321e8fced846ae101fa54859562a294aa8fb3a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P112.stl": {
+      "bytes": 1684,
+      "sha256": "4c8e15418779bdb87b1d331c0b6c023436f13ab1157f315bbd61adce90ea0f81"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P113.stl": {
+      "bytes": 684,
+      "sha256": "016cf443e09b27c1ba81e6b106c48d867ea6e9e2b1511af27e4e511e032a8055"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P114.stl": {
+      "bytes": 684,
+      "sha256": "74999979640529166825096f71c0da171c381bcfb8e569a5fc8d73d082ee860d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P115.stl": {
+      "bytes": 684,
+      "sha256": "74999979640529166825096f71c0da171c381bcfb8e569a5fc8d73d082ee860d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P116.stl": {
+      "bytes": 684,
+      "sha256": "74999979640529166825096f71c0da171c381bcfb8e569a5fc8d73d082ee860d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P117.stl": {
+      "bytes": 24084,
+      "sha256": "66adf566849a544e5292f36bab83bc84b8604a9b6cba4d369e00818af3ba2b07"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P118.stl": {
+      "bytes": 40284,
+      "sha256": "4e1bbfcc32f84a58741fb2441a3b30826fed61445b44ca62785d66c51685f062"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P119.stl": {
+      "bytes": 684,
+      "sha256": "8320a52dea31201f125da9bb410d86b28179bd8008fd09a146469caaa84c8741"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P120.stl": {
+      "bytes": 82284,
+      "sha256": "fa1d3ea038ba2aba5034392c693d7a439ac000f3ef53281899982ed2ca1d5cf8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P121.stl": {
+      "bytes": 20084,
+      "sha256": "0b95d3d95e1d59ce0bb9d21272987f3f5ed5469e7f146f7eb41a19f96405a28f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P122.stl": {
+      "bytes": 684,
+      "sha256": "1f50360f4535fe0c768c715dbc88769996ea805bc0891fdcef66ae7c385876ba"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P123.stl": {
+      "bytes": 18484,
+      "sha256": "b09f68ba6464cf95227ac01ee3b48e8b13fd6179c0aa47f2ccc0cbd052a9b3d6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P124.stl": {
+      "bytes": 684,
+      "sha256": "67e8a67bb1d9bfc9d15b5f50c22f523c52194b893e5a81ac7a28ae2938a32a37"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P125.stl": {
+      "bytes": 82284,
+      "sha256": "fa1d3ea038ba2aba5034392c693d7a439ac000f3ef53281899982ed2ca1d5cf8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P126.stl": {
+      "bytes": 20084,
+      "sha256": "0b95d3d95e1d59ce0bb9d21272987f3f5ed5469e7f146f7eb41a19f96405a28f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P127.stl": {
+      "bytes": 684,
+      "sha256": "1f50360f4535fe0c768c715dbc88769996ea805bc0891fdcef66ae7c385876ba"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P128.stl": {
+      "bytes": 18484,
+      "sha256": "b09f68ba6464cf95227ac01ee3b48e8b13fd6179c0aa47f2ccc0cbd052a9b3d6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P129.stl": {
+      "bytes": 684,
+      "sha256": "67e8a67bb1d9bfc9d15b5f50c22f523c52194b893e5a81ac7a28ae2938a32a37"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P130.stl": {
+      "bytes": 82284,
+      "sha256": "fa1d3ea038ba2aba5034392c693d7a439ac000f3ef53281899982ed2ca1d5cf8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P131.stl": {
+      "bytes": 20084,
+      "sha256": "0b95d3d95e1d59ce0bb9d21272987f3f5ed5469e7f146f7eb41a19f96405a28f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P132.stl": {
+      "bytes": 684,
+      "sha256": "1f50360f4535fe0c768c715dbc88769996ea805bc0891fdcef66ae7c385876ba"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P133.stl": {
+      "bytes": 18484,
+      "sha256": "b09f68ba6464cf95227ac01ee3b48e8b13fd6179c0aa47f2ccc0cbd052a9b3d6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P134.stl": {
+      "bytes": 684,
+      "sha256": "67e8a67bb1d9bfc9d15b5f50c22f523c52194b893e5a81ac7a28ae2938a32a37"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P135.stl": {
+      "bytes": 2284,
+      "sha256": "2579028451ab0290276d6212be50108ac6a8f9de536ee97313c102207e40cada"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P136.stl": {
+      "bytes": 684,
+      "sha256": "9f851e5e6a366fe5724de7772b3e4dc603e960d42cbb2b0266ef1727a3f4423e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P137.stl": {
+      "bytes": 684,
+      "sha256": "d26e996c8caef8dac00074a644e560f361a46653a4d1e9ff615e5356320c7b2e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P138.stl": {
+      "bytes": 2284,
+      "sha256": "2579028451ab0290276d6212be50108ac6a8f9de536ee97313c102207e40cada"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P139.stl": {
+      "bytes": 684,
+      "sha256": "9f851e5e6a366fe5724de7772b3e4dc603e960d42cbb2b0266ef1727a3f4423e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P140.stl": {
+      "bytes": 684,
+      "sha256": "d26e996c8caef8dac00074a644e560f361a46653a4d1e9ff615e5356320c7b2e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P141.stl": {
+      "bytes": 2284,
+      "sha256": "2579028451ab0290276d6212be50108ac6a8f9de536ee97313c102207e40cada"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P142.stl": {
+      "bytes": 684,
+      "sha256": "9f851e5e6a366fe5724de7772b3e4dc603e960d42cbb2b0266ef1727a3f4423e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P143.stl": {
+      "bytes": 684,
+      "sha256": "d26e996c8caef8dac00074a644e560f361a46653a4d1e9ff615e5356320c7b2e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/profiles/filament.json": {
+      "bytes": 7742,
+      "sha256": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/profiles/machine.json": {
+      "bytes": 35585,
+      "sha256": "a178190f71e3a22488a4bcf459a0a4daf61bd51fc8fd51f2a562a8321215e519"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/profiles/process-supported.json": {
+      "bytes": 7932,
+      "sha256": "43ea40c03ba779636a824de2c802b059df896ead38569a8cdc7170fa82f17873"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf": {
+      "bytes": 64281,
+      "sha256": "de802d16fde8bd24ee349051c06e1661e5eb3e0c8628ccf4282966a7b2d6c784"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P011_review.gcode.3mf": {
+      "bytes": 64235,
+      "sha256": "0f0e91fa138e548667b4689fa8acf1c43682a457bbfe34f06a333a268ffb4e25"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P012_review.gcode.3mf": {
+      "bytes": 64264,
+      "sha256": "0b31e0aa43dbd6c3ba9c515565b2a763be1d41961a7d11b3b3a2776c92a531e0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P019_review.gcode.3mf": {
+      "bytes": 64286,
+      "sha256": "52789b199f7d53b1a0d05edb35fde7d2b27a35eff0dc59e57a12cb74aa3e549b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P021_review.gcode.3mf": {
+      "bytes": 64091,
+      "sha256": "57dcdda1ee008a26277746976ec798900a25875d05b11f11c0e03087c77ddffc"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P073_review.gcode.3mf": {
+      "bytes": 233777,
+      "sha256": "6d748895151d5005b0e2f37c2b5619298f3de06393508a7f2169bb2d8a20fb05"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P075_review.gcode.3mf": {
+      "bytes": 334798,
+      "sha256": "5cc8c0402b9825990c98d6c7be78f54ea9a44cecf70dd932866ddbff0815cb9e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P076_face_up_review.gcode.3mf": {
+      "bytes": 644544,
+      "sha256": "069e458b7ca8a1a1df01b852df418a0aa65aaf0aeeddeb630b93e1c2fe8f17bc"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P076_review.gcode.3mf": {
+      "bytes": 539645,
+      "sha256": "89e08e1f1dafaa3d1b2fdda9d8b816c1528249b12bd2160821f538846f18e8f8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P085_face_up_review.gcode.3mf": {
+      "bytes": 338268,
+      "sha256": "5f309b3005b27b8af233a674ef02ab8ef975a8b1905a3f9b1814a445a5cfab98"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P085_review.gcode.3mf": {
+      "bytes": 261433,
+      "sha256": "50edc775a5fc0036ed1c80160cc0ea564804e6cf314c9061d22ca8e83181ac21"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P088_review.gcode.3mf": {
+      "bytes": 171125,
+      "sha256": "5b15e8cb579f54c255b4882eab35b38b340571357dc0404e2157a1a79c3b4a2c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P091_review.gcode.3mf": {
+      "bytes": 684390,
+      "sha256": "db71ef8b5af41b4cc81791b001f7eb628429f02bbdf109a09f2193c065f488c2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P092_review.gcode.3mf": {
+      "bytes": 196965,
+      "sha256": "f8b624b5ffa4cb3bd98a6fa39a18f3bcc296e11ca9b1adedc29d13828cc948b6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P093_review.gcode.3mf": {
+      "bytes": 204829,
+      "sha256": "3078131cb499856de7e17e374af0b3c9f59bba9a903d991eac60c815b01360b8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P094_review.gcode.3mf": {
+      "bytes": 53094,
+      "sha256": "8dbed9ec60ffb06c3fbab39b06ba5e8b0add4e1cedf04a735682e3f180ff1122"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P095_review.gcode.3mf": {
+      "bytes": 66619,
+      "sha256": "727fd01cae47f03013060bb0bf2196efc4aef57ee7c5e23f33f0d6ac494dcafc"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P098_review.gcode.3mf": {
+      "bytes": 177723,
+      "sha256": "e081cf9870fe52396ad01b1095cd4a1d3d6dc8114ba2903747f60845a20120b0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P101_review.gcode.3mf": {
+      "bytes": 108382,
+      "sha256": "7d1f4cb355f2cbbbe8115d601fccfd66dd46ceea7cf8125f79ecbd7de6d10c61"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P104_review.gcode.3mf": {
+      "bytes": 703904,
+      "sha256": "9f71e271531d531ab6fc8052f033effef79550b4ac5cef992f060f5c91521e57"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P105_review.gcode.3mf": {
+      "bytes": 921688,
+      "sha256": "25641408c55f5c083fa1ef65fd9a7b36a384a2c158fa1bbef1fb394214b7a38c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P106_review.gcode.3mf": {
+      "bytes": 731186,
+      "sha256": "8f17447b15c57f8c78d9bba722d5938e8b2ef9851c80a1830d62ca0686ceaf3a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P107_review.gcode.3mf": {
+      "bytes": 85536,
+      "sha256": "4799b6d3bcc3a47cc0b13bf70f1fec1557109d336705c2ccd7a40aee9914c83c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P108_review.gcode.3mf": {
+      "bytes": 293230,
+      "sha256": "b83e31452a169b8013098ee196a5df0b147d7ee00edb5340de62ed517cc8bb29"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P110_review.gcode.3mf": {
+      "bytes": 318824,
+      "sha256": "1ab49976dae846368d36c52b726901203e632066b98f4493262207e735ce6f27"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P112_review.gcode.3mf": {
+      "bytes": 315431,
+      "sha256": "b9637603f6f7c10aa72df5473480568cc9a4fe96518811b9f0a385bd1ce0f375"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P113_review.gcode.3mf": {
+      "bytes": 288827,
+      "sha256": "93dee25c98357c6dbfdaab064dd96a7b68745e1e53806544d1f764404293d241"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P114_review.gcode.3mf": {
+      "bytes": 109758,
+      "sha256": "b8f146ef8e5eafe47a84fdb24f1c394574396858242819f7308c79a8f7bc5566"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P117_review.gcode.3mf": {
+      "bytes": 424791,
+      "sha256": "70f2ddec65a3411c0b0cfecba8524d11321fc76ad1ad7a1c083991ad9b95eae3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P118_review.gcode.3mf": {
+      "bytes": 565131,
+      "sha256": "0aa6c2115ac2b071cd31af49e5f7b6027103a89486a7bdce0000cfb70acd96e5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P119_review.gcode.3mf": {
+      "bytes": 59557,
+      "sha256": "e96c5c4aa1ef72fb0b304ca133635ef9964fbbc8a6106c39be6937a294f00244"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P120_review.gcode.3mf": {
+      "bytes": 437387,
+      "sha256": "33a3ab8c4ae8d650281e8070b273057c23329b46347fc4e62d472e6a9712ca1b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P121_review.gcode.3mf": {
+      "bytes": 205419,
+      "sha256": "ccfd0412937a555c76db552035f6f92bd7b73f48fa50f9f4509c84257a0ced4e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P122_review.gcode.3mf": {
+      "bytes": 127486,
+      "sha256": "1aa77436cd58d785fa3039b28819d8c127a0420134f283cb441eb09a1e50765c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P123_review.gcode.3mf": {
+      "bytes": 94616,
+      "sha256": "6be965e309ee6a0e36a2aa4a65b9ff14d8e9d11d88ea1d6acf6a4d66f00f1199"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P124_review.gcode.3mf": {
+      "bytes": 53210,
+      "sha256": "bd55dd745b376df27e221b3d3558b57838d32c7c33cdb08228d10133414107a0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P135_review.gcode.3mf": {
+      "bytes": 90370,
+      "sha256": "27c5fd9e585717145ee0fb3755f09255f57940c612671d67561277c9af3f25e2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P136_review.gcode.3mf": {
+      "bytes": 53782,
+      "sha256": "5e5606882a28f0a0c374e6c80cd2af9c4f31e3362b6aef2d973bef5d8acf3c04"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P137_review.gcode.3mf": {
+      "bytes": 87539,
+      "sha256": "30f5ada82689d33fd63aeaafa80cfaf831e69cf04f69d4d8508ebf20602ad419"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P001.stl": {
+      "bytes": 20284,
+      "sha256": "7fa253105e6b46fd724e4f0021cf5681187034b106face76cdf95415cffaf142"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P002.stl": {
+      "bytes": 20284,
+      "sha256": "d574a2c660f64b930a0195db5ce891e5d5e7567755bb458f816605c42347670b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P003.stl": {
+      "bytes": 20284,
+      "sha256": "7b8d8ca1a43584673d02b42968e54e1d58ae88b464f913dcdd972c4422d52fb9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P004.stl": {
+      "bytes": 20284,
+      "sha256": "180482058eb2ab20aa8c5fceaedd5cbb66b462a7288cd15932da04513982cd91"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P005.stl": {
+      "bytes": 20284,
+      "sha256": "b7335c45919169c1585c5db7fbf37a9895a037cc39add47b79e6597de73eed52"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P006.stl": {
+      "bytes": 20284,
+      "sha256": "250ba068d2886e6f8b96f72e3ae9afd5c42f5798c43fa7d824c7ccd57d99f25c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P007.stl": {
+      "bytes": 20284,
+      "sha256": "28d2bf275ff9d3f79fd2e9228dafb93a67086a52f9ab0e9ff2262793d6fa13de"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P008.stl": {
+      "bytes": 20284,
+      "sha256": "8d5f4e7886fc727e4686dbd7cfef4a3e57de1cb6c69b5f2d87c6692e99342881"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P009.stl": {
+      "bytes": 20284,
+      "sha256": "a9911c8eecca2bf117085486656e4846f2e55fbe663bf6a2d25920ffc4b04f79"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P010.stl": {
+      "bytes": 20284,
+      "sha256": "559671d1c30496ec811279b9096ec7da1fe40677370a09174b847ef3bc428bee"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P011.stl": {
+      "bytes": 20284,
+      "sha256": "dab99d10a41ef257d1ac70482e654f92b290d8d4f93ab7ae1529042d816a96a5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P012.stl": {
+      "bytes": 20284,
+      "sha256": "4c9e4e04bd0d4d19e241dd9ee509f341f5c88117ce14a3b343c383cfdf58a385"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P013.stl": {
+      "bytes": 20284,
+      "sha256": "84f6a60dc749192c932e8309c8309cdc6886dc2c6302b71f4d9328f7d22ae9ee"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P014.stl": {
+      "bytes": 20284,
+      "sha256": "1a840f994f37f09a8ae6151c0ebb53f835da07b1c3fc5b75f83eb32ff8dd1445"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P015.stl": {
+      "bytes": 20284,
+      "sha256": "4a8673fa590225ad7ef0f904371ac7a9030e8b4d94b74e7c23111182f3894f21"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P016.stl": {
+      "bytes": 20284,
+      "sha256": "048f64f846ea36cd4088f71ba4218f700e74db0fcbb5860133931590a92765f3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P017.stl": {
+      "bytes": 20284,
+      "sha256": "04c6b4594265dd7794c8e132743091f97ac4ea55b9ed5bbea12f499f21ec28d2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P018.stl": {
+      "bytes": 20284,
+      "sha256": "e8584312ab363590dcd90358d68b12e5d69153c52f4cf179688c8f8d9fdd4f32"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P019.stl": {
+      "bytes": 20284,
+      "sha256": "51a1f481342855d21bdf70b8d5d10e0546c121f584f7c68a96ead432480be23c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P020.stl": {
+      "bytes": 20284,
+      "sha256": "c5b856f48ed80fa7789096576b221957a0f159e573f9c45d15df65f1f0fbcb49"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P021.stl": {
+      "bytes": 20284,
+      "sha256": "ab7cfe38977065e5a496782cd38e4dc26cfc449d1208b24f6b0a197530eaf9f4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P022.stl": {
+      "bytes": 20284,
+      "sha256": "fe60f1f9a76e15e77078bdc9172181b02f2f096b1f7f41705d4da0dc57497faf"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P023.stl": {
+      "bytes": 20284,
+      "sha256": "a0d86f30c4da4dd36732edb02353b9ed7ab3c5c2f648f3e0ad49c50455edb86a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P024.stl": {
+      "bytes": 20284,
+      "sha256": "0b2c1c234f6918af36889699110375696412297a57c73e1406980927c8df9fd1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P025.stl": {
+      "bytes": 20284,
+      "sha256": "16a4c9346288621dcafe36025601ad788ee25c13373e5e0e19c0e00046b82afb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P026.stl": {
+      "bytes": 20284,
+      "sha256": "5363957e7a7977d16508dffdec007f456f8207730104cadf754f143acffaed22"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P027.stl": {
+      "bytes": 20284,
+      "sha256": "d59b3fc8757d2c4e2223f911eb8197125b8afd743f31fe9b3e5113e22cc9cfd1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P028.stl": {
+      "bytes": 20284,
+      "sha256": "0ec69803b3be3aa7300b8a1dea503ac34262f58d0d62c5b18278f622b1eabf3f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P029.stl": {
+      "bytes": 20284,
+      "sha256": "0da7695ea82d82ef363b7c1fad520e36a3d984c62aecb517fe43f4b77e5274fc"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P030.stl": {
+      "bytes": 20284,
+      "sha256": "120e74fd858566ba3d5430558e11379737c1873ccc685854e34be4b93d6b3bd4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P031.stl": {
+      "bytes": 20284,
+      "sha256": "1beb28aa757e5829814da8756928f6024c0d4479ff497b49264040c776ca66d2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P032.stl": {
+      "bytes": 20284,
+      "sha256": "b8242d3a77a517db70e89e1469b87f97dc84b5ef980725742be07ceac1e805f3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P033.stl": {
+      "bytes": 20284,
+      "sha256": "7aa7858ae8179e5015c1178db0add1c3c4be2beaaa24b578d1709e26b17aa0df"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P034.stl": {
+      "bytes": 20284,
+      "sha256": "fafc8c94288cd588b3e2b5700d162b42185dae1dc138c7570f655c66134b3940"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P035.stl": {
+      "bytes": 20284,
+      "sha256": "646e4a136f12986aa57b9c9fbbc9bc35a3a61a06f8657db3dbf3f0ba326888fe"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P036.stl": {
+      "bytes": 20284,
+      "sha256": "79acab655174c7730a462429364a374ec7c00f48a0833031bebda6ad67e7961f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P037.stl": {
+      "bytes": 20284,
+      "sha256": "5862783c52a7c49a68891b4f6e1405d8584d6abbfcf895978748652bcc4474c9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P038.stl": {
+      "bytes": 20284,
+      "sha256": "91916efeb4086cb50d819594c865b72289686846df3d292042e431e9eff653d0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P039.stl": {
+      "bytes": 20284,
+      "sha256": "988692b552b54fc8b1d6a4a21283070d3635c60fdda1722eb14deb7d854131fd"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P040.stl": {
+      "bytes": 20284,
+      "sha256": "aba195284fd8e90d098e26df0f962d83eae85003465101702913d51652420ce9"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P041.stl": {
+      "bytes": 20284,
+      "sha256": "af46a2bae656ccddc0be7f72bf3683f944e56e91e37090d8a6f38c1f95bfe984"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P042.stl": {
+      "bytes": 20284,
+      "sha256": "31d34dd54ead2bf9f4725e9fb0ab4d64ee3313b80792a70d03364be0cff24c5a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P043.stl": {
+      "bytes": 20284,
+      "sha256": "bfb56b5bd538d4c7b4baffa775cfdf7462419dad382f56c6103f9ee11ab62c45"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P044.stl": {
+      "bytes": 20284,
+      "sha256": "4314decd15b2602b7b697c3e13135bb5f24d86fe19ce9c97e9d16cb2c440ec8b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P045.stl": {
+      "bytes": 20284,
+      "sha256": "89cb753f1fdda2db5dc43b6a3300ac20ae82a2a39728beb76aee02d8d075c6ea"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P046.stl": {
+      "bytes": 20284,
+      "sha256": "7821d03a40d5fb193b54d3433371c84276ad043859563b5acce2bb34d2bfe31e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P047.stl": {
+      "bytes": 20284,
+      "sha256": "a0d86f30c4da4dd36732edb02353b9ed7ab3c5c2f648f3e0ad49c50455edb86a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P048.stl": {
+      "bytes": 20284,
+      "sha256": "9d40e1e1408a5cb4ffedd00f0d5cdd466201660dec06df1d3657a45fddea4a25"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P049.stl": {
+      "bytes": 20284,
+      "sha256": "b9a24e3bf50b4eda6928e78a10a51e3297c87836fdffeb0e8d0b261d151ee6d5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P050.stl": {
+      "bytes": 20284,
+      "sha256": "fdca74dfdd6c78b96a7e5dcfa2a962c84f9272ce01463b0a64508725d5f68196"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P051.stl": {
+      "bytes": 20284,
+      "sha256": "ba6ba0d00c541bfd333377b99a7eaf006657431227b249fedf93818f5a014109"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P052.stl": {
+      "bytes": 20284,
+      "sha256": "83cf8eb108af5f5d4a54d4ee9311e0f340cda1b79a3c8760490edf6185453a8e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P053.stl": {
+      "bytes": 20284,
+      "sha256": "c4376f471985d6fd92e13cfc8715922fe1d64e1f73c6721383b658b1ef6c76b3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P054.stl": {
+      "bytes": 20284,
+      "sha256": "1435e346399da96e8b0f64df725c2babd4dcb2b7975983a3802b6fd3aa676494"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P055.stl": {
+      "bytes": 20284,
+      "sha256": "eb3031d7b83f65e14a705c7d884e74f94acbdfde30db1183d303e54213576c7a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P056.stl": {
+      "bytes": 20284,
+      "sha256": "9c24e1ed01221a0573eee8d2b4a2a40d19f0809b9e695a1f6bccff62742161f1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P057.stl": {
+      "bytes": 20284,
+      "sha256": "fef13caa810ca866d6fa8ec6cfe6f304738ac3b864cfd28c81591baa65ca608b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P058.stl": {
+      "bytes": 20284,
+      "sha256": "1dbcf51255778dcf6d518ca1a6ab90cff8e1059a01d16525bdd88273e37a51cf"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P059.stl": {
+      "bytes": 20284,
+      "sha256": "2f5cc95fc0438d136362e5233b33c70b80d3b73694fd6c31e79f27e45940e78d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P060.stl": {
+      "bytes": 20284,
+      "sha256": "796938eb4c467fe5b42c10d95460381ef8e4a5b5fb580c80e50ae8fd8cbd1ef0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P061.stl": {
+      "bytes": 20284,
+      "sha256": "ec433945c0e47345999c162dab16e4775744e28ab53b48e62efadf197c15bc81"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P062.stl": {
+      "bytes": 20284,
+      "sha256": "419bcc6ec7fd12008b5a76ac877c22bae708895498badad498c7733274aa048a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P063.stl": {
+      "bytes": 20284,
+      "sha256": "366a489137294e0cab8c4cdf61522a058c9932aa2ad4f2432437107cdd641c3b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P064.stl": {
+      "bytes": 20284,
+      "sha256": "282bfc0d0a413ab2ea6002eed58f3f3177fbad1ccf84fd7440bc4b12e793d51b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P065.stl": {
+      "bytes": 20284,
+      "sha256": "fcf5afd9214364ee62288bff62074f42a7579dcf9ad3843651ae8a3dbd65bb24"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P066.stl": {
+      "bytes": 20284,
+      "sha256": "605b3fd005360ecbec812b938da4d76298ee6442edc16b7490d33512db2da0bc"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P067.stl": {
+      "bytes": 20284,
+      "sha256": "3167c128c3631fed7d3846e9c95caa8fbb5347fa095c64398f020573d9dde45d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P068.stl": {
+      "bytes": 20284,
+      "sha256": "ac3400b0de00f9ee63737515edff3c3a897af24675d1e2d7021a461aa2deeb8e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P069.stl": {
+      "bytes": 20284,
+      "sha256": "00d40db45d26f033f29573492e5a66ac178aea2c87a70866ab56d49d284e01d8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P070.stl": {
+      "bytes": 20284,
+      "sha256": "25f58ff1557587063b582ab48ebd61695eaef3a753ecbc9ecd575044ff54bc5f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P071.stl": {
+      "bytes": 20284,
+      "sha256": "b40da94d142534d602aa006b39b332e4998eb884f0a887c2633bd51e576572f2"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P072.stl": {
+      "bytes": 20284,
+      "sha256": "f25aaa403e1bfb436dd7c02eff32af72670114750cd1379985dddb12abf0d3f5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P073.stl": {
+      "bytes": 304284,
+      "sha256": "5827703864c60e39ce2f93384847e969cc4dd64202b4957c63a091a34293e41f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P074.stl": {
+      "bytes": 304284,
+      "sha256": "6bb7147b778f39435b5610d11fba0b9c760c09148c18925d35d5f54f33018194"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P075.stl": {
+      "bytes": 332284,
+      "sha256": "b99fc54a675e3768e9b900df47453b1d394a8bec3cd2fde55d3dbf565fdad740"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P076.stl": {
+      "bytes": 863484,
+      "sha256": "3ec3b4f87da8077a649e564fc798fa54990dc38c86c26d747a46cc2aa46ab9ba"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P077.stl": {
+      "bytes": 304284,
+      "sha256": "6ce88f753f6e465343fa6ea1615f0893e1b4b93e0bc384a3d36fa0efa07a1adf"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P078.stl": {
+      "bytes": 304284,
+      "sha256": "bd2e36e2f210a8c040dd95b9513c2b942a5afcb48b5cbdf266e54befff734d25"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P079.stl": {
+      "bytes": 332284,
+      "sha256": "c1014fec1a77ccdf3eda640b0e98e209299536e13ef08edead6f3c80a54e5105"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P080.stl": {
+      "bytes": 863484,
+      "sha256": "9d5e1fa6068494f76ecffd84b094db1cf40a346fb569da1bed5e543f8dca8107"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P081.stl": {
+      "bytes": 304284,
+      "sha256": "c880ab4ce4d02a781ab6ccb247778504a863ff151519ab1ce472da94de357584"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P082.stl": {
+      "bytes": 304284,
+      "sha256": "662c9dc09b6bceae5dfcbf8604f40e048d018b089c66302fbcde4bb7617a4d0a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P083.stl": {
+      "bytes": 332284,
+      "sha256": "62f2dff06a9207de997d3e8ebc148cf8c72645aee594f5dd38f35172183dc0bb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P084.stl": {
+      "bytes": 863484,
+      "sha256": "3f6dc12b38bd1922c118052b39ce03cc9b66a1c3dae51d1f0895f6ee0a3daaca"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P085.stl": {
+      "bytes": 377284,
+      "sha256": "d7a6ed4b7b02422537e66c863799d1a101e002e46c0b78e8442f48f6435de89b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P086.stl": {
+      "bytes": 377284,
+      "sha256": "4675982ab45f022af4b40673756b2af3fe1038f8201fd106be142e142c52a1fa"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P087.stl": {
+      "bytes": 377284,
+      "sha256": "4675982ab45f022af4b40673756b2af3fe1038f8201fd106be142e142c52a1fa"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P088.stl": {
+      "bytes": 59884,
+      "sha256": "bf55d23815eac7931d34a77edcc0175c667cb0abd56a0f51b4c99f38e40e58eb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P089.stl": {
+      "bytes": 59884,
+      "sha256": "bf55d23815eac7931d34a77edcc0175c667cb0abd56a0f51b4c99f38e40e58eb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P090.stl": {
+      "bytes": 59884,
+      "sha256": "bf55d23815eac7931d34a77edcc0175c667cb0abd56a0f51b4c99f38e40e58eb"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P091.stl": {
+      "bytes": 4284,
+      "sha256": "fd095e45795bd5a1744b706cd42dae164461ea7bfa81b6dcff477297c6258d4f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P092.stl": {
+      "bytes": 1884,
+      "sha256": "583aeef8b11bac161e3dfde4e1de18b78b10011268f29807951306df4b3e8abd"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P093.stl": {
+      "bytes": 1884,
+      "sha256": "060b9543b5a8bd83988c2e0b7014305ac91f640bfdf05e6135fdd37749e17b55"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P094.stl": {
+      "bytes": 1884,
+      "sha256": "f7403458519b8784d259fee6b51811a55607ad144fb04be0ad4f84fa92e3ff35"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P095.stl": {
+      "bytes": 2684,
+      "sha256": "c7fcdfd4b09df730c79e2a730202f905933f2f1041534e91a3232bc3e1c7b9e8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P096.stl": {
+      "bytes": 2684,
+      "sha256": "c7fcdfd4b09df730c79e2a730202f905933f2f1041534e91a3232bc3e1c7b9e8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P097.stl": {
+      "bytes": 2684,
+      "sha256": "c7fcdfd4b09df730c79e2a730202f905933f2f1041534e91a3232bc3e1c7b9e8"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P098.stl": {
+      "bytes": 684,
+      "sha256": "9b7335bfb1294b06772492e6665145bb145e81a7957e3604849a2b6c92e8922f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P099.stl": {
+      "bytes": 684,
+      "sha256": "9b7335bfb1294b06772492e6665145bb145e81a7957e3604849a2b6c92e8922f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P100.stl": {
+      "bytes": 684,
+      "sha256": "9b7335bfb1294b06772492e6665145bb145e81a7957e3604849a2b6c92e8922f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P101.stl": {
+      "bytes": 684,
+      "sha256": "e5ed719a6b4d618057da311559ddd5a0193a6cc7358242222ccbbe68c6515cd4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P102.stl": {
+      "bytes": 684,
+      "sha256": "e5ed719a6b4d618057da311559ddd5a0193a6cc7358242222ccbbe68c6515cd4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P103.stl": {
+      "bytes": 684,
+      "sha256": "e5ed719a6b4d618057da311559ddd5a0193a6cc7358242222ccbbe68c6515cd4"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P104.stl": {
+      "bytes": 5284,
+      "sha256": "46e97211445286cd0122d98b9795dd8031a5572a6f007f28ef148df6968f649e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P105.stl": {
+      "bytes": 88284,
+      "sha256": "6c305fefa644103b0d802e3e63573ad72f49250a19d3c1e05670309b18f98915"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P106.stl": {
+      "bytes": 29884,
+      "sha256": "0095da32a718cd6db4177b675bd38854ba6e187fa640d71e8f33dc08605c534c"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P107.stl": {
+      "bytes": 684,
+      "sha256": "6dc381090677c010c72fc4b14dbc1b3c4cad385151ded7c0c41f60e1372c2972"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P108.stl": {
+      "bytes": 684,
+      "sha256": "a2bfa6fbd27542237056a0896e1c4101332a94bf394da8e6050b2b869008dcc7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P109.stl": {
+      "bytes": 684,
+      "sha256": "a2bfa6fbd27542237056a0896e1c4101332a94bf394da8e6050b2b869008dcc7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P110.stl": {
+      "bytes": 8084,
+      "sha256": "e33122ea311a6f24fb5a550691396c2b11d9ae9797babb24ad39591038615ab6"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P111.stl": {
+      "bytes": 684,
+      "sha256": "a2bfa6fbd27542237056a0896e1c4101332a94bf394da8e6050b2b869008dcc7"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P112.stl": {
+      "bytes": 1684,
+      "sha256": "de2862abf15df518a6de1b0908fe97fbb5e495c8f4af510e73ea54d70674b21b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P113.stl": {
+      "bytes": 684,
+      "sha256": "bf54d6f80f3f86334352aa3683fa8937a589c7388ecbfad91c0db072600a718b"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P114.stl": {
+      "bytes": 684,
+      "sha256": "47ec7e9837c832f2759b28bb2e795cdf849dd1c221397e56731d46375199a964"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P115.stl": {
+      "bytes": 684,
+      "sha256": "47ec7e9837c832f2759b28bb2e795cdf849dd1c221397e56731d46375199a964"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P116.stl": {
+      "bytes": 684,
+      "sha256": "47ec7e9837c832f2759b28bb2e795cdf849dd1c221397e56731d46375199a964"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P117.stl": {
+      "bytes": 24084,
+      "sha256": "d7659d2b8cd8cf5a62b9198fb654a5ce135424d9cf0d6da15b773e9356aeb496"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P118.stl": {
+      "bytes": 40284,
+      "sha256": "9295c3f85bff4f06863e3f24932ee7fe4f3bc5efbf53bfa57294977f0471ae03"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P119.stl": {
+      "bytes": 684,
+      "sha256": "deac86d0daf3242c4150948d6f9a1a2ee3c7e63a2a5c5ce62f9d124c52b43ad0"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P120.stl": {
+      "bytes": 82284,
+      "sha256": "75be2b6b6de310cdbab0659bb7bea1f7af2d2242f4118bfb633e463670e68929"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P121.stl": {
+      "bytes": 20084,
+      "sha256": "dee3414c9250b3297b942db67984452cc4bf232fe3e46f25e59db269913b7894"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P122.stl": {
+      "bytes": 684,
+      "sha256": "768a28092c6e2e125fc088a424edf72669563f7c6a05993269ad63924ac5ac34"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P123.stl": {
+      "bytes": 18484,
+      "sha256": "46ecb69149fdc7e47b2511612f4ac7706d0bdb0db9e754aa6208afd21550dab3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P124.stl": {
+      "bytes": 684,
+      "sha256": "9f367ded04a95f6f934bb0eefa508ef19467380761a14194e48e10fd469c5740"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P125.stl": {
+      "bytes": 82284,
+      "sha256": "260dea7429edb41d966e6ba428bfe43a5ee0149d5d66f1438e6f3484e72961b5"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P126.stl": {
+      "bytes": 20084,
+      "sha256": "b254f1cbe15cb29ca65962b5b2681d12493061e53fe534e6f0b904e51819878d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P127.stl": {
+      "bytes": 684,
+      "sha256": "954d1d1153b3744e74670aa3f84ab48b7fabdd530f6478fb0deb799808c20bc1"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P128.stl": {
+      "bytes": 18484,
+      "sha256": "4125f8c5d0e928ab4f36aa06f325e21a36d3a218be21936655addf1efc2d9d04"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P129.stl": {
+      "bytes": 684,
+      "sha256": "9f367ded04a95f6f934bb0eefa508ef19467380761a14194e48e10fd469c5740"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P130.stl": {
+      "bytes": 82284,
+      "sha256": "75a0d80c3dc695417cbff372843703bebf32168eaa7686cb99f9a0d4a12bfd9e"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P131.stl": {
+      "bytes": 20084,
+      "sha256": "b254f1cbe15cb29ca65962b5b2681d12493061e53fe534e6f0b904e51819878d"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P132.stl": {
+      "bytes": 684,
+      "sha256": "768a28092c6e2e125fc088a424edf72669563f7c6a05993269ad63924ac5ac34"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P133.stl": {
+      "bytes": 18484,
+      "sha256": "8b0379c83cc718a8a44ee155edc397d3b4f0c5c1756d5dccaacc740e91526931"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P134.stl": {
+      "bytes": 684,
+      "sha256": "9f367ded04a95f6f934bb0eefa508ef19467380761a14194e48e10fd469c5740"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P135.stl": {
+      "bytes": 2284,
+      "sha256": "c99f7335ccb949fa0631717ef6ae91184f6b835d7337c3701c5018b7aa15560a"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P136.stl": {
+      "bytes": 684,
+      "sha256": "dd69bbdc17419dd7fe75170b8dea51908dccc6b00e277bbe707021a24bbd6e4f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P137.stl": {
+      "bytes": 684,
+      "sha256": "1b300dfe74cc037b894ae067972647bee869706ffe62e364cb68dae9b30703e3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P138.stl": {
+      "bytes": 2284,
+      "sha256": "a5b55663d4df06d3e322847ae85dddff9fabf8053d0a233cff4cdb44bd4d6975"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P139.stl": {
+      "bytes": 684,
+      "sha256": "dd69bbdc17419dd7fe75170b8dea51908dccc6b00e277bbe707021a24bbd6e4f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P140.stl": {
+      "bytes": 684,
+      "sha256": "1b300dfe74cc037b894ae067972647bee869706ffe62e364cb68dae9b30703e3"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P141.stl": {
+      "bytes": 2284,
+      "sha256": "ea94a3cd67a11a180af0e54aabd7b9910682328e74c892094e1066ced66f7214"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P142.stl": {
+      "bytes": 684,
+      "sha256": "dd69bbdc17419dd7fe75170b8dea51908dccc6b00e277bbe707021a24bbd6e4f"
+    },
+    "assemblies/R31-simple/manufacturing/A06-orientation-review/source-stl/R31-P143.stl": {
+      "bytes": 684,
+      "sha256": "1b300dfe74cc037b894ae067972647bee869706ffe62e364cb68dae9b30703e3"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/evidence/cli-output/drum-flat/plate_1.gcode": {
+      "bytes": 1114945,
+      "sha256": "98e60e7def70560cac84e536cdd8e73603741c248f6fe714d824b19a9f37d273"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/evidence/cli-output/drum-flat/result.json": {
+      "bytes": 1606,
+      "sha256": "9fce7ef9d968318dcf0244a9780031ac4cccf264f034ab4effc43c42a688631b"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/evidence/drum-flat-layer-0.20.svg": {
+      "bytes": 1016872,
+      "sha256": "2a944af2e8dbc3b34b6ca309c7ecd4f5f9a949f646895b5efed5efb0bfa7fc6a"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/evidence/drum-flat-layer-1.00.svg": {
+      "bytes": 449078,
+      "sha256": "5d2b35d9660f5b6238e9537f45c86158a033ad8f4f4a964af94eeb19944c25b1"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/evidence/drum-flat-layer-3.88.svg": {
+      "bytes": 4695,
+      "sha256": "2bfe75a527637cbd0fbb557825a0d86cf4b512446ed6a133a40ebed1280d7911"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/evidence/drum-flat-slice.log": {
+      "bytes": 202,
+      "sha256": "cb154590a32bf31b64f645242dd9021460ea1a377ecffe2bd60500c629fd46e3"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/evidence/drum-slice-review.json": {
+      "bytes": 1149,
+      "sha256": "28842ceceeb8cbece07b734fce0fcde92bc3b3013277f2101c39841f40c63279"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/evidence/part-orientations.json": {
+      "bytes": 196282,
+      "sha256": "df3dd77445ef06fcd34e4f379abb546e964ed3941dd736e46397049770f2bd0f"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/evidence/slice-command.json": {
+      "bytes": 1180,
+      "sha256": "3a12037169930638bffeabab577eba9e84993662264d618ee2e513fd12a09432"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/images/drum-flat-plate_1.png": {
+      "bytes": 7930,
+      "sha256": "b5db3b4d826f4e782a1925301e3ac158ddff7aca7008a5fd6ba13039e5bc78e6"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/images/drum-flat-top_1.png": {
+      "bytes": 2542,
+      "sha256": "31b2d7a4b27af9dd2746d7f6db0eba7d07716c0a79a7759ea9063270cef231bf"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/inputs/drum-flat.3mf": {
+      "bytes": 147003,
+      "sha256": "6eb630fbac4f50f735128285f681cddce5b58aeead27d557c0e9a91d33049fdf"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P076.stl": {
+      "bytes": 819884,
+      "sha256": "1f6f5fdf27b0e1c9144321e4aa686850b4faeb0e5352b1928ef004e58d5c6aee"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P080.stl": {
+      "bytes": 819884,
+      "sha256": "99a9a5be29f310dadba81b166e10ad568daa3562cbb332f0218df825d0210d99"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P084.stl": {
+      "bytes": 819884,
+      "sha256": "99a9a5be29f310dadba81b166e10ad568daa3562cbb332f0218df825d0210d99"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P085.stl": {
+      "bytes": 377284,
+      "sha256": "4c5b46afb9b378ec58b5a4efeb7ceeb8a672462319147f86bd5f39120d9dd725"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P086.stl": {
+      "bytes": 377284,
+      "sha256": "4c5b46afb9b378ec58b5a4efeb7ceeb8a672462319147f86bd5f39120d9dd725"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P087.stl": {
+      "bytes": 377284,
+      "sha256": "4c5b46afb9b378ec58b5a4efeb7ceeb8a672462319147f86bd5f39120d9dd725"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/profiles/filament.json": {
+      "bytes": 7742,
+      "sha256": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/profiles/machine.json": {
+      "bytes": 35585,
+      "sha256": "a178190f71e3a22488a4bcf459a0a4daf61bd51fc8fd51f2a562a8321215e519"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/profiles/process-supported.json": {
+      "bytes": 7930,
+      "sha256": "1aa08483a24d7a49baf8a6e7ab10b5815f61056dc137a5b1fd053f1f171c02fa"
+    },
+    "assemblies/R31-simple/manufacturing/A07-candidate/sliced-study/drum-flat_review.gcode.3mf": {
+      "bytes": 543006,
+      "sha256": "ae987805d515e79de30201613a46682c415715d915a0ff6de7547711cf5d2abe"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/base-L-layer-0.20.svg": {
+      "bytes": 244449,
+      "sha256": "8339bf1f4d3b2e962f6285206d6cf7a5f0a28ed8a50a468f9709464afe98b9c0"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/base-L-layer-1.00.svg": {
+      "bytes": 4062668,
+      "sha256": "4c848b4c63e648035dbcc7113d31882f827f748b3c69247bfcbfd061f1ce0776"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/base-L-layer-6.44.svg": {
+      "bytes": 190079,
+      "sha256": "a67cc5e2659f475eb72d28522f53596846daf449472e6aea7378c30430bd308e"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/base-L-slice-review.json": {
+      "bytes": 1266,
+      "sha256": "ad6d145e8b45de877926c24820890607bdb5d8632fa2e44ed33db29ad9a74934"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/base-L-slice.log": {
+      "bytes": 202,
+      "sha256": "33b706c506bc093275584dc36af12512afe5392d18870a7a43f23a882af7d96d"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/base-R-layer-0.20.svg": {
+      "bytes": 243316,
+      "sha256": "2a5f838dadd9db08eb63d834109c8d7825d3cc8f8194a9a9302bf6fd88a569b8"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/base-R-layer-1.00.svg": {
+      "bytes": 4042973,
+      "sha256": "9c448e3d300777436b542a15c6643718fdf6ed01e7b9404d7523aa19d0e744cd"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/base-R-layer-6.44.svg": {
+      "bytes": 83488,
+      "sha256": "6914708c150cb259b4988c1f36cc67281a5fd9622bca4d2a331237f321f382cd"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/base-R-slice-review.json": {
+      "bytes": 1265,
+      "sha256": "d1e5e5c718727e3d9d5994b98d08579fab9ad0c0554b66119084072013589ab5"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/base-R-slice.log": {
+      "bytes": 202,
+      "sha256": "e07c26237df4ccb3208782481e65546245531a24bec5812f0710c0763fda2a0a"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/cli-output/base-L/plate_1.gcode": {
+      "bytes": 8677302,
+      "sha256": "26a1e1c68c2290af71e59e5f19127f3c98d414d822a546794c3c5c6c22acc666"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/cli-output/base-L/result.json": {
+      "bytes": 1741,
+      "sha256": "a52cb5ff2a9601610b22c8e9e094610555e1aa7268e654399373acf489f37fde"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/cli-output/base-R/plate_1.gcode": {
+      "bytes": 8188512,
+      "sha256": "f0a90e855b6dd862b62454ead60c437c2663238e20d22ffde1cc8ffc350972df"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/cli-output/base-R/result.json": {
+      "bytes": 1732,
+      "sha256": "ead784f29c19528106b7e57ea361016c428b0d492c405ac0796de1c1626db621"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/part-orientations.json": {
+      "bytes": 183468,
+      "sha256": "382dad03edfd90b74d7e7a719aa46517269846168ee224aa0506305197b1a270"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/evidence/slice-commands.json": {
+      "bytes": 2499,
+      "sha256": "b54bbd04260731da622e883b0461964157118b84226d0284f8681f0a3a39a520"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/images/base-L-plate_1.png": {
+      "bytes": 5341,
+      "sha256": "23a32a5ef84b50288e527992654fac6d23e667b44b9816d6d2800c5bd39f47a0"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/images/base-L-top_1.png": {
+      "bytes": 5093,
+      "sha256": "9411b17e500810082e5e8a36a6c6803e22d782a6ceddd292d29545afbf3acf6a"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/images/base-R-plate_1.png": {
+      "bytes": 5775,
+      "sha256": "33da47b7b07d14cf724f2d41a7679fccf58f3a187028270365e7e671946d1ca5"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/images/base-R-top_1.png": {
+      "bytes": 4925,
+      "sha256": "69a075cfbee784f4fb308c7ebb79abd7a881b990cea28075136b5dfe9e6dc0cf"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/inputs/base-L.3mf": {
+      "bytes": 15161,
+      "sha256": "f2e99b08d0b6a77831729fa5564fdd5376fd84808697f618627b1ebebcfc4008"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/inputs/base-R.3mf": {
+      "bytes": 8100,
+      "sha256": "89ec841ce089ce086f530440ec35fa497b870f6c8edfd3e495d151aa943860b1"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/oriented-stl/base-L.stl": {
+      "bytes": 91284,
+      "sha256": "db2c4fbdef07385ecfbb66ffe86e09be33855ac66fe4411862ebca0b38d5bf7c"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/oriented-stl/base-R.stl": {
+      "bytes": 41284,
+      "sha256": "813b74b6aa66eef6263244feefd9a4460235276c11a1af274e6ef7d3d4018b0d"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/profiles/filament.json": {
+      "bytes": 7742,
+      "sha256": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/profiles/machine.json": {
+      "bytes": 35585,
+      "sha256": "a178190f71e3a22488a4bcf459a0a4daf61bd51fc8fd51f2a562a8321215e519"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/profiles/process-supported.json": {
+      "bytes": 7934,
+      "sha256": "71db5048c7764e8d47c560732ed801c399adb793d2d51f60d1bd538ccafb41d3"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/sliced-study/base-L_review.gcode.3mf": {
+      "bytes": 1200673,
+      "sha256": "5c0cca62627707705d356e825c12b312c1675a22188a87a7612eddd932a8868c"
+    },
+    "assemblies/R31-simple/manufacturing/A08-candidate/sliced-study/base-R_review.gcode.3mf": {
+      "bytes": 1028898,
+      "sha256": "d374f5afe2bde185a55c3d92c613959b8fc521eed40cbefcb7ccbec2928f1272"
+    },
     "assemblies/R31-simple/native/AgentDock_R31_A01_PostsBeamsPanels.f3d": {
       "bytes": 24219403,
       "sha256": "9f95bdd7065a61845cddcd47f1fce072c05860cdd9b9a12dec86f74d85cfe06f"
@@ -10332,6 +13352,14 @@
     "assemblies/R31-simple/native/AgentDock_R31_A06_PostsBeamsPanels.f3d": {
       "bytes": 23494046,
       "sha256": "1bac9910b946a485547f59a5d54005dbc9d71ba7bdcdcd2ed7212689926a4657"
+    },
+    "assemblies/R31-simple/native/AgentDock_R31_A07_FlatDrumGears.f3d": {
+      "bytes": 23286490,
+      "sha256": "1620f260b32a74475446cda65cde0a350943c21efc2db0cdb0fb9f36353f6603"
+    },
+    "assemblies/R31-simple/native/AgentDock_R31_A08_IntegralBaseHalves.f3d": {
+      "bytes": 23245265,
+      "sha256": "965886cc684250933a9960e6cb1104baa41b73cd048a1f6d33c95e88f50d64a4"
     },
     "assemblies/R31-simple/references/TL2201EEYA.pdf": {
       "bytes": 194052,
@@ -12186,16 +15214,16 @@
       "sha256": "9ef34488a9bd7a53e737b7dd2f88f3fac503e55b1e88e28c1f0f835303e334ae"
     },
     "registry/cloud-reopen-qa.json": {
-      "bytes": 21391,
-      "sha256": "33993ad2c7339b70d530f79aebe0f577f22c490f2376994314bd8944847649a3"
+      "bytes": 24922,
+      "sha256": "cc0aab56948c4e3d5db70ea00af1375e48118c476f25007bd2095f1e6fcde15c"
     },
     "registry/cloud-sync-plan.json": {
-      "bytes": 36806,
-      "sha256": "082930ccc8d9398023b7cb170ea5f21aad717772e978474b5aa48708e7f6b96a"
+      "bytes": 37295,
+      "sha256": "bf6afddadd4a02159df7bb9d067218775e2ab5c1e85eddd20764e9d8fc2b1176"
     },
     "registry/current-design.json": {
-      "bytes": 2605,
-      "sha256": "be01d4b34683173668de5963ffb329e9167184786615ff06d8bae9fb60c0997a"
+      "bytes": 2877,
+      "sha256": "f12f2978616fd7744a062977ac1924eff2b24244d90b383db7fad1e60393b6b9"
     },
     "registry/dispatcher-before-r29.py.txt": {
       "bytes": 74197,
@@ -12206,8 +15234,8 @@
       "sha256": "06f0ea5cb9a38f5d144741761bd2c12dc370ca33adebb1e501eb81355132fd34"
     },
     "registry/fusion-cloud-map.json": {
-      "bytes": 139420,
-      "sha256": "07d1008ac6dbbdc018db64712b74975ecf41171c0dda02c13124ab0b89772aa3"
+      "bytes": 141346,
+      "sha256": "4291beeeb7d5af01cba405a5e6a0058b589e884e30e541bfc297044a721c9b11"
     },
     "registry/fusion-open-documents.json": {
       "bytes": 3,
@@ -12242,8 +15270,8 @@
       "sha256": "dbf072075a014e3f5ff0f4d7f962bff7b90ae1c376017128dfc10db83c526736"
     },
     "tools/AgentDockCAD/AgentDockCAD.py": {
-      "bytes": 35263,
-      "sha256": "83ef8c137638d118f87f32e4d45669adbbde0d7b1e01c50a3d71423f8589529d"
+      "bytes": 35700,
+      "sha256": "6c539cd292445282fb761772dd16cee617171c63c14d8c4167f0a441f53940c4"
     },
     "tools/AgentDockCAD/lib/AgentDockR01.py": {
       "bytes": 74833,
@@ -12437,13 +15465,25 @@
       "bytes": 5425,
       "sha256": "e4c9b5d4d68ab6c56690e286eab2c7def5f41c5b99f7eb1a2e03832f7d109be9"
     },
+    "tools/AgentDockCAD/lib/r31_flat_gears.py": {
+      "bytes": 7505,
+      "sha256": "ec204374e17c350542e4bd854d29d61ab7d4b81ad17ed906ac79fb1ace13dd70"
+    },
     "tools/AgentDockCAD/lib/r31_frame_probe.py": {
       "bytes": 2313,
       "sha256": "d6ab5e4bd29ae76f0cc4159ed5d1586e19f8fd033d4eab4f4ae25bea1e8e6249"
     },
+    "tools/AgentDockCAD/lib/r31_integral_base.py": {
+      "bytes": 7622,
+      "sha256": "c1ceded55297192aa4ec525bc0bf2123e5bdfac4a222c9f311c9c4069b819f23"
+    },
     "tools/AgentDockCAD/lib/r31_p06_samples.py": {
       "bytes": 9702,
       "sha256": "dbbb92f9c4da9e30eae50e3e73ce00a3c3054af3f0b39a272f8c0c1080e91e91"
+    },
+    "tools/AgentDockCAD/lib/r31_print_audit.py": {
+      "bytes": 5532,
+      "sha256": "899c34886db563bdca47dd00a2a3a286a20189daf331ad5d79cd457164fc52d8"
     },
     "tools/AgentDockCAD/lib/r31_simple_build.py": {
       "bytes": 14401,
@@ -12509,6 +15549,10 @@
       "bytes": 2246,
       "sha256": "e8f00cc6fc8e74d94742638a7da39ca1a00d4bd0a79c2e25a7f070fd2b6ffad3"
     },
+    "tools/check_r31_review.py": {
+      "bytes": 1474,
+      "sha256": "45867dcbf545ffb5f8404fd0c1544e57d9f948ae77a68e9d98213e3719e20b83"
+    },
     "tools/check_s01_toolpaths.py": {
       "bytes": 8289,
       "sha256": "ceb7afa20e223a12ea55ad74df531abf0b11fe9a4f03c2451ed9bfa7c813e804"
@@ -12561,6 +15605,14 @@
       "bytes": 8180,
       "sha256": "bf9b0b83fa0c5a05fdebcd7c6ca76d5ae71309cadc6c24118cd1d01d5e8201e2"
     },
+    "tools/prepare_r31_a07_print.py": {
+      "bytes": 6624,
+      "sha256": "27bb7803a896121e0ea4d524f39204d999aec4fa8ae705bb50351911fa0adcc3"
+    },
+    "tools/prepare_r31_a08_print.py": {
+      "bytes": 5488,
+      "sha256": "514a2066411ba2d22b498ff945ecbd939ee1f8d9856f1c4678a3df5530483077"
+    },
     "tools/prepare_s01_plates.py": {
       "bytes": 1865,
       "sha256": "44144fd96ff6b96f82f9c0ce0fa61dc47dbc25066bd32a465356659abb0217a3"
@@ -12581,6 +15633,10 @@
       "bytes": 13788,
       "sha256": "d5f9a46c8c907ad3847d72dcea85cff096c14cac0af41de1a8a4f4c2e0c4e0ed"
     },
+    "tools/review_r31_print.py": {
+      "bytes": 4881,
+      "sha256": "d1fb983c31a51d6a1a069fb58eb9fef589cb10ac3e97abb4278eb78a3ec044a1"
+    },
     "tools/slice_cleanup_print.py": {
       "bytes": 1568,
       "sha256": "564fccb68060c9293037b40d8912f475a2896c57961f9831180f7a73060f1257"
@@ -12592,6 +15648,10 @@
     "tools/slice_p04.py": {
       "bytes": 3187,
       "sha256": "9baffd833d81f0fbf904c694f2c73043fe9e1077d2d6a458006520b5e560d6b8"
+    },
+    "tools/slice_r31_review.py": {
+      "bytes": 4519,
+      "sha256": "30e8d26a2cfd6d5e42bb21dfbb4d9c77bcc6755bb5b8891426b8e64fcdc60193"
     },
     "tools/slice_s01.py": {
       "bytes": 2195,

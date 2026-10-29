@@ -1,10 +1,14 @@
-# R31 A06 — straight supports and recessed commercial controls
+# R31 A08 — integral base halves and simple supports
 
-[中文](README.zh-CN.md) · [Native Fusion](native/AgentDock_R31_A06_PostsBeamsPanels.f3d) · [PCB handoff](../../../releases/r31-controls-2026-10-29/README.md) · [Private cloud index](../../CLOUD_INDEX.md)
+[中文](README.zh-CN.md) · [Native Fusion](native/AgentDock_R31_A08_IntegralBaseHalves.f3d) · [PCB handoff](../../../releases/r31-controls-2026-10-29/README.md) · [Private cloud index](../../CLOUD_INDEX.md)
 
-A06 is the current complete-device **digital review candidate**. The R31 LED/latching-switch PCB package was completed first in KiCad; the whole CAD assembly then adopted those saved STEP interfaces. Three slot boards were subsequently lowered another 6 mm at the owner's request. No new prototype, print job, keycap, fabrication order or physical acceptance is included.
+A08 is the current complete-device **digital review candidate**. The R31 LED/latching-switch PCB package was completed first in KiCad; the whole CAD assembly then adopted those saved STEP interfaces. Three slot boards were subsequently lowered another 6 mm at the owner's request. No new prototype, print job, keycap, fabrication order or physical acceptance is included.
 
-![Actual Fusion assembly](evidence/A06/assembly-iso-reviewed.png)
+![Actual Fusion assembly](evidence/A08/assembly-iso.png)
+
+A08 corrects excessive fragmentation of the base. The complete 361.6 × 181.6 mm footprint exceeds the X1 Carbon 256 × 256 mm bed, so the base has only **two integral halves**. Each combines its floor, three walls, PCB standoffs and control posts. Two short floor-edge bumps locate the middle seam for bonding. The old underside splice is removed. Left/right print envelopes are 182.9 × 181.6 × 68 mm and 180.7 × 181.6 × 68 mm. Both upright local slices generate zero support paths.
+
+![Two integral base halves](evidence/A08/integral-base-halves.png)
 
 ## What became simpler
 
@@ -12,17 +16,19 @@ The custom printed selector cams, return mechanisms, detector linkages, NFC catc
 
 | Assembly | Current construction |
 |---|---|
-| Controls | Three straight 8 × 12 mm floor columns; two 17 × 10 mm horizontal beams and one flat seam splice. Boards bear directly on the beams, with switch-lead clearance holes and two locating pins each. The Master board uses one simple raised land integral to its beam. |
+| Controls | Three straight 8 × 12 mm columns integrated into the base halves; two 17 × 10 mm horizontal beams and one flat seam splice. Boards bear directly on the beams, with switch-lead clearance holes and two locating pins each. The Master board uses one simple raised land integral to its beam. |
 | Each flip display | One straight 3.8 × 48 mm vertical plate, one 3.85 × 20 mm vertical column, a bottom beam and a top beam. The top beam retains the functional leaf-release tongue and two locating pins. |
 | Hall sensor | Flat windowed backing and one horizontal shelf. Sensor, magnet and axis positions are retained. |
 | Magnetic index | Plain round D-bore hub with a rectangular magnet pocket. Bond the magnet in the pocket and the keyed hub to the shaft; separate cap and clamp hardware are removed. |
 | Each NFC slot | Straight floor-to-slot back plate with parallel guide rails and a bottom stop, plus one flat front plate. A nominal 32 × 60 × 3 mm card lifts out vertically; no latch or installed NFC sticker is required now. |
 | Electronics | Flat reader backings and driver pads; straight main/Voice PCB standoffs. The front-wall MIC keeper is open on its connector side. |
-| Shell | Two flat floors, six flat wall pieces, four flat covers and a flat floor splice. No dovetails or hidden catches. |
+| Shell | Two integral floor/wall/post halves, two short locating bumps and one bonded middle seam; four removable flat covers. No separate wall pieces, floor splice, dovetails or hidden catches. |
 
-The comparison classifies 156 old printed candidate bodies versus 143 now: 87 unchanged functional leaf/drum/gear bodies plus 56 new or replaced members, including the three simplified index hubs. Structural/card members fall from 66 to 53. Metal-component instances in the same audit fall from 119 to 36. These are CAD classifications, not a purchase BOM; supplier electronic model sub-bodies are not counted as physical parts. The 72 leaves, motors, shafts, bearings, 20/24/60 gearing and their necessary retained hardware keep their established geometry.
+The comparison classifies 156 old printed candidate bodies versus **133 now**. A06 reduced this to 143; A08 integrates six walls and three posts into the two floors and removes the separate floor splice, reducing another ten pieces. Structural/card members fall from 66 to 43. Metal-component instances fall from 119 to 30. These are CAD classifications, not a purchase BOM.
 
-![Straight structure, actual Fusion view](evidence/A06/straight-structure.png)
+A07 removes the outboard clamp hubs from all three 60-tooth drum gears and deletes three clamp screws plus three nuts. Tooth geometry, D-shaped bores and inner bearing necks are preserved; remaining axial bore length is about 3.875 mm. The D profile transmits torque and adhesive provides axial retention. The three idlers use a flat print orientation. The simplified drum gear also slices flat without generated support; its bond, fit and torque remain physical qualifications.
+
+The [current per-part manufacturing review](MANUFACTURING_REVIEW.md) records orientation, assembly necessity and remaining fits for all 133 printed bodies.
 
 ## Three recessed slot switches
 
@@ -62,10 +68,10 @@ A06 [evidence](evidence/A06/) records:
 
 ## Assembly intent and limits
 
-Use the flat members as individually accessible parts. Assemble the floor/wall shell, place the board standoffs and control beams, locate the flip bearings and drivetrain on their original axes, then fit the top beams and Hall backings. Keep the top covers removable during wiring. Adhesive belongs on stationary seating surfaces and bearing outer races only; avoid the rotating races, pins, FFC actuators, microphone port and reader antenna faces. Establish the shaft and sensor alignment before bonding. Bonded supports replace the earlier tool-free service mechanisms; removal may require releasing a bond.
+Place both integral base halves bottom-down on a common flat surface, engage the two short bumps and bond the middle seam. PCB standoffs and control posts are already integral. Install the control beams, locate the flip bearings and drivetrain on their original axes, then fit the top beams and Hall backings. Keep the top covers removable during wiring. Adhesive belongs on stationary seating surfaces, designated shaft-to-hub interfaces and bearing outer races; avoid the rotating races, pins, FFC actuators, microphone port and reader antenna faces. Establish the shaft and sensor alignment before bonding. Bonded supports replace the earlier tool-free service mechanisms; removal may require releasing a bond.
 
-The design remains a nominal CAD candidate. Adhesive choice/strength, tall-plate stiffness, print tolerances, bearing/shaft manufacture, flip behavior, Hall sensing, actual FFC/harness installation, LED brightness, RF/audio and measured whole-device power are not physical passes. No slicing or print package was produced. Keycaps are explicitly deferred to the next design step.
+The design remains a nominal CAD candidate. Adhesive choice/strength, tall-plate stiffness, print tolerances, bearing/shaft manufacture, flip behavior, Hall sensing, actual FFC/harness installation, LED brightness, RF/audio and measured whole-device power are not physical passes. Local orientation studies cover all 133 current printed bodies with zero generated support paths under the recorded X1C/PLA/0.4 mm profile. Bridge paths still exist, including the USB opening; no real print or prototype release is implied. Keycaps are explicitly deferred.
 
 ## Preserved iteration record
 
-A01 exposed plate/motor, column/leaf and magnet-cap collisions. A02 corrected static interference. A03 consolidated supports but exposed cover/beam and retained index-clamp collisions. A04 removed those conflicts; connector-space review then found two blocked FFC exits. A05 clears those exits. A06 incorporates the owner's deeper three-slot PCB placement. Every named native and executed source is retained outside the current assembly. Earlier P05 physical feedback was negative; P06 is a withdrawn preliminary study and must not be treated as a current prototype instruction.
+A01 exposed plate/motor, column/leaf and magnet-cap collisions. A02 corrected static interference. A03 consolidated supports but exposed cover/beam and retained index-clamp collisions. A04 removed those conflicts; connector-space review then found two blocked FFC exits. A05 clears those exits. A06 incorporates the owner's deeper three-slot PCB placement. A07 flattens the drum-gear outer face and removes clamp fasteners. A08 restores two integral base halves at the owner's correction, retaining only short locating bumps and a bonded central seam. Every named native and executed source is retained outside the current assembly. Earlier P05 physical feedback was negative; P06 is a withdrawn preliminary study and must not be treated as a current prototype instruction.

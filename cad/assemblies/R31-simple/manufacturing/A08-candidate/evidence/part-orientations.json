@@ -1,0 +1,6263 @@
+{
+  "revision": "R31-A08",
+  "native": "assemblies/R31-simple/native/AgentDock_R31_A08_IntegralBaseHalves.f3d",
+  "native_sha256": "965886cc684250933a9960e6cb1104baa41b73cd048a1f6d33c95e88f50d64a4",
+  "inherited_review": "assemblies/R31-simple/manufacturing/A07-candidate/evidence/part-orientations.json",
+  "print_release": false,
+  "physical_validation": false,
+  "parts": [
+    {
+      "id": "R31-P001",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_09 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P001.stl",
+      "sha256": "1642cf5faaea282bb8a35b079c502c4793d09c1fda7db3bed092adaf05d85bec",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            2.143738137816664e-19,
+            -8.000539648455063e-19
+          ],
+          [
+            0.0,
+            0.9659258262890698,
+            0.2588190451025153
+          ],
+          [
+            8.282768128471974e-19,
+            -0.2588190451025153,
+            0.9659258262890698
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          3.8640090416596903e-19,
+          -0.12499924602271079,
+          0.033499256092727414
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000004683554515,
+          0.5000110916187794
+        ],
+        "bed_contact_mm2": 2401.2414066374313,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000110916187794
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P002",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_10 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P002.stl",
+      "sha256": "a6ec8c99b1b781fad582e5921d29f46ac3d59244b22ccb44cc5b2c5029708105",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418092929493,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P003",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_11 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P003.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P004",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_12 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P004.stl",
+      "sha256": "db73a872158bd250b3f04068f09c8ecc7166d4ee51380caa7d4389ed11161d1a",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            9.34671345024273e-16,
+            5.396327526535648e-16
+          ],
+          [
+            9.860761315262648e-32,
+            0.49999999999997996,
+            -0.8660254037844503
+          ],
+          [
+            -1.0792655053071729e-15,
+            0.8660254037844503,
+            0.49999999999997996
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -1.4020069034831631e-14,
+          22.499999520573017,
+          -12.990375881452454
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572715,
+          0.5000108819845437
+        ],
+        "bed_contact_mm2": 2401.241648885849,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000108819845437
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P005",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_13 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P005.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P006",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_14 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P006.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P007",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_15 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P007.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P008",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_16 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P008.stl",
+      "sha256": "9141ffd2e9b3a962fab89a9ff2cc57ab1be34a6cceeadaedb9b9786b601b8e1b",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.2621605540458549e-16,
+            4.71044731500841e-16
+          ],
+          [
+            -2.465190328815662e-32,
+            0.9659258262890683,
+            -0.25881904510252096
+          ],
+          [
+            -4.876613904304838e-16,
+            0.25881904510252096,
+            0.9659258262890683
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -3.657458599086135e-15,
+          2.009618593031681,
+          -7.499995257076189
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.00000468355452,
+          0.5000105514447677
+        ],
+        "bed_contact_mm2": 2401.242143659803,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000105514447677
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P009",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_17 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P009.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P010",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_18 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P010.stl",
+      "sha256": "e860dbce9c319d90cfe2ca1c2154d3d6e7f1efba131b3292b474a3985c228bd7",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            3.596236166313208e-16,
+            6.228863756071036e-16
+          ],
+          [
+            0.0,
+            0.8660254037844332,
+            -0.5000000000000097
+          ],
+          [
+            -7.192472332626277e-16,
+            0.5000000000000097,
+            0.8660254037844332
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -9.343294662442307e-15,
+          7.500000000000145,
+          -12.990374203820645
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572697,
+          0.5000118398171285
+        ],
+        "bed_contact_mm2": 2401.241646614397,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000118398171285
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P011",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_19 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P011.stl",
+      "sha256": "bd607dafd459eab65102986eae79d8f2813243972ad4f0192c15e131684f36f2",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            6.512682413369191e-16,
+            6.512682413368919e-16
+          ],
+          [
+            -9.860761315262648e-32,
+            0.7071067811865328,
+            -0.7071067811865623
+          ],
+          [
+            -9.210323796415257e-16,
+            0.7071067811865623,
+            0.7071067811865328
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -1.3815483457127756e-14,
+          15.000004641734606,
+          -14.999997570666082
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000009283468565,
+          0.5000022760455192
+        ],
+        "bed_contact_mm2": 2401.2414067810696,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000022760455192
+      },
+      "slice_representative": "R31-P011",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P011_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P012",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_20 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P012.stl",
+      "sha256": "71d73e17035dcb68420cfdf81e556f0cf995ea08a3b4d6f4b8a4f4e06408decb",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.1428479729625295e-15,
+            3.062251914268716e-16
+          ],
+          [
+            0.0,
+            0.2588190451025336,
+            -0.9659258262890649
+          ],
+          [
+            -1.1831632842380575e-15,
+            0.9659258262890649,
+            0.2588190451025336
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -8.873721509447834e-15,
+          27.990386090522737,
+          -7.499994136722121
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000004683554515,
+          0.5000115140338615
+        ],
+        "bed_contact_mm2": 2401.242199054359,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000115140338615
+      },
+      "slice_representative": "R31-P012",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P012_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P013",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_21 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P013.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P014",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_22 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P014.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P015",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_23 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P015.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P016",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_24 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P016.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P017",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_25 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P017.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P018",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_26 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P018.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P019",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_27 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P019.stl",
+      "sha256": "8a1db75dbe9c0d30417e2ea82a8c32f63ea6163630cf9bbe29c40632789def4a",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.1627972929362556e-15,
+            -3.115705956034091e-16
+          ],
+          [
+            0.0,
+            -0.2588190451025547,
+            -0.9659258262890592
+          ],
+          [
+            -1.2038163400222425e-15,
+            0.9659258262890592,
+            -0.2588190451025547
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          4.032648980278009e-17,
+          30.125003929577247,
+          0.033499036103025015
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.00000468355452,
+          0.5000110552213229
+        ],
+        "bed_contact_mm2": 2401.2414065174426,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000110552213229
+      },
+      "slice_representative": "R31-P019",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P019_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P020",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_28 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P020.stl",
+      "sha256": "5be432740f6ec1f005585b0bf7fa2ab2a665d989f63db832c926603636ca8f26",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            6.181007396818747e-16,
+            -1.6561959403880789e-16
+          ],
+          [
+            -2.465190328815662e-32,
+            0.258819045102477,
+            0.9659258262890801
+          ],
+          [
+            6.399049728864905e-16,
+            -0.9659258262890801,
+            0.258819045102477
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          2.143372725912463e-17,
+          -0.12499924602269229,
+          0.46651183552657505
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.00000468355452,
+          0.5000110916190026
+        ],
+        "bed_contact_mm2": 2401.24214517154,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000110916190026
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P021",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_29 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P021.stl",
+      "sha256": "685c28e75d60e5cc535cbd68d5b3cb4ba57e6474e71a9b8b19b32d9a6c60b27e",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418092929493,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P021",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P021_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P022",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_30 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P022.stl",
+      "sha256": "73620bfd761c2a3c186d61e3d61a8045e238a6b25c01934385948f7f0aad1d45",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            4.808630113728343e-16,
+            -2.7762638905942724e-16
+          ],
+          [
+            0.0,
+            0.49999999999998285,
+            0.8660254037844486
+          ],
+          [
+            5.552527781188735e-16,
+            -0.8660254037844486,
+            0.49999999999998285
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          6.940659726485681e-17,
+          -0.21650499999999256,
+          0.3750067634374278
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572715,
+          0.5000123380568269
+        ],
+        "bed_contact_mm2": 2401.241653289216,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000123380568269
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P023",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_31 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P023.stl",
+      "sha256": "f38c0c3ea1e7c604ab096bcde6b5e439eeab063157c97f314862de698e646f2d",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            2.9242132959448234e-16,
+            -2.924213295944853e-16
+          ],
+          [
+            0.0,
+            0.7071067811865511,
+            0.707106781186544
+          ],
+          [
+            4.135462102396919e-16,
+            -0.707106781186544,
+            0.7071067811865511
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          1.0338848529145863e-16,
+          -0.2499976024885026,
+          0.25000467355631206
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000002212400755,
+          0.5000093471128133
+        ],
+        "bed_contact_mm2": 2401.241981394436,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000093471128133
+      },
+      "slice_representative": "R31-P019",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P019_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P024",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT1:1+flap_24_32 (4):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P024.stl",
+      "sha256": "5c3c8ca01d8b3dbc7a58bc0c960b37dab4fc693e0b22b98f42b394a53ec93c66",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.122211688343829e-16,
+            -1.9437276610591484e-16
+          ],
+          [
+            0.0,
+            0.8660254037844372,
+            0.5000000000000028
+          ],
+          [
+            2.244423376687646e-16,
+            -0.5000000000000028,
+            0.8660254037844372
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          8.416565466102476e-17,
+          -0.2165050000000012,
+          0.1250055746200416
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572704,
+          0.5000123380568395
+        ],
+        "bed_contact_mm2": 2401.2416477503234,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000123380568395
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P025",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_09 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P025.stl",
+      "sha256": "1642cf5faaea282bb8a35b079c502c4793d09c1fda7db3bed092adaf05d85bec",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            2.143738137816664e-19,
+            -8.000539648455063e-19
+          ],
+          [
+            0.0,
+            0.9659258262890698,
+            0.2588190451025153
+          ],
+          [
+            8.282768128471974e-19,
+            -0.2588190451025153,
+            0.9659258262890698
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          3.8640090416596903e-19,
+          -0.12499924602271079,
+          0.033499256092727414
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000004683554515,
+          0.5000110916187794
+        ],
+        "bed_contact_mm2": 2401.2414066374313,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000110916187794
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P026",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_10 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P026.stl",
+      "sha256": "a6ec8c99b1b781fad582e5921d29f46ac3d59244b22ccb44cc5b2c5029708105",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418092929493,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P027",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_11 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P027.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P028",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_12 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P028.stl",
+      "sha256": "db73a872158bd250b3f04068f09c8ecc7166d4ee51380caa7d4389ed11161d1a",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            9.34671345024273e-16,
+            5.396327526535648e-16
+          ],
+          [
+            9.860761315262648e-32,
+            0.49999999999997996,
+            -0.8660254037844503
+          ],
+          [
+            -1.0792655053071729e-15,
+            0.8660254037844503,
+            0.49999999999997996
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -1.4020069034831631e-14,
+          22.499999520573017,
+          -12.990375881452454
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572715,
+          0.5000108819845437
+        ],
+        "bed_contact_mm2": 2401.241648885849,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000108819845437
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P029",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_13 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P029.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P030",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_14 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P030.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P031",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_15 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P031.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P032",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_16 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P032.stl",
+      "sha256": "9141ffd2e9b3a962fab89a9ff2cc57ab1be34a6cceeadaedb9b9786b601b8e1b",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.2621605540458549e-16,
+            4.71044731500841e-16
+          ],
+          [
+            -2.465190328815662e-32,
+            0.9659258262890683,
+            -0.25881904510252096
+          ],
+          [
+            -4.876613904304838e-16,
+            0.25881904510252096,
+            0.9659258262890683
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -3.657458599086135e-15,
+          2.009618593031681,
+          -7.499995257076189
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.00000468355452,
+          0.5000105514447677
+        ],
+        "bed_contact_mm2": 2401.242143659803,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000105514447677
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P033",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_17 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P033.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P034",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_18 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P034.stl",
+      "sha256": "e860dbce9c319d90cfe2ca1c2154d3d6e7f1efba131b3292b474a3985c228bd7",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            3.596236166313208e-16,
+            6.228863756071036e-16
+          ],
+          [
+            0.0,
+            0.8660254037844332,
+            -0.5000000000000097
+          ],
+          [
+            -7.192472332626277e-16,
+            0.5000000000000097,
+            0.8660254037844332
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -9.343294662442307e-15,
+          7.500000000000145,
+          -12.990374203820645
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572697,
+          0.5000118398171285
+        ],
+        "bed_contact_mm2": 2401.241646614397,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000118398171285
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P035",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_19 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P035.stl",
+      "sha256": "bd607dafd459eab65102986eae79d8f2813243972ad4f0192c15e131684f36f2",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            6.512682413369191e-16,
+            6.512682413368919e-16
+          ],
+          [
+            -9.860761315262648e-32,
+            0.7071067811865328,
+            -0.7071067811865623
+          ],
+          [
+            -9.210323796415257e-16,
+            0.7071067811865623,
+            0.7071067811865328
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -1.3815483457127756e-14,
+          15.000004641734606,
+          -14.999997570666082
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000009283468565,
+          0.5000022760455192
+        ],
+        "bed_contact_mm2": 2401.2414067810696,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000022760455192
+      },
+      "slice_representative": "R31-P011",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P011_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P036",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_20 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P036.stl",
+      "sha256": "71d73e17035dcb68420cfdf81e556f0cf995ea08a3b4d6f4b8a4f4e06408decb",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.1428479729625295e-15,
+            3.062251914268716e-16
+          ],
+          [
+            0.0,
+            0.2588190451025336,
+            -0.9659258262890649
+          ],
+          [
+            -1.1831632842380575e-15,
+            0.9659258262890649,
+            0.2588190451025336
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -8.873721509447834e-15,
+          27.990386090522737,
+          -7.499994136722121
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000004683554515,
+          0.5000115140338615
+        ],
+        "bed_contact_mm2": 2401.242199054359,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000115140338615
+      },
+      "slice_representative": "R31-P012",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P012_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P037",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_21 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P037.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P038",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_22 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P038.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P039",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_23 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P039.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P040",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_24 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P040.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P041",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_25 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P041.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P042",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_26 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P042.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P043",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_27 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P043.stl",
+      "sha256": "8a1db75dbe9c0d30417e2ea82a8c32f63ea6163630cf9bbe29c40632789def4a",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.1627972929362556e-15,
+            -3.115705956034091e-16
+          ],
+          [
+            0.0,
+            -0.2588190451025547,
+            -0.9659258262890592
+          ],
+          [
+            -1.2038163400222425e-15,
+            0.9659258262890592,
+            -0.2588190451025547
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          4.032648980278009e-17,
+          30.125003929577247,
+          0.033499036103025015
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.00000468355452,
+          0.5000110552213229
+        ],
+        "bed_contact_mm2": 2401.2414065174426,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000110552213229
+      },
+      "slice_representative": "R31-P019",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P019_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P044",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_28 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P044.stl",
+      "sha256": "5be432740f6ec1f005585b0bf7fa2ab2a665d989f63db832c926603636ca8f26",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            6.181007396818747e-16,
+            -1.6561959403880789e-16
+          ],
+          [
+            -2.465190328815662e-32,
+            0.258819045102477,
+            0.9659258262890801
+          ],
+          [
+            6.399049728864905e-16,
+            -0.9659258262890801,
+            0.258819045102477
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          2.143372725912463e-17,
+          -0.12499924602269229,
+          0.46651183552657505
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.00000468355452,
+          0.5000110916190026
+        ],
+        "bed_contact_mm2": 2401.24214517154,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000110916190026
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P045",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_29 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P045.stl",
+      "sha256": "685c28e75d60e5cc535cbd68d5b3cb4ba57e6474e71a9b8b19b32d9a6c60b27e",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418092929493,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P021",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P021_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P046",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_30 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P046.stl",
+      "sha256": "73620bfd761c2a3c186d61e3d61a8045e238a6b25c01934385948f7f0aad1d45",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            4.808630113728343e-16,
+            -2.7762638905942724e-16
+          ],
+          [
+            0.0,
+            0.49999999999998285,
+            0.8660254037844486
+          ],
+          [
+            5.552527781188735e-16,
+            -0.8660254037844486,
+            0.49999999999998285
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          6.940659726485681e-17,
+          -0.21650499999999256,
+          0.3750067634374278
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572715,
+          0.5000123380568269
+        ],
+        "bed_contact_mm2": 2401.241653289216,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000123380568269
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P047",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_31 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P047.stl",
+      "sha256": "f38c0c3ea1e7c604ab096bcde6b5e439eeab063157c97f314862de698e646f2d",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            2.9242132959448234e-16,
+            -2.924213295944853e-16
+          ],
+          [
+            0.0,
+            0.7071067811865511,
+            0.707106781186544
+          ],
+          [
+            4.135462102396919e-16,
+            -0.707106781186544,
+            0.7071067811865511
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          1.0338848529145863e-16,
+          -0.2499976024885026,
+          0.25000467355631206
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000002212400755,
+          0.5000093471128133
+        ],
+        "bed_contact_mm2": 2401.241981394436,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000093471128133
+      },
+      "slice_representative": "R31-P019",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P019_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P048",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT2:1+flap_24_32 (5):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P048.stl",
+      "sha256": "5c3c8ca01d8b3dbc7a58bc0c960b37dab4fc693e0b22b98f42b394a53ec93c66",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.122211688343829e-16,
+            -1.9437276610591484e-16
+          ],
+          [
+            0.0,
+            0.8660254037844372,
+            0.5000000000000028
+          ],
+          [
+            2.244423376687646e-16,
+            -0.5000000000000028,
+            0.8660254037844372
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          8.416565466102476e-17,
+          -0.2165050000000012,
+          0.1250055746200416
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572704,
+          0.5000123380568395
+        ],
+        "bed_contact_mm2": 2401.2416477503234,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000123380568395
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P049",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_09 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P049.stl",
+      "sha256": "1642cf5faaea282bb8a35b079c502c4793d09c1fda7db3bed092adaf05d85bec",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            2.143738137816664e-19,
+            -8.000539648455063e-19
+          ],
+          [
+            0.0,
+            0.9659258262890698,
+            0.2588190451025153
+          ],
+          [
+            8.282768128471974e-19,
+            -0.2588190451025153,
+            0.9659258262890698
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          3.8640090416596903e-19,
+          -0.12499924602271079,
+          0.033499256092727414
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000004683554515,
+          0.5000110916187794
+        ],
+        "bed_contact_mm2": 2401.2414066374313,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000110916187794
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P050",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_10 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P050.stl",
+      "sha256": "a6ec8c99b1b781fad582e5921d29f46ac3d59244b22ccb44cc5b2c5029708105",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418092929493,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P051",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_11 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P051.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P052",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_12 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P052.stl",
+      "sha256": "db73a872158bd250b3f04068f09c8ecc7166d4ee51380caa7d4389ed11161d1a",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            9.34671345024273e-16,
+            5.396327526535648e-16
+          ],
+          [
+            9.860761315262648e-32,
+            0.49999999999997996,
+            -0.8660254037844503
+          ],
+          [
+            -1.0792655053071729e-15,
+            0.8660254037844503,
+            0.49999999999997996
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -1.4020069034831631e-14,
+          22.499999520573017,
+          -12.990375881452454
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572715,
+          0.5000108819845437
+        ],
+        "bed_contact_mm2": 2401.241648885849,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000108819845437
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P053",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_13 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P053.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P054",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_14 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P054.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P055",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_15 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P055.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P056",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_16 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P056.stl",
+      "sha256": "9141ffd2e9b3a962fab89a9ff2cc57ab1be34a6cceeadaedb9b9786b601b8e1b",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.2621605540458549e-16,
+            4.71044731500841e-16
+          ],
+          [
+            -2.465190328815662e-32,
+            0.9659258262890683,
+            -0.25881904510252096
+          ],
+          [
+            -4.876613904304838e-16,
+            0.25881904510252096,
+            0.9659258262890683
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -3.657458599086135e-15,
+          2.009618593031681,
+          -7.499995257076189
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.00000468355452,
+          0.5000105514447677
+        ],
+        "bed_contact_mm2": 2401.242143659803,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000105514447677
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P057",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_17 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P057.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P058",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_18 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P058.stl",
+      "sha256": "e860dbce9c319d90cfe2ca1c2154d3d6e7f1efba131b3292b474a3985c228bd7",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            3.596236166313208e-16,
+            6.228863756071036e-16
+          ],
+          [
+            0.0,
+            0.8660254037844332,
+            -0.5000000000000097
+          ],
+          [
+            -7.192472332626277e-16,
+            0.5000000000000097,
+            0.8660254037844332
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -9.343294662442307e-15,
+          7.500000000000145,
+          -12.990374203820645
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572697,
+          0.5000118398171285
+        ],
+        "bed_contact_mm2": 2401.241646614397,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000118398171285
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P059",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_19 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P059.stl",
+      "sha256": "bd607dafd459eab65102986eae79d8f2813243972ad4f0192c15e131684f36f2",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            6.512682413369191e-16,
+            6.512682413368919e-16
+          ],
+          [
+            -9.860761315262648e-32,
+            0.7071067811865328,
+            -0.7071067811865623
+          ],
+          [
+            -9.210323796415257e-16,
+            0.7071067811865623,
+            0.7071067811865328
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -1.3815483457127756e-14,
+          15.000004641734606,
+          -14.999997570666082
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000009283468565,
+          0.5000022760455192
+        ],
+        "bed_contact_mm2": 2401.2414067810696,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000022760455192
+      },
+      "slice_representative": "R31-P011",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P011_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P060",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_20 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P060.stl",
+      "sha256": "71d73e17035dcb68420cfdf81e556f0cf995ea08a3b4d6f4b8a4f4e06408decb",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.1428479729625295e-15,
+            3.062251914268716e-16
+          ],
+          [
+            0.0,
+            0.2588190451025336,
+            -0.9659258262890649
+          ],
+          [
+            -1.1831632842380575e-15,
+            0.9659258262890649,
+            0.2588190451025336
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -8.873721509447834e-15,
+          27.990386090522737,
+          -7.499994136722121
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000004683554515,
+          0.5000115140338615
+        ],
+        "bed_contact_mm2": 2401.242199054359,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000115140338615
+      },
+      "slice_representative": "R31-P012",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P012_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P061",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_21 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P061.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P062",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_22 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P062.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P063",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_23 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P063.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P064",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_24 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P064.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P065",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_25 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P065.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P066",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_26 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P066.stl",
+      "sha256": "51c90df1b38648e504d8e539d889a6f6598a2579f79013c2557f91f0f40b9ae3",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418160053003,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P067",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_27 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P067.stl",
+      "sha256": "8a1db75dbe9c0d30417e2ea82a8c32f63ea6163630cf9bbe29c40632789def4a",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.1627972929362556e-15,
+            -3.115705956034091e-16
+          ],
+          [
+            0.0,
+            -0.2588190451025547,
+            -0.9659258262890592
+          ],
+          [
+            -1.2038163400222425e-15,
+            0.9659258262890592,
+            -0.2588190451025547
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          4.032648980278009e-17,
+          30.125003929577247,
+          0.033499036103025015
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.00000468355452,
+          0.5000110552213229
+        ],
+        "bed_contact_mm2": 2401.2414065174426,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000110552213229
+      },
+      "slice_representative": "R31-P019",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P019_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P068",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_28 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P068.stl",
+      "sha256": "5be432740f6ec1f005585b0bf7fa2ab2a665d989f63db832c926603636ca8f26",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            6.181007396818747e-16,
+            -1.6561959403880789e-16
+          ],
+          [
+            -2.465190328815662e-32,
+            0.258819045102477,
+            0.9659258262890801
+          ],
+          [
+            6.399049728864905e-16,
+            -0.9659258262890801,
+            0.258819045102477
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          2.143372725912463e-17,
+          -0.12499924602269229,
+          0.46651183552657505
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.00000468355452,
+          0.5000110916190026
+        ],
+        "bed_contact_mm2": 2401.24214517154,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000110916190026
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P069",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_29 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P069.stl",
+      "sha256": "685c28e75d60e5cc535cbd68d5b3cb4ba57e6474e71a9b8b19b32d9a6c60b27e",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          30.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.0,
+          0.5
+        ],
+        "bed_contact_mm2": 2401.2418092929493,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5
+      },
+      "slice_representative": "R31-P021",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P021_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P070",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_30 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P070.stl",
+      "sha256": "73620bfd761c2a3c186d61e3d61a8045e238a6b25c01934385948f7f0aad1d45",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            4.808630113728343e-16,
+            -2.7762638905942724e-16
+          ],
+          [
+            0.0,
+            0.49999999999998285,
+            0.8660254037844486
+          ],
+          [
+            5.552527781188735e-16,
+            -0.8660254037844486,
+            0.49999999999998285
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          6.940659726485681e-17,
+          -0.21650499999999256,
+          0.3750067634374278
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572715,
+          0.5000123380568269
+        ],
+        "bed_contact_mm2": 2401.241653289216,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000123380568269
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P071",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_31 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P071.stl",
+      "sha256": "f38c0c3ea1e7c604ab096bcde6b5e439eeab063157c97f314862de698e646f2d",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            2.9242132959448234e-16,
+            -2.924213295944853e-16
+          ],
+          [
+            0.0,
+            0.7071067811865511,
+            0.707106781186544
+          ],
+          [
+            4.135462102396919e-16,
+            -0.707106781186544,
+            0.7071067811865511
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          1.0338848529145863e-16,
+          -0.2499976024885026,
+          0.25000467355631206
+        ],
+        "dimensions_mm": [
+          82.0,
+          30.000002212400755,
+          0.5000093471128133
+        ],
+        "bed_contact_mm2": 2401.241981394436,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000093471128133
+      },
+      "slice_representative": "R31-P019",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P019_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P072",
+      "path": "AD-MA-105_COMPACT_FLIP_SLOT3:1+flap_24_32 (6):1",
+      "name": "Tall_leaf_82x30_preserved_hinge",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P072.stl",
+      "sha256": "5c3c8ca01d8b3dbc7a58bc0c960b37dab4fc693e0b22b98f42b394a53ec93c66",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            1.122211688343829e-16,
+            -1.9437276610591484e-16
+          ],
+          [
+            0.0,
+            0.8660254037844372,
+            0.5000000000000028
+          ],
+          [
+            2.244423376687646e-16,
+            -0.5000000000000028,
+            0.8660254037844372
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          8.416565466102476e-17,
+          -0.2165050000000012,
+          0.1250055746200416
+        ],
+        "dimensions_mm": [
+          82.0,
+          29.999999520572704,
+          0.5000123380568395
+        ],
+        "bed_contact_mm2": 2401.2416477503234,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 0.5000123380568395
+      },
+      "slice_representative": "R31-P001",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P001_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P073",
+      "path": "AD-R19_DRUM_L_S1:1",
+      "name": "Keyed_drum_16mm",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P073.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "slice_representative": "R31-P073",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P073_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P074",
+      "path": "AD-R19_DRUM_R_S1:1",
+      "name": "Keyed_drum_16mm",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P074.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "slice_representative": "R31-P073",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P073_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P075",
+      "path": "AD-R19_GEAR_MOTOR_S1:1",
+      "name": "MOTOR_20T",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P075.stl",
+      "sha256": "6501e78c7f258df0f70777faff6da0748a123b921f7c853dac40fcebef329aeb",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00047,
+          -0.00047,
+          -0.0
+        ],
+        "dimensions_mm": [
+          21.99906,
+          21.99906,
+          2.0
+        ],
+        "bed_contact_mm2": 267.0583565285508,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.0
+      },
+      "slice_representative": "R31-P075",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P075_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P076",
+      "path": "AD-R19_GEAR_DRUM_S1:1",
+      "name": "DRUM_60T",
+      "origin": "A07 outboard hub removal; broad negative-X face on bed",
+      "stl": "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P076.stl",
+      "sha256": "1f6f5fdf27b0e1c9144321e4aa686850b4faeb0e5352b1928ef004e58d5c6aee",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -96.0024,
+          -75.43472,
+          -7.1249
+        ],
+        "dimensions_mm": [
+          61.99520000000001,
+          61.995210000000014,
+          3.8750999999999998
+        ],
+        "bed_contact_mm2": 2801.394296225055,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.8750999999999998
+      },
+      "slice_representative": "drum-flat",
+      "slice_file": "assemblies/R31-simple/manufacturing/A07-candidate/sliced-study/drum-flat_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P077",
+      "path": "AD-R19_DRUM_L_S2:1",
+      "name": "Keyed_drum_16mm",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P077.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "slice_representative": "R31-P073",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P073_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P078",
+      "path": "AD-R19_DRUM_R_S2:1",
+      "name": "Keyed_drum_16mm",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P078.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "slice_representative": "R31-P073",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P073_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P079",
+      "path": "AD-R19_GEAR_MOTOR_S2:1",
+      "name": "MOTOR_20T",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P079.stl",
+      "sha256": "6501e78c7f258df0f70777faff6da0748a123b921f7c853dac40fcebef329aeb",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00047,
+          -0.00047,
+          -0.0
+        ],
+        "dimensions_mm": [
+          21.99906,
+          21.99906,
+          2.0
+        ],
+        "bed_contact_mm2": 267.0583565285508,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.0
+      },
+      "slice_representative": "R31-P075",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P075_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P080",
+      "path": "AD-R19_GEAR_DRUM_S2:1",
+      "name": "DRUM_60T",
+      "origin": "A07 outboard hub removal; broad negative-X face on bed",
+      "stl": "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P080.stl",
+      "sha256": "99a9a5be29f310dadba81b166e10ad568daa3562cbb332f0218df825d0210d99",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -96.0024,
+          -75.43472,
+          -127.12489
+        ],
+        "dimensions_mm": [
+          61.99520000000001,
+          61.995210000000014,
+          3.8751100000000065
+        ],
+        "bed_contact_mm2": 2801.394296225055,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.8751100000000065
+      },
+      "slice_representative": "drum-flat",
+      "slice_file": "assemblies/R31-simple/manufacturing/A07-candidate/sliced-study/drum-flat_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P081",
+      "path": "AD-R19_DRUM_L_S3:1",
+      "name": "Keyed_drum_16mm",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P081.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "slice_representative": "R31-P073",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P073_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P082",
+      "path": "AD-R19_DRUM_R_S3:1",
+      "name": "Keyed_drum_16mm",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P082.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "slice_representative": "R31-P073",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P073_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P083",
+      "path": "AD-R19_GEAR_MOTOR_S3:1",
+      "name": "MOTOR_20T",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P083.stl",
+      "sha256": "6501e78c7f258df0f70777faff6da0748a123b921f7c853dac40fcebef329aeb",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00047,
+          -0.00047,
+          -0.0
+        ],
+        "dimensions_mm": [
+          21.99906,
+          21.99906,
+          2.0
+        ],
+        "bed_contact_mm2": 267.0583565285508,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.0
+      },
+      "slice_representative": "R31-P075",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P075_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P084",
+      "path": "AD-R19_GEAR_DRUM_S3:1",
+      "name": "DRUM_60T",
+      "origin": "A07 outboard hub removal; broad negative-X face on bed",
+      "stl": "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P084.stl",
+      "sha256": "99a9a5be29f310dadba81b166e10ad568daa3562cbb332f0218df825d0210d99",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -96.0024,
+          -75.43472,
+          -247.12489
+        ],
+        "dimensions_mm": [
+          61.99520000000001,
+          61.995210000000014,
+          3.8751100000000065
+        ],
+        "bed_contact_mm2": 2801.394296225055,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.8751100000000065
+      },
+      "slice_representative": "drum-flat",
+      "slice_file": "assemblies/R31-simple/manufacturing/A07-candidate/sliced-study/drum-flat_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P085",
+      "path": "AD-R20_GEAR_IDLER_S1:1",
+      "name": "IDLER_24T",
+      "origin": "A06 geometry unchanged; flat orientation selected by actual slice instead of downward-area heuristic",
+      "stl": "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P085.stl",
+      "sha256": "4c5b46afb9b378ec58b5a4efeb7ceeb8a672462319147f86bd5f39120d9dd725",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          25.99999,
+          25.99999,
+          2.5
+        ],
+        "bed_contact_mm2": 43.96693379230002,
+        "steep_downward_area_above_first_layer_mm2": 379.1806789121999,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "slice_representative": "R31-P085_face_up",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P085_face_up_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 147,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P086",
+      "path": "AD-R20_GEAR_IDLER_S2:1",
+      "name": "IDLER_24T",
+      "origin": "A06 geometry unchanged; flat orientation selected by actual slice instead of downward-area heuristic",
+      "stl": "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P086.stl",
+      "sha256": "4c5b46afb9b378ec58b5a4efeb7ceeb8a672462319147f86bd5f39120d9dd725",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          25.99999,
+          25.99999,
+          2.5
+        ],
+        "bed_contact_mm2": 43.96693379230002,
+        "steep_downward_area_above_first_layer_mm2": 379.1806789121999,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "slice_representative": "R31-P085_face_up",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P085_face_up_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 147,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P087",
+      "path": "AD-R20_GEAR_IDLER_S3:1",
+      "name": "IDLER_24T",
+      "origin": "A06 geometry unchanged; flat orientation selected by actual slice instead of downward-area heuristic",
+      "stl": "assemblies/R31-simple/manufacturing/A07-candidate/oriented-stl/R31-P087.stl",
+      "sha256": "4c5b46afb9b378ec58b5a4efeb7ceeb8a672462319147f86bd5f39120d9dd725",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          25.99999,
+          25.99999,
+          2.5
+        ],
+        "bed_contact_mm2": 43.96693379230002,
+        "steep_downward_area_above_first_layer_mm2": 379.1806789121999,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "slice_representative": "R31-P085_face_up",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P085_face_up_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 147,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P088",
+      "path": "AD-R26_INDEX_HUB_S1:1",
+      "name": "Index_hub_with_keyed_magnet_well",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P088.stl",
+      "sha256": "b50bcdb451858c92f82c2c0f8f7f103d61de47114746d42eb4b2b4d4fa0d000b",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00036,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          19.99928,
+          19.99856,
+          6.25
+        ],
+        "bed_contact_mm2": 306.86609650495006,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 6.25
+      },
+      "slice_representative": "R31-P088",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P088_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 168,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P089",
+      "path": "AD-R26_INDEX_HUB_S2:1",
+      "name": "Index_hub_with_keyed_magnet_well",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P089.stl",
+      "sha256": "b50bcdb451858c92f82c2c0f8f7f103d61de47114746d42eb4b2b4d4fa0d000b",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00036,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          19.99928,
+          19.99856,
+          6.25
+        ],
+        "bed_contact_mm2": 306.86609650495006,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 6.25
+      },
+      "slice_representative": "R31-P088",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P088_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 168,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P090",
+      "path": "AD-R26_INDEX_HUB_S3:1",
+      "name": "Index_hub_with_keyed_magnet_well",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P090.stl",
+      "sha256": "b50bcdb451858c92f82c2c0f8f7f103d61de47114746d42eb4b2b4d4fa0d000b",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00036,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          19.99928,
+          19.99856,
+          6.25
+        ],
+        "bed_contact_mm2": 306.86609650495006,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 6.25
+      },
+      "slice_representative": "R31-P088",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P088_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 168,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P091",
+      "path": "AD-R30A14_FRONT_L:1",
+      "name": "FRONT_L",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P091.stl",
+      "sha256": "9ab9f2c0d02c3ff8c5d86c68d092edc46dcbb3e9861185c6bb868bbf675a6b2c",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          180.7,
+          95.8,
+          4.0
+        ],
+        "bed_contact_mm2": 15444.860388,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 4.0
+      },
+      "slice_representative": "R31-P091",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P091_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 1347,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P092",
+      "path": "AD-R30A14_REAR_L:1",
+      "name": "REAR_L",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P092.stl",
+      "sha256": "ef9a595b2a27779c77f659f189530408761b36c7248597640c1ddaf2eb8f628d",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          180.7,
+          85.3,
+          4.0
+        ],
+        "bed_contact_mm2": 3479.709999999998,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 4.0
+      },
+      "slice_representative": "R31-P092",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P092_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 713,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P093",
+      "path": "AD-R30A14_REAR_R:1",
+      "name": "REAR_R",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P093.stl",
+      "sha256": "2c9f22505a71d52d13f97b29dd8fd22872d6b8776722087751e3d71e6761093f",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          180.7,
+          85.3,
+          4.0
+        ],
+        "bed_contact_mm2": 3615.709319999999,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 4.0
+      },
+      "slice_representative": "R31-P093",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P093_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 789,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P094",
+      "path": "AD-R30A15_MIC_KEEPER:1",
+      "name": "MIC_KEEPER",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P094.stl",
+      "sha256": "160f401617101a586f00be1aef63940be1ea7628aa41418769ab04700405faf2",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          4.9
+        ],
+        "dimensions_mm": [
+          24.0,
+          19.0,
+          4.9
+        ],
+        "bed_contact_mm2": 141.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 4.9
+      },
+      "slice_representative": "R31-P094",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P094_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P095",
+      "path": "AD-R30A16_HALL_KEEPER_S1:1",
+      "name": "HALL_KEEPER_S1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P095.stl",
+      "sha256": "255b7d19976a2771b9e3da75a6de0e2cc18a421639088c89ff5578a6ba17109c",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          28.0,
+          17.0,
+          2.5
+        ],
+        "bed_contact_mm2": 389.73999999999995,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "slice_representative": "R31-P095",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P095_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 118,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P096",
+      "path": "AD-R30A16_HALL_KEEPER_S2:1",
+      "name": "HALL_KEEPER_S2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P096.stl",
+      "sha256": "255b7d19976a2771b9e3da75a6de0e2cc18a421639088c89ff5578a6ba17109c",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          28.0,
+          17.0,
+          2.5
+        ],
+        "bed_contact_mm2": 389.73999999999995,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "slice_representative": "R31-P095",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P095_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 118,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P097",
+      "path": "AD-R30A16_HALL_KEEPER_S3:1",
+      "name": "HALL_KEEPER_S3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P097.stl",
+      "sha256": "255b7d19976a2771b9e3da75a6de0e2cc18a421639088c89ff5578a6ba17109c",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          28.0,
+          17.0,
+          2.5
+        ],
+        "bed_contact_mm2": 389.73999999999995,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "slice_representative": "R31-P095",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P095_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 118,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P098",
+      "path": "AD-R30A21_DRIVER_CARRIER_S1:1",
+      "name": "DRIVER_CARRIER_S1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P098.stl",
+      "sha256": "e3c389770c4140081e81846fc4c6049f0d678246bb817c51352c82bd7d2a2d75",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          40.0,
+          39.0,
+          7.6
+        ],
+        "bed_contact_mm2": 1560.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 7.6
+      },
+      "slice_representative": "R31-P098",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P098_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 221,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P099",
+      "path": "AD-R30A21_DRIVER_CARRIER_S2:1",
+      "name": "DRIVER_CARRIER_S2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P099.stl",
+      "sha256": "e3c389770c4140081e81846fc4c6049f0d678246bb817c51352c82bd7d2a2d75",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          40.0,
+          39.0,
+          7.6
+        ],
+        "bed_contact_mm2": 1560.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 7.6
+      },
+      "slice_representative": "R31-P098",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P098_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 221,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P100",
+      "path": "AD-R30A21_DRIVER_CARRIER_S3:1",
+      "name": "DRIVER_CARRIER_S3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P100.stl",
+      "sha256": "e3c389770c4140081e81846fc4c6049f0d678246bb817c51352c82bd7d2a2d75",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          40.0,
+          39.0,
+          7.6
+        ],
+        "bed_contact_mm2": 1560.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 7.6
+      },
+      "slice_representative": "R31-P098",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P098_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 221,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P101",
+      "path": "AD-R30A25_READER_FRAME_S1:1",
+      "name": "READER_FRAME_S1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P101.stl",
+      "sha256": "c3dc5f4b7f36185f093e9260b750aae6bab2001219cc09bdee4c7be54fe2d5e1",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          65.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          46.0,
+          65.0,
+          3.0
+        ],
+        "bed_contact_mm2": 2990.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "slice_representative": "R31-P101",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P101_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 324,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P102",
+      "path": "AD-R30A25_READER_FRAME_S2:1",
+      "name": "READER_FRAME_S2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P102.stl",
+      "sha256": "c3dc5f4b7f36185f093e9260b750aae6bab2001219cc09bdee4c7be54fe2d5e1",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          65.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          46.0,
+          65.0,
+          3.0
+        ],
+        "bed_contact_mm2": 2990.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "slice_representative": "R31-P101",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P101_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 324,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P103",
+      "path": "AD-R30A25_READER_FRAME_S3:1",
+      "name": "READER_FRAME_S3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P103.stl",
+      "sha256": "c3dc5f4b7f36185f093e9260b750aae6bab2001219cc09bdee4c7be54fe2d5e1",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          65.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          46.0,
+          65.0,
+          3.0
+        ],
+        "bed_contact_mm2": 2990.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "slice_representative": "R31-P101",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P101_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 324,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P104",
+      "path": "AD-R30A29_FRONT_R:1",
+      "name": "FRONT_R",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P104.stl",
+      "sha256": "883c922bfa16fadd5e091d120e27569dfd9254b0f14b67309e13e5618020a5f9",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          180.7,
+          95.8,
+          4.0
+        ],
+        "bed_contact_mm2": 14520.699611999995,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 4.0
+      },
+      "slice_representative": "R31-P104",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P104_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 1552,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P105",
+      "path": "AD-R30A34_BASE_L:1",
+      "name": "BASE_L",
+      "origin": "A08 integral floor, walls and control posts; floor flat on bed",
+      "stl": "assemblies/R31-simple/manufacturing/A08-candidate/oriented-stl/base-L.stl",
+      "sha256": "db2c4fbdef07385ecfbb66ffe86e09be33855ac66fe4411862ebca0b38d5bf7c",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          0.8,
+          0.8,
+          -0.0
+        ],
+        "dimensions_mm": [
+          182.90001,
+          181.60000000000002,
+          68.0
+        ],
+        "bed_contact_mm2": 32841.518424,
+        "steep_downward_area_above_first_layer_mm2": 60.800000000000004,
+        "within_240mm_square": true,
+        "height_mm": 68.0
+      },
+      "slice_representative": "base-L",
+      "slice_file": "assemblies/R31-simple/manufacturing/A08-candidate/sliced-study/base-L_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 1161,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P106",
+      "path": "AD-R30A34_BASE_R:1",
+      "name": "BASE_R",
+      "origin": "A08 integral floor, walls and control posts; floor flat on bed",
+      "stl": "assemblies/R31-simple/manufacturing/A08-candidate/oriented-stl/base-R.stl",
+      "sha256": "813b74b6aa66eef6263244feefd9a4460235276c11a1af274e6ef7d3d4018b0d",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -180.10001,
+          0.8,
+          -0.0
+        ],
+        "dimensions_mm": [
+          180.69997999999998,
+          181.60000000000002,
+          68.0
+        ],
+        "bed_contact_mm2": 32786.316368,
+        "steep_downward_area_above_first_layer_mm2": 5.577953857675572,
+        "within_240mm_square": true,
+        "height_mm": 68.0
+      },
+      "slice_representative": "base-R",
+      "slice_file": "assemblies/R31-simple/manufacturing/A08-candidate/sliced-study/base-R_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 1155,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P117",
+      "path": "AD-R31_CONTROL_BEAM_1:1",
+      "name": "CONTROL_BEAM_1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P117.stl",
+      "sha256": "66adf566849a544e5292f36bab83bc84b8604a9b6cba4d369e00818af3ba2b07",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          149.89999,
+          17.0,
+          11.8
+        ],
+        "bed_contact_mm2": 2464.9999,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 11.8
+      },
+      "slice_representative": "R31-P117",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P117_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 481,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P118",
+      "path": "AD-R31_CONTROL_BEAM_2:1",
+      "name": "CONTROL_BEAM_2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P118.stl",
+      "sha256": "4e1bbfcc32f84a58741fb2441a3b30826fed61445b44ca62785d66c51685f062",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          175.89999,
+          17.0,
+          17.8
+        ],
+        "bed_contact_mm2": 2850.9998299999997,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 17.8
+      },
+      "slice_representative": "R31-P118",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P118_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 697,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P119",
+      "path": "AD-R31_CONTROL_BEAM_GLUE_SPLICE:1",
+      "name": "CONTROL_BEAM_GLUE_SPLICE",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P119.stl",
+      "sha256": "8320a52dea31201f125da9bb410d86b28179bd8008fd09a146469caaa84c8741",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          30.0,
+          17.0,
+          3.0
+        ],
+        "bed_contact_mm2": 510.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "slice_representative": "R31-P119",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P119_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 124,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P120",
+      "path": "AD-R31_FLIP_LEFT_PLATE_1:1",
+      "name": "FLIP_LEFT_PLATE_1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P120.stl",
+      "sha256": "fa1d3ea038ba2aba5034392c693d7a439ac000f3ef53281899982ed2ca1d5cf8",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          48.0,
+          142.0,
+          3.8
+        ],
+        "bed_contact_mm2": 6570.278017911452,
+        "steep_downward_area_above_first_layer_mm2": 6.874806202482183,
+        "within_240mm_square": true,
+        "height_mm": 3.8
+      },
+      "slice_representative": "R31-P120",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P120_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 947,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P121",
+      "path": "AD-R31_FLIP_RIGHT_COLUMN_1:1",
+      "name": "FLIP_RIGHT_COLUMN_1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P121.stl",
+      "sha256": "0b95d3d95e1d59ce0bb9d21272987f3f5ed5469e7f146f7eb41a19f96405a28f",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          20.0,
+          142.0,
+          3.85
+        ],
+        "bed_contact_mm2": 2758.4364132332007,
+        "steep_downward_area_above_first_layer_mm2": 6.874806202482185,
+        "within_240mm_square": true,
+        "height_mm": 3.85
+      },
+      "slice_representative": "R31-P121",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P121_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 479,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P122",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_1:1",
+      "name": "FLIP_BOTTOM_BEAM_1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P122.stl",
+      "sha256": "1f50360f4535fe0c768c715dbc88769996ea805bc0891fdcef66ae7c385876ba",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.7,
+          20.0,
+          5.0
+        ],
+        "bed_contact_mm2": 1654.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 5.0
+      },
+      "slice_representative": "R31-P122",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P122_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 152,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P123",
+      "path": "AD-R31_FLIP_TOP_BEAM_1:1",
+      "name": "FLIP_TOP_BEAM_1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P123.stl",
+      "sha256": "b09f68ba6464cf95227ac01ee3b48e8b13fd6179c0aa47f2ccc0cbd052a9b3d6",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          11.4,
+          15.0003
+        ],
+        "dimensions_mm": [
+          98.0,
+          11.4,
+          15.0003
+        ],
+        "bed_contact_mm2": 1117.2,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 15.0003
+      },
+      "slice_representative": "R31-P123",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P123_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 40,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P124",
+      "path": "AD-R31_HALL_SHELF_1:1",
+      "name": "HALL_SHELF_1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P124.stl",
+      "sha256": "67e8a67bb1d9bfc9d15b5f50c22f523c52194b893e5a81ac7a28ae2938a32a37",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          12.19,
+          16.5,
+          2.93
+        ],
+        "bed_contact_mm2": 201.135,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.93
+      },
+      "slice_representative": "R31-P124",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P124_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 67,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P125",
+      "path": "AD-R31_FLIP_LEFT_PLATE_2:1",
+      "name": "FLIP_LEFT_PLATE_2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P125.stl",
+      "sha256": "fa1d3ea038ba2aba5034392c693d7a439ac000f3ef53281899982ed2ca1d5cf8",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          48.0,
+          142.0,
+          3.8
+        ],
+        "bed_contact_mm2": 6570.278017911452,
+        "steep_downward_area_above_first_layer_mm2": 6.874806202482183,
+        "within_240mm_square": true,
+        "height_mm": 3.8
+      },
+      "slice_representative": "R31-P120",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P120_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 947,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P126",
+      "path": "AD-R31_FLIP_RIGHT_COLUMN_2:1",
+      "name": "FLIP_RIGHT_COLUMN_2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P126.stl",
+      "sha256": "0b95d3d95e1d59ce0bb9d21272987f3f5ed5469e7f146f7eb41a19f96405a28f",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          20.0,
+          142.0,
+          3.85
+        ],
+        "bed_contact_mm2": 2758.4364132332007,
+        "steep_downward_area_above_first_layer_mm2": 6.874806202482185,
+        "within_240mm_square": true,
+        "height_mm": 3.85
+      },
+      "slice_representative": "R31-P121",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P121_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 479,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P127",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_2:1",
+      "name": "FLIP_BOTTOM_BEAM_2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P127.stl",
+      "sha256": "1f50360f4535fe0c768c715dbc88769996ea805bc0891fdcef66ae7c385876ba",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.7,
+          20.0,
+          5.0
+        ],
+        "bed_contact_mm2": 1654.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 5.0
+      },
+      "slice_representative": "R31-P122",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P122_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 152,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P128",
+      "path": "AD-R31_FLIP_TOP_BEAM_2:1",
+      "name": "FLIP_TOP_BEAM_2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P128.stl",
+      "sha256": "b09f68ba6464cf95227ac01ee3b48e8b13fd6179c0aa47f2ccc0cbd052a9b3d6",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          11.4,
+          15.0003
+        ],
+        "dimensions_mm": [
+          98.0,
+          11.4,
+          15.0003
+        ],
+        "bed_contact_mm2": 1117.2,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 15.0003
+      },
+      "slice_representative": "R31-P123",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P123_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 40,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P129",
+      "path": "AD-R31_HALL_SHELF_2:1",
+      "name": "HALL_SHELF_2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P129.stl",
+      "sha256": "67e8a67bb1d9bfc9d15b5f50c22f523c52194b893e5a81ac7a28ae2938a32a37",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          12.19,
+          16.5,
+          2.93
+        ],
+        "bed_contact_mm2": 201.135,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.93
+      },
+      "slice_representative": "R31-P124",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P124_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 67,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P130",
+      "path": "AD-R31_FLIP_LEFT_PLATE_3:1",
+      "name": "FLIP_LEFT_PLATE_3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P130.stl",
+      "sha256": "fa1d3ea038ba2aba5034392c693d7a439ac000f3ef53281899982ed2ca1d5cf8",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          48.0,
+          142.0,
+          3.8
+        ],
+        "bed_contact_mm2": 6570.278017911452,
+        "steep_downward_area_above_first_layer_mm2": 6.874806202482183,
+        "within_240mm_square": true,
+        "height_mm": 3.8
+      },
+      "slice_representative": "R31-P120",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P120_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 947,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P131",
+      "path": "AD-R31_FLIP_RIGHT_COLUMN_3:1",
+      "name": "FLIP_RIGHT_COLUMN_3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P131.stl",
+      "sha256": "0b95d3d95e1d59ce0bb9d21272987f3f5ed5469e7f146f7eb41a19f96405a28f",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          20.0,
+          142.0,
+          3.85
+        ],
+        "bed_contact_mm2": 2758.4364132332007,
+        "steep_downward_area_above_first_layer_mm2": 6.874806202482185,
+        "within_240mm_square": true,
+        "height_mm": 3.85
+      },
+      "slice_representative": "R31-P121",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P121_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 479,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P132",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_3:1",
+      "name": "FLIP_BOTTOM_BEAM_3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P132.stl",
+      "sha256": "1f50360f4535fe0c768c715dbc88769996ea805bc0891fdcef66ae7c385876ba",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          82.7,
+          20.0,
+          5.0
+        ],
+        "bed_contact_mm2": 1654.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 5.0
+      },
+      "slice_representative": "R31-P122",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P122_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 152,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P133",
+      "path": "AD-R31_FLIP_TOP_BEAM_3:1",
+      "name": "FLIP_TOP_BEAM_3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P133.stl",
+      "sha256": "b09f68ba6464cf95227ac01ee3b48e8b13fd6179c0aa47f2ccc0cbd052a9b3d6",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          11.4,
+          15.0003
+        ],
+        "dimensions_mm": [
+          98.0,
+          11.4,
+          15.0003
+        ],
+        "bed_contact_mm2": 1117.2,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 15.0003
+      },
+      "slice_representative": "R31-P123",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P123_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 40,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P134",
+      "path": "AD-R31_HALL_SHELF_3:1",
+      "name": "HALL_SHELF_3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P134.stl",
+      "sha256": "67e8a67bb1d9bfc9d15b5f50c22f523c52194b893e5a81ac7a28ae2938a32a37",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          12.19,
+          16.5,
+          2.93
+        ],
+        "bed_contact_mm2": 201.135,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.93
+      },
+      "slice_representative": "R31-P124",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P124_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 67,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P135",
+      "path": "AD-R31_NFC_GUIDE_1:1",
+      "name": "NFC_GUIDE_1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P135.stl",
+      "sha256": "2579028451ab0290276d6212be50108ac6a8f9de536ee97313c102207e40cada",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          8.0
+        ],
+        "dimensions_mm": [
+          38.0,
+          69.0,
+          8.0
+        ],
+        "bed_contact_mm2": 2622.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 8.0
+      },
+      "slice_representative": "R31-P135",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P135_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 290,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P136",
+      "path": "AD-R31_NFC_FRONT_PLATE_1:1",
+      "name": "NFC_FRONT_PLATE_1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P136.stl",
+      "sha256": "9f851e5e6a366fe5724de7772b3e4dc603e960d42cbb2b0266ef1727a3f4423e",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          41.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          38.0,
+          41.0,
+          2.0
+        ],
+        "bed_contact_mm2": 1558.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.0
+      },
+      "slice_representative": "R31-P136",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P136_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P137",
+      "path": "AD-R31_NFC_CARD_1:1",
+      "name": "NFC_CARD_1",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P137.stl",
+      "sha256": "d26e996c8caef8dac00074a644e560f361a46653a4d1e9ff615e5356320c7b2e",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          60.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          32.0,
+          60.0,
+          3.0
+        ],
+        "bed_contact_mm2": 1920.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "slice_representative": "R31-P137",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P137_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 267,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P138",
+      "path": "AD-R31_NFC_GUIDE_2:1",
+      "name": "NFC_GUIDE_2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P138.stl",
+      "sha256": "2579028451ab0290276d6212be50108ac6a8f9de536ee97313c102207e40cada",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          8.0
+        ],
+        "dimensions_mm": [
+          38.0,
+          69.0,
+          8.0
+        ],
+        "bed_contact_mm2": 2622.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 8.0
+      },
+      "slice_representative": "R31-P135",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P135_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 290,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P139",
+      "path": "AD-R31_NFC_FRONT_PLATE_2:1",
+      "name": "NFC_FRONT_PLATE_2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P139.stl",
+      "sha256": "9f851e5e6a366fe5724de7772b3e4dc603e960d42cbb2b0266ef1727a3f4423e",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          41.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          38.0,
+          41.0,
+          2.0
+        ],
+        "bed_contact_mm2": 1558.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.0
+      },
+      "slice_representative": "R31-P136",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P136_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P140",
+      "path": "AD-R31_NFC_CARD_2:1",
+      "name": "NFC_CARD_2",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P140.stl",
+      "sha256": "d26e996c8caef8dac00074a644e560f361a46653a4d1e9ff615e5356320c7b2e",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          60.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          32.0,
+          60.0,
+          3.0
+        ],
+        "bed_contact_mm2": 1920.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "slice_representative": "R31-P137",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P137_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 267,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P141",
+      "path": "AD-R31_NFC_GUIDE_3:1",
+      "name": "NFC_GUIDE_3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P141.stl",
+      "sha256": "2579028451ab0290276d6212be50108ac6a8f9de536ee97313c102207e40cada",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          8.0
+        ],
+        "dimensions_mm": [
+          38.0,
+          69.0,
+          8.0
+        ],
+        "bed_contact_mm2": 2622.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 8.0
+      },
+      "slice_representative": "R31-P135",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P135_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 290,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P142",
+      "path": "AD-R31_NFC_FRONT_PLATE_3:1",
+      "name": "NFC_FRONT_PLATE_3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P142.stl",
+      "sha256": "9f851e5e6a366fe5724de7772b3e4dc603e960d42cbb2b0266ef1727a3f4423e",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          41.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          38.0,
+          41.0,
+          2.0
+        ],
+        "bed_contact_mm2": 1558.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.0
+      },
+      "slice_representative": "R31-P136",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P136_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 0,
+      "physical_validation": false
+    },
+    {
+      "id": "R31-P143",
+      "path": "AD-R31_NFC_CARD_3:1",
+      "name": "NFC_CARD_3",
+      "origin": "A06 unchanged geometry and reviewed orientation",
+      "stl": "assemblies/R31-simple/manufacturing/A06-orientation-review/oriented-stl/R31-P143.stl",
+      "sha256": "d26e996c8caef8dac00074a644e560f361a46653a4d1e9ff615e5356320c7b2e",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          60.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          32.0,
+          60.0,
+          3.0
+        ],
+        "bed_contact_mm2": 1920.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "slice_representative": "R31-P137",
+      "slice_file": "assemblies/R31-simple/manufacturing/A06-orientation-review/sliced-study/R31-P137_review.gcode.3mf",
+      "support_feature_seconds": 0,
+      "support_path_count": 0,
+      "bridge_path_count": 267,
+      "physical_validation": false
+    }
+  ],
+  "parts_without_generated_support": 133,
+  "slicing_complete": true
+}
