@@ -1,3 +1,5 @@
+> **历史记录：2026-10-29 已由 [R31 A06](../../assemblies/R31-simple/README.zh-CN.md) 取代。下文旧打印选择及等待小样指令不再有效；当前没有选中的 prototype。**
+
 # P05 — 精简后的 X1 Carbon 两盘试印
 
 [English](README.md) · [测试记录](TEST_RECORD.zh-CN.md) · [来源许可](SOURCE_NOTICES.md) · [设计复盘](../../DESIGN_RESET_REVIEW_2026-10-28.zh-CN.md)

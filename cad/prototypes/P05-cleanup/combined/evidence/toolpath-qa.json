@@ -1,0 +1,73 @@
+{
+  "file": "prototypes/P05-cleanup/combined/print/P05_NFC_BUTTON_X1C_PLA_04.gcode.3mf",
+  "sha256": "c0b3b978dd1be89825ae6b4c63fc73a69b6270da03eccbaffd52718b4ed12c0a",
+  "gcode_sha256": "625be42fd6b50b8b8ea113c0d6b3ff8eeb01001f24b511ce96dd9f3e6ca345ac",
+  "md5_verified": true,
+  "profiles": {
+    "printer_model": "Bambu Lab X1 Carbon",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "filament_type": [
+      "PLA"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.16",
+    "enable_support": "1"
+  },
+  "object_count": 25,
+  "print_seconds": 24883,
+  "grams": 74.5,
+  "support_used": "true",
+  "extrusion_width_bounds_mm": [
+    [
+      20.722,
+      28.794,
+      0.2
+    ],
+    [
+      228.878,
+      215.108,
+      53.0
+    ]
+  ],
+  "exclude_region_clear": true,
+  "role_path_counts": {
+    "Brim": 9913,
+    "Inner wall": 104807,
+    "Outer wall": 92028,
+    "Bottom surface": 1248,
+    "Support": 19933,
+    "Internal solid infill": 24974,
+    "Bridge": 2888,
+    "Support transition": 1431,
+    "Top surface": 3146,
+    "Gap infill": 523,
+    "Sparse infill": 40588,
+    "Support interface": 4703,
+    "Floating vertical shell": 2132,
+    "Overhang wall": 939
+  },
+  "extrusion_z_plane_count": 566,
+  "physical_validation": false,
+  "digital_checks_pass": true,
+  "warning_message": "",
+  "print_sequence": "by layer",
+  "total_instances": 25,
+  "difference_from_two_plates": {
+    "grams": -0.32,
+    "seconds": -551
+  },
+  "visual_review_pending": false,
+  "visual_review": {
+    "views": [
+      "images/COMBINED-plate_1.png",
+      "images/COMBINED-top_1.png",
+      "evidence/COMBINED-layer-0.20.png"
+    ],
+    "result": "25 parts visible; first-layer support/brim paths separated; plate layout and first-layer preview inspected",
+    "physical_validation": false
+  },
+  "all_project_settings_equal_to_B4_X": true,
+  "project_and_sliced_settings_equal": true
+}

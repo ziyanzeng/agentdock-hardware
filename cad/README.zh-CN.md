@@ -1,39 +1,32 @@
-# AgentDock CAD 管理
-
-**精简完成，等试印反馈后再评审。** [设计复盘](DESIGN_RESET_REVIEW_2026-10-28.zh-CN.md) · [两盘打印说明](prototypes/P05-cleanup/README.zh-CN.md)。专用排线固定件已删除；P04及旧P1S切片不选用。
+# AgentDock CAD
 
 [English](README.md)
 
-此目录统一管理 Fusion 原生设计及后续机械试件，位于本地分支 `cad/mechanical-design`。数字语音电路基于 `hw/v0.2.0-voice@03ce694` 及有记录的本地机械工作；本 CAD 分支不合并或放行电路改动。
+**当前：R31 A06，直柱／横梁／直板结构及下沉槽位按钮。** 先在 KiCad 完成 LED／现成自锁按钮 PCB 升级和视觉检查，再接入整机 Fusion 装配。三块槽位 PCB 进一步下沉 6 mm，键帽留待后续设计。这是数字审阅候选，目前没有选中的 prototype 或打印包。
 
-| 用途 | 入口 |
+| 用途 | 当前记录 |
 |---|---|
-| 设计细节与当前约束 | [设计定位表](DESIGN_MAP.zh-CN.md) |
-| 变更原因与被否决方向 | [设计历史](DESIGN_HISTORY.zh-CN.md) |
-| 当前条件试印包 | [P05 X1 Carbon](prototypes/P05-cleanup/README.zh-CN.md) |
-| 当前整机评审 | [R30 A43 原生档案](assemblies/R30-serviceable/native/AgentDock_R30_A43_PrintCleanSupports.f3d) |
-| 当前独立试件 | [P05](prototypes/P05-cleanup/README.zh-CN.md) |
-| 历史文件与哈希 | [原生文件台账](registry/legacy-native-files.json) |
-| Fusion 已打开文档 | [会话盘点](registry/fusion-open-documents.json) |
-| 当前建模入口 | [AgentDockCAD](tools/AgentDockCAD/AgentDockCAD.py) |
-| 检测开关原厂图纸 | [NKK FB](references/NKK_FB.pdf) |
+| 整机、尺寸及检查 | [R31 A06](assemblies/R31-simple/README.zh-CN.md) |
+| Fusion 原生文件 | [A06 F3D](assemblies/R31-simple/native/AgentDock_R31_A06_PostsBeamsPanels.f3d) |
+| 给用户转发 TA 的 PCB 包 | [R31 交付](../releases/r31-controls-2026-10-29/README.zh-CN.md) |
+| 当前接口与待办 | [设计地图](DESIGN_MAP.zh-CN.md) |
+| 修订原因与旧方向 | [设计历史](DESIGN_HISTORY.zh-CN.md) |
+| 私有 Fusion 模型链接 | [云端索引](CLOUD_INDEX.zh-CN.md) |
+| 机器可读当前选择 | [当前设计](registry/current-design.json) |
+| 原生脚本入口 | [AgentDockCAD](tools/AgentDockCAD/AgentDockCAD.py) |
 
-[Download print ZIP / 下载试印包](deliverables/AgentDock_P05_A43_X1C_PLA_04.zip)
+继续使用长期分支 `cad/mechanical-design`。R31 电路变更位于 `pcb/r31/`，没有合入或替代已发布主板基线。主板、MIC-A 和所有 FFC 的位置、方向及引脚含义保留。当前 CAD 使用已检查的 R31 Voice A／按钮面板 STEP 接口。
 
-R30 A43 为当前总装审阅候选，R26 保留为历史输入。R28 保留为历史试验，其中大尺寸按钮不再作为装机候选。R29 在规定数字检查及实物试验完成前均为实验状态，不能仅因文件已输出就认为设计通过。
+A06 去掉自制选择器凸轮、NFC 卡扣、燕尾和叠层夹具，改直柱、横梁、平板，以简单定位凸点和胶固定。保留翻页功能所需几何。原生静态干涉、运动预留、卡片／盖板退出、连接器操作及 MIC 路径检查在记录范围内通过。Fusion 剖面确认三槽按钮下沉。标称数字净空不代表实物、胶粘强度或整机功率验收。
 
-原生 F3D/F3Z 按原字节保存，并记录来源和 SHA-256。[会话索引](archive/live-session-2026-10-26/index.html)逐份保存了清理时打开的153个完整文档，导出成功后才关闭，不按实体形状去重。后续5份工作文档同样保存关闭，索引共158份会话导出。[磁盘恢复台账](archive/2026-10-26-fusion-recovery/registry.json)另保留210份自动恢复文件及36份本机云缓存原生文件。它们是历史/恢复档案，不是获准设计版本。R26 和 R28 的 STEP 额外使用无损 `.step.gz` 保存，导入前解压；不重复存储所有历史 STEP，可从相应原生档案重新导出。原厂/公共参考文件保留原始来源和许可，标称几何不能当作已采购实物测量。
+P05 因实物反馈不佳撤回；P06 仅保留为初步研究，不是当前 prototype 指令。R30 A43 及更早原生模型作为历史保存。旧文件里的打印选择或“等待 P05 后再设计”不再是当前计划。后续另做键帽和实物验证；本轮没有新增切片。
 
-后续每次修订放入 `prototypes/Rxx-name/` 或 `assemblies/Rxx-name/`，包含 `native/`、`stl/`、`plates/`、`images/`、`evidence/` 及中英文说明。Fusion 导出的原生文件放进 native，保留前版；每个打印零件单独导出，说明单位、材料假设、装配、需购买件、约束、检查与待做实物试验。电气参考实体不进入打印盘，不把 G-code 当作通用交换格式。
+## 原生文件与同步
 
-修改完成后运行 `python3 cad/tools/catalog.py --write`，再运行 `python3 cad/tools/catalog.py --check`。仅暂存本次 CAD 与文档，检查暂存内容后本地提交。推送前仍须明确授权并核对 SSH remote。二进制 CAD 冲突须在 Fusion 中打开对比并作设计决定，不能文本合并。
+每个维护版本单独保存到本地和现有私有 **AgentDock → CAD Review** Fusion 项目。遵守[同步规则](SYNC_POLICY.zh-CN.md)，确认云端处理完成并重开当前版本。A06 云端 v1 已重开，可见实体摘要及继承网格与本地一致，无隐藏旧装配。[云端检查](registry/cloud-reopen-qa.json)明确摘要一致不等于精确拓扑等价证明。
 
-在 Fusion“脚本和附加模块”注册 `tools/AgentDockCAD/`。`cad/operation.txt` 选择已定义操作，脚本在 Fusion 内创建新设计。目前旧 AgentDockR01 注册入口会把 r29_* 操作转发至此目录。lib 保留既有建模辅助函数，其历史入口不是当前工作流。交付为可编辑的原生 B-Rep 实体，尚非完整约束的参数化特征时间线。
+下一轮用 `revision_copy.py` 新建命名副本，不得追加旧装配再隐藏。只开当前所需文件，保留用户编辑，导出／核验后关闭。A06 及更早构建快照是执行历史，不是覆盖当前文件的命令。模型是可编辑直接 B-Rep，不是完全参数约束的时间线。
 
-## 会话与二进制管理规则
+原生／STEP／网格采用 Git LFS。克隆后安装 Git LFS 并运行 `git lfs pull`，指针文本不是 CAD 文件。保留厂商模型来源；`archive/` 会话／恢复存档不是制造认可版本。
 
-只打开当前需要的设计。导出原生文件到本目录并校验后关闭，下次需要再打开。R29脚本完成打印盘或只读检查后立即关闭自己的文档。r29_save_close逐份完整导出再关闭，失败或含外部链接的文档保留打开等待核查。
-
-原生、STEP、网格和压缩档案使用本仓库的Git LFS，已在获授权的 CAD 分支同步到远端。克隆后需安装Git LFS并执行git lfs pull取得实际二进制，Git指针文本不是可打开的CAD。交付前运行git lfs fsck；文件清单记录实际工作区文件哈希，不是LFS指针哈希。推送仍须明确授权。
-
-当前整机为[A43](assemblies/R30-serviceable/README.zh-CN.md)，当前试印只选[P05](prototypes/P05-cleanup/README.zh-CN.md)。[复盘](DESIGN_RESET_REVIEW_2026-10-28.zh-CN.md)记录精简理由与仍待实测的复杂度。P02／P03是旧P1S研究，P04撤回，均不在本轮打印清单。设计到此停止，等实物反馈。
+主动修改后运行 `python3 cad/tools/catalog.py --write` 再 `--check`。只暂存本轮工作及中英配对说明；常规授权推送前核对 SSH 远端，不用文本合并原生模型。实物配合、FFC／线束、键帽、强度、翻页、RF／音频、LED 亮度和实测功耗仍待验证。

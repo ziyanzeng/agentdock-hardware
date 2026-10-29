@@ -1,0 +1,196 @@
+[
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "gerbers",
+      "-l",
+      "F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+      "--check-zones",
+      "--subtract-soldermask",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/panel/panel.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-F_Cu.gtl'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-B_Cu.gbl'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-F_Silkscreen.gto'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-B_Silkscreen.gbo'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-F_Mask.gts'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-B_Mask.gbs'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-Edge_Cuts.gm1'.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--excellon-units",
+      "mm",
+      "--drill-origin",
+      "absolute",
+      "--excellon-separate-th",
+      "--generate-map",
+      "--map-format",
+      "pdf",
+      "--generate-report",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/panel/panel.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Created file '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-PTH.drl'\nCreated file '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-NPTH.drl'\nCreated file '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-PTH-drl_map.pdf'.\nCreated file '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/panel/panel-NPTH-drl_map.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "sch",
+      "export",
+      "pdf",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/panel-schematic.pdf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/panel/panel.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/panel-schematic.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "pdf",
+      "--mode-multipage",
+      "--scale",
+      "3",
+      "-l",
+      "F.Fab,B.Fab,F.Silkscreen,B.Silkscreen",
+      "--cl",
+      "Edge.Cuts",
+      "--sp",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/panel-assembly.pdf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/panel/panel.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/panel-assembly.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "step",
+      "--subst-models",
+      "--force",
+      "--user-origin",
+      "50x50mm",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/mechanical/panel.step",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/panel/panel.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "STEP file '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/mechanical/panel.step' created.\n\nExport time 0.237 s\n",
+    "stderr": "2026-10-29 14:52:28.850 kicad-cli[93303:25532114] Error retrieving source file attributes: Error Domain=NSCocoaErrorDomain Code=260 \"The file \u201cpanel.step\u201d couldn\u2019t be opened because there is no such file.\" UserInfo={NSFilePath=/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/mechanical/panel.step, NSURL=file:///Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/mechanical/panel.step, NSUnderlyingError=0x12854a4e0 {Error Domain=NSPOSIXErrorDomain Code=2 \"No such file or directory\"}}\n"
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "gerbers",
+      "-l",
+      "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts",
+      "--check-zones",
+      "--subtract-soldermask",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/voice-a/voice-a.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-F_Cu.gtl'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-GND.g1'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-Power_Signals.g2'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-B_Cu.gbl'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-F_Silkscreen.gto'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-B_Silkscreen.gbo'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-F_Mask.gts'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-B_Mask.gbs'.\nPlotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-Edge_Cuts.gm1'.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--excellon-units",
+      "mm",
+      "--drill-origin",
+      "absolute",
+      "--excellon-separate-th",
+      "--generate-map",
+      "--map-format",
+      "pdf",
+      "--generate-report",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/voice-a/voice-a.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Created file '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-PTH.drl'\nCreated file '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-NPTH.drl'\nCreated file '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-PTH-drl_map.pdf'.\nCreated file '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/fabrication/voice-a/voice-a-NPTH-drl_map.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "sch",
+      "export",
+      "pdf",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/voice-a-schematic.pdf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/voice-a/voice-a.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/voice-a-schematic.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "pdf",
+      "--mode-multipage",
+      "--scale",
+      "3",
+      "-l",
+      "F.Fab,B.Fab,F.Silkscreen,B.Silkscreen",
+      "--cl",
+      "Edge.Cuts",
+      "--sp",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/voice-a-assembly.pdf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/voice-a/voice-a.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/voice-a-assembly.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "step",
+      "--subst-models",
+      "--force",
+      "--user-origin",
+      "50x50mm",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/mechanical/voice-a.step",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/voice-a/voice-a.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "STEP file '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/mechanical/voice-a.step' created.\n\nExport time 0.911 s\n",
+    "stderr": "2026-10-29 14:52:31.313 kicad-cli[93319:25532502] Error retrieving source file attributes: Error Domain=NSCocoaErrorDomain Code=260 \"The file \u201cvoice-a.step\u201d couldn\u2019t be opened because there is no such file.\" UserInfo={NSFilePath=/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/mechanical/voice-a.step, NSURL=file:///Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/mechanical/voice-a.step, NSUnderlyingError=0x112f4e790 {Error Domain=NSPOSIXErrorDomain Code=2 \"No such file or directory\"}}\n"
+  }
+]

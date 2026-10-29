@@ -1,39 +1,32 @@
 # AgentDock CAD
 
-**Cleanup complete; wait for print feedback before further design.** [Design review](DESIGN_RESET_REVIEW_2026-10-28.md) · [Two-plate instructions](prototypes/P05-cleanup/README.md). Dedicated cable fixtures are removed; P04 and old P1S slices are not selected.
-
 [中文](README.zh-CN.md)
 
-This is the canonical Git-managed directory for native Fusion designs and subsequent mechanical prototypes. The hardware checkout's branch is `cad/mechanical-design`; the digital voice circuit remains based on `hw/v0.2.0-voice@03ce694` plus the recorded local mechanical work. This CAD branch does not merge or release electrical changes.
+**Current: R31 A06, straight supports and recessed slot controls.** The LED/commercial-latching-button PCB upgrade was completed and visually checked in KiCad first, then integrated into the complete Fusion assembly. Three slot PCBs sit 6 mm deeper; keycaps are deferred. This is a digital review candidate. No current prototype or print package is selected.
 
-| Purpose | Path |
+| Purpose | Current record |
 |---|---|
-| Design details / current constraints | [Design map](DESIGN_MAP.md) |
-| Revision reasons / rejected directions | [Design history](DESIGN_HISTORY.md) |
-| Current conditional print package | [P05 X1 Carbon](prototypes/P05-cleanup/README.md) |
-| Current whole-device review | [R30 A43 native archive](assemblies/R30-serviceable/native/AgentDock_R30_A43_PrintCleanSupports.f3d) |
-| Current isolated prototype work | [P05](prototypes/P05-cleanup/README.md) |
-| Imported native file provenance | [Legacy registry](registry/legacy-native-files.json) |
-| Open Fusion document inventory | [Session inventory](registry/fusion-open-documents.json) |
-| Canonical Fusion script | [AgentDockCAD](tools/AgentDockCAD/AgentDockCAD.py) |
-| Detector manufacturer drawing | [NKK FB](references/NKK_FB.pdf) |
+| Complete assembly, dimensions and checks | [R31 A06](assemblies/R31-simple/README.md) |
+| Native Fusion archive | [A06 F3D](assemblies/R31-simple/native/AgentDock_R31_A06_PostsBeamsPanels.f3d) |
+| PCB package for the user to forward to TA | [R31 handoff](../releases/r31-controls-2026-10-29/README.md) |
+| Current interfaces and remaining work | [Design map](DESIGN_MAP.md) |
+| Revision reasons and superseded directions | [Design history](DESIGN_HISTORY.md) |
+| Private Fusion model links | [Cloud index](CLOUD_INDEX.md) |
+| Machine-readable current selection | [Current design](registry/current-design.json) |
+| Canonical native script | [AgentDockCAD](tools/AgentDockCAD/AgentDockCAD.py) |
 
-[Download print ZIP / 下载试印包](deliverables/AgentDock_P05_A43_X1C_PLA_04.zip)
+The long-lived branch remains `cad/mechanical-design`. R31 electrical changes are isolated under `pcb/r31/`; they do not merge into or replace the released mainboard baseline. Mainboard, MIC-A and every FFC position, orientation and pin assignment remain unchanged. Current CAD uses the checked R31 Voice A and panel STEP interfaces.
 
-R30 A43 is the current whole-device review candidate; R26 remains a preserved historical input. R28 is retained as a historical experiment; its oversized button fixtures are not an installation candidate. R29 native files and print derivatives are experimental until their explicit checks and physical trials pass. A filename/revision alone is not an approval.
+A06 replaces custom selector cams, NFC catches, dovetails and stacked clamps with straight columns, beams and flat plates, using simple locating pins and adhesive. Necessary flip-display geometry is retained. Native static, reserved-motion, card/cover extraction, connector-access and MIC-route checks pass within their documented scope. Fusion section views confirm the recessed three-slot switches. Nominal digital clearance is not physical validation, adhesive qualification or whole-device power acceptance.
 
-Native archives are preserved as `.f3d`/`.f3z`, byte-for-byte with source paths and SHA-256. The [live-session index](archive/live-session-2026-10-26/index.html) preserves all 153 documents that were open at cleanup, each exported separately before closing. Five later work documents were also preserved and closed, making 158 live-session exports in the index. No geometric deduplication was applied. The [disk-recovery registry](archive/2026-10-26-fusion-recovery/registry.json) additionally preserves 210 automatic-recovery files and 36 cloud-cache native files. These are history/recovery snapshots, not accepted revisions. Current R26 and R28 STEP exports are additionally stored as lossless `.step.gz`; decompress before importing. Earlier STEP outputs are reproducible from the corresponding native archive and are not all duplicated here. Manufacturer/reference geometry remains subject to its original provenance and license; do not represent nominal or public reference shapes as purchased-lot measurements.
+P05 is withdrawn after negative physical feedback. P06 is a preserved preliminary study, not a current prototype instruction. R30 A43 and older native models remain history. Do not follow older print-selection or “stop pending P05” statements as the current plan. Keycaps and subsequent physical qualification remain future work; no new slicing was done.
 
-For a new revision, create `prototypes/Rxx-name/` or `assemblies/Rxx-name/` with `native/`, `stl/`, `plates/`, `images/`, `evidence/`, and a bilingual README. Save the Fusion design locally into `native/`, preserve the prior revision, and export each physical print part separately. Record units, material assumptions, assembly instructions, actual purchase parts, constraints, checks and remaining physical tests. Keep electrical reference bodies out of print plates. Do not store G-code as a generic interchangeable output.
+## Native files and synchronization
 
-Run `python3 cad/tools/catalog.py --write` after a deliberate update, then `python3 cad/tools/catalog.py --check`. Stage only the intended CAD revision and documentation; review `git diff --cached --stat`, then commit locally. Explicit authorization and an SSH remote check are required before any push. Native CAD is binary: resolve conflicting edits by opening the competing designs in Fusion and making an explicit mechanical decision, not by a text merge.
+Save every maintained revision separately, locally and in the existing private **AgentDock → CAD Review** Fusion project. Follow [synchronization policy](SYNC_POLICY.md), verify cloud processing and reopen the selected model. A06 cloud v1 was reopened; visible solid summaries and the inherited mesh match the local archive, with no hidden superseded geometry. The [cloud record](registry/cloud-reopen-qa.json) distinguishes summary equivalence from exact topological equivalence.
 
-The new entrypoint is `tools/AgentDockCAD/AgentDockCAD.py`. Register its containing directory in Fusion's Scripts and Add-ins dialog. `cad/operation.txt` selects a documented operation; scripts execute inside Fusion and create new designs. Existing AgentDockR01 registration currently bridges `r29_*` commands to this canonical file. The helper copies in `lib/` retain the original geometry routines; their historical entrypoints are not the current workflow. Direct B-Rep files are editable native solids, not a fully constrained parametric feature timeline.
+Use `revision_copy.py` for the next named revision; never append old assemblies and hide them. Open only required designs, preserve any user edits, export/verify and close them. A06 and earlier builder snapshots are historical execution records, not commands to overwrite the current native. These are editable direct B-Reps, not a fully constrained parametric feature timeline.
 
-## Session and binary-file policy
+Native/STEP/mesh archives use Git LFS. After cloning, install Git LFS and run `git lfs pull`; pointer text is not a CAD file. Preserve source provenance for vendor models. Recovery/session exports in `archive/` are history, not accepted manufacturing revisions.
 
-Open only the design needed for the current operation. Save a native archive into this directory, verify it, then close the document; reopen it later when needed. The R29 generator closes its own print-layout and read-only check documents immediately. Full session salvage is `r29_save_close`: it exports each complete design before closure and leaves failed/linked exports open for review.
-
-Native/STEP/mesh archives use repository-local Git LFS (synchronized to the authorized remote CAD branch). After cloning, install Git LFS and run `git lfs pull` to obtain binary objects; Git pointer text is not a usable CAD file. Check `git lfs fsck` before handoff. The manifest hashes actual working files, not LFS pointer blobs. Explicit authorization is still required before a push.
-
-Current assembly is [A43](assemblies/R30-serviceable/README.md); only [P05](prototypes/P05-cleanup/README.md) is selected for printing. The [review](DESIGN_RESET_REVIEW_2026-10-28.md) records simplification decisions and remaining complexity to test. P02/P03 are historical P1S studies and P04 is withdrawn; none is in this print handoff. Stop design pending physical feedback.
+After intentional changes, run `python3 cad/tools/catalog.py --write` then `--check`. Stage only the intended work and paired English/Chinese notes. Verify the SSH remote before a normal authorized push; never text-merge competing native archives. Physical fits, actual FFCs/harnesses, keycaps, strength, flip behavior, RF/audio, LED brightness and measured power remain open.

@@ -27,6 +27,23 @@ def run_mode(mode):
   raise RuntimeError('Historical generator disabled: copy the current registry design with revision_copy.begin_revision, then replace bodies in place. Do not append hidden revisions.')
  if mode=='r29_status':
   A.APP.userInterface.messageBox('AgentDock CAD: '+str(CAD)+'\nOpen documents: '+str(A.APP.documents.count)+'\nChoose an explicit operation in cad/operation.txt. No design changed.');return
+ if mode=='r29_r31_frame_probe':
+  load('r31_frame_probe').run(globals());return
+ if mode=='r29_r31_simple_build':
+  load('r31_simple_build').run(globals());return
+ if mode=='r29_r31_simple_check':
+  load('r31_simple_check').run(globals());return
+ if mode=='r29_r31_button_section':
+  load('r31_button_section').run(globals());return
+ if mode=='r29_r31_finalize_storage':
+  assert 'R31_A06_PostsBeamsPanels' in A.APP.activeDocument.name
+  save_and_close_session()
+  assert A.APP.documents.count==0
+  load('cloud_sync').run(globals(),'r29_cloud_sync_verify_current');return
+ if mode=='r29_r31_complexity_audit':
+  load('r31_complexity_audit').run(globals());return
+ if mode=='r29_r31_p06_samples':
+  load('r31_p06_samples').run(globals());return
  if mode=='r29_r30_fill_retired_pockets':
   load('r30_fill_retired_pockets').run(globals());return
  if mode=='r29_r30_cleanup_trials':

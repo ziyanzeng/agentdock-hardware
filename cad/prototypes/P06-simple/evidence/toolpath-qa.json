@@ -1,0 +1,47 @@
+{
+  "pass": true,
+  "file": "prototypes/P06-simple/print/P06_V1_X1C_PLA_04_NO_SUPPORT.gcode.3mf",
+  "sha256": "3ab4d0c21f0252911f281eaa65a471e92afa563b796fbe0fd27891a900855557",
+  "gcode_sha256": "dce9be3f5acf79f3f1327b4501b507cbbb2d273c44c96493de8de1593668d039",
+  "md5_verified": true,
+  "profiles": {
+    "printer_model": "Bambu Lab X1 Carbon",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "filament_type": [
+      "PLA"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.16",
+    "enable_support": "0",
+    "brim_type": "no_brim",
+    "print_sequence": "by layer"
+  },
+  "object_count": 7,
+  "print_seconds": 7834,
+  "grams": 25.65,
+  "support_used": "false",
+  "role_path_counts": {
+    "Inner wall": 19313,
+    "Outer wall": 6724,
+    "Bottom surface": 1783,
+    "Internal solid infill": 23103,
+    "Top surface": 1550,
+    "Gap infill": 164
+  },
+  "extrusion_width_bounds_mm": [
+    [
+      30.000002000000002,
+      28.000002000000002,
+      0.16
+    ],
+    [
+      151.999998,
+      128.999998,
+      8.32
+    ]
+  ],
+  "warnings": "",
+  "physical_validation": false
+}

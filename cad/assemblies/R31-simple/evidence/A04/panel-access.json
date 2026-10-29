@@ -1,0 +1,136 @@
+{
+  "connector_checks": [
+    {
+      "name": "panel_1_cable_entry",
+      "bounds": {
+        "min": [
+          52.0,
+          20.999999999999996,
+          43.0
+        ],
+        "max": [
+          68.0,
+          30.0,
+          58.99999999999999
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "panel_2_cable_entry",
+      "bounds": {
+        "min": [
+          172.0,
+          20.999999999999996,
+          43.0
+        ],
+        "max": [
+          188.0,
+          30.0,
+          58.99999999999999
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "panel_3_cable_entry",
+      "bounds": {
+        "min": [
+          292.0,
+          20.999999999999996,
+          43.0
+        ],
+        "max": [
+          308.0,
+          30.0,
+          58.99999999999999
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "panel_4_cable_entry",
+      "bounds": {
+        "min": [
+          220.99999999999997,
+          20.999999999999996,
+          43.0
+        ],
+        "max": [
+          237.0,
+          30.0,
+          58.99999999999999
+        ]
+      },
+      "hits": []
+    }
+  ],
+  "control_checks": [
+    {
+      "name": "panel_1_upper_switch_envelope",
+      "bounds": {
+        "min": [
+          55.45,
+          37.75,
+          69.0
+        ],
+        "max": [
+          64.55,
+          46.25,
+          83.3
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "panel_2_upper_switch_envelope",
+      "bounds": {
+        "min": [
+          175.45000000000002,
+          37.75,
+          69.0
+        ],
+        "max": [
+          184.54999999999998,
+          46.25,
+          83.3
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "panel_3_upper_switch_envelope",
+      "bounds": {
+        "min": [
+          295.45000000000005,
+          37.75,
+          69.0
+        ],
+        "max": [
+          304.54999999999995,
+          46.25,
+          83.3
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "panel_4_upper_switch_envelope",
+      "bounds": {
+        "min": [
+          224.45,
+          37.75,
+          69.0
+        ],
+        "max": [
+          233.54999999999995,
+          46.25,
+          83.3
+        ]
+      },
+      "hits": []
+    }
+  ],
+  "pass": true,
+  "scope": "Nominal 16 x 9 x 16 mm downward plug/wire reserve; complete upper switch envelope including released position. Actual mating housing and force unqualified"
+}

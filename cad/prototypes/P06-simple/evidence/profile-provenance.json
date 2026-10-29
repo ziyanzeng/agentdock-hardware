@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {
+      "source": "prototypes/P05-cleanup/profiles/machine.json",
+      "source_sha256": "a178190f71e3a22488a4bcf459a0a4daf61bd51fc8fd51f2a562a8321215e519",
+      "target": "machine.json"
+    },
+    {
+      "source": "prototypes/P05-cleanup/profiles/filament.json",
+      "source_sha256": "3e6b2b600cb7f444541e5d1c7aea89d9e5fed0840fb6073358136edf6ab84381",
+      "target": "filament.json"
+    },
+    {
+      "source": "prototypes/P05-cleanup/profiles/process-supported.json",
+      "source_sha256": "281965692d4bd74c0c8a43298eec5e10b22ea134256b73cd245f2decf663f418",
+      "target": "process.json"
+    }
+  ],
+  "changes": "support off; no brim; first and later layers 0.16 mm; 9.6 mm bottom shell makes every specimen (max 8.4 mm) solid; printer and filament unchanged",
+  "physical_setup_confirmed": false
+}

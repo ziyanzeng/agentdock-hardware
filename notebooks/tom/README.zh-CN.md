@@ -72,3 +72,5 @@
 [2026-10-28 — A39 MIC 路径与 A40 指示灯删除](2026-10-28-cad-routing-indicators.zh-CN.md)
 
 [2026-10-28 — 制造复盘、结构精简及X1 Carbon试印](2026-10-28-cad-cleanup-x1c.zh-CN.md)
+
+[2026-10-29 — R31 PCB、整机精简与按钮下沉](2026-10-29-r31-controls-pcb.zh-CN.md)

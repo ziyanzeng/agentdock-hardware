@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "name": "MIC-EXT-115",
+      "box_count": 232,
+      "hits": []
+    },
+    {
+      "name": "MIC-EXT-119",
+      "box_count": 240,
+      "hits": []
+    },
+    {
+      "name": "MIC-EXT-123",
+      "box_count": 248,
+      "hits": []
+    },
+    {
+      "name": "MIC-EXT-127",
+      "box_count": 256,
+      "hits": []
+    }
+  ],
+  "pass": true,
+  "scope": "Inherited 115-127 mm developed MIC cable candidates against changed structural geometry; existing connector engagements excluded. Cable fit/bend/contact acceptance remains open."
+}

@@ -1,0 +1,134 @@
+{
+  "checks": [
+    {
+      "name": "MAIN_J13_straight_tail",
+      "bounds": {
+        "min": [
+          107.4,
+          32.0,
+          12.524999999999999
+        ],
+        "max": [
+          115.4,
+          48.0,
+          12.875
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "MAIN_J13_finger_reserve",
+      "bounds": {
+        "min": [
+          104.2,
+          29.450000000000003,
+          13.799999999999999
+        ],
+        "max": [
+          114.2,
+          50.55,
+          31.799999999999997
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "VOICE_J1_straight_tail",
+      "bounds": {
+        "min": [
+          159.0,
+          3.5999999999999996,
+          14.524999999999999
+        ],
+        "max": [
+          175.0,
+          11.600000000000001,
+          14.875
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "VOICE_J1_finger_reserve",
+      "bounds": {
+        "min": [
+          156.45,
+          4.800000000000001,
+          15.799999999999997
+        ],
+        "max": [
+          177.54999999999998,
+          14.8,
+          33.8
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "VOICE_J9_straight_tail",
+      "bounds": {
+        "min": [
+          196.4,
+          35.0,
+          14.524999999999999
+        ],
+        "max": [
+          204.39999999999998,
+          41.0,
+          14.875
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "VOICE_J9_finger_reserve",
+      "bounds": {
+        "min": [
+          193.2,
+          32.45,
+          15.799999999999997
+        ],
+        "max": [
+          203.2,
+          43.55,
+          33.8
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "MIC_J1_straight_tail",
+      "bounds": {
+        "min": [
+          220.90000000000003,
+          5.425,
+          18.5
+        ],
+        "max": [
+          228.9,
+          5.774999999999999,
+          24.499999999999996
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "MIC_J1_finger_reserve",
+      "bounds": {
+        "min": [
+          222.10000000000002,
+          6.699999999999999,
+          15.949999999999998
+        ],
+        "max": [
+          232.10000000000002,
+          24.700000000000003,
+          27.05
+        ]
+      },
+      "hits": []
+    }
+  ],
+  "pass": true,
+  "scope": "Existing connector datums, 8 mm straight tail and historical rectangular finger reserves; full main/Voice routing, actual insertion and cable continuity unqualified"
+}

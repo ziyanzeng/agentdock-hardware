@@ -1,0 +1,306 @@
+{
+  "revision": "P06-V1",
+  "source_geometry_baseline": "assemblies/R30-serviceable/native/AgentDock_R30_A43_PrintCleanSupports.f3d",
+  "source_sha256": "7ddc3544b120c4a576a6a4c83fec9ce3f24f25734b120b42f54debccdcf7a6c2",
+  "full_assembly_modified": false,
+  "native_files": [
+    {
+      "path": "prototypes/P06-simple/native/AgentDock_P06_V1_PrintParts.f3d",
+      "sha256": "6ca306ec4050570f5936f205815152e652f5e826e6b6ad56141ee91172625f43",
+      "bytes": 160056,
+      "reopen_geometry_equal": true
+    },
+    {
+      "path": "prototypes/P06-simple/native/AgentDock_P06_V1_NFC_Assembly.f3d",
+      "sha256": "c44b2cb0013306d750abf40c40c66dc09ac762da602f201d56c5854c2edb526a",
+      "bytes": 91897,
+      "reopen_geometry_equal": true
+    },
+    {
+      "path": "prototypes/P06-simple/native/AgentDock_P06_V1_Panel_Assembly.f3d",
+      "sha256": "63031539707006692c81bbe231a5257608fd54ef1dc55243b7901f04cd76c4ca",
+      "bytes": 132451,
+      "reopen_geometry_equal": true
+    }
+  ],
+  "parts": [
+    {
+      "name": "P06_N1_back",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          38.8,
+          53.0,
+          6.2
+        ]
+      },
+      "volume_mm3": 6517.68,
+      "faces": 10,
+      "solid": true,
+      "lumps": 1,
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "print_xy_mm": [
+        0,
+        0
+      ],
+      "qty": 1
+    },
+    {
+      "name": "P06_N2_front",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          38.8,
+          53.0,
+          2.4
+        ]
+      },
+      "volume_mm3": 1965.1199999999992,
+      "faces": 10,
+      "solid": true,
+      "lumps": 1,
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "print_xy_mm": [
+        45,
+        0
+      ],
+      "qty": 1
+    },
+    {
+      "name": "P06_N3_card",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          32.0,
+          60.0,
+          3.0
+        ]
+      },
+      "volume_mm3": 5441.442504925983,
+      "faces": 8,
+      "solid": true,
+      "lumps": 1,
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "print_xy_mm": [
+        90,
+        0
+      ],
+      "qty": 1
+    },
+    {
+      "name": "P06_P1_panel",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          44.0,
+          36.0,
+          8.399999999999999
+        ]
+      },
+      "volume_mm3": 3860.111588153961,
+      "faces": 24,
+      "solid": true,
+      "lumps": 1,
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "print_xy_mm": [
+        0,
+        65
+      ],
+      "qty": 1
+    },
+    {
+      "name": "P06_P2_alignment_gauge_NO_SOLDER",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          30.0,
+          25.0,
+          1.6
+        ]
+      },
+      "volume_mm3": 1167.7295602623244,
+      "faces": 18,
+      "solid": true,
+      "lumps": 1,
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "print_xy_mm": [
+        50,
+        65
+      ],
+      "qty": 1
+    },
+    {
+      "name": "P06_G1_lap_A",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          25.0,
+          15.0,
+          2.4
+        ]
+      },
+      "volume_mm3": 899.9999999999999,
+      "faces": 6,
+      "solid": true,
+      "lumps": 1,
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "print_xy_mm": [
+        90,
+        65
+      ],
+      "qty": 1
+    },
+    {
+      "name": "P06_G2_lap_B",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          25.0,
+          15.0,
+          2.4
+        ]
+      },
+      "volume_mm3": 899.9999999999999,
+      "faces": 6,
+      "solid": true,
+      "lumps": 1,
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "print_xy_mm": [
+        90,
+        86
+      ],
+      "qty": 1
+    }
+  ],
+  "printed_instances": 7,
+  "nfc": {
+    "card_mm": [
+      32,
+      60,
+      3
+    ],
+    "channel_mm": [
+      32.8,
+      50,
+      3.8
+    ],
+    "tag_pocket_diameter_mm": 26,
+    "tag_pocket_depth_mm": 0.6,
+    "side_clearance_each_mm": 0.4,
+    "thickness_clearance_total_mm": 0.8,
+    "exposed_card_height_mm": 10,
+    "reader_mount": "external test fixture; no unverified RC522 lot holes",
+    "assembly_bond": "flat front U plate to three rear U-channel lands; mask channel against adhesive"
+  },
+  "panel": {
+    "board_mm": [
+      30,
+      25,
+      1.6
+    ],
+    "board_origin_xy_mm": [
+      7,
+      5.5
+    ],
+    "mount_centers_board_mm": [
+      [
+        3,
+        12.5
+      ],
+      [
+        27,
+        12.5
+      ]
+    ],
+    "mount_hole_mm": 2.8,
+    "cover_to_component_side_mm": 8.4,
+    "cover_thickness_mm": 2.4,
+    "switch_center_board_mm": [
+      15,
+      10
+    ],
+    "switch_aperture_mm": 9.6,
+    "led_centers_board_mm": [
+      [
+        9,
+        20
+      ],
+      [
+        21,
+        20
+      ]
+    ],
+    "led_aperture_mm": 3.6,
+    "led_body_base_height_above_board_mm": 4,
+    "proposed_fasteners": "two accessible M2.5 through bolts, washers and metal nuts; no printed threads",
+    "gauge_limit": "1 mm lead holes are a loose PLA alignment aid; no soldering, powered wiring or FR4 stiffness claim"
+  },
+  "glue": {
+    "coupon_each_mm": [
+      25,
+      15,
+      2.4
+    ],
+    "overlap_mm": 10,
+    "bond_area_mm2": 150
+  },
+  "claim_limit": "Native solids and reopen equality only. Slicing, actual stock, tactile function, NFC read, glue strength and electrical validation remain separate.",
+  "physical_validation": false,
+  "remaining_documents": 0
+}

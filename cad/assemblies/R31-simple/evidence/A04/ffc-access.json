@@ -1,0 +1,206 @@
+{
+  "checks": [
+    {
+      "name": "MAIN_J13_straight_tail",
+      "bounds": {
+        "min": [
+          107.4,
+          32.0,
+          12.524999999999999
+        ],
+        "max": [
+          115.4,
+          48.0,
+          12.875
+        ]
+      },
+      "hits": [
+        {
+          "a": "MAIN_J13_straight_tail",
+          "b": "AD-R31_CONTROL_POST_1:1/CONTROL_POST_1",
+          "mm3": 22.680000000000124,
+          "bounds": {
+            "min": [
+              110.0,
+              34.0,
+              12.524999999999999
+            ],
+            "max": [
+              115.4,
+              46.0,
+              12.875
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "MAIN_J13_finger_reserve",
+      "bounds": {
+        "min": [
+          104.2,
+          29.450000000000003,
+          13.799999999999999
+        ],
+        "max": [
+          114.2,
+          50.55,
+          31.799999999999997
+        ]
+      },
+      "hits": [
+        {
+          "a": "MAIN_J13_finger_reserve",
+          "b": "AD-R31_CONTROL_POST_1:1/CONTROL_POST_1",
+          "mm3": 907.1999999999996,
+          "bounds": {
+            "min": [
+              110.0,
+              34.0,
+              13.799999999999999
+            ],
+            "max": [
+              114.2,
+              46.0,
+              31.799999999999997
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "VOICE_J1_straight_tail",
+      "bounds": {
+        "min": [
+          159.0,
+          3.5999999999999996,
+          14.524999999999999
+        ],
+        "max": [
+          175.0,
+          11.600000000000001,
+          14.875
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "VOICE_J1_finger_reserve",
+      "bounds": {
+        "min": [
+          156.45,
+          4.800000000000001,
+          15.799999999999997
+        ],
+        "max": [
+          177.54999999999998,
+          14.8,
+          33.8
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "VOICE_J9_straight_tail",
+      "bounds": {
+        "min": [
+          196.4,
+          35.0,
+          14.524999999999999
+        ],
+        "max": [
+          204.39999999999998,
+          41.0,
+          14.875
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "VOICE_J9_finger_reserve",
+      "bounds": {
+        "min": [
+          193.2,
+          32.45,
+          15.799999999999997
+        ],
+        "max": [
+          203.2,
+          43.55,
+          33.8
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "MIC_J1_straight_tail",
+      "bounds": {
+        "min": [
+          220.90000000000003,
+          5.425,
+          18.5
+        ],
+        "max": [
+          228.9,
+          5.774999999999999,
+          24.499999999999996
+        ]
+      },
+      "hits": [
+        {
+          "a": "MIC_J1_straight_tail",
+          "b": "AD-R30A15_MIC_KEEPER:1/MIC_KEEPER",
+          "mm3": 6.299999999999999,
+          "bounds": {
+            "min": [
+              225.8,
+              5.425,
+              18.5
+            ],
+            "max": [
+              228.8,
+              5.774999999999999,
+              24.499999999999996
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "MIC_J1_finger_reserve",
+      "bounds": {
+        "min": [
+          222.10000000000002,
+          6.699999999999999,
+          15.949999999999998
+        ],
+        "max": [
+          232.10000000000002,
+          24.700000000000003,
+          27.05
+        ]
+      },
+      "hits": [
+        {
+          "a": "MIC_J1_finger_reserve",
+          "b": "AD-R30A15_MIC_KEEPER:1/MIC_KEEPER",
+          "mm3": 19.980000000000143,
+          "bounds": {
+            "min": [
+              225.8,
+              6.699999999999999,
+              15.949999999999998
+            ],
+            "max": [
+              228.8,
+              7.300000000000001,
+              27.05
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "pass": false,
+  "scope": "Existing connector datums, 8 mm straight tail and historical rectangular finger reserves; full main/Voice routing, actual insertion and cable continuity unqualified"
+}

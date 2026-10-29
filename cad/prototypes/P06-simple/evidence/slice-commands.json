@@ -1,0 +1,54 @@
+[
+  {
+    "command": [
+      "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+      "--datadir",
+      "/tmp/agentdock-p06-config",
+      "--debug",
+      "2",
+      "--load-settings",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P06-simple/profiles/machine.json;/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P06-simple/profiles/process.json",
+      "--load-filaments",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P06-simple/profiles/filament.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--arrange",
+      "0",
+      "--orient",
+      "0",
+      "--outputdir",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P06-simple/evidence/cli-output/projects",
+      "--export-3mf",
+      "P06_V1_X1C_PLA_04_NO_SUPPORT.3mf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P06-simple/plates/P06_V1_X1C_PLA_04_NO_SUPPORT.3mf"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+      "--datadir",
+      "/tmp/agentdock-p06-config",
+      "--debug",
+      "2",
+      "--load-settings",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P06-simple/profiles/machine.json;/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P06-simple/profiles/process.json",
+      "--load-filaments",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P06-simple/profiles/filament.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--arrange",
+      "0",
+      "--orient",
+      "0",
+      "--slice",
+      "0",
+      "--outputdir",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P06-simple/evidence/cli-output/print",
+      "--export-3mf",
+      "P06_V1_X1C_PLA_04_NO_SUPPORT.gcode.3mf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/prototypes/P06-simple/plates/P06_V1_X1C_PLA_04_NO_SUPPORT.3mf"
+    ],
+    "returncode": 0
+  }
+]

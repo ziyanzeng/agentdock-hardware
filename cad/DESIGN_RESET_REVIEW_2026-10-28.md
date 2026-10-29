@@ -1,3 +1,5 @@
+> **Historical record: superseded on 2026-10-29 by [R31 A06](assemblies/R31-simple/README.md). Old print selections and wait-for-trial directions below no longer apply; no current prototype is selected.**
+
 # Design reset review — 2026-10-28
 
 [中文](DESIGN_RESET_REVIEW_2026-10-28.zh-CN.md) · [44-requirement comparison](registry/2026-10-28-requirements-review.json)

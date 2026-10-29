@@ -1,0 +1,94 @@
+[
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "sch",
+      "export",
+      "netlist",
+      "--format",
+      "kicadxml",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/validation/r31/panel-final-netlist.xml",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/panel/panel.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "sch",
+      "erc",
+      "--format",
+      "json",
+      "--severity-all",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/validation/r31/panel-final-erc.json",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/panel/panel.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "Found 0 violations\nSaved ERC Report to /Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/validation/r31/panel-final-erc.json\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "sch",
+      "export",
+      "pdf",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/panel-schematic.pdf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/panel/panel.kicad_sch"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/panel-schematic.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "pdf",
+      "--mode-multipage",
+      "--black-and-white",
+      "--scale",
+      "3",
+      "-l",
+      "F.Fab,B.Fab,F.Silkscreen,B.Silkscreen",
+      "--cl",
+      "Edge.Cuts",
+      "--sp",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/panel-assembly.pdf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/panel/panel.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/panel-assembly.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+      "pcb",
+      "export",
+      "pdf",
+      "--mode-multipage",
+      "--black-and-white",
+      "--scale",
+      "3",
+      "-l",
+      "F.Fab,B.Fab,F.Silkscreen,B.Silkscreen",
+      "--cl",
+      "Edge.Cuts",
+      "--sp",
+      "-o",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/voice-a-assembly.pdf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/pcb/r31/voice-a/voice-a.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to '/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/releases/r31-controls-2026-10-29/review/voice-a-assembly.pdf'.\nDone.\n",
+    "stderr": ""
+  }
+]

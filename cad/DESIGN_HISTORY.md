@@ -4,9 +4,9 @@
 
 ## Current branch of the design
 
-**R30 A43 is the current assembly; P05 is the two-plate X1 Carbon conditional trial. A41/P04 are withdrawn; A42 consolidates fixed parts and A43 only fills retired cavities. Stop additive design pending printing.**
+**R31 A06 is the current complete-device digital review candidate. LED/commercial-latching-button PCBs were completed and packaged first; CAD then changed to straight columns, beams and plates. The three slot boards sit another 6 mm deeper. Keycaps are deferred. P05/P06 and older print selections are withdrawn; no new prototype was released.**
 
-The initial AD-MRS-001 / AD-MDD-001 Rev 0.1 Word/PDF files and original hosted HTML are historical concept inputs. Later native models and their dated addenda changed their geometry. Do not use the original visualization as the latest fabrication drawing. Start at the [design map](DESIGN_MAP.md), [R29 assembly guide](prototypes/R29-integrable/README.md) and [S01 printing instructions](prototypes/R29-integrable/slicing/S01-P1S-PLA-04/README.md).
+Original MRS/MDD files, the old website and the revision descriptions below are preserved history, not current manufacturing drawings. Start at the [design map](DESIGN_MAP.md) and [R31 A06](assemblies/R31-simple/README.md).
 
 ## Why the main directions changed
 
@@ -221,3 +221,9 @@ A40 is 18,251,705 bytes: 2,738 B-Rep bodies plus one reference mesh, no hidden h
 ## 2026-10-28 — bounded cleanup after review
 
 [Review](DESIGN_RESET_REVIEW_2026-10-28.md) compares original requirements and actual construction and acknowledges excessive fixed parts/fixtures. Withdraw A41 cable clips. A42 merges per-slot supports, detector bridges and display ledges, saving 17 printed pieces and six screw/nut pairs. A43 only fills six retired internal cavities. P05 selects NFC and button on two X1 Carbon plates (74.82 g / 7 h 03 min 54 s), excluding full-frame studies, P1S and P04. Native revisions remain separate, with no hidden historical assemblies in the current file. Physical acceptance remains open.
+
+## 2026-10-29 — R31 A01–A06
+
+At the owner’s direction, PCB upgrades preceded mechanical work; all FFC interfaces and mainboard/MIC-A were preserved. Real KiCad editing, DRC, 3D and Gerber inspection produced a package for the user to forward to the TA. A01–A05 successively resolved straight-plate/motor/leaf, beam/cover, old index-clamp and FFC access conflicts. A06 lowers three slot PCB bottoms from Z67.4 to Z61.4 mm, retaining Master height. Actual Fusion section analysis confirms the large switch body below the cover, released tip about 5.2 mm above it and about 2.3 mm above after maximum nominal stroke.
+
+A06 native static and scoped motion/access checks pass. Cloud v1 reopened with matching solid summaries and mesh, without hidden historical geometry. Necessary flip/drivetrain geometry is retained; locating pins and glue replace complex retention. See [R31 explanation and evidence](assemblies/R31-simple/README.md). Physical strength/fits, FFCs, RF/audio, brightness, power and keycaps remain subsequent work. No new prototype or print was made.

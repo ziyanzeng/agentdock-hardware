@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "name": "front_L_vertical_lift_150",
+      "bounds": {
+        "min": [
+          -0.8000000000000007,
+          -0.8000000000000007,
+          68.0
+        ],
+        "max": [
+          179.90000000000003,
+          95.0,
+          222.0
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "rear_L_vertical_lift_150",
+      "bounds": {
+        "min": [
+          -0.8000000000000007,
+          95.5,
+          68.0
+        ],
+        "max": [
+          179.90000000000003,
+          180.8,
+          222.0
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "front_R_vertical_lift_150",
+      "bounds": {
+        "min": [
+          180.09999999999997,
+          -0.8000000000000007,
+          68.0
+        ],
+        "max": [
+          360.79999999999995,
+          95.0,
+          222.0
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "rear_R_vertical_lift_150",
+      "bounds": {
+        "min": [
+          180.09999999999997,
+          95.5,
+          68.0
+        ],
+        "max": [
+          360.79999999999995,
+          180.8,
+          222.0
+        ]
+      },
+      "hits": []
+    }
+  ],
+  "pass": true,
+  "scope": "Continuous 150 mm vertical lift after releasing adhesive; no bonded-joint removal force qualification"
+}

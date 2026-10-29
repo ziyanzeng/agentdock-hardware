@@ -1,3 +1,5 @@
+> **Historical record: superseded on 2026-10-29 by [R31 A06](../../assemblies/R31-simple/README.md). Old print selections and wait-for-trial directions below no longer apply; no current prototype is selected.**
+
 # P05 — two-plate X1 Carbon trial after design cleanup
 
 [中文](README.zh-CN.md) · [Test record](TEST_RECORD.md) · [Source notices](SOURCE_NOTICES.md) · [Design review](../../DESIGN_RESET_REVIEW_2026-10-28.md)

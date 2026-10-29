@@ -178,6 +178,10 @@ def run(ns, mode):
             current=json.loads((registry/'current-design.json').read_text())['assembly_native']
             coupon=json.loads((ns['CAD']/'prototypes/P05-cleanup/evidence/design.json').read_text())
             verify(ns,status,[current]+[r['path'] for r in coupon['natives']])
+        elif mode == 'r29_cloud_sync_verify_p06':
+            sync(ns,status)
+            coupon=json.loads((ns['CAD']/'prototypes/P06-simple/evidence/design.json').read_text())
+            verify(ns,status,[r['path'] for r in coupon['native_files']])
         elif mode == 'r29_cloud_sync_verify_p04':
             sync(ns,status)
             current=json.loads((registry/'current-design.json').read_text())['assembly_native']

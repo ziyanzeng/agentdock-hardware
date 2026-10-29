@@ -1,0 +1,152 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-29T14:47:55",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [unconnected-(J1-Pad2)] of J1 on F.Cu",
+                    "pos": {
+                        "x": 73.25,
+                        "y": 103.15
+                    },
+                    "uuid": "7d762108-893f-4c61-8a82-265a98170500"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 24 [unconnected-(J1-Pad24)] of J1 on F.Cu",
+                    "pos": {
+                        "x": 84.25,
+                        "y": 103.15
+                    },
+                    "uuid": "e3081e3b-3c93-4242-ac41-ade7cdf24ab7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 10 [unconnected-(U2-5Y-Pad10)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 82.475,
+                        "y": 75.27
+                    },
+                    "uuid": "5931d02d-6c4a-4815-a7dd-50aa57550025"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 12 [unconnected-(U2-6Y-Pad12)] of U2 on F.Cu",
+                    "pos": {
+                        "x": 82.475,
+                        "y": 72.73
+                    },
+                    "uuid": "af8514fb-2133-4620-87f1-e9ee87e7180a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 1 [unconnected-(U4-NC-Pad1)] of U4 on F.Cu",
+                    "pos": {
+                        "x": 59.2875,
+                        "y": 81.5
+                    },
+                    "uuid": "c2ec8447-bc32-44bf-8557-ebf20713bd19"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [unconnected-(U4-NC-Pad2)] of U4 on F.Cu",
+                    "pos": {
+                        "x": 59.2875,
+                        "y": 82.0
+                    },
+                    "uuid": "d4bbf6c6-c54c-4470-902c-93bc2a13a1aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 1 [unconnected-(U5-NC-Pad1)] of U5 on F.Cu",
+                    "pos": {
+                        "x": 59.2875,
+                        "y": 91.5
+                    },
+                    "uuid": "152900c6-5566-4c2b-a755-a898bbde6ae6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 2 [unconnected-(U5-NC-Pad2)] of U5 on F.Cu",
+                    "pos": {
+                        "x": 59.2875,
+                        "y": 92.0
+                    },
+                    "uuid": "0a4ab69f-0cef-4989-b735-350d75448309"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No corresponding pin found in schematic",
+            "items": [
+                {
+                    "description": "Pad 5 [unconnected-(U5-Pad5)] of U5 on F.Cu",
+                    "pos": {
+                        "x": 60.7125,
+                        "y": 91.5
+                    },
+                    "uuid": "1c59c268-8fc9-4da2-bc5c-38c5eb68e464"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "voice-a.kicad_pcb",
+    "unconnected_items": [],
+    "violations": []
+}

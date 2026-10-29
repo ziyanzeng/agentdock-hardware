@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "name": "card_1_vertical_extraction",
+      "bounds": {
+        "min": [
+          44.0,
+          80.0,
+          25.999999999999996
+        ],
+        "max": [
+          76.0,
+          83.0,
+          186.0
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "card_2_vertical_extraction",
+      "bounds": {
+        "min": [
+          164.0,
+          80.0,
+          25.999999999999996
+        ],
+        "max": [
+          196.0,
+          83.0,
+          186.0
+        ]
+      },
+      "hits": []
+    },
+    {
+      "name": "card_3_vertical_extraction",
+      "bounds": {
+        "min": [
+          284.0,
+          80.0,
+          25.999999999999996
+        ],
+        "max": [
+          316.0,
+          83.0,
+          186.0
+        ]
+      },
+      "hits": []
+    }
+  ],
+  "pass": true,
+  "scope": "Continuous straight 100 mm withdrawal of nominal 32 x 60 x 3 mm card; no NFC tag installed"
+}

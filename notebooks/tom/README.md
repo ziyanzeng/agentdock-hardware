@@ -70,3 +70,5 @@ Superseded Buck/duplicate LDO projects are recovered through fixed commits and t
 [2026-10-28 — A39 MIC route and A40 indicator removal](2026-10-28-cad-routing-indicators.md)
 
 [2026-10-28 — manufacturing review, cleanup and X1 Carbon trials](2026-10-28-cad-cleanup-x1c.md)
+
+[2026-10-29 — R31 PCB, complete CAD simplification and recessed controls](2026-10-29-r31-controls-pcb.md)

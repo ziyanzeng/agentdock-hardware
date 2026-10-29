@@ -513,10 +513,102 @@
       "mesh_geometry_equal": true,
       "local_meshes": [],
       "cloud_meshes": []
+    },
+    {
+      "path": "prototypes/P06-simple/native/AgentDock_P06_V1_PrintParts.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:SAJQByfuTCmDdukz-2PTng",
+      "version": 1,
+      "local_body_count": 7,
+      "cloud_body_count": 7,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "6ca306ec4050570f5936f205815152e652f5e826e6b6ad56141ee91172625f43",
+      "local_bytes": 160056,
+      "mesh_geometry_equal": true,
+      "local_meshes": [],
+      "cloud_meshes": []
+    },
+    {
+      "path": "prototypes/P06-simple/native/AgentDock_P06_V1_NFC_Assembly.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:5ES5GePyS2-sh5OrDjSrTw",
+      "version": 1,
+      "local_body_count": 3,
+      "cloud_body_count": 3,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "c44b2cb0013306d750abf40c40c66dc09ac762da602f201d56c5854c2edb526a",
+      "local_bytes": 91897,
+      "mesh_geometry_equal": true,
+      "local_meshes": [],
+      "cloud_meshes": []
+    },
+    {
+      "path": "prototypes/P06-simple/native/AgentDock_P06_V1_Panel_Assembly.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:v3OeO7KqSU6uwlss29arLg",
+      "version": 1,
+      "local_body_count": 6,
+      "cloud_body_count": 6,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "63031539707006692c81bbe231a5257608fd54ef1dc55243b7901f04cd76c4ca",
+      "local_bytes": 132451,
+      "mesh_geometry_equal": true,
+      "local_meshes": [],
+      "cloud_meshes": []
+    },
+    {
+      "path": "assemblies/R31-simple/native/AgentDock_R31_A06_PostsBeamsPanels.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:jYdzR3twS4qOANy9rWpjUg",
+      "version": 1,
+      "local_body_count": 1907,
+      "cloud_body_count": 1907,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "1bac9910b946a485547f59a5d54005dbc9d71ba7bdcdcd2ed7212689926a4657",
+      "local_bytes": 23494046,
+      "mesh_geometry_equal": true,
+      "local_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "cloud_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "revision_hygiene": {
+        "local": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 261,
+          "all_occurrences": 933,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        },
+        "cloud": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 261,
+          "all_occurrences": 933,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        }
+      }
     }
   ],
   "preserved_user_documents": [],
   "remaining_documents": 0,
-  "checked_utc": "2026-10-28T07:04:53.377782+00:00",
+  "checked_utc": "2026-10-29T21:03:24.457823+00:00",
   "passed": true
 }

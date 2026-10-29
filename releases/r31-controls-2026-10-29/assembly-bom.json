@@ -1,0 +1,590 @@
+[
+  {
+    "board": "voice-a",
+    "variant": "Voice A",
+    "board_quantity": 1,
+    "parts": [
+      {
+        "reference": "C1",
+        "value": "1uF X7R",
+        "mpn": "GRM219R71E105KA88D",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "C2",
+        "value": "1uF X7R",
+        "mpn": "GRM219R71E105KA88D",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "C3",
+        "value": "1uF X7R",
+        "mpn": "GRM219R71E105KA88D",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "C4",
+        "value": "1uF X7R",
+        "mpn": "GRM219R71E105KA88D",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "C5",
+        "value": "100nF X7R",
+        "mpn": "C0805C104K5RAC7210",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "C6",
+        "value": "100nF X7R",
+        "mpn": "C0805C104K5RAC7210",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "C7",
+        "value": "1uF X7R",
+        "mpn": "GRM219R71E105KA88D",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "C8",
+        "value": "1uF X7R",
+        "mpn": "GRM219R71E105KA88D",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "C9",
+        "value": "2.2uF X7R",
+        "mpn": "GRM21BR71C225KA12L",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "C10",
+        "value": "100nF X7R",
+        "mpn": "C0805C104K5RAC7210",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "D5",
+        "value": "GREEN",
+        "mpn": "LTST-C170KGKT",
+        "footprint": "LED_SMD:LED_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "D6",
+        "value": "GREEN",
+        "mpn": "LTST-C170KGKT",
+        "footprint": "LED_SMD:LED_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "D7",
+        "value": "GREEN",
+        "mpn": "LTST-C170KGKT",
+        "footprint": "LED_SMD:LED_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "J1",
+        "value": "FH12-30S-0.5SH(55)",
+        "mpn": "FH12-30S-0.5SH(55)",
+        "footprint": "Connector_FFC-FPC:Hirose_FH12-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal",
+        "fit": true
+      },
+      {
+        "reference": "J2",
+        "value": "REMOTE_3P",
+        "mpn": "61300311121",
+        "footprint": "Prototype2:WR_PHD_61300311121",
+        "fit": true
+      },
+      {
+        "reference": "J3",
+        "value": "REMOTE_3P",
+        "mpn": "61300311121",
+        "footprint": "Prototype2:WR_PHD_61300311121",
+        "fit": true
+      },
+      {
+        "reference": "J4",
+        "value": "REMOTE_3P",
+        "mpn": "61300311121",
+        "footprint": "Prototype2:WR_PHD_61300311121",
+        "fit": true
+      },
+      {
+        "reference": "J5",
+        "value": "PANEL_1_5P",
+        "mpn": "61300511121",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "fit": true
+      },
+      {
+        "reference": "J6",
+        "value": "PANEL_2_5P",
+        "mpn": "61300511121",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "fit": true
+      },
+      {
+        "reference": "J7",
+        "value": "PANEL_3_5P",
+        "mpn": "61300511121",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "fit": true
+      },
+      {
+        "reference": "J8",
+        "value": "PANEL_4_5P",
+        "mpn": "61300511121",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "fit": true
+      },
+      {
+        "reference": "J9",
+        "value": "FH12-10S-0.5SH(55)",
+        "mpn": "FH12-10S-0.5SH(55)",
+        "footprint": "Connector_FFC-FPC:Hirose_FH12-10S-0.5SH_1x10-1MP_P0.50mm_Horizontal",
+        "fit": true
+      },
+      {
+        "reference": "R1",
+        "value": "10k 1%",
+        "mpn": "RC0805FR-0710KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R2",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R3",
+        "value": "10k 1%",
+        "mpn": "RC0805FR-0710KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R4",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R5",
+        "value": "10k 1%",
+        "mpn": "RC0805FR-0710KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R6",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R7",
+        "value": "10k 1%",
+        "mpn": "RC0805FR-0710KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R8",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R13",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R14",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R15",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R16",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R17",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R18",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R19",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R20",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R21",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R22",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R23",
+        "value": "10k 1%",
+        "mpn": "RC0805FR-0710KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R24",
+        "value": "10k 1%",
+        "mpn": "RC0805FR-0710KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R25",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R26",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R27",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R28",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R29",
+        "value": "4.7k 1%",
+        "mpn": "RC0805FR-074K7L",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R30",
+        "value": "4.7k 1%",
+        "mpn": "RC0805FR-074K7L",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R31",
+        "value": "4.7k 1%",
+        "mpn": "RC0805FR-074K7L",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R32",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R33",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "SW5",
+        "value": "RESET",
+        "mpn": "TL1105AF100Q",
+        "footprint": "Button_Switch_THT:SW_PUSH_6mm_H5mm",
+        "fit": true
+      },
+      {
+        "reference": "U1",
+        "value": "TCA9539PWR",
+        "mpn": "TCA9539PWR",
+        "footprint": "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm",
+        "fit": true
+      },
+      {
+        "reference": "U2",
+        "value": "SN74LVC14ADT",
+        "mpn": "SN74LVC14ADT",
+        "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+        "fit": true
+      },
+      {
+        "reference": "U3",
+        "value": "TPS7A2433DBVR",
+        "mpn": "TPS7A2433DBVR",
+        "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+        "fit": true
+      },
+      {
+        "reference": "U4",
+        "value": "TPD2E2U06DRLR",
+        "mpn": "TPD2E2U06DRLR",
+        "footprint": "Package_TO_SOT_SMD:SOT-553",
+        "fit": true
+      },
+      {
+        "reference": "U5",
+        "value": "TPD2E2U06DRLR",
+        "mpn": "TPD2E2U06DRLR",
+        "footprint": "Package_TO_SOT_SMD:SOT-553",
+        "fit": true
+      }
+    ]
+  },
+  {
+    "board": "panel",
+    "variant": "Slot",
+    "board_quantity": 3,
+    "parts": [
+      {
+        "reference": "D1",
+        "value": "WHITE SMLMN2WB1CW1",
+        "mpn": "SMLMN2WB1CW1",
+        "footprint": "LED_SMD:LED_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "D2",
+        "value": "WHITE SMLMN2WB1CW1",
+        "mpn": "SMLMN2WB1CW1",
+        "footprint": "LED_SMD:LED_0805_2012Metric",
+        "fit": false
+      },
+      {
+        "reference": "J1",
+        "value": "PANEL_5P",
+        "mpn": "61300511121",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "fit": true
+      },
+      {
+        "reference": "Q1",
+        "value": "AO3400A",
+        "mpn": "AO3400A",
+        "footprint": "Package_TO_SOT_SMD:SOT-23",
+        "fit": true
+      },
+      {
+        "reference": "Q2",
+        "value": "AO3400A",
+        "mpn": "AO3400A",
+        "footprint": "Package_TO_SOT_SMD:SOT-23",
+        "fit": false
+      },
+      {
+        "reference": "R1",
+        "value": "3.3k 1%",
+        "mpn": "RC0805FR-073K3L",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R2",
+        "value": "3.3k 1%",
+        "mpn": "RC0805FR-073K3L",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": false
+      },
+      {
+        "reference": "R3",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R4",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": false
+      },
+      {
+        "reference": "R5",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R6",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": false
+      },
+      {
+        "reference": "SW1",
+        "value": "TL2201EEYA",
+        "mpn": "TL2201EEYA",
+        "footprint": "Prototype2:TL2201EEYA",
+        "fit": true
+      }
+    ]
+  },
+  {
+    "board": "panel",
+    "variant": "Master",
+    "board_quantity": 1,
+    "parts": [
+      {
+        "reference": "D1",
+        "value": "WHITE SMLMN2WB1CW1",
+        "mpn": "SMLMN2WB1CW1",
+        "footprint": "LED_SMD:LED_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "D2",
+        "value": "WHITE SMLMN2WB1CW1",
+        "mpn": "SMLMN2WB1CW1",
+        "footprint": "LED_SMD:LED_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "J1",
+        "value": "PANEL_5P",
+        "mpn": "61300511121",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+        "fit": true
+      },
+      {
+        "reference": "Q1",
+        "value": "AO3400A",
+        "mpn": "AO3400A",
+        "footprint": "Package_TO_SOT_SMD:SOT-23",
+        "fit": true
+      },
+      {
+        "reference": "Q2",
+        "value": "AO3400A",
+        "mpn": "AO3400A",
+        "footprint": "Package_TO_SOT_SMD:SOT-23",
+        "fit": true
+      },
+      {
+        "reference": "R1",
+        "value": "3.3k 1%",
+        "mpn": "RC0805FR-073K3L",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R2",
+        "value": "3.3k 1%",
+        "mpn": "RC0805FR-073K3L",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R3",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R4",
+        "value": "1k 1%",
+        "mpn": "RC0805FR-071KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R5",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "R6",
+        "value": "100k 1%",
+        "mpn": "RC0805FR-07100KL",
+        "footprint": "Resistor_SMD:R_0805_2012Metric",
+        "fit": true
+      },
+      {
+        "reference": "SW1",
+        "value": "TL2201EEYA",
+        "mpn": "TL2201EEYA",
+        "footprint": "Prototype2:TL2201EEYA",
+        "fit": true
+      }
+    ]
+  }
+]

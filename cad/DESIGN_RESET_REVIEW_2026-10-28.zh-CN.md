@@ -1,3 +1,5 @@
+> **历史记录：2026-10-29 已由 [R31 A06](assemblies/R31-simple/README.zh-CN.md) 取代。下文旧打印选择及等待小样指令不再有效；当前没有选中的 prototype。**
+
 # 设计减法复盘 — 2026-10-28
 
 [English](DESIGN_RESET_REVIEW_2026-10-28.md) · [44 条原始需求逐项对照](registry/2026-10-28-requirements-review.json)

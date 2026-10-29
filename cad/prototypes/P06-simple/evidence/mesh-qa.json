@@ -1,0 +1,170 @@
+{
+  "all_closed_single_shell": true,
+  "native_bounds_equal": true,
+  "files": [
+    {
+      "file": "P06_G1_lap_A.stl",
+      "sha256": "ee10405b1cc95bc1106910f75cc9af40f9e2416ede4a3bf6869f652769240002",
+      "triangles": 12,
+      "vertices": 8,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 900.0,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        25.0,
+        15.0,
+        2.4
+      ]
+    },
+    {
+      "file": "P06_G2_lap_B.stl",
+      "sha256": "ee10405b1cc95bc1106910f75cc9af40f9e2416ede4a3bf6869f652769240002",
+      "triangles": 12,
+      "vertices": 8,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 900.0,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        25.0,
+        15.0,
+        2.4
+      ]
+    },
+    {
+      "file": "P06_N1_back.stl",
+      "sha256": "f826dd51e672cb1ff101fda94d60390eff374f2e06cd569c79452dc69c50e264",
+      "triangles": 28,
+      "vertices": 16,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 6517.6799999999985,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        38.8,
+        53.0,
+        6.2
+      ]
+    },
+    {
+      "file": "P06_N2_front.stl",
+      "sha256": "2443e3cf9e4ff5cdc2fbbbd258a19ba8bd3ff6aa2e67dba3e81912e5f1825595",
+      "triangles": 28,
+      "vertices": 16,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 1965.12,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        38.8,
+        53.0,
+        2.4
+      ]
+    },
+    {
+      "file": "P06_N3_card.stl",
+      "sha256": "7cad17b80cb23bee36a72f7163aa67ed5dab14d92b5215b99d15204d8f1bd2d7",
+      "triangles": 564,
+      "vertices": 284,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 5441.552567447521,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        32.0,
+        60.0,
+        3.0
+      ]
+    },
+    {
+      "file": "P06_P1_panel.stl",
+      "sha256": "d434051f58d66faa84c6b8428fb1f6eb9a17f963e6605b2401622f00ed64fb58",
+      "triangles": 1312,
+      "vertices": 648,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 3860.4973567228744,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        44.0,
+        36.0,
+        8.4
+      ]
+    },
+    {
+      "file": "P06_P2_alignment_gauge_NO_SOLDER.stl",
+      "sha256": "90cf773e8d3535f3aa66b084101629043361612762192b6a30e7e39c1de3ff3e",
+      "triangles": 1980,
+      "vertices": 968,
+      "closed_manifold": true,
+      "connected_shells": 1,
+      "volume_mm3": 1167.8293612636794,
+      "min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_mm": [
+        30.0,
+        25.0,
+        1.6
+      ]
+    }
+  ],
+  "orientation_screening": [
+    {
+      "name": "P06_N1_back",
+      "elevated_downward_triangles": 0
+    },
+    {
+      "name": "P06_N2_front",
+      "elevated_downward_triangles": 0
+    },
+    {
+      "name": "P06_N3_card",
+      "elevated_downward_triangles": 0
+    },
+    {
+      "name": "P06_P1_panel",
+      "elevated_downward_triangles": 0
+    },
+    {
+      "name": "P06_P2_alignment_gauge_NO_SOLDER",
+      "elevated_downward_triangles": 0
+    },
+    {
+      "name": "P06_G1_lap_A",
+      "elevated_downward_triangles": 0
+    },
+    {
+      "name": "P06_G2_lap_B",
+      "elevated_downward_triangles": 0
+    }
+  ],
+  "limit": "No elevated downward triangles in these simple solids; not a print adhesion or dimensional-accuracy test."
+}

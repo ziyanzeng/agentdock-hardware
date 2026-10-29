@@ -1,3 +1,5 @@
+> **Historical record: superseded on 2026-10-29 by [R31 A06](../R31-simple/README.md). Old print selections and wait-for-trial directions below no longer apply; no current prototype is selected.**
+
 # R30 — serviceable assembly, A43
 
 **Current A43: bounded cleanup finished; stop design pending print feedback.** Dedicated FFC/tie hardware is removed. Merge guide/bridges, detector/spacers and ledge/flip frame; 17 fewer printed pieces and six fewer screw/nut pairs versus A41, with six retired cavities filled. 2,711 bodies + one reference mesh, no hidden old revisions. [Review](../../DESIGN_RESET_REVIEW_2026-10-28.md) · [Two-plate trial](../../prototypes/P05-cleanup/README.md). A40 and earlier sections below are historical evidence.

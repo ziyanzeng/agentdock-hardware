@@ -1,0 +1,739 @@
+{
+  "status": "saved native connectivity and scope checks passed; raw CLI NC warnings retained",
+  "unchanged_reference_files": {
+    "mainboard/mainboard.kicad_pcb": "94b58b10b56bdb005f84707390fa3bef8020c3944cb7045c9a3ee458b920d630",
+    "mainboard/mainboard.kicad_sch": "9a7b6488ddc342cd7e164ee7c0eed70efb35330203b9b544f3a53d2477a9d189",
+    "mainboard/mainboard.kicad_pro": "9517bff955e226bececdfaf7b2e36299c7b683e91ae540ebad5f2bd93708f3cd",
+    "mic-a/mic-a.kicad_pcb": "aafd58272feeeaa58430a3e8ac187b9af048142417f21ef1cb5f342614ec6123",
+    "mic-a/mic-a.kicad_sch": "bf27fa566bf48b0e21540b53f92dbc15dec74188dc2eb374915c2f9110e2349c",
+    "mic-a/mic-a.kicad_pro": "50259a51fbf63769448aacc6f096b2ce681a6848bf7c64357285c88852d32ac6"
+  },
+  "FFC_geometry_and_pin_meaning_unchanged": true,
+  "only_modified_existing_footprint_placements": [
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "R19"
+  ],
+  "boards": {
+    "panel": {
+      "inputs_sha256": {
+        "panel.kicad_pcb": "fd7b255b0a3860577c789617795baac87212d5e141f03c9b4200af353d41e8c6",
+        "panel.kicad_sch": "466acd04e7c8db85c79556a18510f42a2f9b4708df8aaad54a2f8cfb445d1b2b",
+        "panel.kicad_pro": "2f01f0e42101c4bea31d752eb6c6d68cd30f1aa33a4e1fb9ca7df18799f54057"
+      },
+      "all_numbered_pad_nets_match_exported_schematic": true,
+      "connected_and_explicit_NC_pins_checked": 33,
+      "cli_parity_warnings_retained_and_mapped_to_explicit_NC": [
+        {
+          "ref": "SW1",
+          "pin": "1",
+          "net": "unconnected-(SW1-NC_A-Pad1)"
+        },
+        {
+          "ref": "SW1",
+          "pin": "4",
+          "net": "unconnected-(SW1-NC_B-Pad4)"
+        },
+        {
+          "ref": "SW1",
+          "pin": "5",
+          "net": "unconnected-(SW1-COM_B-Pad5)"
+        },
+        {
+          "ref": "SW1",
+          "pin": "6",
+          "net": "unconnected-(SW1-NO_B_LATCHED-Pad6)"
+        }
+      ],
+      "footprints": 14,
+      "segments": 50,
+      "vias": 6,
+      "placements_mm": {
+        "D1": {
+          "at": [
+            59,
+            73
+          ],
+          "layer": "F.Cu"
+        },
+        "D2": {
+          "at": [
+            71,
+            73,
+            180
+          ],
+          "layer": "F.Cu"
+        },
+        "H1": {
+          "at": [
+            53,
+            65
+          ],
+          "layer": "F.Cu"
+        },
+        "H2": {
+          "at": [
+            77,
+            65
+          ],
+          "layer": "F.Cu"
+        },
+        "J1": {
+          "at": [
+            70.08,
+            77,
+            90
+          ],
+          "layer": "B.Cu"
+        },
+        "Q1": {
+          "at": [
+            58,
+            68
+          ],
+          "layer": "F.Cu"
+        },
+        "Q2": {
+          "at": [
+            72,
+            68,
+            180
+          ],
+          "layer": "F.Cu"
+        },
+        "R1": {
+          "at": [
+            55.5,
+            73
+          ],
+          "layer": "F.Cu"
+        },
+        "R2": {
+          "at": [
+            74.5,
+            73
+          ],
+          "layer": "F.Cu"
+        },
+        "R3": {
+          "at": [
+            62,
+            67,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R4": {
+          "at": [
+            68,
+            67,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R5": {
+          "at": [
+            62,
+            71,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R6": {
+          "at": [
+            68,
+            71,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "SW1": {
+          "at": [
+            65,
+            60
+          ],
+          "layer": "F.Cu"
+        }
+      }
+    },
+    "voice-a": {
+      "inputs_sha256": {
+        "voice-a.kicad_pcb": "a41306c38756a110f4e0611fe02fa44b141a0ea58d4bf9f1beae1b9d3857e7ec",
+        "voice-a.kicad_sch": "9f94ce711149cf97928d862c79028cdd3d49b83db07e3d4074f62bcdf5c8e5c0",
+        "voice-a.kicad_pro": "8a5e0c97905dd8e6c5fe35bac7ec072b67abe3c32282946233f7ccc1ab4f0609"
+      },
+      "all_numbered_pad_nets_match_exported_schematic": true,
+      "connected_and_explicit_NC_pins_checked": 218,
+      "cli_parity_warnings_retained_and_mapped_to_explicit_NC": [
+        {
+          "ref": "J1",
+          "pin": "2",
+          "net": "unconnected-(J1-Pad2)"
+        },
+        {
+          "ref": "J1",
+          "pin": "24",
+          "net": "unconnected-(J1-Pad24)"
+        },
+        {
+          "ref": "U2",
+          "pin": "10",
+          "net": "unconnected-(U2-5Y-Pad10)"
+        },
+        {
+          "ref": "U2",
+          "pin": "12",
+          "net": "unconnected-(U2-6Y-Pad12)"
+        },
+        {
+          "ref": "U4",
+          "pin": "1",
+          "net": "unconnected-(U4-NC-Pad1)"
+        },
+        {
+          "ref": "U4",
+          "pin": "2",
+          "net": "unconnected-(U4-NC-Pad2)"
+        },
+        {
+          "ref": "U5",
+          "pin": "1",
+          "net": "unconnected-(U5-NC-Pad1)"
+        },
+        {
+          "ref": "U5",
+          "pin": "2",
+          "net": "unconnected-(U5-NC-Pad2)"
+        },
+        {
+          "ref": "U5",
+          "pin": "5",
+          "net": "unconnected-(U5-Pad5)"
+        }
+      ],
+      "footprints": 71,
+      "segments": 525,
+      "vias": 127,
+      "placements_mm": {
+        "C1": {
+          "at": [
+            64,
+            70
+          ],
+          "layer": "F.Cu"
+        },
+        "C10": {
+          "at": [
+            93,
+            103
+          ],
+          "layer": "F.Cu"
+        },
+        "C2": {
+          "at": [
+            73,
+            70
+          ],
+          "layer": "F.Cu"
+        },
+        "C3": {
+          "at": [
+            87,
+            70
+          ],
+          "layer": "F.Cu"
+        },
+        "C4": {
+          "at": [
+            93,
+            85
+          ],
+          "layer": "F.Cu"
+        },
+        "C5": {
+          "at": [
+            80,
+            81
+          ],
+          "layer": "F.Cu"
+        },
+        "C6": {
+          "at": [
+            80,
+            95
+          ],
+          "layer": "F.Cu"
+        },
+        "C7": {
+          "at": [
+            75,
+            95
+          ],
+          "layer": "F.Cu"
+        },
+        "C8": {
+          "at": [
+            103,
+            98,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "C9": {
+          "at": [
+            98,
+            103
+          ],
+          "layer": "F.Cu"
+        },
+        "D5": {
+          "at": [
+            65,
+            79
+          ],
+          "layer": "F.Cu"
+        },
+        "D6": {
+          "at": [
+            65,
+            86
+          ],
+          "layer": "F.Cu"
+        },
+        "D7": {
+          "at": [
+            65,
+            93
+          ],
+          "layer": "F.Cu"
+        },
+        "H1": {
+          "at": [
+            54,
+            54
+          ],
+          "layer": "F.Cu"
+        },
+        "H2": {
+          "at": [
+            106,
+            54
+          ],
+          "layer": "F.Cu"
+        },
+        "H3": {
+          "at": [
+            54,
+            106
+          ],
+          "layer": "F.Cu"
+        },
+        "H4": {
+          "at": [
+            106,
+            106
+          ],
+          "layer": "F.Cu"
+        },
+        "J1": {
+          "at": [
+            80,
+            105
+          ],
+          "layer": "F.Cu"
+        },
+        "J2": {
+          "at": [
+            54,
+            72
+          ],
+          "layer": "F.Cu"
+        },
+        "J3": {
+          "at": [
+            54,
+            82
+          ],
+          "layer": "F.Cu"
+        },
+        "J4": {
+          "at": [
+            54,
+            92
+          ],
+          "layer": "F.Cu"
+        },
+        "J5": {
+          "at": [
+            64,
+            60,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "J6": {
+          "at": [
+            79,
+            60,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "J7": {
+          "at": [
+            94,
+            60,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "J8": {
+          "at": [
+            105,
+            65
+          ],
+          "layer": "F.Cu"
+        },
+        "J9": {
+          "at": [
+            105,
+            83,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R1": {
+          "at": [
+            64,
+            64
+          ],
+          "layer": "F.Cu"
+        },
+        "R13": {
+          "at": [
+            65,
+            82
+          ],
+          "layer": "F.Cu"
+        },
+        "R14": {
+          "at": [
+            65,
+            89
+          ],
+          "layer": "F.Cu"
+        },
+        "R15": {
+          "at": [
+            65,
+            96
+          ],
+          "layer": "F.Cu"
+        },
+        "R16": {
+          "at": [
+            70,
+            56,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R17": {
+          "at": [
+            85,
+            56,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R18": {
+          "at": [
+            100,
+            56,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R19": {
+          "at": [
+            101,
+            65.5,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R2": {
+          "at": [
+            64,
+            67
+          ],
+          "layer": "F.Cu"
+        },
+        "R20": {
+          "at": [
+            69,
+            82,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R21": {
+          "at": [
+            69,
+            89,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R22": {
+          "at": [
+            69,
+            96,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R23": {
+          "at": [
+            72,
+            91,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R24": {
+          "at": [
+            72,
+            95,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R25": {
+          "at": [
+            87,
+            84
+          ],
+          "layer": "F.Cu"
+        },
+        "R26": {
+          "at": [
+            87,
+            87
+          ],
+          "layer": "F.Cu"
+        },
+        "R27": {
+          "at": [
+            87,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R28": {
+          "at": [
+            87,
+            93
+          ],
+          "layer": "F.Cu"
+        },
+        "R29": {
+          "at": [
+            59,
+            74,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R3": {
+          "at": [
+            73,
+            64
+          ],
+          "layer": "F.Cu"
+        },
+        "R30": {
+          "at": [
+            57,
+            82,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R31": {
+          "at": [
+            57,
+            92,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R32": {
+          "at": [
+            93,
+            98,
+            90
+          ],
+          "layer": "F.Cu"
+        },
+        "R33": {
+          "at": [
+            99,
+            69
+          ],
+          "layer": "F.Cu"
+        },
+        "R4": {
+          "at": [
+            73,
+            67
+          ],
+          "layer": "F.Cu"
+        },
+        "R5": {
+          "at": [
+            87,
+            64
+          ],
+          "layer": "F.Cu"
+        },
+        "R6": {
+          "at": [
+            87,
+            67
+          ],
+          "layer": "F.Cu"
+        },
+        "R7": {
+          "at": [
+            93,
+            79
+          ],
+          "layer": "F.Cu"
+        },
+        "R8": {
+          "at": [
+            93,
+            82
+          ],
+          "layer": "F.Cu"
+        },
+        "SW5": {
+          "at": [
+            54,
+            61
+          ],
+          "layer": "F.Cu"
+        },
+        "TP1": {
+          "at": [
+            58,
+            99
+          ],
+          "layer": "F.Cu"
+        },
+        "TP10": {
+          "at": [
+            68,
+            102
+          ],
+          "layer": "F.Cu"
+        },
+        "TP2": {
+          "at": [
+            60.5,
+            99
+          ],
+          "layer": "F.Cu"
+        },
+        "TP3": {
+          "at": [
+            63,
+            99
+          ],
+          "layer": "F.Cu"
+        },
+        "TP4": {
+          "at": [
+            65.5,
+            99
+          ],
+          "layer": "F.Cu"
+        },
+        "TP5": {
+          "at": [
+            68,
+            99
+          ],
+          "layer": "F.Cu"
+        },
+        "TP6": {
+          "at": [
+            58,
+            102
+          ],
+          "layer": "F.Cu"
+        },
+        "TP7": {
+          "at": [
+            60.5,
+            102
+          ],
+          "layer": "F.Cu"
+        },
+        "TP8": {
+          "at": [
+            63,
+            102
+          ],
+          "layer": "F.Cu"
+        },
+        "TP9": {
+          "at": [
+            65.5,
+            102
+          ],
+          "layer": "F.Cu"
+        },
+        "U1": {
+          "at": [
+            80,
+            88
+          ],
+          "layer": "F.Cu"
+        },
+        "U2": {
+          "at": [
+            80,
+            74
+          ],
+          "layer": "F.Cu"
+        },
+        "U3": {
+          "at": [
+            98,
+            98
+          ],
+          "layer": "F.Cu"
+        },
+        "U4": {
+          "at": [
+            60,
+            82
+          ],
+          "layer": "F.Cu"
+        },
+        "U5": {
+          "at": [
+            60,
+            92
+          ],
+          "layer": "F.Cu"
+        }
+      }
+    }
+  },
+  "physical_validation": false
+}
