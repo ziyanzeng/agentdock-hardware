@@ -2,12 +2,13 @@
 
 [中文](README.zh-CN.md)
 
-**Current: R31 A09, integral base halves and recessed slot controls.** The LED/commercial-latching-button PCB upgrade was completed and visually checked in KiCad first, then integrated into the complete Fusion assembly. All four control PCBs now share the recessed height; keycaps are deferred. This is a digital review candidate. No full-device print is selected; P07 below is a small fit-study candidate.
+**Current: R31 A10, deep NFC pockets and the full-device print set.** The LED/commercial-latching-button PCB upgrade was completed and visually checked in KiCad first, then integrated into the complete Fusion assembly. All four control PCBs now share the recessed height; keycaps are deferred. The selected full-device set has 133 printed parts on nine X1 Carbon plates for dry assembly without electronics. P07 samples are withdrawn at the owner’s request.
 
 | Purpose | Current record |
 |---|---|
-| Complete assembly, dimensions and checks | [R31 A09](assemblies/R31-simple/README.md) |
-| Native Fusion archive | [A09 F3D](assemblies/R31-simple/native/AgentDock_R31_A09_LevelControls.f3d) |
+| Complete assembly, dimensions and checks | [R31 A10](assemblies/R31-simple/README.md) |
+| Native Fusion archive | [A10 F3D](assemblies/R31-simple/native/AgentDock_R31_A10_DeepNFCCards.f3d) |
+| Whole-device print package | [A10: 9 plates](assemblies/R31-simple/manufacturing/A10-full/README.md) |
 | PCB package for the user to forward to TA | [R31 handoff](../releases/r31-controls-2026-10-29/README.md) |
 | Current interfaces and remaining work | [Design map](DESIGN_MAP.md) |
 | Revision reasons and superseded directions | [Design history](DESIGN_HISTORY.md) |
@@ -23,7 +24,7 @@ P05 is withdrawn after negative physical feedback. P06 is a preserved preliminar
 
 ## Native files and synchronization
 
-Save every maintained revision separately, locally and in the existing private **AgentDock → CAD Review** Fusion project. Follow [synchronization policy](SYNC_POLICY.md), verify cloud processing and reopen the selected model. A09 cloud v1 was reopened; visible solid summaries and the inherited mesh match the local archive, with no hidden superseded geometry. The [cloud record](registry/cloud-reopen-qa.json) distinguishes summary equivalence from exact topological equivalence.
+Save every maintained revision separately, locally and in the existing private **AgentDock → CAD Review** Fusion project. Follow [synchronization policy](SYNC_POLICY.md), verify cloud processing and reopen the selected model. A10 cloud v1 was reopened; visible solid summaries and the inherited mesh match the local archive, with no hidden superseded geometry. The [cloud record](registry/cloud-reopen-qa.json) distinguishes summary equivalence from exact topological equivalence.
 
 Use `revision_copy.py` for the next named revision; never append old assemblies and hide them. Open only required designs, preserve any user edits, export/verify and close them. A06 and earlier builder snapshots are historical execution records, not commands to overwrite the current native. These are editable direct B-Reps, not a fully constrained parametric feature timeline.
 
@@ -35,4 +36,4 @@ A08 restores two integral floor/wall/post base halves joined by two short locato
 
 A09 lowers the complete recording/Master panel 6 mm and removes the raised beam land. All four PCB bottoms are Z61.4 and released switch tips Z77.195, projecting 5.195 mm above the cover. PCB sources, FFC connectors and integral base halves remain unchanged.
 
-P07 is the [current small fit-study candidate](prototypes/P07-a09-fit/README.md), extracted after A09 simplification. Two locally sliced plates contain eight specimens; no physical test has passed.
+A10 cuts Ø26 × 2 mm reader-facing recesses into all three NFC cards, leaving 1 mm floors. Other geometry is preserved. The [full print plan](assemblies/R31-simple/manufacturing/A10-full/README.md) replaces P07: nine plates, 133 parts, 1020.60 g, 62 h 20 min 48 s predicted. The same layout with old speeds takes 78 h 41 min 04 s; the moderate Generic PLA settings reduce predicted time 20.76%. No printer job has been sent.

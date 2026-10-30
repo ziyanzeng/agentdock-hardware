@@ -85,3 +85,15 @@ Two plates use the unchanged A09 X1C/PLA/0.4 mm/0.16 mm/four-wall process. Suppo
 [P07 files and instructions](../../cad/prototypes/P07-a09-fit/README.md)
 
 P07 private Fusion v1 completed and reopened with matching local/cloud solid summaries and mesh; all review documents closed. The two-plate fit ZIP contains 26 files, with its content hashes outside the archive in the P07 evidence directory.
+
+## P07 laboratory printing arrangement — 2026-10-29
+
+The owner confirmed: “我在实验室打印并反馈结果” (I will print in the laboratory and report the results). The owner will operate the laboratory printer and provide physical feedback. The existing P07 ZIP remains the handoff; no remote print is requested. This records an arrangement, not a completed print or test. All 11 cases remain untested pending actual results. After feedback arrives, reconcile measured fit and assembly observations into the current A09 design.
+
+## 2026-10-29 — A10 full-device printing replaces P07
+
+The owner cancels fit samples and requests whole-device printing for dry assembly without electronics, using Generic PLA of unknown brand. A10 separately copies A09 and cuts three Ø26 × 2 mm reader-facing tag recesses, with 1 mm remaining floors; card envelopes and every other body/mesh remain unchanged. A dirty A09 session was preserved independently before its geometry was compared. A10 local and private Fusion v1 reopened with matching solid summaries/mesh and no hidden historical assembly.
+
+Nine X1C/0.4 mm/Textured PEI plates contain all 133 printed parts exactly once. Four hundred packing trials reserve brim margins, the cutter region and the front calibration strip; nine is the rectangular-clearance area lower bound under these selected orientations. Actual native Bambu views prompted correction of an earlier front-strip layout before delivery. Final slices produce zero support paths and no warnings. Moderate inner/infill/travel acceleration increases retain exterior/first-layer/bridge speeds, cooling and an 8 mm³/s flow limit: 224448 s / 1020.60 g versus 283264 s with old speeds, a 20.76% reduction. No remote job, purchase or physical pass occurred. [Selected handoff](../../cad/assemblies/R31-simple/manufacturing/A10-full/README.md).
+
+The previous P07 laboratory arrangement is superseded by this full-set handoff. The owner will print and report assembly feedback; actual shafts/bearings are required to assess flip movement. Existing PCB/FFC files and the incremental TA ZIP are untouched.

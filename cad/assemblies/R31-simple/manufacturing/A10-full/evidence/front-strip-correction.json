@@ -1,0 +1,6 @@
+{
+  "rejected_layout": "initial Y7 minimum packing",
+  "reason": "Native Bambu Studio view shows front calibration lines near the first row; installed X1C machine_start_gcode extrudes up to Y12.",
+  "replacement": "Reserve model-space Y<15 including brim/padding. Stock profile extruder offset is 0x2; actual G-code including extrusion widths begins at Y13.686, clear of the purge path ending at Y12. Retain automatic calibration capability.",
+  "initial_time_estimate_superseded": true
+}

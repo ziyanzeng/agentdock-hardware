@@ -2,6 +2,8 @@
 
 [English](README.md) · [实测记录](TEST_RECORD.zh-CN.md) · [当前整机](../../assemblies/R31-simple/README.zh-CN.md)
 
+**已撤回（2026-10-29）：** 用户取消小样打印，直接进行整机模拟装配；改用 [A10九盘整套](../../assemblies/R31-simple/manufacturing/A10-full/README.zh-CN.md)。以下仅为历史准备记录，不是当前打印指令。
+
 共八个小样，直接使用已保存的 A09 几何。整机简化及逐件打印方向审查先于这套小样完成；A09 和 PCB 文件未改动。P05／P06 是历史文件，本次不使用。
 
 | 每盘打印一次的项目 | 每件各 1 个 | X1C 切片估算 |

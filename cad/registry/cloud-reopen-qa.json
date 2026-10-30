@@ -777,10 +777,63 @@
       "mesh_geometry_equal": true,
       "local_meshes": [],
       "cloud_meshes": []
+    },
+    {
+      "path": "assemblies/R31-simple/native/AgentDock_R31_A10_DeepNFCCards.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:JrKxEVjpQKiMy8fMQbG5FQ",
+      "version": 1,
+      "local_body_count": 1885,
+      "cloud_body_count": 1885,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "6594c65fc20bda44c3d3ffc8c8da62016000642877688201092e154e9aa42aab",
+      "local_bytes": 35358192,
+      "mesh_geometry_equal": true,
+      "local_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "cloud_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "revision_hygiene": {
+        "local": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 245,
+          "all_occurrences": 917,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        },
+        "cloud": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 245,
+          "all_occurrences": 917,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        }
+      }
     }
   ],
   "preserved_user_documents": [],
   "remaining_documents": 0,
-  "checked_utc": "2026-10-29T23:12:27.573119+00:00",
+  "checked_utc": "2026-10-29T23:55:43.127851+00:00",
   "passed": true
 }

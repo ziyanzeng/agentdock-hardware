@@ -1,0 +1,98 @@
+{
+  "changes": {
+    "travel_speed": {
+      "from": [
+        "300",
+        "300"
+      ],
+      "to": [
+        "400",
+        "400"
+      ]
+    },
+    "travel_acceleration": {
+      "from": [
+        "5000",
+        "5000"
+      ],
+      "to": [
+        "7000",
+        "7000"
+      ]
+    },
+    "inner_wall_speed": {
+      "from": [
+        "60",
+        "60"
+      ],
+      "to": [
+        "100",
+        "100"
+      ]
+    },
+    "internal_solid_infill_speed": {
+      "from": [
+        "60",
+        "60"
+      ],
+      "to": [
+        "100",
+        "100"
+      ]
+    },
+    "sparse_infill_speed": {
+      "from": [
+        "80",
+        "80"
+      ],
+      "to": [
+        "120",
+        "120"
+      ]
+    },
+    "default_acceleration": {
+      "from": [
+        "2000",
+        "2000"
+      ],
+      "to": [
+        "4000",
+        "4000"
+      ]
+    },
+    "inner_wall_acceleration": {
+      "from": [
+        "0",
+        "0"
+      ],
+      "to": [
+        "3000",
+        "3000"
+      ]
+    },
+    "sparse_infill_acceleration": {
+      "from": [
+        "100%",
+        "100%"
+      ],
+      "to": [
+        "4000",
+        "4000"
+      ]
+    }
+  },
+  "preserved": [
+    "0.16 mm layers",
+    "4 walls",
+    "25% infill",
+    "outer wall 40 mm/s at 1000 mm/s2",
+    "top 35 mm/s",
+    "first layer 20 mm/s",
+    "small perimeter slowdown",
+    "overhang/bridge slowdown",
+    "8 mm3/s flow cap",
+    "8 second layer cooling"
+  ],
+  "filament_owner_answer": "Generic PLA, brand unknown",
+  "physical_quality_verified": false
+}

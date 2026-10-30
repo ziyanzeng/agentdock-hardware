@@ -2,6 +2,8 @@
 
 [中文](README.zh-CN.md) · [Test record](TEST_RECORD.md) · [Current product](../../assemblies/R31-simple/README.md)
 
+**Withdrawn, 2026-10-29:** The owner cancelled sample printing in favor of full-device dry assembly. Use the [A10 nine-plate set](../../assemblies/R31-simple/manufacturing/A10-full/README.md). The following is historical preparation, not current print instructions.
+
 Eight small specimens use the saved A09 geometry. Whole-device simplification and orientation review preceded this set. A09 and all PCB files remain unchanged. P05/P06 are historical and are not the files to print.
 
 | Project, one plate each | Included parts, one each | X1C slice estimate |

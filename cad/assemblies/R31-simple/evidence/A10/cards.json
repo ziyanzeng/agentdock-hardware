@@ -1,0 +1,104 @@
+{
+  "revision": "R31-A10",
+  "cards": [
+    {
+      "path": "AD-R31_NFC_CARD_1:1",
+      "stl": "assemblies/R31-simple/evidence/A10/nfc-card-1.stl",
+      "sha256": "4a1ddf55ba3879cbabf5d8c939ae0a06c39c272195dd1c6a486430152712fc88",
+      "bounds_mm": {
+        "min": [
+          44.0,
+          80.0,
+          25.999999999999996
+        ],
+        "max": [
+          76.0,
+          83.0,
+          86.0
+        ]
+      },
+      "volume_mm3": 4698.141683086739,
+      "pocket_diameter_mm": 26,
+      "pocket_depth_mm": 2,
+      "remaining_floor_mm": 1,
+      "pocket_center_mm": [
+        60,
+        83,
+        51
+      ],
+      "opening_direction": "+Y toward reader",
+      "print_up": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "path": "AD-R31_NFC_CARD_2:1",
+      "stl": "assemblies/R31-simple/evidence/A10/nfc-card-2.stl",
+      "sha256": "6e43447ceeba54b775454a24305d0162bed52af21d77f3018d28ca40d6983cbb",
+      "bounds_mm": {
+        "min": [
+          164.0,
+          80.0,
+          25.999999999999996
+        ],
+        "max": [
+          196.0,
+          83.0,
+          86.0
+        ]
+      },
+      "volume_mm3": 4698.141683086744,
+      "pocket_diameter_mm": 26,
+      "pocket_depth_mm": 2,
+      "remaining_floor_mm": 1,
+      "pocket_center_mm": [
+        180,
+        83,
+        51
+      ],
+      "opening_direction": "+Y toward reader",
+      "print_up": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "path": "AD-R31_NFC_CARD_3:1",
+      "stl": "assemblies/R31-simple/evidence/A10/nfc-card-3.stl",
+      "sha256": "08a3e3350efc13355cfc6115c386dc71a5bfbebae17d8c63f6fd1081ed59ac23",
+      "bounds_mm": {
+        "min": [
+          284.0,
+          80.0,
+          25.999999999999996
+        ],
+        "max": [
+          316.0,
+          83.0,
+          86.0
+        ]
+      },
+      "volume_mm3": 4698.141683086744,
+      "pocket_diameter_mm": 26,
+      "pocket_depth_mm": 2,
+      "remaining_floor_mm": 1,
+      "pocket_center_mm": [
+        300,
+        83,
+        51
+      ],
+      "opening_direction": "+Y toward reader",
+      "print_up": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "unchanged_other_geometry": true,
+  "PCB_and_FFC_unchanged": true,
+  "physical_validation": false
+}

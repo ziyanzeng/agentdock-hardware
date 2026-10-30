@@ -1,6 +1,8 @@
-# A09 per-part manufacturing review
+# A10 per-part manufacturing review
 
 [中文](MANUFACTURING_REVIEW.zh-CN.md)
+
+See the [A10 nine-plate plan](manufacturing/A10-full/README.md) for current packing, card geometry and slices. The detailed orientation table below preserves A09 provenance; only three cards change to Ø26 × 2 mm pocket-up recesses with 1 mm floors. Current file/hash identities are in A10 parts.csv and packing.json.
 
 The 133 current printed bodies are individually mapped below to Fusion identities, selected orientation and actual slice representatives. Unchanged bodies inherit A06 records; idlers lie flat, A07 replaces three drum gears, and A08 replaces two bases and removes ten independent members. All current orientations have zero generated Support paths. Bridge paths are not support; slicing does not prove bridge quality, dimensional fit or load capacity.
 
@@ -31,7 +33,7 @@ Profile: X1 Carbon, PLA, 0.4 mm nozzle, 0.16 mm layers, four walls, Textured PEI
 | shelf | Straight horizontal plate supports Hall backing; keep separate for adjustment. Check alignment and glue area. |
 | nfcguide | Straight back, rails and bottom stop; no latch. Nominal 32.6 mm width and 3.6 mm depth for 32 x 3 mm card; check sliding fit. |
 | nfcfront | One flat front retainer is separate to avoid a supported closed channel. Bond after checking card fit. |
-| nfccard | Plain 32 x 60 x 3 mm card; sticker installation deferred. Check flatness and RF after a tag is fitted. |
+| nfccard | 32 x 60 x 3 mm card with Ø26 x 2 mm pocket and 1 mm floor; sticker installation deferred. Check flatness and RF after a tag is fitted. |
 
 | ID | Fusion body path | Group | Print bounds mm | Up axis | Slice representative | Support paths |
 |---|---|---|---|---|---|---|

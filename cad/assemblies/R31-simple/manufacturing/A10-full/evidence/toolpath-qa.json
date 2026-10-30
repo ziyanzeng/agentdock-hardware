@@ -1,0 +1,1255 @@
+{
+  "pass": true,
+  "plates": [
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/print/Team17_R31-A10_Plate01_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "36d3c603a88b6861346a7a3146f0352cfc78c3eff7f4dd1df287a9e6d901a357",
+      "gcode_sha256": "7c8e6a09ca5f655f6d209f70140ab1bcd4cecd970f94fe9d2b847b0f904aad6a",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 9,
+      "print_seconds": 58189,
+      "grams": 289.81,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          250.914,
+          246.804,
+          68.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 2119,
+        "Inner wall": 58638,
+        "Outer wall": 18066,
+        "Bottom surface": 3603,
+        "Internal solid infill": 47817,
+        "Sparse infill": 204615,
+        "Floating vertical shell": 229,
+        "Bridge": 3706,
+        "Top surface": 3852,
+        "Gap infill": 236,
+        "Overhang wall": 12
+      },
+      "extrusion_z_plane_count": 425,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate01_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2996.05419921875,
+        "Bridge": 3641.91552734375,
+        "Brim": 757.1980590820312,
+        "Custom": 562.0923461914062,
+        "Flush": 29.0,
+        "Gap infill": 6.1773457527160645,
+        "Inner wall": 16777.91796875,
+        "Internal solid infill": 10347.2275390625,
+        "Outer wall": 13970.6865234375,
+        "Overhang wall": 0.21567872166633606,
+        "Sparse infill": 4409.01953125,
+        "Top surface": 3277.48291015625,
+        "Travel": 1419.9439697265625,
+        "Undefined": 1404.06787109375
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/baseline/Team17_R31-A10_Plate01_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "812069f9d6e9eea1e3283b0de86f81bab88c5c173f1a4660ccd8b8d27016586e",
+      "gcode_sha256": "64635908d1341a7ba27a82c3283d50d6d21b5f0ea9bef4badc28c8610baffc6a",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 9,
+      "print_seconds": 76335,
+      "grams": 289.81,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          250.914,
+          246.804,
+          68.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 2119,
+        "Inner wall": 58638,
+        "Outer wall": 18066,
+        "Bottom surface": 3603,
+        "Internal solid infill": 47817,
+        "Sparse infill": 204615,
+        "Floating vertical shell": 229,
+        "Bridge": 3706,
+        "Top surface": 3852,
+        "Gap infill": 236,
+        "Overhang wall": 12
+      },
+      "extrusion_z_plane_count": 425,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate01_QTY1_X1C_PLA_04",
+      "kind": "baseline",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2996.05419921875,
+        "Bridge": 3649.75439453125,
+        "Brim": 757.1980590820312,
+        "Custom": 562.3244018554688,
+        "Flush": 29.0,
+        "Gap infill": 6.653677463531494,
+        "Inner wall": 27060.77734375,
+        "Internal solid infill": 16771.689453125,
+        "Outer wall": 13975.88671875,
+        "Overhang wall": 0.21567872166633606,
+        "Sparse infill": 5592.7197265625,
+        "Top surface": 3277.9248046875,
+        "Travel": 1684.612548828125,
+        "Undefined": 1668.654052734375
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/print/Team17_R31-A10_Plate02_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "e9356f2b85a6b81fdf5759723f35db16b992b630635aa0e37203c8a3b89ccb04",
+      "gcode_sha256": "619934d03b650492d798900e007a37373f9ee5edec80b3b565c0dcd60f0a73c1",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 7,
+      "print_seconds": 49842,
+      "grams": 250.84,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          247.50068496861206,
+          246.314,
+          68.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 824,
+        "Inner wall": 49917,
+        "Outer wall": 20206,
+        "Bottom surface": 2710,
+        "Internal solid infill": 38147,
+        "Top surface": 3249,
+        "Gap infill": 261,
+        "Sparse infill": 120073,
+        "Floating vertical shell": 79,
+        "Bridge": 1548,
+        "Overhang wall": 8
+      },
+      "extrusion_z_plane_count": 425,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate02_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 3098.678466796875,
+        "Bridge": 3033.29443359375,
+        "Brim": 309.7913513183594,
+        "Custom": 561.6763916015625,
+        "Flush": 29.0,
+        "Gap infill": 5.172345161437988,
+        "Inner wall": 14846.22265625,
+        "Internal solid infill": 8738.5224609375,
+        "Outer wall": 12299.3603515625,
+        "Overhang wall": 5.951999187469482,
+        "Sparse infill": 2533.903564453125,
+        "Top surface": 3325.6494140625,
+        "Travel": 1083.9312744140625,
+        "Undefined": 1068.472412109375
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/baseline/Team17_R31-A10_Plate02_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "4681eb34a3449c1d9df1a855db9c68be16921d38ed5573d08b8e736d96248476",
+      "gcode_sha256": "48ca622db619ede11246ed2f57c5e1fc0f847830055d86d0582f362ebb7243f6",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 7,
+      "print_seconds": 65448,
+      "grams": 250.84,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          247.50068496861206,
+          246.314,
+          68.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 824,
+        "Inner wall": 49917,
+        "Outer wall": 20206,
+        "Bottom surface": 2710,
+        "Internal solid infill": 38147,
+        "Top surface": 3249,
+        "Gap infill": 261,
+        "Sparse infill": 120073,
+        "Floating vertical shell": 79,
+        "Bridge": 1548,
+        "Overhang wall": 8
+      },
+      "extrusion_z_plane_count": 425,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate02_QTY1_X1C_PLA_04",
+      "kind": "baseline",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 3098.678466796875,
+        "Bridge": 3036.45556640625,
+        "Brim": 309.7913513183594,
+        "Custom": 561.911865234375,
+        "Flush": 29.0,
+        "Gap infill": 5.497256755828857,
+        "Inner wall": 24056.390625,
+        "Internal solid infill": 14244.611328125,
+        "Outer wall": 12302.5224609375,
+        "Overhang wall": 5.951999187469482,
+        "Sparse infill": 3197.321044921875,
+        "Top surface": 3325.920166015625,
+        "Travel": 1291.78369140625,
+        "Undefined": 1276.2396240234375
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/print/Team17_R31-A10_Plate03_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "9d35fd2f89942c236b68a37445bad6d050cc24c94036b7345cbd52a642b1b30e",
+      "gcode_sha256": "47655026c155ced935ea2c2ec923cebdfb261fbc4ba4dd44428e4111961f62e3",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 16,
+      "print_seconds": 27679,
+      "grams": 121.23,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          250.914,
+          248.499998,
+          11.88
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 20193,
+        "Inner wall": 113098,
+        "Outer wall": 40580,
+        "Bottom surface": 5029,
+        "Internal solid infill": 54013,
+        "Overhang wall": 199,
+        "Bridge": 4062,
+        "Top surface": 4113,
+        "Gap infill": 1753,
+        "Sparse infill": 159433,
+        "Floating vertical shell": 1671
+      },
+      "extrusion_z_plane_count": 74,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate03_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2277.144287109375,
+        "Bridge": 2009.7374267578125,
+        "Brim": 1008.6725463867188,
+        "Custom": 560.56396484375,
+        "Flush": 29.0,
+        "Gap infill": 38.98465347290039,
+        "Inner wall": 3929.85302734375,
+        "Internal solid infill": 7851.73681640625,
+        "Outer wall": 2960.35888671875,
+        "Overhang wall": 39.318302154541016,
+        "Sparse infill": 3383.103271484375,
+        "Top surface": 2727.6611328125,
+        "Travel": 863.465576171875,
+        "Undefined": 848.2125854492188
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/baseline/Team17_R31-A10_Plate03_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "46002f12e2377d3051776da385cd436d867b607233569951831a16b14cc1f2a1",
+      "gcode_sha256": "3d394e22ace1821041bc5375e5ad9f888811c1db2e420485a9f3680f54df4196",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 16,
+      "print_seconds": 34863,
+      "grams": 121.23,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          250.914,
+          248.499998,
+          11.88
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 20193,
+        "Inner wall": 113098,
+        "Outer wall": 40580,
+        "Bottom surface": 5029,
+        "Internal solid infill": 54013,
+        "Overhang wall": 199,
+        "Bridge": 4062,
+        "Top surface": 4113,
+        "Gap infill": 1753,
+        "Sparse infill": 159433,
+        "Floating vertical shell": 1666
+      },
+      "extrusion_z_plane_count": 74,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate03_QTY1_X1C_PLA_04",
+      "kind": "baseline",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2277.144287109375,
+        "Bridge": 2017.5494384765625,
+        "Brim": 1008.6725463867188,
+        "Custom": 560.6481323242188,
+        "Flush": 29.0,
+        "Gap infill": 41.8023796081543,
+        "Inner wall": 5388.64306640625,
+        "Internal solid infill": 12581.2685546875,
+        "Outer wall": 2964.987548828125,
+        "Overhang wall": 39.31831741333008,
+        "Sparse infill": 4283.94775390625,
+        "Top surface": 2730.202392578125,
+        "Travel": 956.810302734375,
+        "Undefined": 941.47314453125
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/print/Team17_R31-A10_Plate04_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "8b1c5aba2587ab0e36092d2ac6559461999f7b32447ccf742d1c2c518bb0e2b5",
+      "gcode_sha256": "bcfc3f66426caab6f45b5b87e395fcfeab7228c9dc80787bcfc9307e737a8512",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 22,
+      "print_seconds": 13593,
+      "grams": 49.8,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          5.0986664818433125,
+          13.686,
+          0.2
+        ],
+        [
+          251.114,
+          248.114,
+          8.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 1793,
+        "Inner wall": 19288,
+        "Outer wall": 11654,
+        "Bottom surface": 5963,
+        "Internal solid infill": 27623,
+        "Overhang wall": 742,
+        "Bridge": 1558,
+        "Top surface": 4651,
+        "Gap infill": 684,
+        "Sparse infill": 12809,
+        "Floating vertical shell": 863
+      },
+      "extrusion_z_plane_count": 50,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate04_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2818.40625,
+        "Bridge": 499.2363586425781,
+        "Brim": 301.71337890625,
+        "Custom": 561.5927734375,
+        "Flush": 29.0,
+        "Gap infill": 14.56787395477295,
+        "Inner wall": 1572.4998779296875,
+        "Internal solid infill": 2703.87255859375,
+        "Outer wall": 1178.7740478515625,
+        "Overhang wall": 33.8497314453125,
+        "Sparse infill": 278.4395751953125,
+        "Top surface": 3262.4912109375,
+        "Travel": 353.6822204589844,
+        "Undefined": 338.0837707519531
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/baseline/Team17_R31-A10_Plate04_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "6afa8a63d146b1226ac32d189dfefbded47659aa965cc98ba0ad0a264cf73332",
+      "gcode_sha256": "0e74b668418226c400871b3a00c716632bb824b2568e72e1a4873568d1e21d61",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 22,
+      "print_seconds": 15738,
+      "grams": 49.8,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          5.0986664818433125,
+          13.686,
+          0.2
+        ],
+        [
+          251.114,
+          248.114,
+          8.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 1793,
+        "Inner wall": 19288,
+        "Outer wall": 11654,
+        "Bottom surface": 5963,
+        "Internal solid infill": 27623,
+        "Overhang wall": 742,
+        "Bridge": 1558,
+        "Top surface": 4651,
+        "Gap infill": 684,
+        "Sparse infill": 12809,
+        "Floating vertical shell": 862
+      },
+      "extrusion_z_plane_count": 50,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate04_QTY1_X1C_PLA_04",
+      "kind": "baseline",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2818.40625,
+        "Bridge": 502.4900817871094,
+        "Brim": 301.71337890625,
+        "Custom": 561.7530517578125,
+        "Flush": 29.0,
+        "Gap infill": 15.5530424118042,
+        "Inner wall": 2039.0631103515625,
+        "Internal solid infill": 4270.955078125,
+        "Outer wall": 1179.8106689453125,
+        "Overhang wall": 33.8497314453125,
+        "Sparse infill": 353.3006896972656,
+        "Top surface": 3262.928466796875,
+        "Travel": 382.6297302246094,
+        "Undefined": 366.9459228515625
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/print/Team17_R31-A10_Plate05_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "9a33b1a3c592019dbe792a073a493a72b754786d42a5c6a84f880bbd8e6c34df",
+      "gcode_sha256": "5197d280ad3f6028724faeb32d99b2a94ecf86766019008b4ffeefc9433d8593",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 25,
+      "print_seconds": 15030,
+      "grams": 56.86,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          249.814,
+          248.512,
+          7.56
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Inner wall": 30950,
+        "Outer wall": 25699,
+        "Bottom surface": 5626,
+        "Brim": 3829,
+        "Internal solid infill": 37966,
+        "Overhang wall": 1484,
+        "Bridge": 1122,
+        "Top surface": 3901,
+        "Gap infill": 827,
+        "Sparse infill": 63452,
+        "Floating vertical shell": 1812
+      },
+      "extrusion_z_plane_count": 47,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate05_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2506.35498046875,
+        "Bridge": 451.04791259765625,
+        "Brim": 397.0147705078125,
+        "Custom": 560.951416015625,
+        "Flush": 29.0,
+        "Gap infill": 19.063859939575195,
+        "Inner wall": 1824.287353515625,
+        "Internal solid infill": 2978.45751953125,
+        "Outer wall": 1465.0477294921875,
+        "Overhang wall": 67.69950103759766,
+        "Sparse infill": 1347.601806640625,
+        "Top surface": 2951.861572265625,
+        "Travel": 446.6426086425781,
+        "Undefined": 431.5875244140625
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/baseline/Team17_R31-A10_Plate05_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "c7a040a43e7f8083178f7b9126e10994e3360d1aadad752c4d0aece904ff00ee",
+      "gcode_sha256": "ba063639349fa957896ccde1084732ac851ee6f001d3ab80fa8e20910ef9c6a8",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 25,
+      "print_seconds": 17751,
+      "grams": 56.86,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          249.814,
+          248.512,
+          7.56
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Inner wall": 30950,
+        "Outer wall": 25699,
+        "Bottom surface": 5626,
+        "Brim": 3829,
+        "Internal solid infill": 37966,
+        "Overhang wall": 1484,
+        "Bridge": 1122,
+        "Top surface": 3901,
+        "Gap infill": 827,
+        "Sparse infill": 63452,
+        "Floating vertical shell": 1812
+      },
+      "extrusion_z_plane_count": 47,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate05_QTY1_X1C_PLA_04",
+      "kind": "baseline",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2506.35498046875,
+        "Bridge": 453.4422912597656,
+        "Brim": 397.0147705078125,
+        "Custom": 561.078857421875,
+        "Flush": 29.0,
+        "Gap infill": 20.703969955444336,
+        "Inner wall": 2421.295166015625,
+        "Internal solid infill": 4689.47705078125,
+        "Outer wall": 1467.04150390625,
+        "Overhang wall": 67.69950103759766,
+        "Sparse infill": 1707.632568359375,
+        "Top surface": 2952.453125,
+        "Travel": 489.7736511230469,
+        "Undefined": 474.63323974609375
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/print/Team17_R31-A10_Plate06_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "c61cbe89d6b9c022b1a9d7f2edb350c4141eacfb712a5041241058e4977a97f5",
+      "gcode_sha256": "69f8a8b3bb57252e1391739c79e5a8261dc51781e97b75fd8ea98b7df4eb6917",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 21,
+      "print_seconds": 11817,
+      "grams": 41.66,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          5.095655369237561,
+          13.686,
+          0.2
+        ],
+        [
+          248.811,
+          237.29999800000002,
+          7.56
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 1849,
+        "Inner wall": 14339,
+        "Outer wall": 13891,
+        "Bottom surface": 5726,
+        "Internal solid infill": 16429,
+        "Top surface": 3623,
+        "Gap infill": 435,
+        "Sparse infill": 38898,
+        "Floating vertical shell": 334,
+        "Bridge": 508
+      },
+      "extrusion_z_plane_count": 47,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate06_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2639.5302734375,
+        "Bridge": 254.83160400390625,
+        "Brim": 173.2513885498047,
+        "Custom": 560.6175537109375,
+        "Flush": 29.0,
+        "Gap infill": 9.58384895324707,
+        "Inner wall": 1280.4720458984375,
+        "Internal solid infill": 1743.0428466796875,
+        "Outer wall": 965.6862182617188,
+        "Sparse infill": 822.1845703125,
+        "Top surface": 3028.708740234375,
+        "Travel": 325.6382751464844,
+        "Undefined": 310.3443298339844
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/baseline/Team17_R31-A10_Plate06_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "06440f6cb03363f437cae0e2477f7cf33dc0e89b6abbc54f7934c1a96c33bd51",
+      "gcode_sha256": "4a9807a3634cc48372b55e3ce08d4bf27d57b9751e97c95ca1204a23f0f867ec",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 21,
+      "print_seconds": 13465,
+      "grams": 41.66,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          5.095655369237561,
+          13.686,
+          0.2
+        ],
+        [
+          248.811,
+          237.29999800000002,
+          7.56
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 1849,
+        "Inner wall": 14339,
+        "Outer wall": 13891,
+        "Bottom surface": 5726,
+        "Internal solid infill": 16429,
+        "Top surface": 3623,
+        "Gap infill": 435,
+        "Sparse infill": 38898,
+        "Floating vertical shell": 334,
+        "Bridge": 508
+      },
+      "extrusion_z_plane_count": 47,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate06_QTY1_X1C_PLA_04",
+      "kind": "baseline",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2639.5302734375,
+        "Bridge": 255.88613891601562,
+        "Brim": 173.2513885498047,
+        "Custom": 560.7030639648438,
+        "Flush": 29.0,
+        "Gap infill": 10.36119556427002,
+        "Inner wall": 1644.2545166015625,
+        "Internal solid infill": 2770.481201171875,
+        "Outer wall": 967.1324462890625,
+        "Sparse infill": 1043.4068603515625,
+        "Top surface": 3028.873291015625,
+        "Travel": 356.1364440917969,
+        "Undefined": 340.7569885253906
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/print/Team17_R31-A10_Plate07_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "06dcc14c08cab709672bd19473371271e19d4403b78da877e490a35cb8b68197",
+      "gcode_sha256": "2d4616e9f0c461284c226a188707ff355b03fdee03379a347b348197be6a6f9d",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 20,
+      "print_seconds": 10996,
+      "grams": 38.15,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          5.095655369237561,
+          13.686,
+          0.2
+        ],
+        [
+          248.12087799999998,
+          244.70059355775095,
+          5.0
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 390,
+        "Inner wall": 4480,
+        "Outer wall": 2624,
+        "Bottom surface": 6121,
+        "Internal solid infill": 12478,
+        "Top surface": 3816,
+        "Gap infill": 229,
+        "Sparse infill": 13784,
+        "Floating vertical shell": 12,
+        "Bridge": 323
+      },
+      "extrusion_z_plane_count": 31,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate07_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2923.3818359375,
+        "Bridge": 119.12002563476562,
+        "Brim": 115.15190124511719,
+        "Custom": 561.1502685546875,
+        "Flush": 29.0,
+        "Gap infill": 3.770237684249878,
+        "Inner wall": 971.662841796875,
+        "Internal solid infill": 1820.6904296875,
+        "Outer wall": 642.3108520507812,
+        "Sparse infill": 288.68585205078125,
+        "Top surface": 3338.555419921875,
+        "Travel": 198.42190551757812,
+        "Undefined": 182.61131286621094
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/baseline/Team17_R31-A10_Plate07_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "9cda50156eae3f77c2e283ab917fcaf5311a69eeedc7780d3c94411f31d58ca8",
+      "gcode_sha256": "7add01a463b0c7859f9eee9079552fdd67e63d6949181232cf2809420604c078",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 20,
+      "print_seconds": 12392,
+      "grams": 38.15,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          5.095655369237561,
+          13.686,
+          0.2
+        ],
+        [
+          248.12087799999998,
+          244.70059355775095,
+          5.0
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 390,
+        "Inner wall": 4480,
+        "Outer wall": 2624,
+        "Bottom surface": 6121,
+        "Internal solid infill": 12478,
+        "Top surface": 3816,
+        "Gap infill": 229,
+        "Sparse infill": 13784,
+        "Floating vertical shell": 12,
+        "Bridge": 323
+      },
+      "extrusion_z_plane_count": 31,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate07_QTY1_X1C_PLA_04",
+      "kind": "baseline",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2923.3818359375,
+        "Bridge": 119.82132720947266,
+        "Brim": 115.15190124511719,
+        "Custom": 561.2355346679688,
+        "Flush": 29.0,
+        "Gap infill": 3.922319173812866,
+        "Inner wall": 1184.8018798828125,
+        "Internal solid infill": 2909.488525390625,
+        "Outer wall": 642.7738037109375,
+        "Sparse infill": 364.00396728515625,
+        "Top surface": 3338.617431640625,
+        "Travel": 214.1572265625,
+        "Undefined": 198.261474609375
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/print/Team17_R31-A10_Plate08_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "108671b3b491fc25f915dbc6db818c4bc085a4e2612d6f15cbf3bf5e71ab33f8",
+      "gcode_sha256": "fc628f9bff47f44b90e4aa7415cfe56da3c21174995567918d08d7a3bdbbe7ec",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 6,
+      "print_seconds": 18327,
+      "grams": 84.26,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          244.414,
+          239.599998,
+          4.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Inner wall": 11536,
+        "Outer wall": 2887,
+        "Bottom surface": 3548,
+        "Brim": 1261,
+        "Internal solid infill": 32120,
+        "Top surface": 2392,
+        "Gap infill": 54,
+        "Sparse infill": 125583,
+        "Floating vertical shell": 167,
+        "Bridge": 3220,
+        "Overhang wall": 4
+      },
+      "extrusion_z_plane_count": 25,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate08_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 1801.116943359375,
+        "Bridge": 1813.7822265625,
+        "Brim": 561.3466796875,
+        "Custom": 561.591796875,
+        "Flush": 29.0,
+        "Gap infill": 1.498607873916626,
+        "Inner wall": 1879.87890625,
+        "Internal solid infill": 5401.919921875,
+        "Outer wall": 1472.271728515625,
+        "Overhang wall": 0.08320067822933197,
+        "Sparse infill": 2537.3544921875,
+        "Top surface": 2053.77978515625,
+        "Travel": 224.63931274414062,
+        "Undefined": 209.16400146484375
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/baseline/Team17_R31-A10_Plate08_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "b0393174348dceb4afbcd27a1d22e61fcae36b2607d3c734955f345511ab288f",
+      "gcode_sha256": "d7c5dda18966d8c6c776ff19bab32719cc9dc11ee37bc2675018662ef3b4d927",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 6,
+      "print_seconds": 23228,
+      "grams": 84.26,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          244.414,
+          239.599998,
+          4.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Inner wall": 11536,
+        "Outer wall": 2887,
+        "Bottom surface": 3548,
+        "Brim": 1261,
+        "Internal solid infill": 32120,
+        "Top surface": 2392,
+        "Gap infill": 54,
+        "Sparse infill": 125583,
+        "Floating vertical shell": 167,
+        "Bridge": 3220,
+        "Overhang wall": 4
+      },
+      "extrusion_z_plane_count": 25,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate08_QTY1_X1C_PLA_04",
+      "kind": "baseline",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 1801.116943359375,
+        "Bridge": 1820.6812744140625,
+        "Brim": 561.3466796875,
+        "Custom": 561.7899169921875,
+        "Flush": 29.0,
+        "Gap infill": 1.6031174659729004,
+        "Inner wall": 2790.050537109375,
+        "Internal solid infill": 8681.3115234375,
+        "Outer wall": 1472.8055419921875,
+        "Overhang wall": 0.08320067822933197,
+        "Sparse infill": 3216.347412109375,
+        "Top surface": 2053.89111328125,
+        "Travel": 253.07061767578125,
+        "Undefined": 237.51329040527344
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/print/Team17_R31-A10_Plate09_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "0cb51bf39ccb3ca2aeee39d9f5fd2b072181e031df9db4c11cea55c3719feb1c",
+      "gcode_sha256": "f434c28fe99ba1037d5b45cd4880cc7613c76a0d3e3685375882351059296a91",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 7,
+      "print_seconds": 18975,
+      "grams": 87.99,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          244.414,
+          249.214,
+          4.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Inner wall": 9111,
+        "Outer wall": 2182,
+        "Bottom surface": 3444,
+        "Brim": 1262,
+        "Internal solid infill": 27999,
+        "Top surface": 2354,
+        "Gap infill": 53,
+        "Sparse infill": 127618,
+        "Floating vertical shell": 127,
+        "Bridge": 2784
+      },
+      "extrusion_z_plane_count": 25,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate09_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2064.123779296875,
+        "Bridge": 1951.7548828125,
+        "Brim": 530.7539672851562,
+        "Custom": 561.1602172851562,
+        "Flush": 29.0,
+        "Gap infill": 1.1834490299224854,
+        "Inner wall": 1716.6951904296875,
+        "Internal solid infill": 5751.34033203125,
+        "Outer wall": 1285.7523193359375,
+        "Sparse infill": 2571.204345703125,
+        "Top surface": 2331.052978515625,
+        "Travel": 190.47572326660156,
+        "Undefined": 174.95449829101562
+      },
+      "support_path_count": 0
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A10-full/baseline/Team17_R31-A10_Plate09_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "617a8b52025d7d49490113d3df041f9d8b1de5600c9077f615c732c0689e830c",
+      "gcode_sha256": "eec8d7a30926020e24be8c35d4aae0a57c7c1ca96c7e5fed1ada6e87855011c4",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 7,
+      "print_seconds": 24044,
+      "grams": 87.99,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.686,
+          13.686,
+          0.2
+        ],
+        [
+          244.414,
+          249.214,
+          4.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Inner wall": 9111,
+        "Outer wall": 2182,
+        "Bottom surface": 3444,
+        "Brim": 1262,
+        "Internal solid infill": 27999,
+        "Top surface": 2354,
+        "Gap infill": 53,
+        "Sparse infill": 127618,
+        "Floating vertical shell": 127,
+        "Bridge": 2784
+      },
+      "extrusion_z_plane_count": 25,
+      "physical_validation": false,
+      "code": "Team17_R31-A10_Plate09_QTY1_X1C_PLA_04",
+      "kind": "baseline",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2064.123779296875,
+        "Bridge": 1957.898193359375,
+        "Brim": 530.7539672851562,
+        "Custom": 561.2418212890625,
+        "Flush": 29.0,
+        "Gap infill": 1.2552944421768188,
+        "Inner wall": 2525.315185546875,
+        "Internal solid infill": 9306.150390625,
+        "Outer wall": 1286.1304931640625,
+        "Sparse infill": 3252.11474609375,
+        "Top surface": 2331.144775390625,
+        "Travel": 213.94883728027344,
+        "Undefined": 198.3460693359375
+      },
+      "support_path_count": 0
+    }
+  ],
+  "physical_validation": false,
+  "print_job_sent": false
+}

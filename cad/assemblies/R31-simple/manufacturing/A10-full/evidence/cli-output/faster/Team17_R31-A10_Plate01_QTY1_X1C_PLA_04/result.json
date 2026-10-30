@@ -1,0 +1,184 @@
+{
+    "error_string": "Success.",
+    "export_time": 258,
+    "layer_height": 0.1599999964237213,
+    "plate_index": 0,
+    "prepare_time": 8,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 2996.05419921875,
+                "Bridge": 3641.91552734375,
+                "Brim": 757.1980590820313,
+                "Custom": 562.0923461914063,
+                "Flush": 29.0,
+                "Gap infill": 6.1773457527160645,
+                "Inner wall": 16777.91796875,
+                "Internal solid infill": 10347.2275390625,
+                "Outer wall": 13970.6865234375,
+                "Overhang wall": 0.21567872166633606,
+                "Sparse infill": 4409.01953125,
+                "Top surface": 3277.48291015625,
+                "Travel": 1419.9439697265625,
+                "Undefined": 1404.06787109375
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 289.8075256347656,
+                    "total_used_g": 289.8075256347656
+                }
+            ],
+            "generate_support_material_time": 6,
+            "id": 1,
+            "infill_time": 628,
+            "layer_filament_change": 0,
+            "main_predication": 57584.9296875,
+            "make_perimeters_time": 110,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 180.69998168945313,
+                        "height": 68.0,
+                        "width": 181.60000610351563,
+                        "x": 23.600000381469727,
+                        "y": 18.600000381469727,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "R31-P106",
+                    "triangle_count": 824
+                },
+                {
+                    "bbox": {
+                        "depth": 175.89999389648438,
+                        "height": 11.800000190734863,
+                        "width": 17.0,
+                        "x": 212.40000915527344,
+                        "y": 18.600000381469727,
+                        "z": 4.632568106899271e-09
+                    },
+                    "id": 9,
+                    "name": "R31-P118",
+                    "triangle_count": 788
+                },
+                {
+                    "bbox": {
+                        "depth": 37.999996185302734,
+                        "height": 8.0,
+                        "width": 69.0,
+                        "x": 7.599999904632568,
+                        "y": 206.49998474121094,
+                        "z": 0.0
+                    },
+                    "id": 13,
+                    "name": "R31-P135",
+                    "triangle_count": 44
+                },
+                {
+                    "bbox": {
+                        "depth": 19.999996185302734,
+                        "height": 3.8499999046325684,
+                        "width": 142.0,
+                        "x": 83.80000305175781,
+                        "y": 206.49998474121094,
+                        "z": -2.3162842754942403e-09
+                    },
+                    "id": 17,
+                    "name": "R31-P126",
+                    "triangle_count": 400
+                },
+                {
+                    "bbox": {
+                        "depth": 11.39999771118164,
+                        "height": 15.000300407409668,
+                        "width": 98.0,
+                        "x": 83.80000305175781,
+                        "y": 233.69998168945313,
+                        "z": -3.7048337730993808e-09
+                    },
+                    "id": 21,
+                    "name": "R31-P133",
+                    "triangle_count": 368
+                },
+                {
+                    "bbox": {
+                        "depth": 98.0,
+                        "height": 15.000300407409668,
+                        "width": 11.400003433227539,
+                        "x": 236.60000610351563,
+                        "y": 18.600000381469727,
+                        "z": -3.7048337730993808e-09
+                    },
+                    "id": 25,
+                    "name": "R31-P123",
+                    "triangle_count": 368
+                },
+                {
+                    "bbox": {
+                        "depth": 98.0,
+                        "height": 15.000300407409668,
+                        "width": 11.400003433227539,
+                        "x": 236.60000610351563,
+                        "y": 123.80000305175781,
+                        "z": -3.7048337730993808e-09
+                    },
+                    "id": 29,
+                    "name": "R31-P128",
+                    "triangle_count": 368
+                },
+                {
+                    "bbox": {
+                        "depth": 16.5,
+                        "height": 2.930000066757202,
+                        "width": 12.1899995803833,
+                        "x": 233.0,
+                        "y": 229.0,
+                        "z": -3.3786011766068214e-09
+                    },
+                    "id": 33,
+                    "name": "R31-P129",
+                    "triangle_count": 12
+                },
+                {
+                    "bbox": {
+                        "depth": 12.189997673034668,
+                        "height": 2.930000066757202,
+                        "width": 16.5,
+                        "x": 189.0,
+                        "y": 233.69998168945313,
+                        "z": -3.3786011766068214e-09
+                    },
+                    "id": 37,
+                    "name": "R31-P124",
+                    "triangle_count": 12
+                }
+            ],
+            "sliced_time": 1544,
+            "sliced_time_with_cache": 615,
+            "total_predication": 58189.1171875,
+            "triangle_count": 3184,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 25.0,
+    "upward_compatible_machine": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle"
+    ],
+    "wall_loops": 4
+}
