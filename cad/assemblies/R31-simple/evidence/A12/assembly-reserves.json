@@ -1,0 +1,91 @@
+{
+  "pass_all": true,
+  "checks": [
+    {
+      "name": "S1_leaf_rotation",
+      "hits": []
+    },
+    {
+      "name": "S1_MOTOR_rotation",
+      "hits": []
+    },
+    {
+      "name": "S1_DRUM_rotation",
+      "hits": []
+    },
+    {
+      "name": "S1_IDLER_rotation",
+      "hits": []
+    },
+    {
+      "name": "card_1_withdrawal",
+      "hits": []
+    },
+    {
+      "name": "S2_leaf_rotation",
+      "hits": []
+    },
+    {
+      "name": "S2_MOTOR_rotation",
+      "hits": []
+    },
+    {
+      "name": "S2_DRUM_rotation",
+      "hits": []
+    },
+    {
+      "name": "S2_IDLER_rotation",
+      "hits": []
+    },
+    {
+      "name": "card_2_withdrawal",
+      "hits": []
+    },
+    {
+      "name": "S3_leaf_rotation",
+      "hits": []
+    },
+    {
+      "name": "S3_MOTOR_rotation",
+      "hits": []
+    },
+    {
+      "name": "S3_DRUM_rotation",
+      "hits": []
+    },
+    {
+      "name": "S3_IDLER_rotation",
+      "hits": []
+    },
+    {
+      "name": "card_3_withdrawal",
+      "hits": []
+    },
+    {
+      "name": "panel_1_plug_wire_reserve",
+      "hits": []
+    },
+    {
+      "name": "panel_2_plug_wire_reserve",
+      "hits": []
+    },
+    {
+      "name": "panel_3_plug_wire_reserve",
+      "hits": []
+    },
+    {
+      "name": "panel_4_plug_wire_reserve",
+      "hits": []
+    },
+    {
+      "name": "main-0_vs_panel_harness_reserves",
+      "hits": []
+    },
+    {
+      "name": "mic-0_vs_panel_harness_reserves",
+      "hits": []
+    }
+  ],
+  "physical_validation": false,
+  "limits": "Release tongue excluded from cylindrical sweep; gear tooth timing, bonded joints, actual connectors and RF are untested."
+}

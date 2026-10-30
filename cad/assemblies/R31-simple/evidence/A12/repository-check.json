@@ -1,0 +1,15 @@
+{
+  "repository_check_passed": false,
+  "existing_errors": [
+    "Generated document drift: STATUS.md",
+    "Generated document drift: docs/zh/STATUS.md",
+    "Generated document drift: README.md",
+    "Generated document drift: docs/zh/README.md",
+    "Verification evidence is stale"
+  ],
+  "pcb_input_changes_in_this_iteration": [],
+  "evidence_changed_inputs": [
+    "design input set"
+  ],
+  "scope": "Existing repository-wide PCB evidence is stale; this CAD-only iteration does not rerun or modify electrical verification."
+}

@@ -27,6 +27,14 @@ def run_mode(mode):
   raise RuntimeError('Historical generator disabled: copy the current registry design with revision_copy.begin_revision, then replace bodies in place. Do not append hidden revisions.')
  if mode=='r29_status':
   A.APP.userInterface.messageBox('AgentDock CAD: '+str(CAD)+'\nOpen documents: '+str(A.APP.documents.count)+'\nChoose an explicit operation in cad/operation.txt. No design changed.');return
+ if mode=='r29_r31_compact':
+  load('r31_compact').run(globals());return
+ if mode=='r29_r31_compact_cables':
+  load('r31_compact_cables').run(globals());return
+ if mode=='r29_r31_compact_finalize':
+  load('r31_compact_finalize').run(globals());return
+ if mode=='r29_r31_compact_probe':
+  load('r31_compact_probe').run(globals());return
  if mode=='r29_r31_part_labels':
   load('r31_part_labels').run(globals());return
  if mode=='r29_r31_deep_card':

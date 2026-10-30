@@ -1,0 +1,28 @@
+{
+  "pass_all": true,
+  "routes": [
+    {
+      "id": "main-0",
+      "pass_all": true,
+      "remote_overlap_pairs": [],
+      "nonlocal_pairs_tested": 15827729,
+      "mesh_bad_edges": 0,
+      "mesh_volume_mm3": 630.3267923663731,
+      "metric_error": 7.842023697079981e-10,
+      "min_radius_mm": 2.0
+    },
+    {
+      "id": "mic-0",
+      "pass_all": true,
+      "remote_overlap_pairs": [],
+      "nonlocal_pairs_tested": 1616578,
+      "mesh_bad_edges": 0,
+      "mesh_volume_mm3": 192.29079662755407,
+      "metric_error": 3.5569236445098795e-10,
+      "min_radius_mm": 4.0
+    }
+  ],
+  "routes_mutually_disjoint_bounds": true,
+  "scope": "Conservative patch SAT beyond 3 mm in material coordinates; closed oriented mesh. Does not validate vendor bend radius, engagement, retention, or physical installation.",
+  "physical_validation": false
+}

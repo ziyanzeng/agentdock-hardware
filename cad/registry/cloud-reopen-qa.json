@@ -883,10 +883,83 @@
           "hidden_bodies": []
         }
       }
+    },
+    {
+      "path": "assemblies/R31-simple/native/AgentDock_R31_A12_Compact246.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:KK-vFzqyRaGLgBhvsolh1g",
+      "version": 1,
+      "local_body_count": 2198,
+      "cloud_body_count": 2198,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "455bf3f73e0607852b2d5a93bbbdf35ad694c60534b0c35ad88e195ebfd8d5e1",
+      "local_bytes": 13847730,
+      "mesh_geometry_equal": true,
+      "local_meshes": [
+        {
+          "path": "AD-R31_A12_MAIN_FFC_REFERENCE:1",
+          "name": "\u7f51\u683c\u5b9e\u4f531",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 6698,
+          "triangles": 13392,
+          "geometry_sha256": "b3fdd12a75c173f1bd8b1237b690ce4d409148a6602212c1d54efcbb6b95ea0b"
+        },
+        {
+          "path": "AD-R31_A12_MIC_FFC_REFERENCE:1",
+          "name": "\u7f51\u683c\u5b9e\u4f531",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2240,
+          "triangles": 4476,
+          "geometry_sha256": "09e5062cfa027acfd5e3e1318a756c9ddba0fd0b8d355e7cab40f17678ab9341"
+        }
+      ],
+      "cloud_meshes": [
+        {
+          "path": "AD-R31_A12_MAIN_FFC_REFERENCE:1",
+          "name": "\u7f51\u683c\u5b9e\u4f531",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 6698,
+          "triangles": 13392,
+          "geometry_sha256": "b3fdd12a75c173f1bd8b1237b690ce4d409148a6602212c1d54efcbb6b95ea0b"
+        },
+        {
+          "path": "AD-R31_A12_MIC_FFC_REFERENCE:1",
+          "name": "\u7f51\u683c\u5b9e\u4f531",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2240,
+          "triangles": 4476,
+          "geometry_sha256": "09e5062cfa027acfd5e3e1318a756c9ddba0fd0b8d355e7cab40f17678ab9341"
+        }
+      ],
+      "revision_hygiene": {
+        "local": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 322,
+          "all_occurrences": 913,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        },
+        "cloud": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 322,
+          "all_occurrences": 913,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        }
+      }
     }
   ],
   "preserved_user_documents": [],
   "remaining_documents": 0,
-  "checked_utc": "2026-10-30T03:07:54.635167+00:00",
+  "checked_utc": "2026-10-30T06:19:42.422532+00:00",
   "passed": true
 }

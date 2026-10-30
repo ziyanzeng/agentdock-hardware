@@ -1,29 +1,19 @@
 # Current design map
 
-[中文](DESIGN_MAP.zh-CN.md) · [History](DESIGN_HISTORY.md) · [CAD management](README.md)
+[中文](DESIGN_MAP.zh-CN.md) · [A12 assembly](assemblies/R31-simple/README.md) · [History](DESIGN_HISTORY.md)
 
-Current: **R31 A11** complete-device digital review candidate. [Native model and detailed evidence](assemblies/R31-simple/README.md). PCB upgrade and packaging preceded CAD simplification; the owner has replaced P07 samples with full-device dry assembly. The selected set has 133 parts on nine X1C plates. Older MRS/MDD documents and R30/P05 geometry are historical inputs, not current manufacturing drawings.
+Current: **R31 A12**. The owner requests whole-device dry assembly, with no additional prototype samples.
 
 | Area | Current decision | Remaining qualification |
 |---|---|---|
-| Electronics | R31 Voice A and four 30 × 30 mm commercial-button panels; mainboard/MIC-A unchanged | Assembly, actual harnesses, firmware and powered tests |
-| FFCs | Connectors unchanged; GCT 30-way 152 mm and 10-way 127 mm opposite-face cables selected, one each; route samples checked | Neither ordered; actual engagement, bends, retention, continuity and signals |
-| Shell | 361.6 × 181.6 mm; two integral floor/wall/post halves with short locators and bonded middle seam; four flat covers; Z68–72 cover | Strength, glue choice, warpage and physical fits |
-| Three slot controls | X60/180/300, Y42; PCB bottom Z61.4, top nominally 9 mm below cover; body top 0.505 mm below, released tip 5.195 mm above | Later keycaps must hide PCB/base while clearing full stroke and keeping LEDs visible |
-| Master control | X229, Y42; PCB bottom Z61.4, level with all three slot controls; raised land removed | Later cap and user interaction |
-| Support | Floor columns, horizontal beams, flat vertical plates; locating pins and glue | Bond strength, tall-plate stiffness and alignment |
-| Flip display | 72 leaves and existing drum, 20/24/60 teeth, shafts, bearings and motor axes retained; drum clamp hubs removed; original release tongue retained | Coupled motion, timing, gear mesh, torque and endurance |
-| Hall/index | Original sensor/magnet positions; flat backing/shelf and simple D-bore magnet hub | Actual field/threshold, glue retention and calibration |
-| NFC | Straight guide plates, bottom stop; card 32 × 60 × 3 mm at Z26–86, lifts vertically; Ø26 × 2 mm reader-facing tag recess, 1 mm floor; no installed sticker needed now | Actual tag/reader RF, card fit and retention |
-| Reader/driver | Flat reader backing and driver pads | Real board outline, antenna and adhesive compatibility |
-| Microphone | Front-wall MIC-A and Ø2.5 port X241.8/Z21.5 retained; support opens left | Seals, acoustics and physical FFC routing |
-| LEDs | Three Slot single LEDs plus Master dual LEDs: ROHM SMLMN2WB1CW1 0805, MOSFET drive, 3.3 kΩ | Actual brightness; conservative increment <10 mA fits extension allocation, old whole-device estimate remains unresolved |
-| Current checks | Static changed-part interference, 15 rotary reserves, 3 card/4 cover sweeps, FFC/MIC reserves and 4 panel/harness envelopes pass | Checks are nominal and scoped; supplier internal overlaps and intentional release contact are excluded |
-| Assembly IDs | 46 recessed IDs such as A-1; slot suffixes 1/2/3; 133 parts / 9 plates | Laboratory readability and assembly feedback |
-| Storage | Named local A11 and private Fusion v1, reopened geometry summaries and mesh matched | No manufacturing acceptance implied |
+| Body | 246 × 124 mm; one-piece base, two flat covers, cover Z61, frame top Z115 | Print warpage, glue and physical fit |
+| Controls | Four unchanged R31 PCBs; bottom Z50.4, released tip Z66.195 | Keycaps later; loaded switch operation |
+| NFC | Middle reads from front, outer readers from rear; open antenna-side guides; centered two-shell cards with 0.64 mm skins | Actual tag size and RF performance |
+| Wiring | Right-angle RC522 headers, mating plugs and 8 mm bends included; developed main/MIC FFC routes | Actual connector and cable dimensions, engagement and continuity |
+| Flip assembly | 52 × 20.4 mm leaves with preserved hinges, 74 mm shafts, scaled tooth fields with actual bores retained | Dynamic timing, mesh, fit, torque and wear |
+| Support | Straight columns, beams and plates, integral locators, adhesive | Strength and alignment |
+| Electrical | R31 PCB/LED/latched-button upgrade unchanged; FFC positions on boards and pin meaning unchanged | Physical assembly, current and powered tests |
+| Printing | 128 parts / 41 engraved major pieces / five X1C plates, Generic PLA, 0.4 mm nozzle | Owner prints and reports dry assembly |
+| Storage | A12 local native and private Fusion; registry records actual sync state | Digital records do not imply manufacturing acceptance |
 
-[PCB handoff](../releases/r31-controls-2026-10-29/README.md) contains native projects, fabrication files, BOM variants, harness mapping and actual KiCad visual/check evidence. [A06 interface evidence](assemblies/R31-simple/evidence/A06/), [A07 gears](assemblies/R31-simple/evidence/A07/) and [A08 base](assemblies/R31-simple/evidence/A08/) contains native model identity, preserved construction/check sources, dimensions and actual Fusion views including button section.
-
-P05/P06/P07 and older print packages are withdrawn from current selection. Use the [A11 full print plan](assemblies/R31-simple/manufacturing/A11-labeled/README.md). Keycaps remain deferred; no printer job was sent. Subsequent design work must use a separately named copy of A11 and preserve the digital/physical evidence boundary.
-
-A09 lowers the complete recording/Master panel 6 mm and removes the raised beam land. All four PCB bottoms are Z61.4 and released switch tips Z77.195, projecting 5.195 mm above the cover. PCB sources, FFC connectors and integral base halves remain unchanged.
+[Five-plate instructions and IDs](assemblies/R31-simple/manufacturing/A12-compact/README.md). The existing [FFC selection](../releases/r31-controls-2026-10-29/FFC_SELECTION.md) remains unpurchased. Older assembly coordinates and print selections are historical, including A11. Start any later revision from the registry-selected A12 native.

@@ -4,7 +4,10 @@ import argparse,hashlib,json,sys
 P=Path(__file__).resolve().parents[1]
 a=argparse.ArgumentParser();g=a.add_mutually_exclusive_group(required=True);g.add_argument('--write',action='store_true');g.add_argument('--check',action='store_true');args=a.parse_args()
 manifest=P/'registry/file-manifest.json'
-def eligible(p):return p.is_file() and '__pycache__' not in p.parts and p.suffix not in ('.pyc','.tmp') and p!=manifest and p.name not in ('operation.txt','error.txt','build-status.json')
+def eligible(p):
+ # User-unpacked copies beside their ZIP are not independent maintained inputs.
+ if p.is_relative_to(P/'deliverables') and any((a.parent/(a.name+'.zip')).is_file() for a in p.parents if a!=P):return False
+ return p.is_file() and '__pycache__' not in p.parts and p.suffix not in ('.pyc','.tmp') and p!=manifest and p.name not in ('operation.txt','error.txt','build-status.json')
 def sha(p):
  h=hashlib.sha256()
  with p.open('rb') as f:

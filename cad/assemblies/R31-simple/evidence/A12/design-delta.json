@@ -1,0 +1,3542 @@
+{
+  "external_body_mm": [
+    246,
+    124,
+    115
+  ],
+  "foot_pad_height_mm": 2,
+  "exterior_scale": 0.6803097345132743,
+  "rigid_moves": [
+    {
+      "path": "AD-MP-080_FOOT_1_MATERIAL_TBD:1",
+      "translation_mm": [
+        -6,
+        -6,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-MP-080_FOOT_2_MATERIAL_TBD:1",
+      "translation_mm": [
+        -6,
+        -50,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-MP-080_FOOT_3_MATERIAL_TBD:1",
+      "translation_mm": [
+        -108,
+        -6,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-MP-080_FOOT_4_MATERIAL_TBD:1",
+      "translation_mm": [
+        -108,
+        -50,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-PCB-MAIN_R04_ACTUAL:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-FFC_MAIN_J13_HIROSE_FACTORY:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HEADER_mainboard_J1_WURTH_FACTORY:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HEADER_mainboard_J3_WURTH_FACTORY:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HEADER_mainboard_J4_WURTH_FACTORY:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HEADER_mainboard_J5_WURTH_FACTORY:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HEADER_mainboard_J6_WURTH_FACTORY:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HEADER_mainboard_J7_WURTH_FACTORY:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HEADER_mainboard_J8_WURTH_FACTORY:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HEADER_probe1_J1_WURTH_FACTORY:1",
+      "translation_mm": [
+        -35.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HEADER_probe2_J1_WURTH_FACTORY:1",
+      "translation_mm": [
+        -73.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HEADER_probe3_J1_WURTH_FACTORY:1",
+      "translation_mm": [
+        -111.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-CAP_MAIN_C24_PANASONIC_E_FACTORY:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R1_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R2_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R3_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R4_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R5_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R6_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R7_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R8_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R9_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R10_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R11_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R12_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R13_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R14_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R15_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R16_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R17_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R21_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R22_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R23_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R24_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R25_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R26_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R27_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R28_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R29_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R30_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R31_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R35_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R36_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R37_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R38_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R39_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R40_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R41_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R42_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R43_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R44_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R45_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R46_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R49_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R50_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R51_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R52_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R53_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R54_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R55_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R56_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R57_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R58_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R59_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-RES_mainboard_R60_YAGEO:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-TI_mainboard_U4:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-TI_mainboard_U5:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-TI_mainboard_U7:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-TI_mainboard_U9:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-TI_mainboard_U10:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HALL_TI_FORMED_SLOT1:1",
+      "translation_mm": [
+        -35.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HALL_TI_FORMED_SLOT2:1",
+      "translation_mm": [
+        -73.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-HALL_TI_FORMED_SLOT3:1",
+      "translation_mm": [
+        -111.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-TI14_mainboard_U8:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-TI14_mainboard_U13:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-TI14_mainboard_U14:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C1:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C2:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C3:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C4:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C5:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C6:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C7:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C8:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C9:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C10:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C11:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C15:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C16:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C17:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C18:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C23:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C25:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C26:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C27:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C29:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C30:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C31:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C32:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_mainboard_C40:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_probe1_C1:1",
+      "translation_mm": [
+        -35.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_probe2_C1:1",
+      "translation_mm": [
+        -73.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-KEMET_probe3_C1:1",
+      "translation_mm": [
+        -111.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_SCREW_S1_1:1",
+      "translation_mm": [
+        -3.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_NUT_S1_1:1",
+      "translation_mm": [
+        -3.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_SCREW_S1_2:1",
+      "translation_mm": [
+        -3.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_NUT_S1_2:1",
+      "translation_mm": [
+        -3.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_SCREW_S2_1:1",
+      "translation_mm": [
+        -41.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_NUT_S2_1:1",
+      "translation_mm": [
+        -41.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_SCREW_S2_2:1",
+      "translation_mm": [
+        -41.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_NUT_S2_2:1",
+      "translation_mm": [
+        -41.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_SCREW_S3_1:1",
+      "translation_mm": [
+        -79.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_NUT_S3_1:1",
+      "translation_mm": [
+        -79.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_SCREW_S3_2:1",
+      "translation_mm": [
+        -79.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R18_MOTOR_NUT_S3_2:1",
+      "translation_mm": [
+        -79.15,
+        -33,
+        -5.590881813475384
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_BEARING_L_S1:1",
+      "translation_mm": [
+        -3.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_BEARING_R_S1:1",
+      "translation_mm": [
+        -33.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_L_S1:1",
+      "translation_mm": [
+        -3.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_R_S1:1",
+      "translation_mm": [
+        -33.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_BEARING_L_S2:1",
+      "translation_mm": [
+        -41.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_BEARING_R_S2:1",
+      "translation_mm": [
+        -71.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_L_S2:1",
+      "translation_mm": [
+        -41.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_R_S2:1",
+      "translation_mm": [
+        -71.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_BEARING_L_S3:1",
+      "translation_mm": [
+        -79.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_BEARING_R_S3:1",
+      "translation_mm": [
+        -109.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_L_S3:1",
+      "translation_mm": [
+        -79.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_R_S3:1",
+      "translation_mm": [
+        -109.15,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_IDLER_SCREW_S1:1",
+      "translation_mm": [
+        -3.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_WASHER_FRONT_S1:1",
+      "translation_mm": [
+        -3.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_WASHER_REAR_S1:1",
+      "translation_mm": [
+        -3.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_IDLER_NUT_S1:1",
+      "translation_mm": [
+        -3.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_SLEEVE_S1:1",
+      "translation_mm": [
+        -3.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_IDLER_SCREW_S2:1",
+      "translation_mm": [
+        -41.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_WASHER_FRONT_S2:1",
+      "translation_mm": [
+        -41.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_WASHER_REAR_S2:1",
+      "translation_mm": [
+        -41.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_IDLER_NUT_S2:1",
+      "translation_mm": [
+        -41.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_SLEEVE_S2:1",
+      "translation_mm": [
+        -41.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_IDLER_SCREW_S3:1",
+      "translation_mm": [
+        -79.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_WASHER_FRONT_S3:1",
+      "translation_mm": [
+        -79.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_WASHER_REAR_S3:1",
+      "translation_mm": [
+        -79.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_IDLER_NUT_S3:1",
+      "translation_mm": [
+        -79.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R20_SLEEVE_S3:1",
+      "translation_mm": [
+        -79.15,
+        -38.60960544159299,
+        -9.833290310966554
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A7:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A9:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A12:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A8:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A6:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A5:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A4:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_A1:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B1:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B4:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B5:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B6:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B7:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B8:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B9:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R21_USB_PIN_B12:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-EC-ST23_mainboard_U1:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R25_9098_S1:1",
+      "translation_mm": [
+        -35.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R25_9098_S2:1",
+      "translation_mm": [
+        -73.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R25_9098_S3:1",
+      "translation_mm": [
+        -111.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A15_MIC_ELECTRONICS:1",
+      "translation_mm": [
+        -19.8,
+        -0.4,
+        -1.5
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A15_MIC_EDGE_PAD_227.8_14.2:1",
+      "translation_mm": [
+        -19.8,
+        -0.4,
+        -1.5
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A15_MIC_EDGE_PAD_227.8_26.5:1",
+      "translation_mm": [
+        -19.8,
+        -0.4,
+        -1.5
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A15_MIC_EDGE_PAD_246.8_14.2:1",
+      "translation_mm": [
+        -19.8,
+        -0.4,
+        -1.5
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A15_MIC_EDGE_PAD_246.8_26.5:1",
+      "translation_mm": [
+        -19.8,
+        -0.4,
+        -1.5
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A15_MIC_KEEPER:1",
+      "translation_mm": [
+        -19.8,
+        -0.4,
+        -1.5
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A15_MIC_GASKET_COMPRESSED_REFERENCE:1",
+      "translation_mm": [
+        -19.8,
+        -0.4,
+        -1.5
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A16_HALL_KEEPER_S1:1",
+      "translation_mm": [
+        -35.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A16_HALL_KEEPER_S2:1",
+      "translation_mm": [
+        -73.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A16_HALL_KEEPER_S3:1",
+      "translation_mm": [
+        -111.4,
+        -33,
+        -22.0323238031622
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A21_DRIVER_S1:1",
+      "translation_mm": [
+        -12,
+        -56.25,
+        -4.6
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A21_DRIVER_S2:1",
+      "translation_mm": [
+        -50,
+        -56.25,
+        -4.6
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A21_DRIVER_S3:1",
+      "translation_mm": [
+        -88,
+        -56.25,
+        -4.6
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A25_READER_PCB_S1:1",
+      "translation_mm": [
+        15,
+        -21.72,
+        106
+      ],
+      "rotation": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A25_READER_PCB_S2:1",
+      "translation_mm": [
+        97,
+        -37.6,
+        226
+      ],
+      "rotation": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R30A25_READER_PCB_S3:1",
+      "translation_mm": [
+        159,
+        -21.72,
+        346
+      ],
+      "rotation": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R31_VOICE_A_R31:1",
+      "translation_mm": [
+        0,
+        -1,
+        0
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R31_PANEL_1:1",
+      "translation_mm": [
+        -19,
+        -12,
+        -11
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R31_PANEL_2:1",
+      "translation_mm": [
+        -57,
+        -12,
+        -11
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R31_PANEL_3:1",
+      "translation_mm": [
+        -95,
+        -12,
+        -11
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    },
+    {
+      "path": "AD-R31_PANEL_4:1",
+      "translation_mm": [
+        -65,
+        -12,
+        -11
+      ],
+      "rotation": null,
+      "direct_body_volumes_unchanged": true
+    }
+  ],
+  "leaves": [
+    {
+      "path": "AD-R31_A12_S1_flap_24_09 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_10 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_11 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_12 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_13 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_14 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_15 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_16 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_17 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_18 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_19 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_20 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_21 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_22 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_23 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_24 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_25 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_26 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_27 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_28 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_29 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_30 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_31 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S1_flap_24_32 (4):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_09 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_10 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_11 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_12 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_13 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_14 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_15 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_16 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_17 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_18 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_19 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_20 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_21 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_22 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_23 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_24 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_25 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_26 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_27 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_28 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_29 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_30 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_31 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S2_flap_24_32 (5):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_09 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_10 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_11 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_12 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_13 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_14 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_15 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_16 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_17 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_18 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_19 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_20 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_21 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_22 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_23 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_24 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_25 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_26 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_27 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_28 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_29 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_30 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_31 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    },
+    {
+      "path": "AD-R31_A12_S3_flap_24_32 (6):1",
+      "hinge_radius_mm": 6.5,
+      "width_mm": 52,
+      "height_mm": 20.4,
+      "thickness_mm": 0.5
+    }
+  ],
+  "labels": [
+    {
+      "code": "A-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "placement_mm": [
+        0.65,
+        118.72,
+        0.0
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "B-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        96.65,
+        66.72,
+        61.00000000000001
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "B-2",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        0.4,
+        118.96999999999998,
+        61.00000000000001
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "C-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "placement_mm": [
+        3.650000000000007,
+        30.720000000000002,
+        -40.4
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "D-1",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        70.65,
+        106.72,
+        12.0
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "E-1",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        78.65,
+        106.72,
+        68.55
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "F-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        12.399999999999997,
+        78.66999999999999,
+        8.0
+      ],
+      "cell_mm": 0.55,
+      "depth_mm": 0.4,
+      "width_mm": 7.23,
+      "height_mm": 3.9300000000000006
+    },
+    {
+      "code": "G-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        5.05,
+        91.22,
+        115.0
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "P-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        69.14999999999999,
+        113.62,
+        100.39767619683779
+      ],
+      "cell_mm": 0.6,
+      "depth_mm": 0.4,
+      "width_mm": 7.88,
+      "height_mm": 4.28
+    },
+    {
+      "code": "H-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        22.649999999999995,
+        51.71999999999999,
+        -62.800000000000004
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "K-1A",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        25.649999999999995,
+        68.41999999999999,
+        -64.99999999999999
+      ],
+      "cell_mm": 0.55,
+      "depth_mm": 0.4,
+      "width_mm": 10.530000000000001,
+      "height_mm": 3.9300000000000006
+    },
+    {
+      "code": "K-1B",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        25.649999999999995,
+        68.41999999999999,
+        68.28
+      ],
+      "cell_mm": 0.55,
+      "depth_mm": 0.4,
+      "width_mm": 10.530000000000001,
+      "height_mm": 3.9300000000000006
+    },
+    {
+      "code": "L-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        22.649999999999995,
+        51.72,
+        72.48
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "M-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "placement_mm": [
+        32.4,
+        113.22,
+        -3.0000000000000004
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "D-2",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        70.65,
+        106.72,
+        94.0
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "E-2",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        78.65,
+        106.72,
+        150.55
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "F-2",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        94.4,
+        78.66999999999999,
+        8.0
+      ],
+      "cell_mm": 0.55,
+      "depth_mm": 0.4,
+      "width_mm": 7.23,
+      "height_mm": 3.9300000000000006
+    },
+    {
+      "code": "G-2",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        87.05000000000001,
+        91.22,
+        115.0
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "P-2",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        151.15,
+        113.62,
+        100.39767619683779
+      ],
+      "cell_mm": 0.6,
+      "depth_mm": 0.4,
+      "width_mm": 7.88,
+      "height_mm": 4.28
+    },
+    {
+      "code": "H-2",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        104.65,
+        51.71999999999999,
+        59.48
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "K-2A",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        107.65000000000002,
+        68.41999999999999,
+        -54.0
+      ],
+      "cell_mm": 0.55,
+      "depth_mm": 0.4,
+      "width_mm": 10.530000000000001,
+      "height_mm": 3.9300000000000006
+    },
+    {
+      "code": "K-2B",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        107.65000000000002,
+        68.41999999999999,
+        57.28
+      ],
+      "cell_mm": 0.55,
+      "depth_mm": 0.4,
+      "width_mm": 10.530000000000001,
+      "height_mm": 3.9300000000000006
+    },
+    {
+      "code": "L-2",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        104.65,
+        51.72,
+        -49.8
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "M-2",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "placement_mm": [
+        114.4,
+        113.22,
+        -3.0000000000000004
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "D-3",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        70.65,
+        106.72,
+        176.0
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "E-3",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        78.65,
+        106.72,
+        232.54999999999998
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "F-3",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        176.39999999999998,
+        78.66999999999999,
+        8.0
+      ],
+      "cell_mm": 0.55,
+      "depth_mm": 0.4,
+      "width_mm": 7.23,
+      "height_mm": 3.9300000000000006
+    },
+    {
+      "code": "G-3",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        169.05000000000004,
+        91.22,
+        115.0
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "P-3",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "placement_mm": [
+        233.15,
+        113.62,
+        100.39767619683779
+      ],
+      "cell_mm": 0.6,
+      "depth_mm": 0.4,
+      "width_mm": 7.88,
+      "height_mm": 4.28
+    },
+    {
+      "code": "H-3",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        186.65,
+        51.71999999999999,
+        -62.800000000000004
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "K-3A",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        189.65,
+        68.41999999999999,
+        -64.99999999999999
+      ],
+      "cell_mm": 0.55,
+      "depth_mm": 0.4,
+      "width_mm": 10.530000000000001,
+      "height_mm": 3.9300000000000006
+    },
+    {
+      "code": "K-3B",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        189.65,
+        68.41999999999999,
+        68.28
+      ],
+      "cell_mm": 0.55,
+      "depth_mm": 0.4,
+      "width_mm": 10.530000000000001,
+      "height_mm": 3.9300000000000006
+    },
+    {
+      "code": "L-3",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        186.65,
+        51.72,
+        72.48
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "M-3",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "placement_mm": [
+        196.4,
+        113.22,
+        -3.0000000000000004
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "T-1",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        85.56202754745374,
+        67.96202754745374,
+        5.974895623377543
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "T-2",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        85.56202754745374,
+        67.96202754745374,
+        87.97489562337753
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    },
+    {
+      "code": "T-3",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        85.56202754745374,
+        67.96202754745374,
+        169.97489562337748
+      ],
+      "cell_mm": 0.65,
+      "depth_mm": 0.4,
+      "width_mm": 8.530000000000001,
+      "height_mm": 4.63
+    }
+  ],
+  "removed": [
+    "AD-MA-105_COMPACT_FLIP_SLOT1:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT2:1",
+    "AD-MA-105_COMPACT_FLIP_SLOT3:1",
+    "AD-R30A34_BASE_R:1",
+    "AD-R30A29_FRONT_R:1",
+    "AD-R30A14_REAR_R:1",
+    "AD-R31_CONTROL_BEAM_2:1",
+    "AD-R31_CONTROL_BEAM_GLUE_SPLICE:1",
+    "AD-R31_NFC_FRONT_PLATE_1:1",
+    "AD-R31_NFC_FRONT_PLATE_2:1",
+    "AD-R31_NFC_FRONT_PLATE_3:1",
+    "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1"
+  ],
+  "gear_module_mm": 0.6803097345132743,
+  "gear_teeth": [
+    20,
+    24,
+    60
+  ],
+  "shaft_cut_length_mm": 74,
+  "nfc_card_mm": [
+    32,
+    42,
+    3.28
+  ],
+  "nfc_pocket_mm": [
+    26,
+    2
+  ],
+  "FFC_routes_complete": true,
+  "physical_validation": false
+}

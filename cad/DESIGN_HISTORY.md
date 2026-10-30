@@ -2,9 +2,13 @@
 
 [完整中文版](DESIGN_HISTORY.zh-CN.md) · Reconstructed from preserved files on **2026-10-26**. Revision order is established by the named archives and addenda; this is not a fabricated cloud-version or timestamp history.
 
-## Current branch of the design
+## 2026-10-30: A12 current iteration
 
-**R31 A11 is the current complete-device digital review candidate. LED/commercial-latching-button PCBs were completed and packaged first; CAD then changed to straight columns, beams and plates. All four control boards now share the recessed height. Keycaps are deferred. P05/P06 and older print selections are withdrawn; no new prototype was released.**
+A12 reduces length to 246 mm, restores a one-piece base, raises the straight frames, staggers horizontal RC522 reading sides, and centers the NFC tag in two bonded card shells. The 128-part set occupies five plates. A11 and earlier dimensions, counts and print selections below are historical. See the [current design map](DESIGN_MAP.md).
+
+## Previous A11 design branch
+
+**R31 A11 was the previous complete-device digital review candidate. LED/commercial-latching-button PCBs were completed and packaged first; CAD then changed to straight columns, beams and plates. All four control boards now share the recessed height. Keycaps are deferred. P05/P06 and older print selections are withdrawn; no new prototype was released.**
 
 Original MRS/MDD files, the old website and the revision descriptions below are preserved history, not current manufacturing drawings. Start at the [design map](DESIGN_MAP.md) and [R31 A11](assemblies/R31-simple/README.md).
 
