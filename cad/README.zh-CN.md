@@ -2,13 +2,13 @@
 
 [English](README.md)
 
-**当前：R31 A10，NFC 深槽与整机打印套件。** 先在 KiCad 完成 LED／现成自锁按钮 PCB 升级和视觉检查，再接入整机 Fusion 装配。四块控制 PCB 现已处于相同下沉高度，键帽留待后续设计。当前选择 133 件、9 盘 X1 Carbon 整机打印，用于不装电子器件的模拟装配；P07 小样已按用户要求撤回。
+**当前：R31 A11，装配凹字编号与整机打印套件。** 先在 KiCad 完成 LED／现成自锁按钮 PCB 升级和视觉检查，再接入整机 Fusion 装配。四块控制 PCB 现已处于相同下沉高度，键帽留待后续设计。当前选择 133 件、9 盘 X1 Carbon 整机打印，用于不装电子器件的模拟装配；P07 小样已按用户要求撤回。
 
 | 用途 | 当前记录 |
 |---|---|
-| 整机、尺寸及检查 | [R31 A10](assemblies/R31-simple/README.zh-CN.md) |
-| Fusion 原生文件 | [A10 F3D](assemblies/R31-simple/native/AgentDock_R31_A10_DeepNFCCards.f3d) |
-| 整机打印包 | [A10：9盘](assemblies/R31-simple/manufacturing/A10-full/README.zh-CN.md) |
+| 整机、尺寸及检查 | [R31 A11](assemblies/R31-simple/README.zh-CN.md) |
+| Fusion 原生文件 | [A11 F3D](assemblies/R31-simple/native/AgentDock_R31_A11_AssemblyLabels.f3d) |
+| 整机打印包 | [A11：9盘](assemblies/R31-simple/manufacturing/A11-labeled/README.zh-CN.md) |
 | 给用户转发 TA 的 PCB 包 | [R31 交付](../releases/r31-controls-2026-10-29/README.zh-CN.md) |
 | 当前接口与待办 | [设计地图](DESIGN_MAP.zh-CN.md) |
 | 修订原因与旧方向 | [设计历史](DESIGN_HISTORY.zh-CN.md) |
@@ -24,7 +24,7 @@ P05 因实物反馈不佳撤回；P06 仅保留为初步研究，不是当前 pr
 
 ## 原生文件与同步
 
-每个维护版本单独保存到本地和现有私有 **AgentDock → CAD Review** Fusion 项目。遵守[同步规则](SYNC_POLICY.zh-CN.md)，确认云端处理完成并重开当前版本。A10 云端 v1 已重开，可见实体摘要及继承网格与本地一致，无隐藏旧装配。[云端检查](registry/cloud-reopen-qa.json)明确摘要一致不等于精确拓扑等价证明。
+每个维护版本单独保存到本地和现有私有 **AgentDock → CAD Review** Fusion 项目。遵守[同步规则](SYNC_POLICY.zh-CN.md)，确认云端处理完成并重开当前版本。A11 云端 v1 已重开，可见实体摘要及继承网格与本地一致，无隐藏旧装配。[云端检查](registry/cloud-reopen-qa.json)明确摘要一致不等于精确拓扑等价证明。
 
 下一轮用 `revision_copy.py` 新建命名副本，不得追加旧装配再隐藏。只开当前所需文件，保留用户编辑，导出／核验后关闭。A06 及更早构建快照是执行历史，不是覆盖当前文件的命令。模型是可编辑直接 B-Rep，不是完全参数约束的时间线。
 
@@ -36,4 +36,6 @@ A08 底座恢复为左右两个一体半壳，底板、侧壁及按钮直柱一�
 
 A09 将录音／总控面板整体下移 6 mm，并删除右横梁垫高台。四块 PCB 底面均 Z61.4，释放按钮顶部均 Z77.195，顶盖上露出 5.195 mm。现有 PCB、FFC 连接器及左右一体底座保持。
 
-A10 三张 NFC 卡均改 Ø26×2 mm 深槽，朝读卡器侧开口，剩余底厚1 mm；其他几何保持。[整机打印计划](assemblies/R31-simple/manufacturing/A10-full/README.zh-CN.md)取代 P07：9盘、133件、1020.60 g，预计62小时20分48秒；同排版旧速度为78小时41分04秒，Generic PLA 温和提速缩短20.76%。没有发送打印任务。
+A11 在 46 个大件上增加 0.4 mm 深的字母－数字凹字；同类槽位件数字 1／2／3 对应从正面看左／中／右。外廓、定位结构、四键齐平高度、PCB／FFC 和 NFC 2 mm 深坑保持。87 件保持原网格（72 片薄翻片及 15 个较小传动件）。整套仍为 133 件／9 盘，预计62小时39分50秒／1021.76 g；相对 A10 仅增加19分02秒。所有切片支撑路径和警告为零；本地及私有 Fusion v1 已重开，未进行实物验收或发送打印任务。
+
+[装配编号与盘号对照](assemblies/R31-simple/manufacturing/A11-labeled/ASSEMBLY_IDS.zh-CN.md)。

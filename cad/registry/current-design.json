@@ -1,9 +1,9 @@
 {
-  "revision": "R31-A10",
-  "assembly_native": "assemblies/R31-simple/native/AgentDock_R31_A10_DeepNFCCards.f3d",
-  "assembly_sha256": "6594c65fc20bda44c3d3ffc8c8da62016000642877688201092e154e9aa42aab",
+  "revision": "R31-A11",
+  "assembly_native": "assemblies/R31-simple/native/AgentDock_R31_A11_AssemblyLabels.f3d",
+  "assembly_sha256": "51ef766e71a9079514bb511bf1f9c9ce3812beb7beb934e5286085128261d7af",
   "assembly_status": "full_print_set_prepared_for_owner_laboratory_dry_assembly",
-  "inventory": "assemblies/R31-simple/evidence/A10/output-inventory.json",
+  "inventory": "assemblies/R31-simple/evidence/A11/output-inventory.json",
   "conditional_print_package": "deliverables/AgentDock_P05_A43_X1C_PLA_04.zip",
   "whole_objective_complete": false,
   "physical_validation": false,
@@ -12,7 +12,7 @@
     "Physical fit, bonding, flip dynamics, current, RF/audio and complete harness qualification remain open",
     "A07 D-bore gear fit, bonded axial retention and torque/creep qualification"
   ],
-  "geometry_baseline": "R31-A10",
+  "geometry_baseline": "R31-A11",
   "history_policy": "current_geometry_only_external_revision_archives",
   "allowed_hidden_references": [],
   "conditional_mount_trial_package": "deliverables/AgentDock_P02_A37_P1S_PLA_04.zip",
@@ -25,15 +25,14 @@
   "design_work_policy": "PCB_upgrade_and_TA_package_first_then_full_CAD_simplification_no_prototypes_before_completion",
   "review": "assemblies/R31-simple/README.md",
   "school_printer": "Bambu Lab X1 Carbon",
-  "print_selection": "assemblies/R31-simple/manufacturing/A10-full/README.md",
+  "print_selection": "assemblies/R31-simple/manufacturing/A11-labeled/README.md",
   "conditional_mount_trial_package_status": "historical_P1S_not_selected",
   "selected_print_summary": {
     "plate_count": 9,
     "part_count": 133,
-    "print_seconds": 224448,
-    "baseline_seconds": 283264,
-    "time_reduction_percent": 20.76,
-    "grams": 1020.6,
+    "engraved_part_count": 46,
+    "print_seconds": 225590,
+    "grams": 1021.76,
     "support_path_count": 0,
     "warning_count": 0,
     "physical_validation": false,
@@ -52,7 +51,7 @@
   "deferred_keycap_work": true,
   "new_prototype_released": false,
   "shell_process_study_status": "historical_R30_not_current_R31_print_instruction",
-  "manufacturing_review": "assemblies/R31-simple/manufacturing/A10-full/evidence/packing.json",
+  "manufacturing_review": "assemblies/R31-simple/manufacturing/A11-labeled/evidence/packing.json",
   "base_policy": "two_integral_halves_floor_walls_posts_short_locators_and_bonded_middle_seam",
   "control_height_policy": "all_four_PCB_bottoms_Z61.4_switch_tips_Z77.195",
   "ffc_selection": "../releases/r31-controls-2026-10-29/ffc-selection.json",
@@ -70,14 +69,15 @@
     "depth_mm": 2,
     "remaining_floor_mm": 1
   },
+  "selected_print_package": "deliverables/Team17_R31-A11_Labeled_FullAssembly_QTY1set_9Plates_X1C_PLA_04.zip",
+  "selected_print_package_sha256": "c1db06e899076bb0b37c919ee7adc3c17475ee3a8d0a7d81c5493339ca1c144a",
+  "assembly_id_guide": "assemblies/R31-simple/manufacturing/A11-labeled/ASSEMBLY_IDS.md",
   "current_cloud_verified": {
-    "file_id": "urn:adsk.wipprod:dm.lineage:JrKxEVjpQKiMy8fMQbG5FQ",
+    "file_id": "urn:adsk.wipprod:dm.lineage:N9EBiI_dQJ2aFcclCIgrSQ",
     "version": 1,
     "visible_geometry_summary_equal": true,
     "mesh_geometry_equal": true,
     "hidden_geometry": false,
     "record": "registry/cloud-reopen-qa.json"
-  },
-  "selected_print_package": "deliverables/Team17_R31-A10_FullAssembly_QTY1set_9Plates_X1C_PLA_04.zip",
-  "selected_print_package_sha256": "d4ed93d1655e7680a6981ea96b6ae785cbef1c53a2bb3fa000da8af1d6066011"
+  }
 }

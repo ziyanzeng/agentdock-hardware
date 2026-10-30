@@ -1,10 +1,10 @@
-# R31 A10 — deep NFC pockets and full-device printing
+# R31 A11 — assembly IDs and complete-device printing
 
-[中文](README.zh-CN.md) · [Native Fusion](native/AgentDock_R31_A10_DeepNFCCards.f3d) · [PCB handoff](../../../releases/r31-controls-2026-10-29/README.md) · [Private cloud index](../../CLOUD_INDEX.md)
+[中文](README.zh-CN.md) · [Native Fusion](native/AgentDock_R31_A11_AssemblyLabels.f3d) · [PCB handoff](../../../releases/r31-controls-2026-10-29/README.md) · [Private cloud index](../../CLOUD_INDEX.md)
 
-A10 is the current complete-device **digital design and full print selection**. The R31 LED/latching-switch PCB package was completed first in KiCad; the whole CAD assembly then adopted those saved STEP interfaces. Three slot boards were subsequently lowered another 6 mm; A09 also lowers the Master PCB 6 mm so all four controls are level. A10 adds a Ø26 × 2 mm reader-facing pocket to each NFC card, leaving a 1 mm floor. All other geometry is unchanged. The owner withdrew P07 samples and selected whole-device dry assembly without electronics. [Nine-plate print set and instructions](manufacturing/A10-full/README.md). No printer job, keycap, order or physical acceptance is included.
+A11 is the current digital assembly and full print selection. A09 leveled all four controls; A10 deepened the three NFC pockets to 2 mm. A11 adds physical alphanumeric IDs to the major printed parts. [Nine-plate files](manufacturing/A11-labeled/README.md) · [Assembly ID key](manufacturing/A11-labeled/ASSEMBLY_IDS.md).
 
-![Actual Fusion assembly](evidence/A10/assembly-iso.png)
+![Actual Fusion assembly](evidence/A11/assembly-iso.png)
 
 A08 corrects excessive fragmentation of the base. The complete 361.6 × 181.6 mm footprint exceeds the X1 Carbon 256 × 256 mm bed, so the base has only **two integral halves**. Each combines its floor, three walls, PCB standoffs and control posts. Two short floor-edge bumps locate the middle seam for bonding. The old underside splice is removed. Left/right print envelopes are 182.9 × 181.6 × 68 mm and 180.7 × 181.6 × 68 mm. Both upright local slices generate zero support paths.
 
@@ -81,4 +81,4 @@ A01 exposed plate/motor, column/leaf and magnet-cap collisions. A02 corrected st
 
 A09 [FFC selection](../../../releases/r31-controls-2026-10-29/FFC_SELECTION.md) specifies GCT 30-way 152 mm and 10-way 127 mm cables, one each. H04 records the new main-route native clearance and self-clearance study; both cables remain unpurchased and physically unqualified.
 
-P07 is preserved as withdrawn history. A10 local/private Fusion v1 reopened with matching solid summaries and mesh; no hidden history. Its [full print set](manufacturing/A10-full/README.md) contains 133 parts on nine plates, all with zero generated support paths and no slice warnings. Predicted total is 62 h 20 min 48 s / 1020.60 g with Generic PLA and the preserved 8 mm³/s flow cap. The same packed geometry at old speeds takes 78 h 41 min 04 s (a 20.76% reduction in the selected profile). Actual quality and dry assembly will be assessed by the owner in the laboratory.
+A11 adds 0.4 mm recessed alphanumeric IDs to 46 major pieces. Slot suffixes 1/2/3 mean left/middle/right when viewed from the front. Outer envelopes, locating geometry, four-button level, PCB/FFC interfaces and 2 mm NFC pockets remain. The other 87 meshes are unchanged (72 thin leaves and 15 smaller drivetrain pieces). The complete set still has 133 parts on nine plates: 62 h 39 min 50 s / 1021.76 g predicted, 19 min 02 s more than A10. All slices have zero support paths and warnings. Local and private Fusion v1 reopened successfully; no physical acceptance or print job is recorded.

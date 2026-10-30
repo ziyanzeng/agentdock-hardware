@@ -1,10 +1,10 @@
-# R31 A10 — NFC 深槽与整机打印
+# R31 A11 — 装配编号与整机打印
 
-[English](README.md) · [Fusion 原生文件](native/AgentDock_R31_A10_DeepNFCCards.f3d) · [PCB 交付包](../../../releases/r31-controls-2026-10-29/README.zh-CN.md) · [私有云索引](../../CLOUD_INDEX.zh-CN.md)
+[English](README.md) · [Fusion 原生文件](native/AgentDock_R31_A11_AssemblyLabels.f3d) · [PCB 交付包](../../../releases/r31-controls-2026-10-29/README.zh-CN.md) · [私有云索引](../../CLOUD_INDEX.zh-CN.md)
 
-A10 是当前整机**数字设计与整套打印选择**。先在 KiCad 完成 LED／自锁按钮 PCB 及交付包，再用已保存的 STEP 接口修改整机 CAD；随后按用户要求，将三个槽位的按钮 PCB 再下沉 6 mm；A09 再将 Master PCB 下移 6 mm，四键齐平。A10 三张 NFC 卡均增加朝读卡器侧的 Ø26×2 mm 深槽，底厚1 mm，其他几何不变。用户已撤回 P07 小样，改为不装电子器件的整机模拟装配。[9盘打印文件及说明](manufacturing/A10-full/README.zh-CN.md)。没有发送打印任务、增加键帽、下单或宣称实物验收。
+A11 是当前整机数字设计与打印选择。A09 已将四个按钮调齐平，A10 已将三张 NFC 卡圆坑加深至 2 mm；A11 继续增加主要零件的字母－数字实体编号。[9盘打印文件](manufacturing/A11-labeled/README.zh-CN.md) · [装配编号对照](manufacturing/A11-labeled/ASSEMBLY_IDS.zh-CN.md)。
 
-![Fusion 实际整机视图](evidence/A10/assembly-iso.png)
+![Fusion 实际整机视图](evidence/A11/assembly-iso.png)
 
 A08 纠正底座拆分过多的问题。整机底座 361.6×181.6 mm 超出 X1 Carbon 的 256×256 mm 平面范围，因此只保留**左右两个一体半壳**；每半包含底板、三面侧壁、PCB 支柱及按钮直柱。中缝用两个短底缘凸点定位后粘接，删除底部独立拼板。左右打印外廓分别为 182.9×181.6×68 mm、180.7×181.6×68 mm，正放切片均未生成支撑路径。
 
@@ -81,4 +81,4 @@ A01 暴露电机侧板、翻片立柱和磁铁盖片干涉；A02 清除静态干
 
 A09 [FFC 选型](../../../releases/r31-controls-2026-10-29/FFC_SELECTION.zh-CN.md)选用 GCT 30 芯 152 mm 与 10 芯 127 mm，各 1 条。H04 记录新的主板线原生结构间隙及自交研究；两条线均未采购或实测。
 
-P07 作为撤回历史保留。A10 本地／私有 Fusion v1 重开实体摘要及网格一致，无隐藏历史。[整机打印套件](manufacturing/A10-full/README.zh-CN.md)共133件、9盘，实际切片支撑路径及警告均为零；Generic PLA 保留8 mm³/s流量上限，预计62小时20分48秒／1020.60 g。同排版旧速度为78小时41分04秒，提速缩短20.76%。实物成形及模拟装配由用户在实验室完成。
+A11 在 46 个大件上增加 0.4 mm 深的字母－数字凹字；同类槽位件数字 1／2／3 对应从正面看左／中／右。外廓、定位结构、四键齐平高度、PCB／FFC 和 NFC 2 mm 深坑保持。87 件保持原网格（72 片薄翻片及 15 个较小传动件）。整套仍为 133 件／9 盘，预计62小时39分50秒／1021.76 g；相对 A10 仅增加19分02秒。所有切片支撑路径和警告为零；本地及私有 Fusion v1 已重开，未进行实物验收或发送打印任务。

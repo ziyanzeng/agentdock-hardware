@@ -1,8 +1,8 @@
-# A10 per-part manufacturing review
+# A11 per-part manufacturing review
 
 [中文](MANUFACTURING_REVIEW.zh-CN.md)
 
-See the [A10 nine-plate plan](manufacturing/A10-full/README.md) for current packing, card geometry and slices. The detailed orientation table below preserves A09 provenance; only three cards change to Ø26 × 2 mm pocket-up recesses with 1 mm floors. Current file/hash identities are in A10 parts.csv and packing.json.
+Use the [A11 nine-plate labeled set](manufacturing/A11-labeled/README.md). All A10 print orientations and placements are retained; 46 meshes gain shallow recessed IDs and 87 remain byte-identical. The table below retains A09 orientation provenance; current mesh hashes and ID mappings are in A11 parts.csv, packing.json and ASSEMBLY_IDS.md.
 
 The 133 current printed bodies are individually mapped below to Fusion identities, selected orientation and actual slice representatives. Unchanged bodies inherit A06 records; idlers lie flat, A07 replaces three drum gears, and A08 replaces two bases and removes ten independent members. All current orientations have zero generated Support paths. Bridge paths are not support; slicing does not prove bridge quality, dimensional fit or load capacity.
 

@@ -119,12 +119,12 @@ def patch_project(path,leaf_ids):
  with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED) as z:
   for n,v in files.items():z.writestr(n,v)
 
-def slice_all():
+def slice_all(kinds=('project','faster','baseline')):
  packing=json.loads((OUT/'evidence/packing.json').read_text());leaves={p['id'] for p in packing['parts'] if p['brim_mm']==0}
  commands=[];results=[]
  for b in packing['plates']:
   code=b['code']
-  for kind in ('project','faster','baseline'):
+  for kind in kinds:
    folder=OUT/'evidence/cli-output'/kind/code;folder.mkdir(parents=True,exist_ok=True)
    profile='baseline' if kind=='baseline' else 'faster';filename=code+('.3mf' if kind=='project' else '.gcode.3mf')
    source=OUT/'plates'/(code+'.3mf') if kind=='project' else OUT/'projects'/(code+'.3mf')
@@ -145,7 +145,7 @@ def slice_all():
    assert review['support_path_count']==0 and not review['warnings'],review['warnings']
    results.append(review);put('toolpath-qa.json',{'plates':results,'physical_validation':False})
    print(code,kind,review['grams'],'g',review['print_seconds'],'s',flush=True)
- assert len(results)==2*len(packing['plates'])
+ assert len(results)==sum(kind!='project' for kind in kinds)*len(packing['plates'])
  put('toolpath-qa.json',{'pass':True,'plates':results,'physical_validation':False,'print_job_sent':False})
 
 if __name__=='__main__':

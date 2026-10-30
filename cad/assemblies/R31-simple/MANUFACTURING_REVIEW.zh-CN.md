@@ -1,8 +1,8 @@
-# A10 逐件制造审阅
+# A11 逐件制造审阅
 
 [English](MANUFACTURING_REVIEW.md)
 
-当前整机排版、卡片新几何及切片见 [A10九盘计划](manufacturing/A10-full/README.zh-CN.md)。下方逐件方向表保留 A09 来源；仅三张卡片改为 Ø26×2 mm 深槽、底厚1 mm，凹面朝上，当前文件／哈希以 A10 的 parts.csv 和 packing.json 为准。
+当前选择为 [A11九盘编号版](manufacturing/A11-labeled/README.zh-CN.md)。沿用 A10 全部打印方向与盘内位置，46 件增加浅凹字；其他87件网格一致。下表保留 A09 的方向来源，当前模型／哈希／编号以 A11 的 parts.csv、packing.json 及 ASSEMBLY_IDS.zh-CN.md 为准。
 
 当前 133 个打印实体；下表逐一对应 Fusion 实体、已选方向和实际切片代表。几何未变的件继承 A06 记录，惰轮改平放，A07 更新三只大齿轮，A08 替换两个底座并删去十个独立件。全部当前方向都未生成 Support 类型路径。桥接路径不等于支撑，切片没有证明桥接质量、尺寸配合或受力。
 

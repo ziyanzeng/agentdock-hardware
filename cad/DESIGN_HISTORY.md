@@ -4,9 +4,9 @@
 
 ## Current branch of the design
 
-**R31 A09 is the current complete-device digital review candidate. LED/commercial-latching-button PCBs were completed and packaged first; CAD then changed to straight columns, beams and plates. All four control boards now share the recessed height. Keycaps are deferred. P05/P06 and older print selections are withdrawn; no new prototype was released.**
+**R31 A11 is the current complete-device digital review candidate. LED/commercial-latching-button PCBs were completed and packaged first; CAD then changed to straight columns, beams and plates. All four control boards now share the recessed height. Keycaps are deferred. P05/P06 and older print selections are withdrawn; no new prototype was released.**
 
-Original MRS/MDD files, the old website and the revision descriptions below are preserved history, not current manufacturing drawings. Start at the [design map](DESIGN_MAP.md) and [R31 A09](assemblies/R31-simple/README.md).
+Original MRS/MDD files, the old website and the revision descriptions below are preserved history, not current manufacturing drawings. Start at the [design map](DESIGN_MAP.md) and [R31 A11](assemblies/R31-simple/README.md).
 
 A07 removes outer drum-gear clamp hubs and six fasteners while preserving teeth and inner bearing necks. The owner then rejected a base assembled from separate plates. A08 restores two integral floor/wall/post halves, located by two short bumps and bonded along the middle seam, removing ten printed pieces. The 361.6 × 181.6 mm whole base exceeds the X1C bed; each half fits.
 
@@ -237,3 +237,7 @@ A09 lowers the complete recording/Master panel 6 mm and removes the raised beam 
 The owner cancels fit samples and requests whole-device printing for dry assembly without electronics, using Generic PLA of unknown brand. A10 separately copies A09 and cuts three Ø26 × 2 mm reader-facing tag recesses, with 1 mm remaining floors; card envelopes and every other body/mesh remain unchanged. A dirty A09 session was preserved independently before its geometry was compared. A10 local and private Fusion v1 reopened with matching solid summaries/mesh and no hidden historical assembly.
 
 Nine X1C/0.4 mm/Textured PEI plates contain all 133 printed parts exactly once. Four hundred packing trials reserve brim margins, the cutter region and the front calibration strip; nine is the rectangular-clearance area lower bound under these selected orientations. Actual native Bambu views prompted correction of an earlier front-strip layout before delivery. Final slices produce zero support paths and no warnings. Moderate inner/infill/travel acceleration increases retain exterior/first-layer/bridge speeds, cooling and an 8 mm³/s flow limit: 224448 s / 1020.60 g versus 283264 s with old speeds, a 20.76% reduction. No remote job, purchase or physical pass occurred. [Selected handoff](assemblies/R31-simple/manufacturing/A10-full/README.md).
+
+## 2026-10-29 — A11 assembly IDs
+
+A11 adds 0.4 mm recessed alphanumeric IDs to 46 major pieces. Slot suffixes 1/2/3 mean left/middle/right when viewed from the front. Outer envelopes, locating geometry, four-button level, PCB/FFC interfaces and 2 mm NFC pockets remain. The other 87 meshes are unchanged (72 thin leaves and 15 smaller drivetrain pieces). The complete set still has 133 parts on nine plates: 62 h 39 min 50 s / 1021.76 g predicted, 19 min 02 s more than A10. All slices have zero support paths and warnings. Local and private Fusion v1 reopened successfully; no physical acceptance or print job is recorded.

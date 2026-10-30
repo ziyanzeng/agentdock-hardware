@@ -1,0 +1,1390 @@
+{
+  "labels": [
+    {
+      "id": "R31-P076",
+      "path": "AD-R19_GEAR_DRUM_S1:1",
+      "name": "DRUM_60T",
+      "code": "T-1",
+      "description_en": "60-tooth drum gear",
+      "description_zh": "60齿大齿轮",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        25,
+        43
+      ]
+    },
+    {
+      "id": "R31-P080",
+      "path": "AD-R19_GEAR_DRUM_S2:1",
+      "name": "DRUM_60T",
+      "code": "T-2",
+      "description_en": "60-tooth drum gear",
+      "description_zh": "60齿大齿轮",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        25,
+        43
+      ]
+    },
+    {
+      "id": "R31-P084",
+      "path": "AD-R19_GEAR_DRUM_S3:1",
+      "name": "DRUM_60T",
+      "code": "T-3",
+      "description_en": "60-tooth drum gear",
+      "description_zh": "60齿大齿轮",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        25,
+        43
+      ]
+    },
+    {
+      "id": "R31-P091",
+      "path": "AD-R30A14_FRONT_L:1",
+      "name": "FRONT_L",
+      "code": "B-1",
+      "description_en": "Front-left cover",
+      "description_zh": "左前盖",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "R31-P092",
+      "path": "AD-R30A14_REAR_L:1",
+      "name": "REAR_L",
+      "code": "B-3",
+      "description_en": "Rear-left cover",
+      "description_zh": "左后盖",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        73
+      ]
+    },
+    {
+      "id": "R31-P093",
+      "path": "AD-R30A14_REAR_R:1",
+      "name": "REAR_R",
+      "code": "B-4",
+      "description_en": "Rear-right cover",
+      "description_zh": "右后盖",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        73
+      ]
+    },
+    {
+      "id": "R31-P094",
+      "path": "AD-R30A15_MIC_KEEPER:1",
+      "name": "MIC_KEEPER",
+      "code": "R-1",
+      "description_en": "Microphone keeper",
+      "description_zh": "麦克风固定片",
+      "label_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "cell_mm": 0.55,
+      "preferred_xy_mm": [
+        8,
+        0.525
+      ],
+      "margin_mm": 0.4
+    },
+    {
+      "id": "R31-P095",
+      "path": "AD-R30A16_HALL_KEEPER_S1:1",
+      "name": "HALL_KEEPER_S1",
+      "code": "N-1",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall传感器背板",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.6,
+      "preferred_xy_mm": [
+        13,
+        5
+      ],
+      "margin_mm": 0.6
+    },
+    {
+      "id": "R31-P096",
+      "path": "AD-R30A16_HALL_KEEPER_S2:1",
+      "name": "HALL_KEEPER_S2",
+      "code": "N-2",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall传感器背板",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.6,
+      "preferred_xy_mm": [
+        13,
+        5
+      ],
+      "margin_mm": 0.6
+    },
+    {
+      "id": "R31-P097",
+      "path": "AD-R30A16_HALL_KEEPER_S3:1",
+      "name": "HALL_KEEPER_S3",
+      "code": "N-3",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall传感器背板",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.6,
+      "preferred_xy_mm": [
+        13,
+        5
+      ],
+      "margin_mm": 0.6
+    },
+    {
+      "id": "R31-P098",
+      "path": "AD-R30A21_DRIVER_CARRIER_S1:1",
+      "name": "DRIVER_CARRIER_S1",
+      "code": "M-1",
+      "description_en": "Driver pad",
+      "description_zh": "驱动板垫块",
+      "label_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        1.5
+      ]
+    },
+    {
+      "id": "R31-P099",
+      "path": "AD-R30A21_DRIVER_CARRIER_S2:1",
+      "name": "DRIVER_CARRIER_S2",
+      "code": "M-2",
+      "description_en": "Driver pad",
+      "description_zh": "驱动板垫块",
+      "label_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        1.5
+      ]
+    },
+    {
+      "id": "R31-P100",
+      "path": "AD-R30A21_DRIVER_CARRIER_S3:1",
+      "name": "DRIVER_CARRIER_S3",
+      "code": "M-3",
+      "description_en": "Driver pad",
+      "description_zh": "驱动板垫块",
+      "label_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        1.5
+      ]
+    },
+    {
+      "id": "R31-P101",
+      "path": "AD-R30A25_READER_FRAME_S1:1",
+      "name": "READER_FRAME_S1",
+      "code": "L-1",
+      "description_en": "Reader backing",
+      "description_zh": "读卡板背板",
+      "label_axes": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "R31-P102",
+      "path": "AD-R30A25_READER_FRAME_S2:1",
+      "name": "READER_FRAME_S2",
+      "code": "L-2",
+      "description_en": "Reader backing",
+      "description_zh": "读卡板背板",
+      "label_axes": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "R31-P103",
+      "path": "AD-R30A25_READER_FRAME_S3:1",
+      "name": "READER_FRAME_S3",
+      "code": "L-3",
+      "description_en": "Reader backing",
+      "description_zh": "读卡板背板",
+      "label_axes": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "R31-P104",
+      "path": "AD-R30A29_FRONT_R:1",
+      "name": "FRONT_R",
+      "code": "B-2",
+      "description_en": "Front-right cover",
+      "description_zh": "右前盖",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "R31-P105",
+      "path": "AD-R30A34_BASE_L:1",
+      "name": "BASE_L",
+      "code": "A-1",
+      "description_en": "Left base",
+      "description_zh": "左底座",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "R31-P106",
+      "path": "AD-R30A34_BASE_R:1",
+      "name": "BASE_R",
+      "code": "A-2",
+      "description_en": "Right base",
+      "description_zh": "右底座",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "R31-P117",
+      "path": "AD-R31_CONTROL_BEAM_1:1",
+      "name": "CONTROL_BEAM_1",
+      "code": "C-1",
+      "description_en": "Left control beam",
+      "description_zh": "左控制横梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        54,
+        2
+      ]
+    },
+    {
+      "id": "R31-P118",
+      "path": "AD-R31_CONTROL_BEAM_2:1",
+      "name": "CONTROL_BEAM_2",
+      "code": "C-2",
+      "description_en": "Right control beam",
+      "description_zh": "右控制横梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        17,
+        2
+      ]
+    },
+    {
+      "id": "R31-P119",
+      "path": "AD-R31_CONTROL_BEAM_GLUE_SPLICE:1",
+      "name": "CONTROL_BEAM_GLUE_SPLICE",
+      "code": "C-3",
+      "description_en": "Control beam splice",
+      "description_zh": "控制梁接缝板",
+      "label_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        5
+      ]
+    },
+    {
+      "id": "R31-P120",
+      "path": "AD-R31_FLIP_LEFT_PLATE_1:1",
+      "name": "FLIP_LEFT_PLATE_1",
+      "code": "D-1",
+      "description_en": "Flip left plate",
+      "description_zh": "翻页左竖板",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "R31-P121",
+      "path": "AD-R31_FLIP_RIGHT_COLUMN_1:1",
+      "name": "FLIP_RIGHT_COLUMN_1",
+      "code": "E-1",
+      "description_en": "Flip right column",
+      "description_zh": "翻页右直柱",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "R31-P122",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_1:1",
+      "name": "FLIP_BOTTOM_BEAM_1",
+      "code": "F-1",
+      "description_en": "Flip bottom beam",
+      "description_zh": "翻页底梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        7
+      ]
+    },
+    {
+      "id": "R31-P123",
+      "path": "AD-R31_FLIP_TOP_BEAM_1:1",
+      "name": "FLIP_TOP_BEAM_1",
+      "code": "G-1",
+      "description_en": "Flip top beam",
+      "description_zh": "翻页顶梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        15,
+        3.5
+      ]
+    },
+    {
+      "id": "R31-P124",
+      "path": "AD-R31_HALL_SHELF_1:1",
+      "name": "HALL_SHELF_1",
+      "code": "P-1",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall托梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        0.9,
+        5
+      ]
+    },
+    {
+      "id": "R31-P125",
+      "path": "AD-R31_FLIP_LEFT_PLATE_2:1",
+      "name": "FLIP_LEFT_PLATE_2",
+      "code": "D-2",
+      "description_en": "Flip left plate",
+      "description_zh": "翻页左竖板",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "R31-P126",
+      "path": "AD-R31_FLIP_RIGHT_COLUMN_2:1",
+      "name": "FLIP_RIGHT_COLUMN_2",
+      "code": "E-2",
+      "description_en": "Flip right column",
+      "description_zh": "翻页右直柱",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "R31-P127",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_2:1",
+      "name": "FLIP_BOTTOM_BEAM_2",
+      "code": "F-2",
+      "description_en": "Flip bottom beam",
+      "description_zh": "翻页底梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        7
+      ]
+    },
+    {
+      "id": "R31-P128",
+      "path": "AD-R31_FLIP_TOP_BEAM_2:1",
+      "name": "FLIP_TOP_BEAM_2",
+      "code": "G-2",
+      "description_en": "Flip top beam",
+      "description_zh": "翻页顶梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        15,
+        3.5
+      ]
+    },
+    {
+      "id": "R31-P129",
+      "path": "AD-R31_HALL_SHELF_2:1",
+      "name": "HALL_SHELF_2",
+      "code": "P-2",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall托梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        0.9,
+        5
+      ]
+    },
+    {
+      "id": "R31-P130",
+      "path": "AD-R31_FLIP_LEFT_PLATE_3:1",
+      "name": "FLIP_LEFT_PLATE_3",
+      "code": "D-3",
+      "description_en": "Flip left plate",
+      "description_zh": "翻页左竖板",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "R31-P131",
+      "path": "AD-R31_FLIP_RIGHT_COLUMN_3:1",
+      "name": "FLIP_RIGHT_COLUMN_3",
+      "code": "E-3",
+      "description_en": "Flip right column",
+      "description_zh": "翻页右直柱",
+      "label_axes": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "R31-P132",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_3:1",
+      "name": "FLIP_BOTTOM_BEAM_3",
+      "code": "F-3",
+      "description_en": "Flip bottom beam",
+      "description_zh": "翻页底梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        7
+      ]
+    },
+    {
+      "id": "R31-P133",
+      "path": "AD-R31_FLIP_TOP_BEAM_3:1",
+      "name": "FLIP_TOP_BEAM_3",
+      "code": "G-3",
+      "description_en": "Flip top beam",
+      "description_zh": "翻页顶梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        15,
+        3.5
+      ]
+    },
+    {
+      "id": "R31-P134",
+      "path": "AD-R31_HALL_SHELF_3:1",
+      "name": "HALL_SHELF_3",
+      "code": "P-3",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall托梁",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        0.9,
+        5
+      ]
+    },
+    {
+      "id": "R31-P135",
+      "path": "AD-R31_NFC_GUIDE_1:1",
+      "name": "NFC_GUIDE_1",
+      "code": "H-1",
+      "description_en": "NFC guide",
+      "description_zh": "NFC导轨",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        5
+      ]
+    },
+    {
+      "id": "R31-P136",
+      "path": "AD-R31_NFC_FRONT_PLATE_1:1",
+      "name": "NFC_FRONT_PLATE_1",
+      "code": "J-1",
+      "description_en": "NFC front retainer",
+      "description_zh": "NFC前挡板",
+      "label_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        23
+      ]
+    },
+    {
+      "id": "R31-P137",
+      "path": "AD-R31_NFC_CARD_1:1",
+      "name": "NFC_CARD_1",
+      "code": "K-1",
+      "description_en": "NFC card",
+      "description_zh": "NFC卡片",
+      "label_axes": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        49
+      ]
+    },
+    {
+      "id": "R31-P138",
+      "path": "AD-R31_NFC_GUIDE_2:1",
+      "name": "NFC_GUIDE_2",
+      "code": "H-2",
+      "description_en": "NFC guide",
+      "description_zh": "NFC导轨",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        5
+      ]
+    },
+    {
+      "id": "R31-P139",
+      "path": "AD-R31_NFC_FRONT_PLATE_2:1",
+      "name": "NFC_FRONT_PLATE_2",
+      "code": "J-2",
+      "description_en": "NFC front retainer",
+      "description_zh": "NFC前挡板",
+      "label_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        23
+      ]
+    },
+    {
+      "id": "R31-P140",
+      "path": "AD-R31_NFC_CARD_2:1",
+      "name": "NFC_CARD_2",
+      "code": "K-2",
+      "description_en": "NFC card",
+      "description_zh": "NFC卡片",
+      "label_axes": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        49
+      ]
+    },
+    {
+      "id": "R31-P141",
+      "path": "AD-R31_NFC_GUIDE_3:1",
+      "name": "NFC_GUIDE_3",
+      "code": "H-3",
+      "description_en": "NFC guide",
+      "description_zh": "NFC导轨",
+      "label_axes": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        5
+      ]
+    },
+    {
+      "id": "R31-P142",
+      "path": "AD-R31_NFC_FRONT_PLATE_3:1",
+      "name": "NFC_FRONT_PLATE_3",
+      "code": "J-3",
+      "description_en": "NFC front retainer",
+      "description_zh": "NFC前挡板",
+      "label_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        23
+      ]
+    },
+    {
+      "id": "R31-P143",
+      "path": "AD-R31_NFC_CARD_3:1",
+      "name": "NFC_CARD_3",
+      "code": "K-3",
+      "description_en": "NFC card",
+      "description_zh": "NFC卡片",
+      "label_axes": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cell_mm": 0.65,
+      "preferred_xy_mm": [
+        10,
+        49
+      ]
+    }
+  ],
+  "source_revision": "R31-A10",
+  "source_sha256": "6594c65fc20bda44c3d3ffc8c8da62016000642877688201092e154e9aa42aab"
+}

@@ -830,10 +830,63 @@
           "hidden_bodies": []
         }
       }
+    },
+    {
+      "path": "assemblies/R31-simple/native/AgentDock_R31_A11_AssemblyLabels.f3d",
+      "file_id": "urn:adsk.wipprod:dm.lineage:N9EBiI_dQJ2aFcclCIgrSQ",
+      "version": 1,
+      "local_body_count": 1885,
+      "cloud_body_count": 1885,
+      "visible_geometry_summary_equal": true,
+      "local_sha256": "51ef766e71a9079514bb511bf1f9c9ce3812beb7beb934e5286085128261d7af",
+      "local_bytes": 24284633,
+      "mesh_geometry_equal": true,
+      "local_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "cloud_meshes": [
+        {
+          "path": "AD-R30A39_MIC_FFC_ROUTE_REFERENCE:1",
+          "name": "MIC_FFC_119mm_external_6mm_width_reserve_NOT_PRINTABLE",
+          "visible": true,
+          "closed": true,
+          "oriented": true,
+          "nodes": 2880,
+          "triangles": 5756,
+          "geometry_sha256": "40adc45f706575b5b0d52c92b8fed4498ad9eea04d795bddda4c117882046b8a"
+        }
+      ],
+      "revision_hygiene": {
+        "local": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 245,
+          "all_occurrences": 917,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        },
+        "cloud": {
+          "pass": true,
+          "allowed_hidden": [],
+          "root_occurrences": 245,
+          "all_occurrences": 917,
+          "hidden_occurrences": [],
+          "hidden_bodies": []
+        }
+      }
     }
   ],
   "preserved_user_documents": [],
   "remaining_documents": 0,
-  "checked_utc": "2026-10-29T23:55:43.127851+00:00",
+  "checked_utc": "2026-10-30T03:07:54.635167+00:00",
   "passed": true
 }

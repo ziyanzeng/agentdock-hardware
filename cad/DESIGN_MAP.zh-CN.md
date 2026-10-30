@@ -2,7 +2,7 @@
 
 [English](DESIGN_MAP.md) · [历史](DESIGN_HISTORY.zh-CN.md) · [CAD 管理](README.zh-CN.md)
 
-当前为 **R31 A10** 整机数字审阅候选。[原生模型与完整证据](assemblies/R31-simple/README.zh-CN.md)。先完成 PCB 升级打包，再精简 CAD；用户已用整机模拟装配取代 P07 小样；当前整套133件安排为9盘 X1C。旧 MRS／MDD、R30／P05 几何均为历史输入，不是当前制造图。
+当前为 **R31 A11** 整机数字审阅候选。[原生模型与完整证据](assemblies/R31-simple/README.zh-CN.md)。先完成 PCB 升级打包，再精简 CAD；用户已用整机模拟装配取代 P07 小样；当前整套133件安排为9盘 X1C。旧 MRS／MDD、R30／P05 几何均为历史输入，不是当前制造图。
 
 | 部位 | 当前决定 | 尚待验证 |
 |---|---|---|
@@ -19,10 +19,11 @@
 | 麦克风 | 保留前墙 MIC-A、X241.8／Z21.5 的 Ø2.5 音孔；支撑左侧开口 | 密封、声学和实物 FFC |
 | LED | 三槽各一灯，总控双灯；ROHM SMLMN2WB1CW1 0805、MOSFET 驱动、3.3 kΩ | 真实亮度；保守新增 <10 mA 符合扩展配额，旧整机总负载估计仍未解决 |
 | 数字检查 | 修改件静态干涉、15 处旋转预留、3 卡／4 盖退出、FFC／MIC 预留及四面板／线束包络通过 | 标称且有范围；不计供应商内部重叠及释放舌主动接触 |
-| 存档 | 本地 A10 和私有 Fusion v1；重开实体摘要与网格一致 | 不等于制造验收 |
+| 装配编号 | 46件 A-1 等浅凹字，三槽数字1/2/3；133件／9盘 | 打印后的可读性和装配由实验室确认 |
+| 存档 | 本地 A11 和私有 Fusion v1；重开实体摘要与网格一致 | 不等于制造验收 |
 
 [PCB 交付](../releases/r31-controls-2026-10-29/README.zh-CN.md)含原生项目、加工文件、BOM 变体、线束映射及实际 KiCad 视觉／检查证据。[A06 接口证据](assemblies/R31-simple/evidence/A06/)、[A07 齿轮](assemblies/R31-simple/evidence/A07/)及[A08 底座](assemblies/R31-simple/evidence/A08/)含原生文件身份、执行过的构建／检查源、尺寸和包括按钮剖面的实际 Fusion 视图。
 
-P05／P06／P07 及旧打印包不再是当前选择。使用 [A10整机打印计划](assemblies/R31-simple/manufacturing/A10-full/README.zh-CN.md)。键帽后续另做，没有发送打印任务。继续设计必须从 A10 单独命名复制，并保持数字检查与实测的证据边界。
+P05／P06／P07 及旧打印包不再是当前选择。使用 [A11整机打印计划](assemblies/R31-simple/manufacturing/A11-labeled/README.zh-CN.md)。键帽后续另做，没有发送打印任务。继续设计必须从 A11 单独命名复制，并保持数字检查与实测的证据边界。
 
 A09 将录音／总控面板整体下移 6 mm，并删除右横梁垫高台。四块 PCB 底面均 Z61.4，释放按钮顶部均 Z77.195，顶盖上露出 5.195 mm。现有 PCB、FFC 连接器及左右一体底座保持。
