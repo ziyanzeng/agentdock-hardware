@@ -1,0 +1,28 @@
+{
+  "checked_date": "2026-10-30",
+  "nut_spec": "https://standardbolts.net/wp-content/uploads/2024/10/CATALOG-HEXAGON-NUT-DIN934.pdf",
+  "main_screw_dimension_reference": "https://www.accu.co.uk/phillips-pan-head-screws/65534-SIP-M3-12-A4",
+  "voice_screw_dimension_reference": "https://www.accu.co.uk/phillips-pan-head-screws/174803-SIP-M2-5-14-A2-BL",
+  "procurement_status": "not ordered; dimensional references only",
+  "model_heads_mm": {
+    "M3": [
+      6,
+      2.4
+    ],
+    "M2.5": [
+      5,
+      2.1
+    ]
+  },
+  "vendor_max_heads_mm": {
+    "M3": [
+      6,
+      2.52
+    ],
+    "M2.5": [
+      5,
+      2.12
+    ]
+  },
+  "limits": "Models use nominal simplified heads; reference maxima differ by 0.12/0.02 mm in height within the open service envelope. Threads and drive recesses are not modeled."
+}

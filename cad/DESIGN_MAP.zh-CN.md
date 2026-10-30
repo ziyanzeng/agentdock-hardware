@@ -1,12 +1,12 @@
 # 当前设计地图
 
-[English](DESIGN_MAP.md) · [A12 整机](assemblies/R31-simple/README.zh-CN.md) · [历史](DESIGN_HISTORY.zh-CN.md)
+[English](DESIGN_MAP.md) · [A13 整机](assemblies/R31-simple/README.zh-CN.md) · [历史](DESIGN_HISTORY.zh-CN.md)
 
-当前为 **R31 A12**。按你的要求直接进行整机模拟装配，不再另做 prototype 小样。
+当前为 **R31 A13**。按你的要求直接进行整机模拟装配，不再另做 prototype 小样。
 
 | 部分 | 当前决定 | 尚待验证 |
 |---|---|---|
-| 外壳 | 246 × 124 mm，一体底座、两片平盖板，盖面 Z61、框架顶 Z115 | 翘曲、胶粘与实际配合 |
+| 外壳 | 246 × 158 mm，一体底座、两片平盖板，盖面 Z61、框架顶 Z115 | 翘曲、胶粘与实际配合 |
 | 按钮 | 四块 R31 PCB 不变，板底 Z50.4、松开顶端 Z66.195 | 后续键帽、受力操作 |
 | NFC | 中间从前方读取、左右从后方读取；天线侧开放；双半壳居中夹贴片，外壁各 0.64 mm | 贴片实物尺寸和射频效果 |
 | 走线 | 弯脚 RC522 排针、母头和 8 mm 弯线空间入模；主板及 MIC FFC 均有可展开路径 | 实际插头、线材尺寸、插入量与导通 |
@@ -14,6 +14,8 @@
 | 支撑 | 直柱、直梁、平板、一体凸点及胶粘 | 强度、定位 |
 | 电路 | R31 PCB／LED／自锁按钮升级不变，FFC 在板上的位置与针序不变 | 装配、电流、通电测试 |
 | 打印 | 128 件、41 个带刻字大件、五盘 X1C；Generic PLA、0.4 mm 喷嘴 | 你在实验室打印并反馈模拟装配 |
-| 保存 | 本地 A12 与私有 Fusion，登记表记录实际同步状态 | 数字记录不等于制造验收 |
+| 保存 | 本地 A13 与私有 Fusion，登记表记录实际同步状态 | 数字记录不等于制造验收 |
 
-[五盘说明及编号](assemblies/R31-simple/manufacturing/A12-compact/README.zh-CN.md)。现有[FFC 选型](../releases/r31-controls-2026-10-29/FFC_SELECTION.zh-CN.md)仍未购买。A11 等旧坐标和打印选择属于历史。下次迭代应从登记表指定的 A12 原生文件复制开始。
+[五盘说明及编号](assemblies/R31-simple/manufacturing/A13-internal-nfc/README.zh-CN.md)。现有[FFC 选型](../releases/r31-controls-2026-10-29/FFC_SELECTION.zh-CN.md)仍未购买。A11 等旧坐标和打印选择属于历史。下次迭代应从登记表指定的 A13 原生文件复制开始。
+
+A13 将 RC522 全部埋入加宽至 158 mm 的盒体。主板和 Voice 板用贯穿螺丝及底面六角螺母固定；C-1 横梁不粘胶。

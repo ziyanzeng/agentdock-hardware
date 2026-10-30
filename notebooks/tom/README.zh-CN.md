@@ -76,3 +76,5 @@
 [2026-10-29 — R31 PCB、整机精简与按钮下沉](2026-10-29-r31-controls-pcb.zh-CN.md)
 
 [2026-10-30 — A12 紧凑整机、居中 NFC 卡片与五盘打印](2026-10-30-a12-compact-nfc.zh-CN.md)
+
+| 2026-10-30 | [A13：内藏读卡器与螺丝固定 PCB](2026-10-30-a13-internal-nfc-screw-mount.zh-CN.md) | 本轮用户决定与 A13 数字证据 |

@@ -74,3 +74,5 @@ Superseded Buck/duplicate LDO projects are recovered through fixed commits and t
 [2026-10-29 — R31 PCB, complete CAD simplification and recessed controls](2026-10-29-r31-controls-pcb.md)
 
 [2026-10-30 — A12 compact assembly, centered NFC cards and five-plate printing](2026-10-30-a12-compact-nfc.md)
+
+| 2026-10-30 | [A13: enclosed readers and screw-mounted PCBs](2026-10-30-a13-internal-nfc-screw-mount.md) | Owner decisions and A13 digital evidence |

@@ -1,0 +1,139 @@
+{
+  "fasteners": [
+    {
+      "board": "MAIN",
+      "center_mm": [
+        13,
+        14
+      ],
+      "support_z_mm": 10,
+      "pcb_top_z_mm": 11.51,
+      "screw": "M3x12",
+      "nut_af_mm": 5.5,
+      "nut_height_mm": 2.4,
+      "pocket_af_mm": 5.9,
+      "pocket_depth_mm": 2.6,
+      "shaft_clearance_diameter_mm": 3.4,
+      "tip_z_mm": -0.4900000000000002
+    },
+    {
+      "board": "MAIN",
+      "center_mm": [
+        13,
+        64
+      ],
+      "support_z_mm": 10,
+      "pcb_top_z_mm": 11.51,
+      "screw": "M3x12",
+      "nut_af_mm": 5.5,
+      "nut_height_mm": 2.4,
+      "pocket_af_mm": 5.9,
+      "pocket_depth_mm": 2.6,
+      "shaft_clearance_diameter_mm": 3.4,
+      "tip_z_mm": -0.4900000000000002
+    },
+    {
+      "board": "MAIN",
+      "center_mm": [
+        103,
+        14
+      ],
+      "support_z_mm": 10,
+      "pcb_top_z_mm": 11.51,
+      "screw": "M3x12",
+      "nut_af_mm": 5.5,
+      "nut_height_mm": 2.4,
+      "pocket_af_mm": 5.9,
+      "pocket_depth_mm": 2.6,
+      "shaft_clearance_diameter_mm": 3.4,
+      "tip_z_mm": -0.4900000000000002
+    },
+    {
+      "board": "MAIN",
+      "center_mm": [
+        103,
+        64
+      ],
+      "support_z_mm": 10,
+      "pcb_top_z_mm": 11.51,
+      "screw": "M3x12",
+      "nut_af_mm": 5.5,
+      "nut_height_mm": 2.4,
+      "pocket_af_mm": 5.9,
+      "pocket_depth_mm": 2.6,
+      "shaft_clearance_diameter_mm": 3.4,
+      "tip_z_mm": -0.4900000000000002
+    },
+    {
+      "board": "VOICE",
+      "center_mm": [
+        141,
+        14
+      ],
+      "support_z_mm": 12,
+      "pcb_top_z_mm": 13.51,
+      "screw": "M2.5x14",
+      "nut_af_mm": 5,
+      "nut_height_mm": 2,
+      "pocket_af_mm": 5.4,
+      "pocket_depth_mm": 2.2,
+      "shaft_clearance_diameter_mm": 2.9,
+      "tip_z_mm": -0.4900000000000002
+    },
+    {
+      "board": "VOICE",
+      "center_mm": [
+        141,
+        66
+      ],
+      "support_z_mm": 12,
+      "pcb_top_z_mm": 13.51,
+      "screw": "M2.5x14",
+      "nut_af_mm": 5,
+      "nut_height_mm": 2,
+      "pocket_af_mm": 5.4,
+      "pocket_depth_mm": 2.2,
+      "shaft_clearance_diameter_mm": 2.9,
+      "tip_z_mm": -0.4900000000000002
+    },
+    {
+      "board": "VOICE",
+      "center_mm": [
+        193,
+        14
+      ],
+      "support_z_mm": 12,
+      "pcb_top_z_mm": 13.51,
+      "screw": "M2.5x14",
+      "nut_af_mm": 5,
+      "nut_height_mm": 2,
+      "pocket_af_mm": 5.4,
+      "pocket_depth_mm": 2.2,
+      "shaft_clearance_diameter_mm": 2.9,
+      "tip_z_mm": -0.4900000000000002
+    },
+    {
+      "board": "VOICE",
+      "center_mm": [
+        193,
+        66
+      ],
+      "support_z_mm": 12,
+      "pcb_top_z_mm": 13.51,
+      "screw": "M2.5x14",
+      "nut_af_mm": 5,
+      "nut_height_mm": 2,
+      "pocket_af_mm": 5.4,
+      "pocket_depth_mm": 2.2,
+      "shaft_clearance_diameter_mm": 2.9,
+      "tip_z_mm": -0.4900000000000002
+    }
+  ],
+  "thread_geometry": "nominal envelopes; no printed threads",
+  "assembly": "Insert hex nuts from underside and hold during first screw engagement; remove cover/control panels before PCB maintenance.",
+  "pcb_sources": [
+    "pcb/agentslot_g431.kicad_pcb",
+    "pcb/r31/voice-a/voice-a.kicad_pcb"
+  ],
+  "physical_validation": false
+}

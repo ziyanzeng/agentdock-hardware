@@ -1,9 +1,7 @@
-# A12 structural simplification record
+# A13 structures and service access
 
-[中文](PART_REVIEW.zh-CN.md) · [Current assembly](README.md) · [Complete parts table](manufacturing/A12-compact/PARTS.csv)
+[中文](PART_REVIEW.zh-CN.md) · [Current design](README.md)
 
-A11 had 133 printed parts; A12 has 128. Combining base halves removes one, four covers become two (−2), two control beams plus splice become one beam (−2), three separate NFC front plates merge into their guides (−3), and each card gains its second shell (+3). Engraved major pieces decrease from 46 to 41.
+A13 retains A12’s 128 printed pieces and 41 engraved major parts. It widens the base, shifts the display group rearward, lowers all three readers and extends the card grips without adding printable parts. Eight purchased machine-screw/hex-nut pairs secure Main and Voice; through-holes and anti-rotation nut pockets are integral to the base. C-1 uses three integral locating bumps and lifts out for service; do not glue it. Straight columns, plates, beams and centered NFC tags remain.
 
-Supports remain straight columns, plates and beams. Only functional bores, gears, release tips and integral location bumps remain. No new mechanical catches, printed threads or loose pins are added. RC522 headers/sockets/wire bends and FFCs are nonprintable reserve references, excluded from the 128 printed parts.
-
-This revision compacts printed structures while retaining real electronics dimensions. No PCB changes occur. The integral base, flat cover-mounted backings and bonded card shells preserve a simple assembly. Digital checks are recorded separately from actual bonding, stiffness, motion and RF behavior.
+PCB layouts, FFC connectors and pin meanings are unchanged. A13 evidence and manufacturing records distinguish digital checks from unperformed physical fit, RF, bond and dynamic tests.

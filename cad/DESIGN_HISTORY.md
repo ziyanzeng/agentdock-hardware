@@ -2,7 +2,11 @@
 
 [完整中文版](DESIGN_HISTORY.zh-CN.md) · Reconstructed from preserved files on **2026-10-26**. Revision order is established by the named archives and addenda; this is not a fabricated cloud-version or timestamp history.
 
-## 2026-10-30: A12 current iteration
+## 2026-10-30: A13 — enclosed NFC and serviceable PCBs
+
+The owner rejected exposed RC522 boards and requested more width instead of vertical overlap. A13 is 246×158 mm, with the display group rearward by 34 mm and readers fully below the cover. Main/Voice mount by removable M3/M2.5 through-bolts and underside nuts; C-1 lifts out. Cards grow to 32×58 mm, retaining centered tags and 12 mm grips. The set remains 128 parts / five plates. A12 is preserved history.
+
+## 2026-10-30: A12 historical iteration
 
 A12 reduces length to 246 mm, restores a one-piece base, raises the straight frames, staggers horizontal RC522 reading sides, and centers the NFC tag in two bonded card shells. The 128-part set occupies five plates. A11 and earlier dimensions, counts and print selections below are historical. See the [current design map](DESIGN_MAP.md).
 
