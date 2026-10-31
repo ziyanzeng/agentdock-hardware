@@ -1,0 +1,143 @@
+{
+  "slots": [
+    {
+      "slot": 1,
+      "pcb_mm": [
+        60,
+        40,
+        1.6
+      ],
+      "hole_pattern_xz_mm": [
+        [
+          28.61,
+          17.545
+        ],
+        [
+          28.61,
+          42.455
+        ],
+        [
+          66,
+          13
+        ],
+        [
+          66,
+          47
+        ]
+      ],
+      "used_holes_xz_mm": [
+        [
+          66,
+          13
+        ],
+        [
+          66,
+          47
+        ]
+      ],
+      "pin_diameter_mm": 2.4,
+      "socket_diameter_mm": 3,
+      "pin_rear_engagement_mm": 2.8,
+      "card_face_unchanged": true,
+      "pcb_screws": 0,
+      "glue_on_pcb": false,
+      "frame_base_screws": 4,
+      "cover_gap_mm": 0.5,
+      "measurement_status": "Nominal manufacturer drawing and photo topology; user board lot unmeasured"
+    },
+    {
+      "slot": 2,
+      "pcb_mm": [
+        60,
+        40,
+        1.6
+      ],
+      "hole_pattern_xz_mm": [
+        [
+          110.61,
+          17.545
+        ],
+        [
+          110.61,
+          42.455
+        ],
+        [
+          148,
+          13
+        ],
+        [
+          148,
+          47
+        ]
+      ],
+      "used_holes_xz_mm": [
+        [
+          148,
+          13
+        ],
+        [
+          148,
+          47
+        ]
+      ],
+      "pin_diameter_mm": 2.4,
+      "socket_diameter_mm": 3,
+      "pin_rear_engagement_mm": 2.8,
+      "card_face_unchanged": true,
+      "pcb_screws": 0,
+      "glue_on_pcb": false,
+      "frame_base_screws": 4,
+      "cover_gap_mm": 0.5,
+      "measurement_status": "Nominal manufacturer drawing and photo topology; user board lot unmeasured"
+    },
+    {
+      "slot": 3,
+      "pcb_mm": [
+        60,
+        40,
+        1.6
+      ],
+      "hole_pattern_xz_mm": [
+        [
+          217.39,
+          17.545
+        ],
+        [
+          217.39,
+          42.455
+        ],
+        [
+          180,
+          13
+        ],
+        [
+          180,
+          47
+        ]
+      ],
+      "used_holes_xz_mm": [
+        [
+          180,
+          13
+        ],
+        [
+          180,
+          47
+        ]
+      ],
+      "pin_diameter_mm": 2.4,
+      "socket_diameter_mm": 3,
+      "pin_rear_engagement_mm": 2.8,
+      "card_face_unchanged": true,
+      "pcb_screws": 0,
+      "glue_on_pcb": false,
+      "frame_base_screws": 4,
+      "cover_gap_mm": 0.5,
+      "measurement_status": "Nominal manufacturer drawing and photo topology; user board lot unmeasured"
+    }
+  ],
+  "authority": "User amendment: RC522 two-hole pin clamp instead of screw heads; base-mounted with top-cover registration only.",
+  "source_photo": "/Users/tomzeng/Downloads/IMG_7679.HEIC",
+  "drawing": "https://asset.conrad.com/media10/add/160267/c1/-/gl/001503746IN01/informacije-1503746-joy-it-sbc-rfid-rc522-rfid-komplet-1-kos.pdf",
+  "physical_validation": false
+}

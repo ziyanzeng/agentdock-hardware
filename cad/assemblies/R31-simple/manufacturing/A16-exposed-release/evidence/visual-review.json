@@ -1,0 +1,17 @@
+{
+  "native_views_reviewed": [
+    "upper-paddle-close.png",
+    "side-release.png",
+    "assembly-iso.png"
+  ],
+  "bambu_gui_project_review": "A16 Plate04: both covers lie on flat outer faces, upper paddle gap visible, no gross model overlap. GUI 3D project inspected; not a physical print.",
+  "bambu_exported_plate_thumbnails_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "toolpath_audit": "All five G-code files parsed for bounds, purge exclusion, integrity and warnings; see toolpath-qa.json.",
+  "physical_validation": false
+}

@@ -1,0 +1,729 @@
+{
+  "inherited": "assemblies/R31-simple/evidence/A14/fasteners.json",
+  "added": [
+    {
+      "name": "NFC1_GUIDE_FOOT_1",
+      "board": "NFC base attachment",
+      "start_mm": [
+        28,
+        83.8,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC1_GUIDE_FOOT_2",
+      "board": "NFC base attachment",
+      "start_mm": [
+        54,
+        83.8,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC1_FRAME_FOOT_1",
+      "board": "NFC base attachment",
+      "start_mm": [
+        41,
+        101.08,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC1_FRAME_FOOT_2",
+      "board": "NFC base attachment",
+      "start_mm": [
+        70,
+        101.08,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC2_GUIDE_FOOT_1",
+      "board": "NFC base attachment",
+      "start_mm": [
+        110,
+        88.48,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC2_GUIDE_FOOT_2",
+      "board": "NFC base attachment",
+      "start_mm": [
+        136,
+        88.48,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC2_FRAME_FOOT_1",
+      "board": "NFC base attachment",
+      "start_mm": [
+        112,
+        71.2,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC2_FRAME_FOOT_2",
+      "board": "NFC base attachment",
+      "start_mm": [
+        132,
+        71.2,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC3_GUIDE_FOOT_1",
+      "board": "NFC base attachment",
+      "start_mm": [
+        192,
+        83.8,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC3_GUIDE_FOOT_2",
+      "board": "NFC base attachment",
+      "start_mm": [
+        218,
+        83.8,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC3_FRAME_FOOT_1",
+      "board": "NFC base attachment",
+      "start_mm": [
+        185,
+        101.08,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "NFC3_FRAME_FOOT_2",
+      "board": "NFC base attachment",
+      "start_mm": [
+        214,
+        101.08,
+        9
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER1_1",
+      "board": "DRIVER1",
+      "start_mm": [
+        61.1,
+        120.05000000000001,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER1_2",
+      "board": "DRIVER1",
+      "start_mm": [
+        34.699999999999996,
+        120.05000000000001,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER1_3",
+      "board": "DRIVER1",
+      "start_mm": [
+        61.3,
+        149.75,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER1_4",
+      "board": "DRIVER1",
+      "start_mm": [
+        34.39999999999999,
+        149.45000000000002,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER2_1",
+      "board": "DRIVER2",
+      "start_mm": [
+        143.1,
+        120.05000000000001,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER2_2",
+      "board": "DRIVER2",
+      "start_mm": [
+        116.70000000000002,
+        120.05000000000001,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER2_3",
+      "board": "DRIVER2",
+      "start_mm": [
+        143.29999999999998,
+        149.75,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER2_4",
+      "board": "DRIVER2",
+      "start_mm": [
+        116.4,
+        149.45000000000002,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER3_1",
+      "board": "DRIVER3",
+      "start_mm": [
+        225.09999999999997,
+        120.05000000000001,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER3_2",
+      "board": "DRIVER3",
+      "start_mm": [
+        198.70000000000002,
+        120.05000000000001,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER3_3",
+      "board": "DRIVER3",
+      "start_mm": [
+        225.29999999999998,
+        149.75,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "DRIVER3_4",
+      "board": "DRIVER3",
+      "start_mm": [
+        198.4,
+        149.45000000000002,
+        9.4001
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL1_CLAMP_130",
+      "board": "HALL1",
+      "start_mm": [
+        79.2,
+        130,
+        96
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x8",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL1_CLAMP_154",
+      "board": "HALL1",
+      "start_mm": [
+        79.2,
+        154,
+        96
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x8",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL1_SHELF_117",
+      "board": "HALL1 shelf",
+      "start_mm": [
+        74.55,
+        117,
+        100
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x10",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL1_SHELF_134",
+      "board": "HALL1 shelf",
+      "start_mm": [
+        74.55,
+        134,
+        100
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x10",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL2_CLAMP_130",
+      "board": "HALL2",
+      "start_mm": [
+        161.2,
+        130,
+        96
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x8",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL2_CLAMP_154",
+      "board": "HALL2",
+      "start_mm": [
+        161.2,
+        154,
+        96
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x8",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL2_SHELF_117",
+      "board": "HALL2 shelf",
+      "start_mm": [
+        156.55,
+        117,
+        100
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x10",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL2_SHELF_134",
+      "board": "HALL2 shelf",
+      "start_mm": [
+        156.55,
+        134,
+        100
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x10",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL3_CLAMP_130",
+      "board": "HALL3",
+      "start_mm": [
+        243.2,
+        130,
+        96
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x8",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL3_CLAMP_154",
+      "board": "HALL3",
+      "start_mm": [
+        243.2,
+        154,
+        96
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x8",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL3_SHELF_117",
+      "board": "HALL3 shelf",
+      "start_mm": [
+        238.55,
+        117,
+        100
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x10",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "HALL3_SHELF_134",
+      "board": "HALL3 shelf",
+      "start_mm": [
+        238.55,
+        134,
+        100
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "screw": "M2x10",
+      "head_diameter_mm": 4,
+      "head_height_mm": 1.6,
+      "pilot_diameter_mm": 1.6,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "MIC_204",
+      "board": "MIC edge clamp",
+      "start_mm": [
+        204,
+        11.4,
+        9
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    },
+    {
+      "name": "MIC_234",
+      "board": "MIC edge clamp",
+      "start_mm": [
+        234,
+        11.4,
+        20
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "screw": "M2.5x8",
+      "head_diameter_mm": 4.5,
+      "head_height_mm": 2.5,
+      "pilot_diameter_mm": 2.05,
+      "thread_geometry": "root envelope; owner taps plain bores"
+    }
+  ],
+  "printed_threads": false,
+  "owner_taps_holes": true
+}

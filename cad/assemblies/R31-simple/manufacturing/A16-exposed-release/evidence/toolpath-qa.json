@@ -1,0 +1,391 @@
+{
+  "pass": true,
+  "plates": [
+    {
+      "file": "assemblies/R31-simple/manufacturing/A16-exposed-release/print/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "10dbd68592e057a041707e8c1e90a4853cea4799ea4cbe16233c1f5cc5e1787a",
+      "gcode_sha256": "a610ed025d37a290958ee81786770e8eaad78c13943cb7663ef51ac3ec4f383a",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 9,
+      "print_seconds": 51608,
+      "grams": 268.97,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          2.086,
+          13.586,
+          0.2
+        ],
+        [
+          253.914,
+          249.30595964962177,
+          57.0
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Inner wall": 209918,
+        "Outer wall": 96078,
+        "Bottom surface": 4458,
+        "Support": 1100,
+        "Brim": 1266,
+        "Internal solid infill": 40521,
+        "Top surface": 5112,
+        "Gap infill": 1040,
+        "Overhang wall": 128,
+        "Bridge": 3509,
+        "Sparse infill": 215722,
+        "Support transition": 96,
+        "Support interface": 154,
+        "Floating vertical shell": 2285
+      },
+      "extrusion_z_plane_count": 384,
+      "physical_validation": false,
+      "front_purge_strip_clear": true,
+      "code": "Team17_R31-A16_Plate01_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 4594.546875,
+        "Bridge": 3613.565185546875,
+        "Brim": 729.5010986328125,
+        "Custom": 457.8352966308594,
+        "Flush": 29.0,
+        "Gap infill": 21.829877853393555,
+        "Inner wall": 11171.306640625,
+        "Internal solid infill": 9003.1650390625,
+        "Outer wall": 7652.14111328125,
+        "Overhang wall": 41.42225646972656,
+        "Sparse infill": 5098.85888671875,
+        "Support": 199.00753784179688,
+        "Support interface": 26.646669387817383,
+        "Support transition": 17.806724548339844,
+        "Top surface": 1652.441162109375,
+        "Travel": 7316.63037109375,
+        "Undefined": 7301.0380859375
+      },
+      "support_path_count": 1350,
+      "support_scope": "Accessible printed-frame overhangs; per-plate support preview required"
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A16-exposed-release/print/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "3696a5ff62448abd7de096cdf2500b2b3780bdebed8ed46a3c58715ac9ff9de1",
+      "gcode_sha256": "2603ef8946a530f7c64a65bd1a22ed2e54551d0445c49ac474556da5b16b5d55",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 19,
+      "print_seconds": 28970,
+      "grams": 125.6,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          2.086,
+          13.586,
+          0.2
+        ],
+        [
+          252.089,
+          249.414,
+          50.44
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 12129,
+        "Inner wall": 160510,
+        "Outer wall": 63845,
+        "Bottom surface": 5198,
+        "Support": 8783,
+        "Internal solid infill": 55649,
+        "Overhang wall": 1138,
+        "Bridge": 4417,
+        "Top surface": 5374,
+        "Gap infill": 1769,
+        "Support transition": 683,
+        "Sparse infill": 100372,
+        "Floating vertical shell": 2800,
+        "Support interface": 2053
+      },
+      "extrusion_z_plane_count": 480,
+      "physical_validation": false,
+      "front_purge_strip_clear": true,
+      "code": "Team17_R31-A16_Plate02_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2991.3447265625,
+        "Bridge": 1675.5115966796875,
+        "Brim": 1242.70458984375,
+        "Custom": 457.71612548828125,
+        "Flush": 29.0,
+        "Gap infill": 36.45998764038086,
+        "Inner wall": 5281.48046875,
+        "Internal solid infill": 6187.99365234375,
+        "Outer wall": 2857.880126953125,
+        "Overhang wall": 164.3594207763672,
+        "Sparse infill": 2326.3662109375,
+        "Support": 1203.29833984375,
+        "Support interface": 217.9253692626953,
+        "Support transition": 84.3366470336914,
+        "Top surface": 1276.4393310546875,
+        "Travel": 2939.986572265625,
+        "Undefined": 2924.448486328125
+      },
+      "support_path_count": 11519,
+      "support_scope": "Accessible printed-frame overhangs; per-plate support preview required"
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A16-exposed-release/print/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "62343483021dead703d6be6f68170a8b2917c16dad557e2996d24160d81ab48b",
+      "gcode_sha256": "0d5b0aa61cbcd0687b9b4c130b20c06022e54753df44233ae4bb8a928fe4fa3c",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 41,
+      "print_seconds": 16994,
+      "grams": 62.94,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          2.086,
+          13.85,
+          0.2
+        ],
+        [
+          253.10005702791912,
+          247.512,
+          50.44
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Inner wall": 80522,
+        "Outer wall": 44372,
+        "Bottom surface": 6485,
+        "Brim": 2864,
+        "Support": 5975,
+        "Internal solid infill": 18823,
+        "Top surface": 5566,
+        "Gap infill": 736,
+        "Overhang wall": 644,
+        "Bridge": 624,
+        "Support transition": 758,
+        "Sparse infill": 6557,
+        "Support interface": 1918,
+        "Floating vertical shell": 842
+      },
+      "extrusion_z_plane_count": 485,
+      "physical_validation": false,
+      "front_purge_strip_clear": true,
+      "code": "Team17_R31-A16_Plate03_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2741.96484375,
+        "Bridge": 146.153564453125,
+        "Brim": 369.0806884765625,
+        "Custom": 456.7587890625,
+        "Flush": 29.0,
+        "Gap infill": 15.991903305053711,
+        "Inner wall": 4404.95751953125,
+        "Internal solid infill": 1236.106201171875,
+        "Outer wall": 2432.295166015625,
+        "Overhang wall": 122.59911346435547,
+        "Sparse infill": 166.66287231445312,
+        "Support": 930.9503784179688,
+        "Support interface": 183.79708862304688,
+        "Support transition": 88.96098327636719,
+        "Top surface": 1232.8653564453125,
+        "Travel": 2449.63330078125,
+        "Undefined": 2434.2861328125
+      },
+      "support_path_count": 8651,
+      "support_scope": "Accessible printed-frame overhangs; per-plate support preview required"
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A16-exposed-release/print/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "4f4445d3cfd3ab40832d0a1f1cba86df0c346b4463d21a6ab7ce7db994680d59",
+      "gcode_sha256": "868ef89948a0113a5601b0b90805d40ca8d0a1da025ea4c9891f23eb831b0f03",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 5,
+      "print_seconds": 20701,
+      "grams": 98.75,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          2.086,
+          28.586,
+          0.2
+        ],
+        [
+          253.914,
+          238.214,
+          21.96
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 2187,
+        "Inner wall": 34528,
+        "Outer wall": 12633,
+        "Bottom surface": 4032,
+        "Internal solid infill": 35829,
+        "Overhang wall": 60,
+        "Bridge": 3998,
+        "Top surface": 3124,
+        "Gap infill": 311,
+        "Sparse infill": 144291,
+        "Floating vertical shell": 554
+      },
+      "extrusion_z_plane_count": 137,
+      "physical_validation": false,
+      "front_purge_strip_clear": true,
+      "code": "Team17_R31-A16_Plate04_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 2674.927978515625,
+        "Bridge": 1997.9971923828125,
+        "Brim": 917.86279296875,
+        "Custom": 457.1885681152344,
+        "Flush": 29.0,
+        "Gap infill": 6.947426795959473,
+        "Inner wall": 2308.6884765625,
+        "Internal solid infill": 5537.17236328125,
+        "Outer wall": 1287.6185302734375,
+        "Overhang wall": 6.059942722320557,
+        "Sparse infill": 3256.911376953125,
+        "Top surface": 1015.272216796875,
+        "Travel": 1221.294921875,
+        "Undefined": 1205.6492919921875
+      },
+      "support_path_count": 0,
+      "support_scope": "none"
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A16-exposed-release/print/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "4f4232e4bbf7bc49e448b5b81c3c912e563a7d517f6983eea5bc5935f7e02a50",
+      "gcode_sha256": "c8f60a05f4043a589d62a01754a1a9f17217d83249a488f78549b9a1427ee384",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 51,
+      "print_seconds": 11021,
+      "grams": 32.06,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          2.594054431326937,
+          14.079117,
+          0.2
+        ],
+        [
+          253.400008,
+          249.266,
+          4.04
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Inner wall": 63149,
+        "Outer wall": 60566,
+        "Bottom surface": 7663,
+        "Brim": 12381,
+        "Support": 59,
+        "Internal solid infill": 26688,
+        "Top surface": 5416,
+        "Gap infill": 1470,
+        "Overhang wall": 100,
+        "Bridge": 360,
+        "Sparse infill": 4184,
+        "Support transition": 19,
+        "Floating vertical shell": 661,
+        "Support interface": 24
+      },
+      "extrusion_z_plane_count": 28,
+      "physical_validation": false,
+      "front_purge_strip_clear": true,
+      "code": "Team17_R31-A16_Plate05_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 3136.4482421875,
+        "Bridge": 44.93000411987305,
+        "Brim": 414.4997863769531,
+        "Custom": 458.1600646972656,
+        "Flush": 29.0,
+        "Gap infill": 35.27373123168945,
+        "Inner wall": 2029.345458984375,
+        "Internal solid infill": 1100.3818359375,
+        "Outer wall": 1340.6588134765625,
+        "Overhang wall": 3.1137096881866455,
+        "Sparse infill": 112.11249542236328,
+        "Support": 6.225654125213623,
+        "Support interface": 1.9754338264465332,
+        "Support transition": 1.6350741386413574,
+        "Top surface": 1348.9176025390625,
+        "Travel": 974.4563598632812,
+        "Undefined": 958.5127563476562
+      },
+      "support_path_count": 102,
+      "support_scope": "Accessible printed-frame overhangs; per-plate support preview required"
+    }
+  ],
+  "physical_validation": false,
+  "print_job_sent": false
+}

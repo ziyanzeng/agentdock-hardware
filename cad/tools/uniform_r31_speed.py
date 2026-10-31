@@ -1,0 +1,19 @@
+"""Reduce travel shocks and the speed gap between ordinary extrusion features."""
+PROCESS_CHANGES={
+ 'travel_speed':['180','180'],
+ 'travel_acceleration':['2500','2500'],
+ 'initial_layer_travel_acceleration':['500','500'],
+ 'outer_wall_speed':['110','110'],
+ 'inner_wall_speed':['140','140'],
+ 'sparse_infill_speed':['140','140'],
+ 'internal_solid_infill_speed':['120','120'],
+ 'top_surface_speed':['80','80'],
+ 'default_acceleration':['3000','3000'],
+ 'inner_wall_acceleration':['3000','3000'],
+ 'sparse_infill_acceleration':['3000','3000'],
+ 'outer_wall_acceleration':['2000','2000'],
+ 'initial_layer_speed':['15','15'],
+ 'initial_layer_infill_speed':['20','20'],
+ 'initial_layer_acceleration':['500','500'],
+ 'small_perimeter_speed':['20','20'],
+}

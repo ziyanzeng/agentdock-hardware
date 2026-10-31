@@ -4,13 +4,13 @@
 
 项目：**AgentDock → CAD Review**。Git 长期分支：`cad/mechanical-design`。以下链接需使用有项目权限的 Autodesk 账号打开；没有启用公开分享。模型状态见对应设计 README，上传不等于物理验收。
 
-已同步 149 份有名称的原生模型，其中 41 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
+已同步 151 份有名称的原生模型，其中 43 份主要审阅模型已从云端重新打开并与本地几何摘要比较。历史恢复/缓存/会话重复文件保留在 Git，不包含在此日常审阅索引中。
 
 [完整路径、哈希与云端 ID](registry/fusion-cloud-map.json) · [同步流程](SYNC_POLICY.zh-CN.md)
 
 | 模型 | 云端打开 | 本地文件 | 检查状态 |
 |---|---|---|---|
-| AgentDock_R31_A14_QuickRelease_RecessedUSB | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnRvTnFfZGV0U3FPQVVLeWpVb2xLRVE) | [native](assemblies/R31-simple/native/AgentDock_R31_A14_QuickRelease_RecessedUSB.f3d) | 云端重开摘要一致 |
+| AgentDock_R31_A16_ExposedUpperPaddles | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnZXWXd2NktvVEJ1TGNEcWtadmE0dEE) | [native](assemblies/R31-simple/native/AgentDock_R31_A16_ExposedUpperPaddles.f3d) | 云端重开摘要一致 |
 | B3_assembly | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uRjNUZEpsVDhTZzJOU3dKT0ZDNGFWUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnZ4MVRHOGVXU19LWXhueHFOYXBSeXc) | [native](prototypes/R29-integrable/native/B3_assembly.f3d) | 云端重开摘要一致 |
 | N3_assembly | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uRjNUZEpsVDhTZzJOU3dKT0ZDNGFWUQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOk5MWDRyZTMwU2YyYTRrSE5mOVdsZUE) | [native](prototypes/R29-integrable/native/N3_assembly.f3d) | 云端重开摘要一致 |
 | AgentDock_R30_A04_CoverStudy | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOjdzWXV6d2tfUVRLUUlsTTlTb0NpMmc) | [native](assemblies/R30-serviceable/native/AgentDock_R30_A04_CoverStudy.f3d) | 云端重开摘要一致 |
@@ -159,3 +159,5 @@
 | AgentDock_R31_A11_AssemblyLabels | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOk45RUJpSV9kUUoyYUZjY2xDSWdyU1E) | [native](assemblies/R31-simple/native/AgentDock_R31_A11_AssemblyLabels.f3d) | 云端重开摘要一致 |
 | AgentDock_R31_A12_Compact246 | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOktLLXZGenF5UmFHTGdCaHZzb2xoMWc) | [native](assemblies/R31-simple/native/AgentDock_R31_A12_Compact246.f3d) | 云端重开摘要一致 |
 | AgentDock_R31_A13_InternalNFC_ScrewMount | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOlhpX2ViQ2d2Uy0tNlVIOGprMnJ4blE) | [native](assemblies/R31-simple/native/AgentDock_R31_A13_InternalNFC_ScrewMount.f3d) | 云端重开摘要一致 |
+| AgentDock_R31_A14_QuickRelease_RecessedUSB | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnRvTnFfZGV0U3FPQVVLeWpVb2xLRVE) | [native](assemblies/R31-simple/native/AgentDock_R31_A14_QuickRelease_RecessedUSB.f3d) | 云端重开摘要一致 |
+| AgentDock_R31_A15_BaseMountedNFC_ScrewPCBs | [v1](https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOjExMzBIMmtFUl9lWDd1cDVfVmpDV2c) | [native](assemblies/R31-simple/native/AgentDock_R31_A15_BaseMountedNFC_ScrewPCBs.f3d) | 云端重开摘要一致 |

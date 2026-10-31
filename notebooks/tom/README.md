@@ -80,3 +80,5 @@ Superseded Buck/duplicate LDO projects are recovered through fixed commits and t
 | 2026-10-30 | [A14: side clips, recessed USB and tapped PCB seats](2026-10-30-a14-side-clips-usb-tapped-seats.md) | Owner decisions and digital evidence |
 
 [2026-10-30 — A14 S02 five-plate print speed](2026-10-30-a14-s02-print-speed.md)
+
+[2026-10-30 — A15/A16: base NFC, exposed clips and even speeds](2026-10-30-a15-a16-base-nfc-side-release.md)

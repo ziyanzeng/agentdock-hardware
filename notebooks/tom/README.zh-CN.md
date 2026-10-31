@@ -82,3 +82,5 @@
 | 2026-10-30 | [A14：左右侧扣、内凹 USB 与 PCB 攻丝安装座](2026-10-30-a14-side-clips-usb-tapped-seats.zh-CN.md) | 本轮用户决定与数字证据 |
 
 [2026-10-30 — A14 S02 五盘打印提速](2026-10-30-a14-s02-print-speed.zh-CN.md)
+
+[2026-10-30 — A15/A16：底座 NFC、外露卡扣与均匀速度](2026-10-30-a15-a16-base-nfc-side-release.zh-CN.md)

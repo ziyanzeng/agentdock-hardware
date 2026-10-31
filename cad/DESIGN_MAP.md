@@ -1,26 +1,17 @@
 # Current design map
 
-[中文](DESIGN_MAP.zh-CN.md) · [A14 assembly](assemblies/R31-simple/README.md) · [History](DESIGN_HISTORY.md)
+[中文](DESIGN_MAP.zh-CN.md)
 
-Current: **R31 A14**. The owner requests whole-device dry assembly, with no additional prototype samples.
+A16 exposes the front cover’s two upper spring paddles at the left/right sides by removing the outer rails beside the long slots. Each pressure face is 12x3.6 mm, reaches the 246 mm outside envelope and remains flush with the cover top. Press the upper paddles inward about 1.2 mm, lift the front cover 20 mm and withdraw. The lower catches, base and rear cover retain A15 geometry; the rear cover retains its original release and 20 mm lift. The lower catches are not the finger-pressure surfaces. Force, retention and fatigue remain physically unmeasured.
 
-| Area | Current decision | Remaining qualification |
-|---|---|---|
-| Body | 246 × 158 mm; one-piece base, two side-latched removable covers, cover Z61, frame top Z115 | Print warpage, clip retention and physical fit |
-| Controls | Four unchanged R31 PCBs; bottom Z50.4, released tip Z66.195 | Keycaps later; loaded switch operation |
-| NFC | Middle reads from front, outer readers from rear; open antenna-side guides; centered two-shell cards with 0.64 mm skins | Actual tag size and RF performance |
-| Wiring | Right-angle RC522 headers, mating plugs and 8 mm bends included; developed main/MIC FFC routes | Actual connector and cable dimensions, engagement and continuity |
-| Flip assembly | 52 × 20.4 mm leaves with preserved hinges, 74 mm shafts, scaled tooth fields with actual bores retained | Dynamic timing, mesh, fit, torque and wear |
-| Support | Straight columns, beams and plates, integral locators; PCB screws and cover snaps | Strength and alignment |
-| Electrical | R31 PCB/LED/latched-button upgrade unchanged; FFC positions on boards and pin meaning unchanged | Physical assembly, current and powered tests |
-| Printing | 128 parts / 41 engraved major pieces / five X1C plates, Generic PLA, 0.4 mm nozzle | Owner prints and reports dry assembly |
-| Storage | A14 local native and private Fusion; registry records actual sync state | Digital records do not imply manufacturing acceptance |
+A15's NFC retention remains: H has two Ø2.4 mm printed pins through the RC522 header-end holes, engaging L's Ø3 mm bores. L carries the PCB bottom edge. Four M2.5x8 screws attach each H/L pair to the base; the reader has no screw heads on its antenna face and no PCB adhesive. The cover only registers the guides; removing it does not require unplugging readers. The actual board lot is unmeasured; nominal 34 mm used-hole spacing is a fit assumption.
 
-[Five-plate instructions and IDs](assemblies/R31-simple/manufacturing/A14-S02-speed/README.md). The existing [FFC selection](../releases/r31-controls-2026-10-29/FFC_SELECTION.md) remains unpurchased. Older assembly coordinates and print selections are historical, including A11. Start any later revision from the registry-selected A14 native.
+Main, Voice, four button panels, three driver boards, Hall frames and MIC keeper all use removable screws or screw-actuated edge clamps. Printed seats have plain pilot bores for owner tapping; no PCB drilling/glue. The PCB retention hardware totals 54 screws: 4 M3x8, 38 M2.5x8, 6 M2x8 and 6 M2x10. Three obsolete M carrier pads are removed.
 
+The body remains 246x158x57 mm, cover and paddle tops Z61, display top Z115. USB retains its 4.6 mm recess and 9.6x4.1 mm opening. Four controls stay level; boards, FFC datums and pin meaning are unchanged. RC522 boards, right-angle headers and bend reserves remain buried at Z10–50. Cards retain 32x58x3.28 mm, centered tags, 0.64 mm skins and a 2 mm internal cavity.
 
-A14 restores left/right quick-release clips on both covers, with no cover-to-base glue. USB uses a recessed close-fitting aperture. Main, Voice and all four button PCBs use printed edge stops and top screws into owner-tapped seats. The body remains 246x158 mm, with a 57 mm one-piece base, cover top Z61 and display frame top Z115.
+The selected print set has 125 parts, 38 engraved major pieces, 72 leaves and 15 small drivetrain pieces on five X1C plates. Estimated total: **35 h 54 min 54 s / 588.32 g**. Travel is 180 mm/s with 2500 mm/s² acceleration; first-layer travel acceleration is 500. Ordinary outer/inner/infill speeds are 110/140/140 mm/s; first-layer wall/infill is 15/20. This narrows speed differences while retaining deliberate first-layer, bridge and small-feature slowdown. The owner's adhesion observation is not a confirmed diagnosis of its cause.
 
-Use 4 M3x8 screws for Main, 4 M2.5x8 for Voice and 2 M2.5x8 for each button PCB: 16 screws total. M3 pilots are Ø2.50 mm and M2.5 pilots Ø2.05 mm, through the printed seat. No threads or underside nuts are modeled. Clean/tap before electronics installation. Lower Main 0.9 mm to the right, slide left into the Type-C aperture, then fasten from above. C-1 remains unglued and removable.
+Digital evidence includes changed-solid interference, prescribed latch/removal travel, nominal finger-contact access, unchanged interfaces, manifold print meshes and bounded toolpaths without model warnings. Native archives were separately saved and reopened locally and in private Fusion. None of this establishes physical fit, adhesion, RF, audio, flip dynamics or powered acceptance. No printer job was sent.
 
-S02 changes slice speeds on all five plates; native CAD remains A14. Total estimated time is 26 h 07 min, saving 11 h 29 min 30 s. Layer height, wall count, infill and placement are unchanged; physical finish remains unverified.
+[Printing](assemblies/R31-simple/manufacturing/A16-exposed-release/README.md) · [FFC selection](../releases/r31-controls-2026-10-29/FFC_SELECTION.md)

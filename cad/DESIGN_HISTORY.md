@@ -2,6 +2,12 @@
 
 [完整中文版](DESIGN_HISTORY.zh-CN.md) · Reconstructed from preserved files on **2026-10-26**. Revision order is established by the named archives and addenda; this is not a fabricated cloud-version or timestamp history.
 
+## 2026-10-30: A16 exposed side pressure faces; A15 base-mounted NFC
+
+A16 exposes the front cover’s two upper spring paddles at the left/right sides by removing the outer rails beside the long slots. Each pressure face is 12x3.6 mm, reaches the 246 mm outside envelope and remains flush with the cover top. Press the upper paddles inward about 1.2 mm, lift the front cover 20 mm and withdraw. The lower catches, base and rear cover retain A15 geometry; the rear cover retains its original release and 20 mm lift. The lower catches are not the finger-pressure surfaces. Force, retention and fatigue remain physically unmeasured.
+
+A15 first completed two-pin/bottom-shelf reader capture, screwed base feet and cover-only registration, plus reversible driver/Hall/MIC retention. A16 changes only the front cover’s upper paddles for direct finger access; electronics and NFC mounting remain. A14-S02 and A15 slices are historical; A16 is selected. The speed revision responds to owner observation without claiming tested adhesion.
+
 ## 2026-10-30: A14 — side clips, recessed USB and tapped PCB seats
 
 A14 restores left/right quick-release clips on both covers, with no cover-to-base glue. USB uses a recessed close-fitting aperture. Main, Voice and all four button PCBs use printed edge stops and top screws into owner-tapped seats. The body remains 246x158 mm, with a 57 mm one-piece base, cover top Z61 and display frame top Z115.

@@ -1,0 +1,427 @@
+{
+  "changed": [
+    "AD-R30A14_FRONT_L",
+    "AD-R30A15_MIC_KEEPER",
+    "AD-R30A16_HALL_KEEPER_S1",
+    "AD-R30A16_HALL_KEEPER_S2",
+    "AD-R30A16_HALL_KEEPER_S3",
+    "AD-R30A25_READER_FRAME_S1",
+    "AD-R30A25_READER_FRAME_S2",
+    "AD-R30A25_READER_FRAME_S3",
+    "AD-R30A25_READER_PCB_S1",
+    "AD-R30A25_READER_PCB_S2",
+    "AD-R30A25_READER_PCB_S3",
+    "AD-R30A34_BASE_L",
+    "AD-R31_A13_RC522_1_COMPONENT_RESERVE",
+    "AD-R31_A13_RC522_2_COMPONENT_RESERVE",
+    "AD-R31_A13_RC522_3_COMPONENT_RESERVE",
+    "AD-R31_A15_DRIVER1_1",
+    "AD-R31_A15_DRIVER1_2",
+    "AD-R31_A15_DRIVER1_3",
+    "AD-R31_A15_DRIVER1_4",
+    "AD-R31_A15_DRIVER2_1",
+    "AD-R31_A15_DRIVER2_2",
+    "AD-R31_A15_DRIVER2_3",
+    "AD-R31_A15_DRIVER2_4",
+    "AD-R31_A15_DRIVER3_1",
+    "AD-R31_A15_DRIVER3_2",
+    "AD-R31_A15_DRIVER3_3",
+    "AD-R31_A15_DRIVER3_4",
+    "AD-R31_A15_HALL1_CLAMP_130",
+    "AD-R31_A15_HALL1_CLAMP_154",
+    "AD-R31_A15_HALL1_SHELF_117",
+    "AD-R31_A15_HALL1_SHELF_134",
+    "AD-R31_A15_HALL2_CLAMP_130",
+    "AD-R31_A15_HALL2_CLAMP_154",
+    "AD-R31_A15_HALL2_SHELF_117",
+    "AD-R31_A15_HALL2_SHELF_134",
+    "AD-R31_A15_HALL3_CLAMP_130",
+    "AD-R31_A15_HALL3_CLAMP_154",
+    "AD-R31_A15_HALL3_SHELF_117",
+    "AD-R31_A15_HALL3_SHELF_134",
+    "AD-R31_A15_MIC_204",
+    "AD-R31_A15_MIC_234",
+    "AD-R31_A15_NFC1_FRAME_FOOT_1",
+    "AD-R31_A15_NFC1_FRAME_FOOT_2",
+    "AD-R31_A15_NFC1_GUIDE_FOOT_1",
+    "AD-R31_A15_NFC1_GUIDE_FOOT_2",
+    "AD-R31_A15_NFC2_FRAME_FOOT_1",
+    "AD-R31_A15_NFC2_FRAME_FOOT_2",
+    "AD-R31_A15_NFC2_GUIDE_FOOT_1",
+    "AD-R31_A15_NFC2_GUIDE_FOOT_2",
+    "AD-R31_A15_NFC3_FRAME_FOOT_1",
+    "AD-R31_A15_NFC3_FRAME_FOOT_2",
+    "AD-R31_A15_NFC3_GUIDE_FOOT_1",
+    "AD-R31_A15_NFC3_GUIDE_FOOT_2",
+    "AD-R31_FLIP_RIGHT_COLUMN_1",
+    "AD-R31_FLIP_RIGHT_COLUMN_2",
+    "AD-R31_FLIP_RIGHT_COLUMN_3",
+    "AD-R31_HALL_SHELF_1",
+    "AD-R31_HALL_SHELF_2",
+    "AD-R31_HALL_SHELF_3",
+    "AD-R31_NFC_GUIDE_1",
+    "AD-R31_NFC_GUIDE_2",
+    "AD-R31_NFC_GUIDE_3"
+  ],
+  "removed": [
+    "AD-R30A21_DRIVER_CARRIER_S1:1",
+    "AD-R30A21_DRIVER_CARRIER_S2:1",
+    "AD-R30A21_DRIVER_CARRIER_S3:1"
+  ],
+  "labels": [
+    {
+      "code": "H-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        22.499999999999996,
+        52.42,
+        -87.8
+      ],
+      "cell_mm": 0.5,
+      "depth_mm": 0.4,
+      "width_mm": 6.58,
+      "height_mm": 3.58
+    },
+    {
+      "code": "L-1",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        21.499999999999996,
+        45.92,
+        98.08
+      ],
+      "cell_mm": 0.5,
+      "depth_mm": 0.4,
+      "width_mm": 6.58,
+      "height_mm": 3.58
+    },
+    {
+      "code": "H-2",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        104.5,
+        52.42,
+        84.48
+      ],
+      "cell_mm": 0.5,
+      "depth_mm": 0.4,
+      "width_mm": 6.58,
+      "height_mm": 3.58
+    },
+    {
+      "code": "L-2",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        103.5,
+        45.92,
+        -74.2
+      ],
+      "cell_mm": 0.5,
+      "depth_mm": 0.4,
+      "width_mm": 6.58,
+      "height_mm": 3.58
+    },
+    {
+      "code": "H-3",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        188.0,
+        52.42,
+        -87.8
+      ],
+      "cell_mm": 0.5,
+      "depth_mm": 0.4,
+      "width_mm": 6.58,
+      "height_mm": 3.58
+    },
+    {
+      "code": "L-3",
+      "axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "placement_mm": [
+        165.5,
+        45.92,
+        98.08
+      ],
+      "cell_mm": 0.5,
+      "depth_mm": 0.4,
+      "width_mm": 6.58,
+      "height_mm": 3.58
+    },
+    {
+      "code": "P-1",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        120.5,
+        98.42,
+        74.55
+      ],
+      "cell_mm": 0.5,
+      "depth_mm": 0.4,
+      "width_mm": 6.58,
+      "height_mm": 3.58
+    },
+    {
+      "code": "N-1",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        134.29999999999998,
+        96.37,
+        80.99000000000001
+      ],
+      "cell_mm": 0.35,
+      "depth_mm": 0.4,
+      "width_mm": 4.63,
+      "height_mm": 2.53
+    },
+    {
+      "code": "P-2",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        120.5,
+        98.42,
+        156.55
+      ],
+      "cell_mm": 0.5,
+      "depth_mm": 0.4,
+      "width_mm": 6.58,
+      "height_mm": 3.58
+    },
+    {
+      "code": "N-2",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        134.29999999999998,
+        96.37,
+        162.99
+      ],
+      "cell_mm": 0.35,
+      "depth_mm": 0.4,
+      "width_mm": 4.63,
+      "height_mm": 2.53
+    },
+    {
+      "code": "P-3",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        120.5,
+        98.42,
+        238.55
+      ],
+      "cell_mm": 0.5,
+      "depth_mm": 0.4,
+      "width_mm": 6.58,
+      "height_mm": 3.58
+    },
+    {
+      "code": "N-3",
+      "axes": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "placement_mm": [
+        134.29999999999998,
+        96.37,
+        244.99
+      ],
+      "cell_mm": 0.35,
+      "depth_mm": 0.4,
+      "width_mm": 4.63,
+      "height_mm": 2.53
+    }
+  ],
+  "part_count": 125,
+  "body_mm": [
+    246,
+    158,
+    57
+  ]
+}

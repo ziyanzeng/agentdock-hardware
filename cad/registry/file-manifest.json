@@ -1,5 +1,5 @@
 {
-  "revision": "R31-A14",
+  "revision": "R31-A16",
   "files": {
     ".DS_Store": {
       "bytes": 6148,
@@ -22,28 +22,28 @@
       "sha256": "aea03e1c6e42d122ec1a51a748093c66d7a858daf459a169db25d8584ab4a783"
     },
     "CLOUD_INDEX.md": {
-      "bytes": 57245,
-      "sha256": "7ffcd36317b7e43c8d46969a13de3bb48210d627e6b3bbbc13fed4a82f42fda9"
+      "bytes": 58007,
+      "sha256": "4487c5450a0a48986da88246b168873c08f2c442195eee9c673aba50d3b5662d"
     },
     "CLOUD_INDEX.zh-CN.md": {
-      "bytes": 56308,
-      "sha256": "6534bf7a4d8e456d82b760a9dc62062fd3fe8805e8ab339a4554b09e42d5757e"
+      "bytes": 57062,
+      "sha256": "465011e039d3176ced9e19c0cca05bd2ef1c776384039ed9fff49b69e7123adf"
     },
     "DESIGN_HISTORY.md": {
-      "bytes": 48460,
-      "sha256": "5e6f8aab2be83ef831c91b5bb0c11e8ddc98464a43e5a29211ff0ae5c25dc370"
+      "bytes": 49492,
+      "sha256": "79d392fb653d2e68d75055ae3c4cd2ea9ce90db55b56184a34dfeafaca84ca00"
     },
     "DESIGN_HISTORY.zh-CN.md": {
-      "bytes": 41367,
-      "sha256": "70bed86ecbf4cd6083212e339453e3be27a95bc92d9bd6077fecdcd23c785d87"
+      "bytes": 42212,
+      "sha256": "57d9f0fc996aa92277834b9f06a54391842218e3c8eb1b944fe78eb073fdea12"
     },
     "DESIGN_MAP.md": {
-      "bytes": 2949,
-      "sha256": "de87dbfbf3fe97217257cc6a672ec9295ff22bb01cfe06cd389a3fac6e269b55"
+      "bytes": 2887,
+      "sha256": "d028de8f06e8e1a0675067c2dc2181a438f6d7349bc18d1fda7c2fc66f2a5727"
     },
     "DESIGN_MAP.zh-CN.md": {
-      "bytes": 2642,
-      "sha256": "9d15095a8451e7ded33feaf0590d348635c94f57023e5f5c5809f1ed211107c6"
+      "bytes": 2501,
+      "sha256": "3f9fcc855111c14d57575c2b7da0dd640bfe807ec28081cadf5c29a0d8fd9b14"
     },
     "DESIGN_RESET_REVIEW_2026-10-28.md": {
       "bytes": 12389,
@@ -54,12 +54,12 @@
       "sha256": "b5f2a5bb95ffb36bb15a106eaff49e3e5f09cff7c04e7f355837092ffa6d066f"
     },
     "README.md": {
-      "bytes": 3020,
-      "sha256": "4b372d9e16148cacbdba21c9b70767f8860eaf347ca420d0c5d789de353e8171"
+      "bytes": 929,
+      "sha256": "580572f7477f3dbea2b7476ffdeb45756f6577cea3662f117e3694a1d6a2ebeb"
     },
     "README.zh-CN.md": {
-      "bytes": 2713,
-      "sha256": "fdc4c9ca5263e53b86b4ed970ec92615d86b8215924a62124f30f79b9e862d2b"
+      "bytes": 899,
+      "sha256": "95f0068a0a383015be30909d4013237784f17f0a1d989dc42d024dcba8ac52b0"
     },
     "SYNC_POLICY.md": {
       "bytes": 4723,
@@ -9918,12 +9918,12 @@
       "sha256": "d1d3240f924d3155dbfd9124a3c88b95a00b74f161bc04d3e9294852eccff761"
     },
     "assemblies/R31-simple/README.md": {
-      "bytes": 2751,
-      "sha256": "1052f76afe715bd2578d9602654a2d8f7bb2143d7c1bce9f9efca904c59abe46"
+      "bytes": 2982,
+      "sha256": "5adc851a1e987726f74ea4cb1d81e29f2af27fdb3653d59a3ce52e4909eb6b1e"
     },
     "assemblies/R31-simple/README.zh-CN.md": {
-      "bytes": 2460,
-      "sha256": "f45de3ad9d842a7d9766cf21597cc19b6384940c6b40da512b7d7781c20fe8e3"
+      "bytes": 2596,
+      "sha256": "9dddfb0a234bca68f06f8337d23167775d38d16035c449e9b04c6e125757fd9e"
     },
     "assemblies/R31-simple/evidence/A01/assembly-iso.png": {
       "bytes": 512479,
@@ -12176,6 +12176,234 @@
     "assemblies/R31-simple/evidence/A14/visual-review.json": {
       "bytes": 318,
       "sha256": "d28b95354365aa9a525a31050f3e2f586aecfcfb2f33010fd6345da5c1aa87e3"
+    },
+    "assemblies/R31-simple/evidence/A15/assembly-iso.png": {
+      "bytes": 524850,
+      "sha256": "25dd7c5762024dab9f1c0c2d1ac5a0fe3b20e7ceb4c857ed51d6e7cddeaf54ab"
+    },
+    "assemblies/R31-simple/evidence/A15/cable-clearance.json": {
+      "bytes": 178,
+      "sha256": "74abb4ea7934ce5694cf87f5fa893d1ae26eea0eb66801e30d5e1b75e022334f"
+    },
+    "assemblies/R31-simple/evidence/A15/card-clearance.json": {
+      "bytes": 236,
+      "sha256": "deef3d41a2b8d73ca96e1d4918772a4b936a232166e8e105dcdddd07427f144f"
+    },
+    "assemblies/R31-simple/evidence/A15/cover-locators.png": {
+      "bytes": 457523,
+      "sha256": "49838db83573ca833632749ae8bdc62f08008789b5c7da917f4b692a5b9e8721"
+    },
+    "assemblies/R31-simple/evidence/A15/cover-release.json": {
+      "bytes": 7350,
+      "sha256": "cdff8eee300ba7a7b547f2a4e6801277d9dde08857b9e8151c83fad248621d73"
+    },
+    "assemblies/R31-simple/evidence/A15/design-delta.json": {
+      "bytes": 7169,
+      "sha256": "1739349558a965fa1c34dd340878174c2a1c00c0fa17ff5b0d12a4a2a61ec57a"
+    },
+    "assemblies/R31-simple/evidence/A15/export.json": {
+      "bytes": 422,
+      "sha256": "beafd98aab0afb5f17a803494b5654e7b330bc4459cba78085863d78fb949a69"
+    },
+    "assemblies/R31-simple/evidence/A15/fasteners.json": {
+      "bytes": 14903,
+      "sha256": "85b4c3eb39b09640ecf06f3254d6ff5897069ea34176e37741c4ac5a50bb02dd"
+    },
+    "assemblies/R31-simple/evidence/A15/finalize-status.json": {
+      "bytes": 118,
+      "sha256": "ae95f76419ba55de1ed168e2577c682aeabe1323ed0fc1120b5df28abd151881"
+    },
+    "assemblies/R31-simple/evidence/A15/hall-clamp.png": {
+      "bytes": 537041,
+      "sha256": "82d8d9c404b4e1d71c07106ed7b04dd0552107769e133dc76e6ccb63707afe16"
+    },
+    "assemblies/R31-simple/evidence/A15/internal-wiring.png": {
+      "bytes": 808701,
+      "sha256": "adb972d774e27627f58b18ca91b80e4275545a7cd4368d21575fd9eadf669550"
+    },
+    "assemblies/R31-simple/evidence/A15/mesh-inventory.json": {
+      "bytes": 563,
+      "sha256": "becb4f2ab5c764a114adc57585f9c72c1e5f28c4894e5ef668ed0fce8b19c661"
+    },
+    "assemblies/R31-simple/evidence/A15/nfc-base-mounted.png": {
+      "bytes": 208596,
+      "sha256": "5be87b5ec5c8592a60ff9014b35b5a1fdda056e95369b88283d863d9f7c103b0"
+    },
+    "assemblies/R31-simple/evidence/A15/nfc-exploded.png": {
+      "bytes": 460068,
+      "sha256": "d4fe4171acb0ce88bc7c7c4b3a4eb75481e16e46dba49a1529851eca4eee51d4"
+    },
+    "assemblies/R31-simple/evidence/A15/nfc-mounts.json": {
+      "bytes": 2846,
+      "sha256": "ecd6e8904c0b571b978f21a391098c003c1f4e251504df3aa483f81d0d802730"
+    },
+    "assemblies/R31-simple/evidence/A15/output-inventory.json": {
+      "bytes": 912123,
+      "sha256": "41c1992258ba3d927347bdb8e09a0527f07c0bbb91827bf3cdba292c54111fbc"
+    },
+    "assemblies/R31-simple/evidence/A15/parts.json": {
+      "bytes": 200453,
+      "sha256": "f3d42aa21c49a7a03492c3db2e7c2499bfd34e55732694d32522ace3f739e862"
+    },
+    "assemblies/R31-simple/evidence/A15/pcb-holes.json": {
+      "bytes": 104910,
+      "sha256": "647fc5d106ab788301581f6dd00511411fe8d0cd0be627d70ff4c305e734abf4"
+    },
+    "assemblies/R31-simple/evidence/A15/probe-status.json": {
+      "bytes": 47,
+      "sha256": "a57c8e499fa6b3cdc0254a61261a529d230abdcc327a45ed91c9a1876784f900"
+    },
+    "assemblies/R31-simple/evidence/A15/review-status.json": {
+      "bytes": 58,
+      "sha256": "bc4bec7106b8d54ed91f0044149179f5e976e36c9aa853e814eefb53cd37c138"
+    },
+    "assemblies/R31-simple/evidence/A15/service-motion.json": {
+      "bytes": 3383,
+      "sha256": "158f026c9c19b7153c980735b09d240de918b6f3cfb2714f0dc762e2b7272c40"
+    },
+    "assemblies/R31-simple/evidence/A15/static-interference.json": {
+      "bytes": 49,
+      "sha256": "1dad742a26a5593358ccf154bcc8effe8d5ddac31db2f8b301753f99b4e81331"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P091.stl": {
+      "bytes": 32284,
+      "sha256": "91727d1e50b6c16930b7e2d128198f6e9340cc04a50d8d0c9c1184bca982156b"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P094.stl": {
+      "bytes": 37484,
+      "sha256": "11ebaf707daa5d53179b167e48eda50e35e1946b06ef1f0092bb37ebff7a1331"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P095.stl": {
+      "bytes": 67784,
+      "sha256": "84e8b1643f8b8db6810cc8071093f5bb1839a044424a7fba8825c9552248d77a"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P096.stl": {
+      "bytes": 67784,
+      "sha256": "fb1c194ef1644bca2469d86caeed3ca7bf218fe0e841bcdf671acf575e32dffb"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P097.stl": {
+      "bytes": 67784,
+      "sha256": "eadeccfed7e191e03bfa99f9c4a65d6b70941e4cb4ddb69b2c1d22df54d147ad"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P101.stl": {
+      "bytes": 43884,
+      "sha256": "f155d17bd4304489131a59f601e3bde678052800b2e9f689855b3be89ebce1f2"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P102.stl": {
+      "bytes": 43884,
+      "sha256": "45fb6a5a9bc0df9788ce24126be1273c04bd2f730d6da92d1be6ae1f12cfb278"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P103.stl": {
+      "bytes": 43884,
+      "sha256": "6e7f7479d2592fdf77b7e746031f511e54590cb448d481eea58d7a6cbf770b39"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P105.stl": {
+      "bytes": 701884,
+      "sha256": "f464058e34f4d2e659eea2a3a6e198b671af3a3c025b192a9c33a03f9fe84e69"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P121.stl": {
+      "bytes": 49684,
+      "sha256": "f2ad405aa32b12184b8ad8802bfa1b9a7cf9e33881af29065ef2b0b4d930f797"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P124.stl": {
+      "bytes": 83784,
+      "sha256": "bd64c75993ae7c2d35f3a2b07562e02e0fc626f6341d9446abddbd3c4316e542"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P126.stl": {
+      "bytes": 49684,
+      "sha256": "5d476e30d0edd2b374194a7f7bc047f88428471f76aacc742fc3406e6e5515ff"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P129.stl": {
+      "bytes": 83784,
+      "sha256": "5bb7fdb6f6a098e2941cfbfc71944ad6a5c73ae7c6ca42d9c9e61820a04c00d5"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P131.stl": {
+      "bytes": 49684,
+      "sha256": "cddd812f84168bf3a745f2e50c9794f4d0927cf9e0bf5dd9ae59873033ed5e65"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P134.stl": {
+      "bytes": 83784,
+      "sha256": "d855e5e869034016c04b7b7148b574a4467ada9a8f4d2339f818494c97864a20"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P135.stl": {
+      "bytes": 77084,
+      "sha256": "33c89233219d275a53ae5aaa07733eeaaa5c79e18c00ff95aaef2583ead2b423"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P138.stl": {
+      "bytes": 77084,
+      "sha256": "e5bb112cedb246ea47c7151c73e113853a35c68581f7142449ecac5d2c2f10fe"
+    },
+    "assemblies/R31-simple/evidence/A15/stl/R31-P141.stl": {
+      "bytes": 77084,
+      "sha256": "c5522cc64c9f8eb05a7f9a38ea0e22a72c366133e86297c5e1098ea99ec165ba"
+    },
+    "assemblies/R31-simple/evidence/A15/transaction.json": {
+      "bytes": 321,
+      "sha256": "ad47915019472ceee26c2192c32a5ad23e0c320cc8c8780c95c4582e24220c92"
+    },
+    "assemblies/R31-simple/evidence/A15/unchanged-interfaces.json": {
+      "bytes": 154,
+      "sha256": "1e0a62e890489e3ab7ad2f75416fd9529a2fcaff2913233682e2fca0cfe1cd6b"
+    },
+    "assemblies/R31-simple/evidence/A15/user-review-preserved.json": {
+      "bytes": 186,
+      "sha256": "a7683f75484acd722ebb8c6fa5a0c4354cf6197974206ff6668c9dfab4e9deaa"
+    },
+    "assemblies/R31-simple/evidence/A16/assembly-iso.png": {
+      "bytes": 527330,
+      "sha256": "8298ae095c40e1b658033fbd27ffe452213c399c475e3072d4071c264fb8f120"
+    },
+    "assemblies/R31-simple/evidence/A16/cover-release.json": {
+      "bytes": 4834,
+      "sha256": "af2f1be6bc1879fa2a4cd0d3e05a976281c98b6c6a8501f877c20e1f224a6b21"
+    },
+    "assemblies/R31-simple/evidence/A16/design-delta.json": {
+      "bytes": 352,
+      "sha256": "feb6addbfabf63225f1dcdf232bf82c725927d08d3703ae0b32c943306c84b8d"
+    },
+    "assemblies/R31-simple/evidence/A16/export.json": {
+      "bytes": 417,
+      "sha256": "fb83ce2691e0bab505296fa2fe302bc30212a1277c6d75b75a503f880459204a"
+    },
+    "assemblies/R31-simple/evidence/A16/finalize-status.json": {
+      "bytes": 118,
+      "sha256": "ae95f76419ba55de1ed168e2577c682aeabe1323ed0fc1120b5df28abd151881"
+    },
+    "assemblies/R31-simple/evidence/A16/mesh-inventory.json": {
+      "bytes": 563,
+      "sha256": "becb4f2ab5c764a114adc57585f9c72c1e5f28c4894e5ef668ed0fce8b19c661"
+    },
+    "assemblies/R31-simple/evidence/A16/output-inventory.json": {
+      "bytes": 912136,
+      "sha256": "e21bb0f7debfce50ea363cfc36d5c734fb9c3517a708394aa89977fc399192f8"
+    },
+    "assemblies/R31-simple/evidence/A16/parts.json": {
+      "bytes": 200466,
+      "sha256": "a806d5ef01cd615bd5fadd39fe42801458aa8d9279528109231a30445c766725"
+    },
+    "assemblies/R31-simple/evidence/A16/side-release.png": {
+      "bytes": 126145,
+      "sha256": "ae1bfc5e3b7b8ce8e49e4d1ea6c14d6eb4bb748a5df8ec323eacf9526f707d87"
+    },
+    "assemblies/R31-simple/evidence/A16/static-interference.json": {
+      "bytes": 17,
+      "sha256": "c60babcf7cf64f4ef90331f8a2bf8b0244a699ba55bab374cc748653b7f214b2"
+    },
+    "assemblies/R31-simple/evidence/A16/stl/R31-P091.stl": {
+      "bytes": 33484,
+      "sha256": "b40bffcc74462990c02ec960a5ee33f259289234385c5b1e634c64f2e68fd0f4"
+    },
+    "assemblies/R31-simple/evidence/A16/transaction.json": {
+      "bytes": 316,
+      "sha256": "48f47c1a9d648274e7b83890547867fb17b8c51726a3b12cf99d1493c9c2c783"
+    },
+    "assemblies/R31-simple/evidence/A16/upper-paddle-close.png": {
+      "bytes": 125524,
+      "sha256": "707834b5d885ca8725d4a1c4898a66aeb8d405edcfbd2487e23b76d9e438813e"
+    },
+    "assemblies/R31-simple/evidence/A16/user-review-preserved.json": {
+      "bytes": 188,
+      "sha256": "b93f6522d93565fb1f814cedf3d3f4f8808f28bfa8b28ade40df6f8bb5f94ec3"
     },
     "assemblies/R31-simple/evidence/A43-audit/cloud-version.json": {
       "bytes": 138,
@@ -20833,6 +21061,1666 @@
       "bytes": 59384,
       "sha256": "8ccb587e40e214d48404ff678f0959387693a962ac9743019845bd5fed1725af"
     },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/README.md": {
+      "bytes": 214,
+      "sha256": "326fb729f4849f6254dbbb3c80220652589b6024bd1a592f45493bd9d152d196"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/README.zh-CN.md": {
+      "bytes": 190,
+      "sha256": "022cc8d1b009bed5388c5ba99962971d2f159839d444c251b43ae0fe0db4a1eb"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04-faster-layer-0.20.svg": {
+      "bytes": 1909090,
+      "sha256": "a021c870ab2ac4034c8c61ab655bf22832648f4bbb85f52b4cf74253f5e21b26"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04-faster-layer-1.00.svg": {
+      "bytes": 5949172,
+      "sha256": "5acd7b242d62f52f3df4588a0207f97696643daabfabf78bda07f2e4f9c31301"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04-faster-layer-6.48.svg": {
+      "bytes": 5226,
+      "sha256": "04f9ce54b19f4efe43e757bd45a4367339f7db40c8038d2736cb27fb78d4a472"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04-faster.log": {
+      "bytes": 1173,
+      "sha256": "420ca96cc3de336a43d856901d480d46e370ac873b22f5bd6e5cc8be098fc37d"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04-project.log": {
+      "bytes": 202,
+      "sha256": "f8b44075d88b003d6a5a2c1f770f86dfed3bffd69945034ed1fb2d5827a5531b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04-faster-layer-0.20.svg": {
+      "bytes": 4480199,
+      "sha256": "1715b2d205ee3a033591ca234f26162ece5a88cca16a6b383eff2dc247da37bc"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04-faster-layer-1.00.svg": {
+      "bytes": 4548161,
+      "sha256": "1b483b34c1777cd5354c7da7577bdb15de8d7cb259791ac4aabb318770a072cb"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04-faster-layer-6.52.svg": {
+      "bytes": 4391,
+      "sha256": "678ad736b193c142f72a73e46b76f68e50860d747c69fd01d944946bf6bbfd8b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04-faster-layer-6.55.svg": {
+      "bytes": 4962,
+      "sha256": "fdbdf9898d2b0f7f5e9a777b56cd921ac76469a95c14f3585990daec04f817e8"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04-faster.log": {
+      "bytes": 1033,
+      "sha256": "a67e7d8e2cf4e5721a7ed86385eb716960568dc6e0a422396eaee9b8c8a12d70"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04-project.log": {
+      "bytes": 202,
+      "sha256": "f2517f1f3356d10e745d284c681bf26d11ba19130acc07ce764bcbbe2825c128"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04-faster-layer-0.20.svg": {
+      "bytes": 3232194,
+      "sha256": "6c714879830912d4fb747f100317f02fc46c73f49106d7517d261443aab1f19a"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04-faster-layer-1.00.svg": {
+      "bytes": 746245,
+      "sha256": "eb21cd19fdc527b8249611ff61b5b9a5ce374da83fa61340d8134a8e38be9664"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04-faster-layer-6.55.svg": {
+      "bytes": 11865,
+      "sha256": "daa8adc47d10a59be661140bde29e6ae1a67cfc6b95a61395fdda0d1cea66d03"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04-faster.log": {
+      "bytes": 1033,
+      "sha256": "8417a48916ab2228756dc7c172fded2accd3b48a331299c0c0f6a4b56a8329ec"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04-project.log": {
+      "bytes": 202,
+      "sha256": "188f07de99a70b55b8bea192273c4abb8c1ad2b52ce60f7d260718f2f37b86d2"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04-faster-layer-0.20.svg": {
+      "bytes": 1279189,
+      "sha256": "2bd004c6bc21e480a411102b8dfd28403557a415ca134ca788a5467affca14c6"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04-faster-layer-1.00.svg": {
+      "bytes": 3315554,
+      "sha256": "37a4535cc207b2c713c26c1016e93da182564a99fab186df37e9d1ba805bd66f"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04-faster-layer-6.44.svg": {
+      "bytes": 23939,
+      "sha256": "228c07eace975a3a23f49b17b5a392b98d280c92834085103a2af4ad9315b5b3"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04-faster.log": {
+      "bytes": 1033,
+      "sha256": "16a70bce75da0199ca4a69e3c6fddecb4e7f99a70899be51403cc270c325f48b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04-project.log": {
+      "bytes": 202,
+      "sha256": "2ea05e8441673bc3062f482c13550f94bf75cbfdf979556d8892b6853e93b59c"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04-faster-layer-0.20.svg": {
+      "bytes": 5943213,
+      "sha256": "37e68998ee24b5046c76d94887e5cdb278f2046a0b5b89370c21753e0cae5eac"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04-faster-layer-1.00.svg": {
+      "bytes": 2109261,
+      "sha256": "64a55ff4e98ba6bc06c473401c239af5056b7d18853442139a2dda1a68b3b224"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04-faster-layer-4.04.svg": {
+      "bytes": 121802,
+      "sha256": "09ebcebff485f2fe5959e737df68e30cc55c568d587f9f7d62d7996b78b4156e"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04-faster.log": {
+      "bytes": 1033,
+      "sha256": "ef98e1fbcc25036e7a8208a1f974688993f69c8ab8e104f689cd42a4ae53c130"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04-project.log": {
+      "bytes": 202,
+      "sha256": "3aa912c99be30792ff8d04b3df8a8f926f527e39844c3b0dcdfac824d76539a4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/faster/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04/plate_1.gcode": {
+      "bytes": 23729478,
+      "sha256": "4f419dc85c5a02373fb68de5ba6921f5015aa8a976f32310abb34e4c571897d4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/faster/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 6604,
+      "sha256": "93aa320c3560f6c341e1dbcabe1147346f1110e5062565b2a3c187c8b02e19d3"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/faster/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04/plate_1.gcode": {
+      "bytes": 17036277,
+      "sha256": "1269d8c5ee8a3c62d0603f2c4b13b36a0970a5412dd811f923372897cddc2773"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/faster/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 11473,
+      "sha256": "b7b3221493ee1de14bd5263ee9ed047ad0d219584257be21b43daebf2db3d7a8"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/faster/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04/plate_1.gcode": {
+      "bytes": 8818235,
+      "sha256": "7d7eff171a4a6c1ddc2777256a5977e42b12f572a7875e4e6141e28ab0f97e6f"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/faster/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 22368,
+      "sha256": "a6870721e54b3a1b2ae26bcc7be6c977dfea83e39450220b33e1f0b3156bfc58"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/faster/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04/plate_1.gcode": {
+      "bytes": 8864521,
+      "sha256": "efb2032672c40c73bb175be45040c419962038a9fa8165b032155fb762554cb5"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/faster/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 4597,
+      "sha256": "59776c42e943728f4fbd32bfea22f8109d54d17a95f40db919028348faf3ba30"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/faster/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04/plate_1.gcode": {
+      "bytes": 8209197,
+      "sha256": "a56ed443b953033472833252243cb3acb3aad62b3c5179eb06702b801328f142"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/faster/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 27174,
+      "sha256": "6590fa374d09c6bdcb418d4f527dfeb40eee0566955e87488f0acff91d43caeb"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/project/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 207,
+      "sha256": "b240dc3f68f8c0018f0c140ffb9e60c99b9f65e1fdfe97a285960a373e19235a"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/project/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 208,
+      "sha256": "6a1e57f47d96f89b80ef538065fcd7d3ccbd6969ea2b99387ad189ecc25abc3e"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/project/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 207,
+      "sha256": "8ca34832b3caab9308aefcc2deb25475fa12569b59e918e5f6a96c77ce220f0c"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/project/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 206,
+      "sha256": "5b674ecb5ba695c7b495f0db8bd5fe68a0f201c37a1cf253a7f27c2220e64ec4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/cli-output/project/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 208,
+      "sha256": "8a489e8c66d27839e7719e9d7beb5edd780d4bf1e780fbc35567a29f98c03f89"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/diagnose-plate2-layer-0.20.svg": {
+      "bytes": 5920501,
+      "sha256": "644a2b02ec805329af1c70c0ae4e0c286b30a68db96d41479f0d224715eb685b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/diagnose-plate2-layer-1.00.svg": {
+      "bytes": 2577873,
+      "sha256": "5bab6592ddfb4542534484364dd21acaf558614dfd6f6a6941ff2809543496ee"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/diagnose-plate2-layer-6.52.svg": {
+      "bytes": 4361,
+      "sha256": "49b3ac084a1f733c14f2a2900b97365d57bc45de6fabd9fe1bf6a919437d92c3"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/mesh-qa.json": {
+      "bytes": 51186,
+      "sha256": "6b0b983e3faa2239db185de124771fe5467a02b0792c9be703e3b76848c8843a"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/packing.json": {
+      "bytes": 297740,
+      "sha256": "65e393abd22c531a4a369cc5c9c938682d3d2d2ce07e527026c20097aaba250e"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/slice-commands.json": {
+      "bytes": 13058,
+      "sha256": "a73bbe3075ab52b74193e008ebcc891ccdb93e4ec3c6fcbeb3386bae8b529c85"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/evidence/toolpath-qa.json": {
+      "bytes": 12354,
+      "sha256": "82c679ceca664258a80ba03ea45682c78c9078212f0a73a52d1067012189eaab"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/images/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04-faster-plate_1.png": {
+      "bytes": 9703,
+      "sha256": "677d0aaa53097b5ced234f2b6278ae4b5e303ff6424e6471126b6f7a09df2539"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/images/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04-faster-top_1.png": {
+      "bytes": 8331,
+      "sha256": "6be2a4b8a6b63e546b681ff96388ab020277b2af75868bae4df2bd242b97b49c"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/images/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04-faster-plate_1.png": {
+      "bytes": 15854,
+      "sha256": "f4e6d5152458ecf6a148c5fe5bea209016cca20437bdb34292e2b64b4020811f"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/images/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04-faster-top_1.png": {
+      "bytes": 12969,
+      "sha256": "ada015e6b26035dfade96331fc51f9f181629e89af7344babd2b3038608795d5"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/images/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04-faster-plate_1.png": {
+      "bytes": 13584,
+      "sha256": "fd1d5b3dedf0df2aa475eabde7397464cdc52145e5c80e242e94d08068149528"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/images/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04-faster-top_1.png": {
+      "bytes": 13423,
+      "sha256": "89bec8ed4480ccdcdbec7f24efca97bcde6018d848bfa30ac5b314f6dda17e36"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/images/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04-faster-plate_1.png": {
+      "bytes": 9040,
+      "sha256": "1a79b044fce1bf7622179ca59e6967124c9b2c10a2e2bf9380d8409871922535"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/images/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04-faster-top_1.png": {
+      "bytes": 6318,
+      "sha256": "3363e9cb0debf422825ee3432e1d641c7ef8add4637525a84cdd14c5e3bdd4d6"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/images/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04-faster-plate_1.png": {
+      "bytes": 14709,
+      "sha256": "205bfeed2276ac48f69c8bcb7eb97cbbc34d68325a0af174c3aec1193c784a18"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/images/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04-faster-top_1.png": {
+      "bytes": 17802,
+      "sha256": "c6b58cae0b9c3f1834e3728a2ffe0b05c007a48c8ab59bfaf33c0c031bf44580"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/plates/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 151658,
+      "sha256": "ebd38313e107e2f690f77fc95653b851fd8e08be182ac6966907e589a5629d82"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/plates/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 1153870,
+      "sha256": "7bcf95e66ed14a99fdb5ecb0feb78477b5ee379ab1c053e4a03bb99171379a0a"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/plates/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 212850,
+      "sha256": "e6371b872ee4bfafa16bb597778a7f7ab181f0930010a0a6a874256d6c2aeb44"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/plates/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 37857,
+      "sha256": "b31ecd908504078efceacc7885662c03adf82ba5a472a6fd6ab024955ff5da37"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/plates/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 1156274,
+      "sha256": "9ca6b67fe5e2c71ef10d652d71f7bbd97d7b1377eebf276313c75e95571dfef8"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/print/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04.gcode.3mf": {
+      "bytes": 4551503,
+      "sha256": "8a1a1e994b691ebb6efabf4af75b556d8840fa6df458dc2023f9d049498068a0"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/print/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04.gcode.3mf": {
+      "bytes": 4884216,
+      "sha256": "5ae89c6cd7a5f215eac7ac74f498656b5eea439434b3517d4e50a6cf66afe359"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/print/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04.gcode.3mf": {
+      "bytes": 2063656,
+      "sha256": "893f15148cd3ce60c7eac48f9069ca192d1fe4c8cdf62bf5deab5a1a35119bfb"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/print/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04.gcode.3mf": {
+      "bytes": 1690109,
+      "sha256": "6b4ab7a5c4dcf975cba8e994c553a37df1830490a79dcb537a5f106bdf840131"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/print/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04.gcode.3mf": {
+      "bytes": 3525664,
+      "sha256": "2972cde90c30a23c2e3a3b10a352e95a1f2c66d23cb0a20f5d2102b6a6abeaa7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/profiles/faster.json": {
+      "bytes": 7949,
+      "sha256": "8b87bd2f2d1b496fd8e0be9331467dbac67189c52ac922638e212be15c77c3ce"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/profiles/filament.json": {
+      "bytes": 7743,
+      "sha256": "a341643a2e7bb27e93f110a1dea1c9f3b1ba42fa2e1edfb24d63e163ef9ad227"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/profiles/machine.json": {
+      "bytes": 35585,
+      "sha256": "a178190f71e3a22488a4bcf459a0a4daf61bd51fc8fd51f2a562a8321215e519"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/projects/Team17_R31-A15_Plate01_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 209438,
+      "sha256": "f69ec971aac76501e857e7f6286e9dcc702af073092e9e1d62bdc46a568404c6"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/projects/Team17_R31-A15_Plate02_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 1321982,
+      "sha256": "affee84e920e0c1b8db5b44d6406771483ae63767e626944240c6344263d08f8"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/projects/Team17_R31-A15_Plate03_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 369632,
+      "sha256": "32c4aa9afb49c0bf97b1f1c76f2c0e4a7ec5041aebc46aee16e5d4d2a37d9cbd"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/projects/Team17_R31-A15_Plate04_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 79792,
+      "sha256": "3809f048c5b81b029e8725faf0367c0d0b8500eff80f98ee2c4e25c932f186e1"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/projects/Team17_R31-A15_Plate05_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 1406564,
+      "sha256": "73bfdaf0ef24d51702ddce4cfa829bc857738842e7dbffbb5b0a95da855cf598"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P001.stl": {
+      "bytes": 23084,
+      "sha256": "b60f43f03250c406b2ba2c0146000011f578c7ffb92e8c3337a6a8eed4a3a278"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P002.stl": {
+      "bytes": 23084,
+      "sha256": "5348f48d9f6b39fd9a69ab4cac38721fc4e148598d14801e18086f34e4baf598"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P003.stl": {
+      "bytes": 23084,
+      "sha256": "b245bd9dbc4afd3e7d3c80a15f2c4d7f99e7e2b3580670dea01ed5bbdab9e6e7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P004.stl": {
+      "bytes": 23084,
+      "sha256": "874eec5d0688b2f951243c413039d347c393fd2e56f04090985fa3876157038b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P005.stl": {
+      "bytes": 23084,
+      "sha256": "79496d2a0b8f2ad2acbac7287a827b5e4fd92aa3ed41c95471779e1905b68969"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P006.stl": {
+      "bytes": 23084,
+      "sha256": "b245bd9dbc4afd3e7d3c80a15f2c4d7f99e7e2b3580670dea01ed5bbdab9e6e7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P007.stl": {
+      "bytes": 23084,
+      "sha256": "5bb8bd9bb47823fa5d0c28f88b9fa172f85c33bb4a3d45243635565d69beddaf"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P008.stl": {
+      "bytes": 23084,
+      "sha256": "18020f89bd1d29d386b96decda08d1e0a7e8bf767cf4d4fe7f5a7531bfd06f45"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P009.stl": {
+      "bytes": 23084,
+      "sha256": "b7d7e2143957200b90d8d155bdc8135a06430a60c72c9a753edc98637511b3e7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P010.stl": {
+      "bytes": 23084,
+      "sha256": "706f6932907ff7799c9d5e3f49aaa000b67d09665960e4de8ce4a7447e482303"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P011.stl": {
+      "bytes": 23084,
+      "sha256": "93b81c662317c21d5bab08b92a03f1268ce201bf8067baba179e701b2196588f"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P012.stl": {
+      "bytes": 23084,
+      "sha256": "44bd6ef3ad30eb8b56fc8dd378bb8259e79925fd04b2ee80eecf2e9f79039d7f"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P013.stl": {
+      "bytes": 23084,
+      "sha256": "6a10a3748acba1c87dfbb1274365e2aceb7f25994eb5f6e177d1f327f7d6a76b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P014.stl": {
+      "bytes": 23084,
+      "sha256": "6a10a3748acba1c87dfbb1274365e2aceb7f25994eb5f6e177d1f327f7d6a76b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P015.stl": {
+      "bytes": 23084,
+      "sha256": "b7d7e2143957200b90d8d155bdc8135a06430a60c72c9a753edc98637511b3e7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P016.stl": {
+      "bytes": 23084,
+      "sha256": "6a10a3748acba1c87dfbb1274365e2aceb7f25994eb5f6e177d1f327f7d6a76b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P017.stl": {
+      "bytes": 23084,
+      "sha256": "79496d2a0b8f2ad2acbac7287a827b5e4fd92aa3ed41c95471779e1905b68969"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P018.stl": {
+      "bytes": 23084,
+      "sha256": "5bb8bd9bb47823fa5d0c28f88b9fa172f85c33bb4a3d45243635565d69beddaf"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P019.stl": {
+      "bytes": 23084,
+      "sha256": "517b8d05c857f024383c31ae10c36c758d0f290b0cc209f48539e0d479aed30c"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P020.stl": {
+      "bytes": 23084,
+      "sha256": "ad839e84fd44d378b1b15b541af0655beae0f43628d20befba41ae7e1e775192"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P021.stl": {
+      "bytes": 23084,
+      "sha256": "2485aa31a71e373c9e3febc2fc5bad3d297f6c924ae5531d67e5093fa183a7d4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P022.stl": {
+      "bytes": 23084,
+      "sha256": "c0772c066993625d9d3fa92e151fa23a3c14380421717fa6ee4b0eb48cad49d5"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P023.stl": {
+      "bytes": 23084,
+      "sha256": "bb2aa8ef85e2bfb75649b6e26b5a236758e5cb9d4ef993fdd86fca0f24d0659b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P024.stl": {
+      "bytes": 23084,
+      "sha256": "bea6b29fd6b82fdd94c5c6e15cbccbed28756384f12892373cdf71216e5eab70"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P025.stl": {
+      "bytes": 23084,
+      "sha256": "b4e52aee731ec4ac8eca2e6227f4f052abe895636fb122ffc261f9eec16620bc"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P026.stl": {
+      "bytes": 23084,
+      "sha256": "91bb63e7bc7ba72a301c17a0d6c79585fb9ea7e271e7326ecbb03f2ed18b8dd3"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P027.stl": {
+      "bytes": 23084,
+      "sha256": "a7f7ae256ab0f4008f58744b7ee91e538af9fdc12d1e65fba86e0a78817793ae"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P028.stl": {
+      "bytes": 23084,
+      "sha256": "40cbcbca4c2b2f05b04c20e6c965f474982baaa74baa9cbcf5b19f499706e9f3"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P029.stl": {
+      "bytes": 23084,
+      "sha256": "f568b800206e815084245a7835fb6c81e797ae1630bbd475bacac1133839c240"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P030.stl": {
+      "bytes": 23084,
+      "sha256": "a7f7ae256ab0f4008f58744b7ee91e538af9fdc12d1e65fba86e0a78817793ae"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P031.stl": {
+      "bytes": 23084,
+      "sha256": "e040b553f838bb8fe8d6f9447c7b9214c7edefa62be2e1b88b3a9ded74121942"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P032.stl": {
+      "bytes": 23084,
+      "sha256": "7b4a2adb8b7c5eb66924d780dd1343c6f9d52ce49725192bb3cbceb88ed70da2"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P033.stl": {
+      "bytes": 23084,
+      "sha256": "318b9e7e539143207a85827a18e0b9080696a065b18edd89c4d5710c58200b7a"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P034.stl": {
+      "bytes": 23084,
+      "sha256": "f4eccbc6474f0a34ab54ceb19fda43e7ce54a9266452dde17cdd17b4fcfb92d4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P035.stl": {
+      "bytes": 23084,
+      "sha256": "562e830097ade380da02e3b4348cfd0dd30a6e8a695bd544b2475f4424778a91"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P036.stl": {
+      "bytes": 23084,
+      "sha256": "857084568162e667d0b67ad360422b9e3f403ce31467bde1698de55673eead2d"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P037.stl": {
+      "bytes": 23084,
+      "sha256": "3bffa0621a676e0807af9c9bad3dc3f9e4b7dbe711bb35a55e94ed56b9e985eb"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P038.stl": {
+      "bytes": 23084,
+      "sha256": "3bffa0621a676e0807af9c9bad3dc3f9e4b7dbe711bb35a55e94ed56b9e985eb"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P039.stl": {
+      "bytes": 23084,
+      "sha256": "318b9e7e539143207a85827a18e0b9080696a065b18edd89c4d5710c58200b7a"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P040.stl": {
+      "bytes": 23084,
+      "sha256": "3bffa0621a676e0807af9c9bad3dc3f9e4b7dbe711bb35a55e94ed56b9e985eb"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P041.stl": {
+      "bytes": 23084,
+      "sha256": "f568b800206e815084245a7835fb6c81e797ae1630bbd475bacac1133839c240"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P042.stl": {
+      "bytes": 23084,
+      "sha256": "e040b553f838bb8fe8d6f9447c7b9214c7edefa62be2e1b88b3a9ded74121942"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P043.stl": {
+      "bytes": 23084,
+      "sha256": "1b8dfd2ccfedd3ff9af154a982e562ac028ca69b87f9ee595d45e3e0ab4cf31a"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P044.stl": {
+      "bytes": 23084,
+      "sha256": "95f4c00027945b6327f786cfb089f8e75d1c78352954608bf27fe2987e5e1b84"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P045.stl": {
+      "bytes": 23084,
+      "sha256": "f5536077347106393d3cf9dc804cdfd322ae9b398fbf5344a29cf4c13c3959a6"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P046.stl": {
+      "bytes": 23084,
+      "sha256": "0d50ed5a22df0198b88e256057cfec57c35aa96e6e58545a46a6b1d15b707e22"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P047.stl": {
+      "bytes": 23084,
+      "sha256": "7c7b2f0f634512f024a60691a36eafaef7626458f85400e3670480ae311d11c8"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P048.stl": {
+      "bytes": 23084,
+      "sha256": "8e3a196384045cb71344d22625ed8b139003447a509e3f9440ad8016d7e81fcb"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P049.stl": {
+      "bytes": 23084,
+      "sha256": "faa6d2d749221ff53a56249b0945338fa8ee48201f5ea981cf63a9b037b72a72"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P050.stl": {
+      "bytes": 23084,
+      "sha256": "85182e703abf8d424ab8289412962a85bcb051b154528127011fdf004ffc85e3"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P051.stl": {
+      "bytes": 23084,
+      "sha256": "3d331decc99c0e769d3e44dec1509fad32a27db621e2f7e47a527ed13352a54b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P052.stl": {
+      "bytes": 23084,
+      "sha256": "77abddb1a69d87e1ca574ae7ec93f977dc1b2db701443ada858f25f862a0cdf4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P053.stl": {
+      "bytes": 23084,
+      "sha256": "dbb4f6495e94779e00cf818e7a51ec78c7bcee7fb27d3a0cb782d2f97a0a3791"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P054.stl": {
+      "bytes": 23084,
+      "sha256": "3d331decc99c0e769d3e44dec1509fad32a27db621e2f7e47a527ed13352a54b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P055.stl": {
+      "bytes": 23084,
+      "sha256": "be03ea7d4a29ac16dee81e1c566c1f13872508795503d03c770b9486c5102ebe"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P056.stl": {
+      "bytes": 23084,
+      "sha256": "8df39a570f8a52f850d28b35d26c2c0069e2c2293a28edfb347a1ef3e27981c4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P057.stl": {
+      "bytes": 23084,
+      "sha256": "40642a6e77f6b377de5217430d04ce20a40bf7d9b2610ba52acb980c7ea84eba"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P058.stl": {
+      "bytes": 23084,
+      "sha256": "b62222973575f2dd26799e9fdb0fd67afe87bc4aa0233b11d844d1f1654b70fd"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P059.stl": {
+      "bytes": 23084,
+      "sha256": "22c1f513cfc6d69454216b07fa69cf8600cdc3f3e2be3b5173877741a0ff6df0"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P060.stl": {
+      "bytes": 23084,
+      "sha256": "733d23934d76f956a93ac470ba3a8956dba21647edc0d21414bf559f36ac68ce"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P061.stl": {
+      "bytes": 23084,
+      "sha256": "aa63ca99f40851ef9e43534633e71df17232634be0da257a0f7e210673e83b11"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P062.stl": {
+      "bytes": 23084,
+      "sha256": "aa63ca99f40851ef9e43534633e71df17232634be0da257a0f7e210673e83b11"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P063.stl": {
+      "bytes": 23084,
+      "sha256": "40642a6e77f6b377de5217430d04ce20a40bf7d9b2610ba52acb980c7ea84eba"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P064.stl": {
+      "bytes": 23084,
+      "sha256": "aa63ca99f40851ef9e43534633e71df17232634be0da257a0f7e210673e83b11"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P065.stl": {
+      "bytes": 23084,
+      "sha256": "dbb4f6495e94779e00cf818e7a51ec78c7bcee7fb27d3a0cb782d2f97a0a3791"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P066.stl": {
+      "bytes": 23084,
+      "sha256": "be03ea7d4a29ac16dee81e1c566c1f13872508795503d03c770b9486c5102ebe"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P067.stl": {
+      "bytes": 23084,
+      "sha256": "b567380135c3ae642b12400212bc2e4ed9725f08fc0adfafe9915b2cdaddd1c9"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P068.stl": {
+      "bytes": 23084,
+      "sha256": "7d25ac8e4d782b1c0ed96341d5ffc2d012307747b46da248d9c0ef32f9559922"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P069.stl": {
+      "bytes": 23084,
+      "sha256": "d6143f158c664ab69927c32a919fdd60021c678d4b2b62d0f0efd84647a3d6d2"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P070.stl": {
+      "bytes": 23084,
+      "sha256": "d4016b2b3f77e9da61cb107591e76dc4e86e4902b3b70ebd36638debf7b18447"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P071.stl": {
+      "bytes": 23084,
+      "sha256": "d747db907c0da692b0974cfd762e9cc97f4dfcc4fd09cf3ef526a8df932615d4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P072.stl": {
+      "bytes": 23084,
+      "sha256": "8e6cadfcff8b0404cfa0a26c3d6cd8dbbe8374f551667d24be5b61e6ef3fa559"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P073.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P074.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P075.stl": {
+      "bytes": 626284,
+      "sha256": "9d97c5dff20d19ba062e4b3e9607788387796c1d31aa0069e57a0b6f1da86ce4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P076.stl": {
+      "bytes": 1919884,
+      "sha256": "b2349228389e4a80b02809c7a84369892fce955f80a1de10b94ae592dc1c0084"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P077.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P078.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P079.stl": {
+      "bytes": 626284,
+      "sha256": "9d97c5dff20d19ba062e4b3e9607788387796c1d31aa0069e57a0b6f1da86ce4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P080.stl": {
+      "bytes": 1919884,
+      "sha256": "358ad7cd7b07458ebbf5f39b8f936ffde97ed0a4118788bb5ee54544ad239536"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P081.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P082.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P083.stl": {
+      "bytes": 626284,
+      "sha256": "9d97c5dff20d19ba062e4b3e9607788387796c1d31aa0069e57a0b6f1da86ce4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P084.stl": {
+      "bytes": 1919884,
+      "sha256": "3cac0f36d7c8a896033047db73d3e14baa23336295b2ad0c04a41a0bc9302aae"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P085.stl": {
+      "bytes": 814684,
+      "sha256": "017c0e28317cb53f007f25b816739bf3dd814eebe474375b29dc1be0994732c0"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P086.stl": {
+      "bytes": 814684,
+      "sha256": "bd0480782e69c0deea5c708eabf4d5bcb8dcb28ee183854f33c42d2e622e313c"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P087.stl": {
+      "bytes": 814684,
+      "sha256": "e75b5cc7532f0bb357c40e23c7c4d50f2293121c57fc14965e9626626936f340"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P088.stl": {
+      "bytes": 54884,
+      "sha256": "39c878ec28ff3769c569a5bf633fbeba07b2d38de951929ca937ca91217f0bd8"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P089.stl": {
+      "bytes": 54884,
+      "sha256": "2533f88a490339733516a5bd361f6e1cced20ac7d12317dadde56026d3eab78b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P090.stl": {
+      "bytes": 54884,
+      "sha256": "2533f88a490339733516a5bd361f6e1cced20ac7d12317dadde56026d3eab78b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P091.stl": {
+      "bytes": 32284,
+      "sha256": "31c2496efa6b4c5c20ef2293a5f03be12e8bc55f86a78d684469475c8684952b"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P092.stl": {
+      "bytes": 10284,
+      "sha256": "3f8eab5810b91a844d73fee9a1300095cfc8c0be22ab16f1314b3bf898ef5f7a"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P094.stl": {
+      "bytes": 37484,
+      "sha256": "c24005589c72d82953e03e7bc1262041822434b5cf4c1678870a2b156a36199a"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P095.stl": {
+      "bytes": 67784,
+      "sha256": "edaf3b7192609971760ca44d98df80e0fdf5ce275be95e08fed3a566a317b9ae"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P096.stl": {
+      "bytes": 67784,
+      "sha256": "51621aeaac95b97d0825a6b01268e385bbe15d2aea4730aed49ea00b3d09983d"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P097.stl": {
+      "bytes": 67784,
+      "sha256": "bfd7cde9ae51f521cd79cf88efcff49ebc3e1e0952a69507d6aab2634d89a6b3"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P101.stl": {
+      "bytes": 43884,
+      "sha256": "7da05dc01e4e585c8108cf6d77d55fc75b14f0255291dfb1aab866af75e7d127"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P102.stl": {
+      "bytes": 43884,
+      "sha256": "255f0564db44ba64462b63252f95420a36937e5c452070c665721a18dad7c61f"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P103.stl": {
+      "bytes": 43884,
+      "sha256": "a3a31134a80d97661c660fd77de2b081031947364b2c0b4fa091563e9326a634"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P105.stl": {
+      "bytes": 701884,
+      "sha256": "db29af7b42744e554a01296326aca9ff2e9155d3cb0e32f07b0b0fb7e5f95ddf"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P117.stl": {
+      "bytes": 159884,
+      "sha256": "c25a2bfcc7784a73e90e4332047b3367dadf92a3fe6246625ce113133eebf370"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P120.stl": {
+      "bytes": 95884,
+      "sha256": "cae37b0265fd103d394dc382272245bb0a496fa8b064d66ba323b6626ba713c5"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P121.stl": {
+      "bytes": 49684,
+      "sha256": "08f6b1a61652f6ded4bebcb74515e021b64b66309211605988b64379c911cf26"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P122.stl": {
+      "bytes": 5884,
+      "sha256": "33bb795960358dc37868466b9816641fedc56d30bc1a0342ef32e09d366431f8"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P123.stl": {
+      "bytes": 27684,
+      "sha256": "319ac3a612acbf14f874c812712a2ac240bc523686e991d893eb4205ac644ea2"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P124.stl": {
+      "bytes": 83784,
+      "sha256": "1ed7535697559c372553414687bab5f7dcaf5c5c844eaf80b351e323be0723ba"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P125.stl": {
+      "bytes": 95884,
+      "sha256": "71210ba0cc1340a888b6b9b1dbed7dc203275b61ca2fcaa6755ea0310cb1bad8"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P126.stl": {
+      "bytes": 49684,
+      "sha256": "e8c3a96ddfc0b1cb11e669d470c3111563fc5bbb3c20abe3bd4ab9c21f0ad7a9"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P127.stl": {
+      "bytes": 5884,
+      "sha256": "93d376cd14964a26ce574c1f4fa7e11eaf4ebec659374360255d3efba1d301bc"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P128.stl": {
+      "bytes": 27684,
+      "sha256": "974cd39fb6bf4b521c3fb8dc8d48c493ef24ac61211781860d889712459afe3e"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P129.stl": {
+      "bytes": 83784,
+      "sha256": "2620b2513f8acd519d3c06b39bc1b641f7cbc5e2c54d79c27ca7473457f7562c"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P130.stl": {
+      "bytes": 95884,
+      "sha256": "4b3bcc07ac9d27fc485c94b79a5a12d7f3abdc6c1b1ee636093c3809f4d2c1be"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P131.stl": {
+      "bytes": 49684,
+      "sha256": "5fe8326a08503af786d84da1ad00887f8e4b30c6d72d539cfcc27693440ae858"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P132.stl": {
+      "bytes": 5884,
+      "sha256": "81b92a9d284679abc3682094a0f7dd5d44a6b3b297df91d519e205b5fd354e59"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P133.stl": {
+      "bytes": 27684,
+      "sha256": "ecb86ee7173a0c41ad0603e7f7b797a0156360ecbfb523740e1adc8ee7ae3633"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P134.stl": {
+      "bytes": 83784,
+      "sha256": "c94c6e597637de5079da9f11fd6285afb69e9e2244d2b42a97beafadec7e5fd4"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P135.stl": {
+      "bytes": 77084,
+      "sha256": "db4acc1d83382fe518fa3f9f86673e4a36e9c71757eb173aa77ab9115fb93ff9"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P137.stl": {
+      "bytes": 58584,
+      "sha256": "a796a23cc0fdedbf9d44fc61966187cb92efedaf306e37b9684f93a83a89647f"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P138.stl": {
+      "bytes": 77084,
+      "sha256": "00ec6dc2fdf62c19bc8b981da0bcee287bf80c8af3ddf17af8bda21f7fd803e7"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P140.stl": {
+      "bytes": 58584,
+      "sha256": "4799fda21556566dcdf4befcbfc7675a70ab2b5a008a416a59623d9e46573027"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P141.stl": {
+      "bytes": 77084,
+      "sha256": "016bef9d4bae49f07daffce878bf106e6986357b11326c60776438751d75d18d"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P143.stl": {
+      "bytes": 58584,
+      "sha256": "6e30cfe4b13fccfad672dd94064e0f016f295b7b2ee40faf4b84b82975e69cce"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P144.stl": {
+      "bytes": 59384,
+      "sha256": "98aba8ed0d46b86eef1b9a8a8c9ab8692e81cfb566803f241f0a187bfd3105dc"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P145.stl": {
+      "bytes": 59384,
+      "sha256": "07b82a677a02db2227ac869dd8619d64693d7eea7a6ca8b5d6a12503510936df"
+    },
+    "assemblies/R31-simple/manufacturing/A15-base-mounted/stl/R31-P146.stl": {
+      "bytes": 59384,
+      "sha256": "8ccb587e40e214d48404ff678f0959387693a962ac9743019845bd5fed1725af"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/ASSEMBLY_IDS.md": {
+      "bytes": 2206,
+      "sha256": "5fd32bb2dd0ffcd1aa8162e2e8128531b23c462046972d63f706cb8cb1abbcec"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/ASSEMBLY_IDS.zh-CN.md": {
+      "bytes": 2164,
+      "sha256": "e14f31f6d5c21465192b3fb1aae49e527267891cd311d9164ecb5d5499b27300"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/PARTS.csv": {
+      "bytes": 9174,
+      "sha256": "01343a0741c78289c98263e38166c67fca9d6b804675cb050c5ff2c0c9ce806f"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/README.md": {
+      "bytes": 4267,
+      "sha256": "d20c5358b0db1558dcf2923ecabbe1fda2cceeaf8071ff88404fd0f256308436"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/README.zh-CN.md": {
+      "bytes": 4040,
+      "sha256": "473ab084371b848b6ef362948c27fd91759dfa43c98fcd1176b1c9ad945399d9"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04-faster-layer-0.20.svg": {
+      "bytes": 1909090,
+      "sha256": "c0e9008ea889e11e38c252ce4c17fd0931cc292834204ecf76c041a1abc307f3"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04-faster-layer-1.00.svg": {
+      "bytes": 5949172,
+      "sha256": "5830a12fe9b82984e854a58e9b7833558c3238968f57beb7ba18b8bb12e69dde"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04-faster-layer-6.48.svg": {
+      "bytes": 5226,
+      "sha256": "0097f925b7f0ca4b50c39e8028ae47f8e19a161b101896e4ebdb344ec6f33768"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04-faster.log": {
+      "bytes": 1173,
+      "sha256": "d7937b115fa9c13f3b50b6e7781f818e17241dbb84b95391829d0898abd7b99a"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04-project.log": {
+      "bytes": 202,
+      "sha256": "80b1121ec0c6a58582fa1bfdc146a0f08cce68390eee43eba6f82fde4ceb13ef"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04-faster-layer-0.20.svg": {
+      "bytes": 4480199,
+      "sha256": "8e63c3b8ced1d5f9fba87d8203d65ff879a9a6ce76148dbf02f7ab18fb3afe21"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04-faster-layer-1.00.svg": {
+      "bytes": 4548161,
+      "sha256": "a177b4b19a4994ed0c3f9e2e8feb4532e4b923eb9078edfd2823790e937fa099"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04-faster-layer-6.55.svg": {
+      "bytes": 4962,
+      "sha256": "a2a00ace78e2b39c41954a716795115572a0e6bc57df6719769aaa33ae0b02e1"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04-faster.log": {
+      "bytes": 1033,
+      "sha256": "6ae290b59c0fb462d7a2742e994b5d17790823dc9f72953dd3a3b1570df1f35a"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04-project.log": {
+      "bytes": 202,
+      "sha256": "697631b98c54835d574d80cb1cfdaed0eed5d6dc3ee877a06c317d08c159b68d"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04-faster-layer-0.20.svg": {
+      "bytes": 3232194,
+      "sha256": "037a17c2219b367a692b4786a18982c8b84f14a1d745643b43c779eee75f0ba8"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04-faster-layer-1.00.svg": {
+      "bytes": 746245,
+      "sha256": "3823727820e9a864b706cfba372f0da14749bd86dadc6ec1d9140b1c5e43f2be"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04-faster-layer-6.55.svg": {
+      "bytes": 11865,
+      "sha256": "f6b944e1e0c894bacb87473a79d6f5beeb78327cec3df46abaf42d0e5e4410dd"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04-faster.log": {
+      "bytes": 1033,
+      "sha256": "e124995e6774e8dd5d6b23bf1d153b0be0c92e348839fe4e1fe16a695eb3725b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04-project.log": {
+      "bytes": 202,
+      "sha256": "d7ffd810fae6858181e340cd9d35af2582fad248897a0689640930bce15c794e"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04-faster-layer-0.20.svg": {
+      "bytes": 1327542,
+      "sha256": "617b4ae1ad4d41d47bb974dd21c2e0877db999fb27ba820ab45d4e02a05731aa"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04-faster-layer-1.00.svg": {
+      "bytes": 3303577,
+      "sha256": "8889f6da546437df0aac09e027942e25384a8115e776b1ec9217b421afd73cb5"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04-faster-layer-6.44.svg": {
+      "bytes": 23939,
+      "sha256": "461c53addbc3655656f2a2196df5d50180432b29e42c63de17fe25db3fb036f4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04-faster.log": {
+      "bytes": 1033,
+      "sha256": "8f5d36147aca27bdf04da70891267a3134b4fd6a1100809066c7d5ad692257b9"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04-project.log": {
+      "bytes": 202,
+      "sha256": "dbc2685f855ad05f85156163943d690d6cf26b24d54baf410e421fefec5ad47b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04-faster-layer-0.20.svg": {
+      "bytes": 5943213,
+      "sha256": "81d16e82906a00416756a2a2b20bfad91378e3910b50894a3cc815e35a4e620c"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04-faster-layer-1.00.svg": {
+      "bytes": 2109261,
+      "sha256": "5f06b23fcaae0a8d792a39229344e4b48d2129bd5bb79a7d36a3dad5f3b12af1"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04-faster-layer-4.04.svg": {
+      "bytes": 121802,
+      "sha256": "c462257ac11b619d2c91bfe704e0c3b4d71f969af9ad227b6a5b2d9cd0ab5c5f"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04-faster.log": {
+      "bytes": 1033,
+      "sha256": "938174cb1ea676273fc3ba85003295adc9151414636cdcf125450760932f714f"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04-project.log": {
+      "bytes": 202,
+      "sha256": "36f97b39699c2402094107de1d911d75c0a3d9af03022e2cdce1fd67e8b0e6d2"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/faster/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04/plate_1.gcode": {
+      "bytes": 23729545,
+      "sha256": "a610ed025d37a290958ee81786770e8eaad78c13943cb7663ef51ac3ec4f383a"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/faster/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 6610,
+      "sha256": "8a9da4373024694f01aaaf8f07c3ee9abbf96f71271c8962c9b3811c137deda4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/faster/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04/plate_1.gcode": {
+      "bytes": 17036188,
+      "sha256": "2603ef8946a530f7c64a65bd1a22ed2e54551d0445c49ac474556da5b16b5d55"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/faster/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 11477,
+      "sha256": "e166459ed3e18b0a457aba9adf59df87af6fb7454bdaf64ac0e97d27233101ac"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/faster/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04/plate_1.gcode": {
+      "bytes": 8818182,
+      "sha256": "0d5b0aa61cbcd0687b9b4c130b20c06022e54753df44233ae4bb8a928fe4fa3c"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/faster/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 22359,
+      "sha256": "ba536186227d4cdb3c862f41e18d1956aaece956de689e99849413a129db4664"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/faster/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04/plate_1.gcode": {
+      "bytes": 8844441,
+      "sha256": "868ef89948a0113a5601b0b90805d40ca8d0a1da025ea4c9891f23eb831b0f03"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/faster/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 4605,
+      "sha256": "5c8673690cf1f714d8b2a81df49ab7d6d05a57277841333343a0ce04a174658b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/faster/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04/plate_1.gcode": {
+      "bytes": 8209197,
+      "sha256": "c8f60a05f4043a589d62a01754a1a9f17217d83249a488f78549b9a1427ee384"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/faster/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 27174,
+      "sha256": "a74d5736b71894e3dbcb527f8eb3cb873159a1ad441e15151c25b969b4d7b762"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/project/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 207,
+      "sha256": "3363b1ed4a99f225adb62739f240ea656e2d78f124f58d5f55a3810041a0e6dc"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/project/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 208,
+      "sha256": "6b13bf0fdba55307b27d3c94e22f787d23893cbcafa2bf755a398f7c85e9b60a"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/project/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 207,
+      "sha256": "2f70086ff03af6d5d3d199390eee2533d9e8c7b5295f60b1d862615585e30bfc"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/project/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 206,
+      "sha256": "a44f449dcc8cf435cab8a0f1cbab43317e8b4217528d17b93d5eb2cbeceffba8"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/cli-output/project/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04/result.json": {
+      "bytes": 208,
+      "sha256": "d34514bf31ecdf75e52ce820d7c7dd17ee36882b91435a9ae94633499bc115f0"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/mesh-qa.json": {
+      "bytes": 51181,
+      "sha256": "df523b20b566e5e865fe554d7a7b65cfae1b5e0b6adfa7e2cc97c6bf597575e3"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/package.json": {
+      "bytes": 397,
+      "sha256": "93f88758fe2bdbdd86d50d0559928b9cc4674819cf7df0b6436f4ebfd8c1f2af"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/packing.json": {
+      "bytes": 298127,
+      "sha256": "79f7295d1b5685fd4d054e5ec2d37bc1cd1292b2809c0dcc304bcfebd7fe2f56"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/slice-commands.json": {
+      "bytes": 13208,
+      "sha256": "b75ecccb6efc52a1e3ba1c6ace5c4b3ec3c0acd48606041c20a5ba5766c6f5be"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/toolpath-qa.json": {
+      "bytes": 12378,
+      "sha256": "adafe37bb9139b37dd8276ca2c184a7936035098bd9a4123fe5132fdd9c9dcc6"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/visual-review.json": {
+      "bytes": 541,
+      "sha256": "a6c79905b025e71c53a9b85aa1a0b8a0ec65e9247bc287c54c55bc2762706345"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04-faster-plate_1.png": {
+      "bytes": 9703,
+      "sha256": "677d0aaa53097b5ced234f2b6278ae4b5e303ff6424e6471126b6f7a09df2539"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04-faster-top_1.png": {
+      "bytes": 8331,
+      "sha256": "6be2a4b8a6b63e546b681ff96388ab020277b2af75868bae4df2bd242b97b49c"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04-faster-plate_1.png": {
+      "bytes": 15854,
+      "sha256": "f4e6d5152458ecf6a148c5fe5bea209016cca20437bdb34292e2b64b4020811f"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04-faster-top_1.png": {
+      "bytes": 12969,
+      "sha256": "ada015e6b26035dfade96331fc51f9f181629e89af7344babd2b3038608795d5"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04-faster-plate_1.png": {
+      "bytes": 13584,
+      "sha256": "fd1d5b3dedf0df2aa475eabde7397464cdc52145e5c80e242e94d08068149528"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04-faster-top_1.png": {
+      "bytes": 13423,
+      "sha256": "89bec8ed4480ccdcdbec7f24efca97bcde6018d848bfa30ac5b314f6dda17e36"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04-faster-plate_1.png": {
+      "bytes": 9118,
+      "sha256": "3b2a48a880155d34f66daef0ad82e0710b97d49b6addcb1911be96a43371b537"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04-faster-top_1.png": {
+      "bytes": 6306,
+      "sha256": "38d2b678b5804781b6e4f96cbc21f64b7dd3a3e362ffe7c8d1d8072d00a40785"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04-faster-plate_1.png": {
+      "bytes": 14709,
+      "sha256": "205bfeed2276ac48f69c8bcb7eb97cbbc34d68325a0af174c3aec1193c784a18"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04-faster-top_1.png": {
+      "bytes": 17802,
+      "sha256": "c6b58cae0b9c3f1834e3728a2ffe0b05c007a48c8ab59bfaf33c0c031bf44580"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/assembly-iso.png": {
+      "bytes": 527330,
+      "sha256": "8298ae095c40e1b658033fbd27ffe452213c399c475e3072d4071c264fb8f120"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/cover-locators.png": {
+      "bytes": 457523,
+      "sha256": "49838db83573ca833632749ae8bdc62f08008789b5c7da917f4b692a5b9e8721"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/hall-clamp.png": {
+      "bytes": 537041,
+      "sha256": "82d8d9c404b4e1d71c07106ed7b04dd0552107769e133dc76e6ccb63707afe16"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/internal-wiring.png": {
+      "bytes": 808701,
+      "sha256": "adb972d774e27627f58b18ca91b80e4275545a7cd4368d21575fd9eadf669550"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/nfc-base-mounted.png": {
+      "bytes": 208596,
+      "sha256": "5be87b5ec5c8592a60ff9014b35b5a1fdda056e95369b88283d863d9f7c103b0"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/nfc-exploded.png": {
+      "bytes": 460068,
+      "sha256": "d4fe4171acb0ce88bc7c7c4b3a4eb75481e16e46dba49a1529851eca4eee51d4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/side-release.png": {
+      "bytes": 126145,
+      "sha256": "ae1bfc5e3b7b8ce8e49e4d1ea6c14d6eb4bb748a5df8ec323eacf9526f707d87"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/images/upper-paddle-close.png": {
+      "bytes": 125524,
+      "sha256": "707834b5d885ca8725d4a1c4898a66aeb8d405edcfbd2487e23b76d9e438813e"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/plates/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 151658,
+      "sha256": "54d062f35bedb12435ca2f431193f324ccda579baa2b064a2940950c1d6cca0e"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/plates/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 1153870,
+      "sha256": "3f767e4250774b8b00b6cc105a8cb65e2b6d4646182759ed29fc994629d51993"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/plates/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 212850,
+      "sha256": "310d0eec6c2a408d01c62ec4a3f3dfdd2e77e244aabc60163cb69efdf16f6d88"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/plates/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 38153,
+      "sha256": "1f05bc93b26ad3034cd4609d6e8f452e0830bff28a4eda1911162fe79df6a84d"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/plates/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 1156274,
+      "sha256": "641fe701eab59729e3be3077e5b07b8ad51d7433a024e5384e30127f6290ab30"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/print/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04.gcode.3mf": {
+      "bytes": 4551173,
+      "sha256": "10dbd68592e057a041707e8c1e90a4853cea4799ea4cbe16233c1f5cc5e1787a"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/print/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04.gcode.3mf": {
+      "bytes": 4884307,
+      "sha256": "3696a5ff62448abd7de096cdf2500b2b3780bdebed8ed46a3c58715ac9ff9de1"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/print/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04.gcode.3mf": {
+      "bytes": 2063672,
+      "sha256": "62343483021dead703d6be6f68170a8b2917c16dad557e2996d24160d81ab48b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/print/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04.gcode.3mf": {
+      "bytes": 1689181,
+      "sha256": "4f4445d3cfd3ab40832d0a1f1cba86df0c346b4463d21a6ab7ce7db994680d59"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/print/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04.gcode.3mf": {
+      "bytes": 3525673,
+      "sha256": "4f4232e4bbf7bc49e448b5b81c3c912e563a7d517f6983eea5bc5935f7e02a50"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/profiles/faster.json": {
+      "bytes": 7949,
+      "sha256": "99e009b383f194f50c3a4f4f40b8ed67c3e242142f40823f1352d0f181def240"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/profiles/filament.json": {
+      "bytes": 7743,
+      "sha256": "a341643a2e7bb27e93f110a1dea1c9f3b1ba42fa2e1edfb24d63e163ef9ad227"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/profiles/machine.json": {
+      "bytes": 35585,
+      "sha256": "a178190f71e3a22488a4bcf459a0a4daf61bd51fc8fd51f2a562a8321215e519"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/projects/Team17_R31-A16_Plate01_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 209437,
+      "sha256": "774a448014de13ab7022f4ccb5ae93d31d04696def0fce794f7966adf514d0b0"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/projects/Team17_R31-A16_Plate02_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 1321987,
+      "sha256": "dd04131545b405254932f01388cf7a4d8b6a9cc4e44a8c57c4e1133148671c94"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/projects/Team17_R31-A16_Plate03_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 369633,
+      "sha256": "ee235de606e93fa2ae5317dad43c69d78e0c4922a7c196df50fe71331a50d893"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/projects/Team17_R31-A16_Plate04_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 80147,
+      "sha256": "ea35dfb78474fe8b0ad8f3a43dae161115c985d21f8b6e1dd4aa9d7bbbc4be06"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/projects/Team17_R31-A16_Plate05_QTY1_X1C_PLA_04.3mf": {
+      "bytes": 1406577,
+      "sha256": "e1e6676e82815f580b769b7e8efff4760ec4b9289e6263f37446b1013cafa492"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P001.stl": {
+      "bytes": 23084,
+      "sha256": "b60f43f03250c406b2ba2c0146000011f578c7ffb92e8c3337a6a8eed4a3a278"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P002.stl": {
+      "bytes": 23084,
+      "sha256": "5348f48d9f6b39fd9a69ab4cac38721fc4e148598d14801e18086f34e4baf598"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P003.stl": {
+      "bytes": 23084,
+      "sha256": "b245bd9dbc4afd3e7d3c80a15f2c4d7f99e7e2b3580670dea01ed5bbdab9e6e7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P004.stl": {
+      "bytes": 23084,
+      "sha256": "874eec5d0688b2f951243c413039d347c393fd2e56f04090985fa3876157038b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P005.stl": {
+      "bytes": 23084,
+      "sha256": "79496d2a0b8f2ad2acbac7287a827b5e4fd92aa3ed41c95471779e1905b68969"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P006.stl": {
+      "bytes": 23084,
+      "sha256": "b245bd9dbc4afd3e7d3c80a15f2c4d7f99e7e2b3580670dea01ed5bbdab9e6e7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P007.stl": {
+      "bytes": 23084,
+      "sha256": "5bb8bd9bb47823fa5d0c28f88b9fa172f85c33bb4a3d45243635565d69beddaf"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P008.stl": {
+      "bytes": 23084,
+      "sha256": "18020f89bd1d29d386b96decda08d1e0a7e8bf767cf4d4fe7f5a7531bfd06f45"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P009.stl": {
+      "bytes": 23084,
+      "sha256": "b7d7e2143957200b90d8d155bdc8135a06430a60c72c9a753edc98637511b3e7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P010.stl": {
+      "bytes": 23084,
+      "sha256": "706f6932907ff7799c9d5e3f49aaa000b67d09665960e4de8ce4a7447e482303"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P011.stl": {
+      "bytes": 23084,
+      "sha256": "93b81c662317c21d5bab08b92a03f1268ce201bf8067baba179e701b2196588f"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P012.stl": {
+      "bytes": 23084,
+      "sha256": "44bd6ef3ad30eb8b56fc8dd378bb8259e79925fd04b2ee80eecf2e9f79039d7f"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P013.stl": {
+      "bytes": 23084,
+      "sha256": "6a10a3748acba1c87dfbb1274365e2aceb7f25994eb5f6e177d1f327f7d6a76b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P014.stl": {
+      "bytes": 23084,
+      "sha256": "6a10a3748acba1c87dfbb1274365e2aceb7f25994eb5f6e177d1f327f7d6a76b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P015.stl": {
+      "bytes": 23084,
+      "sha256": "b7d7e2143957200b90d8d155bdc8135a06430a60c72c9a753edc98637511b3e7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P016.stl": {
+      "bytes": 23084,
+      "sha256": "6a10a3748acba1c87dfbb1274365e2aceb7f25994eb5f6e177d1f327f7d6a76b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P017.stl": {
+      "bytes": 23084,
+      "sha256": "79496d2a0b8f2ad2acbac7287a827b5e4fd92aa3ed41c95471779e1905b68969"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P018.stl": {
+      "bytes": 23084,
+      "sha256": "5bb8bd9bb47823fa5d0c28f88b9fa172f85c33bb4a3d45243635565d69beddaf"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P019.stl": {
+      "bytes": 23084,
+      "sha256": "517b8d05c857f024383c31ae10c36c758d0f290b0cc209f48539e0d479aed30c"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P020.stl": {
+      "bytes": 23084,
+      "sha256": "ad839e84fd44d378b1b15b541af0655beae0f43628d20befba41ae7e1e775192"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P021.stl": {
+      "bytes": 23084,
+      "sha256": "2485aa31a71e373c9e3febc2fc5bad3d297f6c924ae5531d67e5093fa183a7d4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P022.stl": {
+      "bytes": 23084,
+      "sha256": "c0772c066993625d9d3fa92e151fa23a3c14380421717fa6ee4b0eb48cad49d5"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P023.stl": {
+      "bytes": 23084,
+      "sha256": "bb2aa8ef85e2bfb75649b6e26b5a236758e5cb9d4ef993fdd86fca0f24d0659b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P024.stl": {
+      "bytes": 23084,
+      "sha256": "bea6b29fd6b82fdd94c5c6e15cbccbed28756384f12892373cdf71216e5eab70"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P025.stl": {
+      "bytes": 23084,
+      "sha256": "b4e52aee731ec4ac8eca2e6227f4f052abe895636fb122ffc261f9eec16620bc"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P026.stl": {
+      "bytes": 23084,
+      "sha256": "91bb63e7bc7ba72a301c17a0d6c79585fb9ea7e271e7326ecbb03f2ed18b8dd3"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P027.stl": {
+      "bytes": 23084,
+      "sha256": "a7f7ae256ab0f4008f58744b7ee91e538af9fdc12d1e65fba86e0a78817793ae"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P028.stl": {
+      "bytes": 23084,
+      "sha256": "40cbcbca4c2b2f05b04c20e6c965f474982baaa74baa9cbcf5b19f499706e9f3"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P029.stl": {
+      "bytes": 23084,
+      "sha256": "f568b800206e815084245a7835fb6c81e797ae1630bbd475bacac1133839c240"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P030.stl": {
+      "bytes": 23084,
+      "sha256": "a7f7ae256ab0f4008f58744b7ee91e538af9fdc12d1e65fba86e0a78817793ae"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P031.stl": {
+      "bytes": 23084,
+      "sha256": "e040b553f838bb8fe8d6f9447c7b9214c7edefa62be2e1b88b3a9ded74121942"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P032.stl": {
+      "bytes": 23084,
+      "sha256": "7b4a2adb8b7c5eb66924d780dd1343c6f9d52ce49725192bb3cbceb88ed70da2"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P033.stl": {
+      "bytes": 23084,
+      "sha256": "318b9e7e539143207a85827a18e0b9080696a065b18edd89c4d5710c58200b7a"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P034.stl": {
+      "bytes": 23084,
+      "sha256": "f4eccbc6474f0a34ab54ceb19fda43e7ce54a9266452dde17cdd17b4fcfb92d4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P035.stl": {
+      "bytes": 23084,
+      "sha256": "562e830097ade380da02e3b4348cfd0dd30a6e8a695bd544b2475f4424778a91"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P036.stl": {
+      "bytes": 23084,
+      "sha256": "857084568162e667d0b67ad360422b9e3f403ce31467bde1698de55673eead2d"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P037.stl": {
+      "bytes": 23084,
+      "sha256": "3bffa0621a676e0807af9c9bad3dc3f9e4b7dbe711bb35a55e94ed56b9e985eb"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P038.stl": {
+      "bytes": 23084,
+      "sha256": "3bffa0621a676e0807af9c9bad3dc3f9e4b7dbe711bb35a55e94ed56b9e985eb"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P039.stl": {
+      "bytes": 23084,
+      "sha256": "318b9e7e539143207a85827a18e0b9080696a065b18edd89c4d5710c58200b7a"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P040.stl": {
+      "bytes": 23084,
+      "sha256": "3bffa0621a676e0807af9c9bad3dc3f9e4b7dbe711bb35a55e94ed56b9e985eb"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P041.stl": {
+      "bytes": 23084,
+      "sha256": "f568b800206e815084245a7835fb6c81e797ae1630bbd475bacac1133839c240"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P042.stl": {
+      "bytes": 23084,
+      "sha256": "e040b553f838bb8fe8d6f9447c7b9214c7edefa62be2e1b88b3a9ded74121942"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P043.stl": {
+      "bytes": 23084,
+      "sha256": "1b8dfd2ccfedd3ff9af154a982e562ac028ca69b87f9ee595d45e3e0ab4cf31a"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P044.stl": {
+      "bytes": 23084,
+      "sha256": "95f4c00027945b6327f786cfb089f8e75d1c78352954608bf27fe2987e5e1b84"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P045.stl": {
+      "bytes": 23084,
+      "sha256": "f5536077347106393d3cf9dc804cdfd322ae9b398fbf5344a29cf4c13c3959a6"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P046.stl": {
+      "bytes": 23084,
+      "sha256": "0d50ed5a22df0198b88e256057cfec57c35aa96e6e58545a46a6b1d15b707e22"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P047.stl": {
+      "bytes": 23084,
+      "sha256": "7c7b2f0f634512f024a60691a36eafaef7626458f85400e3670480ae311d11c8"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P048.stl": {
+      "bytes": 23084,
+      "sha256": "8e3a196384045cb71344d22625ed8b139003447a509e3f9440ad8016d7e81fcb"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P049.stl": {
+      "bytes": 23084,
+      "sha256": "faa6d2d749221ff53a56249b0945338fa8ee48201f5ea981cf63a9b037b72a72"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P050.stl": {
+      "bytes": 23084,
+      "sha256": "85182e703abf8d424ab8289412962a85bcb051b154528127011fdf004ffc85e3"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P051.stl": {
+      "bytes": 23084,
+      "sha256": "3d331decc99c0e769d3e44dec1509fad32a27db621e2f7e47a527ed13352a54b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P052.stl": {
+      "bytes": 23084,
+      "sha256": "77abddb1a69d87e1ca574ae7ec93f977dc1b2db701443ada858f25f862a0cdf4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P053.stl": {
+      "bytes": 23084,
+      "sha256": "dbb4f6495e94779e00cf818e7a51ec78c7bcee7fb27d3a0cb782d2f97a0a3791"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P054.stl": {
+      "bytes": 23084,
+      "sha256": "3d331decc99c0e769d3e44dec1509fad32a27db621e2f7e47a527ed13352a54b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P055.stl": {
+      "bytes": 23084,
+      "sha256": "be03ea7d4a29ac16dee81e1c566c1f13872508795503d03c770b9486c5102ebe"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P056.stl": {
+      "bytes": 23084,
+      "sha256": "8df39a570f8a52f850d28b35d26c2c0069e2c2293a28edfb347a1ef3e27981c4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P057.stl": {
+      "bytes": 23084,
+      "sha256": "40642a6e77f6b377de5217430d04ce20a40bf7d9b2610ba52acb980c7ea84eba"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P058.stl": {
+      "bytes": 23084,
+      "sha256": "b62222973575f2dd26799e9fdb0fd67afe87bc4aa0233b11d844d1f1654b70fd"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P059.stl": {
+      "bytes": 23084,
+      "sha256": "22c1f513cfc6d69454216b07fa69cf8600cdc3f3e2be3b5173877741a0ff6df0"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P060.stl": {
+      "bytes": 23084,
+      "sha256": "733d23934d76f956a93ac470ba3a8956dba21647edc0d21414bf559f36ac68ce"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P061.stl": {
+      "bytes": 23084,
+      "sha256": "aa63ca99f40851ef9e43534633e71df17232634be0da257a0f7e210673e83b11"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P062.stl": {
+      "bytes": 23084,
+      "sha256": "aa63ca99f40851ef9e43534633e71df17232634be0da257a0f7e210673e83b11"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P063.stl": {
+      "bytes": 23084,
+      "sha256": "40642a6e77f6b377de5217430d04ce20a40bf7d9b2610ba52acb980c7ea84eba"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P064.stl": {
+      "bytes": 23084,
+      "sha256": "aa63ca99f40851ef9e43534633e71df17232634be0da257a0f7e210673e83b11"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P065.stl": {
+      "bytes": 23084,
+      "sha256": "dbb4f6495e94779e00cf818e7a51ec78c7bcee7fb27d3a0cb782d2f97a0a3791"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P066.stl": {
+      "bytes": 23084,
+      "sha256": "be03ea7d4a29ac16dee81e1c566c1f13872508795503d03c770b9486c5102ebe"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P067.stl": {
+      "bytes": 23084,
+      "sha256": "b567380135c3ae642b12400212bc2e4ed9725f08fc0adfafe9915b2cdaddd1c9"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P068.stl": {
+      "bytes": 23084,
+      "sha256": "7d25ac8e4d782b1c0ed96341d5ffc2d012307747b46da248d9c0ef32f9559922"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P069.stl": {
+      "bytes": 23084,
+      "sha256": "d6143f158c664ab69927c32a919fdd60021c678d4b2b62d0f0efd84647a3d6d2"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P070.stl": {
+      "bytes": 23084,
+      "sha256": "d4016b2b3f77e9da61cb107591e76dc4e86e4902b3b70ebd36638debf7b18447"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P071.stl": {
+      "bytes": 23084,
+      "sha256": "d747db907c0da692b0974cfd762e9cc97f4dfcc4fd09cf3ef526a8df932615d4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P072.stl": {
+      "bytes": 23084,
+      "sha256": "8e6cadfcff8b0404cfa0a26c3d6cd8dbbe8374f551667d24be5b61e6ef3fa559"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P073.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P074.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P075.stl": {
+      "bytes": 626284,
+      "sha256": "9d97c5dff20d19ba062e4b3e9607788387796c1d31aa0069e57a0b6f1da86ce4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P076.stl": {
+      "bytes": 1919884,
+      "sha256": "b2349228389e4a80b02809c7a84369892fce955f80a1de10b94ae592dc1c0084"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P077.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P078.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P079.stl": {
+      "bytes": 626284,
+      "sha256": "9d97c5dff20d19ba062e4b3e9607788387796c1d31aa0069e57a0b6f1da86ce4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P080.stl": {
+      "bytes": 1919884,
+      "sha256": "358ad7cd7b07458ebbf5f39b8f936ffde97ed0a4118788bb5ee54544ad239536"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P081.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P082.stl": {
+      "bytes": 304284,
+      "sha256": "7295a48fb8409ee445fb568e5f18330684319d8a3fb49914a0c3e470df4d4dd7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P083.stl": {
+      "bytes": 626284,
+      "sha256": "9d97c5dff20d19ba062e4b3e9607788387796c1d31aa0069e57a0b6f1da86ce4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P084.stl": {
+      "bytes": 1919884,
+      "sha256": "3cac0f36d7c8a896033047db73d3e14baa23336295b2ad0c04a41a0bc9302aae"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P085.stl": {
+      "bytes": 814684,
+      "sha256": "017c0e28317cb53f007f25b816739bf3dd814eebe474375b29dc1be0994732c0"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P086.stl": {
+      "bytes": 814684,
+      "sha256": "bd0480782e69c0deea5c708eabf4d5bcb8dcb28ee183854f33c42d2e622e313c"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P087.stl": {
+      "bytes": 814684,
+      "sha256": "e75b5cc7532f0bb357c40e23c7c4d50f2293121c57fc14965e9626626936f340"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P088.stl": {
+      "bytes": 54884,
+      "sha256": "39c878ec28ff3769c569a5bf633fbeba07b2d38de951929ca937ca91217f0bd8"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P089.stl": {
+      "bytes": 54884,
+      "sha256": "2533f88a490339733516a5bd361f6e1cced20ac7d12317dadde56026d3eab78b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P090.stl": {
+      "bytes": 54884,
+      "sha256": "2533f88a490339733516a5bd361f6e1cced20ac7d12317dadde56026d3eab78b"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P091.stl": {
+      "bytes": 33484,
+      "sha256": "915586e27aacf38d68d48a57bfec80618902a5e415ffcf7f3c19b045dd2e4f75"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P092.stl": {
+      "bytes": 10284,
+      "sha256": "3f8eab5810b91a844d73fee9a1300095cfc8c0be22ab16f1314b3bf898ef5f7a"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P094.stl": {
+      "bytes": 37484,
+      "sha256": "c24005589c72d82953e03e7bc1262041822434b5cf4c1678870a2b156a36199a"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P095.stl": {
+      "bytes": 67784,
+      "sha256": "edaf3b7192609971760ca44d98df80e0fdf5ce275be95e08fed3a566a317b9ae"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P096.stl": {
+      "bytes": 67784,
+      "sha256": "51621aeaac95b97d0825a6b01268e385bbe15d2aea4730aed49ea00b3d09983d"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P097.stl": {
+      "bytes": 67784,
+      "sha256": "bfd7cde9ae51f521cd79cf88efcff49ebc3e1e0952a69507d6aab2634d89a6b3"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P101.stl": {
+      "bytes": 43884,
+      "sha256": "7da05dc01e4e585c8108cf6d77d55fc75b14f0255291dfb1aab866af75e7d127"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P102.stl": {
+      "bytes": 43884,
+      "sha256": "255f0564db44ba64462b63252f95420a36937e5c452070c665721a18dad7c61f"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P103.stl": {
+      "bytes": 43884,
+      "sha256": "a3a31134a80d97661c660fd77de2b081031947364b2c0b4fa091563e9326a634"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P105.stl": {
+      "bytes": 701884,
+      "sha256": "db29af7b42744e554a01296326aca9ff2e9155d3cb0e32f07b0b0fb7e5f95ddf"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P117.stl": {
+      "bytes": 159884,
+      "sha256": "c25a2bfcc7784a73e90e4332047b3367dadf92a3fe6246625ce113133eebf370"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P120.stl": {
+      "bytes": 95884,
+      "sha256": "cae37b0265fd103d394dc382272245bb0a496fa8b064d66ba323b6626ba713c5"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P121.stl": {
+      "bytes": 49684,
+      "sha256": "08f6b1a61652f6ded4bebcb74515e021b64b66309211605988b64379c911cf26"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P122.stl": {
+      "bytes": 5884,
+      "sha256": "33bb795960358dc37868466b9816641fedc56d30bc1a0342ef32e09d366431f8"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P123.stl": {
+      "bytes": 27684,
+      "sha256": "319ac3a612acbf14f874c812712a2ac240bc523686e991d893eb4205ac644ea2"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P124.stl": {
+      "bytes": 83784,
+      "sha256": "1ed7535697559c372553414687bab5f7dcaf5c5c844eaf80b351e323be0723ba"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P125.stl": {
+      "bytes": 95884,
+      "sha256": "71210ba0cc1340a888b6b9b1dbed7dc203275b61ca2fcaa6755ea0310cb1bad8"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P126.stl": {
+      "bytes": 49684,
+      "sha256": "e8c3a96ddfc0b1cb11e669d470c3111563fc5bbb3c20abe3bd4ab9c21f0ad7a9"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P127.stl": {
+      "bytes": 5884,
+      "sha256": "93d376cd14964a26ce574c1f4fa7e11eaf4ebec659374360255d3efba1d301bc"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P128.stl": {
+      "bytes": 27684,
+      "sha256": "974cd39fb6bf4b521c3fb8dc8d48c493ef24ac61211781860d889712459afe3e"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P129.stl": {
+      "bytes": 83784,
+      "sha256": "2620b2513f8acd519d3c06b39bc1b641f7cbc5e2c54d79c27ca7473457f7562c"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P130.stl": {
+      "bytes": 95884,
+      "sha256": "4b3bcc07ac9d27fc485c94b79a5a12d7f3abdc6c1b1ee636093c3809f4d2c1be"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P131.stl": {
+      "bytes": 49684,
+      "sha256": "5fe8326a08503af786d84da1ad00887f8e4b30c6d72d539cfcc27693440ae858"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P132.stl": {
+      "bytes": 5884,
+      "sha256": "81b92a9d284679abc3682094a0f7dd5d44a6b3b297df91d519e205b5fd354e59"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P133.stl": {
+      "bytes": 27684,
+      "sha256": "ecb86ee7173a0c41ad0603e7f7b797a0156360ecbfb523740e1adc8ee7ae3633"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P134.stl": {
+      "bytes": 83784,
+      "sha256": "c94c6e597637de5079da9f11fd6285afb69e9e2244d2b42a97beafadec7e5fd4"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P135.stl": {
+      "bytes": 77084,
+      "sha256": "db4acc1d83382fe518fa3f9f86673e4a36e9c71757eb173aa77ab9115fb93ff9"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P137.stl": {
+      "bytes": 58584,
+      "sha256": "a796a23cc0fdedbf9d44fc61966187cb92efedaf306e37b9684f93a83a89647f"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P138.stl": {
+      "bytes": 77084,
+      "sha256": "00ec6dc2fdf62c19bc8b981da0bcee287bf80c8af3ddf17af8bda21f7fd803e7"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P140.stl": {
+      "bytes": 58584,
+      "sha256": "4799fda21556566dcdf4befcbfc7675a70ab2b5a008a416a59623d9e46573027"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P141.stl": {
+      "bytes": 77084,
+      "sha256": "016bef9d4bae49f07daffce878bf106e6986357b11326c60776438751d75d18d"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P143.stl": {
+      "bytes": 58584,
+      "sha256": "6e30cfe4b13fccfad672dd94064e0f016f295b7b2ee40faf4b84b82975e69cce"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P144.stl": {
+      "bytes": 59384,
+      "sha256": "98aba8ed0d46b86eef1b9a8a8c9ab8692e81cfb566803f241f0a187bfd3105dc"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P145.stl": {
+      "bytes": 59384,
+      "sha256": "07b82a677a02db2227ac869dd8619d64693d7eea7a6ca8b5d6a12503510936df"
+    },
+    "assemblies/R31-simple/manufacturing/A16-exposed-release/stl/R31-P146.stl": {
+      "bytes": 59384,
+      "sha256": "8ccb587e40e214d48404ff678f0959387693a962ac9743019845bd5fed1725af"
+    },
     "assemblies/R31-simple/native/AgentDock_R31_A01_PostsBeamsPanels.f3d": {
       "bytes": 24219403,
       "sha256": "9f95bdd7065a61845cddcd47f1fce072c05860cdd9b9a12dec86f74d85cfe06f"
@@ -20889,6 +22777,14 @@
       "bytes": 14089917,
       "sha256": "6705ec7e6e0e002ec383726dbf2a92cb97a9acd6fdf4a6c45c9d498841860154"
     },
+    "assemblies/R31-simple/native/AgentDock_R31_A15_BaseMountedNFC_ScrewPCBs.f3d": {
+      "bytes": 14109054,
+      "sha256": "372dd062a262941ef01ddd95681661229fe43cc3c3d9cc8b539fe7371556e2e0"
+    },
+    "assemblies/R31-simple/native/AgentDock_R31_A16_ExposedUpperPaddles.f3d": {
+      "bytes": 14135492,
+      "sha256": "c3e9d162caf508a2eac502a5dc317c75917135c7cd63bf18190cdb18e6f052c5"
+    },
     "assemblies/R31-simple/references/TL2201EEYA.pdf": {
       "bytes": 194052,
       "sha256": "8a9ef45aeae748ec1eebf8dbc6229b8f31588580e1cc3526ea4e48548824c63b"
@@ -20899,7 +22795,7 @@
     },
     "deliverables/.DS_Store": {
       "bytes": 6148,
-      "sha256": "2e12073900ec996343c98ddd0c8f80095e206a1163cf6d57daf17dbdbbe965b5"
+      "sha256": "f58bd66e068aaae48231e97c7036574f5156aaf453a0be151c900635e6bef399"
     },
     "deliverables/AgentDock_P02_A37_P1S_PLA_04.zip": {
       "bytes": 2206662,
@@ -20944,6 +22840,10 @@
     "deliverables/Team17_R31-A14_QuickRelease_RecessedUSB_FullAssembly_QTY1set_5Plates_X1C_PLA_04.zip": {
       "bytes": 22209937,
       "sha256": "0b9d863a5614d277b4b27b91a709d17a8912fa2a99f6be680e545667b42f5ca7"
+    },
+    "deliverables/Team17_R31-A16_ExposedUpperPaddles_UniformSpeed_FullAssembly_QTY1set_5Plates_X1C_PLA_04.zip": {
+      "bytes": 26271848,
+      "sha256": "9a9e62976c790abc03f0d75b39491f9412234136525b7e5f86ccbefb125c1c49"
     },
     "operation.example.txt": {
       "bytes": 11,
@@ -23034,16 +24934,16 @@
       "sha256": "9ef34488a9bd7a53e737b7dd2f88f3fac503e55b1e88e28c1f0f835303e334ae"
     },
     "registry/cloud-reopen-qa.json": {
-      "bytes": 37929,
-      "sha256": "9bb4b22071c19bdad6ce41a7abe14dcff2d020cd38f57b0d6067809cd744782a"
+      "bytes": 42748,
+      "sha256": "e10e5ddf0b68f93cb749eee48e2507c9ca42d740c235f6191feec0cb578805e8"
     },
     "registry/cloud-sync-plan.json": {
-      "bytes": 39009,
-      "sha256": "96b0843446e2a2b1b6f11d5011aa1034ea6587893de126d8d5206bd255b4b114"
+      "bytes": 39510,
+      "sha256": "e9b7797547929c062e7944b43b01c008313660225a4603f22337b30e088d5ed5"
     },
     "registry/current-design.json": {
-      "bytes": 5438,
-      "sha256": "0936105d74f8855451c3dcc463e9ad4f2f0410463b07191002c4b9b02ac13da3"
+      "bytes": 6614,
+      "sha256": "dc76d30b71256d0156cd5e9da1c2d371c0721b2e558a6dc066441e28bf92b6d6"
     },
     "registry/dispatcher-before-r29.py.txt": {
       "bytes": 74197,
@@ -23054,8 +24954,8 @@
       "sha256": "06f0ea5cb9a38f5d144741761bd2c12dc370ca33adebb1e501eb81355132fd34"
     },
     "registry/fusion-cloud-map.json": {
-      "bytes": 148015,
-      "sha256": "9795c96341aeb3395d3050f6970ace99f5f8d9c0c24f03656ec972668d71039f"
+      "bytes": 149965,
+      "sha256": "47d48d81e4433a8a6cca60a1f2922d9a038b71c44c9cce84626d62ff5121db47"
     },
     "registry/fusion-open-documents.json": {
       "bytes": 3,
@@ -23090,8 +24990,8 @@
       "sha256": "dbf072075a014e3f5ff0f4d7f962bff7b90ae1c376017128dfc10db83c526736"
     },
     "tools/AgentDockCAD/AgentDockCAD.py": {
-      "bytes": 37005,
-      "sha256": "96823748304046d9ec24f15bf3b8f90e3f9cb39a12eece34ac5e92e71752e653"
+      "bytes": 37480,
+      "sha256": "4c388060f2f8556d1a3ae0ccc434e1a76adff35de1f604c9129830ab6f0e9ee8"
     },
     "tools/AgentDockCAD/lib/AgentDockR01.py": {
       "bytes": 74833,
@@ -23277,6 +25177,18 @@
       "bytes": 5753,
       "sha256": "9883aaac09a7ae4a5537743b7abbd88e2484f2f6418620075823fa0ffc5313aa"
     },
+    "tools/AgentDockCAD/lib/r31_base_mount_review.py": {
+      "bytes": 11964,
+      "sha256": "47b7746436dd958c063810fdac4649b2d7c1b852344e8d84ed926121dbc8a3e3"
+    },
+    "tools/AgentDockCAD/lib/r31_base_pcb_mount.py": {
+      "bytes": 15659,
+      "sha256": "6078691d07579ec0b26409ba042c0528a203b8974a310acc3f2746ff608c9b43"
+    },
+    "tools/AgentDockCAD/lib/r31_base_pcb_probe.py": {
+      "bytes": 2847,
+      "sha256": "fa6be6d9f9aa0cbbc8a9271a62789f8e3648da0eae455854f1906f55b5c6f79c"
+    },
     "tools/AgentDockCAD/lib/r31_button_section.py": {
       "bytes": 1438,
       "sha256": "ad1a3ba3d749026c7882f32e1edbbc4a45f43c76bcecb62cab84dff7fe63d639"
@@ -23308,6 +25220,10 @@
     "tools/AgentDockCAD/lib/r31_deep_card.py": {
       "bytes": 6314,
       "sha256": "7fab18cd0f9525b35540c5b722dbdc6addf7925e1903e0361a7a6d8b04b04df5"
+    },
+    "tools/AgentDockCAD/lib/r31_exposed_release.py": {
+      "bytes": 8600,
+      "sha256": "f6a6f7261ea34ffbcd793dd51cbd621c77f5e1d0de3ae7c0b9a85a7377724f56"
     },
     "tools/AgentDockCAD/lib/r31_flat_gears.py": {
       "bytes": 7505,
@@ -23513,6 +25429,14 @@
       "bytes": 5614,
       "sha256": "e6eb43307ff5673ec3f5178abdce5eeb62156b40b0bda72bd8c2f8236b3bc348"
     },
+    "tools/package_r31_a15.py": {
+      "bytes": 12271,
+      "sha256": "acf7d67b859e2c969785ddcbe9943f63f3118b9ee41cc5152abaa6866c7af55e"
+    },
+    "tools/package_r31_a16.py": {
+      "bytes": 12781,
+      "sha256": "0b5accfccb480c366c25710380c7889267b61c81a63629aa2ec78a8d9d740418"
+    },
     "tools/package_s01.py": {
       "bytes": 7066,
       "sha256": "a17117ff34a84b6a36bab1a2561fb68158d600798ca97fe2001dfd2701ceee6e"
@@ -23560,6 +25484,14 @@
     "tools/prepare_r31_a14_print.py": {
       "bytes": 10849,
       "sha256": "2de90d2a845a877f39379f5778befe3a995692aeaf7dabe2df0e344ab2f0e2ba"
+    },
+    "tools/prepare_r31_a15_print.py": {
+      "bytes": 10944,
+      "sha256": "c07da17e0154a78a8466af8f5d1620ad96f900bfb5bedea7735fa038813375a0"
+    },
+    "tools/prepare_r31_a16_print.py": {
+      "bytes": 10947,
+      "sha256": "efcc503baf351c7a6d72ffed03d33716eb1c74a14de6d42585c9075329609741"
     },
     "tools/prepare_r31_compact_cables.py": {
       "bytes": 2512,
@@ -23624,6 +25556,10 @@
     "tools/study_r30_shell_print.py": {
       "bytes": 4793,
       "sha256": "6af754f3c5cebfd6349fc5e783bc09f9b727fca65d09c8cd7b182b39eda4ebae"
+    },
+    "tools/uniform_r31_speed.py": {
+      "bytes": 751,
+      "sha256": "1b05d85166fdbd88f08efe8c2d42413616d3e89129c067698930ffa4841fff92"
     },
     "tools/verify_session_archives.py": {
       "bytes": 960,
