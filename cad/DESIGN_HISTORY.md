@@ -2,6 +2,12 @@
 
 [完整中文版](DESIGN_HISTORY.zh-CN.md) · Reconstructed from preserved files on **2026-10-26**. Revision order is established by the named archives and addenda; this is not a fabricated cloud-version or timestamp history.
 
+## 2026-10-30: A14 — side clips, recessed USB and tapped PCB seats
+
+A14 restores left/right quick-release clips on both covers, with no cover-to-base glue. USB uses a recessed close-fitting aperture. Main, Voice and all four button PCBs use printed edge stops and top screws into owner-tapped seats. The body remains 246x158 mm, with a 57 mm one-piece base, cover top Z61 and display frame top Z115.
+
+Use 4 M3x8 screws for Main, 4 M2.5x8 for Voice and 2 M2.5x8 for each button PCB: 16 screws total. M3 pilots are Ø2.50 mm and M2.5 pilots Ø2.05 mm, through the printed seat. No threads or underside nuts are modeled. Clean/tap before electronics installation. Lower Main 0.9 mm to the right, slide left into the Type-C aperture, then fasten from above. C-1 remains unglued and removable.
+
 ## 2026-10-30: A13 — enclosed NFC and serviceable PCBs
 
 The owner rejected exposed RC522 boards and requested more width instead of vertical overlap. A13 is 246×158 mm, with the display group rearward by 34 mm and readers fully below the cover. Main/Voice mount by removable M3/M2.5 through-bolts and underside nuts; C-1 lifts out. Cards grow to 32×58 mm, retaining centered tags and 12 mm grips. The set remains 128 parts / five plates. A12 is preserved history.

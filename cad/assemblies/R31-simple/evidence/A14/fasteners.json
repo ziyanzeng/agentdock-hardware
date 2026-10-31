@@ -1,0 +1,258 @@
+{
+  "fasteners": [
+    {
+      "board": "MAIN",
+      "center_mm": [
+        13,
+        14
+      ],
+      "support_top_mm": 10,
+      "screw": "M3x8",
+      "pilot_diameter_mm": 2.5,
+      "pilot_depth_mm": 10,
+      "pilot_bottom_mm": 0,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "MAIN",
+      "center_mm": [
+        13,
+        64
+      ],
+      "support_top_mm": 10,
+      "screw": "M3x8",
+      "pilot_diameter_mm": 2.5,
+      "pilot_depth_mm": 10,
+      "pilot_bottom_mm": 0,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "MAIN",
+      "center_mm": [
+        103,
+        14
+      ],
+      "support_top_mm": 10,
+      "screw": "M3x8",
+      "pilot_diameter_mm": 2.5,
+      "pilot_depth_mm": 10,
+      "pilot_bottom_mm": 0,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "MAIN",
+      "center_mm": [
+        103,
+        64
+      ],
+      "support_top_mm": 10,
+      "screw": "M3x8",
+      "pilot_diameter_mm": 2.5,
+      "pilot_depth_mm": 10,
+      "pilot_bottom_mm": 0,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "VOICE",
+      "center_mm": [
+        141,
+        14
+      ],
+      "support_top_mm": 12,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 12,
+      "pilot_bottom_mm": 0,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "VOICE",
+      "center_mm": [
+        141,
+        66
+      ],
+      "support_top_mm": 12,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 12,
+      "pilot_bottom_mm": 0,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "VOICE",
+      "center_mm": [
+        193,
+        14
+      ],
+      "support_top_mm": 12,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 12,
+      "pilot_bottom_mm": 0,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "VOICE",
+      "center_mm": [
+        193,
+        66
+      ],
+      "support_top_mm": 12,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 12,
+      "pilot_bottom_mm": 0,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "PANEL1",
+      "center_mm": [
+        29,
+        25
+      ],
+      "support_top_mm": 50.4,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 10.0,
+      "pilot_bottom_mm": 40.4,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "PANEL1",
+      "center_mm": [
+        53,
+        25
+      ],
+      "support_top_mm": 50.4,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 10.0,
+      "pilot_bottom_mm": 40.4,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "PANEL2",
+      "center_mm": [
+        111,
+        25
+      ],
+      "support_top_mm": 50.4,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 10.0,
+      "pilot_bottom_mm": 40.4,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "PANEL2",
+      "center_mm": [
+        135,
+        25
+      ],
+      "support_top_mm": 50.4,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 10.0,
+      "pilot_bottom_mm": 40.4,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "PANEL3",
+      "center_mm": [
+        193,
+        25
+      ],
+      "support_top_mm": 50.4,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 10.0,
+      "pilot_bottom_mm": 40.4,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "PANEL3",
+      "center_mm": [
+        217,
+        25
+      ],
+      "support_top_mm": 50.4,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 10.0,
+      "pilot_bottom_mm": 40.4,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "PANEL4",
+      "center_mm": [
+        152,
+        25
+      ],
+      "support_top_mm": 50.4,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 10.0,
+      "pilot_bottom_mm": 40.4,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    },
+    {
+      "board": "PANEL4",
+      "center_mm": [
+        176,
+        25
+      ],
+      "support_top_mm": 50.4,
+      "screw": "M2.5x8",
+      "pilot_diameter_mm": 2.05,
+      "pilot_depth_mm": 10.0,
+      "pilot_bottom_mm": 40.4,
+      "thread_engagement_mm": 6.49,
+      "thread_geometry": "head and thread-root envelope only; tap manually after printing",
+      "through_pilot": true
+    }
+  ],
+  "removed_nut_hardware": [
+    "AD-R31_A13_MAIN_FASTENER_1",
+    "AD-R31_A13_MAIN_FASTENER_2",
+    "AD-R31_A13_MAIN_FASTENER_3",
+    "AD-R31_A13_MAIN_FASTENER_4",
+    "AD-R31_A13_VOICE_FASTENER_1",
+    "AD-R31_A13_VOICE_FASTENER_2",
+    "AD-R31_A13_VOICE_FASTENER_3",
+    "AD-R31_A13_VOICE_FASTENER_4"
+  ],
+  "printed_threads": false,
+  "owner_taps_holes": true,
+  "pilot_reference": "https://guhring.com/ProductsServices/SizeDetails?EDP=9008150025000",
+  "pilot_policy": "Plain through-bores in printed seats; owner cuts threads after printing, before PCB installation. No hex nuts or printed threads."
+}

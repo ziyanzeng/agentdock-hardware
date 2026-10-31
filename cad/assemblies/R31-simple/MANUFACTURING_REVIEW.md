@@ -1,7 +1,7 @@
-# A13 manufacturing and packing
+# A14
 
-[中文](MANUFACTURING_REVIEW.zh-CN.md) · [Five-plate instructions](manufacturing/A13-internal-nfc/README.md)
+[中文](MANUFACTURING_REVIEW.zh-CN.md)
 
-128 closed meshes and 41 engraved major parts occupy five plates, each printed once: 36 h 55 min 48 s / 555.64 g Generic PLA. The widened base still prints in one piece. All five slices have no model warnings or generated supports. Only the base disables supports so its short nut-pocket bridges remain accessible. Native static clearance, motion reserves, card withdrawal, fastener tool/PCB extraction paths and retained FFC clearance against changed solids pass. Local and private Fusion v1 reopened summaries match.
+The set contains 128 parts and 41 engraved major pieces on five plates, each printed once: 37 h 36 min 34 s / 561.05 g Generic PLA estimated. Final slices have no model warnings; only plate 2 has removable support under four outward C-1 locating shelves. The owner performs laboratory printing and electronics-free assembly; no print job or physical test occurred.
 
-A13 is the selected print set; A12 and earlier records are history. No print job or physical validation occurred.
+[Printing](manufacturing/A14-quick-release/README.md) · [Packing](manufacturing/A14-quick-release/evidence/packing.json) · [Toolpaths](manufacturing/A14-quick-release/evidence/toolpath-qa.json)

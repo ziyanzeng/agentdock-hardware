@@ -1,7 +1,7 @@
-# A13 制造与排版
+# A14
 
-[English](MANUFACTURING_REVIEW.md) · [五盘说明](manufacturing/A13-internal-nfc/README.zh-CN.md)
+[English](MANUFACTURING_REVIEW.md)
 
-128 个闭合网格、41 个刻字大件，五盘各一次，预计 36 小时 55 分 48 秒、555.64 g Generic PLA。底座宽度增加后仍可一体打印。五盘切片没有模型警告或生成支撑；底座螺母槽采用短跨距桥接，仅底座关闭支撑。原生静态避让、转动预留、卡片拔出、螺丝工具和 PCB 取出空间、原有 FFC 与新几何避让均通过数字检查。本地和私有 Fusion v1 重开摘要一致。
+全套 128 件、41 个刻字大件，五盘各一次；预计 37 h 36 min 34 s / 561.05 g Generic PLA。无模型警告；仅第 2 盘 C-1 外侧四个定位台带可拆支撑。实际打印与不带电子件的模拟装配由你在实验室完成；本轮没有发送打印任务，也没有实物测试。
 
-以 A13 包为当前打印选择；A12 及更早记录保留为历史。未发送打印任务、未进行实物验证。
+[Printing](manufacturing/A14-quick-release/README.zh-CN.md) · [Packing](manufacturing/A14-quick-release/evidence/packing.json) · [Toolpaths](manufacturing/A14-quick-release/evidence/toolpath-qa.json)
