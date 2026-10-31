@@ -1,0 +1,159 @@
+{
+  "file": "assemblies/R31-simple/manufacturing/A14-S02-speed/print/Team17_R31-A14-S02_Plate05_Leaves-Card_QTY1_X1C_PLA_04.gcode.3mf",
+  "sha256": "15e95106b4a4f224ee48d6f6fbd3f64e37483c505e3acdc9b1dff9b2736f7232",
+  "gcode_sha256": "8d5a90ea76003703592a3aeac0c033a745b82282723c726e9759e2309da9b623",
+  "md5_verified": true,
+  "profiles": {
+    "printer_model": "Bambu Lab X1 Carbon",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "filament_type": [
+      "PLA"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.16",
+    "enable_support": "1"
+  },
+  "object_count": 46,
+  "print_seconds": 7822,
+  "grams": 31.68,
+  "support_used": "true",
+  "extrusion_width_bounds_mm": [
+    [
+      2.086,
+      14.079117,
+      0.2
+    ],
+    [
+      253.420878,
+      246.90595909733227,
+      1.96
+    ]
+  ],
+  "exclude_region_clear": true,
+  "role_path_counts": {
+    "Inner wall": 20804,
+    "Outer wall": 15348,
+    "Bottom surface": 8302,
+    "Brim": 2653,
+    "Internal solid infill": 12081,
+    "Top surface": 5723,
+    "Gap infill": 710,
+    "Overhang wall": 10,
+    "Bridge": 34
+  },
+  "extrusion_z_plane_count": 12,
+  "physical_validation": false,
+  "support_path_count": 0,
+  "pass_all": true,
+  "warnings": "",
+  "feature_type_times": {
+    "Bottom surface": 2674.556884765625,
+    "Bridge": 6.579851150512695,
+    "Brim": 97.259765625,
+    "Custom": 462.1589050292969,
+    "Flush": 29.0,
+    "Gap infill": 13.323862075805664,
+    "Inner wall": 1132.8642578125,
+    "Internal solid infill": 825.15478515625,
+    "Outer wall": 650.9485473632812,
+    "Overhang wall": 0.5150396823883057,
+    "Top surface": 1572.1627197265625,
+    "Travel": 374.5525207519531,
+    "Undefined": 358.66302490234375
+  },
+  "source": "assemblies/R31-simple/manufacturing/A14-quick-release/print/Team17_R31-A14_Plate05_QTY1_X1C_PLA_04.gcode.3mf",
+  "original_seconds": 10435,
+  "original_grams": 31.68,
+  "savings_seconds": 2613,
+  "settings_before": {
+    "outer_wall_speed": [
+      "40",
+      "40"
+    ],
+    "inner_wall_speed": [
+      "100",
+      "100"
+    ],
+    "internal_solid_infill_speed": [
+      "100",
+      "100"
+    ],
+    "sparse_infill_speed": [
+      "120",
+      "120"
+    ],
+    "top_surface_speed": [
+      "35",
+      "35"
+    ],
+    "small_perimeter_speed": [
+      "50%",
+      "50%"
+    ],
+    "default_acceleration": [
+      "4000",
+      "4000"
+    ],
+    "inner_wall_acceleration": [
+      "3000",
+      "3000"
+    ],
+    "outer_wall_acceleration": [
+      "1000",
+      "1000"
+    ],
+    "sparse_infill_acceleration": [
+      "4000",
+      "4000"
+    ]
+  },
+  "settings_after": {
+    "outer_wall_speed": [
+      "100",
+      "100"
+    ],
+    "inner_wall_speed": [
+      "200",
+      "200"
+    ],
+    "internal_solid_infill_speed": [
+      "200",
+      "200"
+    ],
+    "sparse_infill_speed": [
+      "200",
+      "200"
+    ],
+    "top_surface_speed": [
+      "80",
+      "80"
+    ],
+    "small_perimeter_speed": [
+      "20",
+      "20"
+    ],
+    "default_acceleration": [
+      "6000",
+      "6000"
+    ],
+    "inner_wall_acceleration": [
+      "5000",
+      "5000"
+    ],
+    "outer_wall_acceleration": [
+      "2500",
+      "2500"
+    ],
+    "sparse_infill_acceleration": [
+      "6000",
+      "6000"
+    ]
+  },
+  "flow_before_mm3_s": 8,
+  "flow_after_mm3_s": 12,
+  "geometry_and_placement_unchanged": true,
+  "structure_settings_unchanged": true,
+  "print_job_sent": false
+}

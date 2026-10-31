@@ -12,8 +12,10 @@ USB 凹面相对侧壁内凹 4.6 mm，贯通小孔 9.6×4.1 mm；名义插头塑
 
 三块 RC522、弯脚排针／母头／弯线空间全部位于盒内；PCB 为 Z10–50，距盖内侧 7 mm。中间朝前读卡，左右朝后读卡，天线侧开放。卡片为两半夹合、中置 tag、两侧 0.64 mm 薄壁、2 mm 内腔、32×58×3.28 mm 外形。四个按钮等高，键帽留待后续；FFC 连接器位置、朝向和针序不变。
 
-全套 128 件、41 个刻字大件，五盘各一次；预计 37 h 36 min 34 s / 561.05 g Generic PLA。无模型警告；仅第 2 盘 C-1 外侧四个定位台带可拆支撑。实际打印与不带电子件的模拟装配由你在实验室完成；本轮没有发送打印任务，也没有实物测试。
+全套 128 件、41 个刻字大件，五盘各一次；预计 26 h 07 min 04 s / 561.05 g Generic PLA。无模型警告；仅第 2 盘 C-1 外侧四个定位台带可拆支撑。实际打印与不带电子件的模拟装配由你在实验室完成；本轮没有发送打印任务，也没有实物测试。
 
-[Native](native/AgentDock_R31_A14_QuickRelease_RecessedUSB.f3d) · [Printing](manufacturing/A14-quick-release/README.zh-CN.md) · [Assembly IDs](manufacturing/A14-quick-release/ASSEMBLY_IDS.zh-CN.md) · [Evidence](evidence/A14/)
+[Native](native/AgentDock_R31_A14_QuickRelease_RecessedUSB.f3d) · [Printing](manufacturing/A14-S02-speed/README.zh-CN.md) · [Assembly IDs](manufacturing/A14-S02-speed/ASSEMBLY_IDS.zh-CN.md) · [Evidence](evidence/A14/)
 
 本地和私有 Fusion v1 已重开核对，实体与两条 FFC 网格摘要一致；不含隐藏旧几何。A13 及更早模型保留为历史。
+
+S02 仅调整五盘切片速度，原生 CAD 仍为 A14；总计预计 26 小时 7 分，比原切片少 11 小时 29 分 30 秒。层高、壁数、填充和零件排布不变，速度效果待实物确认。

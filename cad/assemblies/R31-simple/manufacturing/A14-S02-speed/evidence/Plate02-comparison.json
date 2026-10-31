@@ -1,0 +1,168 @@
+{
+  "file": "assemblies/R31-simple/manufacturing/A14-S02-speed/print/Team17_R31-A14-S02_Plate02_Covers-Controls_QTY1_X1C_PLA_04.gcode.3mf",
+  "sha256": "ce76dcc908ab713222919f50b7dc761c235035dc09b7aebebde28c8c0d4b1787",
+  "gcode_sha256": "f2a859beb89520f80eb93decd80204fa8f55ec0b6c44f9b3c160281e621024a7",
+  "md5_verified": true,
+  "profiles": {
+    "printer_model": "Bambu Lab X1 Carbon",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "filament_type": [
+      "PLA"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "layer_height": "0.16",
+    "enable_support": "1"
+  },
+  "object_count": 8,
+  "print_seconds": 20480,
+  "grams": 121.63,
+  "support_used": "true",
+  "extrusion_width_bounds_mm": [
+    [
+      2.086,
+      13.586,
+      0.2
+    ],
+    [
+      253.914,
+      247.814,
+      21.96
+    ]
+  ],
+  "exclude_region_clear": true,
+  "role_path_counts": {
+    "Brim": 2700,
+    "Inner wall": 85694,
+    "Outer wall": 25407,
+    "Bottom surface": 5005,
+    "Support": 1100,
+    "Internal solid infill": 46009,
+    "Overhang wall": 114,
+    "Bridge": 4996,
+    "Sparse infill": 210751,
+    "Support transition": 96,
+    "Support interface": 154,
+    "Floating vertical shell": 1375,
+    "Top surface": 3477,
+    "Gap infill": 250
+  },
+  "extrusion_z_plane_count": 165,
+  "physical_validation": false,
+  "support_path_count": 1350,
+  "pass_all": true,
+  "warnings": "",
+  "feature_type_times": {
+    "Bottom surface": 1774.813720703125,
+    "Bridge": 2200.20361328125,
+    "Brim": 822.8425903320312,
+    "Custom": 461.7351989746094,
+    "Flush": 29.0,
+    "Gap infill": 6.297830581665039,
+    "Inner wall": 3064.57275390625,
+    "Internal solid infill": 3871.088623046875,
+    "Outer wall": 1934.0380859375,
+    "Overhang wall": 30.045127868652344,
+    "Sparse infill": 3853.896728515625,
+    "Support": 175.8647003173828,
+    "Support interface": 26.25714874267578,
+    "Support transition": 17.63040542602539,
+    "Top surface": 1027.034423828125,
+    "Travel": 1207.1512451171875,
+    "Undefined": 1191.8865966796875
+  },
+  "source": "assemblies/R31-simple/manufacturing/A14-quick-release/print/Team17_R31-A14_Plate02_QTY1_X1C_PLA_04.gcode.3mf",
+  "original_seconds": 27936,
+  "original_grams": 121.63,
+  "savings_seconds": 7456,
+  "settings_before": {
+    "outer_wall_speed": [
+      "40",
+      "40"
+    ],
+    "inner_wall_speed": [
+      "100",
+      "100"
+    ],
+    "internal_solid_infill_speed": [
+      "100",
+      "100"
+    ],
+    "sparse_infill_speed": [
+      "120",
+      "120"
+    ],
+    "top_surface_speed": [
+      "35",
+      "35"
+    ],
+    "small_perimeter_speed": [
+      "50%",
+      "50%"
+    ],
+    "default_acceleration": [
+      "4000",
+      "4000"
+    ],
+    "inner_wall_acceleration": [
+      "3000",
+      "3000"
+    ],
+    "outer_wall_acceleration": [
+      "1000",
+      "1000"
+    ],
+    "sparse_infill_acceleration": [
+      "4000",
+      "4000"
+    ]
+  },
+  "settings_after": {
+    "outer_wall_speed": [
+      "100",
+      "100"
+    ],
+    "inner_wall_speed": [
+      "200",
+      "200"
+    ],
+    "internal_solid_infill_speed": [
+      "200",
+      "200"
+    ],
+    "sparse_infill_speed": [
+      "200",
+      "200"
+    ],
+    "top_surface_speed": [
+      "80",
+      "80"
+    ],
+    "small_perimeter_speed": [
+      "20",
+      "20"
+    ],
+    "default_acceleration": [
+      "6000",
+      "6000"
+    ],
+    "inner_wall_acceleration": [
+      "5000",
+      "5000"
+    ],
+    "outer_wall_acceleration": [
+      "2500",
+      "2500"
+    ],
+    "sparse_infill_acceleration": [
+      "6000",
+      "6000"
+    ]
+  },
+  "flow_before_mm3_s": 8,
+  "flow_after_mm3_s": 12,
+  "geometry_and_placement_unchanged": true,
+  "structure_settings_unchanged": true,
+  "print_job_sent": false
+}

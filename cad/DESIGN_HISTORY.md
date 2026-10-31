@@ -255,3 +255,7 @@ Nine X1C/0.4 mm/Textured PEI plates contain all 133 printed parts exactly once. 
 ## 2026-10-29 — A11 assembly IDs
 
 A11 adds 0.4 mm recessed alphanumeric IDs to 46 major pieces. Slot suffixes 1/2/3 mean left/middle/right when viewed from the front. Outer envelopes, locating geometry, four-button level, PCB/FFC interfaces and 2 mm NFC pockets remain. The other 87 meshes are unchanged (72 thin leaves and 15 smaller drivetrain pieces). The complete set still has 133 parts on nine plates: 62 h 39 min 50 s / 1021.76 g predicted, 19 min 02 s more than A10. All slices have zero support paths and warnings. Local and private Fusion v1 reopened successfully; no physical acceptance or print job is recorded.
+
+## 2026-10-30 — A14 S02 slicing speeds
+
+All five plates use revised speeds with A14 geometry, structural settings and packing retained. Estimated 37:36:34 → 26:07:04, still 561.05 g; [current printing guide](assemblies/R31-simple/manufacturing/A14-S02-speed/README.md). No physical validation.

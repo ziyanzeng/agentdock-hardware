@@ -12,8 +12,10 @@ USB has a 4.6 mm recessed face with a 9.6x4.1 mm through aperture and nominal 14
 
 All three RC522 boards, right-angle headers, sockets and bend reserves remain inside. Boards span Z10–50, 7 mm below the cover. The middle reads from the front and outer slots from the rear through open antenna-side guides. Cards retain centered tags, two 0.64 mm skins, a 2 mm cavity and 32x58x3.28 mm envelope. Four buttons remain level; keycaps are deferred. FFC connector positions, orientations and pin meanings remain unchanged.
 
-The set contains 128 parts and 41 engraved major pieces on five plates, each printed once: 37 h 36 min 34 s / 561.05 g Generic PLA estimated. Final slices have no model warnings; only plate 2 has removable support under four outward C-1 locating shelves. The owner performs laboratory printing and electronics-free assembly; no print job or physical test occurred.
+The set contains 128 parts and 41 engraved major pieces on five plates, each printed once: 26 h 07 min 04 s / 561.05 g Generic PLA estimated. Final slices have no model warnings; only plate 2 has removable support under four outward C-1 locating shelves. The owner performs laboratory printing and electronics-free assembly; no print job or physical test occurred.
 
-[Native](native/AgentDock_R31_A14_QuickRelease_RecessedUSB.f3d) · [Printing](manufacturing/A14-quick-release/README.md) · [Assembly IDs](manufacturing/A14-quick-release/ASSEMBLY_IDS.md) · [Evidence](evidence/A14/)
+[Native](native/AgentDock_R31_A14_QuickRelease_RecessedUSB.f3d) · [Printing](manufacturing/A14-S02-speed/README.md) · [Assembly IDs](manufacturing/A14-S02-speed/ASSEMBLY_IDS.md) · [Evidence](evidence/A14/)
 
 Local and private Fusion v1 reopened solids and both FFC meshes match, without hidden old geometry. A13 and earlier revisions remain historical.
+
+S02 changes slice speeds on all five plates; native CAD remains A14. Total estimated time is 26 h 07 min, saving 11 h 29 min 30 s. Layer height, wall count, infill and placement are unchanged; physical finish remains unverified.

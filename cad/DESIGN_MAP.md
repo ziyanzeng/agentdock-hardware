@@ -16,9 +16,11 @@ Current: **R31 A14**. The owner requests whole-device dry assembly, with no addi
 | Printing | 128 parts / 41 engraved major pieces / five X1C plates, Generic PLA, 0.4 mm nozzle | Owner prints and reports dry assembly |
 | Storage | A14 local native and private Fusion; registry records actual sync state | Digital records do not imply manufacturing acceptance |
 
-[Five-plate instructions and IDs](assemblies/R31-simple/manufacturing/A14-quick-release/README.md). The existing [FFC selection](../releases/r31-controls-2026-10-29/FFC_SELECTION.md) remains unpurchased. Older assembly coordinates and print selections are historical, including A11. Start any later revision from the registry-selected A14 native.
+[Five-plate instructions and IDs](assemblies/R31-simple/manufacturing/A14-S02-speed/README.md). The existing [FFC selection](../releases/r31-controls-2026-10-29/FFC_SELECTION.md) remains unpurchased. Older assembly coordinates and print selections are historical, including A11. Start any later revision from the registry-selected A14 native.
 
 
 A14 restores left/right quick-release clips on both covers, with no cover-to-base glue. USB uses a recessed close-fitting aperture. Main, Voice and all four button PCBs use printed edge stops and top screws into owner-tapped seats. The body remains 246x158 mm, with a 57 mm one-piece base, cover top Z61 and display frame top Z115.
 
 Use 4 M3x8 screws for Main, 4 M2.5x8 for Voice and 2 M2.5x8 for each button PCB: 16 screws total. M3 pilots are Ø2.50 mm and M2.5 pilots Ø2.05 mm, through the printed seat. No threads or underside nuts are modeled. Clean/tap before electronics installation. Lower Main 0.9 mm to the right, slide left into the Type-C aperture, then fasten from above. C-1 remains unglued and removable.
+
+S02 changes slice speeds on all five plates; native CAD remains A14. Total estimated time is 26 h 07 min, saving 11 h 29 min 30 s. Layer height, wall count, infill and placement are unchanged; physical finish remains unverified.
