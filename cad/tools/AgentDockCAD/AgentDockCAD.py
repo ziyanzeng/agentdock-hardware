@@ -27,6 +27,10 @@ def run_mode(mode):
   raise RuntimeError('Historical generator disabled: copy the current registry design with revision_copy.begin_revision, then replace bodies in place. Do not append hidden revisions.')
  if mode=='r29_status':
   A.APP.userInterface.messageBox('AgentDock CAD: '+str(CAD)+'\nOpen documents: '+str(A.APP.documents.count)+'\nChoose an explicit operation in cad/operation.txt. No design changed.');return
+ if mode in ('r29_r31_eight_states','r29_r31_eight_states_finish'):
+  load('r31_eight_states').run(globals(),mode.endswith('_finish'));return
+ if mode in ('r29_r31_insert_beams','r29_r31_insert_beams_finish'):
+  load('r31_insert_beams').run(globals(),mode.endswith('_finish'));return
  if mode in ('r29_r31_exposed_release','r29_r31_exposed_release_finish'):
   load('r31_exposed_release').run(globals(),mode.endswith('_finish'));return
  if mode in ('r29_r31_base_mount_review','r29_r31_base_mount_finish'):

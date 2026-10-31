@@ -1,9 +1,9 @@
 {
-  "revision": "R31-A16",
-  "assembly_native": "assemblies/R31-simple/native/AgentDock_R31_A16_ExposedUpperPaddles.f3d",
-  "assembly_sha256": "c3e9d162caf508a2eac502a5dc317c75917135c7cd63bf18190cdb18e6f052c5",
+  "revision": "R31-A18",
+  "assembly_native": "assemblies/R31-simple/native/AgentDock_R31_A18_OpenRear_EightStates.f3d",
+  "assembly_sha256": "42af34b2463bce0c2dcf1b1fb7dd9a3695bafebd749e8274766e088d8d374de5",
   "assembly_status": "digital_review_and_private_cloud_verified_physical_fit_open",
-  "inventory": "assemblies/R31-simple/evidence/A16/output-inventory.json",
+  "inventory": "assemblies/R31-simple/evidence/A18/output-inventory.json",
   "conditional_print_package": "deliverables/AgentDock_P05_A43_X1C_PLA_04.zip",
   "whole_objective_complete": false,
   "physical_validation": false,
@@ -12,7 +12,7 @@
     "Physical fit, bonding, flip dynamics, current, RF/audio and complete harness qualification remain open",
     "A07 D-bore gear fit, bonded axial retention and torque/creep qualification"
   ],
-  "geometry_baseline": "R31-A16",
+  "geometry_baseline": "R31-A18",
   "history_policy": "current_geometry_only_external_revision_archives",
   "allowed_hidden_references": [],
   "conditional_mount_trial_package": "deliverables/AgentDock_P02_A37_P1S_PLA_04.zip",
@@ -25,24 +25,31 @@
   "design_work_policy": "PCB_upgrade_and_TA_package_first_then_full_CAD_simplification_no_prototypes_before_completion",
   "review": "assemblies/R31-simple/README.md",
   "school_printer": "Bambu Lab X1 Carbon",
-  "print_selection": "assemblies/R31-simple/manufacturing/A16-exposed-release/README.md",
+  "print_selection": "assemblies/R31-simple/manufacturing/A18-open-eight-color/README.md",
   "conditional_mount_trial_package_status": "historical_P1S_not_selected",
   "selected_print_summary": {
     "plate_count": 5,
-    "part_count": 125,
-    "engraved_part_count": 38,
-    "print_seconds": 129294,
-    "grams": 588.32,
+    "part_count": 76,
+    "engraved_part_count": 37,
+    "print_seconds": 117523,
+    "grams": 550.02,
     "physical_validation": false,
     "print_job_sent": false,
     "per_plate_seconds": [
-      51608,
-      28970,
-      16994,
-      20701,
-      11021
+      50514,
+      22838,
+      26155,
+      14920,
+      3096
     ],
-    "support_path_count": 21622,
+    "colors": [
+      "Blue",
+      "Blue",
+      "Blue",
+      "Orange",
+      "Orange"
+    ],
+    "support_path_count": 21264,
     "warning_count": 0
   },
   "conditional_print_package_status": "withdrawn_P05_physical_feedback_rejected",
@@ -58,7 +65,7 @@
   "deferred_keycap_work": true,
   "new_prototype_released": false,
   "shell_process_study_status": "historical_R30_not_current_R31_print_instruction",
-  "manufacturing_review": "assemblies/R31-simple/manufacturing/A16-exposed-release/evidence/toolpath-qa.json",
+  "manufacturing_review": "assemblies/R31-simple/manufacturing/A18-open-eight-color/evidence/toolpath-qa.json",
   "base_policy": "one_integral_246x158x57mm_base_with_plain_pilot_bores_for_owner_tapping",
   "control_height_policy": "all_four_PCB_bottoms_Z50.4_switch_tips_Z66.195",
   "ffc_selection": "../releases/r31-controls-2026-10-29/ffc-selection.json",
@@ -88,9 +95,9 @@
     ],
     "cover_underside_z_mm": 57
   },
-  "selected_print_package": "deliverables/Team17_R31-A16_ExposedUpperPaddles_UniformSpeed_FullAssembly_QTY1set_5Plates_X1C_PLA_04.zip",
-  "assembly_id_guide": "assemblies/R31-simple/manufacturing/A16-exposed-release/ASSEMBLY_IDS.md",
-  "selected_print_package_sha256": "9a9e62976c790abc03f0d75b39491f9412234136525b7e5f86ccbefb125c1c49",
+  "selected_print_package": "deliverables/Team17_R31-A18_OpenRear_8States_Blue3-Orange2_FullAssembly_QTY1set_5Plates_X1C_PLA_04.zip",
+  "assembly_id_guide": "assemblies/R31-simple/manufacturing/A18-open-eight-color/ASSEMBLY_IDS.md",
+  "selected_print_package_sha256": "bd81eaa767a0521ddecd2ea583bd7532939974a847e255f6b84db6908e3f50d3",
   "pcb_mounting": {
     "main": "4x M3x8; 2.50mm plain through pilot bores",
     "voice": "4x M2.5x8; 2.05mm plain through pilot bores",
@@ -104,25 +111,33 @@
     "mic": "2 M2.5x8 screws through R edge keeper into floor-supported wall posts",
     "pcb_retention_screws_total": 54
   },
-  "cover_policy": "two_front_upper_paddles_exposed_1.2mm_inward_press_lower_catches_and_rear_cover_unchanged_no_adhesive",
+  "cover_policy": "front_exposed_side_paddles_retained_rear_cover_removed_open_rear_upper_area_no_cover_adhesive",
   "usb_policy": "4.6mm_inward_recess_9.6x4.1mm_aperture_main_PCB_slides_left_0.9mm",
-  "current_cloud_verified": {
-    "file_id": "urn:adsk.wipprod:dm.lineage:vWYwv6KoTBuLcDqkZva4tA",
-    "version": 1,
-    "is_complete": true,
-    "url": "https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOnZXWXd2NktvVEJ1TGNEcWtadmE0dEE",
-    "sha256": "c3e9d162caf508a2eac502a5dc317c75917135c7cd63bf18190cdb18e6f052c5",
-    "local_cloud_geometry_equal": true,
-    "mesh_geometry_equal": true
-  },
-  "slicing_revision": "A16-uniform-speed",
+  "slicing_revision": "A18-uniform-speed-separated-colors",
   "cover_release": {
     "record": "assemblies/R31-simple/evidence/A16/cover-release.json",
     "press_mm": 1.2,
     "front_lift_mm": 20,
-    "rear_lift_mm": 20,
     "reader_unplug_required": false,
     "force_and_fatigue_verified": false
   },
-  "nfc_mount_measurement_status": "Nominal drawing/photo hole pattern; actual RC522 lot not dimensionally measured"
+  "nfc_mount_measurement_status": "Nominal drawing/photo hole pattern; actual RC522 lot not dimensionally measured",
+  "flip_state_policy": {
+    "states_per_module": 8,
+    "leaves_per_module": 8,
+    "total_leaves": 24,
+    "pitch_degrees": 45,
+    "firmware_changed": false,
+    "record": "assemblies/R31-simple/evidence/A18/eight-state-mechanism.json"
+  },
+  "bottom_beam_policy": "F1_F2_F3_end_tenons_into_D_E_through_mortises_no_adhesive_at_six_joints",
+  "current_cloud_verified": {
+    "file_id": "urn:adsk.wipprod:dm.lineage:2I7qwzaJQiWVraG5TGwjKg",
+    "version": 1,
+    "url": "https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOjJJN3F3emFKUWlXVnJhRzVUR3dqS2c",
+    "sha256": "42af34b2463bce0c2dcf1b1fb7dd9a3695bafebd749e8274766e088d8d374de5",
+    "is_complete": true,
+    "local_cloud_geometry_equal": true,
+    "mesh_geometry_equal": true
+  }
 }

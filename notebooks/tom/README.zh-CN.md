@@ -84,3 +84,5 @@
 [2026-10-30 — A14 S02 五盘打印提速](2026-10-30-a14-s02-print-speed.zh-CN.md)
 
 [2026-10-30 — A15/A16：底座 NFC、外露卡扣与均匀速度](2026-10-30-a15-a16-base-nfc-side-release.zh-CN.md)
+
+[2026-10-30 — A17/A18：插接、开放后部、八状态和分色](2026-10-30-a17-a18-beams-open-eight-colors.zh-CN.md)

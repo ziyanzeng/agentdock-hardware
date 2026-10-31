@@ -82,3 +82,5 @@ Superseded Buck/duplicate LDO projects are recovered through fixed commits and t
 [2026-10-30 — A14 S02 five-plate print speed](2026-10-30-a14-s02-print-speed.md)
 
 [2026-10-30 — A15/A16: base NFC, exposed clips and even speeds](2026-10-30-a15-a16-base-nfc-side-release.md)
+
+[2026-10-30 — A17/A18: insertion, open rear, eight states and color plates](2026-10-30-a17-a18-beams-open-eight-colors.md)

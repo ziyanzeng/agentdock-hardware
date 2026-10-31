@@ -1,11 +1,17 @@
-# A14
+# R31 A18
 
 [中文](PART_REVIEW.zh-CN.md)
 
-A14 restores left/right quick-release clips on both covers, with no cover-to-base glue. USB uses a recessed close-fitting aperture. Main, Voice and all four button PCBs use printed edge stops and top screws into owner-tapped seats. The body remains 246x158 mm, with a 57 mm one-piece base, cover top Z61 and display frame top Z115.
+A18 removes the rear cover B-2 and leaves the rear upper area open. The integral 246×158×57 mm base and front cover B-1 remain unchanged. B-1 retains its exposed upper side paddles: press inward about 1.2 mm, lift 20 mm and withdraw. No cover adhesive.
 
-B-1 and B-2 each have two side clips, one left and one right; front/back walls have none. Remove cards and disconnect reader harnesses, press inward about 1.2 mm through side windows, and lift each side. Raise B-1 with H/L carriers/readers about 60 mm before moving forward; raise B-2 about 20 mm before moving rearward. Clip force, retention and fatigue remain unmeasured.
+A17 changes F-1/F-2/F-3 from butt joints to 3.5 mm end tenons in D/E through mortises. Tenons are 3×5 mm and holes 3.3×5.3 mm, with 0.15 mm clearance per face. F rises 1.2 mm to retain a 1.05 mm lower web. Assemble D/F/shaft/leaves/E/G outside the base, then secure the frame feet using the existing method. The six F joints use no adhesive; the completed frame spacing captures them. Update the nine D/E/F parts together.
 
-Use 4 M3x8 screws for Main, 4 M2.5x8 for Voice and 2 M2.5x8 for each button PCB: 16 screws total. M3 pilots are Ø2.50 mm and M2.5 pilots Ø2.05 mm, through the printed seat. No threads or underside nuts are modeled. Clean/tap before electronics installation. Lower Main 0.9 mm to the right, slide left into the Type-C aperture, then fasten from above. C-1 remains unglued and removable.
+Each display now contains eight leaves and two eight-hole disks at 45° pitch. Three displays use 24 leaves instead of 72. N double-sided leaves create N cyclic display states, each composed from adjacent leaves. Eight positions allow six intended states plus two reserves; artwork remains unassigned. The 20/24/60-tooth gears, D-shaped bores, shafts, motors and PCB interfaces are unchanged. Each state requires 45° drum / 135° motor-output travel; nominally 1536 half-steps at 4096 half-steps per motor turn. Firmware was not changed. Loaded flip dynamics and homing phase still require calibration.
 
-USB has a 4.6 mm recessed face with a 9.6x4.1 mm through aperture and nominal 14x8 mm plug-overmold clearance. It aligns to the current USB4085 native model without moving the PCB or connector. The actual cable is unmeasured.
+NFC remains base-mounted with two Ø2.4 mm printed pins through the header-end holes into L's Ø3 mm bores, a bottom shelf and four M2.5×8 foot screws per H/L pair. The nominal 34 mm used-hole spacing is not measured on the actual board lot. Other PCBs retain screw or screw-actuated edge-clamp mounting; 54 retention screws total. Plain pilot holes are owner-tapped. Cards retain 32×58×3.28 mm, 0.64 mm skins and a 2 mm centered-tag cavity. FFC, header/wiring reserves, button heights and the recessed USB interface are unchanged.
+
+The selected set is 76 printed pieces, including 37 engraved major parts, 24 leaves and 15 small drivetrain pieces. Plates 1–3 are blue; plates 4–5 combine orange parts, all flip leaves and NFC card halves. Every plate uses one color. X1C / 0.4 mm / Generic PLA retains A16's uniform-speed profile, 0.16 mm layers and 12 mm³/s flow cap. Total estimate: **32 h 38 min 43 s / 550.02 g**; no printer job was sent.
+
+Fusion visual review, native/cloud reopening, unchanged-interface checks, six eight-hole disks, eight unique leaf angles per module, F insertion checks and slicer bounds pass. All five slices have zero model warnings. These are digital results, not physical fit, adhesion, strength, RF/audio or powered acceptance. The owner will dry-assemble the full print in the laboratory.
+
+[Part/plate guide](manufacturing/A18-open-eight-color/ASSEMBLY_IDS.md) · [Toolpaths](manufacturing/A18-open-eight-color/evidence/toolpath-qa.json)

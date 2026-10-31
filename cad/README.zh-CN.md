@@ -2,11 +2,11 @@
 
 [English](README.md)
 
-当前为 **R31 A16**：一体底座、外露指压侧卡扣、落地 NFC 双桩夹架，以及速度更平缓的五盘整机包。
+当前：**R31 A18** — F 底梁插接、后盖取消、每组八状态、三蓝两橙五盘打印。
 
 - [Design / 设计](assemblies/R31-simple/README.zh-CN.md)
-- [Print set / 打印与编号](assemblies/R31-simple/manufacturing/A16-exposed-release/README.zh-CN.md)
-- [Native](assemblies/R31-simple/native/AgentDock_R31_A16_ExposedUpperPaddles.f3d)
+- [Print set / 打印与编号](assemblies/R31-simple/manufacturing/A18-open-eight-color/README.zh-CN.md)
+- [Native](assemblies/R31-simple/native/AgentDock_R31_A18_OpenRear_EightStates.f3d)
 - [Current registry](registry/current-design.json) · [Cloud](CLOUD_INDEX.zh-CN.md)
 - [Map](DESIGN_MAP.zh-CN.md) · [History](DESIGN_HISTORY.zh-CN.md)
 - [R31 PCB handoff](../releases/r31-controls-2026-10-29/README.zh-CN.md)

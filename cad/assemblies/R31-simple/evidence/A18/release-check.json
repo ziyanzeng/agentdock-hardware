@@ -1,0 +1,26 @@
+{
+  "fusion_visual_review": true,
+  "bambu_blue_project_visual_review": true,
+  "all_five_slicer_thumbnails_reviewed": true,
+  "physical_validation": false,
+  "color_batches": [
+    "Blue",
+    "Blue",
+    "Blue",
+    "Orange",
+    "Orange"
+  ],
+  "firmware_unchanged": true,
+  "bambu_orange_project_visual_review": true,
+  "prior_bambu_review_preserved_at": ".local/A18-preserved/A16-Plate01-owner-review.3mf",
+  "repository_check": {
+    "passed": false,
+    "unresolved_outside_mechanical_scope": [
+      "Generated document drift: STATUS.md",
+      "Generated document drift: docs/zh/STATUS.md",
+      "Generated document drift: README.md",
+      "Generated document drift: docs/zh/README.md",
+      "Verification evidence is stale"
+    ]
+  }
+}

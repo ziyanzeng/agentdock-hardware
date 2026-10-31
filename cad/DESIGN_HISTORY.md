@@ -2,6 +2,21 @@
 
 [完整中文版](DESIGN_HISTORY.zh-CN.md) · Reconstructed from preserved files on **2026-10-26**. Revision order is established by the named archives and addenda; this is not a fabricated cloud-version or timestamp history.
 
+## 2026-10-30: A17 insertion beams; A18 open rear, eight states and color printing
+
+A18 removes the rear cover B-2 and leaves the rear upper area open. The integral 246×158×57 mm base and front cover B-1 remain unchanged. B-1 retains its exposed upper side paddles: press inward about 1.2 mm, lift 20 mm and withdraw. No cover adhesive.
+
+A17 changes F-1/F-2/F-3 from butt joints to 3.5 mm end tenons in D/E through mortises. Tenons are 3×5 mm and holes 3.3×5.3 mm, with 0.15 mm clearance per face. F rises 1.2 mm to retain a 1.05 mm lower web. Assemble D/F/shaft/leaves/E/G outside the base, then secure the frame feet using the existing method. The six F joints use no adhesive; the completed frame spacing captures them. Update the nine D/E/F parts together.
+
+Each display now contains eight leaves and two eight-hole disks at 45° pitch. Three displays use 24 leaves instead of 72. N double-sided leaves create N cyclic display states, each composed from adjacent leaves. Eight positions allow six intended states plus two reserves; artwork remains unassigned. The 20/24/60-tooth gears, D-shaped bores, shafts, motors and PCB interfaces are unchanged. Each state requires 45° drum / 135° motor-output travel; nominally 1536 half-steps at 4096 half-steps per motor turn. Firmware was not changed. Loaded flip dynamics and homing phase still require calibration.
+
+NFC remains base-mounted with two Ø2.4 mm printed pins through the header-end holes into L's Ø3 mm bores, a bottom shelf and four M2.5×8 foot screws per H/L pair. The nominal 34 mm used-hole spacing is not measured on the actual board lot. Other PCBs retain screw or screw-actuated edge-clamp mounting; 54 retention screws total. Plain pilot holes are owner-tapped. Cards retain 32×58×3.28 mm, 0.64 mm skins and a 2 mm centered-tag cavity. FFC, header/wiring reserves, button heights and the recessed USB interface are unchanged.
+
+The selected set is 76 printed pieces, including 37 engraved major parts, 24 leaves and 15 small drivetrain pieces. Plates 1–3 are blue; plates 4–5 combine orange parts, all flip leaves and NFC card halves. Every plate uses one color. X1C / 0.4 mm / Generic PLA retains A16's uniform-speed profile, 0.16 mm layers and 12 mm³/s flow cap. Total estimate: **32 h 38 min 43 s / 550.02 g**; no printer job was sent.
+
+Fusion visual review, native/cloud reopening, unchanged-interface checks, six eight-hole disks, eight unique leaf angles per module, F insertion checks and slicer bounds pass. All five slices have zero model warnings. These are digital results, not physical fit, adhesion, strength, RF/audio or powered acceptance. The owner will dry-assemble the full print in the laboratory.
+
+
 ## 2026-10-30: A16 exposed side pressure faces; A15 base-mounted NFC
 
 A16 exposes the front cover’s two upper spring paddles at the left/right sides by removing the outer rails beside the long slots. Each pressure face is 12x3.6 mm, reaches the 246 mm outside envelope and remains flush with the cover top. Press the upper paddles inward about 1.2 mm, lift the front cover 20 mm and withdraw. The lower catches, base and rear cover retain A15 geometry; the rear cover retains its original release and 20 mm lift. The lower catches are not the finger-pressure surfaces. Force, retention and fatigue remain physically unmeasured.
