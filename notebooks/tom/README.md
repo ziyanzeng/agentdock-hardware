@@ -84,3 +84,5 @@ Superseded Buck/duplicate LDO projects are recovered through fixed commits and t
 [2026-10-30 — A15/A16: base NFC, exposed clips and even speeds](2026-10-30-a15-a16-base-nfc-side-release.md)
 
 [2026-10-30 — A17/A18: insertion, open rear, eight states and color plates](2026-10-30-a17-a18-beams-open-eight-colors.md)
+
+[2026-10-30 — A19: twelve leaves, gravity home, frozen 01/02](2026-10-30-a19-twelve-gravity-home.md)

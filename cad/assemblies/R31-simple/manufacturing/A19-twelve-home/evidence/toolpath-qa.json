@@ -1,0 +1,147 @@
+{
+  "pass": true,
+  "plates": [
+    {
+      "file": "assemblies/R31-simple/manufacturing/A19-twelve-home/print/Team17_R31-A19_Plate04_Orange_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "b415dfe3094210057492fea135c25debdcbac9e75fda3fd75b6e3a5c4c8b6708",
+      "gcode_sha256": "f387aebe296af682f26b14e4d8dd0771b951857d1d068e948224d9289b29edb4",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 35,
+      "print_seconds": 14927,
+      "grams": 57.28,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          2.086,
+          13.586,
+          0.2
+        ],
+        [
+          253.314,
+          249.811,
+          11.56
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Brim": 13532,
+        "Inner wall": 72166,
+        "Outer wall": 35321,
+        "Bottom surface": 6690,
+        "Internal solid infill": 46145,
+        "Overhang wall": 69,
+        "Bridge": 1236,
+        "Top surface": 5752,
+        "Gap infill": 2006,
+        "Sparse infill": 9902,
+        "Floating vertical shell": 230
+      },
+      "extrusion_z_plane_count": 72,
+      "physical_validation": false,
+      "front_purge_strip_clear": true,
+      "code": "Team17_R31-A19_Plate04_Orange_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 3114.00537109375,
+        "Bridge": 247.6178436279297,
+        "Brim": 971.8530883789062,
+        "Custom": 456.4493713378906,
+        "Flush": 29.0,
+        "Gap infill": 39.95991516113281,
+        "Inner wall": 2296.221435546875,
+        "Internal solid infill": 3747.739501953125,
+        "Outer wall": 1348.29736328125,
+        "Overhang wall": 3.92093563079834,
+        "Sparse infill": 243.11354064941406,
+        "Top surface": 1349.9937744140625,
+        "Travel": 1095.4559326171875,
+        "Undefined": 1080.1917724609375
+      },
+      "support_path_count": 0,
+      "support_scope": "none"
+    },
+    {
+      "file": "assemblies/R31-simple/manufacturing/A19-twelve-home/print/Team17_R31-A19_Plate05_Orange_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "ef5987640f0e4583a9870941d6a8db79ca9cbec7939ee86e3124fee55a879190",
+      "gcode_sha256": "0872b01c571da23ae032232943a28a963328e42d8c5aa844fc1d1e0d4c91b694",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 28,
+      "print_seconds": 6638,
+      "grams": 19.02,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          2.5940727670521384,
+          14.079117,
+          0.2
+        ],
+        [
+          239.80000800000002,
+          243.700008,
+          2.44
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Inner wall": 57419,
+        "Outer wall": 36383,
+        "Bottom surface": 3643,
+        "Brim": 9598,
+        "Internal solid infill": 21202,
+        "Top surface": 2848,
+        "Gap infill": 1086,
+        "Sparse infill": 303,
+        "Floating vertical shell": 465
+      },
+      "extrusion_z_plane_count": 15,
+      "physical_validation": false,
+      "front_purge_strip_clear": true,
+      "code": "Team17_R31-A19_Plate05_Orange_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 1467.0262451171875,
+        "Brim": 286.37066650390625,
+        "Custom": 457.6828308105469,
+        "Flush": 29.0,
+        "Gap infill": 29.47664451599121,
+        "Inner wall": 1297.98583984375,
+        "Internal solid infill": 935.5322265625,
+        "Outer wall": 827.61083984375,
+        "Sparse infill": 8.046506881713867,
+        "Top surface": 663.6689453125,
+        "Travel": 651.3529052734375,
+        "Undefined": 635.41162109375
+      },
+      "support_path_count": 0,
+      "support_scope": "none"
+    }
+  ],
+  "physical_validation": false,
+  "print_job_sent": false
+}

@@ -1,0 +1,1357 @@
+{
+  "parent": "R31-A18",
+  "plates": [
+    1,
+    2
+  ],
+  "parts": [
+    {
+      "id": "R31-P094",
+      "path": "AD-R30A15_MIC_KEEPER:1",
+      "name": "MIC_KEEPER",
+      "dimensions_mm": [
+        35.99999,
+        23.5,
+        9.4
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P094.stl",
+      "sha256": "c24005589c72d82953e03e7bc1262041822434b5cf4c1678870a2b156a36199a",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P094.stl",
+      "source_sha256": "11ebaf707daa5d53179b167e48eda50e35e1946b06ef1f0092bb37ebff7a1331",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -220.8,
+          -7.5,
+          11.8
+        ],
+        "dimensions_mm": [
+          35.99998999999997,
+          23.5,
+          9.4
+        ],
+        "bed_contact_mm2": 96.3162821488998,
+        "steep_downward_area_above_first_layer_mm2": 136.80400400000002,
+        "within_240mm_square": true,
+        "height_mm": 9.4
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "R-1",
+      "description_en": "Microphone keeper",
+      "description_zh": "\u9ea6\u514b\u98ce\u56fa\u5b9a\u7247",
+      "bounds_mm": {
+        "min": [
+          200.99999999999997,
+          1.9999999999999998,
+          6.000000000000001
+        ],
+        "max": [
+          237.0,
+          11.400000000000002,
+          29.499999999999996
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P095",
+      "path": "AD-R30A16_HALL_KEEPER_S1:1",
+      "name": "HALL_KEEPER_S1",
+      "dimensions_mm": [
+        29.5,
+        15.1,
+        4.05
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P095.stl",
+      "sha256": "edaf3b7192609971760ca44d98df80e0fdf5ce275be95e08fed3a566a317b9ae",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P095.stl",
+      "source_sha256": "84e8b1643f8b8db6810cc8071093f5bb1839a044424a7fba8825c9552248d77a",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -126.25,
+          121.23232,
+          116.39
+        ],
+        "dimensions_mm": [
+          29.5,
+          15.099999999999994,
+          4.049999999999997
+        ],
+        "bed_contact_mm2": 147.5506589673502,
+        "steep_downward_area_above_first_layer_mm2": 27.005551303300038,
+        "within_240mm_square": true,
+        "height_mm": 4.049999999999997
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "N-1",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall\u4f20\u611f\u5668\u80cc\u677f",
+      "bounds_mm": {
+        "min": [
+          76.93999999999998,
+          127.25,
+          84.1
+        ],
+        "max": [
+          80.99000000000001,
+          156.75,
+          99.20000000000002
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P096",
+      "path": "AD-R30A16_HALL_KEEPER_S2:1",
+      "name": "HALL_KEEPER_S2",
+      "dimensions_mm": [
+        29.5,
+        15.1,
+        4.05
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P096.stl",
+      "sha256": "51621aeaac95b97d0825a6b01268e385bbe15d2aea4730aed49ea00b3d09983d",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P096.stl",
+      "source_sha256": "fb1c194ef1644bca2469d86caeed3ca7bf218fe0e841bcdf671acf575e32dffb",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -126.25,
+          121.23232,
+          236.39
+        ],
+        "dimensions_mm": [
+          29.5,
+          15.099999999999994,
+          4.049999999999983
+        ],
+        "bed_contact_mm2": 147.0991904675502,
+        "steep_downward_area_above_first_layer_mm2": 27.457019803100007,
+        "within_240mm_square": true,
+        "height_mm": 4.049999999999983
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "N-2",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall\u4f20\u611f\u5668\u80cc\u677f",
+      "bounds_mm": {
+        "min": [
+          158.94000000000003,
+          127.25,
+          84.1
+        ],
+        "max": [
+          162.99,
+          156.75,
+          99.20000000000002
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P097",
+      "path": "AD-R30A16_HALL_KEEPER_S3:1",
+      "name": "HALL_KEEPER_S3",
+      "dimensions_mm": [
+        29.5,
+        15.1,
+        4.05001
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P097.stl",
+      "sha256": "bfd7cde9ae51f521cd79cf88efcff49ebc3e1e0952a69507d6aab2634d89a6b3",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P097.stl",
+      "source_sha256": "eadeccfed7e191e03bfa99f9c4a65d6b70941e4cb4ddb69b2c1d22df54d147ad",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -126.25,
+          121.23232,
+          356.39001
+        ],
+        "dimensions_mm": [
+          29.5,
+          15.099999999999994,
+          4.050010000000043
+        ],
+        "bed_contact_mm2": 147.0991966675502,
+        "steep_downward_area_above_first_layer_mm2": 27.457013603100023,
+        "within_240mm_square": true,
+        "height_mm": 4.050010000000043
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "N-3",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall\u4f20\u611f\u5668\u80cc\u677f",
+      "bounds_mm": {
+        "min": [
+          240.94,
+          127.25,
+          84.1
+        ],
+        "max": [
+          244.99,
+          156.75,
+          99.20000000000002
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P101",
+      "path": "AD-R30A25_READER_FRAME_S1:1",
+      "name": "READER_FRAME_S1",
+      "dimensions_mm": [
+        60.0,
+        11.8,
+        44.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P101.stl",
+      "sha256": "7da05dc01e4e585c8108cf6d77d55fc75b14f0255291dfb1aab866af75e7d127",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P101.stl",
+      "source_sha256": "f155d17bd4304489131a59f601e3bde678052800b2e9f689855b3be89ebce1f2",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -21.0,
+          -93.28,
+          -6.0
+        ],
+        "dimensions_mm": [
+          60.0,
+          11.799999999999997,
+          44.0
+        ],
+        "bed_contact_mm2": 290.8344393493003,
+        "steep_downward_area_above_first_layer_mm2": 113.22851514640338,
+        "within_240mm_square": true,
+        "height_mm": 44.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "L-1",
+      "description_en": "Reader backing",
+      "description_zh": "\u8bfb\u5361\u677f\u80cc\u677f",
+      "bounds_mm": {
+        "min": [
+          20.999999999999996,
+          93.28000000000002,
+          6.0
+        ],
+        "max": [
+          81.0,
+          105.07999999999998,
+          50.0
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P102",
+      "path": "AD-R30A25_READER_FRAME_S2:1",
+      "name": "READER_FRAME_S2",
+      "dimensions_mm": [
+        60.0,
+        11.8,
+        44.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P102.stl",
+      "sha256": "255f0564db44ba64462b63252f95420a36937e5c452070c665721a18dad7c61f",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P102.stl",
+      "source_sha256": "45fb6a5a9bc0df9788ce24126be1273c04bd2f730d6da92d1be6ae1f12cfb278",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -103.0,
+          -67.2,
+          -6.0
+        ],
+        "dimensions_mm": [
+          60.0,
+          11.799999999999997,
+          44.0
+        ],
+        "bed_contact_mm2": 290.83441905120014,
+        "steep_downward_area_above_first_layer_mm2": 113.82851785725377,
+        "within_240mm_square": true,
+        "height_mm": 44.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "L-2",
+      "description_en": "Reader backing",
+      "description_zh": "\u8bfb\u5361\u677f\u80cc\u677f",
+      "bounds_mm": {
+        "min": [
+          103.0,
+          67.20000000000002,
+          5.9999999999999964
+        ],
+        "max": [
+          163.0,
+          79.00000000000001,
+          50.0
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P103",
+      "path": "AD-R30A25_READER_FRAME_S3:1",
+      "name": "READER_FRAME_S3",
+      "dimensions_mm": [
+        60.0,
+        11.8,
+        44.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P103.stl",
+      "sha256": "a3a31134a80d97661c660fd77de2b081031947364b2c0b4fa091563e9326a634",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P103.stl",
+      "source_sha256": "6e7f7479d2592fdf77b7e746031f511e54590cb448d481eea58d7a6cbf770b39",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -165.0,
+          -93.28,
+          -6.0
+        ],
+        "dimensions_mm": [
+          60.0,
+          11.799999999999997,
+          44.0
+        ],
+        "bed_contact_mm2": 290.83442589180015,
+        "steep_downward_area_above_first_layer_mm2": 113.82851785725379,
+        "within_240mm_square": true,
+        "height_mm": 44.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "L-3",
+      "description_en": "Reader backing",
+      "description_zh": "\u8bfb\u5361\u677f\u80cc\u677f",
+      "bounds_mm": {
+        "min": [
+          165.0,
+          93.28000000000002,
+          6.0
+        ],
+        "max": [
+          225.0,
+          105.07999999999998,
+          50.0
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P105",
+      "path": "AD-R30A34_BASE_L:1",
+      "name": "BASE_L",
+      "dimensions_mm": [
+        246.0,
+        158.0,
+        57.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P105.stl",
+      "sha256": "db29af7b42744e554a01296326aca9ff2e9155d3cb0e32f07b0b0fb7e5f95ddf",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P105.stl",
+      "source_sha256": "f464058e34f4d2e659eea2a3a6e198b671af3a3c025b192a9c33a03f9fe84e69",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          246.0,
+          158.0,
+          57.0
+        ],
+        "bed_contact_mm2": 38741.58486885268,
+        "steep_downward_area_above_first_layer_mm2": 285.7343985750588,
+        "within_240mm_square": false,
+        "height_mm": 57.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.5,
+      "quantity": 1,
+      "assembly_code": "A-1",
+      "description_en": "Left base",
+      "description_zh": "\u5de6\u5e95\u5ea7",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          246.0,
+          158.0,
+          57.0
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P117",
+      "path": "AD-R31_CONTROL_BEAM_1:1",
+      "name": "CONTROL_BEAM_1",
+      "dimensions_mm": [
+        234.0,
+        23.2,
+        11.4
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P117.stl",
+      "sha256": "c25a2bfcc7784a73e90e4332047b3367dadf92a3fe6246625ce113133eebf370",
+      "source_stl": "assemblies/R31-simple/evidence/A14/stl/R31-P117.stl",
+      "source_sha256": "49cd6e3eb4a6d6cd529ff0260978ee44d26ec12408b3b07f5538066e78a9718a",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -3.0,
+          -19.0,
+          -40.4
+        ],
+        "dimensions_mm": [
+          234.0,
+          23.200000000000003,
+          11.399999999999999
+        ],
+        "bed_contact_mm2": 3703.7663566193996,
+        "steep_downward_area_above_first_layer_mm2": 172.7623722256002,
+        "within_240mm_square": true,
+        "height_mm": 11.399999999999999
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "C-1",
+      "description_en": "Left control beam",
+      "description_zh": "\u5de6\u63a7\u5236\u6a2a\u6881",
+      "bounds_mm": {
+        "min": [
+          3.000000000000007,
+          19.0,
+          40.4
+        ],
+        "max": [
+          237.0,
+          42.199999999999996,
+          51.8
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P122",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_1:1",
+      "name": "FLIP_BOTTOM_BEAM_1",
+      "dimensions_mm": [
+        59.7,
+        5.0,
+        5.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P122.stl",
+      "sha256": "aba9c0594019f5946dca58ae82b8d323141bd4a61db85c1d00276b360a4f432d",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P122.stl",
+      "source_sha256": "ee9e129c7ced802a513aca936f62f6635df15c650d089004314095a1ec5b4428",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -8.5,
+          -78.0,
+          -4.2
+        ],
+        "dimensions_mm": [
+          59.7,
+          5.0,
+          4.999999999999999
+        ],
+        "bed_contact_mm2": 284.17999999999995,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 4.999999999999999
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.5,
+      "quantity": 1,
+      "assembly_code": "F-1",
+      "description_en": "Flip bottom beam",
+      "description_zh": "\u7ffb\u9875\u5e95\u6881",
+      "bounds_mm": {
+        "min": [
+          8.5,
+          112.00000000000001,
+          4.2
+        ],
+        "max": [
+          68.2,
+          117.00000000000001,
+          9.200000000000001
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P124",
+      "path": "AD-R31_HALL_SHELF_1:1",
+      "name": "HALL_SHELF_1",
+      "dimensions_mm": [
+        42.0,
+        18.4,
+        9.94
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P124.stl",
+      "sha256": "1ed7535697559c372553414687bab5f7dcaf5c5c844eaf80b351e323be0723ba",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P124.stl",
+      "source_sha256": "bd64c75993ae7c2d35f3a2b07562e02e0fc626f6341d9446abddbd3c4316e542",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -80.0,
+          -84.1,
+          -68.55
+        ],
+        "dimensions_mm": [
+          42.0,
+          18.400000000000006,
+          9.939999999999998
+        ],
+        "bed_contact_mm2": 159.7123458904001,
+        "steep_downward_area_above_first_layer_mm2": 165.07255210790015,
+        "within_240mm_square": true,
+        "height_mm": 9.939999999999998
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "P-1",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall\u6258\u6881",
+      "bounds_mm": {
+        "min": [
+          68.55,
+          114.0,
+          84.09999999999998
+        ],
+        "max": [
+          78.49000000000001,
+          156.0,
+          102.5
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P127",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_2:1",
+      "name": "FLIP_BOTTOM_BEAM_2",
+      "dimensions_mm": [
+        59.7,
+        5.0,
+        5.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P127.stl",
+      "sha256": "c7a435340c226ead4110b19474e848b37d1e85aef6019f22f46a77c9e0c1ffd5",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P127.stl",
+      "source_sha256": "7a3b6c3ee982497ee7bdb55fb46b2ccdbcb2dd42be2dee9a43d41c0b7e5354a0",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -90.5,
+          -78.0,
+          -4.2
+        ],
+        "dimensions_mm": [
+          59.69999999999999,
+          5.0,
+          4.999999999999999
+        ],
+        "bed_contact_mm2": 284.1799999999999,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 4.999999999999999
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.5,
+      "quantity": 1,
+      "assembly_code": "F-2",
+      "description_en": "Flip bottom beam",
+      "description_zh": "\u7ffb\u9875\u5e95\u6881",
+      "bounds_mm": {
+        "min": [
+          90.5,
+          112.00000000000001,
+          4.2
+        ],
+        "max": [
+          150.2,
+          117.00000000000001,
+          9.200000000000001
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P129",
+      "path": "AD-R31_HALL_SHELF_2:1",
+      "name": "HALL_SHELF_2",
+      "dimensions_mm": [
+        42.0,
+        18.4,
+        9.94001
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P129.stl",
+      "sha256": "2620b2513f8acd519d3c06b39bc1b641f7cbc5e2c54d79c27ca7473457f7562c",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P129.stl",
+      "source_sha256": "5bb7fdb6f6a098e2941cfbfc71944ad6a5c73ae7c6ca42d9c9e61820a04c00d5",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -80.0,
+          -84.1,
+          -150.55
+        ],
+        "dimensions_mm": [
+          42.0,
+          18.400000000000006,
+          9.940010000000001
+        ],
+        "bed_contact_mm2": 159.7123458904001,
+        "steep_downward_area_above_first_layer_mm2": 165.07255210790015,
+        "within_240mm_square": true,
+        "height_mm": 9.940010000000001
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "P-2",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall\u6258\u6881",
+      "bounds_mm": {
+        "min": [
+          150.55,
+          114.0,
+          84.09999999999998
+        ],
+        "max": [
+          160.49,
+          156.0,
+          102.5
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P130",
+      "path": "AD-R31_FLIP_LEFT_PLATE_3:1",
+      "name": "FLIP_LEFT_PLATE_3",
+      "dimensions_mm": [
+        48.0,
+        109.0,
+        3.8
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P130.stl",
+      "sha256": "aa6ae5c5141a8633bc3c742c1b88ca0f7a7010e2bfb552a3f6f57a51832f7707",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P130.stl",
+      "source_sha256": "d9ffb47b3aa5574ce1d2fa6ab717096e7e08ea42ec04a50868d650d94f9fb121",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -70.0,
+          -3.0,
+          -172.2
+        ],
+        "dimensions_mm": [
+          48.0,
+          109.0,
+          3.8000000000000114
+        ],
+        "bed_contact_mm2": 4968.673439756104,
+        "steep_downward_area_above_first_layer_mm2": 8.142259054160013,
+        "within_240mm_square": true,
+        "height_mm": 3.8000000000000114
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.5,
+      "quantity": 1,
+      "assembly_code": "D-3",
+      "description_en": "Flip left plate",
+      "description_zh": "\u7ffb\u9875\u5de6\u7ad6\u677f",
+      "bounds_mm": {
+        "min": [
+          172.2,
+          104.0,
+          2.9999999999999982
+        ],
+        "max": [
+          176.0,
+          152.0,
+          112.0
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P131",
+      "path": "AD-R31_FLIP_RIGHT_COLUMN_3:1",
+      "name": "FLIP_RIGHT_COLUMN_3",
+      "dimensions_mm": [
+        26.0,
+        109.0,
+        3.85
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P131.stl",
+      "sha256": "5a639d635ed4ccfa301299cc6fdcc2e7913ca0e3a28b2777346e40c281ae7579",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P131.stl",
+      "source_sha256": "87f0f5280ab19b4a409052316cfd6948faac2d2438178a41c79db522ed1f0f46",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -78.0,
+          -3.0,
+          -228.7
+        ],
+        "dimensions_mm": [
+          26.0,
+          109.0,
+          3.8500000000000227
+        ],
+        "bed_contact_mm2": 2730.9160699150007,
+        "steep_downward_area_above_first_layer_mm2": 7.53733594667139,
+        "within_240mm_square": true,
+        "height_mm": 3.8500000000000227
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.5,
+      "quantity": 1,
+      "assembly_code": "E-3",
+      "description_en": "Flip right column",
+      "description_zh": "\u7ffb\u9875\u53f3\u76f4\u67f1",
+      "bounds_mm": {
+        "min": [
+          228.70000000000002,
+          112.0,
+          2.9999999999999982
+        ],
+        "max": [
+          232.54999999999998,
+          138.0,
+          112.0
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P132",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_3:1",
+      "name": "FLIP_BOTTOM_BEAM_3",
+      "dimensions_mm": [
+        59.7,
+        5.0,
+        5.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P132.stl",
+      "sha256": "930f01df2ce11d1c306f4a0245c3baecdd0141d69e42e2e4f53d7008f34c1bec",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P132.stl",
+      "source_sha256": "afd7cbe35ff970d92b785999520c0d5bc77c32ca5265b269b79fda8609b8a3da",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -172.5,
+          -78.0,
+          -4.2
+        ],
+        "dimensions_mm": [
+          59.69999999999999,
+          5.0,
+          4.999999999999999
+        ],
+        "bed_contact_mm2": 284.1800039999999,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 4.999999999999999
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.5,
+      "quantity": 1,
+      "assembly_code": "F-3",
+      "description_en": "Flip bottom beam",
+      "description_zh": "\u7ffb\u9875\u5e95\u6881",
+      "bounds_mm": {
+        "min": [
+          172.5,
+          112.00000000000001,
+          4.2
+        ],
+        "max": [
+          232.2,
+          117.00000000000001,
+          9.200000000000001
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P134",
+      "path": "AD-R31_HALL_SHELF_3:1",
+      "name": "HALL_SHELF_3",
+      "dimensions_mm": [
+        42.0,
+        18.4,
+        9.94001
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P134.stl",
+      "sha256": "c94c6e597637de5079da9f11fd6285afb69e9e2244d2b42a97beafadec7e5fd4",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P134.stl",
+      "source_sha256": "d855e5e869034016c04b7b7148b574a4467ada9a8f4d2339f818494c97864a20",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -80.0,
+          -84.1,
+          -232.55
+        ],
+        "dimensions_mm": [
+          42.0,
+          18.400000000000006,
+          9.940010000000001
+        ],
+        "bed_contact_mm2": 159.7123458904001,
+        "steep_downward_area_above_first_layer_mm2": 165.07255210790015,
+        "within_240mm_square": true,
+        "height_mm": 9.940010000000001
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "P-3",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall\u6258\u6881",
+      "bounds_mm": {
+        "min": [
+          232.54999999999998,
+          114.0,
+          84.09999999999998
+        ],
+        "max": [
+          242.48999999999998,
+          156.0,
+          102.5
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P135",
+      "path": "AD-R31_NFC_GUIDE_1:1",
+      "name": "NFC_GUIDE_1",
+      "dimensions_mm": [
+        46.5,
+        17.88,
+        50.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P135.stl",
+      "sha256": "db4acc1d83382fe518fa3f9f86673e4a36e9c71757eb173aa77ab9115fb93ff9",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P135.stl",
+      "source_sha256": "33c89233219d275a53ae5aaa07733eeaaa5c79e18c00ff95aaef2583ead2b423",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -22.0,
+          -79.8,
+          -6.0
+        ],
+        "dimensions_mm": [
+          46.5,
+          17.88000000000001,
+          50.5
+        ],
+        "bed_contact_mm2": 190.8324929874999,
+        "steep_downward_area_above_first_layer_mm2": 201.58052962049024,
+        "within_240mm_square": true,
+        "height_mm": 50.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "H-1",
+      "description_en": "NFC guide",
+      "description_zh": "NFC\u5bfc\u8f68",
+      "bounds_mm": {
+        "min": [
+          21.999999999999996,
+          79.80000000000001,
+          6.000000000000001
+        ],
+        "max": [
+          68.5,
+          97.68,
+          56.5
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P138",
+      "path": "AD-R31_NFC_GUIDE_2:1",
+      "name": "NFC_GUIDE_2",
+      "dimensions_mm": [
+        46.5,
+        17.88,
+        50.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P138.stl",
+      "sha256": "00ec6dc2fdf62c19bc8b981da0bcee287bf80c8af3ddf17af8bda21f7fd803e7",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P138.stl",
+      "source_sha256": "e5bb112cedb246ea47c7151c73e113853a35c68581f7142449ecac5d2c2f10fe",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -104.0,
+          -74.6,
+          -6.0
+        ],
+        "dimensions_mm": [
+          46.5,
+          17.88000000000001,
+          50.5
+        ],
+        "bed_contact_mm2": 190.8324734169,
+        "steep_downward_area_above_first_layer_mm2": 202.18049823522853,
+        "within_240mm_square": true,
+        "height_mm": 50.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "H-2",
+      "description_en": "NFC guide",
+      "description_zh": "NFC\u5bfc\u8f68",
+      "bounds_mm": {
+        "min": [
+          104.0,
+          74.6,
+          6.0
+        ],
+        "max": [
+          150.5,
+          92.48000000000002,
+          56.5
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P141",
+      "path": "AD-R31_NFC_GUIDE_3:1",
+      "name": "NFC_GUIDE_3",
+      "dimensions_mm": [
+        46.5,
+        17.88,
+        50.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A18-open-eight-color/stl/R31-P141.stl",
+      "sha256": "016bef9d4bae49f07daffce878bf106e6986357b11326c60776438751d75d18d",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P141.stl",
+      "source_sha256": "c5522cc64c9f8eb05a7f9a38ea0e22a72c366133e86297c5e1098ea99ec165ba",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -177.5,
+          -79.8,
+          -6.0
+        ],
+        "dimensions_mm": [
+          46.5,
+          17.88000000000001,
+          50.5
+        ],
+        "bed_contact_mm2": 190.8324536496001,
+        "steep_downward_area_above_first_layer_mm2": 202.18050038797801,
+        "within_240mm_square": true,
+        "height_mm": 50.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "H-3",
+      "description_en": "NFC guide",
+      "description_zh": "NFC\u5bfc\u8f68",
+      "bounds_mm": {
+        "min": [
+          177.5,
+          79.80000000000001,
+          6.000000000000001
+        ],
+        "max": [
+          224.0,
+          97.68,
+          56.5
+        ]
+      },
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    }
+  ],
+  "files_sha256": {
+    "assemblies/R31-simple/manufacturing/A18-open-eight-color/print/Team17_R31-A18_Plate01_Blue_QTY1_X1C_PLA_04.gcode.3mf": "0d33bd05dde5d0635251622305f9c31bbcb7dfcea6d33ae2d70de32b14ed4c14",
+    "assemblies/R31-simple/manufacturing/A18-open-eight-color/print/Team17_R31-A18_Plate02_Blue_QTY1_X1C_PLA_04.gcode.3mf": "ee9ad8b1663a55e73aa05cd5fb75b17c6bb7c23a49e4b9c9e1550db4f35d3dbe",
+    "assemblies/R31-simple/manufacturing/A18-open-eight-color/projects/Team17_R31-A18_Plate02_Blue_QTY1_X1C_PLA_04.3mf": "8e2eae0fefa21bbab9901c06afdab25e6af544a31bb1c8690c4d5bf784f9a0d3",
+    "assemblies/R31-simple/manufacturing/A18-open-eight-color/projects/Team17_R31-A18_Plate01_Blue_QTY1_X1C_PLA_04.3mf": "470cd367cec0d717a7b052195956b75074ef1feab758b5df04269cd878c99c2b",
+    "assemblies/R31-simple/manufacturing/A18-open-eight-color/plates/Team17_R31-A18_Plate02_Blue_QTY1_X1C_PLA_04.3mf": "1b7cfd6c965c3bc1d2205e43cd32c763c9505ac135f6a1413879658aad3c52ce",
+    "assemblies/R31-simple/manufacturing/A18-open-eight-color/plates/Team17_R31-A18_Plate01_Blue_QTY1_X1C_PLA_04.3mf": "1e03f102db6f815c2283509f9d23df307ff603db7b7cba19309784eba782587f"
+  }
+}

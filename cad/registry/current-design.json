@@ -1,18 +1,19 @@
 {
-  "revision": "R31-A18",
-  "assembly_native": "assemblies/R31-simple/native/AgentDock_R31_A18_OpenRear_EightStates.f3d",
-  "assembly_sha256": "42af34b2463bce0c2dcf1b1fb7dd9a3695bafebd749e8274766e088d8d374de5",
+  "revision": "R31-A19",
+  "assembly_native": "assemblies/R31-simple/native/AgentDock_R31_A19_TwelveLeaf_GravityHome.f3d",
+  "assembly_sha256": "3d54c1d0138bd44350f71649d8d25938d1c61395144bd39371e25e5af1c57871",
   "assembly_status": "digital_review_and_private_cloud_verified_physical_fit_open",
-  "inventory": "assemblies/R31-simple/evidence/A18/output-inventory.json",
+  "inventory": "assemblies/R31-simple/evidence/A19/output-inventory.json",
   "conditional_print_package": "deliverables/AgentDock_P05_A43_X1C_PLA_04.zip",
   "whole_objective_complete": false,
   "physical_validation": false,
   "pending_owner_requirements": [
     "Later iteration: design keycaps over recessed slot switches, preserve LED visibility and full switch travel",
     "Physical fit, bonding, flip dynamics, current, RF/audio and complete harness qualification remain open",
-    "A07 D-bore gear fit, bonded axial retention and torque/creep qualification"
+    "A07 D-bore gear fit, bonded axial retention and torque/creep qualification",
+    "A19 physical leaf fit/release and Hall-window-to-display-home phase calibration; firmware remains unchanged"
   ],
-  "geometry_baseline": "R31-A18",
+  "geometry_baseline": "R31-A19",
   "history_policy": "current_geometry_only_external_revision_archives",
   "allowed_hidden_references": [],
   "conditional_mount_trial_package": "deliverables/AgentDock_P02_A37_P1S_PLA_04.zip",
@@ -25,22 +26,23 @@
   "design_work_policy": "PCB_upgrade_and_TA_package_first_then_full_CAD_simplification_no_prototypes_before_completion",
   "review": "assemblies/R31-simple/README.md",
   "school_printer": "Bambu Lab X1 Carbon",
-  "print_selection": "assemblies/R31-simple/manufacturing/A18-open-eight-color/README.md",
+  "print_selection": "assemblies/R31-simple/manufacturing/A19-twelve-home/README.md",
   "conditional_mount_trial_package_status": "historical_P1S_not_selected",
   "selected_print_summary": {
     "plate_count": 5,
-    "part_count": 76,
+    "delivered_plate_count": 3,
+    "part_count": 88,
+    "delivered_part_count": 68,
     "engraved_part_count": 37,
-    "print_seconds": 117523,
-    "grams": 550.02,
-    "physical_validation": false,
-    "print_job_sent": false,
+    "print_seconds": 121072,
+    "remaining_print_seconds": 47720,
+    "grams": 564.86,
     "per_plate_seconds": [
       50514,
       22838,
       26155,
-      14920,
-      3096
+      14927,
+      6638
     ],
     "colors": [
       "Blue",
@@ -49,6 +51,8 @@
       "Orange",
       "Orange"
     ],
+    "physical_validation": false,
+    "print_job_sent": false,
     "support_path_count": 21264,
     "warning_count": 0
   },
@@ -65,7 +69,7 @@
   "deferred_keycap_work": true,
   "new_prototype_released": false,
   "shell_process_study_status": "historical_R30_not_current_R31_print_instruction",
-  "manufacturing_review": "assemblies/R31-simple/manufacturing/A18-open-eight-color/evidence/toolpath-qa.json",
+  "manufacturing_review": "assemblies/R31-simple/manufacturing/A19-twelve-home/evidence/toolpath-qa.json",
   "base_policy": "one_integral_246x158x57mm_base_with_plain_pilot_bores_for_owner_tapping",
   "control_height_policy": "all_four_PCB_bottoms_Z50.4_switch_tips_Z66.195",
   "ffc_selection": "../releases/r31-controls-2026-10-29/ffc-selection.json",
@@ -95,9 +99,9 @@
     ],
     "cover_underside_z_mm": 57
   },
-  "selected_print_package": "deliverables/Team17_R31-A18_OpenRear_8States_Blue3-Orange2_FullAssembly_QTY1set_5Plates_X1C_PLA_04.zip",
-  "assembly_id_guide": "assemblies/R31-simple/manufacturing/A18-open-eight-color/ASSEMBLY_IDS.md",
-  "selected_print_package_sha256": "bd81eaa767a0521ddecd2ea583bd7532939974a847e255f6b84db6908e3f50d3",
+  "selected_print_package": "deliverables/Team17_R31-A19_12Leaves_GravityHome_Remaining03-05_QTY1set_3Plates_X1C_PLA_04.zip",
+  "assembly_id_guide": "assemblies/R31-simple/manufacturing/A19-twelve-home/ASSEMBLY_IDS.md",
+  "selected_print_package_sha256": "66e92833196655f633ffe555556c2f31420811b1e23277c4828c1daf64e9c2d1",
   "pcb_mounting": {
     "main": "4x M3x8; 2.50mm plain through pilot bores",
     "voice": "4x M2.5x8; 2.05mm plain through pilot bores",
@@ -105,7 +109,7 @@
     "control_beam": "removable locating bumps; no glue",
     "threads": "owner taps printed seats; no modeled thread or nut",
     "record": "assemblies/R31-simple/evidence/A15/fasteners.json",
-    "rc522": "Two Ø2.4mm printed pins through header-end holes into opposing frame plus bottom shelf; no PCB screws or adhesive; 4 M2.5x8 base-foot screws per H/L pair",
+    "rc522": "Two \u00d82.4mm printed pins through header-end holes into opposing frame plus bottom shelf; no PCB screws or adhesive; 4 M2.5x8 base-foot screws per H/L pair",
     "drivers": "4 M2.5x8 per board into integral base seats; old M carrier pads removed",
     "hall": "Screw-actuated N/P edge clamps, 2 M2x8 plus 2 M2x10 per station; no PCB drilling/glue",
     "mic": "2 M2.5x8 screws through R edge keeper into floor-supported wall posts",
@@ -113,7 +117,7 @@
   },
   "cover_policy": "front_exposed_side_paddles_retained_rear_cover_removed_open_rear_upper_area_no_cover_adhesive",
   "usb_policy": "4.6mm_inward_recess_9.6x4.1mm_aperture_main_PCB_slides_left_0.9mm",
-  "slicing_revision": "A18-uniform-speed-separated-colors",
+  "slicing_revision": "A19-reuse-blue01-03-new-orange04-05-uniform-speed",
   "cover_release": {
     "record": "assemblies/R31-simple/evidence/A16/cover-release.json",
     "press_mm": 1.2,
@@ -123,19 +127,32 @@
   },
   "nfc_mount_measurement_status": "Nominal drawing/photo hole pattern; actual RC522 lot not dimensionally measured",
   "flip_state_policy": {
-    "states_per_module": 8,
-    "leaves_per_module": 8,
-    "total_leaves": 24,
-    "pitch_degrees": 45,
+    "states_per_module": 12,
+    "leaves_per_module": 12,
+    "total_leaves": 36,
+    "pitch_degrees": 30,
+    "thickness_mm": 0.68,
+    "upper_home_forward_bias_deg": 2,
+    "lower_home_vertical": true,
     "firmware_changed": false,
-    "record": "assemblies/R31-simple/evidence/A18/eight-state-mechanism.json"
+    "record": "assemblies/R31-simple/evidence/A19/home-mechanism.json"
   },
   "bottom_beam_policy": "F1_F2_F3_end_tenons_into_D_E_through_mortises_no_adhesive_at_six_joints",
+  "frozen_print_plates": {
+    "revision": "R31-A18",
+    "plates": [
+      1,
+      2
+    ],
+    "part_count": 20,
+    "owner_reports_printing": true,
+    "record": "assemblies/R31-simple/evidence/A19/frozen-plates.json"
+  },
   "current_cloud_verified": {
-    "file_id": "urn:adsk.wipprod:dm.lineage:2I7qwzaJQiWVraG5TGwjKg",
+    "file_id": "urn:adsk.wipprod:dm.lineage:cGwKUYxCSiOFvOQm880Q7Q",
     "version": 1,
-    "url": "https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOjJJN3F3emFKUWlXVnJhRzVUR3dqS2c",
-    "sha256": "42af34b2463bce0c2dcf1b1fb7dd9a3695bafebd749e8274766e088d8d374de5",
+    "url": "https://illinois11394.autodesk360.com/g/projects/202610251160021701/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uZGtFTUJCVVpSX3VnQzdmdnBmejdPQQ/dXJuOmFkc2sud2lwcHJvZDpkbS5saW5lYWdlOmNHd0tVWXhDU2lPRnZPUW04ODBRN1E",
+    "sha256": "3d54c1d0138bd44350f71649d8d25938d1c61395144bd39371e25e5af1c57871",
     "is_complete": true,
     "local_cloud_geometry_equal": true,
     "mesh_geometry_equal": true

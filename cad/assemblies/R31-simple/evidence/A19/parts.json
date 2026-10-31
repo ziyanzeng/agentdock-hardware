@@ -1,0 +1,4794 @@
+{
+  "parts": [
+    {
+      "id": "R31-P073",
+      "path": "AD-R19_DRUM_L_S1:1",
+      "name": "Keyed_drum_16mm_12_hinges",
+      "dimensions_mm": [
+        15.99887,
+        15.99944,
+        1.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P073.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P073.stl",
+      "source_sha256": "2e98f4797e19ac8117c0e40d084f30cc26b9cf7bfcc1efc7ce2d597b53a36e28",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          12.899997958541057,
+          119.99999988035617,
+          76.40000000017199
+        ],
+        "max": [
+          14.399997958541055,
+          135.99999988035614,
+          92.40000000017201
+        ]
+      }
+    },
+    {
+      "id": "R31-P074",
+      "path": "AD-R19_DRUM_R_S1:1",
+      "name": "Keyed_drum_16mm_12_hinges",
+      "dimensions_mm": [
+        15.99887,
+        15.99944,
+        1.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P074.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P074.stl",
+      "source_sha256": "5e3f3533d13082c2eef87fa0fdc26c7995275f4c84d0665ed2aecedc581b4d5a",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          62.39999795854109,
+          119.9999998803562,
+          76.40000000017199
+        ],
+        "max": [
+          63.89999795854109,
+          135.99999988035617,
+          92.40000000017201
+        ]
+      }
+    },
+    {
+      "id": "R31-P075",
+      "path": "AD-R19_GEAR_MOTOR_S1:1",
+      "name": "MOTOR_20T",
+      "dimensions_mm": [
+        21.99906,
+        21.99906,
+        2.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P075.stl",
+      "sha256": "6501e78c7f258df0f70777faff6da0748a123b921f7c853dac40fcebef329aeb",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P075.stl",
+      "source_sha256": "12142a3fb8d373f22ba50a1056b39deb4b1b4d4be2917c6539b8f23b8cc534ed",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00047,
+          -0.00047,
+          -0.0
+        ],
+        "dimensions_mm": [
+          21.99906,
+          21.99906,
+          2.0
+        ],
+        "bed_contact_mm2": 267.0583565285508,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          3.974895623377541,
+          120.51659292035397,
+          41.9287492398786
+        ],
+        "max": [
+          5.974895623377543,
+          135.483407079646,
+          56.89556339917064
+        ]
+      }
+    },
+    {
+      "id": "R31-P076",
+      "path": "AD-R19_GEAR_DRUM_S1:1",
+      "name": "DRUM_60T",
+      "dimensions_mm": [
+        61.9952,
+        61.99521,
+        3.8751
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P076.stl",
+      "sha256": "39a4f71171379e8c94b48d031c29ecef0954355ff0412c02846a805ca953f3a5",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P076.stl",
+      "source_sha256": "2ba324c745d41eaa0b06efb2582307264e3419fb2fd04dcfeef8dc9c4bec0733",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -96.0024,
+          -75.43472,
+          -7.1249
+        ],
+        "dimensions_mm": [
+          61.99520000000001,
+          61.995210000000014,
+          3.8750999999999998
+        ],
+        "bed_contact_mm2": 2801.394296225055,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.8750999999999998
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "T-1",
+      "description_en": "60-tooth drum gear",
+      "description_zh": "60齿大齿轮",
+      "bounds_mm": {
+        "min": [
+          3.9748956233775417,
+          106.91202754745373,
+          63.31202754745375
+        ],
+        "max": [
+          7.850000000000001,
+          149.08797245254624,
+          105.48797245254626
+        ]
+      }
+    },
+    {
+      "id": "R31-P077",
+      "path": "AD-R19_DRUM_L_S2:1",
+      "name": "Keyed_drum_16mm_12_hinges",
+      "dimensions_mm": [
+        15.99887,
+        15.99944,
+        1.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P077.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P077.stl",
+      "source_sha256": "661d591bff44ca28cef8ee381fe5d874aa214e64512b4693d978421bebd6c142",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          94.89999795854106,
+          119.99999988035617,
+          76.40000000017199
+        ],
+        "max": [
+          96.39999795854108,
+          135.99999988035614,
+          92.40000000017201
+        ]
+      }
+    },
+    {
+      "id": "R31-P078",
+      "path": "AD-R19_DRUM_R_S2:1",
+      "name": "Keyed_drum_16mm_12_hinges",
+      "dimensions_mm": [
+        15.99887,
+        15.99944,
+        1.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P078.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P078.stl",
+      "source_sha256": "3279d1a8edea760d6dc2b056c254296488977f5588c2d564af8e0648adf73155",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          144.3999979585411,
+          119.9999998803562,
+          76.40000000017199
+        ],
+        "max": [
+          145.8999979585411,
+          135.99999988035617,
+          92.40000000017201
+        ]
+      }
+    },
+    {
+      "id": "R31-P079",
+      "path": "AD-R19_GEAR_MOTOR_S2:1",
+      "name": "MOTOR_20T",
+      "dimensions_mm": [
+        21.99906,
+        21.99906,
+        2.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P079.stl",
+      "sha256": "6501e78c7f258df0f70777faff6da0748a123b921f7c853dac40fcebef329aeb",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P079.stl",
+      "source_sha256": "42ece6cdd711264bb4ee610ded963ec01b5bf453983009652ceab69ac57fde53",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00047,
+          -0.00047,
+          -0.0
+        ],
+        "dimensions_mm": [
+          21.99906,
+          21.99906,
+          2.0
+        ],
+        "bed_contact_mm2": 267.0583565285508,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          85.97489562337755,
+          120.51659292035397,
+          41.9287492398786
+        ],
+        "max": [
+          87.97489562337753,
+          135.483407079646,
+          56.89556339917064
+        ]
+      }
+    },
+    {
+      "id": "R31-P080",
+      "path": "AD-R19_GEAR_DRUM_S2:1",
+      "name": "DRUM_60T",
+      "dimensions_mm": [
+        61.9952,
+        61.99521,
+        3.87511
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P080.stl",
+      "sha256": "82b3615b64297a07e406f19041ffb2f4114a82476cb2cf97232413f0f129d1bd",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P080.stl",
+      "source_sha256": "03a3466d3b697fa259d82d9a81f4f1c6bb086fd20d1f467bf0fb11137049d430",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -96.0024,
+          -75.43472,
+          -127.12489
+        ],
+        "dimensions_mm": [
+          61.99520000000001,
+          61.995210000000014,
+          3.8751100000000065
+        ],
+        "bed_contact_mm2": 2801.394296225055,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.8751100000000065
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "T-2",
+      "description_en": "60-tooth drum gear",
+      "description_zh": "60齿大齿轮",
+      "bounds_mm": {
+        "min": [
+          85.97489562337755,
+          106.91202754745373,
+          63.31202754745375
+        ],
+        "max": [
+          89.84999999999998,
+          149.08797245254624,
+          105.48797245254626
+        ]
+      }
+    },
+    {
+      "id": "R31-P081",
+      "path": "AD-R19_DRUM_L_S3:1",
+      "name": "Keyed_drum_16mm_12_hinges",
+      "dimensions_mm": [
+        15.99887,
+        15.99944,
+        1.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P081.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P081.stl",
+      "source_sha256": "30693ab372f75847415f6118019870a2f5073b3d9856080edab0eed567b6532b",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          176.89999795854106,
+          119.99999988035617,
+          76.40000000017199
+        ],
+        "max": [
+          178.39999795854106,
+          135.99999988035614,
+          92.40000000017201
+        ]
+      }
+    },
+    {
+      "id": "R31-P082",
+      "path": "AD-R19_DRUM_R_S3:1",
+      "name": "Keyed_drum_16mm_12_hinges",
+      "dimensions_mm": [
+        15.99887,
+        15.99944,
+        1.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P082.stl",
+      "sha256": "17e4e6cda86c38f252a11f1b951b5d867285c5b2316c18d21edb51c93362d230",
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P082.stl",
+      "source_sha256": "6a4801dd6db714b22dc538fbb83c9e3d4f11a9b80540c32ee700d8518713e0ce",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00113,
+          -0.00028,
+          -0.0
+        ],
+        "dimensions_mm": [
+          15.99887,
+          15.99944,
+          1.5
+        ],
+        "bed_contact_mm2": 167.26460969709993,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 1.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          226.3999979585411,
+          119.9999998803562,
+          76.40000000017199
+        ],
+        "max": [
+          227.89999795854106,
+          135.99999988035617,
+          92.40000000017201
+        ]
+      }
+    },
+    {
+      "id": "R31-P083",
+      "path": "AD-R19_GEAR_MOTOR_S3:1",
+      "name": "MOTOR_20T",
+      "dimensions_mm": [
+        21.99906,
+        21.99906,
+        2.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P083.stl",
+      "sha256": "6501e78c7f258df0f70777faff6da0748a123b921f7c853dac40fcebef329aeb",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P083.stl",
+      "source_sha256": "e99d2c1b1c65de01013a4d84ff3515c5ca1d399f952b5b3029506821662558c1",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00047,
+          -0.00047,
+          -0.0
+        ],
+        "dimensions_mm": [
+          21.99906,
+          21.99906,
+          2.0
+        ],
+        "bed_contact_mm2": 267.0583565285508,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          167.9748956233775,
+          120.51659292035397,
+          41.9287492398786
+        ],
+        "max": [
+          169.97489562337748,
+          135.483407079646,
+          56.89556339917064
+        ]
+      }
+    },
+    {
+      "id": "R31-P084",
+      "path": "AD-R19_GEAR_DRUM_S3:1",
+      "name": "DRUM_60T",
+      "dimensions_mm": [
+        61.9952,
+        61.99521,
+        3.87511
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P084.stl",
+      "sha256": "3e9af89ebc196d997713e34d058f2a20be26933d7322770fb124ba2352b3a069",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P084.stl",
+      "source_sha256": "bf38a57e5d26e64b5115119b4d5e57e05ff804b07c040ef2cbeebbb6508fbd50",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -96.0024,
+          -75.43472,
+          -247.12489
+        ],
+        "dimensions_mm": [
+          61.99520000000001,
+          61.995210000000014,
+          3.8751100000000065
+        ],
+        "bed_contact_mm2": 2801.394296225055,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.8751100000000065
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "T-3",
+      "description_en": "60-tooth drum gear",
+      "description_zh": "60齿大齿轮",
+      "bounds_mm": {
+        "min": [
+          167.9748956233775,
+          106.91202754745373,
+          63.31202754745375
+        ],
+        "max": [
+          171.85000000000002,
+          149.08797245254624,
+          105.48797245254626
+        ]
+      }
+    },
+    {
+      "id": "R31-P085",
+      "path": "AD-R20_GEAR_IDLER_S1:1",
+      "name": "IDLER_24T",
+      "dimensions_mm": [
+        25.99999,
+        25.99999,
+        2.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P085.stl",
+      "sha256": "4c5b46afb9b378ec58b5a4efeb7ceeb8a672462319147f86bd5f39120d9dd725",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P085.stl",
+      "source_sha256": "cd7d056d33c8a6a21f0628ef81d9afad646c7534122c527c53f1a1bb063bc001",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          25.99999,
+          25.99999,
+          2.5
+        ],
+        "bed_contact_mm2": 43.96693379230002,
+        "steep_downward_area_above_first_layer_mm2": 379.1806789121999,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          3.7248956233775417,
+          131.09336911423293,
+          49.59609249042668
+        ],
+        "max": [
+          6.2248956233774955,
+          148.78142221157808,
+          67.28414558777182
+        ]
+      }
+    },
+    {
+      "id": "R31-P086",
+      "path": "AD-R20_GEAR_IDLER_S2:1",
+      "name": "IDLER_24T",
+      "dimensions_mm": [
+        25.99999,
+        25.99999,
+        2.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P086.stl",
+      "sha256": "4c5b46afb9b378ec58b5a4efeb7ceeb8a672462319147f86bd5f39120d9dd725",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P086.stl",
+      "source_sha256": "7a6ef402e3fc45cda8646b1eeacc15860e23e23d814edb859e07a26a393ae407",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          25.99999,
+          25.99999,
+          2.5
+        ],
+        "bed_contact_mm2": 43.96693379230002,
+        "steep_downward_area_above_first_layer_mm2": 379.1806789121999,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          85.72489562337753,
+          131.09336911423293,
+          49.59609249042668
+        ],
+        "max": [
+          88.22489562337749,
+          148.78142221157808,
+          67.28414558777182
+        ]
+      }
+    },
+    {
+      "id": "R31-P087",
+      "path": "AD-R20_GEAR_IDLER_S3:1",
+      "name": "IDLER_24T",
+      "dimensions_mm": [
+        25.99999,
+        25.99999,
+        2.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P087.stl",
+      "sha256": "4c5b46afb9b378ec58b5a4efeb7ceeb8a672462319147f86bd5f39120d9dd725",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P087.stl",
+      "source_sha256": "660b03abfb5eda94d9b13b53809a4286a72bd32e782607f04be93c7cff6cfc93",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          25.99999,
+          25.99999,
+          2.5
+        ],
+        "bed_contact_mm2": 43.96693379230002,
+        "steep_downward_area_above_first_layer_mm2": 379.1806789121999,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          167.72489562337753,
+          131.09336911423293,
+          49.59609249042668
+        ],
+        "max": [
+          170.22489562337745,
+          148.78142221157808,
+          67.28414558777182
+        ]
+      }
+    },
+    {
+      "id": "R31-P088",
+      "path": "AD-R26_INDEX_HUB_S1:1",
+      "name": "Index_hub_with_keyed_magnet_well",
+      "dimensions_mm": [
+        19.99928,
+        19.99856,
+        6.25
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P088.stl",
+      "sha256": "b50bcdb451858c92f82c2c0f8f7f103d61de47114746d42eb4b2b4d4fa0d000b",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P088.stl",
+      "source_sha256": "126656b21e83988b9349b9d393027ccf609c5c87f60b32ab6517d2f3298b280b",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00036,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          19.99928,
+          19.99856,
+          6.25
+        ],
+        "bed_contact_mm2": 306.86609650495006,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 6.25
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          68.95000000000002,
+          118.0,
+          74.4
+        ],
+        "max": [
+          72.95,
+          138.0,
+          94.4
+        ]
+      }
+    },
+    {
+      "id": "R31-P089",
+      "path": "AD-R26_INDEX_HUB_S2:1",
+      "name": "Index_hub_with_keyed_magnet_well",
+      "dimensions_mm": [
+        19.99928,
+        19.99856,
+        6.25
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P089.stl",
+      "sha256": "b50bcdb451858c92f82c2c0f8f7f103d61de47114746d42eb4b2b4d4fa0d000b",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P089.stl",
+      "source_sha256": "6a9e29062d143f98891e31ffc07c6f301fdb4cfbca6fd7d7b29d348c3e3c5cd7",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00036,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          19.99928,
+          19.99856,
+          6.25
+        ],
+        "bed_contact_mm2": 306.86609650495006,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 6.25
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          150.95,
+          118.0,
+          74.4
+        ],
+        "max": [
+          154.95,
+          138.0,
+          94.4
+        ]
+      }
+    },
+    {
+      "id": "R31-P090",
+      "path": "AD-R26_INDEX_HUB_S3:1",
+      "name": "Index_hub_with_keyed_magnet_well",
+      "dimensions_mm": [
+        19.99928,
+        19.99856,
+        6.25
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P090.stl",
+      "sha256": "b50bcdb451858c92f82c2c0f8f7f103d61de47114746d42eb4b2b4d4fa0d000b",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P090.stl",
+      "source_sha256": "e2c99f474ad59bc87094551b450e5d8e3b7e92e024d194eec51499c7850cde29",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -0.00036,
+          -0.0,
+          -0.0
+        ],
+        "dimensions_mm": [
+          19.99928,
+          19.99856,
+          6.25
+        ],
+        "bed_contact_mm2": 306.86609650495006,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 6.25
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "",
+      "bounds_mm": {
+        "min": [
+          232.94999999999993,
+          118.0,
+          74.4
+        ],
+        "max": [
+          236.95,
+          138.0,
+          94.4
+        ]
+      }
+    },
+    {
+      "id": "R31-P091",
+      "path": "AD-R30A14_FRONT_L:1",
+      "name": "FRONT_L",
+      "dimensions_mm": [
+        180.7,
+        95.8,
+        4.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P091.stl",
+      "sha256": "ec8d8ebf378668ce97aa62febe1f5ccad4aa63174700574b26a25b58b0d15099",
+      "source_stl": "assemblies/R31-simple/evidence/A16/stl/R31-P091.stl",
+      "source_sha256": "b40bffcc74462990c02ec960a5ee33f259289234385c5b1e634c64f2e68fd0f4",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          0.8,
+          0.8,
+          -68.0
+        ],
+        "dimensions_mm": [
+          180.69999,
+          95.8,
+          4.0
+        ],
+        "bed_contact_mm2": 15444.85943,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 4.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "B-1",
+      "description_en": "Front-left cover",
+      "description_zh": "左前盖",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          51.8
+        ],
+        "max": [
+          246.0,
+          106.0,
+          61.00000000000001
+        ]
+      }
+    },
+    {
+      "id": "R31-P094",
+      "path": "AD-R30A15_MIC_KEEPER:1",
+      "name": "MIC_KEEPER",
+      "dimensions_mm": [
+        24.0,
+        19.0,
+        4.9
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P094.stl",
+      "sha256": "f95c0be8afb7876b7b538423be093e029b3307d2c569f78a121718abc57e5ce4",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P094.stl",
+      "source_sha256": "11ebaf707daa5d53179b167e48eda50e35e1946b06ef1f0092bb37ebff7a1331",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -225.8,
+          -12.0,
+          7.3
+        ],
+        "dimensions_mm": [
+          24.0,
+          19.0,
+          4.9
+        ],
+        "bed_contact_mm2": 141.0,
+        "steep_downward_area_above_first_layer_mm2": 3.8040039999999893,
+        "within_240mm_square": true,
+        "height_mm": 4.9
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "R-1",
+      "description_en": "Microphone keeper",
+      "description_zh": "麦克风固定片",
+      "bounds_mm": {
+        "min": [
+          200.99999999999997,
+          1.9999999999999998,
+          6.000000000000001
+        ],
+        "max": [
+          237.0,
+          11.400000000000002,
+          29.499999999999996
+        ]
+      }
+    },
+    {
+      "id": "R31-P095",
+      "path": "AD-R30A16_HALL_KEEPER_S1:1",
+      "name": "HALL_KEEPER_S1",
+      "dimensions_mm": [
+        28.0,
+        17.0,
+        2.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P095.stl",
+      "sha256": "cc1a1f4c1a750b6a3480943d0c2951944c85e23f024605090935ea250098cd7a",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P095.stl",
+      "source_sha256": "84e8b1643f8b8db6810cc8071093f5bb1839a044424a7fba8825c9552248d77a",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -123.5,
+          -105.43,
+          -113.89
+        ],
+        "dimensions_mm": [
+          28.0,
+          17.0,
+          2.5
+        ],
+        "bed_contact_mm2": 389.74000000000007,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "N-1",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall传感器背板",
+      "bounds_mm": {
+        "min": [
+          76.93999999999998,
+          127.25,
+          84.1
+        ],
+        "max": [
+          80.99000000000001,
+          156.75,
+          99.20000000000002
+        ]
+      }
+    },
+    {
+      "id": "R31-P096",
+      "path": "AD-R30A16_HALL_KEEPER_S2:1",
+      "name": "HALL_KEEPER_S2",
+      "dimensions_mm": [
+        28.0,
+        17.0,
+        2.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P096.stl",
+      "sha256": "4a5c724d363881d9143cf73280985cbffe837a0f58123225b90fb9562d9f23fb",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P096.stl",
+      "source_sha256": "fb1c194ef1644bca2469d86caeed3ca7bf218fe0e841bcdf671acf575e32dffb",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -123.5,
+          -105.43,
+          -233.89
+        ],
+        "dimensions_mm": [
+          28.0,
+          17.0,
+          2.5
+        ],
+        "bed_contact_mm2": 389.74000000000007,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "N-2",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall传感器背板",
+      "bounds_mm": {
+        "min": [
+          158.94000000000003,
+          127.25,
+          84.1
+        ],
+        "max": [
+          162.99,
+          156.75,
+          99.20000000000002
+        ]
+      }
+    },
+    {
+      "id": "R31-P097",
+      "path": "AD-R30A16_HALL_KEEPER_S3:1",
+      "name": "HALL_KEEPER_S3",
+      "dimensions_mm": [
+        28.0,
+        17.0,
+        2.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P097.stl",
+      "sha256": "5f996ac4b0c61b0fa36efac8964c2f236ab37a11c133e047d60b7fb1d8e6b1d0",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P097.stl",
+      "source_sha256": "eadeccfed7e191e03bfa99f9c4a65d6b70941e4cb4ddb69b2c1d22df54d147ad",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -123.5,
+          -105.43,
+          -353.89001
+        ],
+        "dimensions_mm": [
+          28.0,
+          17.0,
+          2.5
+        ],
+        "bed_contact_mm2": 389.74000000000007,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "N-3",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall传感器背板",
+      "bounds_mm": {
+        "min": [
+          240.94,
+          127.25,
+          84.1
+        ],
+        "max": [
+          244.99,
+          156.75,
+          99.20000000000002
+        ]
+      }
+    },
+    {
+      "id": "R31-P101",
+      "path": "AD-R30A25_READER_FRAME_S1:1",
+      "name": "READER_FRAME_S1",
+      "dimensions_mm": [
+        46.0,
+        65.0,
+        3.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P101.stl",
+      "sha256": "49cf3cc1c9a47a5564c20ffe4bb4cdf31a24a3beba6cdca9e634461553c40234",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P101.stl",
+      "source_sha256": "f155d17bd4304489131a59f601e3bde678052800b2e9f689855b3be89ebce1f2",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -37.0,
+          68.0,
+          -91.7
+        ],
+        "dimensions_mm": [
+          46.0,
+          65.0,
+          3.0
+        ],
+        "bed_contact_mm2": 2990.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "L-1",
+      "description_en": "Reader backing",
+      "description_zh": "读卡板背板",
+      "bounds_mm": {
+        "min": [
+          20.999999999999996,
+          93.28000000000002,
+          6.0
+        ],
+        "max": [
+          81.0,
+          105.07999999999998,
+          50.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P102",
+      "path": "AD-R30A25_READER_FRAME_S2:1",
+      "name": "READER_FRAME_S2",
+      "dimensions_mm": [
+        46.0,
+        65.0,
+        3.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P102.stl",
+      "sha256": "b72a17f5d9a5f35d433b3f5ddf9971f3714726347727c81ad9b64c5417bf2e99",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P102.stl",
+      "source_sha256": "45fb6a5a9bc0df9788ce24126be1273c04bd2f730d6da92d1be6ae1f12cfb278",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -157.0,
+          68.0,
+          -91.7
+        ],
+        "dimensions_mm": [
+          46.0,
+          65.0,
+          3.0
+        ],
+        "bed_contact_mm2": 2990.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "L-2",
+      "description_en": "Reader backing",
+      "description_zh": "读卡板背板",
+      "bounds_mm": {
+        "min": [
+          103.0,
+          67.20000000000002,
+          5.9999999999999964
+        ],
+        "max": [
+          163.0,
+          79.00000000000001,
+          50.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P103",
+      "path": "AD-R30A25_READER_FRAME_S3:1",
+      "name": "READER_FRAME_S3",
+      "dimensions_mm": [
+        46.0,
+        65.0,
+        3.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P103.stl",
+      "sha256": "dc86ab8b78f359c8f67c214b607c90d28dce8c0326a4a16406fe9aea33853f14",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P103.stl",
+      "source_sha256": "6e7f7479d2592fdf77b7e746031f511e54590cb448d481eea58d7a6cbf770b39",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -277.0,
+          68.0,
+          -91.7
+        ],
+        "dimensions_mm": [
+          46.0,
+          65.0,
+          3.0
+        ],
+        "bed_contact_mm2": 2990.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "L-3",
+      "description_en": "Reader backing",
+      "description_zh": "读卡板背板",
+      "bounds_mm": {
+        "min": [
+          165.0,
+          93.28000000000002,
+          6.0
+        ],
+        "max": [
+          225.0,
+          105.07999999999998,
+          50.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P105",
+      "path": "AD-R30A34_BASE_L:1",
+      "name": "BASE_L",
+      "dimensions_mm": [
+        182.90001,
+        181.60001,
+        68.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P105.stl",
+      "sha256": "fab9bdd4792ab4f1d1f1504bffbad8366f120caebb4749ff514c369f7e0db5d3",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P105.stl",
+      "source_sha256": "f464058e34f4d2e659eea2a3a6e198b671af3a3c025b192a9c33a03f9fe84e69",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          0.8,
+          0.8,
+          -0.0
+        ],
+        "dimensions_mm": [
+          182.90001,
+          181.60000000000002,
+          68.0
+        ],
+        "bed_contact_mm2": 32841.518424,
+        "steep_downward_area_above_first_layer_mm2": 60.800000000000004,
+        "within_240mm_square": true,
+        "height_mm": 68.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "A-1",
+      "description_en": "Left base",
+      "description_zh": "左底座",
+      "bounds_mm": {
+        "min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max": [
+          246.0,
+          158.0,
+          57.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P117",
+      "path": "AD-R31_CONTROL_BEAM_1:1",
+      "name": "CONTROL_BEAM_1",
+      "dimensions_mm": [
+        149.89999,
+        17.0,
+        11.8
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P117.stl",
+      "sha256": "27abfe00d20f1a6487af1d23726ce6e0fa530ccba8319c2a09c89bfbfbcd03eb",
+      "source_stl": "assemblies/R31-simple/evidence/A14/stl/R31-P117.stl",
+      "source_sha256": "49cd6e3eb4a6d6cd529ff0260978ee44d26ec12408b3b07f5538066e78a9718a",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -30.0,
+          -31.0,
+          -51.4
+        ],
+        "dimensions_mm": [
+          149.89999,
+          17.0,
+          11.800000000000004
+        ],
+        "bed_contact_mm2": 2464.9999,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 11.800000000000004
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "C-1",
+      "description_en": "Left control beam",
+      "description_zh": "左控制横梁",
+      "bounds_mm": {
+        "min": [
+          3.000000000000007,
+          19.0,
+          40.4
+        ],
+        "max": [
+          237.0,
+          42.199999999999996,
+          51.8
+        ]
+      }
+    },
+    {
+      "id": "R31-P120",
+      "path": "AD-R31_FLIP_LEFT_PLATE_1:1",
+      "name": "FLIP_LEFT_PLATE_1",
+      "dimensions_mm": [
+        48.0,
+        142.0,
+        3.8
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P120.stl",
+      "sha256": "1ad9ddb8409bfa476b07ef5c0c133c98f2bb5866fc0d30d52eb2aafb0a382a8e",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P120.stl",
+      "source_sha256": "df663dd8394757f41c5d3bda8669c20b73d9e7ff8f10f86c7de3f8db7d34596c",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -103.0,
+          -3.0,
+          -11.35
+        ],
+        "dimensions_mm": [
+          48.0,
+          142.0,
+          3.8000000000000007
+        ],
+        "bed_contact_mm2": 6570.278029534401,
+        "steep_downward_area_above_first_layer_mm2": 6.874809661087625,
+        "within_240mm_square": true,
+        "height_mm": 3.8000000000000007
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "D-1",
+      "description_en": "Flip left plate",
+      "description_zh": "翻页左竖板",
+      "bounds_mm": {
+        "min": [
+          8.200000000000001,
+          104.0,
+          2.9999999999999982
+        ],
+        "max": [
+          12.0,
+          152.0,
+          112.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P121",
+      "path": "AD-R31_FLIP_RIGHT_COLUMN_1:1",
+      "name": "FLIP_RIGHT_COLUMN_1",
+      "dimensions_mm": [
+        20.0,
+        142.0,
+        3.85
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P121.stl",
+      "sha256": "122ead404d51eefdfc231c1dac0bfae6371c819170896db713d57afa071615e6",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P121.stl",
+      "source_sha256": "a95e74c885d418d61ce938c3c223368001dea7150afa3d0ee7c90889cd010d69",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -117.0,
+          -3.0,
+          -97.85
+        ],
+        "dimensions_mm": [
+          20.0,
+          142.0,
+          3.8500000000000085
+        ],
+        "bed_contact_mm2": 2758.4363690594505,
+        "steep_downward_area_above_first_layer_mm2": 8.593544943151109,
+        "within_240mm_square": true,
+        "height_mm": 3.8500000000000085
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "E-1",
+      "description_en": "Flip right column",
+      "description_zh": "翻页右直柱",
+      "bounds_mm": {
+        "min": [
+          64.7,
+          112.0,
+          2.9999999999999982
+        ],
+        "max": [
+          68.55,
+          138.0,
+          112.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P122",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_1:1",
+      "name": "FLIP_BOTTOM_BEAM_1",
+      "dimensions_mm": [
+        82.7,
+        20.0,
+        5.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P122.stl",
+      "sha256": "7db4fd7c2d2a12665871353ac3c9d9ad0d0c398caed615b457f83682641fd263",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P122.stl",
+      "source_sha256": "ee9e129c7ced802a513aca936f62f6635df15c650d089004314095a1ec5b4428",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -15.15,
+          -117.0,
+          -3.0
+        ],
+        "dimensions_mm": [
+          82.69999999999999,
+          20.0,
+          5.0
+        ],
+        "bed_contact_mm2": 1653.9999999999998,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 5.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "F-1",
+      "description_en": "Flip bottom beam",
+      "description_zh": "翻页底梁",
+      "bounds_mm": {
+        "min": [
+          8.5,
+          112.00000000000001,
+          4.2
+        ],
+        "max": [
+          68.2,
+          117.00000000000001,
+          9.200000000000001
+        ]
+      }
+    },
+    {
+      "id": "R31-P123",
+      "path": "AD-R31_FLIP_TOP_BEAM_1:1",
+      "name": "Top_beam_G_with_vertical_home_catch",
+      "dimensions_mm": [
+        98.0,
+        11.4,
+        15.0003
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P123.stl",
+      "sha256": "f74d9cc40e6cd055c46f3b76ecdcb6aa5fef168f702b471aac8533d15bc7168c",
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P123.stl",
+      "source_sha256": "cd815adf267fc202f98ca39015a3de1a5d722b5684f26528af5d854cfbdcd665",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -7.55,
+          129.5,
+          148.0
+        ],
+        "dimensions_mm": [
+          98.0,
+          11.400000000000006,
+          15.000310000000013
+        ],
+        "bed_contact_mm2": 1117.2000000000005,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 15.000310000000013
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "G-1",
+      "description_en": "Flip top beam",
+      "description_zh": "翻页顶梁",
+      "bounds_mm": {
+        "min": [
+          4.3999999999999995,
+          119.09999999999998,
+          103.5
+        ],
+        "max": [
+          72.4,
+          130.5,
+          115.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P124",
+      "path": "AD-R31_HALL_SHELF_1:1",
+      "name": "HALL_SHELF_1",
+      "dimensions_mm": [
+        12.19,
+        16.5,
+        2.93
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P124.stl",
+      "sha256": "9e54d3ed54efb8113db3f3028fef081d24acf84b351ff9a87b6f0331498aeb1d",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P124.stl",
+      "source_sha256": "bd64c75993ae7c2d35f3a2b07562e02e0fc626f6341d9446abddbd3c4316e542",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -101.7,
+          -135.0,
+          -119.5
+        ],
+        "dimensions_mm": [
+          12.189999999999998,
+          16.5,
+          2.930000000000007
+        ],
+        "bed_contact_mm2": 201.13499999999996,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.930000000000007
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "P-1",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall托梁",
+      "bounds_mm": {
+        "min": [
+          68.55,
+          114.0,
+          84.09999999999998
+        ],
+        "max": [
+          78.49000000000001,
+          156.0,
+          102.5
+        ]
+      }
+    },
+    {
+      "id": "R31-P125",
+      "path": "AD-R31_FLIP_LEFT_PLATE_2:1",
+      "name": "FLIP_LEFT_PLATE_2",
+      "dimensions_mm": [
+        48.0,
+        142.0,
+        3.8
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P125.stl",
+      "sha256": "115e9c3363bd2f82569103c7176015778ab4164c23f194872f19eb534fd829d6",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P125.stl",
+      "source_sha256": "245135d124f19b2190a56250b0ec07822a6bf071884191a615ed419300d3787d",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -103.0,
+          -3.0,
+          -131.35001
+        ],
+        "dimensions_mm": [
+          48.0,
+          142.0,
+          3.799980000000005
+        ],
+        "bed_contact_mm2": 6570.278029534401,
+        "steep_downward_area_above_first_layer_mm2": 8.593530390847139,
+        "within_240mm_square": true,
+        "height_mm": 3.799980000000005
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "D-2",
+      "description_en": "Flip left plate",
+      "description_zh": "翻页左竖板",
+      "bounds_mm": {
+        "min": [
+          90.20000000000002,
+          104.0,
+          2.9999999999999982
+        ],
+        "max": [
+          94.0,
+          152.0,
+          112.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P126",
+      "path": "AD-R31_FLIP_RIGHT_COLUMN_2:1",
+      "name": "FLIP_RIGHT_COLUMN_2",
+      "dimensions_mm": [
+        20.0,
+        142.0,
+        3.85
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P126.stl",
+      "sha256": "973091b950085b515ebbd1a20dbc37f8e053b389d2a686ce8effe45b2439da64",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P126.stl",
+      "source_sha256": "61a13590612bcd65856b5fd894c4e7b146ae339f242cd38bfe22e263cff16b63",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -117.0,
+          -3.0,
+          -217.85001
+        ],
+        "dimensions_mm": [
+          20.0,
+          142.0,
+          3.849989999999991
+        ],
+        "bed_contact_mm2": 2758.4363690594505,
+        "steep_downward_area_above_first_layer_mm2": 8.593530390847139,
+        "within_240mm_square": true,
+        "height_mm": 3.849989999999991
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "E-2",
+      "description_en": "Flip right column",
+      "description_zh": "翻页右直柱",
+      "bounds_mm": {
+        "min": [
+          146.7,
+          112.0,
+          2.9999999999999982
+        ],
+        "max": [
+          150.55,
+          138.0,
+          112.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P127",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_2:1",
+      "name": "FLIP_BOTTOM_BEAM_2",
+      "dimensions_mm": [
+        82.7,
+        20.0,
+        5.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P127.stl",
+      "sha256": "aa8461d02a5256c245dc705468391e525d1189376b1b82b0d2034620e08570fd",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P127.stl",
+      "source_sha256": "7a3b6c3ee982497ee7bdb55fb46b2ccdbcb2dd42be2dee9a43d41c0b7e5354a0",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -135.14999,
+          -117.0,
+          -3.0
+        ],
+        "dimensions_mm": [
+          82.70002,
+          20.0,
+          5.0
+        ],
+        "bed_contact_mm2": 1654.0004,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 5.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "F-2",
+      "description_en": "Flip bottom beam",
+      "description_zh": "翻页底梁",
+      "bounds_mm": {
+        "min": [
+          90.5,
+          112.00000000000001,
+          4.2
+        ],
+        "max": [
+          150.2,
+          117.00000000000001,
+          9.200000000000001
+        ]
+      }
+    },
+    {
+      "id": "R31-P128",
+      "path": "AD-R31_FLIP_TOP_BEAM_2:1",
+      "name": "Top_beam_G_with_vertical_home_catch",
+      "dimensions_mm": [
+        98.0,
+        11.4,
+        15.0003
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P128.stl",
+      "sha256": "dbfd098b2aeed9cb1b2e5cd543d9a6b05a89a97c20969ac9f405695a25918800",
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P128.stl",
+      "source_sha256": "d0e0cd4043bc066538173cb3172ab6264a5abf5e2f9c1cef4d0556da2a0ddc91",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -127.55,
+          129.5,
+          148.0
+        ],
+        "dimensions_mm": [
+          98.00000000000001,
+          11.400000000000006,
+          15.000310000000013
+        ],
+        "bed_contact_mm2": 1117.2000000000007,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 15.000310000000013
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "G-2",
+      "description_en": "Flip top beam",
+      "description_zh": "翻页顶梁",
+      "bounds_mm": {
+        "min": [
+          86.4,
+          119.09999999999998,
+          103.5
+        ],
+        "max": [
+          154.4,
+          130.5,
+          115.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P129",
+      "path": "AD-R31_HALL_SHELF_2:1",
+      "name": "HALL_SHELF_2",
+      "dimensions_mm": [
+        12.19,
+        16.5,
+        2.93
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P129.stl",
+      "sha256": "e62e3cbe5e73d6d659edb73fff9048d51fc28bf07a389485111963c643cccbca",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P129.stl",
+      "source_sha256": "5bb7fdb6f6a098e2941cfbfc71944ad6a5c73ae7c6ca42d9c9e61820a04c00d5",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -221.7,
+          -135.0,
+          -119.5
+        ],
+        "dimensions_mm": [
+          12.189999999999998,
+          16.5,
+          2.930000000000007
+        ],
+        "bed_contact_mm2": 201.13499999999996,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.930000000000007
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "P-2",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall托梁",
+      "bounds_mm": {
+        "min": [
+          150.55,
+          114.0,
+          84.09999999999998
+        ],
+        "max": [
+          160.49,
+          156.0,
+          102.5
+        ]
+      }
+    },
+    {
+      "id": "R31-P130",
+      "path": "AD-R31_FLIP_LEFT_PLATE_3:1",
+      "name": "FLIP_LEFT_PLATE_3",
+      "dimensions_mm": [
+        48.0,
+        142.0,
+        3.8
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P130.stl",
+      "sha256": "1cf058e8bfceada2f7de0fe20a5c751f9133e2b66817cb7396c120da15ecfca9",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P130.stl",
+      "source_sha256": "d9ffb47b3aa5574ce1d2fa6ab717096e7e08ea42ec04a50868d650d94f9fb121",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -103.0,
+          -3.0,
+          -251.35001
+        ],
+        "dimensions_mm": [
+          48.0,
+          142.0,
+          3.799980000000005
+        ],
+        "bed_contact_mm2": 6570.278029534401,
+        "steep_downward_area_above_first_layer_mm2": 8.593530390847139,
+        "within_240mm_square": true,
+        "height_mm": 3.799980000000005
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "D-3",
+      "description_en": "Flip left plate",
+      "description_zh": "翻页左竖板",
+      "bounds_mm": {
+        "min": [
+          172.2,
+          104.0,
+          2.9999999999999982
+        ],
+        "max": [
+          176.0,
+          152.0,
+          112.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P131",
+      "path": "AD-R31_FLIP_RIGHT_COLUMN_3:1",
+      "name": "FLIP_RIGHT_COLUMN_3",
+      "dimensions_mm": [
+        20.0,
+        142.0,
+        3.85
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P131.stl",
+      "sha256": "cba0431dccea2c6972c5d0e095f1b569c51e582cdcd240af2858ebb410d91211",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P131.stl",
+      "source_sha256": "87f0f5280ab19b4a409052316cfd6948faac2d2438178a41c79db522ed1f0f46",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -117.0,
+          -3.0,
+          -337.85001
+        ],
+        "dimensions_mm": [
+          20.0,
+          142.0,
+          3.8500000000000227
+        ],
+        "bed_contact_mm2": 2758.4363690594505,
+        "steep_downward_area_above_first_layer_mm2": 6.874790802010913,
+        "within_240mm_square": true,
+        "height_mm": 3.8500000000000227
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "E-3",
+      "description_en": "Flip right column",
+      "description_zh": "翻页右直柱",
+      "bounds_mm": {
+        "min": [
+          228.70000000000002,
+          112.0,
+          2.9999999999999982
+        ],
+        "max": [
+          232.54999999999998,
+          138.0,
+          112.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P132",
+      "path": "AD-R31_FLIP_BOTTOM_BEAM_3:1",
+      "name": "FLIP_BOTTOM_BEAM_3",
+      "dimensions_mm": [
+        82.7,
+        20.0,
+        5.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P132.stl",
+      "sha256": "26b2ec5cc3355f5bf6320c0733e581bffd5f51b8a1e16b8f418d195a9c903c43",
+      "source_stl": "assemblies/R31-simple/evidence/A17/stl/R31-P132.stl",
+      "source_sha256": "afd7cbe35ff970d92b785999520c0d5bc77c32ca5265b269b79fda8609b8a3da",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -255.14999,
+          -117.0,
+          -3.0
+        ],
+        "dimensions_mm": [
+          82.70002,
+          20.0,
+          5.0
+        ],
+        "bed_contact_mm2": 1654.0004,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 5.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "F-3",
+      "description_en": "Flip bottom beam",
+      "description_zh": "翻页底梁",
+      "bounds_mm": {
+        "min": [
+          172.5,
+          112.00000000000001,
+          4.2
+        ],
+        "max": [
+          232.2,
+          117.00000000000001,
+          9.200000000000001
+        ]
+      }
+    },
+    {
+      "id": "R31-P133",
+      "path": "AD-R31_FLIP_TOP_BEAM_3:1",
+      "name": "Top_beam_G_with_vertical_home_catch",
+      "dimensions_mm": [
+        98.0,
+        11.4,
+        15.0003
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P133.stl",
+      "sha256": "f323e1cc612c798686f740cf056b1bedc63d29b729b318970986f17a7ffc2d0b",
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P133.stl",
+      "source_sha256": "df2bc1f6f42fec4ef8f6654696e4c9b87f2621329079c7b53ebaed397ef1ce01",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -247.55,
+          129.5,
+          148.0
+        ],
+        "dimensions_mm": [
+          97.99998999999997,
+          11.400000000000006,
+          15.000310000000013
+        ],
+        "bed_contact_mm2": 1117.199886,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 15.000310000000013
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "G-3",
+      "description_en": "Flip top beam",
+      "description_zh": "翻页顶梁",
+      "bounds_mm": {
+        "min": [
+          168.40000000000003,
+          119.09999999999998,
+          103.5
+        ],
+        "max": [
+          236.4,
+          130.5,
+          115.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P134",
+      "path": "AD-R31_HALL_SHELF_3:1",
+      "name": "HALL_SHELF_3",
+      "dimensions_mm": [
+        12.19,
+        16.5,
+        2.93
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P134.stl",
+      "sha256": "424d47b6459ab73e4a26e2cd45d7ef174bbb416362eca52c39e45d121cafe592",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P134.stl",
+      "source_sha256": "d855e5e869034016c04b7b7148b574a4467ada9a8f4d2339f818494c97864a20",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -341.70001,
+          -135.0,
+          -119.5
+        ],
+        "dimensions_mm": [
+          12.189999999999998,
+          16.5,
+          2.930000000000007
+        ],
+        "bed_contact_mm2": 201.13499999999996,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.930000000000007
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "P-3",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall托梁",
+      "bounds_mm": {
+        "min": [
+          232.54999999999998,
+          114.0,
+          84.09999999999998
+        ],
+        "max": [
+          242.48999999999998,
+          156.0,
+          102.5
+        ]
+      }
+    },
+    {
+      "id": "R31-P135",
+      "path": "AD-R31_NFC_GUIDE_1:1",
+      "name": "NFC_GUIDE_1",
+      "dimensions_mm": [
+        38.0,
+        69.0,
+        8.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P135.stl",
+      "sha256": "e8207d119eff04d68c539b10f6ad149c3cb09d7425ce84223caee9dfd5168d5d",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P135.stl",
+      "source_sha256": "33c89233219d275a53ae5aaa07733eeaaa5c79e18c00ff95aaef2583ead2b423",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -41.0,
+          -3.0,
+          85.7
+        ],
+        "dimensions_mm": [
+          38.0,
+          69.0,
+          8.0
+        ],
+        "bed_contact_mm2": 2622.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 8.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "H-1",
+      "description_en": "NFC guide",
+      "description_zh": "NFC导轨",
+      "bounds_mm": {
+        "min": [
+          21.999999999999996,
+          79.80000000000001,
+          6.000000000000001
+        ],
+        "max": [
+          68.5,
+          97.68,
+          56.5
+        ]
+      }
+    },
+    {
+      "id": "R31-P137",
+      "path": "AD-R31_NFC_CARD_1:1",
+      "name": "NFC_CARD_1",
+      "dimensions_mm": [
+        32.0,
+        60.0,
+        3.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P137.stl",
+      "sha256": "a376d849351cb3ec8bfae55f552f3d3cb0d997d881468e5a790f65007e83749b",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P137.stl",
+      "source_sha256": "1e64f28e2590dc8618261bd45710e9e766de47d71726c89969663c33108c8a46",
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -44.0,
+          86.0,
+          -80.0
+        ],
+        "dimensions_mm": [
+          32.0,
+          60.0,
+          3.0
+        ],
+        "bed_contact_mm2": 1920.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "K-1A",
+      "description_en": "NFC card shell A, exterior down",
+      "description_zh": "NFC 卡片 A 半壳，外表面朝下",
+      "bounds_mm": {
+        "min": [
+          24.999999999999996,
+          89.99999999999999,
+          15.000000000000004
+        ],
+        "max": [
+          56.99999999999999,
+          92.14000000000001,
+          73.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P138",
+      "path": "AD-R31_NFC_GUIDE_2:1",
+      "name": "NFC_GUIDE_2",
+      "dimensions_mm": [
+        38.0,
+        69.0,
+        8.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P138.stl",
+      "sha256": "75c570b6e6243f41af6a2f254db55573ec6dd63a679f4a75892ab29a3744b85a",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P138.stl",
+      "source_sha256": "e5bb112cedb246ea47c7151c73e113853a35c68581f7142449ecac5d2c2f10fe",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -161.0,
+          -3.0,
+          85.7
+        ],
+        "dimensions_mm": [
+          38.0,
+          69.0,
+          8.0
+        ],
+        "bed_contact_mm2": 2622.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 8.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "H-2",
+      "description_en": "NFC guide",
+      "description_zh": "NFC导轨",
+      "bounds_mm": {
+        "min": [
+          104.0,
+          74.6,
+          6.0
+        ],
+        "max": [
+          150.5,
+          92.48000000000002,
+          56.5
+        ]
+      }
+    },
+    {
+      "id": "R31-P140",
+      "path": "AD-R31_NFC_CARD_2:1",
+      "name": "NFC_CARD_2",
+      "dimensions_mm": [
+        32.0,
+        60.0,
+        3.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P140.stl",
+      "sha256": "261c9c1efe15e4c306c59e5875c85d275c1ecb19da164a9f5d8ca327a30f558e",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P140.stl",
+      "source_sha256": "8f7367a37c5b60f813adf92bbb4861e36d1443d5005e744f9b422c358ef18c78",
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -164.0,
+          86.0,
+          -80.0
+        ],
+        "dimensions_mm": [
+          32.0,
+          60.0,
+          3.0
+        ],
+        "bed_contact_mm2": 1920.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "K-2A",
+      "description_en": "NFC card shell A, exterior down",
+      "description_zh": "NFC 卡片 A 半壳，外表面朝下",
+      "bounds_mm": {
+        "min": [
+          107.00000000000001,
+          79.0,
+          15.000000000000004
+        ],
+        "max": [
+          139.0,
+          81.14000000000001,
+          73.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P141",
+      "path": "AD-R31_NFC_GUIDE_3:1",
+      "name": "NFC_GUIDE_3",
+      "dimensions_mm": [
+        38.0,
+        69.0,
+        8.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P141.stl",
+      "sha256": "7eb987d829e6282cf0268a9204eb52da3aeabd2bc74b3fe72067bd3d302e43c2",
+      "source_stl": "assemblies/R31-simple/evidence/A15/stl/R31-P141.stl",
+      "source_sha256": "c5522cc64c9f8eb05a7f9a38ea0e22a72c366133e86297c5e1098ea99ec165ba",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -281.0,
+          -3.0,
+          85.7
+        ],
+        "dimensions_mm": [
+          38.0,
+          69.0,
+          8.0
+        ],
+        "bed_contact_mm2": 2622.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 8.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "H-3",
+      "description_en": "NFC guide",
+      "description_zh": "NFC导轨",
+      "bounds_mm": {
+        "min": [
+          177.5,
+          79.80000000000001,
+          6.000000000000001
+        ],
+        "max": [
+          224.0,
+          97.68,
+          56.5
+        ]
+      }
+    },
+    {
+      "id": "R31-P143",
+      "path": "AD-R31_NFC_CARD_3:1",
+      "name": "NFC_CARD_3",
+      "dimensions_mm": [
+        32.0,
+        60.0,
+        3.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P143.stl",
+      "sha256": "b78dcdf2727e7b5b85c17f6ae3f4a35c87378f1cb70988b517203a33b6c2e25f",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P143.stl",
+      "source_sha256": "817572a4ea600a1cd123b986eb6cccc02fcc4db5e5b04378c48639373dc3b588",
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -284.0,
+          86.0,
+          -80.0
+        ],
+        "dimensions_mm": [
+          32.0,
+          60.0,
+          3.0
+        ],
+        "bed_contact_mm2": 1920.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "K-3A",
+      "description_en": "NFC card shell A, exterior down",
+      "description_zh": "NFC 卡片 A 半壳，外表面朝下",
+      "bounds_mm": {
+        "min": [
+          189.0,
+          89.99999999999999,
+          15.000000000000004
+        ],
+        "max": [
+          221.0,
+          92.14000000000001,
+          73.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P144",
+      "path": "AD-R31_A12_NFC_CARD_1_B:1",
+      "name": "NFC_CARD_1_B_064mm_skin",
+      "dimensions_mm": [
+        32.0,
+        60.0,
+        3.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P137.stl",
+      "sha256": "a376d849351cb3ec8bfae55f552f3d3cb0d997d881468e5a790f65007e83749b",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P144.stl",
+      "source_sha256": "391fc311b05f35c28940e00492b5b89ec72570f39d2f91635fac911335b13aae",
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -44.0,
+          86.0,
+          -80.0
+        ],
+        "dimensions_mm": [
+          32.0,
+          60.0,
+          3.0
+        ],
+        "bed_contact_mm2": 1920.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "K-1B",
+      "description_en": "NFC card shell B, exterior down",
+      "description_zh": "NFC 卡片 B 半壳，外表面朝下",
+      "bounds_mm": {
+        "min": [
+          24.999999999999996,
+          91.63999999999999,
+          15.000000000000004
+        ],
+        "max": [
+          56.99999999999999,
+          93.28,
+          73.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P145",
+      "path": "AD-R31_A12_NFC_CARD_2_B:1",
+      "name": "NFC_CARD_2_B_064mm_skin",
+      "dimensions_mm": [
+        32.0,
+        60.0,
+        3.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P140.stl",
+      "sha256": "261c9c1efe15e4c306c59e5875c85d275c1ecb19da164a9f5d8ca327a30f558e",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P145.stl",
+      "source_sha256": "a12c61b3a82e4c22eb1518ddae0a9f671226a6c7e202da08a2623ef4834a2963",
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -164.0,
+          86.0,
+          -80.0
+        ],
+        "dimensions_mm": [
+          32.0,
+          60.0,
+          3.0
+        ],
+        "bed_contact_mm2": 1920.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "K-2B",
+      "description_en": "NFC card shell B, exterior down",
+      "description_zh": "NFC 卡片 B 半壳，外表面朝下",
+      "bounds_mm": {
+        "min": [
+          107.00000000000001,
+          80.63999999999999,
+          15.000000000000004
+        ],
+        "max": [
+          139.0,
+          82.28,
+          73.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P146",
+      "path": "AD-R31_A12_NFC_CARD_3_B:1",
+      "name": "NFC_CARD_3_B_064mm_skin",
+      "dimensions_mm": [
+        32.0,
+        60.0,
+        3.0
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A11-labeled/stl/R31-P143.stl",
+      "sha256": "b78dcdf2727e7b5b85c17f6ae3f4a35c87378f1cb70988b517203a33b6c2e25f",
+      "source_stl": "assemblies/R31-simple/evidence/A13/stl/R31-P146.stl",
+      "source_sha256": "a0ff71eb7353b25d812d556aa7518f45c1addadc09a7bdf7dcd06154589dbe4c",
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -284.0,
+          86.0,
+          -80.0
+        ],
+        "dimensions_mm": [
+          32.0,
+          60.0,
+          3.0
+        ],
+        "bed_contact_mm2": 1920.0,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 3.0
+      },
+      "brim_mm": 3,
+      "padding_mm": 3.6,
+      "quantity": 1,
+      "assembly_code": "K-3B",
+      "description_en": "NFC card shell B, exterior down",
+      "description_zh": "NFC 卡片 B 半壳，外表面朝下",
+      "bounds_mm": {
+        "min": [
+          189.0,
+          91.63999999999999,
+          15.000000000000004
+        ],
+        "max": [
+          221.0,
+          93.28,
+          73.0
+        ]
+      }
+    },
+    {
+      "id": "R31-P147",
+      "path": "AD-R31_A19_S1_LEAF_00:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P147.stl",
+      "source_sha256": "321cc1ddfb79e85d9f9b46d66c8717e1c0ae141912ccc41c8ad78adea015685e",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          134.15999999999994,
+          64.25000002048904
+        ],
+        "max": [
+          64.39999795850517,
+          134.83999999999997,
+          84.65
+        ]
+      }
+    },
+    {
+      "id": "R31-P148",
+      "path": "AD-R31_A19_S1_LEAF_01:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.5000000000000001,
+            -0.8660254037844386
+          ],
+          [
+            0,
+            0.8660254037844386,
+            0.5000000000000001
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P148.stl",
+      "source_sha256": "308e43e0dbbde5746c25b2a278c3e3ef5d9c81c5e483a53c8bb3f7a052eb5c7c",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          133.20971649389355,
+          70.02958813148759
+        ],
+        "max": [
+          64.39999795850517,
+          143.99861375164105,
+          88.03650634714631
+        ]
+      }
+    },
+    {
+      "id": "R31-P149",
+      "path": "AD-R31_A19_S1_LEAF_02:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.8660254037844387,
+            -0.49999999999999994
+          ],
+          [
+            0,
+            0.49999999999999994,
+            0.8660254037844387
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P149.stl",
+      "source_sha256": "bc3015826709536fc2d783d339452d4bb57224ab065cfd198c99e5e6de9a2b97",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          130.8634936528537,
+          79.65971649755667
+        ],
+        "max": [
+          64.39999795850517,
+          148.8704118685124,
+          90.44861375530415
+        ]
+      }
+    },
+    {
+      "id": "R31-P150",
+      "path": "AD-R31_A19_S1_LEAF_03:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            -0.0,
+            1.0
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P150.stl",
+      "source_sha256": "f629603208605e08e368beabe0e49f97891c30121a80031cccd30c02e964a413",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          127.75000000000003,
+          90.55999999999995
+        ],
+        "max": [
+          64.39999795850517,
+          148.149999979511,
+          91.23999999999998
+        ]
+      }
+    },
+    {
+      "id": "R31-P151",
+      "path": "AD-R31_A19_S1_LEAF_04:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.8660254037844387,
+            0.49999999999999994
+          ],
+          [
+            0,
+            -0.49999999999999994,
+            0.8660254037844387
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P151.stl",
+      "source_sha256": "edcdc4ccbd0efc6a2f4f4a748cb99ab8ec194c887500b8d8820f47f7a4999efb",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          124.36349365285368,
+          89.60971649389359
+        ],
+        "max": [
+          64.39999795850517,
+          142.3704118685124,
+          100.39861375164107
+        ]
+      }
+    },
+    {
+      "id": "R31-P152",
+      "path": "AD-R31_A19_S1_LEAF_05:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.5000000000000001,
+            0.8660254037844386
+          ],
+          [
+            0,
+            -0.8660254037844386,
+            0.5000000000000001
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P152.stl",
+      "source_sha256": "5ac71d5aad3c7920255a12b095a3042b7e237fc20f376e3540bff923e6d7304c",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          121.95138624469587,
+          87.2634936528537
+        ],
+        "max": [
+          64.39999795850517,
+          132.74028350244333,
+          105.27041186851241
+        ]
+      }
+    },
+    {
+      "id": "R31-P153",
+      "path": "AD-R31_A19_S1_LEAF_06:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -0.034899496702500955,
+            0.9993908270190958
+          ],
+          [
+            0,
+            -0.9993908270190958,
+            -0.034899496702500955
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P153.stl",
+      "source_sha256": "16cb54f6ff0111fcbc4352760d3b88dd3d856cdbe552ea7535433a829e58053f",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          120.45698226097315,
+          84.13828646463162
+        ],
+        "max": [
+          64.39999795850517,
+          121.84851774776718,
+          104.54959097283711
+        ]
+      }
+    },
+    {
+      "id": "R31-P154",
+      "path": "AD-R31_A19_S1_LEAF_07:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P154.stl",
+      "source_sha256": "3f896e228a1e41d2dc41c3917e4d2910dacc3535a53c7f162bc5a2613ace6462",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          122.0308348754011,
+          61.000000020489026
+        ],
+        "max": [
+          64.39999795850517,
+          122.71083487540113,
+          81.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "R31-P155",
+      "path": "AD-R31_A19_S1_LEAF_08:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P155.stl",
+      "source_sha256": "0f75842d20b96c3e8eee88a9726df7ebaf1230b93b95f121dbe5c91d5834ff6f",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          124.40999999999994,
+          58.62083489589019
+        ],
+        "max": [
+          64.39999795850517,
+          125.08999999999999,
+          79.02083487540115
+        ]
+      }
+    },
+    {
+      "id": "R31-P156",
+      "path": "AD-R31_A19_S1_LEAF_09:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P156.stl",
+      "source_sha256": "37ced87df6fc40a8c501eb655f5681e81ea89b9fce623c2003c3bc1305cc39e6",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          127.65999999999994,
+          57.75000002048904
+        ],
+        "max": [
+          64.39999795850517,
+          128.34,
+          78.14999999999999
+        ]
+      }
+    },
+    {
+      "id": "R31-P157",
+      "path": "AD-R31_A19_S1_LEAF_10:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P157.stl",
+      "source_sha256": "5e86ba6e0ef3069d463745ed8019b71bbebad86732c49e3b3a692e8b24e821cb",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          130.90999999999994,
+          58.62083489589018
+        ],
+        "max": [
+          64.39999795850517,
+          131.58999999999997,
+          79.02083487540114
+        ]
+      }
+    },
+    {
+      "id": "R31-P158",
+      "path": "AD-R31_A19_S1_LEAF_11:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P158.stl",
+      "source_sha256": "b9e2e3f68171e3d3474ee4120fdebd4b4a3f8dfb3213cf87ce2c0540edf028d3",
+      "bounds_mm": {
+        "min": [
+          12.399998018105173,
+          133.28916512459878,
+          61.000000020489026
+        ],
+        "max": [
+          64.39999795850517,
+          133.96916512459885,
+          81.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "R31-P159",
+      "path": "AD-R31_A19_S2_LEAF_00:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P159.stl",
+      "source_sha256": "867c839dd56a3cac18bf0efdcd1ed8ab42f7fa3976f31eee1afeee88469ebbb9",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          134.15999999999994,
+          64.25000002048904
+        ],
+        "max": [
+          146.39999795850514,
+          134.83999999999997,
+          84.65
+        ]
+      }
+    },
+    {
+      "id": "R31-P160",
+      "path": "AD-R31_A19_S2_LEAF_01:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.5000000000000001,
+            -0.8660254037844386
+          ],
+          [
+            0,
+            0.8660254037844386,
+            0.5000000000000001
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P160.stl",
+      "source_sha256": "38bf967cc018579363fe5dd7d7acec1aed38883797a0384a2d93ec43dd1127cd",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          133.20971649389355,
+          70.02958813148759
+        ],
+        "max": [
+          146.39999795850514,
+          143.99861375164105,
+          88.03650634714631
+        ]
+      }
+    },
+    {
+      "id": "R31-P161",
+      "path": "AD-R31_A19_S2_LEAF_02:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.8660254037844387,
+            -0.49999999999999994
+          ],
+          [
+            0,
+            0.49999999999999994,
+            0.8660254037844387
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P161.stl",
+      "source_sha256": "e18ca6ff9301a5a8188decc593788494e9e3102ed01c64e89fabfdb5d985e8d1",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          130.8634936528537,
+          79.65971649755667
+        ],
+        "max": [
+          146.39999795850514,
+          148.8704118685124,
+          90.44861375530415
+        ]
+      }
+    },
+    {
+      "id": "R31-P162",
+      "path": "AD-R31_A19_S2_LEAF_03:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            -0.0,
+            1.0
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P162.stl",
+      "source_sha256": "e6b5b0e2803f2efa0db2cfee027c498e4e826e120c8a7fcbd88bf59c53d0f055",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          127.75000000000003,
+          90.55999999999995
+        ],
+        "max": [
+          146.39999795850514,
+          148.149999979511,
+          91.23999999999998
+        ]
+      }
+    },
+    {
+      "id": "R31-P163",
+      "path": "AD-R31_A19_S2_LEAF_04:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.8660254037844387,
+            0.49999999999999994
+          ],
+          [
+            0,
+            -0.49999999999999994,
+            0.8660254037844387
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P163.stl",
+      "source_sha256": "7f0608435466225f3294d5d38942afa009a0aae147adcdf216353519ca4c375e",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          124.36349365285368,
+          89.60971649389359
+        ],
+        "max": [
+          146.39999795850514,
+          142.3704118685124,
+          100.39861375164107
+        ]
+      }
+    },
+    {
+      "id": "R31-P164",
+      "path": "AD-R31_A19_S2_LEAF_05:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.5000000000000001,
+            0.8660254037844386
+          ],
+          [
+            0,
+            -0.8660254037844386,
+            0.5000000000000001
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P164.stl",
+      "source_sha256": "de0e1508ce2c222626d7e82e99be30125ae6a5ba43b714302fee2efb91b699d9",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          121.95138624469587,
+          87.2634936528537
+        ],
+        "max": [
+          146.39999795850514,
+          132.74028350244333,
+          105.27041186851241
+        ]
+      }
+    },
+    {
+      "id": "R31-P165",
+      "path": "AD-R31_A19_S2_LEAF_06:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -0.034899496702500955,
+            0.9993908270190958
+          ],
+          [
+            0,
+            -0.9993908270190958,
+            -0.034899496702500955
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P165.stl",
+      "source_sha256": "3c71e159c998f63349ad5aea27d94c4608634eaacb571402a35ddc4cc51a5902",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          120.45698226097315,
+          84.13828646463162
+        ],
+        "max": [
+          146.39999795850514,
+          121.84851774776718,
+          104.54959097283711
+        ]
+      }
+    },
+    {
+      "id": "R31-P166",
+      "path": "AD-R31_A19_S2_LEAF_07:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P166.stl",
+      "source_sha256": "2f0baa326b1f5faaa74c93f21d632c6b81d92202fe2b864a594a84070dc5bb35",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          122.0308348754011,
+          61.000000020489026
+        ],
+        "max": [
+          146.39999795850514,
+          122.71083487540113,
+          81.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "R31-P167",
+      "path": "AD-R31_A19_S2_LEAF_08:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P167.stl",
+      "source_sha256": "39d8922899c8224ac2e4e7c930c840caca7c938650fa2b786e38e35e7ca0a56c",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          124.40999999999994,
+          58.62083489589019
+        ],
+        "max": [
+          146.39999795850514,
+          125.08999999999999,
+          79.02083487540115
+        ]
+      }
+    },
+    {
+      "id": "R31-P168",
+      "path": "AD-R31_A19_S2_LEAF_09:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P168.stl",
+      "source_sha256": "df3fdf04296e8f0c13ecd290d002adabd026a2aa4a1d831f9be0f9e65fc6f9c9",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          127.65999999999994,
+          57.75000002048904
+        ],
+        "max": [
+          146.39999795850514,
+          128.34,
+          78.14999999999999
+        ]
+      }
+    },
+    {
+      "id": "R31-P169",
+      "path": "AD-R31_A19_S2_LEAF_10:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P169.stl",
+      "source_sha256": "7e740d60196273d223bb26084b21bf066d9dd7130ad9719d43b14991f39014fc",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          130.90999999999994,
+          58.62083489589018
+        ],
+        "max": [
+          146.39999795850514,
+          131.58999999999997,
+          79.02083487540114
+        ]
+      }
+    },
+    {
+      "id": "R31-P170",
+      "path": "AD-R31_A19_S2_LEAF_11:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P170.stl",
+      "source_sha256": "7b03c793f5725723023e3dca0bb6157879eb7eb62e022cd7a6f38f2697ae7b0f",
+      "bounds_mm": {
+        "min": [
+          94.39999801810517,
+          133.28916512459878,
+          61.000000020489026
+        ],
+        "max": [
+          146.39999795850514,
+          133.96916512459885,
+          81.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "R31-P171",
+      "path": "AD-R31_A19_S3_LEAF_00:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P171.stl",
+      "source_sha256": "f8c0c1cf9aac2629f5c1f82c8d2af1c23390ef9582bbe14d44a34a2aa2cba88e",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          134.15999999999994,
+          64.25000002048904
+        ],
+        "max": [
+          228.39999795850514,
+          134.83999999999997,
+          84.65
+        ]
+      }
+    },
+    {
+      "id": "R31-P172",
+      "path": "AD-R31_A19_S3_LEAF_01:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.5000000000000001,
+            -0.8660254037844386
+          ],
+          [
+            0,
+            0.8660254037844386,
+            0.5000000000000001
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P172.stl",
+      "source_sha256": "a6bfe68363debe06c0f78f1a2a2aa02078223935ed37f15ab646832790474809",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          133.20971649389355,
+          70.02958813148759
+        ],
+        "max": [
+          228.39999795850514,
+          143.99861375164105,
+          88.03650634714631
+        ]
+      }
+    },
+    {
+      "id": "R31-P173",
+      "path": "AD-R31_A19_S3_LEAF_02:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.8660254037844387,
+            -0.49999999999999994
+          ],
+          [
+            0,
+            0.49999999999999994,
+            0.8660254037844387
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P173.stl",
+      "source_sha256": "1ed64fb0dc4dc4d5ceb20b13e80b0eec5fae3bd6aca2b403fcaa214c886cef77",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          130.8634936528537,
+          79.65971649755667
+        ],
+        "max": [
+          228.39999795850514,
+          148.8704118685124,
+          90.44861375530415
+        ]
+      }
+    },
+    {
+      "id": "R31-P174",
+      "path": "AD-R31_A19_S3_LEAF_03:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1.0,
+            0.0
+          ],
+          [
+            0,
+            -0.0,
+            1.0
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P174.stl",
+      "source_sha256": "a8f383310de301843c8365ceaed67f17babd1be6808a738afeb11ac4788cd36d",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          127.75000000000003,
+          90.55999999999995
+        ],
+        "max": [
+          228.39999795850514,
+          148.149999979511,
+          91.23999999999998
+        ]
+      }
+    },
+    {
+      "id": "R31-P175",
+      "path": "AD-R31_A19_S3_LEAF_04:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.8660254037844387,
+            0.49999999999999994
+          ],
+          [
+            0,
+            -0.49999999999999994,
+            0.8660254037844387
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P175.stl",
+      "source_sha256": "4f5fe3672cf2d3132fffa8de364ab75a7d1ad3405feb7a2e23e91f867f20736a",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          124.36349365285368,
+          89.60971649389359
+        ],
+        "max": [
+          228.39999795850514,
+          142.3704118685124,
+          100.39861375164107
+        ]
+      }
+    },
+    {
+      "id": "R31-P176",
+      "path": "AD-R31_A19_S3_LEAF_05:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0.5000000000000001,
+            0.8660254037844386
+          ],
+          [
+            0,
+            -0.8660254037844386,
+            0.5000000000000001
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P176.stl",
+      "source_sha256": "520b7dbf20e73dd8ebc7d8ee3415c641fefb4dfd357e3a39b1907586949538d4",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          121.95138624469587,
+          87.2634936528537
+        ],
+        "max": [
+          228.39999795850514,
+          132.74028350244333,
+          105.27041186851241
+        ]
+      }
+    },
+    {
+      "id": "R31-P177",
+      "path": "AD-R31_A19_S3_LEAF_06:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -0.034899496702500955,
+            0.9993908270190958
+          ],
+          [
+            0,
+            -0.9993908270190958,
+            -0.034899496702500955
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P177.stl",
+      "source_sha256": "25ec78c2290ace5607053e406fb3003dc53da7b3088e594e1064a47fd742835a",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          120.45698226097315,
+          84.13828646463162
+        ],
+        "max": [
+          228.39999795850514,
+          121.84851774776718,
+          104.54959097283711
+        ]
+      }
+    },
+    {
+      "id": "R31-P178",
+      "path": "AD-R31_A19_S3_LEAF_07:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P178.stl",
+      "source_sha256": "881630d30e55a96269f051cba439a406d44dc7ef7cac102aed05bd9b7b5312b5",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          122.0308348754011,
+          61.000000020489026
+        ],
+        "max": [
+          228.39999795850514,
+          122.71083487540113,
+          81.39999999999999
+        ]
+      }
+    },
+    {
+      "id": "R31-P179",
+      "path": "AD-R31_A19_S3_LEAF_08:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P179.stl",
+      "source_sha256": "30cafbc230a9286ac31897b40a8708f10180a22f3eb914e37a64936ae65ff24f",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          124.40999999999994,
+          58.62083489589019
+        ],
+        "max": [
+          228.39999795850514,
+          125.08999999999999,
+          79.02083487540115
+        ]
+      }
+    },
+    {
+      "id": "R31-P180",
+      "path": "AD-R31_A19_S3_LEAF_09:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P180.stl",
+      "source_sha256": "ecaf26c043d3649f7c6f6ad44f5515fed4c7cfcda10e729b8ccb7886f3f9c3a3",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          127.65999999999994,
+          57.75000002048904
+        ],
+        "max": [
+          228.39999795850514,
+          128.34,
+          78.14999999999999
+        ]
+      }
+    },
+    {
+      "id": "R31-P181",
+      "path": "AD-R31_A19_S3_LEAF_10:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P181.stl",
+      "source_sha256": "2bc5051f9a70b18248172eaeca7bdccc73e1d66bd347830747d8d43cc54d5dc7",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          130.90999999999994,
+          58.62083489589018
+        ],
+        "max": [
+          228.39999795850514,
+          131.58999999999997,
+          79.02083487540114
+        ]
+      }
+    },
+    {
+      "id": "R31-P182",
+      "path": "AD-R31_A19_S3_LEAF_11:1",
+      "name": "Compact_leaf_52x20.4x0.68",
+      "assembly_code": "",
+      "quantity": 1,
+      "orientation": {
+        "matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            6.123233995736766e-17,
+            -1.0
+          ],
+          [
+            0,
+            1.0,
+            6.123233995736766e-17
+          ]
+        ]
+      },
+      "source_stl": "assemblies/R31-simple/evidence/A19/stl/R31-P182.stl",
+      "source_sha256": "1ec6594906a72e29d8a8f011b60997b8af8db92d34840879387d6be4d7aed197",
+      "bounds_mm": {
+        "min": [
+          176.39999801810515,
+          133.28916512459878,
+          61.000000020489026
+        ],
+        "max": [
+          228.39999795850514,
+          133.96916512459885,
+          81.39999999999999
+        ]
+      }
+    }
+  ]
+}

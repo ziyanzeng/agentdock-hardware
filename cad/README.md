@@ -2,11 +2,11 @@
 
 [中文](README.zh-CN.md)
 
-Current: **R31 A18** — insertion bottom beams, open rear, eight states per display, three blue and two orange print plates.
+Current: **R31 A19** — 12 leaves per display, gravity-aware home; preserve A18 plates 01/02 and reuse 03, replace orange 04/05.
 
 - [Design / 设计](assemblies/R31-simple/README.md)
-- [Print set / 打印与编号](assemblies/R31-simple/manufacturing/A18-open-eight-color/README.md)
-- [Native](assemblies/R31-simple/native/AgentDock_R31_A18_OpenRear_EightStates.f3d)
+- [Print set / 打印与编号](assemblies/R31-simple/manufacturing/A19-twelve-home/README.md)
+- [Native](assemblies/R31-simple/native/AgentDock_R31_A19_TwelveLeaf_GravityHome.f3d)
 - [Current registry](registry/current-design.json) · [Cloud](CLOUD_INDEX.md)
 - [Map](DESIGN_MAP.md) · [History](DESIGN_HISTORY.md)
 - [R31 PCB handoff](../releases/r31-controls-2026-10-29/README.md)

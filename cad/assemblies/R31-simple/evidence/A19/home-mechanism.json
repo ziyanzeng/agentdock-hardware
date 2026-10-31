@@ -1,0 +1,786 @@
+{
+  "leaves": [
+    {
+      "slot": 1,
+      "index": 0,
+      "theta_deg": 0,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        134.5,
+        84.4
+      ],
+      "center_of_mass_mm": [
+        38.399997870267015,
+        134.5,
+        74.24691847079119
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 1,
+      "index": 1,
+      "theta_deg": 30,
+      "leaf_direction_deg": -60,
+      "hinge_yz_mm": [
+        133.62916512459884,
+        87.65
+      ],
+      "center_of_mass_mm": [
+        38.399997905627245,
+        138.70570588815332,
+        78.85717347101708
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 1,
+      "index": 2,
+      "theta_deg": 60,
+      "leaf_direction_deg": -30,
+      "hinge_yz_mm": [
+        131.25,
+        90.02916512459886
+      ],
+      "center_of_mass_mm": [
+        38.399997785902904,
+        140.04282657439643,
+        84.95262436052317
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 1,
+      "index": 3,
+      "theta_deg": 90,
+      "leaf_direction_deg": 0,
+      "hinge_yz_mm": [
+        128.0,
+        90.9
+      ],
+      "center_of_mass_mm": [
+        38.399997870267015,
+        138.1530815292099,
+        90.9
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 1,
+      "index": 4,
+      "theta_deg": 120,
+      "leaf_direction_deg": 30,
+      "hinge_yz_mm": [
+        124.75,
+        90.02916512459886
+      ],
+      "center_of_mass_mm": [
+        38.3999979056274,
+        133.54282652898223,
+        95.10570588815364
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 1,
+      "index": 5,
+      "theta_deg": 150,
+      "leaf_direction_deg": 60,
+      "hinge_yz_mm": [
+        122.37083487540114,
+        87.65
+      ],
+      "center_of_mass_mm": [
+        38.3999979056276,
+        127.44737563895653,
+        96.44282652898252
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 1,
+      "index": 6,
+      "theta_deg": 180,
+      "leaf_direction_deg": 92,
+      "hinge_yz_mm": [
+        121.5,
+        84.4
+      ],
+      "center_of_mass_mm": [
+        38.39999786960729,
+        121.14566256465494,
+        94.54689654662106
+      ],
+      "front_display": true,
+      "gravity_down": false
+    },
+    {
+      "slot": 1,
+      "index": 7,
+      "theta_deg": 210,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        122.37083487540114,
+        81.15
+      ],
+      "center_of_mass_mm": [
+        38.399997870267015,
+        122.37083487540117,
+        70.99691847079117
+      ],
+      "front_display": true,
+      "gravity_down": true
+    },
+    {
+      "slot": 1,
+      "index": 8,
+      "theta_deg": 240,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        124.75,
+        78.77083487540116
+      ],
+      "center_of_mass_mm": [
+        38.399997870267015,
+        124.75,
+        68.61775334619233
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 1,
+      "index": 9,
+      "theta_deg": 270,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        128.0,
+        77.9
+      ],
+      "center_of_mass_mm": [
+        38.399997870267015,
+        128.0,
+        67.74691847079119
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 1,
+      "index": 10,
+      "theta_deg": 300,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        131.25,
+        78.77083487540115
+      ],
+      "center_of_mass_mm": [
+        38.399997870267015,
+        131.24999999999997,
+        68.61775334619233
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 1,
+      "index": 11,
+      "theta_deg": 330,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        133.62916512459884,
+        81.15
+      ],
+      "center_of_mass_mm": [
+        38.399997870267015,
+        133.62916512459884,
+        70.99691847079117
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 2,
+      "index": 0,
+      "theta_deg": 0,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        134.5,
+        84.4
+      ],
+      "center_of_mass_mm": [
+        120.399997870267,
+        134.5,
+        74.24691847079119
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 2,
+      "index": 1,
+      "theta_deg": 30,
+      "leaf_direction_deg": -60,
+      "hinge_yz_mm": [
+        133.62916512459884,
+        87.65
+      ],
+      "center_of_mass_mm": [
+        120.39999790562696,
+        138.70570588815337,
+        78.85717347101709
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 2,
+      "index": 2,
+      "theta_deg": 60,
+      "leaf_direction_deg": -30,
+      "hinge_yz_mm": [
+        131.25,
+        90.02916512459886
+      ],
+      "center_of_mass_mm": [
+        120.39999778590288,
+        140.04282657439649,
+        84.9526243605232
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 2,
+      "index": 3,
+      "theta_deg": 90,
+      "leaf_direction_deg": 0,
+      "hinge_yz_mm": [
+        128.0,
+        90.9
+      ],
+      "center_of_mass_mm": [
+        120.399997870267,
+        138.15308152920989,
+        90.9
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 2,
+      "index": 4,
+      "theta_deg": 120,
+      "leaf_direction_deg": 30,
+      "hinge_yz_mm": [
+        124.75,
+        90.02916512459886
+      ],
+      "center_of_mass_mm": [
+        120.39999790562715,
+        133.54282652898223,
+        95.10570588815364
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 2,
+      "index": 5,
+      "theta_deg": 150,
+      "leaf_direction_deg": 60,
+      "hinge_yz_mm": [
+        122.37083487540114,
+        87.65
+      ],
+      "center_of_mass_mm": [
+        120.39999790562783,
+        127.44737563895643,
+        96.4428265289825
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 2,
+      "index": 6,
+      "theta_deg": 180,
+      "leaf_direction_deg": 92,
+      "hinge_yz_mm": [
+        121.5,
+        84.4
+      ],
+      "center_of_mass_mm": [
+        120.39999786960728,
+        121.14566256465493,
+        94.54689654662107
+      ],
+      "front_display": true,
+      "gravity_down": false
+    },
+    {
+      "slot": 2,
+      "index": 7,
+      "theta_deg": 210,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        122.37083487540114,
+        81.15
+      ],
+      "center_of_mass_mm": [
+        120.399997870267,
+        122.37083487540116,
+        70.99691847079117
+      ],
+      "front_display": true,
+      "gravity_down": true
+    },
+    {
+      "slot": 2,
+      "index": 8,
+      "theta_deg": 240,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        124.75,
+        78.77083487540116
+      ],
+      "center_of_mass_mm": [
+        120.399997870267,
+        124.75,
+        68.61775334619233
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 2,
+      "index": 9,
+      "theta_deg": 270,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        128.0,
+        77.9
+      ],
+      "center_of_mass_mm": [
+        120.399997870267,
+        128.0,
+        67.74691847079119
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 2,
+      "index": 10,
+      "theta_deg": 300,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        131.25,
+        78.77083487540115
+      ],
+      "center_of_mass_mm": [
+        120.399997870267,
+        131.24999999999997,
+        68.61775334619233
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 2,
+      "index": 11,
+      "theta_deg": 330,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        133.62916512459884,
+        81.15
+      ],
+      "center_of_mass_mm": [
+        120.399997870267,
+        133.6291651245988,
+        70.99691847079117
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 3,
+      "index": 0,
+      "theta_deg": 0,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        134.5,
+        84.4
+      ],
+      "center_of_mass_mm": [
+        202.399997870267,
+        134.5,
+        74.24691847079119
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 3,
+      "index": 1,
+      "theta_deg": 30,
+      "leaf_direction_deg": -60,
+      "hinge_yz_mm": [
+        133.62916512459884,
+        87.65
+      ],
+      "center_of_mass_mm": [
+        202.39999790562655,
+        138.70570588815332,
+        78.85717347101708
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 3,
+      "index": 2,
+      "theta_deg": 60,
+      "leaf_direction_deg": -30,
+      "hinge_yz_mm": [
+        131.25,
+        90.02916512459886
+      ],
+      "center_of_mass_mm": [
+        202.39999778590288,
+        140.04282657439649,
+        84.9526243605232
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 3,
+      "index": 3,
+      "theta_deg": 90,
+      "leaf_direction_deg": 0,
+      "hinge_yz_mm": [
+        128.0,
+        90.9
+      ],
+      "center_of_mass_mm": [
+        202.399997870267,
+        138.15308152920989,
+        90.9
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 3,
+      "index": 4,
+      "theta_deg": 120,
+      "leaf_direction_deg": 30,
+      "hinge_yz_mm": [
+        124.75,
+        90.02916512459886
+      ],
+      "center_of_mass_mm": [
+        202.39999790562675,
+        133.54282652898218,
+        95.10570588815361
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 3,
+      "index": 5,
+      "theta_deg": 150,
+      "leaf_direction_deg": 60,
+      "hinge_yz_mm": [
+        122.37083487540114,
+        87.65
+      ],
+      "center_of_mass_mm": [
+        202.39999790562808,
+        127.44737563895654,
+        96.44282652898254
+      ],
+      "front_display": false,
+      "gravity_down": false
+    },
+    {
+      "slot": 3,
+      "index": 6,
+      "theta_deg": 180,
+      "leaf_direction_deg": 92,
+      "hinge_yz_mm": [
+        121.5,
+        84.4
+      ],
+      "center_of_mass_mm": [
+        202.39999786960732,
+        121.14566256465491,
+        94.54689654662106
+      ],
+      "front_display": true,
+      "gravity_down": false
+    },
+    {
+      "slot": 3,
+      "index": 7,
+      "theta_deg": 210,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        122.37083487540114,
+        81.15
+      ],
+      "center_of_mass_mm": [
+        202.399997870267,
+        122.37083487540116,
+        70.99691847079117
+      ],
+      "front_display": true,
+      "gravity_down": true
+    },
+    {
+      "slot": 3,
+      "index": 8,
+      "theta_deg": 240,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        124.75,
+        78.77083487540116
+      ],
+      "center_of_mass_mm": [
+        202.399997870267,
+        124.75,
+        68.61775334619233
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 3,
+      "index": 9,
+      "theta_deg": 270,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        128.0,
+        77.9
+      ],
+      "center_of_mass_mm": [
+        202.399997870267,
+        128.0,
+        67.74691847079119
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 3,
+      "index": 10,
+      "theta_deg": 300,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        131.25,
+        78.77083487540115
+      ],
+      "center_of_mass_mm": [
+        202.399997870267,
+        131.24999999999997,
+        68.61775334619233
+      ],
+      "front_display": false,
+      "gravity_down": true
+    },
+    {
+      "slot": 3,
+      "index": 11,
+      "theta_deg": 330,
+      "leaf_direction_deg": -90,
+      "hinge_yz_mm": [
+        133.62916512459884,
+        81.15
+      ],
+      "center_of_mass_mm": [
+        202.399997870267,
+        133.6291651245988,
+        70.99691847079117
+      ],
+      "front_display": false,
+      "gravity_down": true
+    }
+  ],
+  "drums": [
+    {
+      "path": "AD-R19_DRUM_L_S1:1",
+      "hole_diameter_mm": 1.2,
+      "pitch_radius_mm": 6.5,
+      "angles_deg": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        330
+      ],
+      "D_bore_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_R_S1:1",
+      "hole_diameter_mm": 1.2,
+      "pitch_radius_mm": 6.5,
+      "angles_deg": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        330
+      ],
+      "D_bore_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_L_S2:1",
+      "hole_diameter_mm": 1.2,
+      "pitch_radius_mm": 6.5,
+      "angles_deg": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        330
+      ],
+      "D_bore_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_R_S2:1",
+      "hole_diameter_mm": 1.2,
+      "pitch_radius_mm": 6.5,
+      "angles_deg": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        330
+      ],
+      "D_bore_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_L_S3:1",
+      "hole_diameter_mm": 1.2,
+      "pitch_radius_mm": 6.5,
+      "angles_deg": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        330
+      ],
+      "D_bore_unchanged": true
+    },
+    {
+      "path": "AD-R19_DRUM_R_S3:1",
+      "hole_diameter_mm": 1.2,
+      "pitch_radius_mm": 6.5,
+      "angles_deg": [
+        0,
+        30,
+        60,
+        90,
+        120,
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        330
+      ],
+      "D_bore_unchanged": true
+    }
+  ],
+  "leaves_per_module": 12,
+  "total_leaves": 36,
+  "states_per_module": 12,
+  "angle_per_state_deg": 30,
+  "thickness_mm": 0.68,
+  "pin_cross_section_mm": [
+    0.5,
+    0.68
+  ],
+  "pin_diagonal_mm": 0.8440379138403677,
+  "lower_neighbor_min_gap_mm": 0.1908348754011483,
+  "catch": {
+    "y_front": 119.1,
+    "y_contact": 120.45698226025812,
+    "z_bottom": 103.5,
+    "z_top": 112.1,
+    "home_tip_z": 104.52585933555594,
+    "home_forward_bias_deg": 2
+  },
+  "home_reference": {
+    "shaft_center_yz_mm": [
+      128,
+      84.4
+    ],
+    "upper_hinge_angle_deg": 180,
+    "lower_hinge_angle_deg": 210,
+    "magnet_center_yz_mm": [
+      128,
+      91.146961867
+    ],
+    "magnet_radial_angle_deg": 90,
+    "Hall_package_center_yz_mm": [
+      128,
+      91.146961867
+    ],
+    "magnet_and_hall_unchanged": true,
+    "phase_locked_by_D_bores": true,
+    "upper_forward_bias_deg": 2,
+    "lower_gravity_vertical": true,
+    "magnet_pole": "Diametric 9098: set S toward +X Hall face; round magnet is not pole keyed."
+  },
+  "motor_output_angle_per_state_deg": 90,
+  "nominal_4096_halfsteps_per_motor_turn_per_state": 1024,
+  "firmware_changed": false,
+  "Hall_threshold_is_not_a_unique_home_angle": true,
+  "calibration": "Find Hall active-window center, then calibrate offset to upper hinge at 180 deg and 2-degree forward upper / vertical lower displayed pair; do not stop on first Hall edge without offset.",
+  "upper_stack_poses_are_clearance_illustrations_not_contact_dynamics": true,
+  "physical_validation": false
+}
