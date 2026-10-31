@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "repository_integrity_passed": false,
+  "errors": [
+    "Generated document drift: STATUS.md",
+    "Generated document drift: docs/zh/STATUS.md",
+    "Generated document drift: README.md",
+    "Generated document drift: docs/zh/README.md",
+    "Verification evidence is stale"
+  ],
+  "hardware_readiness": "review_only",
+  "fabrication_ready": false,
+  "A20_scope": "No A20 link or file consistency errors; remaining findings concern existing repository status generation and PCB verification evidence."
+}

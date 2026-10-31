@@ -1,0 +1,85 @@
+{
+  "pass": true,
+  "plates": [
+    {
+      "file": "assemblies/R31-simple/manufacturing/A20-plate02-repair/print/Team17_R31-A20_Plate02_Blue_QTY1_X1C_PLA_04.gcode.3mf",
+      "sha256": "4eb7500153227491fca93cb35a38bcd3696743375a0a4f7b2636359d3644f5d9",
+      "gcode_sha256": "c80d0115dfb13cfe50fd484a4596075103dfabb3f8457ea34d1eb93b5c0affcf",
+      "md5_verified": true,
+      "profiles": {
+        "printer_model": "Bambu Lab X1 Carbon",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "filament_type": [
+          "PLA"
+        ],
+        "curr_bed_type": "Textured PEI Plate",
+        "layer_height": "0.16",
+        "enable_support": "1"
+      },
+      "object_count": 12,
+      "print_seconds": 16259,
+      "grams": 61.71,
+      "support_used": "true",
+      "extrusion_width_bounds_mm": [
+        [
+          4.022,
+          13.886,
+          0.2
+        ],
+        [
+          240.514,
+          240.935,
+          17.8
+        ]
+      ],
+      "exclude_region_clear": true,
+      "role_path_counts": {
+        "Support": 11142,
+        "Brim": 2555,
+        "Inner wall": 83168,
+        "Outer wall": 40343,
+        "Bottom surface": 126,
+        "Internal solid infill": 28514,
+        "Support transition": 1397,
+        "Sparse infill": 26299,
+        "Support interface": 2398,
+        "Floating vertical shell": 1006,
+        "Overhang wall": 2205,
+        "Bridge": 2903,
+        "Top surface": 3336,
+        "Gap infill": 380
+      },
+      "extrusion_z_plane_count": 170,
+      "physical_validation": false,
+      "front_purge_strip_clear": true,
+      "code": "Team17_R31-A20_Plate02_Blue_QTY1_X1C_PLA_04",
+      "kind": "faster",
+      "warnings": "",
+      "feature_type_times": {
+        "Bottom surface": 12.936095237731934,
+        "Bridge": 1550.979736328125,
+        "Brim": 303.9018859863281,
+        "Custom": 457.8736877441406,
+        "Flush": 29.0,
+        "Gap infill": 10.435474395751953,
+        "Inner wall": 2520.189697265625,
+        "Internal solid infill": 2767.41845703125,
+        "Outer wall": 1572.653564453125,
+        "Overhang wall": 697.5211181640625,
+        "Sparse infill": 637.6945190429688,
+        "Support": 2386.837158203125,
+        "Support interface": 543.4131469726562,
+        "Support transition": 352.5094909667969,
+        "Top surface": 522.5842895507812,
+        "Travel": 1907.7781982421875,
+        "Undefined": 1891.79931640625
+      },
+      "support_path_count": 14937,
+      "support_scope": "Accessible printed-frame overhangs; per-plate support preview required"
+    }
+  ],
+  "physical_validation": false,
+  "print_job_sent": false
+}

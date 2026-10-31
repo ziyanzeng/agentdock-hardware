@@ -88,3 +88,5 @@
 [2026-10-30 — A17/A18：插接、开放后部、八状态和分色](2026-10-30-a17-a18-beams-open-eight-colors.zh-CN.md)
 
 [2026-10-30 — A19: 12 片、重力 home、保留 01／02](2026-10-30-a19-twelve-gravity-home.zh-CN.md)
+
+[2026-10-31 — A20: 02 盘支架修复与增量补打](2026-10-31-a20-plate02-mount-repair.zh-CN.md)

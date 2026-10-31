@@ -1,0 +1,54 @@
+[
+  {
+    "command": [
+      "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+      "--datadir",
+      "/tmp/agentdock-a10-print-config",
+      "--debug",
+      "2",
+      "--load-settings",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A20-plate02-repair/profiles/machine.json;/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A20-plate02-repair/profiles/faster.json",
+      "--load-filaments",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A20-plate02-repair/profiles/filament-Blue.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--arrange",
+      "0",
+      "--orient",
+      "0",
+      "--outputdir",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A20-plate02-repair/evidence/cli-output/project/Team17_R31-A20_Plate02_Blue_QTY1_X1C_PLA_04",
+      "--export-3mf",
+      "Team17_R31-A20_Plate02_Blue_QTY1_X1C_PLA_04.3mf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A20-plate02-repair/plates/Team17_R31-A20_Plate02_Blue_QTY1_X1C_PLA_04.3mf"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/Applications/BambuStudio.app/Contents/MacOS/BambuStudio",
+      "--datadir",
+      "/tmp/agentdock-a10-print-config",
+      "--debug",
+      "2",
+      "--load-settings",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A20-plate02-repair/profiles/machine.json;/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A20-plate02-repair/profiles/faster.json",
+      "--load-filaments",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A20-plate02-repair/profiles/filament-Blue.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--arrange",
+      "0",
+      "--orient",
+      "0",
+      "--slice",
+      "0",
+      "--outputdir",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A20-plate02-repair/evidence/cli-output/faster/Team17_R31-A20_Plate02_Blue_QTY1_X1C_PLA_04",
+      "--export-3mf",
+      "Team17_R31-A20_Plate02_Blue_QTY1_X1C_PLA_04.gcode.3mf",
+      "/Users/tomzeng/Agents/College-Courses/ECE445/agentdock-hardware/cad/assemblies/R31-simple/manufacturing/A20-plate02-repair/projects/Team17_R31-A20_Plate02_Blue_QTY1_X1C_PLA_04.3mf"
+    ],
+    "returncode": 0
+  }
+]

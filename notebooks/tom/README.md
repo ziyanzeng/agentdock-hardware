@@ -86,3 +86,5 @@ Superseded Buck/duplicate LDO projects are recovered through fixed commits and t
 [2026-10-30 — A17/A18: insertion, open rear, eight states and color plates](2026-10-30-a17-a18-beams-open-eight-colors.md)
 
 [2026-10-30 — A19: twelve leaves, gravity home, frozen 01/02](2026-10-30-a19-twelve-gravity-home.md)
+
+[2026-10-31 — A20: plate 02 mount repair and replacement printing](2026-10-31-a20-plate02-mount-repair.md)

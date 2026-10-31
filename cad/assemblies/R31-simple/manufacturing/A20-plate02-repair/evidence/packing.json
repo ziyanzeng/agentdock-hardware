@@ -1,0 +1,4809 @@
+{
+  "revision": "R31-A20",
+  "part_count": 12,
+  "plate_count": 1,
+  "parts": [
+    {
+      "id": "R31-P095",
+      "path": "AD-R30A16_HALL_KEEPER_S1:1",
+      "name": "HALL_KEEPER_S1",
+      "dimensions_mm": [
+        29.5,
+        15.1,
+        2.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P095.stl",
+      "sha256": "369c4f494b88af65c7da6786e14124464fa4c61102e0ed7c942f839958d17e51",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P095.stl",
+      "source_sha256": "ab69d17cc3d2294c7d7dfc0c67b55bb977ea2e687fef05570c26411313f8965f",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -126.25,
+          -106.13232,
+          -113.89
+        ],
+        "dimensions_mm": [
+          29.5,
+          15.099999999999994,
+          2.5
+        ],
+        "bed_contact_mm2": 181.23118776209998,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "N-1",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall传感器背板",
+      "bounds_mm": {
+        "min": [
+          78.49,
+          127.25,
+          84.1
+        ],
+        "max": [
+          80.99000000000001,
+          156.75,
+          99.20000000000002
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        3.54,
+        -0.0,
+        1.0,
+        -0.0,
+        -0.10000000000000009,
+        0.0,
+        -0.0,
+        1.0,
+        2.20323238031622,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P096",
+      "path": "AD-R30A16_HALL_KEEPER_S2:1",
+      "name": "HALL_KEEPER_S2",
+      "dimensions_mm": [
+        29.5,
+        15.1,
+        2.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P096.stl",
+      "sha256": "ffd8c3078802bcfd0fbc69fcf8f9526f7288d9d86154c6718e43926dee6f4b63",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P096.stl",
+      "source_sha256": "1d47d3b01217bda3b5f56641b57bbec159831514e7788bbba944a554030164d0",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -126.25,
+          -106.13232,
+          -233.89
+        ],
+        "dimensions_mm": [
+          29.5,
+          15.099999999999994,
+          2.5
+        ],
+        "bed_contact_mm2": 181.23118776209998,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "N-2",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall传感器背板",
+      "bounds_mm": {
+        "min": [
+          160.49,
+          127.25,
+          84.1
+        ],
+        "max": [
+          162.99,
+          156.75,
+          99.20000000000002
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        7.340000000000001,
+        -0.0,
+        1.0,
+        -0.0,
+        -0.10000000000000009,
+        0.0,
+        -0.0,
+        1.0,
+        2.20323238031622,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P097",
+      "path": "AD-R30A16_HALL_KEEPER_S3:1",
+      "name": "HALL_KEEPER_S3",
+      "dimensions_mm": [
+        29.5,
+        15.1,
+        2.5
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P097.stl",
+      "sha256": "39cc9e3a212cacf7c9e55fe4d1cc6bc57c8101d85f392782fab40d19c913a08f",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P097.stl",
+      "source_sha256": "e53bb709ffc93f26d88dcd193d84ec3371079e403ee8146d91317aa05c2a9435",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -126.25,
+          -106.13232,
+          -353.89001
+        ],
+        "dimensions_mm": [
+          29.5,
+          15.099999999999994,
+          2.5
+        ],
+        "bed_contact_mm2": 181.23118776209998,
+        "steep_downward_area_above_first_layer_mm2": 0.0,
+        "within_240mm_square": true,
+        "height_mm": 2.5
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "N-3",
+      "description_en": "Hall sensor backing",
+      "description_zh": "Hall传感器背板",
+      "bounds_mm": {
+        "min": [
+          242.49,
+          127.25,
+          84.1
+        ],
+        "max": [
+          244.99,
+          156.75,
+          99.20000000000002
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        11.14,
+        -0.0,
+        1.0,
+        -0.0,
+        -0.10000000000000009,
+        0.0,
+        -0.0,
+        1.0,
+        2.20323238031622,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P101",
+      "path": "AD-R30A25_READER_FRAME_S1:1",
+      "name": "READER_FRAME_S1",
+      "dimensions_mm": [
+        60.0,
+        44.0,
+        11.8
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P101.stl",
+      "sha256": "e1b91a6e38d990ab0fec01358533920fc24114bfe65d7a7a613182e1d36d8f30",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P101.stl",
+      "source_sha256": "7827ec7b3937745c69c6a9bcea1fc8484a810ee9b58df7b316f343fa12f1abad",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -21.0,
+          50.0,
+          -93.28
+        ],
+        "dimensions_mm": [
+          60.0,
+          44.0,
+          11.799999999999997
+        ],
+        "bed_contact_mm2": 143.99999999999991,
+        "steep_downward_area_above_first_layer_mm2": 2028.804361113669,
+        "within_240mm_square": true,
+        "height_mm": 11.799999999999997
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "L-1",
+      "description_en": "Reader backing",
+      "description_zh": "读卡板背板",
+      "bounds_mm": {
+        "min": [
+          20.999999999999996,
+          93.28000000000002,
+          6.0
+        ],
+        "max": [
+          81.0,
+          105.07999999999998,
+          50.0
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P102",
+      "path": "AD-R30A25_READER_FRAME_S2:1",
+      "name": "READER_FRAME_S2",
+      "dimensions_mm": [
+        60.0,
+        44.0,
+        11.8
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P102.stl",
+      "sha256": "4761ec86ee449aadfde7befb9b1e065c53f5d6cfc2d8b483ba54f005c0a24654",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P102.stl",
+      "source_sha256": "fe182c3197bd989b2fc8cb41e13f63a6519c3c9db7ccefd2c7a3fc3cc51afffb",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -103.0,
+          -6.0,
+          79.0
+        ],
+        "dimensions_mm": [
+          60.0,
+          44.0,
+          11.799999999999997
+        ],
+        "bed_contact_mm2": 144.00000000000003,
+        "steep_downward_area_above_first_layer_mm2": 2026.3217335317954,
+        "within_240mm_square": true,
+        "height_mm": 11.799999999999997
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "L-2",
+      "description_en": "Reader backing",
+      "description_zh": "读卡板背板",
+      "bounds_mm": {
+        "min": [
+          103.0,
+          67.20000000000002,
+          5.9999999999999964
+        ],
+        "max": [
+          163.0,
+          79.00000000000001,
+          50.0
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P103",
+      "path": "AD-R30A25_READER_FRAME_S3:1",
+      "name": "READER_FRAME_S3",
+      "dimensions_mm": [
+        60.0,
+        44.0,
+        11.8
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P103.stl",
+      "sha256": "00b69729748e63bf2659c7c39cfd5dbd809396792bb0a86ee2b155e3889583d6",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P103.stl",
+      "source_sha256": "e47c7428e9c1f05ce33fdb79b733ccca4ef31ee330e50fc05870025b45d72728",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -165.0,
+          50.0,
+          -93.28
+        ],
+        "dimensions_mm": [
+          60.0,
+          44.0,
+          11.799999999999997
+        ],
+        "bed_contact_mm2": 143.99999999999991,
+        "steep_downward_area_above_first_layer_mm2": 2028.8043508508008,
+        "within_240mm_square": true,
+        "height_mm": 11.799999999999997
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "L-3",
+      "description_en": "Reader backing",
+      "description_zh": "读卡板背板",
+      "bounds_mm": {
+        "min": [
+          165.0,
+          93.28000000000002,
+          5.9999999999999964
+        ],
+        "max": [
+          225.0,
+          105.07999999999998,
+          50.0
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P124",
+      "path": "AD-R31_HALL_SHELF_1:1",
+      "name": "HALL_SHELF_1",
+      "dimensions_mm": [
+        42.0,
+        18.4,
+        9.9
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P124.stl",
+      "sha256": "eb0b5d343979ebcee10919796e5d0478e038e15e7ccd38ecd5cb00d273c3f630",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P124.stl",
+      "source_sha256": "23ec00f1758522cbcc11aa00615f6224170b192332b783ba3f10f6fcba297532",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -80.0,
+          -84.1,
+          -68.55
+        ],
+        "dimensions_mm": [
+          42.0,
+          18.400000000000006,
+          9.900000000000006
+        ],
+        "bed_contact_mm2": 159.7123458904001,
+        "steep_downward_area_above_first_layer_mm2": 155.74173098860012,
+        "within_240mm_square": true,
+        "height_mm": 9.900000000000006
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "P-1",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall托梁",
+      "bounds_mm": {
+        "min": [
+          68.55,
+          114.0,
+          84.09999999999998
+        ],
+        "max": [
+          78.45,
+          156.0,
+          102.5
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        -0.0,
+        -3.4,
+        0.0,
+        -0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P129",
+      "path": "AD-R31_HALL_SHELF_2:1",
+      "name": "HALL_SHELF_2",
+      "dimensions_mm": [
+        42.0,
+        18.4,
+        9.9
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P129.stl",
+      "sha256": "65f1bf71018a30dd441a064744e58379f7631207745b111e7fd76a5c07d2d30c",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P129.stl",
+      "source_sha256": "b71919d3774fd644135f18936b631e031dd501bd05f7521a22c71aae0ecb2fee",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -80.0,
+          -84.1,
+          -150.55
+        ],
+        "dimensions_mm": [
+          42.0,
+          18.400000000000006,
+          9.899999999999977
+        ],
+        "bed_contact_mm2": 159.7123458904001,
+        "steep_downward_area_above_first_layer_mm2": 155.74173098860012,
+        "within_240mm_square": true,
+        "height_mm": 9.899999999999977
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "P-2",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall托梁",
+      "bounds_mm": {
+        "min": [
+          150.55,
+          114.0,
+          84.09999999999998
+        ],
+        "max": [
+          160.45000000000002,
+          156.0,
+          102.5
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        -0.0,
+        -3.4,
+        0.0,
+        -0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P134",
+      "path": "AD-R31_HALL_SHELF_3:1",
+      "name": "HALL_SHELF_3",
+      "dimensions_mm": [
+        42.0,
+        18.4,
+        9.9
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P134.stl",
+      "sha256": "5cc14c123d3a7dc4c85fb8b730614eeb6896aeb12e657813094b588f25c38f50",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P134.stl",
+      "source_sha256": "166372c342c5f367ee960421ce251531e5adcc2e8f4882bdfe7853d2f4eec6e2",
+      "orientation": {
+        "matrix": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -80.0,
+          -84.1,
+          -232.55
+        ],
+        "dimensions_mm": [
+          42.0,
+          18.400000000000006,
+          9.899999999999977
+        ],
+        "bed_contact_mm2": 159.7123458904001,
+        "steep_downward_area_above_first_layer_mm2": 155.74173098860012,
+        "within_240mm_square": true,
+        "height_mm": 9.899999999999977
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "P-3",
+      "description_en": "Hall shelf",
+      "description_zh": "Hall托梁",
+      "bounds_mm": {
+        "min": [
+          232.54999999999998,
+          114.0,
+          84.09999999999998
+        ],
+        "max": [
+          242.45000000000002,
+          156.0,
+          102.5
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        -0.0,
+        -3.4,
+        0.0,
+        -0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P135",
+      "path": "AD-R31_NFC_GUIDE_1:1",
+      "name": "NFC_GUIDE_1",
+      "dimensions_mm": [
+        46.5,
+        50.5,
+        17.88
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P135.stl",
+      "sha256": "d973a834dc969929faba7d62719987233db7b7d65056ed19a9376677f8489826",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P135.stl",
+      "source_sha256": "eb715a587a13d05fbe9261043928c93198b50d5afed56efbdd34bcd909c3aa9b",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -22.0,
+          56.5,
+          -79.8
+        ],
+        "dimensions_mm": [
+          46.5,
+          50.5,
+          17.88000000000001
+        ],
+        "bed_contact_mm2": 48.0,
+        "steep_downward_area_above_first_layer_mm2": 1961.5422094787514,
+        "within_240mm_square": true,
+        "height_mm": 17.88000000000001
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "H-1",
+      "description_en": "NFC guide",
+      "description_zh": "NFC导轨",
+      "bounds_mm": {
+        "min": [
+          22.0,
+          79.80000000000001,
+          6.0
+        ],
+        "max": [
+          68.5,
+          97.68,
+          56.5
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P138",
+      "path": "AD-R31_NFC_GUIDE_2:1",
+      "name": "NFC_GUIDE_2",
+      "dimensions_mm": [
+        46.5,
+        50.5,
+        17.88
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P138.stl",
+      "sha256": "b85b2b5a28a437bd53f54fb79322bf585f8901f2c0e4d54ec39c100a4f77e63f",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P138.stl",
+      "source_sha256": "e9dc0f4d44ee62ef476ad265978261816b1cadd9a02fab9b9c83ac3f57b6fde1",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -104.0,
+          -6.0,
+          92.48
+        ],
+        "dimensions_mm": [
+          46.5,
+          50.5,
+          17.88000000000001
+        ],
+        "bed_contact_mm2": 48.0,
+        "steep_downward_area_above_first_layer_mm2": 1990.8661787113797,
+        "within_240mm_square": true,
+        "height_mm": 17.88000000000001
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "H-2",
+      "description_en": "NFC guide",
+      "description_zh": "NFC导轨",
+      "bounds_mm": {
+        "min": [
+          104.0,
+          74.6,
+          6.000000000000001
+        ],
+        "max": [
+          150.5,
+          92.48000000000002,
+          56.5
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    },
+    {
+      "id": "R31-P141",
+      "path": "AD-R31_NFC_GUIDE_3:1",
+      "name": "NFC_GUIDE_3",
+      "dimensions_mm": [
+        46.5,
+        50.5,
+        17.88
+      ],
+      "stl": "assemblies/R31-simple/manufacturing/A20-plate02-repair/stl/R31-P141.stl",
+      "sha256": "da472ddf8175c18b55d63caa214ca92202c892e5adf3a3b037242019087678fd",
+      "source_stl": "assemblies/R31-simple/evidence/A20/stl/R31-P141.stl",
+      "source_sha256": "1e9129c6ac58e458c427d1a46f744923453bfa5cb0205cec7417f985e500f7b9",
+      "orientation": {
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "translation_after_rotation_mm": [
+          -177.5,
+          56.5,
+          -79.8
+        ],
+        "dimensions_mm": [
+          46.5,
+          50.5,
+          17.88000000000001
+        ],
+        "bed_contact_mm2": 48.0,
+        "steep_downward_area_above_first_layer_mm2": 1961.542319764185,
+        "within_240mm_square": true,
+        "height_mm": 17.88000000000001
+      },
+      "brim_mm": 3,
+      "padding_mm": 5.8,
+      "quantity": 1,
+      "assembly_code": "H-3",
+      "description_en": "NFC guide",
+      "description_zh": "NFC导轨",
+      "bounds_mm": {
+        "min": [
+          177.5,
+          79.80000000000001,
+          6.000000000000001
+        ],
+        "max": [
+          224.0,
+          97.68,
+          56.5
+        ]
+      },
+      "assembly_to_source_cm": [
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "print_color": "Blue",
+      "fusion_appearance": "AD_blue"
+    }
+  ],
+  "plates": [
+    {
+      "parts": [
+        {
+          "id": "R31-P101",
+          "xy_mm": [
+            7.3,
+            35.8
+          ],
+          "rotate_90": true,
+          "reserved_rectangle_mm": [
+            1.5,
+            30,
+            55.6,
+            71.6
+          ]
+        },
+        {
+          "id": "R31-P102",
+          "xy_mm": [
+            7.3,
+            107.39999999999999
+          ],
+          "rotate_90": true,
+          "reserved_rectangle_mm": [
+            1.5,
+            101.6,
+            55.6,
+            71.6
+          ]
+        },
+        {
+          "id": "R31-P103",
+          "xy_mm": [
+            7.3,
+            179.0
+          ],
+          "rotate_90": true,
+          "reserved_rectangle_mm": [
+            1.5,
+            173.2,
+            55.6,
+            71.6
+          ]
+        },
+        {
+          "id": "R31-P135",
+          "xy_mm": [
+            62.9,
+            20.8
+          ],
+          "rotate_90": true,
+          "reserved_rectangle_mm": [
+            57.1,
+            15,
+            62.1,
+            58.1
+          ]
+        },
+        {
+          "id": "R31-P138",
+          "xy_mm": [
+            125.0,
+            20.8
+          ],
+          "rotate_90": true,
+          "reserved_rectangle_mm": [
+            119.2,
+            15,
+            62.1,
+            58.1
+          ]
+        },
+        {
+          "id": "R31-P141",
+          "xy_mm": [
+            187.10000000000002,
+            20.8
+          ],
+          "rotate_90": true,
+          "reserved_rectangle_mm": [
+            181.3,
+            15,
+            62.1,
+            58.1
+          ]
+        },
+        {
+          "id": "R31-P124",
+          "xy_mm": [
+            62.9,
+            78.89999999999999
+          ],
+          "rotate_90": true,
+          "reserved_rectangle_mm": [
+            57.1,
+            73.1,
+            30.0,
+            53.6
+          ]
+        },
+        {
+          "id": "R31-P129",
+          "xy_mm": [
+            62.9,
+            132.5
+          ],
+          "rotate_90": true,
+          "reserved_rectangle_mm": [
+            57.1,
+            126.69999999999999,
+            30.0,
+            53.6
+          ]
+        },
+        {
+          "id": "R31-P134",
+          "xy_mm": [
+            62.9,
+            186.1
+          ],
+          "rotate_90": true,
+          "reserved_rectangle_mm": [
+            57.1,
+            180.29999999999998,
+            30.0,
+            53.6
+          ]
+        },
+        {
+          "id": "R31-P095",
+          "xy_mm": [
+            92.89999999999999,
+            78.89999999999999
+          ],
+          "rotate_90": false,
+          "reserved_rectangle_mm": [
+            87.1,
+            73.1,
+            41.1,
+            26.7
+          ]
+        },
+        {
+          "id": "R31-P096",
+          "xy_mm": [
+            134.0,
+            78.89999999999999
+          ],
+          "rotate_90": false,
+          "reserved_rectangle_mm": [
+            128.2,
+            73.1,
+            41.1,
+            26.7
+          ]
+        },
+        {
+          "id": "R31-P097",
+          "xy_mm": [
+            175.1,
+            78.89999999999999
+          ],
+          "rotate_90": false,
+          "reserved_rectangle_mm": [
+            169.29999999999998,
+            73.1,
+            41.1,
+            26.7
+          ]
+        }
+      ],
+      "print_color": "Blue",
+      "winning_trial": 0,
+      "code": "Team17_R31-A20_Plate02_Blue_QTY1_X1C_PLA_04"
+    }
+  ],
+  "trials": [
+    {
+      "color": "Blue",
+      "trial": 0,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 1,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 2,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 3,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 4,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 5,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 6,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 7,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 8,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 9,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 10,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 11,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 12,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 13,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 14,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 15,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 16,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 17,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 18,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 19,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 20,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 21,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 22,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 23,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 24,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 25,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 26,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 27,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 28,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 29,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 30,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 31,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 32,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 33,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 34,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 35,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 36,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 37,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 38,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 39,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 40,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 41,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 42,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 43,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 44,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 45,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 46,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 47,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 48,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 49,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 50,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 51,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 52,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 53,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 54,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 55,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 56,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 57,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 58,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 59,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 60,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 61,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 62,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 63,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 64,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 65,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 66,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 67,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 68,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 69,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 70,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 71,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 72,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 73,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 74,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 75,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 76,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 77,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 78,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 79,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 80,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 81,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 82,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 83,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 84,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 85,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 86,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 87,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 88,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 89,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 90,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 91,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 92,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 93,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 94,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 95,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 96,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 97,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 98,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 99,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 100,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 101,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 102,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 103,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 104,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 105,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 106,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 107,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 108,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 109,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 110,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 111,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 112,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 113,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 114,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 115,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 116,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 117,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 118,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 119,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 120,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 121,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 122,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 123,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 124,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 125,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 126,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 127,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 128,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 129,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 130,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 131,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 132,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 133,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 134,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 135,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 136,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 137,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 138,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 139,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 140,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 141,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 142,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 143,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 144,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 145,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 146,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 147,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 148,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 149,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 150,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 151,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 152,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 153,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 154,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 155,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 156,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 157,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 158,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 159,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 160,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 161,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 162,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 163,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 164,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 165,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 166,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 167,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 168,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 169,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 170,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 171,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 172,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 173,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 174,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 175,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 176,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 177,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 178,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 179,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 180,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 181,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 182,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 183,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 184,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 185,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 186,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 187,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 188,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 189,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 190,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 191,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 192,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 193,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 194,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 195,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 196,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 197,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 198,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 199,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 200,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 201,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 202,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 203,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 204,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 205,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 206,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 207,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 208,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 209,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 210,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 211,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 212,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 213,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 214,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 215,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 216,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 217,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 218,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 219,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 220,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 221,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 222,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 223,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 224,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 225,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 226,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 227,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 228,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 229,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 230,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 231,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 232,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 233,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 234,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 235,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 236,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 237,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 238,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 239,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 240,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 241,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 242,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 243,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 244,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 245,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 246,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 247,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 248,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 249,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 250,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 251,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 252,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 253,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 254,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 255,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 256,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 257,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 258,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 259,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 260,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 261,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 262,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 263,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 264,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 265,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 266,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 267,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 268,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 269,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 270,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 271,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 272,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 273,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 274,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 275,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 276,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 277,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 278,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 279,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 280,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 281,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 282,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 283,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 284,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 285,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 286,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 287,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 288,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 289,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 290,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 291,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 292,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 293,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 294,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 295,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 296,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 297,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 298,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 299,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 300,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 301,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 302,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 303,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 304,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 305,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 306,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 307,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 308,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 309,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 310,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 311,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 312,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 313,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 314,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 315,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 316,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 317,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 318,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 319,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 320,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 321,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 322,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 323,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 324,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 325,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 326,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 327,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 328,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 329,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 330,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 331,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 332,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 333,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 334,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 335,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 336,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 337,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 338,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 339,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 340,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 341,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 342,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 343,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 344,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 345,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 346,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 347,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 348,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 349,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 350,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 351,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 352,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 353,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 354,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 355,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 356,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 357,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 358,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 359,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 360,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 361,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 362,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 363,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 364,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 365,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 366,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 367,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 368,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 369,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 370,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 371,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 372,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 373,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 374,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 375,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 376,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 377,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 378,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 379,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 380,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 381,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 382,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 383,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 384,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 385,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 386,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 387,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 388,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 389,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 390,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 391,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 392,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 393,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 394,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 395,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 396,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 397,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 398,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 399,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 400,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 401,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 402,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 403,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 404,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 405,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 406,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 407,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 408,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 409,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 410,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 411,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 412,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 413,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 414,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 415,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 416,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 417,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 418,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 419,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 420,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 421,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 422,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 423,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 424,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 425,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 426,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 427,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 428,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 429,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 430,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 431,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 432,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 433,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 434,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 435,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 436,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 437,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 438,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 439,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 440,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 441,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 442,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 443,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 444,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 445,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 446,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 447,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 448,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 449,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 450,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 451,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 452,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 453,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 454,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 455,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 456,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 457,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 458,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 459,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 460,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 461,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 462,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 463,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 464,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 465,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 466,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 467,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 468,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 469,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 470,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 471,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 472,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 473,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 474,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 475,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 476,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 477,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 478,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 479,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 480,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 481,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 482,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 483,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 484,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 485,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 486,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 487,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 488,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 489,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 490,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 491,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 492,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 493,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 494,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 495,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 496,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 497,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 498,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 499,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 500,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 501,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 502,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 503,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 504,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 505,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 506,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 507,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 508,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 509,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 510,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 511,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 512,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 513,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 514,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 515,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 516,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 517,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 518,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 519,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 520,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 521,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 522,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 523,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 524,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 525,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 526,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 527,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 528,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 529,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 530,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 531,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 532,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 533,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 534,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 535,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 536,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 537,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 538,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 539,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 540,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 541,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 542,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 543,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 544,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 545,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 546,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 547,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 548,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 549,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 550,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 551,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 552,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 553,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 554,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 555,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 556,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 557,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 558,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 559,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 560,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 561,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 562,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 563,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 564,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 565,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 566,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 567,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 568,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 569,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 570,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 571,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 572,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 573,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 574,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 575,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 576,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 577,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 578,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 579,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 580,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 581,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 582,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 583,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 584,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 585,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 586,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 587,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 588,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 589,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 590,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 591,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 592,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 593,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 594,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 595,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 596,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 597,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 598,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    },
+    {
+      "color": "Blue",
+      "trial": 599,
+      "plate_count": 1,
+      "sum_max_heights_mm": 17.88
+    }
+  ],
+  "packing": "Only twelve repaired mounts from plate02 are repacked; plates01/03/04/05 remain unchanged. Maximal free rectangles, 600 deterministic trials; no global optimum claimed.",
+  "bounds_policy": "X1.5..254.5 Y15..252.5 excluding X<20,Y<30. Non-leaf 3.5mm margin includes 3mm brim; support-bearing C/H/L/N/P/R use 5.8mm to contain support brims. Leaf margin 1.1mm, no brim.",
+  "physical_validation": false
+}

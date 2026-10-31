@@ -1,0 +1,141 @@
+{
+  "changed_components": [
+    "AD-R31_NFC_GUIDE_1",
+    "AD-R30A25_READER_FRAME_S1",
+    "AD-R31_NFC_GUIDE_2",
+    "AD-R30A25_READER_FRAME_S2",
+    "AD-R31_NFC_GUIDE_3",
+    "AD-R30A25_READER_FRAME_S3",
+    "AD-R31_HALL_SHELF_1",
+    "AD-R31_A15_HALL1_CLAMP_130",
+    "AD-R31_A15_HALL1_CLAMP_154",
+    "AD-R30A16_HALL_KEEPER_S1",
+    "AD-R31_HALL_SHELF_2",
+    "AD-R31_A15_HALL2_CLAMP_130",
+    "AD-R31_A15_HALL2_CLAMP_154",
+    "AD-R30A16_HALL_KEEPER_S2",
+    "AD-R31_HALL_SHELF_3",
+    "AD-R31_A15_HALL3_CLAMP_130",
+    "AD-R31_A15_HALL3_CLAMP_154",
+    "AD-R30A16_HALL_KEEPER_S3"
+  ],
+  "reprint_codes": [
+    "H-1",
+    "H-2",
+    "H-3",
+    "L-1",
+    "L-2",
+    "L-3",
+    "N-1",
+    "N-2",
+    "N-3",
+    "P-1",
+    "P-2",
+    "P-3"
+  ],
+  "reuse_plate02_codes": [
+    "D-3",
+    "E-3",
+    "R-1"
+  ],
+  "nfc": [
+    {
+      "slot": 1,
+      "rib_heights_mm": [
+        3.5,
+        5
+      ],
+      "rib_total_depth_mm": 4.4,
+      "old_arm_section_mm": [
+        2,
+        2
+      ],
+      "new_arm_sections_mm": [
+        [
+          4.4,
+          3.5
+        ],
+        [
+          4.4,
+          5
+        ]
+      ],
+      "rear_header_opening_mm": [
+        18,
+        26,
+        3.2
+      ],
+      "pins_and_holes_unchanged": true,
+      "base_foot_datums_unchanged": true
+    },
+    {
+      "slot": 2,
+      "rib_heights_mm": [
+        3.5,
+        5
+      ],
+      "rib_total_depth_mm": 4.4,
+      "old_arm_section_mm": [
+        2,
+        2
+      ],
+      "new_arm_sections_mm": [
+        [
+          4.4,
+          3.5
+        ],
+        [
+          4.4,
+          5
+        ]
+      ],
+      "rear_header_opening_mm": [
+        18,
+        26,
+        3.2
+      ],
+      "pins_and_holes_unchanged": true,
+      "base_foot_datums_unchanged": true
+    },
+    {
+      "slot": 3,
+      "rib_heights_mm": [
+        3.5,
+        5
+      ],
+      "rib_total_depth_mm": 4.4,
+      "old_arm_section_mm": [
+        2,
+        2
+      ],
+      "new_arm_sections_mm": [
+        [
+          4.4,
+          3.5
+        ],
+        [
+          4.4,
+          5
+        ]
+      ],
+      "rear_header_opening_mm": [
+        18,
+        26,
+        3.2
+      ],
+      "pins_and_holes_unchanged": true,
+      "base_foot_datums_unchanged": true
+    }
+  ],
+  "Hall_clamp_screws": "Existing M2x8: head outside at X80.99 + station offset; pilot engagement 3.95mm",
+  "Hall_board_and_magnet_unchanged": true,
+  "all_other_native_solids_unchanged": true,
+  "ffc_meshes_unchanged": true,
+  "frozen_plates": [
+    1,
+    3,
+    4,
+    5
+  ],
+  "physical_validation": false
+}
