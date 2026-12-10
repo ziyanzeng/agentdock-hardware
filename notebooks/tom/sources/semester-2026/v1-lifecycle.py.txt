@@ -1,0 +1,32 @@
+"""Per-session lifecycle state; an outstanding question takes precedence over Stop."""
+from datetime import datetime, timezone
+
+EVENTS = {'turn_start', 'turn_stop', 'turn_interrupt', 'input_open', 'input_close', 'text_question'}
+DIGITS = {'stopped': 0, 'running': 2, 'waiting_input': 4}
+
+
+def transition(previous, sid, event, turn_id='', input_id=''):
+    value = dict(previous or {})
+    pending = dict(value.get('pending_inputs', {}))
+    if event == 'turn_start':
+        pending = {}
+        value.update(turn_id=turn_id, phase='running')
+    elif turn_id and value.get('turn_id') and turn_id != value['turn_id']:
+        return value
+    elif event in ('input_open', 'text_question'):
+        pending[input_id or 'text-question'] = 'dialog' if event == 'input_open' else 'text'
+        value.setdefault('phase', 'running')
+        value.setdefault('turn_id', turn_id)
+    elif event == 'input_close':
+        pending.pop(input_id, None)
+    elif event == 'turn_stop':
+        value['phase'] = 'stopped'
+    elif event == 'turn_interrupt':
+        pending = {}
+        value['phase'] = 'stopped'
+    else:
+        raise ValueError('Unknown lifecycle event.')
+    status = 'waiting_input' if pending else value.get('phase', 'stopped')
+    value.update(session_id=sid, status=status, digit=DIGITS[status], pending_inputs=pending,
+                 reported_at=datetime.now(timezone.utc).isoformat(), source='codex_hook', last_event=event)
+    return value

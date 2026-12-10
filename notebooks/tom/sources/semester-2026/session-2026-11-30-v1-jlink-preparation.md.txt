@@ -1,0 +1,93 @@
+# V1 J-Link discovery and STM32CubeIDE preparation
+
+[中文](2026-11-30-v1-jlink-preparation.zh-CN.md)
+
+- Event and record date: 2026-11-30, America/New_York (session date).
+- Contributions: Tom connected the boards and reported TA inspection; Codex inspected photos, enumerated probes, checked firmware and configured the IDE through computer use.
+- Evidence: user report, photo inspection, software enumeration and configuration. No target programming or physical acceptance.
+
+## Starting condition
+
+Tom reports that the TA identified a poor joint at U5's upper-left lead, that the 3.3 V supply is now normal, and that another supply reading is approximately 4.6 V. The exact 4.6 V measurement node and a new numerical TP3–TP4 reading were not supplied. D2 remains off. These reports supersede the prior low-rail observation only as reported physical status; repair details and rail stability were not independently verified.
+
+## Work completed
+
+- Photos IMG_7767.HEIC and IMG_7768.HEIC identify the donor as Nordic nRF52840-DK, PCA10056 revision 3.0.3, and the target as AgentDock V0.1.0b.
+- Initial macOS System Information UI showed three USB buses without attached devices. After Tom enabled the donor's power/default mode, STM32CubeProgrammer 2.23.0 listed J-Link serial **1050236830**, matching the donor label. It listed no ST-Link or STM32 DFU device. The observed USB serial ports belong to J-Link, not proven V1 firmware.
+- `tools/v1_firmware.py verify` passed for `v1-bringup-0.1.0`, build `f9e265adbd5563f6`. HEX SHA-256: `9bfa23d40a176f9f91cb0fc84c4abcf5e231457bf9e67d821371791522eacdff`.
+- Through STM32CubeIDE GUI, imported the checked ELF into `../stm32workspace-v1-bringup`, selected STM32G431RBTx, SEGGER J-Link, SWD, 100 kHz, serial 1050236830, then saved without launching. Reset strategy remains Type 0: Normal; connection/backup/verification workflow is still pending.
+- Native V1 PCB confirms J1 order 1=3V3_LOGIC, 2=SWDIO, 3=SWCLK, 4=GND, 5=NRST. With USB-C at the top, pin 1 is the upper end of J1.
+
+## Wiring proposal and open gates
+
+With both boards unpowered, proposed signal mapping is J1.1 to Nordic P20.3 (SWD SEL / SWD1_VTG), J1.2 to P20.4 (SWD IO), J1.3 to P20.5 (SWD CLK), J1.4 to donor GND, and J1.5 to P20.7 (RESET). Do not join supply outputs. P20.3 is external-target selection, not a power output or proof of measured target voltage. Wiring/photo review and I/O-voltage compatibility remain pending before powered target access.
+
+Nordic documents external Nordic targets for this onboard probe and matching I/O supply voltages (typically 3 V on the DK via USB). Support for the STM32G431 is not established by USB enumeration. No device-ID read, Flash backup, erase, program, target reset or motor command has occurred. A J-Link Commander identity attempt timed out; a later probe-open attempt failed. Neither establishes STM32 incompatibility. All Commander sessions were closed.
+
+Next: inspect the completed harness, qualify the probe/target connection, verify the actual STM32 identity and save original Flash/options before any download. If this Nordic probe rejects STM32, use a compatible ST-Link/Nucleo or unrestricted J-Link.
+
+## Sources
+
+### Harness photo follow-up, 2026-11-30
+
+IMG_7769.HEIC appears consistent with the proposed harness: green J1.1 to SWD SEL, red J1.2 to SWD IO, yellow J1.3 to SWD CLK, purple J1.4 to GND, brown J1.5 to RESET. Connector contact and continuity cannot be certified from this photo. USB plugs are visible at both boards, but a new STM32CubeProgrammer enumeration found no J-Link, ST-Link or DFU device. Asked Tom to reconnect the Mac ends and confirm Nordic power ON/default mode; no target connection was attempted.
+
+- User photos: `/Users/tomzeng/Downloads/IMG_7767.HEIC`, `/Users/tomzeng/Downloads/IMG_7768.HEIC`.
+- [V1 interfaces](../../docs/interfaces.md), native `pcb/agentslot_g431.kicad_pcb`.
+- [Nordic P20 pinout](https://docs.nordicsemi.com/r/bundle/ug_nrf52840_dk/page/ug/dk/ext_programming_support_p20.html).
+- [Nordic external-target support](https://docs.nordicsemi.com/r/bundle/ug_nrf52840_dk/page/ug/dk/hw_debug_out_segger53.html).
+- [STM32CubeProgrammer J-Link support](https://kb.segger.com/STM32CubeProgrammer).
+
+## Same-day follow-up: programmed V1 and USB diagnostics
+
+This follow-up supersedes the earlier pending-programming state above. Tom reconnected both USB cables and confirmed donor power. Codex performed target access, backup, programming and passive diagnostics. No motor/NFC load was enabled.
+
+- The Nordic onboard J-Link **did connect to this STM32** over SWD at 100 kHz. Target IDCODE `0x20036468` (device `0x468`), 128 KB Flash, UID `0044003930364B1832323833`. The probe reported 3.300 V; this is not a fresh multimeter measurement of the target rail.
+- Saved all 128 KB of original Flash and 20 bytes of option registers before programming. Original Flash was entirely `0xFF`, SHA-256 `b5a41c3758763bbec72769fab4a2533bf2db0b6312d93d25a695f9e4b9e02260`. Read protection was level 0; no option bytes were changed.
+- CubeIDE repeatedly exited when opening Debug Configurations, so its saved GUI configuration was retained and the bundled **STM32CubeProgrammer CLI 2.23.0** performed the download through J-Link, connect-under-reset, 100 kHz. The checked HEX was written and the tool printed **Download verified successfully**. Its process exited with signal 11 at the subsequent MCU-reset stage; the entire CLI invocation is not recorded as a clean success.
+- Independently halted the CPU with J-Link Commander 9.42 and read back Flash. **All 26,368 HEX-defined bytes matched**, then the CPU was resumed. Readback SHA-256 `4187b84fe89a3bc654d0856d4fd9e43fb029eba98a9bb69bf9b0746eeab87c09`. A preliminary BIN comparison differed at omitted alignment padding, and a running-CPU readback returned invalid data. These preliminary attempts are retained but superseded by `independent-readback-halted.json`; neither establishes a Flash defect.
+- V1 enumerated as **AgentDock V1 Bring-up**, VID:PID `0483:5740`, `/dev/cu.usbmodem1101`. USB `info` reported firmware `v1-bringup-0.1.0`, build `f9e265adbd5563f6`, and the same UID. A later response after SWD readback reported uptime 335,917 ms, with both load commands off and no motion.
+- Passive self-test: identity **PASS**, USB handshake **PASS**, fault input **PASS**, **VBUS digital FAIL**. Firmware reports `vbus_present=false`, `fault_active=false`, `hall_raw=[1,1,1]`, `armed=false`. Rail voltage, current/temperature, protection, connector continuity, motion, magnetic Hall response and NFC tags remain **NOT_TESTED**.
+- SWD read of GPIOA confirmed MODER `0x2BFDFD40` (PA15 input), IDR `0x00004007` (PA15 low). Native V1 connects PA15 to U13.4. U13 is SN74LVC1G17DBVT; input divider R45=47 kΩ from `5V_PROTECTED`, R46=150 kΩ to ground. This isolates the observed symptom to the input state, without establishing a component or solder fault. Do not bypass the firmware interlock; next powered diagnosis should check the divider/buffer path.
+
+Local raw evidence: `../outputs/v1-bringup-mac-2026-11-30/` from the hardware repository root, especially `session-result.json`, `program-verify-reset.txt`, `independent-readback-halted.json`, `jlink-readback-halted.log`, `usb-info.jsonl`, and `usb-selftest.jsonl`. The directory is workspace-local and is not an uploaded team artifact. The installed image is bring-up firmware, not completed calibrated flip-clock or NFC tag-reading application firmware.
+
+### One-slot wiring handoff from IMG_7770
+
+Unplug **both** USB cables before changing wires. Mainboard component face toward the viewer, USB-C at the top: J6/NFC1 is on the left (pins 1–8 top to bottom), J3/MOTOR1 on the right (pins 1–6 top to bottom), J9/HALL1 at the bottom left (pins 1–3 left to right). Use 17 female-to-female jumpers for the three modules; leave the SWD harness unchanged.
+
+| V1 connector | Module destination |
+|---|---|
+| J6.1 / J6.2 | RC522 `3.3V` / `GND` |
+| J6.3 / J6.4 / J6.5 | RC522 `SCK` / `MOSI` / `MISO` |
+| J6.6 / J6.7 / J6.8 | RC522 `SDA` (SPI CS) / `RST` / `IRQ` |
+| J3.1 / J3.2 / J3.3 / J3.4 | ULN2003 `IN1` / `IN2` / `IN3` / `IN4` |
+| J3.5 / J3.6 | ULN2003 marked supply `+` / `−` (GND) |
+| J9.1 / J9.2 / J9.3 | Hall small-board J1.1 `3V3` / J1.2 `GND` / J1.3 `OUT` |
+
+Hall head orientation: component face visible, sensor at the top and three-pin connector at the bottom; connector order is left=1, middle=2, right=3. The RC522 connector order is different from V1: cross-wire by labels, never supply it with 5 V. Keep the motor's original five-wire plug in the ULN2003 white socket. Use the two supply pins marked +/−, leave the adjacent fitted jumper unchanged, and do not use IN5–IN7. Physical continuity and the jumper function remain unmeasured; unclear supply markings must be resolved before applying power. The driver board's 5–12 V print does not authorize 12 V for the project's 5 V motor.
+
+Next: review the assembled harness, check Hall input response with a magnet, resolve VBUS detection, then qualify switched rails and run bounded single-motor and NFC register tests. None of those peripheral tests has yet occurred.
+
+### Harness photo review: IMG_7771–7774
+
+Tom supplied four photographs after wiring the modules. This is a visual review, not a continuity or powered peripheral test.
+
+- J6 pins 1–8 appear gray, white, black, brown, red, green, orange, yellow. RC522 endpoints in IMG_7772 match: 3.3V=gray, GND=white, SCK=black, MOSI=brown, MISO=red, SDA=green, RST=orange, IRQ=yellow. No visible pin-order mismatch.
+- J3 pins 1–6 appear blue, purple, black, white, gray, white. IMG_7774 appears consistent with IN1–4=blue/purple/black/white and supply +=gray, −=white; the two light supply leads and crossing wires limit tracing confidence. Motor plug and adjacent power jumper remain fitted.
+- J9 is orange/blue/purple from pin 1 to pin 3. The small Hall board's connector obscures its pad numbering in IMG_7773. Ask Tom to orient its component face toward the viewer, sensor at the top and header at the bottom, and confirm orange/blue/purple from left to right before reconnecting USB.
+- No new powered test, load enable, movement or NFC transaction was performed during this photo review. The previously observed VBUS-detection failure remains unresolved.
+
+### Reconnected peripheral harness: passive USB observation
+
+After Tom confirmed USB reconnection, V1 enumerated with the same UID and firmware. USB info plus 15 seconds/30 status samples completed without an observed MCU reset or active fault input. `vbus_present` remained false; Hall inputs were `[0,1,1]` throughout the sampled interval, unlike the earlier disconnected-head `[1,1,1]`. This is not a validated magnetic response. Both load commands stayed off.
+
+Tom explicitly deferred Hall testing and prioritized the motor and NFC modules. Their firmware commands require VBUS detection high, so no arm or load command was issued. Requested one physical measurement: DC voltage at the left pad of horizontal R46 relative to TP4, viewing the component face with USB-C up. Native PCB confirms R46.1=`VBUS_DIV`, connected to U13.2; result pending. Evidence: `peripherals-connected-info.jsonl`, `peripherals-connected-watch.jsonl`, `peripherals-connected-result.json` in the session output directory.
+
+### Requested motor/NFC attempt without a multimeter
+
+Tom reported no multimeter available and requested a motor attempt followed by a tag test. Sent `motor` (slot 1, 16 half-steps, 20 ms, direction +1) and `nfc_probe` (slot 1) through the existing USB protocol. Both returned `supply_or_usb_not_ready`. These were unarmed requests to the existing gated command path: no `power_checked=true` assertion, arm command, motor movement or NFC supply enable occurred. Follow-up status and STOP acknowledgement confirmed both load commands off. This is a command rejection record, not a failed powered motor or RF test. Raw exchange: `requested-motor-nfc-attempt.jsonl`.
+
+Performed an additional electrical-input diagnostic through J-Link, with the CPU halted and both loads off. Confirmed PA15 was an input with no pull; GPIOA PUPDR=`0x24000000`, IDR=`0x00004006`. Temporarily selected PA15 weak pull-up (PUPDR=`0x64000000`), then pull-down (`0xA4000000`), waiting 10 ms for each sample. **PA15 stayed low in both cases.** Restored PUPDR=`0x24000000` and read it back before resuming the CPU; GPIOB ODR remained zero. No firmware executed with the temporary bias settings. This argues against a freely floating PA15 input but does not identify whether U13, its supply/divider, soldering or a short is responsible. It is not a voltage measurement. The earlier running-CPU GPIO read returned unusable all-zero configuration data and was superseded by halted reads.
+
+Evidence: `vbus-input-halted-baseline.log` and `vbus-input-bias-check.log`. Recheck U13 supply/input/output and R45/R46 with a meter/TA before attempting loaded operation. Source inspection also confirms the installed V1 firmware only implements `nfc_probe` with RF disabled; it has **no NFC UID/tag-reading command**. A V1-compatible tag-read implementation remains a separate missing software requirement; the breadboard image targets different pins/MCU package and must not be flashed onto V1 as a substitute. Hall testing remains deferred at Tom's request.

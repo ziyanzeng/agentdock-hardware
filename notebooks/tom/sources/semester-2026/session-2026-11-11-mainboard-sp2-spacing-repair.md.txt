@@ -1,0 +1,63 @@
+# 2026-11-11 — Mainboard SP2 copper-spacing repair
+
+[中文](2026-11-11-mainboard-sp2-spacing-repair.zh-CN.md) · [Notebook](README.md)
+
+- Event and recording date: 2026-11-11, America/Chicago.
+- Contributions: Tom authorized repair and a check of every mainboard copper layer. Codex performed native edits, KiCad computer-use reload/refill/DRC, final-Gerber geometric checks and local packaging.
+- Evidence class: implementation, geometric calculation and software verification. No physical validation, external upload, order or supplier acceptance.
+
+## Result and files
+
+SP2 replaces SP1 for the spacing repair. The four verified copper Gerbers and seven unchanged manufacturing layers/drill files are packaged as `submissions/Team17_Mainboard_v0.2.0-SP2_Gerber_Drill.zip`. The archive contains exactly 11 root-level Gerber/Excellon files, with Team17, SP2 and purpose in each filename. No reports, explanatory files, job file or source files are included.
+
+Native authority is `pcb/r31/mainboard/mainboard.kicad_pcb`; its project file sets a 0.15 mm global minimum clearance while retaining the existing 0.20 mm netclasses. Existing tracks/vias, all 116 footprints, pad geometry/nets, drill locations, original drawings and zone outlines/parameters are unchanged. The repair adds 136 net-assigned filled copper polygons across L1/L2/L3/L4: 95/15/12/14. This is a polygon count, not a count of distinct defects. The same-net slits and acute/deep recesses are eliminated by joining appropriate same-net copper. Existing unrelated work is preserved.
+
+## Verification
+
+The actual final Gerbers were re-parsed, including all pours and new copper polygons. Cross-layer projection is not treated as spacing: clearance is evaluated within each copper layer.
+
+| Layer | Different-net pairs considered | Minimum different-net copper gap | Unresolved sub-0.25 mm same-net gaps/recesses | Sub-0.15 mm copper-neck topology findings |
+| --- | ---: | ---: | ---: | ---: |
+| F.Cu / L1 | 3741 | 0.150 mm | 0 | 0 |
+| GND / L2 | 2485 | 0.150 mm | 0 | 0 |
+| Power_Signals / L3 | 2485 | 0.150 mm | 0 | 0 |
+| B.Cu / L4 | 2485 | 0.150 mm | 0 | 0 |
+
+- All 11,196 different-net pairs are covered: distant pairs are excluded using a bounding-box lower bound; 5,658 near pairs receive complete polygon-distance calculations. All nearby disconnected same-net copper components are also tested.
+- All 1,604 native positive-distance pad/track/via candidates below 0.25 mm were enumerated. The 455 applicable cross-sections (same net below 0.25 mm or different net below 0.15 mm) are covered/merged in final artwork; no unfilled applicable cross-section remains. Exact positive object distances alone are not called manufacturing defects when other same-net copper covers them.
+- Every net's complete boundary is screened with a 0.25 mm circular probe. Opposing contacts and acute/deep recesses are checked separately from ordinary connected corners. Curve approximation is 0.00001 mm, distance comparison tolerance 0.00002 mm; the recess screen disregards features thinner than 0.004 mm and classifies ordinary connected corners by contact path/chord ratio at most 1.5. These stated numerical/classification limits mean this is not an unlimited-resolution supplier CAM certificate.
+- A separate 0.15 mm copper-width erosion/topology check found four narrow new connections during iteration. They were widened, then clipped to retain at least approximately 0.201 mm clearance to other existing copper. All spacing, width and electrical checks were rerun after that final change; no width topology candidates remain. Native routed track width is unchanged, minimum 0.25 mm.
+- KiCad 10.0.6 final DRC with schematic parity: **0 errors, 3 warnings, 0 unconnected, 0 parity issues**. Strict CLI exit is 5 because warnings remain. The warnings are the existing `/5V_PROTECTED` and `/I2C3_SDA` track endpoints off via center and U5 through-hole/SMD metadata mismatch. No findings were excluded to obtain the result.
+- Excluding timestamps, only four copper Gerbers differ from SP1. Both drill files, both masks, both silkscreens and board outline match SP1. Slot drills retain the original G85 encoding.
+- The archive contents exactly match checked exports, and the promoted native source exactly matches the checked work copy. Original SP1 archive remains available as historical evidence.
+
+![Actual Gerber before/after](../../../outputs/pcb-spacing-sp2-2026-11-11/SP2-spacing-before-after.png)
+
+## Evidence and hashes
+
+Evidence directory: `../../../outputs/pcb-spacing-sp2-2026-11-11/`. Key files are `release-check/all-layer-spacing-audit.json`, `release-drc.json`, `native-invariants.json`, `export-delta.json`, `native-copper-patches.json`, `created-patch-objects.json` and `upload-manifest.json`; analysis/repair scripts and each intermediate audit are retained there.
+
+- PCB SHA-256: `6b2043d5f244abc19fabe5982aee8b54a5204893cba93e4f286416d2bc2c2e3b`.
+- ZIP SHA-256: `3abbc04c58de600a806879dd10a4c80bc99f19d582b9efaabb44ce3bf69503c0`.
+- Final DRC SHA-256: `7b2e673711041e1b53f80d3ebcd18a860c018acd2e4112984277d9a222358bc4`.
+- Final all-layer audit SHA-256: `e4a6eb0f1815882c2237e45f1eb50c9e1ba3de07176f21be9dce07c210a823ba`.
+
+## Scope and next gate
+
+This completes the authorized local spacing repair and the specified full-board checks. Supplier CAM review is still pending; the result does not assert fabrication approval or physical hardware validation. This entry supersedes the uncorrected SP1 spacing outcome in the [re-audit](2026-11-11-mainboard-sp1-spacing-reaudit.md).
+
+The supplier screenshot states 0.15/0.15 mm; [JLCPCB's capability table](https://jlcpcb.com/capabilities/pcb-capabilities) separately lists 0.25 mm same-net track spacing (checked 2026-11-11). KiCad's distinction between electrical and physical clearance is documented in the [KiCad 10 PCB manual](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#custom_design_rules).
+
+## Repository consistency check
+
+`python3 tools/hw.py check` returned 1: legacy generated status documents/evidence are stale and historical SP1/R31 archive links are broken. These repository-wide bookkeeping findings were retained rather than presenting that command as passed. The scoped SP2 native/DRC/Gerber checks above pass. `git diff --check` passed for the edited tracked files. The promoted authority was also reopened in KiCad and GUI DRC confirmed only the three listed warnings, zero unconnected items and zero ignored tests; CLI separately checked schematic parity.
+
+## 2026-11-11 follow-up: electrical equivalence of copper merges
+
+Tom requested explicit confirmation that the repair did not merge unrelated circuits. A new independent comparison extracted connectivity from net-blind SP1/SP2 Gerber copper, connected layers through the unchanged 367 plated vias and plated component pads, and compared all 414 pad terminals. Both boards have 88 terminal-connected copper groups. All **85,491 pad-pair connectivity relations are identical**, with zero cross-net shorts. All **136 new copper polygons** contact original copper of their assigned net and no original copper of another net. A check of **3,073 within-component pad pairs on different nets** found no copper bypass across a device.
+
+Explicitly confirmed separate: USB D+/D−; VBUS_RAW/VBUS_IDEAL; VBUS_IDEAL/5V_PROTECTED; 5V_PROTECTED/5V_MOTOR; 3V3_LOGIC/switched NFC rail; and all three Hall RAW/filtered-side nets. Existing tracks, pads, footprints, drill geometry and component values were unchanged. The net-blind graph uses a 0.00002 mm geometric buffer only to close numerical seams; unchanged plated barrels are modeled as layer connections.
+
+This establishes preserved DC wiring topology and no erroneous cross-net merge or component bypass. It does not establish unchanged analog parasitics, USB signal integrity, thermal behavior or actual powered functionality. Those require their own analysis or measurements; no such tests were performed in this follow-up.
+
+Evidence: `../../../outputs/pcb-spacing-sp2-2026-11-11/electrical-equivalence.json` (SHA-256 `f98781b203f267cd03938b4d0ae72c0c682e189af3dddd436e461e7f77065c72`), `connectivity-terminals.json`, and their generating scripts. Current native board and delivery ZIP were rehashed and remain identical to the recorded SP2 release. No design or archive changes were made in this follow-up.

@@ -1,0 +1,19 @@
+# R32-F01 original one-module flipclock review
+
+[中文](2026-11-19-r32-f01-original-flip.zh-CN.md)
+
+- Event / recording date: 2026-11-19, America/Chicago; same-day user review and CAD work.
+- Contributions: Tom requested the source-faithful isolated module, retained 35 mm leaf width, challenged shaft/gear mounting, and requested removal of the original wheel detent. Codex authored the model changes and digital checks. No physical work, attendance or hours are inferred.
+- Evidence: user decisions, CAD implementation, geometry and mesh checks; no physical acceptance.
+
+The independent [R32-F01 candidate](../../cad/prototypes/R32-F01-original-flip/README.md) starts from the registry-selected A05B native copy but replaces its contents with a single module based on the recovered Printables 69603 source. The original body width and ten leaves remain 1:1. The separate crank-stopper detent is omitted by explicit request; upper/lower leaf stops remain. Frame and crank receive additive mounting/drive geometry, with zero removed source material for the retained parts.
+
+The imported motor output shaft and pinion bore axes coincide numerically. Measured shaft diameter/across-flat dimensions are 5/3 mm; the pinion is 5.3/3.2 mm. The keeper gap is 0.45 mm. Motor ears have two actual seat contacts and visible M3 screw/nut envelopes. A 20/60-tooth 3:1 gear pair is fused to the source crank and uses the original connector into the drum. PCB and simple Hall mounting are included.
+
+Checks found and resolved external envelope conflicts by rigidly raising the original mechanism 10 mm and shifting it right 0.5 mm, extending the added mounts while keeping floor-peg centers fixed. Final static comparison with the preserved A05B enclosure/NFC/neighbors reports only intended floor-rib contact. A conservative full free-leaf swept cylinder has no intersection with retained device components. The 241 exported gear-section samples have no overlap; this does not establish required torque or flip timing.
+
+All 18 exported part meshes are watertight after a recorded 0.00002 mm seam-vertex weld where binary STL rounding required it. DfAM facts and orientations are recorded. The pinion sampled p05 thickness (~1.177 mm) remains below generic 1.2 mm supported-wall guidance; no strength claim is made. Source details are retained instead of silently thickened. No new G-code, print job or whole-device replacement was produced.
+
+Primary evidence: `cad/prototypes/R32-F01-original-flip/evidence/` (source provenance, digital preservation, shaft extraction, exported gear sections, native context, DfAM, export hashes). The independent native file is `native/AgentDock_R32_F01_Original_Flip_Only_TRIAL.f3d`; local/cloud status is recorded separately. GitHub push is not authorized this turn.
+
+Next physical work: dry assembly, free manual full rotation, pinion retention and mesh check, low-speed 36-degree output advances, Hall homing and repeated flip tests. Hall provides a home reference, not mechanical holding. Detent removal does not certify motor temperature or stall protection.

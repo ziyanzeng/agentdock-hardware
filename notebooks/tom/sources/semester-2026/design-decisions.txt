@@ -1,0 +1,49 @@
+## Decisions and corrections that change the report
+
+| Date / source chat | Decisive record | Reporting implication |
+|---|---|---|
+| Aug–Sep, `01a04597-b65c-7850-86ca-4abd22fe67d7` | User described difficulty monitoring concurrent Codex/CPM projects and proposed tangible project cards and mechanical attention cues. Early toaster-style lifting concept evolved into flipclock. | Motivation is attention/state awareness, not a measured productivity benefit. Physical peripheral supports native agent platforms; it does not replace them. |
+| Sep 14–18, `01a0a1b9-5bdf-7b80-9f6d-a2f60a0cb39f` | User separates native agent execution, ASM project/state management, and device/control layer. NFC carries metadata/key and immutable context head, not full context. Fixed three slots; modular expansion deferred; five-color distant state recognition. | Restore proposal H1–H3 as original targets. Do not reduce those targets to the one-slot demo or present whole agent contexts as stored on NFC. |
+| Sep 14, `01a09ca6-8be1-7970-a3f1-7106fa830d86`; Sep 22, `01a0ca89-8769-7051-b5a0-76e0bfb10f20` | ASM forked from CPM source baseline; unrelated daily-planning features removed. Later authorized repository history reset created new root after backup. | Explain ASM provenance and scope. An early software demo/simulator is not hardware integration. Repository history alone may not retain all early design work. |
+| Oct 2, `01a0fec9-5e31-7813-8c4c-b4b104bd9d28` | User corrected budget to eight hours/week/person, twelve weeks, three people; school-owned printers mean consumed filament cost rather than commercial print-service pricing. | 288 hours is an **estimated labor-budget assumption**, not actual recorded hours. Preserve distinction between engineering replacement cost and cash paid. |
+| Oct 2, same chat | Old revised plan assigned Ziyan code/PCB, Achintya firmware/drivers and physical print execution, Kevin assembly/soldering/CAD; joint integration. | This is planned ownership and later changed. Do not use it as final contribution certification. |
+| Oct 5–6, `01a10dab-151f-7af2-b331-21550742943e` | User reports design-review request for more hardware complexity; wants useful HCI features rather than complexity alone. Biometric/motion alternatives explored. | Explain voice/button extension as design evolution. Do not describe every explored feature as selected or built. Feedback is user-reported, not an independently read rubric annotation. |
+| Oct 21–23, `01a16135-243f-7a53-b312-6bc69de7c3e7` | Shared microphone; host transcription/playback; one external USB-C; latching session selectors permit multi-target speech; shared record/stop; frozen target set. Digital I²S and analog voice options are power-off alternatives, one active daughterboard. | Include completed voice/button design and host interface rationale, with manufacturing/integration/verification separately unfinished. |
+| Oct 29, ChatGPT `6ae31727-4b4c-83ea-a652-5818e61d15b7` | User simplifies mechanics: four TL2201EEYA latches (three session + one recording), five external white LEDs (three slot + two master), straight gravity card slots without locks/ejectors, fewer complex printed supports. | Later simple card slot supersedes older latch/ejection plans. Five exterior LEDs supersedes eight-LED drafts. Recording must follow actual capture; power-up latched state must not auto-record. |
+| Nov 19–Dec 4, `01a1f615-731f-7d22-84f4-e00b6818e305` | Nov 19: V1 soldered, V2 variants not yet received. Subsequent V1 bench work repaired VBUS sensing/NFC power separately. | Final demonstrated hardware baseline is V1 with repairs; later CAD/PCB features cannot be inherited into the physical prototype by implication. |
+| Dec 1, same chat | User: “我们不要hall effect sensor了，就启动的时候默认显示0，我会手动校准方向的，然后后面就纯incremental计数就行”. | Explicit manual-origin/open-loop demo compromise. Homing, position feedback and long-run physical repeatability remain unverified. Do not diagnose Hall root cause conclusively. |
+| Dec 2, `01a237ed-c4bd-7f43-a05a-1468b3f1b169` | Repeated motor demonstrations succeeded, but NFC subsequently failed initialization. | Preserve mixed results and dates; isolated NFC success does not establish reliable overall NFC acceptance. |
+| Dec 4, V1 chat | User reports a large NFC module capacitor fell off, module reworked/replaced; a jumper also required repair. User narrowed GUI to NFC read/write and motor control for video. | Physical defect/rework are observed/user-reported events, not proof of a unique cause for every failure. Demo GUI is a narrower integration than full ASM/context workflow. |
+| Dec 4, V1 chat and sessions listed below | Host binds cards to three native chats. Native lifecycle hooks replace manual state self-report; user corrects ordinary textual questions to also trigger digit 4. | Describe three software sessions controlling the selected physical channel. Three sessions are not three independently verified slots. Use 0=stopped, 2=running, 4=waiting for input; do not equate stopped with successful completion. |
+| Dec 5, `01a243d9-8319-7ba1-8ab8-b501f34778ab` | User: “我的技术部分主要是设计PCB，进行电脑端程序编写包括ASM和调试程序，然后机械的CAD制图和3D打印也是我做的”. | Current explicit individual attribution for Ziyan includes PCB, ASM/debug software, mechanical CAD and 3D printing; supersedes old planned CAD/printing allocation. |
+| Dec 4–5, same presentation chat | User repeatedly requires Achintya and Kevin personal-contribution slides to remain blank until they supply/confirm them. | Do not infer teammate completed contributions, percentages or actual hours from draft assignments or slides. This remains a final-report verification item. |
+| Dec 5, same presentation chat | User: voice/button “实物没有做出来”, but “CAD design和…PCB design其实都已经做了”; explicitly accepted design section + remaining implementation/verification in future work. | Voice/button extension belongs in completed **Design**, with physical implementation and validation clearly remaining work. Do not relegate all of it to an unstarted idea or claim an assembled feature. |
+
+## Attribution: exact latest user evidence
+
+Presentation chat `01a243d9-8319-7ba1-8ab8-b501f34778ab`, user item `01a244db-8717-7932-b85d-894c2a44ec85`, 2026-12-05 00:19:27 CST:
+
+> 读取成功了 然后确实启动了三个agent session来控制，你可以看其他几个session的记录，然后我的技术部分主要是设计PCB，进行电脑端程序编写包括ASM和调试程序，然后机械的CAD制图和3D打印也是我做的
+
+Same chat, user item `01a247eb-8e0b-7242-bc3e-735b276b8ba8`, 2026-12-05, answered teammate-contribution confirmation: “尚未确认，个人贡献仍留空”. Item `01a24853-33e8-7f42-ab9d-0aa09dfb12f3` again says both contributions stay blank. Final writing can prepare factual section drafts, but each member's contribution statement and authored text should be confirmed by that member; no fabrication or percentages.
+
+## Procurement / cost evidence and missing records
+
+| Evidence in chats | What it establishes / does not establish |
+|---|---|
+| Sep 28–Oct 1 hardware preparation `01a0d9aa-c8cb-7ce3-871d-5eb9294f2c13`: user says NFC kits/Hall components ordered, later five motors with driver boards plus MCU/dev-board/Hall/magnet/NFC materials bought. | Historical ordering/possession report; consult receipts/BOM for amounts and exact quantities used. |
+| Oct 21–23 BOM chat `01a16135-243f-7a53-b312-6bc69de7c3e7`: order 348739 referenced; user says school parts had not yet been collected; v0.1 LDO boards received and soldering, v0.2 voice boards not received. | Dated procurement states; do not turn an order form into final receipt evidence. |
+| Same chat: requested MyECE order 351576 completion; updated by-spec statuses include ordered/received/found in lab. | Item-level state must come from owning procurement sheet/order evidence; form preparation does not establish approval or delivery. |
+| Oct 29 clarification: “我还没下单，取决于你的设计” for FFC. | Supersedes any earlier assistant assumption that FFC was already ordered. |
+| Nov 10 quote chat `01a1c71c-426c-71a3-9d6e-135ae54a2b24`: corrected fast-manufacturing set to one main + one Voice A + one MIC-A + four panels = seven boards. | Quote/design quantity, not confirmed purchase or arrival. |
+| Oct 2 labor/printing correction in design-document chat. | Estimated labor 288 h; printer consumption assumptions. Not actual timesheets or paid labor. |
+
+No reconciled total paid amount, final actual hours per teammate, or teammate-confirmed completed-contribution summary was located in the retrieved text corpus. These should remain explicitly unverified in the plan. The report can use a clearly labeled complete engineering-cost estimate and actual schedule from dated artifacts, then reconcile available invoices; it must not invent actuals.
+
+## Physical evidence to carry into R&V
+
+- Dec 1 manual origin is explicit user authorization for demo behavior; an unresolved Hall output is not a physical homing pass.
+- Dec 2 repeat motor motion and NFC initialization failure are separate outcomes. Later repaired NFC read/write and Dec 5 user-confirmed read/session control supersede the failure for that later demo checkpoint, without retroactively proving reliability.
+- Dec 4/5 session 1 (`01a24373-5128-7ec0-b53b-14afb24ddb38`) includes user-observed input-dialog digit 4 and a later running-hook record; physical running digit is not independently confirmed in that session transcript. Session 2 (`01a24373-6fc7-7783-8e5d-b6e918cd1c8b`) user answered 4; session 3 (`01a24373-942d-7091-8546-785d4a9f26db`) establishes registration/readiness rather than motor movement. Use underlying run logs and videos for stronger physical conclusions.
+- Final V1 chat ends testing for video recording with GUI/hooks left running. This is not exhaustive acceptance testing.
+- Main researcher separately found ten NFC memory transactions labeled as cycles in presentation data and hook timing boundaries in primary logs. Keep transaction count distinct from independent end-to-end physical trials and command completion distinct from visual settling.

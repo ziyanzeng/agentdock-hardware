@@ -1,0 +1,86 @@
+## History milestones to use in the plan
+
+Dates below are Git author dates. They prove recorded source history, not the date of every engineering activity, actual hours, or physical acceptance.
+
+| Date | Hash | Milestone and report implication |
+|---|---|---|
+| 2026-09-13 | ASM `0813a09`, `73eb008`, `2d76030` | Independent ASM migration and historical acceptance record. Existing inherited CPM work must retain attribution; do not describe the entire application as newly authored for this course. |
+| 2026-09-22 | ASM `4e608a1` | Clean baseline and accepted host architecture. Architecture targets were not all baseline capabilities. |
+| 2026-09-22 | ASM `cd3f558` | Host runtime and optional private context foundation; separate requested/observed state, retired Daily Tasks, context archive/sync implementation. Local tests use temporary bare remotes; native Windows and real cloud/physical acceptance remain separate. |
+| 2026-09-27–29 | Hardware `4bd1557`, `64f5387`, `f738acc`, `31328a9` | R1 50×100 mm review → explicitly incomplete pre-power checkpoint → buck/LDO studies → selected 60×100 mm LDO v0.1.0. Explain the chosen power architecture and alternatives. |
+| 2026-10-01 | Hardware `26543f0`, `cc61f56`, `415e3b7` | BOM/source reconciliation and reconstructed notebooks. Reconstructed notes identify their event/record boundaries; commit dates are not procurement receipts. |
+| 2026-10-11–12 | Firmware `2dfd2f3`, `6b688c7`, `e55c8a1`, `f77ba08`, `4dae32b`, `0fad8cb`, `bb2fb68`, `e717c8c` | Nucleo NFC experiment, teammate build fixes/test output, staged diagnostics, motor pin configuration, filtered NFC-bound motor test and local browser tool. This is the breadboard path, not the later custom-board image. |
+| 2026-10-21–23 | Hardware `22ae7e1`, `02fcd8a`, `9da83f1`, `03ce694`, `dc77ff0` | Procurement reconciliation and Prototype 2 mainboard + digital/analog voice alternatives + mic carrier; compact voice A and separate BOMs. Digital design and packaging, not fabrication/physical integration proof. |
+| 2026-10-26–31 | Hardware `d2a7ba9` through `eac4a90` | R29/R30/R31 CAD trials, simplified/serviceable mounts, integrated controls, reader mounts, enclosure printing and retained alternatives. Full per-commit path index is available. |
+| 2026-10-29 | Hardware `f11f9c0` | R31 commercial latching controls and LED panels; digital Voice A/controls design. Do not equate the R31 design with the photographed V1 prototype. |
+| 2026-11-04–10 | Hardware `55c32bc`, `90136d1`, `3ba60eb`, `b4a216e`, `ff71538`, `fdfc6e4` | Ten-leaf R32 redesign through A05B and split fit/assembly trial plates. These are local committed CAD history beyond remote CAD branch. |
+| 2026-11-19 | Hardware `5875c68`, `d5f8331` | Isolated source-faithful R32-F01 mechanism and a one-plate validation-print package. Third-party mechanism attribution remains required; digital clearance is not bench acceptance. |
+| 2026-12-04 | Firmware `43b33c5` | Custom V1 bring-up sources/prebuilt image, two-page video console, diagnostics and guarded Windows J-Link handoff committed. A Windows handoff package is not proof of Windows execution. |
+| 2026-12-04 | Firmware `16c2b73` | Initial session binding and reported 0/2/4 status committed. Final continuous card scan, on-card ADS1 record and native lifecycle hooks follow in working-tree changes. |
+
+## Current working-tree changes that the report must include
+
+No staged changes were found. Counts below are porcelain status entries, so an untracked directory may contain several files.
+
+| Checkout | Modified/deleted tracked entries | Untracked entries | Consequential content |
+|---|---:|---:|---|
+| `agentdock-firmware` | 9 | 7 | Native Codex hooks; independent cached session states; card write/clear/readback; ADS1 UUID/CRC32 codec; 300 ms target NFC scan scheduler; input pending/Stop handling. These are part of the final demonstration but absent from the latest remote commit. |
+| `agent-session-manager-worktrees/v1-live-demo` | 9 | 10 | `asm_host/v1_demo.py`, `v1_card.py`, `v1_transport.py`, API/UI/CLI integration and tests. This earlier adapter writes ADP1 project IDs, uses explicit agent commands, and does not itself observe native Codex lifecycle. |
+| `agentdock-hardware` | 14 | 57 | R31 mainboard SP2 copper-spacing repair, manufacturing archives, CAD export/print receipts, procurement documents and late-November/December bench notebooks. Old bundled ZIP is removed while revised handoffs remain. |
+| `agentdock-hardware-worktrees/prototype2-modular-voice` | 5 | 28 | Enclosure v0.2.1a and R03–R28 mechanical journals; older branch-specific evolution, not the final CAD authority. |
+
+Twelve selected current source files match the presentation evidence snapshots byte-for-byte: nine final console/hook/codec/test/runbook files plus the V1 board, R31 Voice A board and R31 panel board. This supports consistency with the December 5 presentation, not new physical results. See `presentation-code-match.json` for hashes.
+
+## Original scope versus the demonstrated implementation
+
+| Original design/baseline | Final implementation/evidence boundary |
+|---|---|
+| Three fixed physical slots, five colored states, project-level aggregation | One integrated physical NFC1/Motor1 demonstration; decimal split-flap mechanism displaying 0/2/4 for stopped/running/waiting. Three registered chats do not establish three simultaneously operating physical slots. |
+| NTAG215 Type 2/NDEF metadata ≤400 bytes, project/context references and immutable context head | Classic-compatible data blocks 4/5; 32-byte ADS1 record: 4-byte magic + 16-byte session UUID + 8 zero reserved bytes + CRC32. No NDEF, NTAG215 acceptance or phone interoperability claim. Names remain in the host registry. |
+| ASM full host, context transport and device control | ASM runtime/context foundation exists separately. December 1 ASM V1 adapter uses ADP1 project IDs. December 4 native-hook demonstration uses the independent firmware-repository console on 127.0.0.1:8766 and its own local registry. Do not draw the actual demo path through an unexercised ASM/cloud chain. |
+| Context portability across two compatible computers | Optional archive/sync implementation and local bare-repository tests do not establish real Mac–Windows–Mac round trips, native agent wake, closeout or restored live process. The physical demo moves/selects a session identity, not a full context payload. |
+| Automatic Hall home and calibrated closed-loop position | Manual physical zero on connect; forward-only nominal 2048 full steps/revolution at 5 ms; no Hall feedback or missed-step correction. Motor completion confirms issued steps, not independently measured shaft angle. |
+| 300 ms reader scheduling and three-reader RF management | Console targets 300 ms while idle but pauses scanning during motion/card editing. A scheduler setting is not a verified latency bound or multi-reader RF acceptance. |
+| Production protocol with bounded frames/heartbeats/freshness | Demonstrated V1 diagnostic protocol and console are separate. Card removal clears selection but holds the last mechanical position; do not infer original stale-display/validity acceptance. |
+| Complete later voice/control enclosure design | R31 Voice A/button panels and SP2 mainboard geometry were designed and digitally checked, but not shown as fabricated/operating hardware. Voice capture/transcription and button/recording indication remain future work. |
+
+The physical demo PCB is identified as **Team 17 V0.1.0b / 20260929 / LDO, STM32G431RBT6** in `agentdock-firmware/v1_bringup/README.md`, `docs/V1_VIDEO_DEMO.md`, and the November 20 photographed-board notebook. It is distinct from the later R31/Prototype 2 mainboard. The SP2 repair adds 136 same-net copper polygons and preserves the audited connectivity, but establishes only the stated digital geometry/topology checks.
+
+## Contribution boundaries
+
+Hardware core history has 87 commits authored `ziyanzeng` and four merge commits authored `Tom Zeng`. Modern ASM has two authored `ziyanzeng`. Firmware has seven authored `ziyanzeng` and twelve authored `Achintya`. Counts describe Git metadata, not effort, originality, or independent unaided authorship.
+
+Achintya-authored firmware commits provide direct evidence of the initial Nucleo test project, build fixes, test-output capture, motor GPIO generation and Windows filename/build handling. This can supplement the presentation's otherwise blank personal-contribution section, but his final narrative and total responsibilities still need confirmation. No Kevin-authored commit appears in these core histories; that absence does not negate soldering, assembly, measurements or other work outside Git. Do not assign Kevin an unverified role from speaking order.
+
+Ziyan's confirmed PCB/software/CAD/printing responsibilities are consistent with the repository history. Preserve inherited CPM attribution, ST/CMSIS/HAL vendor code, and the third-party split-flap geometry provenance. Notebook entries explicitly distinguish Tom's physical observations from Codex-provided instructions/edits; retain those boundaries.
+
+## Authoritative local sources
+
+- `agent-session-manager-worktrees/host-foundation/docs/adr/0006-host-architecture.md`
+- `agent-session-manager-worktrees/host-foundation/docs/context-archive.md`
+- `agent-session-manager-worktrees/v1-live-demo/docs/v1-demo.md`
+- `agentdock-firmware/docs/V1_VIDEO_DEMO.md`
+- `agentdock-firmware/docs/V1_SESSION_HOOKS.md`
+- `agentdock-firmware/tools/v1_session_card.py`
+- `agentdock-firmware/tools/v1_lifecycle.py`
+- `agentdock-firmware/tools/v1_codex_hook.py`
+- `agentdock-firmware/v1_bringup/README.md`
+- `agentdock-hardware/releases/r31-controls-2026-10-29/README.md`
+- `agentdock-hardware/notebooks/tom/2026-11-11-mainboard-sp2-spacing-repair.md`
+- `agentdock-hardware/notebooks/tom/2026-11-20-v1-power-bringup.md`
+- `design-document/sources/DESIGN_DIFFERENCES.md`
+- `presentation/README.md`, `REFERENCES.md`, and `references/Verification_Status.csv`
+
+## Research artifacts
+
+- `git-inventory.json`: paths, common Git stores, heads, branches, remotes, working status, diff stats and root rule texts.
+- `git-index.json`: unique-store index, counts, author distribution and first/last indexed commits.
+- `repo-00-commits.json` / `repo-00-history-with-paths.txt`: modern ASM full all-ref history.
+- `repo-01-commits.json` / `repo-01-history-with-paths.txt`: firmware full all-ref history.
+- `repo-07-commits.json` / `repo-07-history-with-paths.txt`: hardware full all-ref history.
+- Other `repo-XX-*` files cover auxiliary and preserved stores listed in the index.
+- `remote-refs.json`, `remote-coverage.json`: live SSH refs, counts and object-availability checks.
+- `presentation-code-match.json`: current-source/snapshot hash comparisons.
+- `*-working-diff.txt`: selected unstaged text diffs; untracked source is indexed by path and was read separately.
+
+No new tests were run: this task audited historical evidence and implementation scope. All physical acceptance claims must be supported by their separate measured/operator/video records.

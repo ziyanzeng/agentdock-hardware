@@ -1,0 +1,21 @@
+# R32-A05B-P01 — separate coupons from assembly printing
+
+[中文](2026-11-10-r32-a05b-p01-separate-tests.zh-CN.md)
+
+- Event and recording date: 2026-11-10, America/Chicago; contemporary session record.
+- Contributions: Tom requested a standalone test plate and coupon-free assembly files. Codex rearranged and sliced the files, generated the identification map and separate packages, and ran software checks. No physical work or hours are attributed.
+- Evidence: owner decision, print-layout implementation and digital checks; no physical measurement.
+
+## Work and decision
+
+Starting geometry and slices: R32-A05B at local commit `ff71538`. Twelve coupons were removed from plate 01 and placed in `00_FIT_TESTS_ONLY`: five interference inserts, five fresh sockets and two screw-joint samples. The new `01_BASE_BEAM_ONLY` contains only two assembly pieces. Existing 02/03 slices are byte-identical; the assembly package totals 33 pieces on three plates. Native Fusion geometry and its private cloud version were not changed. Future assembly packages exclude test coupons by policy in the current-design registry.
+
+The standalone test slice estimates 01:21:36 / 15.21 g PLA; the assembly-only package estimates 27:55:19 / 437.73 g. Settings remain X1 Carbon / 0.4 mm / PLA / 0.16 mm / four walls / textured PEI. Both new plates are support-free. Coupon positions are documented because the original test parts do not have embossed dimensions.
+
+## Verification and limits
+
+Actual sliced object names/counts, G-code MD5, profile settings, extrusion bounds, no support on the new plates, STL identity and inherited-slice hashes pass. Slicer previews were inspected. Thirteen repository unit tests pass. Repository consistency still reports four pre-existing generated-summary drifts and stale electrical verification; these were not changed or waived. No printer job or GitHub push was sent. The fit remains provisionally +0.10 mm total; single-foot testing does not establish whole-module or differently oriented joint retention.
+
+## Next step and evidence
+
+Print the independent test plate, mark insert sizes before removal, and record observations before choosing a final fit. See the [print release](../../cad/assemblies/R32-ten-leaf/A05B-P01/README.md), [actual slice checks](../../cad/assemblies/R32-ten-leaf/A05B-P01/verification.json), [layout](../../cad/assemblies/R32-ten-leaf/A05B-P01/tests/COUPON_LAYOUT.svg) and [separate package hashes](../../cad/assemblies/R32-ten-leaf/A05B-P01/deliverables.json).

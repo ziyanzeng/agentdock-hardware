@@ -1,0 +1,106 @@
+# V1 power bring-up: low 3.3 V rail
+
+[中文](2026-11-20-v1-power-bringup.zh-CN.md)
+
+- Event and record date: 2026-11-20, America/Chicago, from the active chat date.
+- Contributions: Tom performed and reported the voltage measurements; Codex provided probe instructions and checked the current V1 PCB net assignments.
+- Evidence: user-reported physical measurements, photographs, and local design inspection. No independent instrument capture of the reported readings is available.
+
+## Setup and observations
+
+The photographed assembled board is marked Team 17 V0.1.0b 20260929. The photographed instrument is a Keysight 34461A using front Input HI/LO, DC voltage and automatic range. The instructed supply was the Mac USB-C connection.
+
+| Measurement / observation | User report |
+| --- | --- |
+| TP1 VBUS_RAW relative to TP2 GND | 5.25883 V |
+| TP3 3V3_LOGIC relative to TP4 GND | 0.227 VDC |
+| Unpowered TP3 relative to TP4 | Approximately 3 mVDC |
+| Shorted probe leads | Approximately 0.3 ohm |
+| Unpowered TP3-to-TP4 resistance, initial / after 10 s | 0.10639 / 0.10639 Mohm (106.39 kohm) |
+| C19 lower end relative to TP4, following powered-test instructions | 74.4 mVDC (0.0744 V); simultaneous VBUS not rechecked |
+| TP1 relative to TP4, follow-up | 5.25 VDC |
+| R35 left end relative to TP4 (VBUS_IDEAL) | 4.8 VDC |
+| Unpowered C19 lower end to TP4, initial / 10 s | Approximately 70 kohm / 90 kohm |
+| R35 right (EN/UVLO) relative to TP4 | 1.376 VDC |
+| R37 right (OVLO) relative to TP4 | 1.01 VDC |
+| C18 left (5V_PROTECTED) relative to TP4 | 74.7 mVDC (0.0747 V) |
+| Unpowered R39 upper end relative to TP4 | Approximately 0.6 ohm |
+| Unpowered R39 lower end relative to TP4 | Approximately 464 ohm |
+| Unpowered U5 upper-left near-body metal lead to TP4 | 38.8 kohm; probe position/contact not independently verified |
+| Recheck R39 upper to TP4 | Approximately 0.6 ohm |
+| U5 upper-left reported outer pad and near-body lead to TP4 | Both approximately 38.8 kohm; outer contact intermittently Overload |
+| D1 / D2 | On / off |
+| ST-Link | Unavailable; TA plans to bring one tomorrow |
+
+Earlier host discovery found no enumerated board USB device, DFU interface, USB serial port, or ST-Link. No firmware was written and no loads were commanded. Evidence is in workspace `outputs/v1-bringup-mac-2026-11-20/usb-discovery.json`.
+
+## Interpretation and limits
+
+The reported 3.3 V rail is far below its intended voltage. This is consistent with D2 being off and prevents normal MCU operation. It does not identify a failed component or establish that the MCU is damaged. The 5.25883 V input reading does not validate the downstream protection path.
+
+Current `pcb/agentslot_g431.kicad_pcb` confirms U6 LDL1117S33R pin 3 is 5V_PROTECTED, pin 1 is GND, and pin 2/tab is 3V3_LOGIC. D2 is connected through R31 to 3V3_LOGIC. Possible causes include an upstream supply/protection fault, regulator/assembly fault, or excessive downstream loading. Probe contact and actual fitted component identity remain unverified.
+
+## Follow-up resistance result
+
+Tom reported approximately 3 mV with the board unpowered, about 0.3 ohm with the probe tips touching, and 0.10639 Mohm between TP3 and TP4 both initially and after 10 seconds. This is 106.39 kohm, not 0.10639 ohm. There is no obvious hard short at this measurement polarity and test voltage. This does not establish that the MCU, regulator or powered circuit is healthy, nor rule out an open connection.
+
+## Follow-up regulator-input result
+
+Tom reported 74.4 mVDC at the instructed C19 lower-end / TP4 measurement. Current PCB placement maps that lower end to 5V_PROTECTED; C19 upper end is GND. Supply presence during this exact reading and probe placement were not independently confirmed. If correct, the regulator input is missing too. This points to checking the upstream path or protected-rail loading before blaming U6, but does not prove any component has failed.
+
+## Follow-up pre-eFuse result
+
+Tom reported 5.25 V at TP1 relative to TP4 and 4.8 V at R35 left relative to TP4. The schematic node before U5 is powered, while the earlier downstream C19 result was only 0.0744 V. Focus on U5 connections, enable/protection conditions and downstream loading; this does not identify a damaged U5. The approximate 0.45 V across the Q1 stage could be consistent with body-diode conduction or another series drop, not proof that reverse blocking works correctly. Actual soldered pin contact has not been independently verified.
+
+## Follow-up protected-rail resistance
+
+Tom reported approximately 70 kohm initially, rising to a stable approximately 90 kohm after 10 seconds, between C19 lower end and TP4 in the instructed unpowered test. This does not show an obvious low-resistance hard short. Capacitor charging may contribute to the increase; the reading does not prove normal powered loading or component health.
+
+## Follow-up U5 control and output readings
+
+Tom reported R35 right = 1.376 VDC, R37 right = 1.01 VDC and C18 left = 74.7 mVDC, all relative to TP4. The divider-node DC readings meet the intended static UVLO/OVLO conditions. C18 independently corroborates the earlier low C19 output reading. Measurements at resistor nodes do not verify contact to the corresponding U5 pins and do not capture startup transients. No component is confirmed damaged.
+
+## Follow-up R39 path result
+
+Tom reported approximately 0.6 ohm from R39 upper termination to TP4 and 464 ohm from its lower termination to TP4. This is consistent with the intended ground connection and resistor value at the tested terminals. It does not prove the lower termination is connected to U5 pin 7 through the PCB and solder joint.
+
+## Close-up photograph inspection
+
+Tom supplied `IMG_7701.HEIC`. The original and a viewing JPEG were copied to workspace `outputs/v1-bringup-mac-2026-11-20/photos/`; the original SHA-256 is recorded in the discovery JSON. U5 peripheral leads are visible, with uneven solder amounts/fillet shapes. No definite adjacent-lead solder bridge was identified. The top part marking and package pin-1 indicator remain unreadable, so the installed part identity and orientation are not verified. Hidden-pad soldering and electrical contact cannot be concluded from this view. R35 = 2493 and R37 = 3743 are visible, with R36/R38 markings consistent with 104. Do not equate exposed pad metal or an uneven solder mound with a confirmed open/short.
+
+A useful next check is unpowered resistance between the upper-left U5 metal lead near the package body and TP4. This is the PCB position designed as GND; it is not a claim that the package orientation has been confirmed. Measure the metal lead itself rather than only the outer solder mound/PCB pad. Expected resistance for an intact connection is near the lead/ground baseline. Only attempt if a single lead can be contacted steadily; otherwise defer to TA with fine probes. Keep all power disconnected and verify near-zero residual DC voltage before resistance mode. Tom subsequently reported 38.8 kohm for this instructed check; see the follow-up below.
+
+## Follow-up upper-left U5 lead result
+
+Tom reported 38.8 kohm from the instructed upper-left U5 near-body metal lead to TP4. The corresponding physical PCB pad is GND, so an intact metal-lead connection should measure near the known-ground/probe baseline, not tens of kohms. This is a strong diagnostic clue but not yet a confirmed open joint: exact probe contact, lead position and fitted package orientation remain unverified.
+
+Next, keep the board unpowered and the black probe on TP4. Recheck R39 upper termination as the known-ground control, then compare the upper-left U5 outer PCB pad/solder area with the near-body metal of that same lead. Lift and re-seat the red probe rather than pressing or bending the lead. A low pad reading with repeatably high metal-lead reading supports a lead-to-pad contact fault; both readings high require pad-to-ground continuity/position checks. Low readings at both locations on retest would instead point to the initial probing contact. No rework or chip replacement is authorized by this inference alone; have the TA verify orientation and the fault before repair.
+
+## Follow-up comparison: both contacts high
+
+Tom rechecked R39 upper termination at approximately 0.6 ohm, and reported approximately 38.8 kohm at both the outer PCB-side contact and the near-body upper-left U5 lead. The outer contact intermittently displayed Overload. The intended low-pad/high-lead contrast was not observed, so an isolated solder-joint opening is not established. Green solder mask is insulating; only exposed pad metal or solder is a valid pad contact. Overload indicates a missing/too-high-resistance measurement path, not proof of a broken PCB trace.
+
+A read-only native KiCad connectivity traversal from U5 pad 1 reached TP4, TP2, R39 ground, C16/C18 ground, U14 ground and the U5 exposed-pad network in the current PCB. It visited 286 connected items (111 pads, 92 tracks, 82 vias, one zone). Source hash and method are in the discovery JSON. This is static design evidence only: it does not validate the fabricated copper, installed component orientation, solder joints or the exact manufactured revision. No source edits or refills were saved.
+
+At this point, hand probing of the tiny pad has not provided repeatable independently verified metal contact. Keep the board unpowered and have the TA use magnification/fine probes to distinguish lead-to-pad contact from pad/via/plane ground continuity. Do not repeat power cycling or choose rework based only on the present resistance readings. Confirm fitted part identity and orientation before repair.
+
+## Current diagnosis and TA handoff
+
+The powered peripheral nodes are approximately IN-side 4.8 V, EN/UVLO 1.376 V and OVLO 1.01 V, while OUT-side C18/C19 remains about 0.075 V. The 3.3 V rail is 0.227 V. Neither tested supply rail showed an obvious unpowered hard short and R39 is nominal. These measurements focus the investigation on the U5 protection stage and its connections/operating state, with the later high-resistance upper-left lead measurement prioritizing a ground/contact check. They do not establish that U5 is damaged, that actual chip pins have these voltages, or that the MCU is damaged or healthy. Startup transients and powered faults remain untested. The approximately 0.45 V drop across the Q1 stage also remains unresolved.
+
+Next useful work, not yet performed:
+
+1. The close-up and follow-up resistance comparison have the limits above. Under magnification, confirm the actual U5 marking, package orientation and exposed-metal probe positions. Repeat lead-to-pad and pad-to-ground checks with reliable fine-probe contact; solder integrity remains unverified.
+2. Have the TA check unpowered continuity at the actual U5 leads: pin 1 to GND, pin 4 to VBUS_IDEAL, pin 5 to C18/C19, pin 3 to the R35/R36 midpoint, pin 8 to the R37/R38 midpoint, pin 7 to R39 lower termination, and pin 2 to C16 left termination. Confirm package orientation before applying this pin numbering. Inspect the ground/exposed-pad assembly; continuity alone does not certify hidden-pad solder coverage.
+3. If assembly/connectivity checks pass, use a controlled/current-limited setup to observe actual-pin voltages, C16 soft-start, ILM and startup/fault behavior; inspect Q1/U14 gate drive and its voltage drop. Do not bypass the eFuse or inject supply into TP3 to work around the fault.
+4. Restore and verify the 3.3 V rail before connecting ST-Link for programming or testing motors. No repair, firmware write or complete board validation has been performed. Keep USB disconnected between checks.
+
+## Sources
+
+- User reports in the current chat; original photos `/Users/tomzeng/Downloads/IMG_7696.HEIC` and `/Users/tomzeng/Downloads/IMG_7698.HEIC`.
+- [Current V1 interfaces](../../docs/interfaces.md), [native PCB](../../pcb/agentslot_g431.kicad_pcb).
+- [ST LDL1117 datasheet](https://www.st.com/resource/en/datasheet/ldl1117.pdf).
+
+- [TI TPS2596 datasheet](https://www.ti.com/lit/ds/symlink/tps2596.pdf), EN/UVLO and OVLO thresholds, page 7.
+
+- User close-up `/Users/tomzeng/Downloads/IMG_7701.HEIC`; archived copy and hash as recorded above.

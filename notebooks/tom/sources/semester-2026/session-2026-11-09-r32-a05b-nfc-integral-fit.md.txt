@@ -1,0 +1,13 @@
+# 2026-11-09 — R32-A05B NFC clearance and integral fits
+
+[中文](2026-11-09-r32-a05b-nfc-integral-fit.zh-CN.md)
+
+Tom supplied the component-interference observation and requested approximately 3 mm space, a right guide, flat filled backs, no separate carrier/NFC screws, two mating lower halves and closure of the remaining horizontal gap. Codex implemented and checked the CAD changes. No physical tests or attendance/hours are asserted.
+
+A05B retains A04 base/cover/control/flip/Hall geometry. The NFC reader moves 5.2 mm away and 2.5 mm up; a 3.68 mm channel locates the unchanged 3.28 mm card. H/L plinths join with two horizontal ribbed plugs, then four integral feet enter the existing floor holes. Delete one carrier/four NFC screws per station. The last 0.6 mm card-stop undercut is filled. The user's separately open A01 was backed up and left untouched/open.
+
+Full native: 2,137 solids, two FFC meshes; local/private Fusion v1 reopens match. The final patch retains 2,134 solids from A05. Continuous card-envelope checks and a 3 mm component envelope pass; whole-module service requires rear flip cassettes removed. The obstructed all-installed route is retained as evidence. Native/mesh checks and digital slicing are separate from force, wear and RF acceptance.
+
+Printing: reuse byte-identical A04 01/02; replace 03. Three plates contain 33 assembly pieces/12 coupons, 29:02:57 and 452.54 g PLA. Both NFC pieces print flat-back-down without support; 22 nonprinting support blockers remain for drive interfaces. No slicer warnings or support in checked fits. Only one internal station is printed. Thirteen repository unit tests pass; global check still reports existing generated-document/electrical-evidence drift and broken links in an untracked extracted A04 package. No printer job or GitHub push.
+
+[Guide](../../cad/assemblies/R32-ten-leaf/A05B/DESIGN_CHANGE_GUIDE.md) · [Prints](../../cad/assemblies/R32-ten-leaf/A05B/manufacturing/README.md) · [Native evidence](../../cad/assemblies/R32-ten-leaf/A05B/evidence/native/verification.json). Physical fit, component-height confirmation, NFC reads, PLA cycles and loaded flipping remain open.

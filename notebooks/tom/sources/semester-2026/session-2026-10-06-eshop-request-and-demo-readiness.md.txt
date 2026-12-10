@@ -1,0 +1,27 @@
+# E-Shop request and breadboard readiness
+
+[中文](2026-10-06-eshop-request-and-demo-readiness.zh-CN.md)
+
+Event and recording date: **2026-10-06, America/Chicago**. Tom requested checking the DigiKey-only draft, filling the school template and assessing next week's single-slot demo. Codex inspected the existing Excel UI, local BOM and school inventory and prepared local files. No physical tests, stock count or TA submission occurred.
+
+## Findings and decisions
+
+All ten saved MyECE lines use DigiKey item URLs/SKUs (13 pieces, $14.17 before charges, still a draft). The unadded 27 fallback lines are not confirmed school stock. The supplied template is actually under `bom/request-form/`. Its SMD inventory and the linked self-service inventory contain no exact MPN matches for those ten priority purchases, which does not prove absence in every school location.
+
+Four safe matches were requested in a copy of the form: USB4085-GF-A ×1, 10k 1% 0805 ×6, 100nF 50V X7R 0805 ×16 and 1uF 25V X7R 0805 ×6. The higher voltage 100nF option retains the dielectric/package requirement; the Y5V option was avoided. No tolerance, value or package substitution was silently introduced. The 24 remaining fallback lines and the unmatched reset switch have explicit next actions in the companion notes. Headers remain a lab-pickup item outside this dropdown. No order was added or submitted in this session.
+
+The existing Excel UI already selected TA Duan, Shiyuan and group 17; those values were carried into the new copy. Source disk bytes were retained. Artifact Tool authored and calculated the filled values, but its round-trip did not retain the template's extended dropdowns and protection. A targeted XML transfer of only the authored input cells and total caches into the original package preserved all remaining source content. All formulas, catalog sheets, links, validation and protection were compared. Excel opened the result normally, displayed **4 lines / 29 pieces**, calculated today's date, and opened the component dropdown with USB4085 selected. This is software/UI validation only.
+
+## Demo assessment
+
+Tom confirms the Nucleo, RC522, motor/driver, Hall, magnets and general lab materials are available. Tom separately confirms the mechanical flip assembly is still being made, **not assembled**. Main module availability supports NFC read/write, motor drive and Hall electrical testing; it does not yet establish loaded flipping or homing. Verify one compatible tag, a working USB data cable, headers and the Hall's through-hole pull-up/bypass parts. School inventory lists the latter in cabinet 4/drawer 4 and cabinet 6/drawer 6 or 10.
+
+Calculated Hall pull-up current: 3.3V / 4.7kΩ ≈ 0.70mA (10kΩ alternative ≈0.33mA). Proposed interface budget: ten GPIOs, eleven with IRQ. These are calculations, not measurements or a tested pin assignment. The [bilingual demo checklist](../../docs/breadboard-demo-readiness.md) explains 3.3V logic, separate 5V motor supply/common ground, reset release and a staged test sequence. No SMD adapter is needed for the minimum module demo.
+
+## Remaining work and sources
+
+Tom reviews the local form before any submission. Pick up exact school parts; review near matches or buy precise fallbacks. Complete firmware integration, assemble the mechanism, and record individual then combined tests before Friday October 9. No delivery guarantee or functional pass is claimed.
+
+[Filled request and matching rationale](../../bom/request-form/README.md) · [Source rows](../../bom/request-form/school-stock-evidence-2026-10-06.json) · [Workbook hash/cell record](../../bom/request-form/eshop-request-2026-10-06.json) · [Native Excel screenshot](../../bom/request-form/eshop-request-preview-2026-10-06.png) · [Earlier MyECE draft](../../bom/myece-draft-2026-10-06.json)
+
+Native KiCad inputs and v0.1.0 release records were not edited. Repository consistency and the four procurement-bound native hashes were checked after documentation changes.

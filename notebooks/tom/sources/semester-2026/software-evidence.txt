@@ -1,0 +1,112 @@
+# Final-report source extract: software, mechanical decisions and contributions
+
+Validated 2026-12-09 from current local source, recorded command logs and the previously retrieved chat corpus. This is a factual source extract, not report prose. All project-relative paths below are under `/Users/tomzeng/Agents/College-Courses/ECE445/`. Raw chats are under `/private/tmp/ece445-final-plan-research/conversations/`.
+
+## 1. Implemented final demonstration path
+
+The final demonstrated integration is the separate Python V1 console in `agentdock-firmware`, using NFC1 and Motor1. A card selects one native Codex chat UUID; the backend retains independent state for multiple software sessions, but the binding is explicitly fixed to physical slot 1. GUI and agent control share one serialized USB connection. Source: `tools/v1_video.py:1-2,62-84,231-246,338-358,424-434`.
+
+Path: native Codex hook → `v1_codex_hook.py` → local HTTP `/api/lifecycle` at `127.0.0.1:8766` → queued `DemoService` action → selected session's cached status → forward motor command through `v1_console.Client` → native USB CDC newline-delimited JSON → STM32 diagnostic firmware → Motor1. Sources: `tools/v1_codex_hook.py:14-40`; `tools/v1_video.py:168-185,313-358,379-401,441-488`; `tools/v1_console.py:42-75`; `protocol/v1-bringup.md:5-9`.
+
+Do not describe this transport as the original ASM binary framing/CRC protocol: the live V1 interface uses flat JSON request/reply lines. `ok: true` is a software acknowledgment, not measured physical success. `protocol/v1-bringup.md:5-9` is explicit.
+
+The relevant final host files are locally modified/untracked as of this audit (`git status --short`): `v1_video.py`, `v1_control.py`, GUI/docs/skill modified; `v1_session_card.py`, `v1_lifecycle.py`, `v1_codex_hook.py`, `v1_install_hooks.py` and lifecycle tests untracked. Cite a frozen local source snapshot as well as any Git repository reference; do not imply that the current remote commit contains every final hook feature.
+
+## 2. ADS1 card record, exactly as implemented
+
+Source of truth: `agentdock-firmware/tools/v1_session_card.py:1-22`.
+
+| Byte offsets | Length | Meaning |
+|---|---:|---|
+| 0–3 | 4 B | ASCII magic `ADS1` |
+| 4–19 | 16 B | Session UUID, `uuid.UUID(sid).bytes` representation |
+| 20–27 | 8 B | Reserved bytes, all zero |
+| 28–31 | 4 B | Big-endian CRC-32 of bytes 0–27, using `zlib.crc32` |
+
+The 32-byte record spans **MIFARE Classic data blocks 4 and 5**, 16 bytes each. It contains no session name, project context, cloud credentials, URL or Git hash. Human-readable names remain in the local `sessions.json` registry. Clearing writes 32 zero bytes. Missing magic is treated as no AgentDock session record; matching magic with invalid reserved bytes/checksum is rejected.
+
+The demo supports the card signature UID length 4, ATQA 0x0004, SAK 0x08; firmware authenticates using the default Key A of six 0xFF bytes and restricts memory access to blocks 4/5. Sources: `tools/v1_video.py:213-228,249-278`; `v1_bringup/src/mfrc522.c:290-365`. CRC integrity is **not authentication or encryption**.
+
+Before edits the host reselects/reads the card, records a UID-bound backup, fsyncs it, writes both blocks, and independently reads both blocks back. Firmware verifies each write; the host also verifies the entire record. Sources: `tools/v1_video.py:280-311`; `v1_bringup/src/mfrc522.c:335-355`. This is raw Classic memory, **not the proposed NTAG215 NDEF context-pointer workflow**. Do not claim phone interoperability or physical cloud-context transfer from this demonstration.
+
+The nominal polling target is 300 ms, but scans pause during queued motion/card edits and first detection includes memory reads. This is a scheduler target, not a demonstrated maximum insertion-detection latency. Sources: `tools/v1_video.py:24-27,78-83,249-278,379-434`; `docs/V1_VIDEO_DEMO.md:41-46`.
+
+## 3. Lifecycle semantics and limitations
+
+Sources: `tools/v1_codex_hook.py:14-29,32-61`; `tools/v1_lifecycle.py:4-32`; `tools/v1_control.py:39-50`; `docs/V1_SESSION_HOOKS.md:7-15,26-30`.
+
+| Event | Implemented behavior |
+|---|---|
+| `UserPromptSubmit` | Clears prior pending input, sets Running/digit 2. For the selected card the handler waits for its motor job before returning. |
+| `PreToolUse` on request-user-input | Adds pending input, Waiting/digit 4. |
+| Synchronous request-user-input `PostToolUse` | Clears that input; Running resumes if the turn is still running. |
+| Asynchronous request-user-input `PostToolUse` | Ignored, because return does not mean the user answered. |
+| Ordinary text question | The agent explicitly invokes `waiting-text`; this generates `text_question`. It is **not** automatic text-intent inference by native hooks. |
+| `Stop` | Sets phase stopped; an outstanding question keeps status at Waiting/digit 4. Otherwise Stopped/digit 0. |
+| `Interrupt` / `SessionEnd` | Clears pending input and queues Stopped/digit 0, without waiting for motion completion because of the native short timeout. |
+
+Only allowlisted session UUIDs are forwarded; subagent events are filtered out. Payloads contain session/turn/input identifiers and event names, not prompt/answer bodies. Stale turn events are ignored by the state reducer. Unselected sessions update cached state; only the selected UUID moves Motor1. Sources: `v1_codex_hook.py:16-27,44-54`; `v1_lifecycle.py:11-18`; `v1_video.py:338-358`.
+
+When the card is removed, selection clears and the motor holds its last completed position. Session status is RAM-only and defaults to Stopped after backend restart until new events arrive. Registration/card records persist. No abrupt-crash detection is guaranteed, and local HTTP endpoints are not an authentication boundary against other local processes. Sources: `docs/V1_VIDEO_DEMO.md:46,70,76`; `.agents/skills/agentdock-demo/SKILL.md:45-56`.
+
+Use **Stopped**, not “successful completion” or “finished successfully,” for digit 0. Waiting describes an outstanding answer and can coexist with work continuing in an asynchronous turn.
+
+## 4. Recomputed latency evidence
+
+Primary log: `agentdock-firmware/build/v1-video/commands.jsonl`. The copy at `presentation/references/snapshots/R06/commands.jsonl` has identical 169 records and dates. Selected records require `action=lifecycle`, `status=succeeded`, `result.result=motor_complete`.
+
+Calculated latency = final command-log `time` − result `reported_at` (timestamp assigned by the state reducer). Thus it measures **host state update to logged job completion**, excluding native event delivery/queue waiting before that state update, and without visual settling or Hall feedback.
+
+| Log line | Event | Digit | Commanded full steps | Latency (s) |
+|---:|---|---:|---:|---:|
+| 111 | input_open | 4 | 820 | 4.504158 |
+| 113 | turn_start | 2 | 1636 | 8.664796 |
+| 114 | turn_stop | 0 | 1640 | 8.653712 |
+| 119 | turn_start | 2 | 408 | 2.473249 |
+| 120 | input_open | 4 | 412 | 2.469279 |
+| 121 | turn_start | 2 | 1636 | 8.563344 |
+| 122 | turn_stop | 0 | 1640 | 8.649325 |
+| 147 | turn_start | 2 | 408 | 2.459996 |
+| 148 | turn_stop | 0 | 1640 | 8.578127 |
+
+Nine movement-bearing native lifecycle records, minimum **2.460 s**, mean **6.113 s**, maximum **8.665 s**. Records occur 2026-12-05 00:00–00:14 UTC (December 4 evening CST). There are also 37 `card-sync/already_at_target` records: **these are no-motion synchronizations, not 37 physical transitions**. Log has failures from earlier connection/card work, so this selected successful subset is not a reliability trial or success-rate denominator.
+
+Two sessions have native lifecycle motor-completion records. Session 3 has registration/cached status but no such motor-completion record in this log. User confirmed three sessions were started and the read succeeded in the presentation chat, but that does not establish three physical channels or complete equal validation of all three sessions.
+
+`docs/V1_SESSION_HOOKS.md:36-41` records a user-observed digit 4 during an input dialog, followed by pre-output Running and Stop receipts. Its timestamp display uses EST; use UTC or convert to CST consistently. The report should not turn all firmware completion receipts into independent visual observations. The nine values alone do not fulfill original H2's exhaustive state/slot/physical-settling conditions.
+
+## 5. Manual zero, forward motion and mechanical evolution
+
+On December 1, user explicitly stopped Hall investigation: “我们不要hall effect sensor了，就启动的时候默认显示0，我会手动校准方向的，然后后面就纯incremental计数就行”. Source chat `01a1f615-731f-7d22-84f4-e00b6818e305`, item `01a2345d-88c4-7cf1-8293-4adcdded0cd7`, 2026-12-01 19:25:30 CST; transcript JSON line 1499.
+
+The final host sets position to zero on connection; it performs no homing. It assumes 2,048 nominal full steps/turn, computes target = round-to-nearest-four-step-cycle(degrees/360 × 2048), then computes forward delta `(target - position) % 2048`, direction +1, 5 ms/full-step. Four-step grouping preserves electrical phase because the firmware resets its phase at each move. Sources: `tools/v1_video.py:24-27,46-51,187-206,313-334`; `v1_bringup/src/diagnostics.c:199-212`.
+
+For the 10-page wheel: digit 2 nominal 72° → 408 steps → estimated 71.71875°; digit 4 nominal 144° → 820 steps → estimated 144.140625°. These are calculated targets, not measured positioning accuracy. Returning 4→2 requires 1,636 forward steps, explaining long return transitions. No missed-step correction, gear-ratio calibration or automatic recovery of absolute origin is established. Forward-only operation is a conservative demo convention; do not invent a physical proof that reverse rotation is impossible.
+
+Firmware adds 20 ms rail startup, slows the first/last 32 steps to at least 10 ms, disables motor power at completion, and stops for USB/VBUS/fault/keepalive failure. Thus the 5 ms nominal stepping interval does not imply 10.24 s exact full-turn time. Sources: `v1_bringup/src/diagnostics.c:27-53,209-212`; `protocol/v1-bringup.md:32`; `v1_bringup/README.md:163`.
+
+Mechanical history: on November 3 user rejected earlier shaft/gear retention and mounting design as not workable and asked to adapt a previously workable reference mechanism. User selected “保留原版 10 页，优先可靠性”. November 19 user selected original 35 mm page width for a separate validation module. These are design choices, not certification of the entire latest enclosure assembly. Source chat `01a1a4b3-0490-7540-9f84-4185bceda8c4`, items `01a1a4b3-0a3b-7a53-9573-033e01a1cf4d`, `01a1a52d-c8c9-7843-97e1-48883bb3c647`, `01a1f5b7-62ab-74c3-ae64-236eabbf49ff`. Final report should credit the external reference mechanism identified in the mechanical provenance package; Ziyan's contribution is adaptation/CAD/integration, not invention of that reference geometry.
+
+## 6. ASM/context boundary: include completed software without claiming physical cloud acceptance
+
+There are multiple distinct software states:
+
+1. `agent-session-manager/README.md:7-9,66` describes the clean inherited baseline, not the advanced development worktree. It alone would understate completed ASM development.
+2. `agent-session-manager-worktrees/host-foundation/README.md:3-9` and `contracts/SPEC.md:3-7` describe implemented local runtime, three manually bound logical slots, SQLite state, a production byte pipeline with virtual peer, exclusive Test Lab, traces/summaries and optional archive/Git foundation. `SPEC.md:7,79,178` explicitly exclude native observer/wake, real serial/NFC acceptance and deployed native telemetry. These are software/simulation contributions.
+3. `host-foundation/docs/context-archive.md:89-105` implements explicit selected-record synchronization, exact remote-head receipts and a <=400 B NDEF pointer **preview**; `preview_only=true`, `hardware_written=false`. Tests use temporary local bare Git repositories. Real provider cloud behavior, native Windows round trips and physical card writes remain separately unverified.
+4. The Dec 1/2 ASM live-demo integration checkpoint in `presentation/references/snapshots/R04/integration-status.json` says reader register probes passed but **card UID read, project-card write and integrated motor movement were false** for that integration attempt. This is historical; later standalone V1 success does not retroactively validate this ASM route.
+5. The Dec 4 final V1 console and hooks are a narrower, separately evidenced native-session-to-physical-display path using ADS1 and JSON USB. Do not merge its physical results with the host-foundation cloud/context preview into a claim of demonstrated cross-device context transfer.
+
+## 7. Actual personal contributions, dates and missing inputs
+
+Latest explicit user statement, Dec 5 00:19:27 CST: “我的技术部分主要是设计PCB，进行电脑端程序编写包括ASM和调试程序，然后机械的CAD制图和3D打印也是我做的”. Source: chat `01a243d9-8319-7ba1-8ab8-b501f34778ab`, item `01a244db-8717-7932-b85d-894c2a44ec85`. Supports **Ziyan: PCB design; host-side ASM/debug software; mechanical CAD adaptation; 3D printing**. It does not quantify percentages, hours or claim sole authorship of every repository line.
+
+Older Oct 2 plan allocated firmware/drivers and later print execution to Achintya, assembly/soldering/CAD to Kevin, and integration to all three. Source: chat `01a0fec9-5e31-7813-8c4c-b4b104bd9d28`, item `01a0ff8a-0cd2-7882-9a21-f6d0e4d9f709`, 2026-10-02 21:13:52 CDT. This is **planned allocation**. Its CAD/printing allocation was superseded by the Dec 5 completed-work statement.
+
+Dec 5 user explicitly answered that Kevin/Achintya contributions were “尚未确认，个人贡献仍留空”, and repeated “另外两个组员的个人贡献继续留空”. Source: presentation chat, items `01a247eb-8e0b-7242-bc3e-735b276b8ba8` (14:28 CST) and `01a24853-33e8-7f42-ab9d-0aa09dfb12f3` (16:29 CST). Do not convert draft slides, speaking roles or old ownership tables into confirmed completed contributions.
+
+**Missing inputs:** final Achintya and Kevin completed-work statements; actual per-person hours by task/date (including Ziyan); confirmation of any sole/shared authorship beyond the user statement; teammate-authored final-report sections/approval if required by the course. There are no verified percentages or final timesheets in the retrieved chats.
+
+The Oct 2 labor correction is a budgeting assumption: 8 h/week/person × 12 weeks × 3 = **288 estimated team hours**, 96 per person if distributed evenly in the estimate. User described typical time as possibly 6–8 h/week, not a retrospective recorded total. The hourly rate and any labor multiplier must come from the cost methodology/course source; none can be inferred as an actual wage. Same chat/item as the old role allocation above. School printers were already available, so the user required consumed filament cost rather than a commercial print-service charge. No reconciled actual paid total was found in chat evidence.
+
+No tests, physical moves, hooks or firmware were executed or changed for this audit. All numerical results above were recomputed from existing logs.

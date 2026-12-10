@@ -1,0 +1,13 @@
+# 2026-11-07 — R32-A03 four-screw lid repair
+
+[中文](2026-11-07-r32-a03-four-screw-cover.zh-CN.md)
+
+Event and recorded date: 2026-11-07, America/Chicago. Tom reported the lid still lifting off and proposed front capture slots or four corner screws. Codex recommended screws, asked an optional preference question, stated the assumption and implemented that alternative; no reply to that preference question had arrived at this record. Implementation, geometry checks and packaging are Codex-assisted work. No physical measurements or hours are invented.
+
+The A02 open native was preserved and compared with its archived/cloud baseline before a separate A03 was created. Four M3×12 screws use Ø3.4 mm lid clearances and Ø2.50 mm PLA tapping pilots, with 8 mm nominal engagement. The seats are wall-supported above the mainboard/microphone, with 45° gussets. Old flexures and rear roof capture are removed, while the skirt locates. Three rear gear notches were added because full-assembly vertical removal initially collided with the driven gears at 8 mm lift. Thin legacy corner details were cleaned.
+
+Only base/lid bodies change, with four added nonprinting fastener envelopes. The other 2,147 body summaries and both FFC meshes match. Static, sampled lid/six module service paths and screwdriver access pass digitally. Four print meshes are watertight with complete DfAM reports; three actual PLA slices have no supports/warnings. Plate 01 is 41:09 / 6.12 g; full base/lid remain trial parts. Local and private Fusion cloud v1 reopening match 2,153 solids/two meshes. Thirteen repository unit checks pass; five existing generated-document/stale-electrical-evidence findings remain unrelated.
+
+The PLA pilot bores must be tapped M3×0.5 and cleaned before use. Thread pull-out, screw tightening, center/corner uplift and 50-cycle wear are unmeasured. Existing module-fit selection, four frame driver-pilot support paths, loaded flipping and firmware calibration remain open. No print dispatch or GitHub push occurred.
+
+Next: print the corner coupon, tap and fit a real screw, then evaluate the matched lid/base and record retention/cycle results. [Guide](../../cad/assemblies/R32-ten-leaf/A03/DESIGN_CHANGE_GUIDE.md), [printing](../../cad/assemblies/R32-ten-leaf/A03/manufacturing/README.md), [native checks](../../cad/assemblies/R32-ten-leaf/A03/evidence/native/verification.json).

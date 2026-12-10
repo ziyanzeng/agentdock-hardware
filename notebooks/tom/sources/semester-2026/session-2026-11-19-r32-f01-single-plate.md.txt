@@ -1,0 +1,19 @@
+# R32-F01-P01 single-module validation printing
+
+[中文](2026-11-19-r32-f01-single-plate.zh-CN.md)
+
+- Event and recording date: 2026-11-19, America/Chicago, same-day request and preparation.
+- Contributions: Tom requested exactly one isolated flipclock print with ten leaves, motor transmission and Hall mounting, and explicitly confirmed X1 Carbon / 0.4 mm / PLA. Codex arranged, sliced, exported and checked the files. No physical printing, attendance or hours are attributed.
+- Evidence: print preparation and software checks; physical acceptance pending.
+
+The [P01 package](../../cad/prototypes/R32-F01-original-flip/printing/P01/README.md) uses the frozen F01 source from commit `5875c68`. It contains 18 printable objects on one plate, with no enclosure, NFC, fit coupons or separate ratchet detent. All geometry changes in this session are rigid printing transforms; the native F01 hash remains `49d70685b2072c3dd7141c6dd38f30eaee09f3c1ce7fb027d5fd86c53f9a15c4`.
+
+The original ten leaves lie flat. The frame has localized support and protected fit regions; the other 17 objects are support-free. An initial actual-toolpath review found supports in a journal, mounting bores and peg bands. Nonprinting support blockers were added to the frame, and companion support was disabled before reslicing. The final toolpaths have no support hits in the documented protected regions. All 18 objects have first-layer extrusion and their extrusion bead bounds fit the X1 Carbon bed.
+
+TextToCAD 0.10.3 executed the mesh transformation/check scripts. Bambu Studio 02.08.02.61 CLI's preliminary job omitted the printer model ID; upstream issue 12870 and proposal 12871 document that lookup defect. The final project was opened, sliced and exported in the Bambu Studio GUI, which wrote `BL-P001` itself. Verification independently checked embedded settings, slice metadata and G-code for X1 Carbon, 0.4 mm and PLA, plus G-code MD5, membership and source STL hashes. Configured project meshes differ from oriented STLs by at most 0.000001993 mm at a vertex.
+
+Final job SHA-256: `2f067f52f1b826f321df144c297b3b9519d5baa8ef51c8abdc07628d73ed73e8`. Estimate: 30,745 seconds / 91.45 g, 0.16 mm layers, Generic PLA, textured PEI. This is a slicer estimate. No print job was sent; fit, leaf release, gear strength, motor temperature and Hall phase are unmeasured. Fusion/cloud state and whole-device CAD selection are outside this print-only change. No GitHub push was performed.
+
+Next: print this single plate, clean accessible supports, assemble the ten-leaf mechanism for free hand rotation, then install the motor/pinion keeper and Hall/driver components for low-speed stepping and homing tests. Retain results separately from these digital checks.
+
+Evidence: P01 `evidence/verification.json`, `project-mesh-check.json`, `final-support-review.json`, `profile-provenance.json`; source geometry and license in the parent F01 guide. Upstream: [Bambu issue 12870](https://github.com/bambulab/BambuStudio/issues/12870), [proposal 12871](https://github.com/bambulab/BambuStudio/pull/12871).

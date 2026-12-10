@@ -1,0 +1,82 @@
+# ADR-006: Personal ASM host architecture and clean baseline
+
+Status: accepted implementation direction, September 22, 2026. This decision supersedes the external host-module ownership in the historical migration documents. It does not certify implemented features. Submitted course proposal text remains unchanged; this document records the software scope delta.
+
+## Current baseline and boundaries
+
+Historical Phase0 baseline: the clean root retained the inherited React/TypeScript/Vite frontend and Python application, existing APIs, synthetic fixtures, and third-party attribution. Daily Tasks still existed at that baseline and was scheduled for Phase1 removal. Real device control, native Windows support, context synchronization, desktop wake, and closeout were not baseline capabilities. Historical test reports certify only their named old commits. The planned remote main replacement and retirement of the specifically authorized old release tag/CI run have since completed; the CI workflow remains a quality gate.
+
+Current implementation status is maintained in [README](../../README.md) and [context archive](../context-archive.md): Phase0 remote rebuilding is complete, and this development round adds the host state foundation and optional context archive/synchronization. Skill reports are not a native desktop observer. Native desktop observation/wake, native Windows operation and physical acceptance remain unverified; the design decisions and future phase requirements below remain in force.
+
+ASM owns all host modules: S1 project/session state and slot association; S2 platform connectors and checkpoint construction; S3 context storage, access, and synchronization. S4-S7 cover NFC read/write, MCU protocol/state, mechanics, and power, with firmware and hardware retained as separate components. ASM includes the host side of their integration. Never access or modify the independent upstream production checkout, database, or service as part of this work; there is no project-data migration from it.
+
+Keep React/TypeScript/Vite and Python. Support macOS and native Windows through one npm lifecycle interface. Preserve isolated worktrees, checkout-local runtime data, development ports 44500-44509, English built-in text, and Unicode user input. Do not present native Windows support as complete before testing it.
+
+## Personal product and state model
+
+The default product is for an individual with three fixed slots. Manual project binding and status indication work without Git, cloud, or NFC. Context is an optional add-on; cloud is off by default. Physical cards stay fixed in their holders until manually pressed and removed; there is no motorized card ejection.
+
+Five colors represent ordered status: error/red, waiting_input/blue, warning/yellow, running/green, idle/white. Aggregate the project's selected session set using that priority. Native state recovery updates the display automatically. Unknown sources cannot imply running. Keep requested display/position, observed hardware state, and connection state independent.
+
+Manual clear acknowledges only the current attention episode. It does not change raw platform state or approve any tool. Duplicate events and heartbeats in that episode do not relight attention; a new problem, new turn, or escalation may relight it. Mode switches, rebinding, removal, and reboot change the generation, so old events cannot control a new binding. Distinguish native_agent_id, role, and parent because Codex subagents may share session_id.
+
+Developer Mode is off by default. When enabled, each project may choose exactly one CTO reporter. Executor conversations remain visible but do not directly drive hardware. CTO mode coordinates genuinely independent Codex conversations, each with its own thread_id, history, and lifecycle. Coordinator/executor are ASM logical roles, never native subagent parent/child creation. According to user configuration, the CTO may create independent conversations or send messages to existing independent conversations, injecting execution-role context. Only CTO reports drive hardware. Native subagent shared-session handling is a defensive boundary and must not become the CTO implementation path. A disconnected CTO is an explicit abnormal state, never a silent fallback to executor reporters. CTO retries and subtask orchestration belong to the agent workflow; ASM does not implement a swarm scheduler.
+
+## Product information architecture
+
+Remove Daily Tasks and its scheduling, recurrence, dependencies, claiming, and completion UI, APIs, and skills in Phase 1. Mark old interfaces explicitly retired. High-level to-dos may remain as text.
+
+Retain Trace Hub: each user turn and significant supplemental input links to the agent summary, artifacts, and Git references. Retain project summaries and daily, weekly, monthly, quarterly, and yearly summaries with cross-references to their sources. Source summaries cannot replace raw Traces. Incomplete summary generation remains visibly pending.
+
+Rebuild Projects as Project Archive, a virtual directory containing identity, brief, goals/planning, and references to sessions, documents, and repositories. Remove the requirement that acceptance must complete before a project can be archived. Pages are Runtime (default home), Archive, Trace Hub, Summaries, Hardware, Hardware Test Lab, Cloud Sync, and Settings/Setup. Preserve shared CSS, desktop and 390 px layouts, keyboard interaction, and focus accessibility.
+
+## Context and checkpoint contract
+
+Context stores high-level state, decisions, planning, and summaries. Each project's agent owns that project's code and files. ASM never performs Git writes in project repositories. Its only Git write target is a dedicated personal context repository whose working copy is outside ASM source.
+
+Use readable Markdown and JSON records, paginated by project, time, and type, with source references. Do not add vector search, RAG, or embeddings. SQLite stores operational state, queues, and indexes; archive files are the source records from which archive indexes can be rebuilt.
+
+Every checkpoint identifies fixed Trace/source versions, project_key, platform/session/turn, UTC time, project code commit, dirty/unpushed/incomplete qualifications, non-code artifact references and hashes, and coverage/exclusions. Keep the context Git head separate from the project code Git head. Persist locally before acknowledging a write; Git failures cannot discard recorded data.
+
+Use the same context repository and permission boundary, existing Git/SSH credential helpers, and no additional team ACL or encryption/identity system. Preserve same-origin/Host validation on the local API and restricted connection tokens. Never put credentials in records.
+
+Context sync uses fetch, commit, and ordinary push; routine operation never force-pushes. Enabling sync does not automatically upload backlog. Concurrent independent records may merge. Same-record conflicts preserve both versions and pause synchronization.
+
+NFC carries only random vault/project identifiers, a verified remote commit head, version/date/card revision, and integrity fields. It carries no credentials, body text, private paths, or sensitive names. Verify cloud state before writing a card, then read back and verify the complete content. Inserting a card never silently replaces a manual binding.
+
+## Platform connectors and agent skills
+
+Provide asm-session for registration/reporting/intent claiming, asm-context for Traces/browsing/cross-indexing, asm-closeout for policy-driven closeout and evidence receipts, and asm-cto for the advanced reporter. Use a shared CLI/HTTP protocol and a durable control-intent queue. Pull intents at safe boundaries and push lightweight lifecycle updates.
+
+Skills cannot themselves wake an idle agent. Detect observer and wake capabilities independently. The first integration must validate Codex desktop; the CLI is an independent fallback, not proof of desktop support. Prepare Claude and OpenCode connectors for teammate testing. Use native_thread_id for the independent conversation identity and dispatch by thread_id. native_session_id may identify a shared session-tree root and remains separate metadata, never a dispatch target. Match the exact thread_id, working directory, and ownership; never use --last or override model/permissions. When desktop wake is unavailable, report manual_resume_required explicitly.
+
+## Call it a day
+
+1. Freeze the scope of this closeout operation and wait for each current turn to end naturally.
+2. Deliver the intent to, and wake if supported, the bound closeout agent.
+3. The agent applies that project's preconfigured documentation/commit/push policy. An unconfigured policy is report_only. ASM does not execute project Git operations itself.
+4. Record the Trace and, if enabled, context. Optionally commit/synchronize the context repository and verify the result.
+5. For a present card with eligible verified cloud state, write and fully read back the checkpoint reference.
+6. On success, logically unbind the slot; the user removes the card manually.
+
+Unchanged projects reuse verified records without waking an agent again. Repeated intents are idempotent and operations for a session are serialized. New work returns that project to pending. Successful projects may leave the operation; failures retain their bindings and report partial completion. Without NFC, skip card writing. With context off, skip context saving. With cloud off, state local only and leave the card's previous remote head unchanged. A failure at any stage cannot be described as a complete cross-device save. ASM cannot guarantee that unsaved GUI memory has been written to disk.
+
+## Implementation phases and module seams
+
+| Phase | Scope | Required evidence |
+| --- | --- | --- |
+| 0 | Local recoverable backup, content audit, clean root baseline, retired old release/CI lineage | Restore verification, reviewed clean candidate, no runtime/private data in Git |
+| 1 | State product, Daily Tasks removal, Codex desktop state connector, manual three-slot operation and mock | State/episode/generation tests, explicit retired routes, desktop connector evidence |
+| 2 | Hardware pipeline and Test Lab, one development-board slot then three | Shared byte-pipeline simulation and separate physical results |
+| 3 | Context, summaries, skills, private Git, card preview | Durable records, source references, conflict and sync evidence |
+| 4 | Control intents, wake, Call it a day, CTO, remaining connectors | Exact-session integration, partial/idempotent closeout, capability-specific evidence |
+
+Keep server.py as thin routes around core, events, platforms, device, context, sync, closeout, and os_support modules. Persist input, resulting state, and outbox in one transaction. SSE is notification only. Replace fcntl, getuid, lsof, and POSIX shell environment assumptions for native Windows. The simulated byte peer must use the production pipeline, not a separate state machine that bypasses it.
+
+## Hardware interface and acceptance
+
+Maintain versioned shared fixtures for HELLO/CAPABILITIES, heartbeat/snapshot, bind/unbind/display, ACK distinct from motion completion, home/stop/fault, and chunked NFC write/readback. Frames are at most 512 bytes; total NDEF is at most 400 bytes. Heartbeats are at least 1 Hz; three missed heartbeats mark the connection stale. Target ACK at most 100 ms and H2 success at least 95% within 15 seconds. These are requirements until measured.
+
+On reconnect, read the snapshot and reconcile; never blindly replay old motion or NFC commands. Hardware Test Lab holds an exclusive test lease so runtime and tests cannot compete for the driver. Firmware owns physical protection.
+
+Acceptance includes at least 1,000 interleaved three-project events with reordered delivery, duplicates, and rebinding, with zero wrong-slot outcomes; ten Mac-Windows-Mac context round trips; restart, offline, conflict, partial closeout, and card readback cases. Report mock and physical results separately. Include desktop/390 px, keyboard, English/Unicode, and isolated empty-clone evidence. Tests and implementation completion do not imply hardware or human acceptance.

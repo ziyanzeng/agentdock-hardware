@@ -1,0 +1,27 @@
+# R32-A02 direct press and cover locking
+
+[中文](2026-11-07-r32-a02-direct-press-cover-lock.zh-CN.md)
+
+- Event and record: 2026-11-07, America/Chicago; this implementation session.
+- Attribution: Tom selected all PLA, the reliable ten-leaf reference, direct plugs and a releasable cover. Codex authored the guide, scripts, CAD integration and digital checks. No hours, attendance or owner physical measurements are inferred.
+- Evidence: owner decision, assisted implementation, approximate calculation and software checks; no physical measurements.
+
+## Objective and reasoning
+
+Replace A01 lateral slide locks with the requested direct press interface and correct inadequate cover capture. Write paired guidance first, then five total-interference coupons and stopped latch/rear-tongue pairs. Preserve 246mm length, 82mm pitch, electronics and FFCs.
+
+## Work completed
+
+The separate A02 native replaces base/cover, three frames, three NFC carriers and three tie references. 2,138 retained solid summaries and both FFC meshes match. Static checks, six stated-order vertical service paths and full-hook cover poses pass sampling. Private Fusion v1 processing and reopen comparison completed. All 21 changed/coupon meshes are watertight with complete DfAM facts; five plates were sliced offline.
+
+## Verification and limitations
+
+0.10mm is provisional; selected interference remains null. Approximate nominal hook strain is 0.222%, without material/fatigue validation. Slicing rounds rib tips; variants remain monotonic but do not establish exact 0.05mm printed steps. Actual support clears 41 of 45 regions; four frame driver pilots still contain support, holding the full-frame plate pending process correction or demonstrated cleanout. All 13 tool regression tests pass. Repository check retains four generated-document drift findings and stale electrical evidence; these are not hidden or promoted to acceptance.
+
+## Decisions and next steps
+
+Print plate 01 first, measure single/four-foot fit, latch force/recovery, cycles and 24-hour retention, then select dimensions. Full assembly/loaded-drive physical tests have not occurred. No printer dispatch or GitHub push.
+
+## Sources
+
+[Guide](../../cad/assemblies/R32-ten-leaf/A02/DESIGN_CHANGE_GUIDE.md), [candidate/evidence](../../cad/assemblies/R32-ten-leaf/A02/README.md), [print findings](../../cad/assemblies/R32-ten-leaf/A02/manufacturing/README.md).

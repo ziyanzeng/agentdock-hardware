@@ -1,0 +1,62 @@
+# 2026-11-11 — SP1 manufacturing spacing re-audit
+
+[中文](2026-11-11-mainboard-sp1-spacing-reaudit.zh-CN.md) · [Notebook](README.md)
+
+- Event and recording date: 2026-11-11, America/Chicago. The supplied supplier screenshot displays 2026-11-12 03:25:48; its timezone was not verified.
+- Contributions: Tom supplied the second rejection and requested another check. Codex performed computer-use inspection in KiCad, native geometry analysis and independent checks of the delivered Gerbers.
+- Evidence: software checks and geometric calculations only; no physical measurements or supplier acceptance.
+
+## Outcome
+
+The delivered SP1 ZIP still contains actual copper gaps below the supplier's stated 0.15 mm requirement. At least four distinct physical areas are confirmed. The earlier three-via repair was real but was not a complete manufacturing spacing check. SP1 must not be represented as fabrication-cleared.
+
+The supplier screenshot identifies order Y67-9263447A and an SP1 filename, and displays 0.250 mm and 0.051 mm. It gives no layer or coordinates. The reproduced 0.050 mm gap is a confirmed defect, but cannot be identified conclusively as the exact CAM marker in that cropped screenshot.
+
+## Inputs and unchanged design
+
+- Native: `pcb/r31/mainboard/mainboard.kicad_pcb`, SHA-256 `528686fbefc3b721724b8bbc33d39ba233b14e070f44c63ff0fd825932608f36`.
+- Delivered archive: `submissions/Team17_Mainboard_v0.2.0-SP1_Gerber_Drill.zip`, SHA-256 `b30be2499201d89381e3a41ad2bb54395689bf23175883b5e293f76cda800ac4`.
+- The 11 extracted Gerber/drill files match every archive member byte-for-byte. This review did not change the native authority, silkscreen, or delivered ZIP. A diagnostic rule was added only to an isolated review copy.
+- Evidence directory: `../../../outputs/pcb-spacing-reaudit-2026-11-11/` relative to this notebook. It contains `input-verification.json`, `gerber-union-gap-findings.json`, `focused-physical-drc.json`, analysis scripts and the annotated artwork below. These internal records are not TA upload files.
+
+## Confirmed areas
+
+Coordinates below are KiCad board coordinates in mm; they mark gap midpoints, not component origins.
+
+| Area | Layers | Copper features | Gap, mm | Approximate location X, Y |
+| --- | --- | --- | ---: | --- |
+| 1 | F.Cu / L1 | Two parallel `/3V3_LOGIC` tracks | 0.050000 | 67.325, 79.850 |
+| 2 | F.Cu / L1 and GND / L2 | J2 A4 and `/VBUS_RAW` via | 0.100936 | 82.145, 56.500 |
+| 3 | F.Cu / L1 | `/3V3_LOGIC` track and via | 0.104073 | 72.551, 71.401 |
+| 4 | Power_Signals / L3 and B.Cu / L4 | Two `/GND` vias | 0.143448 | 73.282, 67.044 |
+
+![Actual SP1 merged copper artwork, annotated](../../../outputs/pcb-spacing-reaudit-2026-11-11/confirmed-gerber-gaps.png)
+
+Area 1 is a 6.0 mm-long slit between 0.5 mm-wide vertical tracks at X=67.600 and X=67.050. Their overlapping straight sections extend from Y=76.850 to 82.850. Equation (1): gap = 0.550 − 0.500 = **0.050 mm**. The lower end near X=67.350, Y=83.050 also has a 0.100 mm track-to-via gap. The exact primary track UUIDs are `3f591be0-bf9b-4424-b80d-6a794a7e40f7` and `63d712f9-d6fd-45dc-a593-c535327a2fca`.
+
+## Method, results and limits
+
+1. Native pad/track/via shape screening found 201 positive-distance pair candidates below 0.15 mm across all four copper layers. These are candidate object distances, not 201 manufacturing defects.
+2. Gerbonara 1.6.3 parsed the actual delivered copper Gerbers. Shapely 2.2.0 merged all dark artwork, including copper pours. Circular boundaries used 128 segments per quadrant; arc approximation error was 0.00001 mm. All source primitives were checked to be dark, so no unsupported polarity subtraction was silently omitted.
+3. Cross-sections were checked against merged copper to eliminate locations covered by other artwork. Nine clear cross-sections remain, corresponding to the four areas above after grouping repeated endpoints and duplicate layers. This proves those gaps exist; it is not an exhaustive CAM clearance or minimum copper-neck-width certification. A separate morphological screen produced 45 unconfirmed candidates, including corner artifacts, and was not counted as 45 defects.
+4. Computer use in KiCad 10.0.6 reproduced Area 1 with an isolated `physical_clearance` rule targeting the two identified tracks. The GUI explicitly reports required 0.1500 mm, actual 0.0500 mm. CLI export of the same diagnostic returns one error, three existing warnings and zero unconnected items (exit 5). Schematic parity was not run in this diagnostic. Report SHA-256: `47f33ad9bde03632e151d1828ca1e5a8ac80e8fa78e5c24ad33bcb7f08cd4487`.
+5. Native routed track widths have a minimum of 0.25 mm: 1,331 segments at 0.25; 174 at 0.50; 2 at 0.601; 3 at 0.75; and 285 at 1.00 mm. This checks track objects, not every merged-copper neck. The confirmed rejection-relevant findings are spacing defects.
+
+The three existing warnings are `/5V_PROTECTED` and `/I2C3_SDA` track endpoints not centered on their vias, and U5 through-hole/SMD type metadata mismatch. They were not hidden or changed.
+
+## Why the earlier check missed this
+
+The earlier SP1 verification checked three repaired via pairs and a 0.1 mm via-spacing threshold. That scope omitted same-net track gaps and gaps between 0.1 and 0.15 mm. KiCad electrical `clearance` applies to different nets; `physical_clearance` can include the same net. Simply obtaining zero electrical-clearance errors does not establish the absence of etching gaps in the exported artwork.
+
+The supplier now explicitly requires 0.15/0.15 mm in the rejection. Its public capability page separately lists same-net track spacing at 0.25 mm. A subsequent repair should account for that stricter same-net requirement, not merely move each measured slit to 0.15 mm. Order copper weight was not shown in the screenshot and must not be inferred from the rejection threshold.
+
+## Next work
+
+Remove or widen these same-net slits using electrically appropriate routing/copper changes, inspect other comparable geometry, refill copper, run electrical checks, then check the final merged Gerbers with the applicable supplier constraints. Only after that should a replacement manufacturing ZIP be generated. Preserve the established TA format: only the required Gerber and drill files, with Team17/revision/purpose in each filename and no added explanatory files.
+
+## Sources
+
+- [Prior SP1 repair and packaging record](2026-11-10-mainboard-sp1-spacing-fix.md).
+- User-supplied second-rejection screenshots in the current conversation; original basenames `b94a098ad74ca17cee31fa71aeaaac0f.png` and `9bd35892474c94189ddb69faad850986.png`.
+- [JLCPCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities), accessed 2026-11-11.
+- [KiCad 10 custom constraint definitions](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#custom_design_rules), accessed 2026-11-11.

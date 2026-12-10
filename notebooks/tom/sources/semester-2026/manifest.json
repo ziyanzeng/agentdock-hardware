@@ -1,0 +1,360 @@
+{
+  "prepared_on": "2026-12-09",
+  "timezone": "America/Chicago",
+  "sources": [
+    {
+      "original_path": "final-report/sources/review-notes/git-audit-report.md",
+      "original_sha256": "a39d3a0eb92d9baf107a457f2e6cdcc330e857b48cbce631e55f3d222c945b44",
+      "copy": "git-history.txt",
+      "copy_sha256": "17ae9b5e9a723593bb6901a7b8a099f179da475c6bf60c13e142f94f5868d3b2",
+      "kind": "excerpt"
+    },
+    {
+      "original_path": "final-report/sources/review-notes/report-software-history.md",
+      "original_sha256": "30a78c1e900bfe4581fff16fc418b22204f2053ba31ed6ba16fb34b457a2cbca",
+      "copy": "software-evidence.txt",
+      "copy_sha256": "30a78c1e900bfe4581fff16fc418b22204f2053ba31ed6ba16fb34b457a2cbca",
+      "kind": "snapshot"
+    },
+    {
+      "original_path": "final-report/sources/review-notes/conversation-audit.md",
+      "original_sha256": "a04d1cb80f783766a4760f7ccdcc56e28f27934187094f1c2e62bf0fe91e3164",
+      "copy": "design-decisions.txt",
+      "copy_sha256": "21de2ba88bdafbc366c0d06fee96cc876db2bff10b3f09a9e6a3d2ca89d54daf",
+      "kind": "excerpt",
+      "extraction_note": "Selected section; trailing blank lines normalized."
+    },
+    {
+      "original_path": "agent-session-manager-worktrees/host-foundation/docs/adr/0006-host-architecture.md",
+      "original_sha256": "8d06b35b3f07d0b1a1282d2800289b2007a46c017cc04f78bc7f4b7ad372fbae",
+      "copy": "host-architecture.txt",
+      "copy_sha256": "8d06b35b3f07d0b1a1282d2800289b2007a46c017cc04f78bc7f4b7ad372fbae",
+      "kind": "snapshot"
+    },
+    {
+      "original_path": "agentdock-firmware/tools/v1_session_card.py",
+      "original_sha256": "5d5c74645d05b54391405a1c3c67852a547cdc6f60698d6eb5a1cd3e9ec1e82a",
+      "copy": "v1-session-card.py.txt",
+      "copy_sha256": "5d5c74645d05b54391405a1c3c67852a547cdc6f60698d6eb5a1cd3e9ec1e82a",
+      "kind": "snapshot"
+    },
+    {
+      "original_path": "agentdock-firmware/tools/v1_lifecycle.py",
+      "original_sha256": "322ea9527935f9b960d42dd970abab72ad970ab3e2be43b124a7fc5ef2716855",
+      "copy": "v1-lifecycle.py.txt",
+      "copy_sha256": "322ea9527935f9b960d42dd970abab72ad970ab3e2be43b124a7fc5ef2716855",
+      "kind": "snapshot"
+    },
+    {
+      "original_path": "agentdock-firmware/build/v1-video/commands.jsonl",
+      "original_sha256": "b0fa7952b8f36763e0673c1005c32051de3cf7d8c4d45fe01cb60923d34d664d",
+      "copy": "v1-commands.jsonl",
+      "copy_sha256": "b0fa7952b8f36763e0673c1005c32051de3cf7d8c4d45fe01cb60923d34d664d",
+      "kind": "snapshot"
+    },
+    {
+      "original_path": "/private/tmp/ece445-final-plan-research/conversations/01a04597-b65c-7850-86ca-4abd22fe67d7.json",
+      "original_sha256": "835d2f523448876854862bb008691b64052f88742c53fcca91c31243cd79bda4",
+      "copy": "concept-excerpts.json",
+      "copy_sha256": "4be683fdad8a9114fcc06bfbda2de83c3948efc2a972c49a1f27d2b7b696bd9b",
+      "kind": "selected user excerpts"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-14-fixed-slots-and-flip-display.md",
+      "original_sha256": "ef38faf87fccf34d11a18da9e23a8a4198ea622cc7c064f19c379beb39d68be6",
+      "copy": "session-2026-09-14-fixed-slots-and-flip-display.md.txt",
+      "copy_sha256": "ef38faf87fccf34d11a18da9e23a8a4198ea622cc7c064f19c379beb39d68be6",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-11-cad-submission.md",
+      "original_sha256": "cef1f27d8a5a23ad7f93907d17d60503b39de417940973c9a203692a3c09707c",
+      "copy": "session-2026-09-11-cad-submission.md.txt",
+      "copy_sha256": "cef1f27d8a5a23ad7f93907d17d60503b39de417940973c9a203692a3c09707c",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-08-cad-methods.md",
+      "original_sha256": "1ece62755f38f003d0755589cc49bc0a68e1558cf31dd181b2889b8042977b2a",
+      "copy": "session-2026-09-08-cad-methods.md.txt",
+      "copy_sha256": "1ece62755f38f003d0755589cc49bc0a68e1558cf31dd181b2889b8042977b2a",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-16-soldering-test-preparation.md",
+      "original_sha256": "317fff46d8d3cdd0feab0f02e21fb13a0f423d8ed3f5ec98415f95c1475044bb",
+      "copy": "session-2026-09-16-soldering-test-preparation.md.txt",
+      "copy_sha256": "317fff46d8d3cdd0feab0f02e21fb13a0f423d8ed3f5ec98415f95c1475044bb",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-17-architecture-and-5v-revision.md",
+      "original_sha256": "b79fbcb96e77cfcc3082df9557332949fda821062dcf305aa4bafdac01acc9a6",
+      "copy": "session-2026-09-17-architecture-and-5v-revision.md.txt",
+      "copy_sha256": "b79fbcb96e77cfcc3082df9557332949fda821062dcf305aa4bafdac01acc9a6",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-18-mcu-budget-and-motion.md",
+      "original_sha256": "12da0237cfc921950ccd4f359963e62419118eefe6f0c006fd40ad3c0b5a639f",
+      "copy": "session-2026-09-18-mcu-budget-and-motion.md.txt",
+      "copy_sha256": "12da0237cfc921950ccd4f359963e62419118eefe6f0c006fd40ad3c0b5a639f",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-27-r1-baseline-and-repositories.md",
+      "original_sha256": "5840f6bfa35429432ba0f880dcd0fbec10487c33de8fba60839b280ffcabfa42",
+      "copy": "session-2026-09-27-r1-baseline-and-repositories.md.txt",
+      "copy_sha256": "5840f6bfa35429432ba0f880dcd0fbec10487c33de8fba60839b280ffcabfa42",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-24-team-hardware-handoffs.md",
+      "original_sha256": "6a9f89db25a6a4bbb9a2f6727c1c20fc5566adcc197a2d6eb330f09eb153fedb",
+      "copy": "session-2026-09-24-team-hardware-handoffs.md.txt",
+      "copy_sha256": "6a9f89db25a6a4bbb9a2f6727c1c20fc5566adcc197a2d6eb330f09eb153fedb",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-25-component-specification-review.md",
+      "original_sha256": "1572e00b6fe07ca3bfc0e9c9e27de55e9eef63a4c878067f515a70fba94684fb",
+      "copy": "session-2026-09-25-component-specification-review.md.txt",
+      "copy_sha256": "1572e00b6fe07ca3bfc0e9c9e27de55e9eef63a4c878067f515a70fba94684fb",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-22-host-device-state-contract.md",
+      "original_sha256": "80058c669b323437b00f2de89f445b9f2479712428343e396cf4e924fe0b30ac",
+      "copy": "session-2026-09-22-host-device-state-contract.md.txt",
+      "copy_sha256": "80058c669b323437b00f2de89f445b9f2479712428343e396cf4e924fe0b30ac",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-29-ta-usb-cc-nfc-review.md",
+      "original_sha256": "efddd8ea95cd761bf8089da501fb60181565fe7017f02f86b67c1966b80c5240",
+      "copy": "session-2026-09-29-ta-usb-cc-nfc-review.md.txt",
+      "copy_sha256": "efddd8ea95cd761bf8089da501fb60181565fe7017f02f86b67c1966b80c5240",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-30-one-system-procurement.md",
+      "original_sha256": "4a139affd60d4ef5b77b51094cc0cb04d14beaae6793b53dac17577df872e358",
+      "copy": "session-2026-09-30-one-system-procurement.md.txt",
+      "copy_sha256": "4a139affd60d4ef5b77b51094cc0cb04d14beaae6793b53dac17577df872e358",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-28-pre-power-freeze.md",
+      "original_sha256": "2b5fd0135c1f61e48ff4598162cdb9ca234a42911d000498cae27b0c8164ec64",
+      "copy": "session-2026-09-28-pre-power-freeze.md.txt",
+      "copy_sha256": "2b5fd0135c1f61e48ff4598162cdb9ca234a42911d000498cae27b0c8164ec64",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-29-ldo-v010-selection.md",
+      "original_sha256": "f1f6019c9bb90e06a933fd5282469fa7b0105a04d4e0e0c070d0b1246d011eda",
+      "copy": "session-2026-09-29-ldo-v010-selection.md.txt",
+      "copy_sha256": "f1f6019c9bb90e06a933fd5282469fa7b0105a04d4e0e0c070d0b1246d011eda",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-29-power-chain-calculations.md",
+      "original_sha256": "c118485ed23551e02a9c0f4a43d5f4019b5fd1c686a5cfa47f1dc291819e17dd",
+      "copy": "session-2026-09-29-power-chain-calculations.md.txt",
+      "copy_sha256": "c118485ed23551e02a9c0f4a43d5f4019b5fd1c686a5cfa47f1dc291819e17dd",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-09-29-power-options-and-60mm-routing.md",
+      "original_sha256": "5c4937077326963a00cfa0aea7820a2595fe258dd70c40cfe363fbb5f411199d",
+      "copy": "session-2026-09-29-power-options-and-60mm-routing.md.txt",
+      "copy_sha256": "5c4937077326963a00cfa0aea7820a2595fe258dd70c40cfe363fbb5f411199d",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-10-06-eshop-request-and-demo-readiness.md",
+      "original_sha256": "90b60d7936b88fa7fdfac15b190b3bb829594537a34a3cd189b0ed0fc80b17b6",
+      "copy": "session-2026-10-06-eshop-request-and-demo-readiness.md.txt",
+      "copy_sha256": "90b60d7936b88fa7fdfac15b190b3bb829594537a34a3cd189b0ed0fc80b17b6",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-10-07-school-request-candidate-selection.md",
+      "original_sha256": "ed427f386f584706d5cc0645699a00969c07101c7a35b7ac57a37dede5df36da",
+      "copy": "session-2026-10-07-school-request-candidate-selection.md.txt",
+      "copy_sha256": "ed427f386f584706d5cc0645699a00969c07101c7a35b7ac57a37dede5df36da",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-10-27-r30-serviceable-iteration.md",
+      "original_sha256": "58c9c51a05c6885fa5f49c685ad95fa7bfee54e026c28363322a16d70d9399dc",
+      "copy": "session-2026-10-27-r30-serviceable-iteration.md.txt",
+      "copy_sha256": "58c9c51a05c6885fa5f49c685ad95fa7bfee54e026c28363322a16d70d9399dc",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-10-26-r29-integrable-prototypes.md",
+      "original_sha256": "64871cb34ada9f2682dde328c57de9d4532685bc2bca043c42a2362b6e8ea4f7",
+      "copy": "session-2026-10-26-r29-integrable-prototypes.md.txt",
+      "copy_sha256": "64871cb34ada9f2682dde328c57de9d4532685bc2bca043c42a2362b6e8ea4f7",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-10-31-a20-plate02-mount-repair.md",
+      "original_sha256": "4f7a1a0b3b0ae25774a7c544a79f8f783975db2c25c6cf4575a011fe24c1a894",
+      "copy": "session-2026-10-31-a20-plate02-mount-repair.md.txt",
+      "copy_sha256": "4f7a1a0b3b0ae25774a7c544a79f8f783975db2c25c6cf4575a011fe24c1a894",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-10-29-r31-controls-pcb.md",
+      "original_sha256": "f0a0de4f438ccdd0f01758d6596d123bef37341d174114dd71e5d6b4d62c262b",
+      "copy": "session-2026-10-29-r31-controls-pcb.md.txt",
+      "copy_sha256": "f0a0de4f438ccdd0f01758d6596d123bef37341d174114dd71e5d6b4d62c262b",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-10-30-a12-compact-nfc.md",
+      "original_sha256": "40d7266e0f1483ff39909e5244e299a18cb64a02ddce2f1de6311de4ff226e8f",
+      "copy": "session-2026-10-30-a12-compact-nfc.md.txt",
+      "copy_sha256": "40d7266e0f1483ff39909e5244e299a18cb64a02ddce2f1de6311de4ff226e8f",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-07-r32-a03-four-screw-cover.md",
+      "original_sha256": "9c33af78c8f43f3095bab354bf9604e8d36c1521b9ec178a72aa12c0200b215a",
+      "copy": "session-2026-11-07-r32-a03-four-screw-cover.md.txt",
+      "copy_sha256": "9c33af78c8f43f3095bab354bf9604e8d36c1521b9ec178a72aa12c0200b215a",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-07-r32-a02-direct-press-cover-lock.md",
+      "original_sha256": "b05a7891528205be5f2b6956201b5b2ca8e09cd4323c2708052762913266fd86",
+      "copy": "session-2026-11-07-r32-a02-direct-press-cover-lock.md.txt",
+      "copy_sha256": "b05a7891528205be5f2b6956201b5b2ca8e09cd4323c2708052762913266fd86",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-04-r32-ten-leaf-hall-simplification.md",
+      "original_sha256": "b40deeecd3ae12988e53931b4f2d9b2449e602cedec8363eb6efe00313e91ef4",
+      "copy": "session-2026-11-04-r32-ten-leaf-hall-simplification.md.txt",
+      "copy_sha256": "b40deeecd3ae12988e53931b4f2d9b2449e602cedec8363eb6efe00313e91ef4",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-10-r32-a05b-p01-separate-tests.md",
+      "original_sha256": "a61f1ad75d4ea839c35c71aa715896d3b910ca75219320c0634f90cfaf207f19",
+      "copy": "session-2026-11-10-r32-a05b-p01-separate-tests.md.txt",
+      "copy_sha256": "a61f1ad75d4ea839c35c71aa715896d3b910ca75219320c0634f90cfaf207f19",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-11-mainboard-sp1-spacing-reaudit.md",
+      "original_sha256": "aad8ec6e201ba7d4c451e748281cfa252f2cfcc7418d94ab03cb5d3771cd8559",
+      "copy": "session-2026-11-11-mainboard-sp1-spacing-reaudit.md.txt",
+      "copy_sha256": "aad8ec6e201ba7d4c451e748281cfa252f2cfcc7418d94ab03cb5d3771cd8559",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-11-mainboard-sp2-spacing-repair.md",
+      "original_sha256": "30e17159f4d2b98f6257788165c4665175212627029a1cb2d2020b56d529fa08",
+      "copy": "session-2026-11-11-mainboard-sp2-spacing-repair.md.txt",
+      "copy_sha256": "30e17159f4d2b98f6257788165c4665175212627029a1cb2d2020b56d529fa08",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-09-r32-a05b-nfc-integral-fit.md",
+      "original_sha256": "af231582d39fe20b4feb968d078ed13648ce7e240c033519aca5218bcb381b37",
+      "copy": "session-2026-11-09-r32-a05b-nfc-integral-fit.md.txt",
+      "copy_sha256": "af231582d39fe20b4feb968d078ed13648ce7e240c033519aca5218bcb381b37",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-11-procurement-300-budget.md",
+      "original_sha256": "4b9ae70e5d8d06ee1ecd7b59bf4d06c80a9edee96a2cb541d7fda2a53b115176",
+      "copy": "session-2026-11-11-procurement-300-budget.md.txt",
+      "copy_sha256": "4b9ae70e5d8d06ee1ecd7b59bf4d06c80a9edee96a2cb541d7fda2a53b115176",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-19-r32-f01-single-plate.md",
+      "original_sha256": "212b387c782a66e5a8a070dda538636034d69ff1c595c7e0483cddb0b13ed550",
+      "copy": "session-2026-11-19-r32-f01-single-plate.md.txt",
+      "copy_sha256": "212b387c782a66e5a8a070dda538636034d69ff1c595c7e0483cddb0b13ed550",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-19-r32-f01-original-flip.md",
+      "original_sha256": "96078067cc9d88c61e94a7285c2862136ca0fa3c69c41819844c4b40cdcbcbf3",
+      "copy": "session-2026-11-19-r32-f01-original-flip.md.txt",
+      "copy_sha256": "96078067cc9d88c61e94a7285c2862136ca0fa3c69c41819844c4b40cdcbcbf3",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-19-cad-review-handoff.md",
+      "original_sha256": "0eb63ddcdadb497404a60338b1247d0a39ef080e87da4c2c60ca7518e32d8bd0",
+      "copy": "session-2026-11-19-cad-review-handoff.md.txt",
+      "copy_sha256": "0eb63ddcdadb497404a60338b1247d0a39ef080e87da4c2c60ca7518e32d8bd0",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-20-v1-power-bringup.md",
+      "original_sha256": "034927ed80094777b3bc5ff9f439ce1e8096d81e791713c6c1c4149789f370b9",
+      "copy": "session-2026-11-20-v1-power-bringup.md.txt",
+      "copy_sha256": "034927ed80094777b3bc5ff9f439ce1e8096d81e791713c6c1c4149789f370b9",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-11-30-v1-jlink-preparation.md",
+      "original_sha256": "9d8aeb9000570116f2e6771fc6d17dbed801d36b5b1e2f55353bf401361a51bf",
+      "copy": "session-2026-11-30-v1-jlink-preparation.md.txt",
+      "copy_sha256": "9d8aeb9000570116f2e6771fc6d17dbed801d36b5b1e2f55353bf401361a51bf",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    },
+    {
+      "original_path": "agentdock-hardware/notebooks/tom/2026-12-01-v1-terminal-demo.md",
+      "original_sha256": "1cc7902585943646a9c36501b6dceeb405a4959a64783fcbae3a65541695578e",
+      "copy": "session-2026-12-01-v1-terminal-demo.md.txt",
+      "copy_sha256": "1cc7902585943646a9c36501b6dceeb405a4959a64783fcbae3a65541695578e",
+      "kind": "cited session snapshot",
+      "captured_on": "2026-12-10"
+    }
+  ],
+  "publication_note": "Cited session notes absent from the remote baseline are included as exact text snapshots; their design and manufacturing dependencies are not part of this notebook-only commit."
+}

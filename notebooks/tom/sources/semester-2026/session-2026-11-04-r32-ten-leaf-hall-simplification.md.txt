@@ -1,0 +1,48 @@
+# R32: reference ten-leaf mechanism and simple Hall support
+
+[中文](2026-11-04-r32-ten-leaf-hall-simplification.zh-CN.md) · [Notebook index](README.md)
+
+- Event dates/timezone: 2026-11-03–04, America/Chicago; dates reflect this work session, not physical test dates.
+- Recorded on: 2026-11-04.
+- Contributions: Tom identified unusable transmission/retention and module/base interfaces, supplied the previously working sliced file, selected ten leaves for reliability, and requested a plain Hall mount. Codex recovered the matching source family, implemented CAD changes and ran software geometry/mesh checks. Hours, attendance and physical work are not asserted.
+- Evidence classification: owner decisions, CAD implementation, geometric calculations and software checks. No physical measurement or powered acceptance.
+
+## Objective and decisions
+
+Start from the separately preserved R31-A20 native. Replace the unsuitable flip mechanism using the original ten-leaf Printables family; establish shaft torque transfer, gear axial retention and module slide locks. Preserve FFCs and electrical datums. Hall mounting should use a small number of printable features without appearance-driven complexity.
+
+The sliced 3MF contains no editable model vertices. The downloaded Printables 69603 family matches its part names; this establishes a usable reference family, not byte identity to Tom's old print. Original frame journals, keyed/compliant connector, hinge diameters and release geometry were retained. The plain tube and leaf body were narrowed 2 mm to avoid the actual Hall header.
+
+## Work completed
+
+- Installed official TextToCAD 0.10.3 for Codex only with telemetry disabled; used CAD/build123d and the unmodified DfAM tool. Measured all 88 previously selected STL files and the new oriented meshes.
+- Built R32-A01: ten leaves per station, 20/60T module-0.875 gears, double-D motor coupling, screwed pinion keeper, motor fastening/access, four-foot slide locks, open rear floor, NFC carriers and one 3 mm flat Hall mast per station.
+- Retained PCB/magnet datums and FFC geometry. Hall now uses two M2×8 countersunk screws plus a 2.5 mm cable tie. Magnet pocket opens from above for insertion/bonding.
+- Fixed collisions found during integration: Hall header versus leaf width, old rear walls, motor screw heads, driver screw versus latch, NFC flexure root closing a pilot, and rear rubber foot blocking the slide path.
+- Recorded NFC service order: unplug reader sockets, remove rear flip cassettes, then slide/lift NFC carriers.
+- Saved 15,989,820-byte native archive, SHA-256 `0cbc7222826ac208ae72d0a34ee49c7a6dc6bb916487dfa71f5f6b896edca998`; local and private Fusion v1 reopen summaries match. No GitHub push.
+- Prepared unsliced meshes/quantities for 73 printed pieces (58 new/changed, 15 reused), plus two optional mating coupons. No printer job or manufacturing release.
+
+## Calculations and verification
+
+(1) Drum pitch = 360° / 10 = 36°. External gear ratio = 60 / 20 = 3; nominal motor-output motion per leaf = 108°. Existing firmware was not changed and needs actual motor/phase calibration.
+
+(2) Nominal spur center distance = 0.875 × (20 + 60) / 2 = 35 mm. Exported-section sampling over 241 phases has zero overlap and 0.09397 mm minimum nominal gap; calculated contact ratio is 1.67078. These are geometry results, not torque/friction/wear tests.
+
+(3) Four-foot interface uses 0.3 mm nominal clearance and 6 mm slide. All three flip and three NFC sampled removal paths clear under the recorded service order and idealized lifted-hook condition. Continuous sweep, hand/cable motion and flexure deformation are not verified.
+
+Native assembly has 2,149 visible solids, two unchanged FFC meshes and 2,035 unchanged inherited solids. Changed-to-retained and new-fastener/adjacent-module checks find no interference above 0.0001 mm³. The original compliant connector retains its intentional interference; it was not modeled as rigid clearance.
+
+Hall's flat STL builds 5.09 mm high with thickness p05 3.0 mm; the generic tool still flags small bridge/recess areas. Main cassette support, pinion p05 1.178 mm versus the generic 1.2 mm supported-wall guide, and 1.5 mm flexure behavior remain unresolved process/material concerns. All final oriented R32 meshes are watertight after a documented sub-0.00003 mm seam weld on the faceted drum.
+
+All 13 existing repository unit tests pass. `tools/hw.py check` still reports four generated status-document drifts and a stale electrical verification input set; KiCad verification was not rerun and that check is not reported as passing. The separate CAD catalog hash check passes.
+
+## Next evidence needed
+
+Physical free rotation/endfloat and ten-leaf release, shaft/gear retention under load, motor current/lost steps, Hall phase/restart calibration, tie/buckle clearance, magnet bonding, printed snap fit/force/fatigue, and slicer support removal. FFC procurement and RF/audio/electrical acceptance remain separate pending work. Existing keycap request remains deferred.
+
+## Sources
+
+- [R32 design and assembly](../../cad/assemblies/R32-ten-leaf/README.md), [native evidence](../../cad/assemblies/R32-ten-leaf/evidence/A01), [print meshes](../../cad/assemblies/R32-ten-leaf/manufacturing/trial-v1/README.md).
+- [Baseline DfAM and source archive](../../cad/reviews/2026-11-03-flipclock-redesign), [cloud mapping](../../cad/registry/fusion-cloud-map.json), [cloud reopen checks](../../cad/registry/cloud-reopen-qa.json).
+- [Thomas H 3D, Printables 69603](https://www.printables.com/model/69603-split-flap-counter-fully-printable/files), CC BY-NC 4.0; [TextToCAD](https://www.texttocad.dev/); [KHK spur-gear reference](https://khkgears.net/pdf/2023/spur-gears.pdf).

@@ -1,0 +1,22 @@
+"""Agent session UUID in Classic data blocks 4/5; names stay in the local registry."""
+import struct
+import uuid
+import zlib
+
+MAGIC = b'ADS1'
+EMPTY = bytes(32)
+
+
+def encode_session(sid):
+    body = MAGIC + uuid.UUID(sid).bytes + bytes(8)
+    return body + struct.pack('>I', zlib.crc32(body))
+
+
+def decode_session(raw):
+    if len(raw) != 32:
+        raise ValueError('Incomplete card memory read.')
+    if raw[:4] != MAGIC:
+        return None
+    if raw[20:28] != bytes(8) or zlib.crc32(raw[:28]) != struct.unpack('>I', raw[28:])[0]:
+        raise ValueError('Card session checksum failed. Clear or rewrite the card.')
+    return str(uuid.UUID(bytes=raw[4:20]))

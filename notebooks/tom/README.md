@@ -1,4 +1,6 @@
-# Tom's hardware session records
+# Tom — Fall 2026 hardware and project notebook
+
+**Full-semester weekly progress:** [16-week index, August 24–December 9](weekly/README.md). The detailed records below are preserved.
 
 [中文](README.zh-CN.md)
 

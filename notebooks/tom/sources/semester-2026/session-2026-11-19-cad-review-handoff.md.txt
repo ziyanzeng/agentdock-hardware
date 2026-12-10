@@ -1,0 +1,15 @@
+# 2026-11-19 CAD reviewer handoff
+
+[中文](2026-11-19-cad-review-handoff.zh-CN.md)
+
+- Event and recording date: 2026-11-19, America/Chicago.
+- Contributions: Tom requested a shareable CAD package and specified Fusion-imported PCB models only, brief bilingual requirements and clear motor/sensor/PCB dimensions. Codex selected, exported and packaged the files; no design change or physical measurement was made.
+- Evidence: local file checks and Fusion API export.
+
+## Result
+
+The package uses registered R32-A05B, with a full native F3D, full STEP, seven board-model STEP groups exported from that native, two assembly views and two short bilingual Word briefs. Dimensions come from native geometry and existing design records. No KiCad sources, Gerbers, sliced printer jobs or extensive historical reports are included. The unfinished F01 document remains open and is not substituted for the whole assembly.
+
+Fusion reported cloud version 1 complete, matching the registry. A fresh local import matched the recorded 2,137 visible BRep bodies and had zero external document references. Both previously open documents retained their prior saved/modified state. The native retains two FFC mesh references; the existing full STEP excludes those meshes. PCB subset exports retain assembly coordinates. Native archive integrity and source hashes were checked; Word files were rendered for visual review.
+
+Output: `../../../outputs/cad-handoff-2026-11-19/AgentDock_CAD_Handoff_2026-11-19.zip`. Internal export/check records and document source are beside the package under `work/`. No file was sent to the reviewer, pushed to GitHub or uploaded to Fusion. Fit and physical dimensions still require confirmation during revision.

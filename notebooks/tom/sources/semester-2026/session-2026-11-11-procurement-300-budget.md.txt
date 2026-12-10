@@ -1,0 +1,29 @@
+# Seven-board procurement within $300
+
+[中文](2026-11-11-procurement-300-budget.zh-CN.md) · [Prior research](2026-11-10-private-expedited-procurement-research.md)
+
+- Event and recording date: 2026-11-11, America/Chicago; contemporary record.
+- Attribution: Tom set a $300 total budget and preferred arrival within seven days. Codex researched supplier calculators, checked existing artifacts and prepared the estimate. No hours or physical work asserted.
+- Evidence: public pricing/stock observations, budget calculation and source/ZIP identity checks; no supplier acceptance.
+
+## Decision and estimate
+
+The current planning route is JLCPCB standard fabrication plus UPS/DHL express, with DigiKey/Mouser US two-day delivery for components. Estimated total is $260–290, including tax/freight allowances and modest spares/wiring. PCB allocation is approximately $130–150, exceeding the earlier PCB-only $100 target while remaining within the latest $300 total. This is an allocation proposal, not purchasing authorization or a checked-out quote.
+
+The seven-board demand is mainboard ×1, Voice A ×1, MIC-A ×1 and panel ×4. JLC's anonymous calculator quotes five copies of each design: $29.99, $29.79, $5.20 and $5.20, totaling $70.18 before shipping/taxes. Parameters are FR4, 1.6 mm, green/white, lead-free HASL and 1 oz outer copper; four-layer inner copper is conservatively also 1 oz. Four-layer standard production is 3–4 days; two-layer production is two days. Adding both four-layer rush options costs $132.40 before associated tax, exceeding the total budget.
+
+Assuming prompt payment and clean review on US November 11 / China November 12, November 18 is an optimistic arrival target; plan around November 19–23. Production starts after review, weekend carrier pickup is limited, and express transit is 2–4 business days. Delays can extend beyond that window. No seven-day commitment exists.
+
+## Current files and components
+
+The mainboard must use `submissions/Team17_Mainboard_v0.2.0-SP1_Gerber_Drill.zip`, SHA-256 `b30be2499201d89381e3a41ad2bb54395689bf23175883b5e293f76cda800ac4`; its 11-file ZIP passes CRC. Current native SHA-256 matches the SP1 record: `528686fbefc3b721724b8bbc33d39ba233b14e070f44c63ff0fd825932608f36`. SP1 changed spacing without changing BOM or outline. The November 10 quote bundle contains the superseded mainboard and must not be uploaded unchanged. Other design selections remain those established in the earlier research.
+
+The saved 55-line components/FFC calculation sums to $75.24 before tax/shipping. All-line price/stock observations are from November 10; two exception parts were rechecked November 11: Mouser LDL1117S33R, 743,852 available at $0.74; LM74700QDBVRQ1, 115 available at $2.40. The latter remains a carrier-packaging substitution proposal. No stock was reserved.
+
+## Artifacts and limits
+
+Sibling workspace `outputs/procurement-2026-11-11/BUDGET_300_PLAN.json` contains all component lines, calculator assumptions, budget arithmetic and primary-source URLs; its Chinese TXT companion presents the plan. Combined freight, final discounts, CAM charges and tax are unconfirmed allowances. Scope excludes PCBA labor, stencil/tools, mechanical parts and external motor/NFC/Hall modules; panel harness installation lengths remain unresolved.
+
+This supersedes the prior $3,000–6,000 / $5,000 recommendation: unaccepted US industrial rush benchmarks were not an appropriate recommended budget. No native design change, new DRC/DFM, physical test, external upload/message, order or payment occurred. Checkout and supplier review are needed before a firm price/date can be asserted.
+
+Sources: [JLC calculator](https://cart.jlcpcb.com/quote), [production clock](https://jlcpcb.com/help/article/what-is-the-build-time), [weekend dispatch](https://jlcpcb.com/help/article/when-will-my-order-be-shipped), [DigiKey delivery](https://www.digikey.com/en/help-support/delivery-information/delivery-time-and-cost), [Mouser two-day shipping](https://www.mouser.com/en/best-2-day-shipping/).
